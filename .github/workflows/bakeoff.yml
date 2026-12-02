@@ -2,6 +2,10 @@ name: Voice bake-off
 
 on:
   workflow_dispatch:
+    inputs:
+      models:
+        description: "Models to run (JSON list). Keep the default for the full bake-off."
+        default: '["chatterbox", "silma", "habibi_msa", "habibi_alg", "kasbah", "piper"]'
 
 permissions:
   contents: read
@@ -14,7 +18,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        model: [chatterbox, silma, habibi_msa, habibi_alg, kasbah, piper]
+        model: ${{ fromJSON(inputs.models) }}
     steps:
       - uses: actions/checkout@v4
 
