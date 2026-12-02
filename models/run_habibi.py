@@ -1,7 +1,7 @@
 """Habibi-TTS Specialized/MSA and Specialized/ALG (Apache-2.0 per model card) and KasbahTTS-V0
 (MIT; files show it is fine-tuned from Specialized/ALG). All are F5-TTS voice-copy models.
 
-Usage: python models/habibi_tts.py habibi_msa | habibi_alg | kasbah
+Usage: python models/run_habibi.py habibi_msa | habibi_alg | kasbah
 
 Reference clips: ONLY the bundled Habibi demo clips (assets/MSA.mp3, assets/ALG.wav), test use only,
 see LICENCES.md. Unified / SAU / UAE models (non-commercial) are never loaded.

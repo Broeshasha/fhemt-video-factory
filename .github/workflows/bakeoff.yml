@@ -58,10 +58,10 @@ jobs:
       - name: Make clips
         run: |
           case "${{ matrix.model }}" in
-            chatterbox) python models/chatterbox_tts.py ;;
-            silma)      python models/silma_tts.py ;;
-            piper)      python models/piper_tts.py ;;
-            *)          python models/habibi_tts.py ${{ matrix.model }} ;;
+            chatterbox) python models/run_chatterbox.py ;;
+            silma)      python models/run_silma.py ;;
+            piper)      python models/run_piper.py ;;
+            *)          python models/run_habibi.py ${{ matrix.model }} ;;
           esac
           mkdir -p out/_logs && cp pip-freeze-*.txt out/_logs/
 
