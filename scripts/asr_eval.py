@@ -26,7 +26,11 @@ def norm(text, lang):
         t = AR_DIAC.sub("", t)
         t = re.sub("[إأآٱ]", "ا", t)
         t = t.replace("ى", "ي").replace("ة", "ه").replace("ؤ", "و").replace("ئ", "ي")
-        t = re.sub(r"\bال\s+", "ال", t)
+        # Whisper writes maths letters in Latin script inside Arabic: map them to how we wrote them
+        t = re.sub(r"(?<![a-z])ab(?![a-z])", "ا بي", t)
+        t = re.sub(r"(?<![a-z])a(?![a-z])", "ا", t)
+        t = re.sub(r"(?<![a-z])b(?![a-z])", "بي", t)
+        t = re.sub(r"(?<![a-z])n(?![a-z])", "ان", t)
     t = t.replace("’", "'")
     t = re.sub(r"[^\w\s'%]", " ", t)
     t = t.replace("%", " % ")
