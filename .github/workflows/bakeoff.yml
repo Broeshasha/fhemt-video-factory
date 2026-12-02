@@ -1,0 +1,137 @@
+name: Voice bake-off
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  synth:
+    name: voice ${{ matrix.model }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        model: [chatterbox, silma, habibi_msa, habibi_alg, kasbah, piper]
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Free disk space
+        run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL && df -h /
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
+      - name: Cache model downloads
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/huggingface
+            ~/.cache/piper-voices
+          key: models-${{ matrix.model }}-v1
+
+      - name: Install model
+        run: |
+          python -m pip install -q --upgrade pip
+          CPU=https://download.pytorch.org/whl/cpu
+          case "${{ matrix.model }}" in
+            chatterbox)
+              pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url $CPU
+              pip install -q git+https://github.com/resemble-ai/chatterbox.git ;;
+            silma)
+              pip install -q torch==2.7.1 torchaudio==2.7.1 torchvision==0.22.1 --index-url $CPU
+              pip install -q "torchcodec==0.5" silma-tts ;;
+            habibi_msa|habibi_alg|kasbah)
+              pip install -q torch==2.8.0 torchaudio==2.8.0 --index-url $CPU
+              pip install -q habibi-tts soundfile ;;
+            piper)
+              pip install -q piper-tts ;;
+          esac
+          pip freeze > pip-freeze-${{ matrix.model }}.txt
+
+      - name: Make clips
+        run: |
+          case "${{ matrix.model }}" in
+            chatterbox) python models/chatterbox_tts.py ;;
+            silma)      python models/silma_tts.py ;;
+            piper)      python models/piper_tts.py ;;
+            *)          python models/habibi_tts.py ${{ matrix.model }} ;;
+          esac
+          mkdir -p out/_logs && cp pip-freeze-*.txt out/_logs/
+
+      - name: Upload clips
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: clips-${{ matrix.model }}
+          path: |
+            out/
+            !out/_raw
+          if-no-files-found: warn
+          retention-days: 30
+
+  evaluate:
+    name: listen, score and pack
+    needs: synth
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q faster-whisper jiwer
+
+      - name: Cache Whisper
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: whisper-large-v3-turbo-v1
+
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: clips-*
+          path: clips
+          merge-multiple: true
+
+      - name: Automatic listening (Whisper)
+        run: python scripts/asr_eval.py clips
+
+      - name: Blind files, key and results
+        run: |
+          python scripts/blind_pack.py clips pack
+          cp clips/asr.jsonl pack/report/
+          cat pack/report/RESULTS.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload blind MP3s (one ZIP)
+        uses: actions/upload-artifact@v4
+        with:
+          name: 1-LISTEN-blind-mp3s
+          path: pack/listen/
+          retention-days: 30
+
+      - name: Upload key (open after listening)
+        uses: actions/upload-artifact@v4
+        with:
+          name: 3-KEY-open-after-listening
+          path: pack/key/
+          retention-days: 30
+
+      - name: Upload report
+        uses: actions/upload-artifact@v4
+        with:
+          name: 2-REPORT-results
+          path: pack/report/
+          retention-days: 30
