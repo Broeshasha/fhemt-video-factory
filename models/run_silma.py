@@ -42,7 +42,7 @@ def main():
         try:
             raw = tmp_wav(MODEL, line["id"])
             with Timer() as t:
-                tts.infer(ref_file=ref, ref_text=None, gen_text=line["spoken"], file_wave=str(raw),
+                tts.infer(ref_file=ref, ref_text="", gen_text=line["spoken"], file_wave=str(raw),
                           seed=1234, speed=SPEED[line["style"]])
             finish_clip(MODEL, line, raw, t.s, {"ref": "silma-ref-voice-commercial.wav", "speed": SPEED[line["style"]]})
         except Exception as e:
