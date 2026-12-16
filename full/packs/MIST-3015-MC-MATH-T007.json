@@ -1,0 +1,164 @@
+{
+ "job": {
+  "id": "MIST-3015-MC-MATH-T007",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "tm/tm_ch09",
+  "module": "3015",
+  "chapter": "chapter_09",
+  "also_modules": [],
+  "misconception": "MC-MATH-T007",
+  "quiz_options_using_it": 14,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3015/chapter_09/source.json#chapter.title",
+   "ar": "الاحتمالات",
+   "en": "Probability"
+  },
+  "misconception": {
+   "source_id": "tm/brain/misconceptions/math.json#MC-MATH-T007",
+   "misconception_id": "MC-MATH-T007",
+   "skill_id": "M-PROB-12",
+   "mistake": {
+    "ar": "ينمذج التجربة بأرقام عشوائية خطأ: نسبة الأرقام المختارة لا تساوي الاحتمال (4 أرقام من 10 لاحتمال 0,3 ، أو 00-25 لاحتمال 0,25)، أو يُبقي أرقاما لا توافق أي مخرج (0 ، 7 ، 8 ، 9 لحجر النرد)",
+    "en": "models an experiment wrongly with random digits: the share of digits chosen is not the probability (4 digits out of 10 for 0.3, or 00-25 for 0.25), or keeps digits that match no outcome (0, 7, 8, 9 for a die)"
+   },
+   "fix": {
+    "ar": "خذ k رقما من 10 لاحتمال k/10 (أو k ثنائية من 100 لاحتمال k/100)، وأهمل الأرقام التي لا توافق أي مخرج.",
+    "en": "Take k digits out of 10 for a probability k/10 (or k pairs out of 100 for k/100), and ignore the digits that match no outcome."
+   }
+  },
+  "skill": {
+   "source_id": "tm/brain/tm_ch09.json#skill_cards/M-PROB-12",
+   "skill_id": "M-PROB-12",
+   "short_title": {
+    "ar": "النمذجة والمحاكاة",
+    "en": "Modelling and simulation"
+   },
+   "key_idea": {
+    "ar": "النموذج = Ω وقانون احتمال عليها. المحاكاة: لاحتمال k/10 نأخذ k رقما عشوائيا من 0 إلى 9 ونكرر كثيرا؛ التواترات تتذبذب وتقترب من الاحتمالات كلما زاد عدد التجارب.",
+    "en": "The model = Ω and a probability law on it. Simulation: for a probability k/10 take k random digits from 0 to 9 and repeat many times; the frequencies fluctuate and get closer to the probabilities as the number of trials grows."
+   },
+   "hint": {
+    "ar": "عدد الأرقام المختارة ÷ 10 يجب أن يساوي الاحتمال.",
+    "en": "The number of digits chosen ÷ 10 must equal the probability."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "صندوق فيه 3 كريات حمراء و 7 سوداء. نحاكي سحبة برقم عشوائي من 0 إلى 9. أعطت محاكاة 1000 سحبة 291 كرية حمراء. ما القاعدة؟ وما تواتر الأحمر؟",
+     "en": "A box holds 3 red balls and 7 black. We simulate a draw with a random digit from 0 to 9. A simulation of 1000 draws gave 291 red balls. Which rule? What is the frequency of red?"
+    },
+    "steps": [
+     {
+      "ar": "P(حمراء) = 3/10 : الأرقام 0 ، 1 ، 2 ← حمراء، ومن 3 إلى 9 ← سوداء.",
+      "en": "P(red) = 3/10: the digits 0, 1, 2 → red, 3 to 9 → black."
+     },
+     {
+      "ar": "f = 291/1000 = 0,291 قريب من 0,3 (تذبذب العينة).",
+      "en": "f = 291/1000 = 0.291, close to 0.3 (sampling fluctuation)."
+     }
+    ],
+    "answer": {
+     "ar": "0 ، 1 ، 2 ← حمراء ؛ f = 0,291",
+     "en": "0, 1, 2 → red; f = 0.291"
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "tm/out/3015/chapter_09/extras.json#q_t01",
+    "real_bac": false,
+    "prompt": {
+     "ar": "لمحاكاة رمي قطعة نقدية متوازنة برقم عشوائي من 0 إلى 9 نأخذ «وجه» إذا كان الرقم:",
+     "en": "To simulate tossing a fair coin with a random digit from 0 to 9, we take 'heads' when the digit is:"
+    },
+    "options": {
+     "ar": [
+      "زوجيا",
+      "0",
+      "من 0 إلى 6",
+      "أكبر من أو يساوي 1"
+     ],
+     "en": [
+      "even",
+      "0",
+      "from 0 to 6",
+      "greater than or equal to 1"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     1,
+     2,
+     3
+    ],
+    "explanation": {
+     "ar": "5 أرقام زوجية من 10 : الاحتمال 5/10 = 1/2.",
+     "en": "5 even digits out of 10: the probability is 5/10 = 1/2."
+    }
+   },
+   {
+    "source_id": "tm/out/3015/chapter_09/extras.json#q_t02",
+    "real_bac": false,
+    "prompt": {
+     "ar": "لمحاكاة رمي حجر نرد متوازن بأرقام عشوائية من 0 إلى 9:",
+     "en": "To simulate throwing a fair die with random digits from 0 to 9:"
+    },
+    "options": {
+     "ar": [
+      "نأخذ الأرقام من 0 إلى 5 ونهمل 6",
+      "نأخذ الأرقام من 1 إلى 6 ونهمل 0 و 7 و 8 و 9",
+      "الأرقام 0 و 7 و 8 و 9 تعطي الوجه 6",
+      "الرقم d يعطي الوجه d لكل الأرقام"
+     ],
+     "en": [
+      "we keep the digits 0 to 5 and ignore 6",
+      "we keep the digits 1 to 6 and ignore 0, 7, 8 and 9",
+      "the digits 0, 7, 8 and 9 give the face 6",
+      "every digit d gives the face d"
+     ]
+    },
+    "correct_index": 1,
+    "wrong_index_with_this_mistake": [
+     3,
+     2,
+     0
+    ],
+    "explanation": {
+     "ar": "كل وجه يجب أن يأخذ نفس الاحتمال 1/6: رقم واحد لكل وجه، والأرقام الأخرى تُهمل.",
+     "en": "Every face must keep the same probability 1/6: one digit per face, the other digits are ignored."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "tm/brain/math/bac_steps.json#3015/count/M-PROB-12",
+   "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 1 scored questions use skill M-PROB-12, in 1 different years (2020-2020).",
+   "count": 1,
+   "total_scored_questions": 494,
+   "years_with_skill": 1,
+   "first_year": 2020,
+   "last_year": 2020
+  },
+  "figures": [
+   {
+    "figure_id": "tm/out/3015/chapter_09/svg/fig_02_arrangements_tree.svg",
+    "title_en": "fig_02_arrangements_tree"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_09/svg/fig_03_pascal.svg",
+    "title_en": "fig_03_pascal"
+   }
+  ]
+ }
+}

@@ -1,0 +1,145 @@
+{
+ "job": {
+  "id": "MKT-13-QUIZ-MC-PHY-050",
+  "kind": "mkt_quiz",
+  "subject": "phy",
+  "batch": "v2/phy_ch02",
+  "module": "3002",
+  "chapter": "chapter_02",
+  "misconception": "MC-PHY-050",
+  "styles": [
+   "quiz",
+   "kinetic",
+   "big_numbers"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   15,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3002/chapter_02/source.json#chapter.title",
+   "ar": "دراسة ظواهر كهربائية",
+   "en": "Electrical phenomena (RC and RL circuits)"
+  },
+  "misconception": {
+   "source_id": "v2/brain/misconceptions/phy.json#MC-PHY-050",
+   "misconception_id": "MC-PHY-050",
+   "skill_id": "P-RC-02",
+   "mistake": {
+    "ar": "يخطئ في المعاملات عند قسمة المعادلة (E/R بدل E/RC، أو RC بدل 1/RC)",
+    "en": "gets the coefficients wrong when dividing the equation (E/R instead of E/RC, RC instead of 1/RC)"
+   },
+   "fix": {
+    "ar": "انطلق من RC·du_C/dt + u_C = E (أو R·dq/dt + q/C = E) واقسم كل الحدود على نفس العدد.",
+    "en": "Start from RC·du_C/dt + u_C = E (or R·dq/dt + q/C = E) and divide every term by the same number."
+   }
+  },
+  "skill": {
+   "source_id": "v2/brain/phy_ch02.json#skill_cards/P-RC-02",
+   "skill_id": "P-RC-02",
+   "short_title": {
+    "ar": "معادلة الشحن",
+    "en": "Charging equation"
+   },
+   "key_idea": {
+    "ar": "قانون جمع التوترات u_R + u_C = E مع u_R = R·i = RC·du_C/dt يعطي RC·du_C/dt + u_C = E، أي du_C/dt + u_C/RC = E/RC. بالشحنة: dq/dt + q/RC = E/R.",
+    "en": "The voltage law u_R + u_C = E with u_R = R·i = RC·du_C/dt gives RC·du_C/dt + u_C = E, i.e. du_C/dt + u_C/RC = E/RC. With the charge: dq/dt + q/RC = E/R."
+   },
+   "hint": {
+    "ar": "اكتب u_R بدلالة المتغير المطلوب ثم اقسم كل الحدود.",
+    "en": "Write u_R with the requested variable, then divide every term."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "مكثفة C = 100 µF تُشحن عبر R = 1 kΩ بمولد E = 6 V. أوجد α و β في du_C/dt + α·u_C = β.",
+     "en": "C = 100 µF charges through R = 1 kΩ from E = 6 V. Find α and β in du_C/dt + α·u_C = β."
+    },
+    "steps": [
+     {
+      "ar": "RC = 10³ × 10⁻⁴ = 0,1 s.",
+      "en": "RC = 10³ × 10⁻⁴ = 0.1 s."
+     },
+     {
+      "ar": "α = 1/RC = 10 s⁻¹ و β = E/RC = 60 V/s.",
+      "en": "α = 1/RC = 10 s⁻¹ and β = E/RC = 60 V/s."
+     }
+    ],
+    "answer": {
+     "ar": "α = 10 s⁻¹ ، β = 60 V/s",
+     "en": "α = 10 s⁻¹; β = 60 V/s"
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "v2/out/3002/chapter_02/extras.json#q_005",
+    "real_bac": false,
+    "prompt": {
+     "ar": "تُشحن مكثفة سعتها \\(C\\) عبر ناقل أومي مقاومته \\(R\\) بمولد توتره \\(E\\). المعادلة التفاضلية للتوتر \\(u_C\\) هي:",
+     "en": "A capacitor C is charged through a resistor R by a generator of voltage E. The differential equation of u_C is:"
+    },
+    "options": {
+     "ar": [
+      "\\(\\frac{du_C}{dt} + \\frac{u_C}{RC} = 0\\)",
+      "\\(\\frac{du_C}{dt} + \\frac{u_C}{RC} = \\frac{E}{RC}\\)",
+      "\\(\\frac{du_C}{dt} + RC\\,u_C = E\\)"
+     ],
+     "en": [
+      "du_C/dt + u_C/RC = 0",
+      "du_C/dt + u_C/RC = E/RC",
+      "du_C/dt + RC u_C = E"
+     ]
+    },
+    "correct_index": 1,
+    "wrong_index_with_this_mistake": [
+     2
+    ],
+    "explanation": {
+     "ar": "في الشحن المولد موجود فالطرف الثاني \\(E/RC\\). الأولى معادلة التفريغ.",
+     "en": "When charging the generator is present, so the right side is E/RC. The first is the discharge equation."
+    }
+   },
+   {
+    "source_id": "v2/out/3002/chapter_02/extras.json#q_008",
+    "real_bac": false,
+    "prompt": {
+     "ar": "تُشحن مكثفة سعتها \\(C\\) عبر ناقل أومي مقاومته \\(R\\) بمولد توتره \\(E\\). المعادلة التفاضلية للشحنة \\(q\\) هي:",
+     "en": "A capacitor C is charged through a resistor R by a generator of voltage E. The differential equation of the charge q is:"
+    },
+    "options": {
+     "ar": [
+      "\\(\\frac{dq}{dt} + \\frac{q}{RC} = \\frac{E}{R}\\)",
+      "\\(\\frac{dq}{dt} + \\frac{q}{RC} = \\frac{E}{RC}\\)",
+      "\\(\\frac{dq}{dt} + \\frac{q}{R} = E\\)"
+     ],
+     "en": [
+      "dq/dt + q/RC = E/R",
+      "dq/dt + q/RC = E/RC",
+      "dq/dt + q/R = E"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     1,
+     2
+    ],
+    "explanation": {
+     "ar": "\\(R\\frac{dq}{dt} + \\frac{q}{C} = E\\) ثم نقسم على \\(R\\) (بكالوريا 2013).",
+     "en": "R dq/dt + q/C = E, then divide by R (bac 2013)."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/phy/bac_steps.json#3002/count/P-RC-02",
+   "fact_en": "In our index of real bac papers for module 3002 (SE Physics, 2008-2026, 1327 scored questions in total), 71 scored questions use skill P-RC-02, in 16 different years (2008-2026).",
+   "count": 71,
+   "total_scored_questions": 1327,
+   "years_with_skill": 16,
+   "first_year": 2008,
+   "last_year": 2026
+  }
+ }
+}

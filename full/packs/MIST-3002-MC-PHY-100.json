@@ -1,0 +1,214 @@
+{
+ "job": {
+  "id": "MIST-3002-MC-PHY-100",
+  "kind": "mistake",
+  "subject": "phy",
+  "batch": "v2/phy_ch03",
+  "module": "3002",
+  "chapter": "chapter_03",
+  "also_modules": [
+   "3012"
+  ],
+  "misconception": "MC-PHY-100",
+  "quiz_options_using_it": 8,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3002/chapter_03/source.json#chapter.title",
+   "ar": "تطور جملة ميكانيكية",
+   "en": "Evolution of a mechanical system"
+  },
+  "misconception": {
+   "source_id": "v2/brain/misconceptions/phy.json#MC-PHY-100",
+   "misconception_id": "MC-PHY-100",
+   "skill_id": "P-MEC-07",
+   "mistake": {
+    "ar": "يفسر السرعة الحدية بضعف الجاذبية أو بفقدان الكتلة بدل توازن الاحتكاك مع الثقل",
+    "en": "explains the terminal velocity by weaker gravity or a loss of mass instead of friction balancing the weight"
+   },
+   "fix": {
+    "ar": "الاحتكاك يكبر مع v حتى يعادل الثقل: a = 0.",
+    "en": "Friction grows with v until it balances the weight: a = 0."
+   }
+  },
+  "skill": {
+   "source_id": "v2/brain/phy_ch03.json#skill_cards/P-MEC-07",
+   "skill_id": "P-MEC-07",
+   "short_title": {
+    "ar": "السقوط مع الاحتكاك",
+    "en": "Fall with friction"
+   },
+   "key_idea": {
+    "ar": "القانون الثاني يعطي dv/dt + (k/m)v = g (احتكاك f = kv، الدافعة مهملة). نظام انتقالي ثم دائم: a = 0 و v_lim = mg/k (أو √(mg/K) لـ f = Kv²)، تكبر مع m. τ = m/k عند تقاطع المماس في المبدأ مع المقارب.",
+    "en": "The second law gives dv/dt + (k/m)v = g (friction f = kv, thrust neglected). Transient then steady state: a = 0 and v_lim = mg/k (or √(mg/K) for f = Kv²), growing with m. τ = m/k where the tangent at 0 meets the asymptote."
+   },
+   "hint": {
+    "ar": "في النظام الدائم ضع dv/dt = 0.",
+    "en": "In the steady state set dv/dt = 0."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "m = 0,1 kg، f = k v مع k = 0,05 kg/s، g = 10 m/s². احسب v_lim و τ.",
+     "en": "m = 0.1 kg, f = k v with k = 0.05 kg/s, g = 10 m/s². Find v_lim and τ."
+    },
+    "steps": [
+     {
+      "ar": "v_lim = mg/k = 1/0,05 = 20 m/s.",
+      "en": "v_lim = mg/k = 1/0.05 = 20 m/s."
+     },
+     {
+      "ar": "τ = m/k = 0,1/0,05 = 2 s.",
+      "en": "τ = m/k = 0.1/0.05 = 2 s."
+     }
+    ],
+    "answer": {
+     "ar": "v_lim = 20 m/s ، τ = 2 s",
+     "en": "v_lim = 20 m/s; τ = 2 s"
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "v2/out/3002/chapter_03/extras.json#q_015",
+    "real_bac": false,
+    "prompt": {
+     "ar": "في بيان \\(a(v)\\) للمظلي، تقاطع البيان مع محور السرعة يعطي \\(v_{lim}\\).",
+     "en": "On the parachutist's a(v) graph, the crossing with the speed axis gives v_lim."
+    },
+    "options": {
+     "ar": [
+      "صحيح",
+      "خطأ"
+     ],
+     "en": [
+      "True",
+      "False"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     1
+    ],
+    "explanation": {
+     "ar": "هناك \\(a = 0\\) فالسرعة ثابتة (بكالوريا 2009).",
+     "en": "There a = 0, so the speed is constant (bac 2009)."
+    }
+   },
+   {
+    "source_id": "v2/out/3002/chapter_03/extras.json#q_e08",
+    "real_bac": false,
+    "prompt": {
+     "ar": "صحيح أم خطأ: عندما يبلغ جسم يسقط في الهواء سرعته الحدية، يصبح تسارعه منعدما.",
+     "en": "True or false: when a body falling in air reaches its terminal velocity, its acceleration becomes zero."
+    },
+    "options": {
+     "ar": [
+      "صحيح",
+      "خطأ"
+     ],
+     "en": [
+      "True",
+      "False"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     1
+    ],
+    "explanation": {
+     "ar": "الاحتكاك يعادل الثقل (والدافعة): المحصلة منعدمة إذن \\(a = 0\\).",
+     "en": "Friction balances the weight (and thrust): zero resultant, so a = 0."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/phy/bac_steps.json#3002/count/P-MEC-07",
+   "fact_en": "In our index of real bac papers for module 3002 (SE Physics, 2008-2026, 1327 scored questions in total), 66 scored questions use skill P-MEC-07, in 14 different years (2008-2024).",
+   "count": 66,
+   "total_scored_questions": 1327,
+   "years_with_skill": 14,
+   "first_year": 2008,
+   "last_year": 2024
+  },
+  "figures": [
+   {
+    "figure_id": "v2/out/3002/chapter_03/svg/ch03_bac2009_av.svg",
+    "title_en": "ch03_bac2009_av"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_03/svg/ch03_bac2012_v.svg",
+    "title_en": "ch03_bac2012_v"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_03/svg/ch03_bac2013_v.svg",
+    "title_en": "ch03_bac2013_v"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_03/svg/ch03_bac2015_T2.svg",
+    "title_en": "ch03_bac2015_T2"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_03/svg/ch03_bac2018_graphs.svg",
+    "title_en": "ch03_bac2018_graphs"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_03/svg/ch03_bac2021_v.svg",
+    "title_en": "ch03_bac2021_v"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_03/svg/ch03_bac2022_a.svg",
+    "title_en": "ch03_bac2022_a"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_03/svg/ch03_bac2026_record.svg",
+    "title_en": "ch03_bac2026_record"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_03/svg/ch03_ellipse.svg",
+    "title_en": "ch03_ellipse"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_03/svg/ch03_fluid_forces.svg",
+    "title_en": "ch03_fluid_forces"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_03/svg/ch03_frenet.svg",
+    "title_en": "ch03_frenet"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_03/svg/ch03_incline.svg",
+    "title_en": "ch03_incline"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_03/svg/ch03_orbit.svg",
+    "title_en": "ch03_orbit"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_03/svg/ch03_projectile.svg",
+    "title_en": "ch03_projectile"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_03/svg/ch03_record_method.svg",
+    "title_en": "ch03_record_method"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_03/svg/ch03_vlim.svg",
+    "title_en": "ch03_vlim"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_03/svg/ch03_vt_area.svg",
+    "title_en": "ch03_vt_area"
+   }
+  ]
+ }
+}

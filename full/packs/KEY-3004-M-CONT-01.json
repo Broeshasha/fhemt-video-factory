@@ -1,0 +1,245 @@
+{
+ "job": {
+  "id": "KEY-3004-M-CONT-01",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch01",
+  "module": "3004",
+  "chapter": "chapter_01",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-CONT-01",
+  "bac_count": 0,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3004/chapter_01/source.json#chapter.title",
+   "ar": "الدوال العددية: الاشتقاقية والاستمرارية",
+   "en": "Numerical functions: differentiability and continuity"
+  },
+  "skill": {
+   "source_id": "v2/brain/math_ch01.json#skill_cards/M-CONT-01",
+   "skill_id": "M-CONT-01",
+   "short_title": {
+    "ar": "الاستمرارية",
+    "en": "Continuity"
+   },
+   "key_idea": {
+    "ar": "f مستمرة عند a إذا كان lim_{x→a} f(x) = f(a). من اليمين: x > a، من اليسار: x < a. الدوال المألوفة مستمرة على مجالات تعريفها. إذا كانت النهاية ℓ موجودة و f غير معرفة عند a، نمدّد f بوضع f(a) = ℓ.",
+    "en": "f is continuous at a when lim_{x→a} f(x) = f(a). Right: x > a; left: x < a. Usual functions are continuous on their domain. If the limit ℓ exists and f is not defined at a, extend f with f(a) = ℓ."
+   },
+   "hint": {
+    "ar": "احسب النهاية عند a (من الجهة المطلوبة) وقارنها بـ f(a).",
+    "en": "Compute the limit at a (on the asked side) and compare it with f(a)."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "f(0) = 1 و f(x) = 1 − x² ln x من أجل x > 0. هل f مستمرة عند 0 من اليمين؟",
+     "en": "f(0) = 1 and f(x) = 1 − x² ln x for x > 0. Is f continuous at 0 from the right?"
+    },
+    "steps": [
+     {
+      "ar": "lim_{x→0⁺} x² ln x = 0 (نهاية مرجعية).",
+      "en": "lim_{x→0⁺} x² ln x = 0 (reference limit)."
+     },
+     {
+      "ar": "إذن lim_{x→0⁺} f(x) = 1 − 0 = 1 = f(0).",
+      "en": "So lim_{x→0⁺} f(x) = 1 − 0 = 1 = f(0)."
+     }
+    ],
+    "answer": {
+     "ar": "نعم، f مستمرة عند 0 من اليمين.",
+     "en": "Yes, f is continuous at 0 from the right."
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-061",
+    "misconception_id": "MC-MATH-061",
+    "skill_id": "M-CONT-01",
+    "mistake": {
+     "ar": "يخلط الاستمرار عند a مع f(a) = 0 أو مع نهاية أخرى، أو يقول «لا يمكن الحكم» بدل مقارنة النهاية بـ f(a)",
+     "en": "confuses continuity at a with f(a) = 0 or another limit, or says 'cannot tell' instead of comparing the limit with f(a)"
+    },
+    "fix": {
+     "ar": "f مستمرة عند a إذا كان lim_{x→a} f(x) = f(a).",
+     "en": "f is continuous at a when lim_{x→a} f(x) = f(a)."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-062",
+    "misconception_id": "MC-MATH-062",
+    "skill_id": "M-CONT-01",
+    "mistake": {
+     "ar": "يشك في استمرار الدوال المألوفة (كثيرات الحدود، الناطقة، الجذر، الأسية، اللوغاريتم) على مجالات تعريفها",
+     "en": "doubts that usual functions (polynomials, rational, √, exp, ln) are continuous on their domain"
+    },
+    "fix": {
+     "ar": "الدوال المألوفة مستمرة على كل مجال من مجموعة تعريفها.",
+     "en": "Usual functions are continuous on every interval of their domain."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-063",
+    "misconception_id": "MC-MATH-063",
+    "skill_id": "M-CONT-01",
+    "mistake": {
+     "ar": "يخلط بين الاستمرار من اليمين ومن اليسار (اليمين يعني x > x₀) أو يأخذ الطرف الخطأ من المجال",
+     "en": "mixes up right and left continuity (right means x > x₀) or uses the wrong end of the interval"
+    },
+    "fix": {
+     "ar": "يمين x₀ يعني x > x₀؛ عند طرف مغلق ندرس الجهة الداخلية فقط.",
+     "en": "Right of x₀ means x > x₀; at a closed end only the inner side counts."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-064",
+    "misconception_id": "MC-MATH-064",
+    "skill_id": "M-CONT-01",
+    "mistake": {
+     "ar": "يعوّض النقطة في عبارة غير معرفة عندها (ln 0 أو 1/0) بدل حساب النهاية",
+     "en": "plugs the point into an expression not defined there (ln 0, 1/0) instead of computing the limit"
+    },
+    "fix": {
+     "ar": "احسب نهاية العبارة ثم قارنها بالقيمة المعطاة f(a).",
+     "en": "Compute the limit of the expression, then compare it with the given value f(a)."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/math/bac_steps.json#3004/count/M-CONT-01",
+   "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 0 scored questions use skill M-CONT-01.",
+   "count": 0,
+   "total_scored_questions": 1140,
+   "years_with_skill": 0,
+   "first_year": null,
+   "last_year": null
+  },
+  "real_bac_item": [
+   {
+    "source_id": "v2/out/3014/chapter_01/practice.json#p_01",
+    "bac_id": null,
+    "source": {
+     "type": "bac",
+     "year": 2015,
+     "session": "june",
+     "stream": "M",
+     "subject_no": 1,
+     "exercise": 4,
+     "question": "1أ",
+     "points": 0.5
+    },
+    "source_line": {},
+    "title": {
+     "ar": "📜 بكالوريا 2015 - رياضيات - الموضوع الأول - التمرين 4 - السؤال 1أ - (0,5 ن)",
+     "en": "📜 Bac 2015 (June) - Mathematics stream - Subject 1 - Exercise 4 - Question 1.a - (0.5 pts)"
+    },
+    "statement": {
+     "ar": "f الدالة المعرّفة بـ : f(0) = 1 ، ومن أجل كل عدد حقيقي x من المجال ]0;+∞[ ، f(x) = 1 − x² ln x . (𝒞_f) منحنى الدالة f الممثل في المستوي المنسوب إلى المعلم المتعامد والمتجانس (O; i⃗, j⃗).\nالسؤال: ادرس استمرارية الدالة f عند 0 من اليمين.",
+     "en": "f is the function defined by: f(0) = 1 and for every real number x of the interval ]0;+∞[, f(x) = 1 − x² ln x. (𝒞_f) is the curve of f in an orthonormal frame (O; i⃗, j⃗).\nQuestion: Study the continuity of the function f at 0 from the right."
+    },
+    "parts": [
+     {
+      "points": 0.5,
+      "solution_steps": [
+       {
+        "ar": "lim_{x→0, x>0} f(x) = 1 − 0 = 1.",
+        "en": "lim_{x→0, x>0} f(x) = 1 − 0 = 1."
+       },
+       {
+        "ar": "وهي تساوي f(0) = 1 ، إذن f مستمرة على يمين 0.",
+        "en": "It equals f(0) = 1, so f is continuous on the right of 0."
+       },
+       {
+        "ar": "📋 الإجابة النموذجية (النص الرسمي): lim_{x→0, x>0} f(x) = 1 = f(1) ، ومنه الدالة f مستمرة على يمين 0 .",
+        "en": "📋 Official model answer (translated): lim_{x→0, x>0} f(x) = 1 = f(1) [sic: should be f(0)], so f is continuous on the right of 0."
+       },
+       {
+        "ar": "ملاحظة: الإجابة النموذجية كتبت «= f(1)» سهوا، والصحيح «= f(0)» (القيمة المقارنة هي f(0) = 1).",
+        "en": "Note: The model answer wrote '= f(1)' by mistake; the correct text is '= f(0)' (the value to compare with is f(0) = 1)."
+       }
+      ],
+      "final_answer": {
+       "ar": "f مستمرة على يمين 0",
+       "en": "f is continuous on the right of 0"
+      }
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/card_01_tangent_x2.svg",
+    "title_en": "card_01_tangent_x2"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/card_02_x3.svg",
+    "title_en": "card_02_x3"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/doc_2008_s2_e4_curve_g.svg",
+    "title_en": "doc_2008_s2_e4_curve_g"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/doc_2013_s1_e4_table.svg",
+    "title_en": "doc_2013_s1_e4_table"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/doc_2022_s2_e1_curve_f.svg",
+    "title_en": "doc_2022_s2_e1_curve_f"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/fig_01_continuity.svg",
+    "title_en": "fig_01_continuity"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/fig_02_vertical_half_tangent.svg",
+    "title_en": "fig_02_vertical_half_tangent"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/fig_03_ivt.svg",
+    "title_en": "fig_03_ivt"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/fig_04_tangent_parallel.svg",
+    "title_en": "fig_04_tangent_parallel"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/fig_05_corner_point.svg",
+    "title_en": "fig_05_corner_point"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/fig_06_table_k.svg",
+    "title_en": "fig_06_table_k"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/fig_07_table_2025.svg",
+    "title_en": "fig_07_table_2025"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/fig_08_extrema.svg",
+    "title_en": "fig_08_extrema"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/fig_09_inflection.svg",
+    "title_en": "fig_09_inflection"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/p_08_curve_2017s.svg",
+    "title_en": "p_08_curve_2017s"
+   }
+  ]
+ }
+}

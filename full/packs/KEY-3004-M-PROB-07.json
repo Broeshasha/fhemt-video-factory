@@ -1,0 +1,236 @@
+{
+ "job": {
+  "id": "KEY-3004-M-PROB-07",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_prob",
+  "module": "3004",
+  "chapter": "chapter_07",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-PROB-07",
+  "bac_count": 18,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3004/chapter_07/source.json#chapter.title",
+   "ar": "الاحتمالات",
+   "en": "Probability"
+  },
+  "skill": {
+   "source_id": "v2/brain/math_prob.json#skill_cards/M-PROB-07",
+   "skill_id": "M-PROB-07",
+   "short_title": {
+    "ar": "الاحتمال الشرطي والشجرة",
+    "en": "Conditional probability"
+   },
+   "key_idea": {
+    "ar": "P_A(B) = P(A ∩ B)/P(A). على الشجرة: فروع العقدة مجموعها 1، احتمال مسار = جداء فروعه، وفروع المستوى الثاني شرطية (أعد عدّ الكيس).",
+    "en": "P_A(B) = P(A ∩ B)/P(A). On a tree: the branches of a node add up to 1, a path = the product of its branches, second-level branches are conditional (recount the bag)."
+   },
+   "hint": {
+    "ar": "بعد السحبة الأولى: ماذا بقي في الكيس؟",
+    "en": "After the first draw: what is left in the bag?"
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "كيس فيه 3 بيضاء و 2 حمراء، نسحب كريتين على التوالي دون إرجاع. احسب احتمال أن تكون الكريتان حمراوين.",
+     "en": "A bag with 3 white and 2 red balls; we draw two balls successively without replacement. Compute the probability that both are red."
+    },
+    "steps": [
+     {
+      "ar": "P(R₁) = 2/5 ، وبعدها يبقى 1 حمراء من 4: P_{R₁}(R₂) = 1/4.",
+      "en": "P(R₁) = 2/5, then 1 red is left out of 4: P_{R₁}(R₂) = 1/4."
+     },
+     {
+      "ar": "P(R₁ ∩ R₂) = (2/5)(1/4).",
+      "en": "P(R₁ ∩ R₂) = (2/5)(1/4)."
+     }
+    ],
+    "answer": {
+     "ar": "P = 1/10",
+     "en": "P = 1/10"
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-222",
+    "misconception_id": "MC-MATH-222",
+    "skill_id": "M-PROB-07",
+    "mistake": {
+     "ar": "يحسب P_A(B) خطأ: يأخذ P(A ∩ B) نفسها، يقسم على P(B) بدل P(A)، أو يضرب أو يجمع",
+     "en": "computes P_A(B) wrongly: takes P(A ∩ B) itself, divides by P(B) instead of P(A), or multiplies or adds"
+    },
+    "fix": {
+     "ar": "P_A(B) = P(A ∩ B)/P(A): الشرط A في المقام.",
+     "en": "P_A(B) = P(A ∩ B)/P(A): the condition A goes in the denominator."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-223",
+    "misconception_id": "MC-MATH-223",
+    "skill_id": "M-PROB-07",
+    "mistake": {
+     "ar": "على الشجرة يجمع فروع المسار بدل ضربها، أو لا يحدّث محتوى الكيس في المستوى الثاني",
+     "en": "on a tree, adds the branches of a path instead of multiplying them, or does not update the bag on the second level"
+    },
+    "fix": {
+     "ar": "احتمال مسار = جداء فروعه؛ فروع المستوى الثاني احتمالات شرطية: أعد عدّ الكيس بعد السحبة الأولى.",
+     "en": "The probability of a path = the product of its branches; second-level branches are conditional: recount the bag after the 1st draw."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-224",
+    "misconception_id": "MC-MATH-224",
+    "skill_id": "M-PROB-07",
+    "mistake": {
+     "ar": "يخلط بين P_A(B) و P_B(A) (يقرأ الشجرة في الاتجاه المعاكس)",
+     "en": "confuses P_A(B) with P_B(A) (reads the tree in the wrong direction)"
+    },
+    "fix": {
+     "ar": "الاحتمال على الفرع هو P_A(B). للاتجاه المعاكس: P_B(A) = P(A ∩ B)/P(B).",
+     "en": "On the branch you read P_A(B). In the other direction: P_B(A) = P(A ∩ B)/P(B)."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/math/bac_steps.json#3004/count/M-PROB-07",
+   "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 18 scored questions use skill M-PROB-07, in 7 different years (2018-2026).",
+   "count": 18,
+   "total_scored_questions": 1140,
+   "years_with_skill": 7,
+   "first_year": 2018,
+   "last_year": 2026
+  },
+  "real_bac_item": [
+   {
+    "source_id": "v2/out/3004/chapter_07/practice.json#p_09",
+    "bac_id": null,
+    "source": {
+     "type": "bac",
+     "year": 2020,
+     "session": "june",
+     "stream": "SE",
+     "subject_no": 2,
+     "exercise": 2,
+     "question": "2ب",
+     "points": 1.5
+    },
+    "source_line": {},
+    "title": {
+     "ar": "📜 بكالوريا 2020 - علوم تجريبية - الموضوع الثاني - التمرين 2 - السؤال 2ب - (1,5 ن)",
+     "en": "📜 Bac 2020 (June) - Experimental Sciences - Subject 2 - Exercise 2 - Question 2b - (1.5 pts)"
+    },
+    "statement": {
+     "ar": "كيس به ثلاث كريات بيضاء وكريتين حمراوين لا نميّز بينها عند اللمس، نسحب عشوائيا كريتين على التوالي من الكيس بالكيفية التالية: إذا كانت الكرية المسحوبة بيضاء نعيدها إلى الكيس و إذا كانت حمراء لا نعيدها إلى الكيس . [شجرة احتمالات: B ← B ، R (2/5) ؛ R ← B (3/4) ، R]\nليكن X المتغير العشوائي الذي يرفق بكل سحب لكريتين عدد الكريات الحمراء المسحوبة.\nالسؤال: بيّن أنّ: P(X = 1) = 27/50 ، ثمّ عرّف قانون احتمال المتغير العشوائي X .",
+     "en": "A bag holds three white balls and two red balls, indistinguishable by touch. We draw two balls at random successively as follows: if the ball drawn is white we put it back in the bag, and if it is red we do not put it back. [Probability tree: B → B, R (2/5); R → B (3/4), R]\nLet X be the random variable associating with each draw of two balls the number of red balls drawn.\nQuestion: Show that P(X = 1) = 27/50, then define the probability law of X."
+    },
+    "parts": [
+     {
+      "points": 1.5,
+      "solution_steps": [
+       {
+        "ar": "P(X = 1) = (3/5)(2/5) + (2/5)(3/4) = 6/25 + 3/10 = 27/50.",
+        "en": "P(X = 1) = (3/5)(2/5) + (2/5)(3/4) = 6/25 + 3/10 = 27/50."
+       },
+       {
+        "ar": "P(X = 0) = (3/5)(3/5) = 9/25 ؛ P(X = 2) = (2/5)(1/4) = 1/10 (المجموع 18/50 + 27/50 + 5/50 = 1).",
+        "en": "P(X = 0) = (3/5)(3/5) = 9/25; P(X = 2) = (2/5)(1/4) = 1/10 (sum 18/50 + 27/50 + 5/50 = 1)."
+       },
+       {
+        "ar": "📋 الإجابة النموذجية (النص الرسمي): لدينا: P(X = 1) = (3/5) × (2/5) + (2/5) × (3/4) = 27/50 ونجد: P(X = 0) = 9/25 و P(X = 2) = 1/10",
+        "en": "📋 Official model answer (translated): We have: P(X = 1) = (3/5) × (2/5) + (2/5) × (3/4) = 27/50 and we find: P(X = 0) = 9/25 and P(X = 2) = 1/10"
+       }
+      ],
+      "final_answer": {
+       "ar": "9/25 ، 27/50 ، 1/10",
+       "en": "9/25, 27/50, 1/10"
+      }
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/ans_2020_s1_e2_tree.svg",
+    "title_en": "ans_2020_s1_e2_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/ans_2020_s2_e2_tree.svg",
+    "title_en": "ans_2020_s2_e2_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/ans_2023_s1_e1_tree.svg",
+    "title_en": "ans_2023_s1_e1_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/ans_2024_s2_e1_tree.svg",
+    "title_en": "ans_2024_s2_e1_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/ans_2025_s1_e1_tree.svg",
+    "title_en": "ans_2025_s1_e1_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/ans_2025_s2_e2_tree.svg",
+    "title_en": "ans_2025_s2_e2_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/doc_2020_s1_e1_table.svg",
+    "title_en": "doc_2020_s1_e1_table"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/doc_2020_s1_e2_tree.svg",
+    "title_en": "doc_2020_s1_e2_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/doc_2020_s2_e2_tree.svg",
+    "title_en": "doc_2020_s2_e2_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/doc_2025_s1_e1_tree.svg",
+    "title_en": "doc_2025_s1_e1_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/doc_2025_s2_e2_tree.svg",
+    "title_en": "doc_2025_s2_e2_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/doc_2026_s2_e1_table.svg",
+    "title_en": "doc_2026_s2_e1_table"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/fig_01_law_table.svg",
+    "title_en": "fig_01_law_table"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/fig_02_arrangements_tree.svg",
+    "title_en": "fig_02_arrangements_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/fig_03_pascal.svg",
+    "title_en": "fig_03_pascal"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/fig_04_total_prob.svg",
+    "title_en": "fig_04_total_prob"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/fig_05_d2_hist.svg",
+    "title_en": "fig_05_d2_hist"
+   }
+  ]
+ }
+}

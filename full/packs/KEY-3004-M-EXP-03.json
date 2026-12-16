@@ -1,0 +1,202 @@
+{
+ "job": {
+  "id": "KEY-3004-M-EXP-03",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch02",
+  "module": "3004",
+  "chapter": "chapter_02",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-EXP-03",
+  "bac_count": 0,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "kinetic"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3004/chapter_02/source.json#chapter.title",
+   "ar": "الدالتان الأسية واللوغاريتمية",
+   "en": "Exponential and logarithm functions"
+  },
+  "skill": {
+   "source_id": "v2/brain/math_ch02.json#skill_cards/M-EXP-03",
+   "skill_id": "M-EXP-03",
+   "short_title": {
+    "ar": "نهايات الدالة الأسية",
+    "en": "Limits of exp"
+   },
+   "key_idea": {
+    "ar": "lim_{x→+∞} eˣ = +∞ و lim_{x→−∞} eˣ = 0، إذن y = 0 مستقيم مقارب عند −∞. من أجل e^{kx} أو e^{u(x)}: نحسب أولا نهاية الأس ثم نستعمل النتيجتين. وعند −∞: xⁿeˣ → 0.",
+    "en": "lim_{x→+∞} eˣ = +∞ and lim_{x→−∞} eˣ = 0, so y = 0 is an asymptote at −∞. For e^{kx} or e^{u(x)}: first find the limit of the exponent, then use these two results. At −∞: xⁿeˣ → 0."
+   },
+   "hint": {
+    "ar": "اسأل: إلى أين يؤول الأس؟ +∞ تعطي +∞، و −∞ تعطي 0.",
+    "en": "Ask: where does the exponent go? +∞ gives +∞, −∞ gives 0."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "احسب lim_{x→+∞} (3 + 2e^{−x}).",
+     "en": "Find lim_{x→+∞} (3 + 2e^{−x})."
+    },
+    "steps": [
+     {
+      "ar": "عندما x → +∞ يكون −x → −∞.",
+      "en": "When x → +∞, −x → −∞."
+     },
+     {
+      "ar": "إذن e^{−x} → 0.",
+      "en": "So e^{−x} → 0."
+     },
+     {
+      "ar": "ومنه 3 + 2e^{−x} → 3 + 0.",
+      "en": "Hence 3 + 2e^{−x} → 3 + 0."
+     }
+    ],
+    "answer": {
+     "ar": "النهاية 3، والمستقيم y = 3 مقارب أفقي عند +∞.",
+     "en": "The limit is 3; the line y = 3 is a horizontal asymptote at +∞."
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-013",
+    "misconception_id": "MC-MATH-013",
+    "skill_id": "M-EXP-03",
+    "mistake": {
+     "ar": "يظن أن eˣ يؤول إلى −∞ عندما يؤول x إلى −∞",
+     "en": "thinks eˣ tends to −∞ when x tends to −∞"
+    },
+    "fix": {
+     "ar": "lim_{x→−∞} eˣ = 0⁺: المنحني يقترب من y = 0 من الأعلى.",
+     "en": "lim_{x→−∞} eˣ = 0⁺: the curve gets close to y = 0 from above."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-014",
+    "misconception_id": "MC-MATH-014",
+    "skill_id": "M-EXP-03",
+    "mistake": {
+     "ar": "يهمل إشارة الأس في e^{kx} عند حساب النهاية",
+     "en": "ignores the sign of the exponent of e^{kx} in a limit"
+    },
+    "fix": {
+     "ar": "احسب أولا نهاية الأس kx، ثم استعمل نهاية eᵗ عند +∞ أو −∞.",
+     "en": "First find the limit of the exponent kx, then use the limit of eᵗ at +∞ or −∞."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-015",
+    "misconception_id": "MC-MATH-015",
+    "skill_id": "M-EXP-03",
+    "mistake": {
+     "ar": "يعوّض x بـ 0 (e⁰ = 1) بدل حساب النهاية عند اللانهاية",
+     "en": "puts x = 0 (e⁰ = 1) instead of finding the limit at infinity"
+    },
+    "fix": {
+     "ar": "عند ±∞ لا نعوّض بـ 0: نستعمل lim eˣ = +∞ عند +∞ و 0 عند −∞.",
+     "en": "At ±∞ do not put x = 0: lim eˣ = +∞ at +∞ and 0 at −∞."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-016",
+    "misconception_id": "MC-MATH-016",
+    "skill_id": "M-EXP-03",
+    "mistake": {
+     "ar": "يظن أن كثير الحدود يغلب eˣ عند −∞ (xⁿeˣ → ∞)",
+     "en": "thinks the polynomial beats eˣ at −∞ (xⁿeˣ → ∞)"
+    },
+    "fix": {
+     "ar": "عند −∞: lim xⁿeˣ = 0، الأسية هي الغالبة.",
+     "en": "At −∞: lim xⁿeˣ = 0, the exponential wins."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/math/bac_steps.json#3004/count/M-EXP-03",
+   "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 0 scored questions use skill M-EXP-03.",
+   "count": 0,
+   "total_scored_questions": 1140,
+   "years_with_skill": 0,
+   "first_year": null,
+   "last_year": null
+  },
+  "real_bac_item": [],
+  "figures": [
+   {
+    "figure_id": "v2/out/3004/chapter_02/svg/card_02_ln_curve.svg",
+    "title_en": "card_02_ln_curve"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_02/svg/doc_2015_s1_e4_ln_line.svg",
+    "title_en": "doc_2015_s1_e4_ln_line"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_02/svg/doc_2022_s1_e1_curve_f.svg",
+    "title_en": "doc_2022_s1_e1_curve_f"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_02/svg/doc_2023_s1_e4_curve_gamma.svg",
+    "title_en": "doc_2023_s1_e4_curve_gamma"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_02/svg/doc_2024_s1_e4_table_g.svg",
+    "title_en": "doc_2024_s1_e4_table_g"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_02/svg/fig_01_exp_curve.svg",
+    "title_en": "fig_01_exp_curve"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_02/svg/fig_02_ekx.svg",
+    "title_en": "fig_02_ekx"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_02/svg/fig_03_exp_ln_symmetry.svg",
+    "title_en": "fig_03_exp_ln_symmetry"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_02/svg/fig_04_ln_sign.svg",
+    "title_en": "fig_04_ln_sign"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_02/svg/fig_05_ln_translation.svg",
+    "title_en": "fig_05_ln_translation"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_02/svg/fig_06_abs_ln.svg",
+    "title_en": "fig_06_abs_ln"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_02/svg/fig_07_diffeq_family.svg",
+    "title_en": "fig_07_diffeq_family"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_02/svg/fig_08_table_2026_g.svg",
+    "title_en": "fig_08_table_2026_g"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_02/svg/fig_09_table_2011_f.svg",
+    "title_en": "fig_09_table_2011_f"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_02/svg/fig_10_table_2010_f.svg",
+    "title_en": "fig_10_table_2010_f"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_02/svg/fig_11_trinomial_2020.svg",
+    "title_en": "fig_11_trinomial_2020"
+   }
+  ]
+ }
+}

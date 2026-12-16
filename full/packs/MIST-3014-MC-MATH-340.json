@@ -1,0 +1,180 @@
+{
+ "job": {
+  "id": "MIST-3014-MC-MATH-340",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "v2/math_ari1",
+  "module": "3014",
+  "chapter": "chapter_07",
+  "also_modules": [],
+  "misconception": "MC-MATH-340",
+  "quiz_options_using_it": 14,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3014/chapter_07/source.json#chapter.title",
+   "ar": "القسمة في ℤ والموافقات ونظم التعداد",
+   "en": "Arithmetic I: divisibility in ℤ, Euclidean division, congruences, numeration"
+  },
+  "misconception": {
+   "source_id": "v2/brain/misconceptions/math.json#MC-MATH-340",
+   "misconception_id": "MC-MATH-340",
+   "skill_id": "M-ARI-06",
+   "mistake": {
+    "ar": "في جملة موافقات يحتفظ بموافقة واحدة، أو يجمع البواقي، أو لا يتحقق من الموافقتين معا",
+    "en": "in a system of congruences keeps only one congruence, adds the remainders, or does not check both congruences"
+   },
+   "fix": {
+    "ar": "x = mk + r ثم عوّض في الثانية وحل في k ؛ تحقق أن الحل يحقق الموافقتين.",
+    "en": "Write x = mk + r, substitute into the second, solve for k; check that the answer satisfies both."
+   }
+  },
+  "skill": {
+   "source_id": "v2/brain/math_ari1.json#skill_cards/M-ARI-06",
+   "skill_id": "M-ARI-06",
+   "short_title": {
+    "ar": "معادلات وجمل الموافقات",
+    "en": "Congruence equations"
+   },
+   "key_idea": {
+    "ar": "ax ≡ b [n]: جرّب البواقي أو اضرب في مقلوب a. جملة {x ≡ r [m] ؛ x ≡ s [p]}: x = mk + r ، نعوّض في الثانية ونحل في k ، فنجد x ≡ t [mp]. نتحقق من الموافقتين.",
+    "en": "ax ≡ b [n]: try the remainders or multiply by an inverse of a. System {x ≡ r [m] ; x ≡ s [p]}: x = mk + r, substitute, solve for k: x ≡ t [mp]. Check both congruences."
+   },
+   "hint": {
+    "ar": "ابدأ بالموافقة ذات المقياس الأكبر.",
+    "en": "Start with the congruence that has the bigger modulus."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "حل في ℤ الجملة {x ≡ 2 [5] ؛ x ≡ 1 [3]}.",
+     "en": "Solve in ℤ the system {x ≡ 2 [5] ; x ≡ 1 [3]}."
+    },
+    "steps": [
+     {
+      "ar": "x = 5k + 2 ⇒ 5k + 2 ≡ 1 [3] ⇒ 2k ≡ 2 [3].",
+      "en": "x = 5k + 2 ⇒ 5k + 2 ≡ 1 [3] ⇒ 2k ≡ 2 [3]."
+     },
+     {
+      "ar": "k ≡ 1 [3] ⇒ k = 3m + 1 ⇒ x = 15m + 7.",
+      "en": "k ≡ 1 [3] ⇒ k = 3m + 1 ⇒ x = 15m + 7."
+     }
+    ],
+    "answer": {
+     "ar": "x ≡ 7 [15]",
+     "en": "x ≡ 7 [15]"
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "v2/out/3014/chapter_07/extras.json#q_033",
+    "real_bac": false,
+    "prompt": {
+     "ar": "x عدد صحيح. الجملة {x ≡ 3 [7] ؛ x ≡ 1 [3]} تكافئ:",
+     "en": "x is an integer. The system {x ≡ 3 [7] ; x ≡ 1 [3]} is equivalent to:"
+    },
+    "options": {
+     "ar": [
+      "x ≡ 3 [21]",
+      "x ≡ 1 [21]",
+      "x ≡ 4 [21]",
+      "x ≡ 10 [21]"
+     ],
+     "en": [
+      "x ≡ 3 [21]",
+      "x ≡ 1 [21]",
+      "x ≡ 4 [21]",
+      "x ≡ 10 [21]"
+     ]
+    },
+    "correct_index": 3,
+    "wrong_index_with_this_mistake": [
+     0,
+     1,
+     2
+    ],
+    "explanation": {
+     "ar": "x = 7k + 3 ، k ≡ 1 [3].",
+     "en": "x = 7k + 3, k ≡ 1 [3]."
+    }
+   },
+   {
+    "source_id": "v2/out/3014/chapter_07/extras.json#q_034",
+    "real_bac": false,
+    "prompt": {
+     "ar": "a عدد صحيح. الجملة {a ≡ −1 [7] ؛ a ≡ 0 [13]} تكافئ:",
+     "en": "a is an integer. The system {a ≡ −1 [7] ; a ≡ 0 [13]} is equivalent to:"
+    },
+    "options": {
+     "ar": [
+      "a ≡ −1 [91]",
+      "a ≡ 6 [91]",
+      "a ≡ 13 [91]",
+      "a ≡ 0 [91]"
+     ],
+     "en": [
+      "a ≡ −1 [91]",
+      "a ≡ 6 [91]",
+      "a ≡ 13 [91]",
+      "a ≡ 0 [91]"
+     ]
+    },
+    "correct_index": 2,
+    "wrong_index_with_this_mistake": [
+     0,
+     1,
+     3
+    ],
+    "explanation": {
+     "ar": "a = 13m و m ≡ 1 [7].",
+     "en": "a = 13m and m ≡ 1 [7]."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/math/bac_steps.json#3014/count/M-ARI-06",
+   "fact_en": "In our index of real bac papers for module 3014 (Maths-stream Maths, 2008-2026, 1174 scored questions in total), 5 scored questions use skill M-ARI-06, in 5 different years (2011-2024).",
+   "count": 5,
+   "total_scored_questions": 1174,
+   "years_with_skill": 5,
+   "first_year": 2011,
+   "last_year": 2024
+  },
+  "figures": [
+   {
+    "figure_id": "v2/out/3014/chapter_07/svg/fig_01_multiples.svg",
+    "title_en": "fig_01_multiples"
+   },
+   {
+    "figure_id": "v2/out/3014/chapter_07/svg/fig_02_euclid_2014.svg",
+    "title_en": "fig_02_euclid_2014"
+   },
+   {
+    "figure_id": "v2/out/3014/chapter_07/svg/fig_03_clock7.svg",
+    "title_en": "fig_03_clock7"
+   },
+   {
+    "figure_id": "v2/out/3014/chapter_07/svg/fig_04_cycle_2008.svg",
+    "title_en": "fig_04_cycle_2008"
+   },
+   {
+    "figure_id": "v2/out/3014/chapter_07/svg/fig_05_system_2022.svg",
+    "title_en": "fig_05_system_2022"
+   },
+   {
+    "figure_id": "v2/out/3014/chapter_07/svg/fig_06_place_value_2013.svg",
+    "title_en": "fig_06_place_value_2013"
+   }
+  ]
+ }
+}

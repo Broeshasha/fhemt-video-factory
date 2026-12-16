@@ -1,0 +1,191 @@
+{
+ "job": {
+  "id": "KEY-3004-M-LIM-08",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch03",
+  "module": "3004",
+  "chapter": "chapter_03",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-LIM-08",
+  "bac_count": 0,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3004/chapter_03/source.json#chapter.title",
+   "ar": "الدوال العددية (النهايات)",
+   "en": "Numerical functions: limits"
+  },
+  "skill": {
+   "source_id": "v2/brain/math_ch03.json#skill_cards/M-LIM-08",
+   "skill_id": "M-LIM-08",
+   "short_title": {
+    "ar": "نهاية دالة مركبة",
+    "en": "Limit of a composite"
+   },
+   "key_idea": {
+    "ar": "لحساب نهاية f(u(x)): نحسب أولا نهاية الداخل u(x) → b (مع الجهة إن لزم)، ثم نهاية f(t) لما t → b. أمثلة: e^{1/x}، ln((2x + 1)/(x + 3))، f(ln x).",
+    "en": "For the limit of f(u(x)): first the limit of the inside u(x) → b (with the side if needed), then the limit of f(t) as t → b. Examples: e^{1/x}, ln((2x + 1)/(x + 3)), f(ln x)."
+   },
+   "hint": {
+    "ar": "ضع t = الداخل: إلى أين يؤول t؟",
+    "en": "Put t = the inside: where does t go?"
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "احسب lim_{x→+∞} e^{(1 − 2x)/(x + 1)}.",
+     "en": "Compute lim_{x→+∞} e^{(1 − 2x)/(x + 1)}."
+    },
+    "steps": [
+     {
+      "ar": "الداخل: (1 − 2x)/(x + 1) → −2x/x = −2.",
+      "en": "The inside: (1 − 2x)/(x + 1) → −2x/x = −2."
+     },
+     {
+      "ar": "eᵗ → e^{−2} لما t → −2 (exp مستمرة).",
+      "en": "eᵗ → e^{−2} as t → −2 (exp is continuous)."
+     }
+    ],
+    "answer": {
+     "ar": "e^{−2}",
+     "en": "e^{−2}"
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-119",
+    "misconception_id": "MC-MATH-119",
+    "skill_id": "M-LIM-08",
+    "mistake": {
+     "ar": "يحسب نهاية الدالة الخارجية عند النقطة الأصلية بدل نهاية الداخل (مثلا ln(…) → ln 0 أو e^{u} → e⁰)",
+     "en": "takes the outer function at the starting point instead of at the limit of the inside (e.g. ln(…) → ln 0, e^{u} → e⁰)"
+    },
+    "fix": {
+     "ar": "الداخل أولا: u(x) → b ، ثم الخارج: f(t) لما t → b.",
+     "en": "Inside first: u(x) → b, then the outside: f(t) as t → b."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-120",
+    "misconception_id": "MC-MATH-120",
+    "skill_id": "M-LIM-08",
+    "mistake": {
+     "ar": "يهمل جهة 1/x قرب 0 (1/x → +∞ لما x → 0⁺ و −∞ لما x → 0⁻)",
+     "en": "ignores the side of 1/x near 0 (1/x → +∞ for x → 0⁺, −∞ for x → 0⁻)"
+    },
+    "fix": {
+     "ar": "ادرس الداخل من الجهة المطلوبة: 1/x → −∞ لما x → 0⁻ فـ e^{1/x} → 0.",
+     "en": "Study the inside on the asked side: 1/x → −∞ as x → 0⁻, so e^{1/x} → 0."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/math/bac_steps.json#3004/count/M-LIM-08",
+   "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 0 scored questions use skill M-LIM-08.",
+   "count": 0,
+   "total_scored_questions": 1140,
+   "years_with_skill": 0,
+   "first_year": null,
+   "last_year": null
+  },
+  "real_bac_item": [
+   {
+    "source_id": "v2/out/3004/chapter_03/practice.json#p_03",
+    "bac_id": null,
+    "source": {
+     "type": "bac",
+     "year": 2011,
+     "session": "june",
+     "stream": "SE",
+     "subject_no": 1,
+     "exercise": 4,
+     "question": "II1",
+     "points": 1.5
+    },
+    "source_line": {},
+    "title": {
+     "ar": "📜 بكالوريا 2011 - علوم تجريبية - الموضوع الأول - التمرين 4 - السؤال II1 - (1,5 ن)",
+     "en": "📜 Bac 2011 (June) - Experimental Sciences - Subject 1 - Exercise 4 - Question II1 - (1.5 pts)"
+    },
+    "statement": {
+     "ar": "لتكن الدالة f المعرفة على المجال ]1;+∞[ بـ : f(x) = (x − 1)/(x + 1) + ln((x − 1)/(x + 1)) و (𝒞_f) تمثيلها البياني في المستوي المنسوب إلى المعلم المتعامد و المتجانس (O; i⃗, j⃗).\nالسؤال: احسب lim_{x→1, x>1} f(x) و lim_{x→+∞} f(x) ثمّ فسّر النتيجتين هندسيا.",
+     "en": "Let f be the function defined on ]1;+∞[ by f(x) = (x − 1)/(x + 1) + ln((x − 1)/(x + 1)), and (𝒞_f) its graph in an orthonormal frame (O; i⃗, j⃗).\nQuestion: Compute lim_{x→1⁺} f(x) and lim_{x→+∞} f(x), then interpret both results geometrically."
+    },
+    "parts": [
+     {
+      "points": 1.5,
+      "solution_steps": [
+       {
+        "ar": "x → 1⁺: X → 0⁺ ومنه ln X → −∞ و f(x) → 0 + (−∞) = −∞.",
+        "en": "x → 1⁺: X → 0⁺, so ln X → −∞ and f(x) → 0 + (−∞) = −∞."
+       },
+       {
+        "ar": "x → +∞: X → 1 ومنه ln X → 0 و f(x) → 1.",
+        "en": "x → +∞: X → 1, so ln X → 0 and f(x) → 1."
+       },
+       {
+        "ar": "x = 1 و y = 1 مستقيمان مقاربان.",
+        "en": "x = 1 and y = 1 are asymptotes."
+       },
+       {
+        "ar": "📋 الإجابة النموذجية (النص الرسمي): حساب النهايتين: lim_{x→1, x>1} f(x) = −∞ و lim_{x→+∞} f(x) = 1 . x = 1 و y = 1 معادلتا مستقيمين مقاربين لـ C_f",
+        "en": "📋 Official model answer (translated): Computing the two limits: lim_{x→1⁺} f(x) = −∞ and lim_{x→+∞} f(x) = 1. x = 1 and y = 1 are equations of two asymptotes to C_f"
+       }
+      ],
+      "final_answer": {
+       "ar": "−∞ و 1 ؛ x = 1 و y = 1",
+       "en": "−∞ and 1; x = 1 and y = 1"
+      }
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "figure_id": "v2/out/3004/chapter_03/svg/doc_2009_s1_e4_curve_f.svg",
+    "title_en": "doc_2009_s1_e4_curve_f"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_03/svg/doc_2013_s1_e4_table.svg",
+    "title_en": "doc_2013_s1_e4_table"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_03/svg/fig_01_three_asymptotes.svg",
+    "title_en": "fig_01_three_asymptotes"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_03/svg/fig_02_one_sided_2019.svg",
+    "title_en": "fig_02_one_sided_2019"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_03/svg/fig_03_squeeze.svg",
+    "title_en": "fig_03_squeeze"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_03/svg/fig_04_position_2024.svg",
+    "title_en": "fig_04_position_2024"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_03/svg/fig_05_oblique_2017.svg",
+    "title_en": "fig_05_oblique_2017"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_03/svg/fig_06_two_oblique_2010.svg",
+    "title_en": "fig_06_two_oblique_2010"
+   }
+  ]
+ }
+}

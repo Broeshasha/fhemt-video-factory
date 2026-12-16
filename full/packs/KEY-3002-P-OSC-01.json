@@ -1,0 +1,178 @@
+{
+ "job": {
+  "id": "KEY-3002-P-OSC-01",
+  "kind": "key_idea",
+  "subject": "phy",
+  "batch": "v2/phy_ch04",
+  "module": "3002",
+  "chapter": "chapter_04",
+  "also_modules": [
+   "3012"
+  ],
+  "skill": "P-OSC-01",
+  "bac_count": 3,
+  "styles": [
+   "whiteboard",
+   "wrong_right",
+   "kinetic"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3002/chapter_04/source.json#chapter.title",
+   "ar": "التطورات المهتزة",
+   "en": "Oscillating evolutions"
+  },
+  "skill": {
+   "source_id": "v2/brain/phy_ch04.json#skill_cards/P-OSC-01",
+   "skill_id": "P-OSC-01",
+   "short_title": {
+    "ar": "معادلة النواس المرن",
+    "en": "Spring pendulum equation"
+   },
+   "key_idea": {
+    "ar": "قوة الإرجاع T = −k x. القانون الثاني لنيوتن يعطي x'' + (k/m) x = 0، وحلها x = Xm cos(ω0 t + φ) مع ω0 = √(k/m). نجد Xm و φ من x(0) وإشارة v(0). التسارع a = −ω0² x يتجه دائما نحو التوازن.",
+    "en": "Restoring force T = −k x. Newton's 2nd law gives x'' + (k/m) x = 0, solved by x = Xm cos(ω0 t + φ) with ω0 = √(k/m). Xm and φ come from x(0) and the sign of v(0). a = −ω0² x always points to equilibrium."
+   },
+   "hint": {
+    "ar": "أسقط القانون الثاني على المحور وانقل كل الحدود إلى طرف واحد.",
+    "en": "Project the second law on the axis and move every term to one side."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "نواس مرن أفقي: k = 20 N/m، m = 0,2 kg. نزيحه بـ 5 cm ونتركه دون سرعة عند t = 0. اكتب x(t).",
+     "en": "Horizontal spring pendulum: k = 20 N/m, m = 0.2 kg. It is pulled 5 cm and released from rest at t = 0. Write x(t)."
+    },
+    "steps": [
+     {
+      "ar": "ω0 = √(k/m) = √(20/0,2) = 10 rad/s.",
+      "en": "ω0 = √(k/m) = √(20/0.2) = 10 rad/s."
+     },
+     {
+      "ar": "x(0) = Xm = 0,05 m و v(0) = 0 ⇒ φ = 0.",
+      "en": "x(0) = Xm = 0.05 m and v(0) = 0 ⇒ φ = 0."
+     }
+    ],
+    "answer": {
+     "ar": "x(t) = 0,05 cos(10 t) (SI)",
+     "en": "x(t) = 0.05 cos(10 t) (SI)"
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "v2/brain/misconceptions/phy.json#MC-PHY-123",
+    "misconception_id": "MC-PHY-123",
+    "skill_id": "P-OSC-01",
+    "mistake": {
+     "ar": "يكتب \\(\\ddot{x} - \\frac{k}{m}x = 0\\) أو معادلة من الرتبة الأولى بدل \\(\\ddot{x} + \\frac{k}{m}x = 0\\)",
+     "en": "writes x'' − (k/m)x = 0 or a first-order equation instead of x'' + (k/m)x = 0"
+    },
+    "fix": {
+     "ar": "قوة الإرجاع \\(-kx\\) تعطي \\(\\ddot{x} + \\frac{k}{m}x = 0\\) (رتبة ثانية).",
+     "en": "The restoring force −kx gives x'' + (k/m)x = 0 (second order)."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/phy.json#MC-PHY-124",
+    "misconception_id": "MC-PHY-124",
+    "skill_id": "P-OSC-01",
+    "mistake": {
+     "ar": "يخطئ في الطور الابتدائي \\(\\varphi\\) (يهمل إشارة السرعة الابتدائية أو يأخذ \\(\\varphi = 0\\) لما \\(x(0) = 0\\))",
+     "en": "gets the initial phase φ wrong (ignores the sign of v(0), or takes φ = 0 when x(0) = 0)"
+    },
+    "fix": {
+     "ar": "\\(x(0) = X_m\\cos\\varphi\\) و إشارة \\(v(0) = -X_m\\omega_0\\sin\\varphi\\) تحددان \\(\\varphi\\).",
+     "en": "x(0) = Xm cos φ and the sign of v(0) = −Xm ω0 sin φ fix φ."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/phy.json#MC-PHY-125",
+    "misconception_id": "MC-PHY-125",
+    "skill_id": "P-OSC-01",
+    "mistake": {
+     "ar": "يظن أن قوة الإرجاع أو التسارع في نفس جهة الفاصلة \\(x\\)",
+     "en": "thinks the restoring force or the acceleration has the same sign as x"
+    },
+    "fix": {
+     "ar": "\\(a = -\\omega_0^2 x\\): التسارع دائما نحو وضع التوازن.",
+     "en": "a = −ω0² x: the acceleration always points to equilibrium."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/phy.json#MC-PHY-126",
+    "misconception_id": "MC-PHY-126",
+    "skill_id": "P-OSC-01",
+    "mistake": {
+     "ar": "يكتب استطالة التوازن \\(x_0 = m/k\\) أو \\(k/(mg)\\) بدل \\(mg/k\\)",
+     "en": "writes the equilibrium extension x0 = m/k or k/(mg) instead of mg/k"
+    },
+    "fix": {
+     "ar": "عند التوازن \\(mg = kx_0\\) إذن \\(x_0 = mg/k\\).",
+     "en": "At equilibrium mg = k x0, so x0 = mg/k."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/phy/bac_steps.json#3002/count/P-OSC-01",
+   "fact_en": "In our index of real bac papers for module 3002 (SE Physics, 2008-2026, 1327 scored questions in total), 3 scored questions use skill P-OSC-01, in 1 different years (2016-2016).",
+   "count": 3,
+   "total_scored_questions": 1327,
+   "years_with_skill": 1,
+   "first_year": 2016,
+   "last_year": 2016
+  },
+  "real_bac_item": [],
+  "figures": [
+   {
+    "figure_id": "v2/out/3002/chapter_04/svg/ch04_bac2016_spring.svg",
+    "title_en": "ch04_bac2016_spring"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_04/svg/ch04_bac2017J_uc.svg",
+    "title_en": "ch04_bac2017J_uc"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_04/svg/ch04_bac2017S_rlc.svg",
+    "title_en": "ch04_bac2017S_rlc"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_04/svg/ch04_bac2019_uc.svg",
+    "title_en": "ch04_bac2019_uc"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_04/svg/ch04_damping.svg",
+    "title_en": "ch04_damping"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_04/svg/ch04_energy.svg",
+    "title_en": "ch04_energy"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_04/svg/ch04_regimes.svg",
+    "title_en": "ch04_regimes"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_04/svg/ch04_rlc_circuit.svg",
+    "title_en": "ch04_rlc_circuit"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_04/svg/ch04_simple_pendulum.svg",
+    "title_en": "ch04_simple_pendulum"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_04/svg/ch04_spring_forces.svg",
+    "title_en": "ch04_spring_forces"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_04/svg/ch04_xt_sine.svg",
+    "title_en": "ch04_xt_sine"
+   }
+  ]
+ }
+}

@@ -1,0 +1,233 @@
+{
+ "job": {
+  "id": "MIST-3001-MC-SVT-136",
+  "kind": "mistake",
+  "subject": "svt",
+  "batch": "v2/svt_se05",
+  "module": "3001",
+  "chapter": "chapter_05",
+  "also_modules": [],
+  "misconception": "MC-SVT-136",
+  "quiz_options_using_it": 8,
+  "styles": [
+   "wrong_right",
+   "notebook",
+   "kinetic"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3001/chapter_05/source.json#chapter.title",
+   "ar": "دور البروتينات في الاتصال العصبي",
+   "en": "Role of proteins in nerve communication"
+  },
+  "misconception": {
+   "source_id": "v2/brain/misconceptions/svt.json#MC-SVT-136",
+   "misconception_id": "MC-SVT-136",
+   "skill_id": "S-NERV-06",
+   "mistake": {
+    "ar": "لا يجمع الكمونات بعد المشبكية جمعاً جبرياً: يهمل PPSI أو يظن أن PPSE واحداً يكفي دائماً أو لا يكفي أبداً",
+    "en": "does not add postsynaptic potentials algebraically: ignores the PPSI, or thinks one PPSE is always or never enough"
+   },
+   "fix": {
+    "ar": "المجموع الجبري (PPSE موجبة + PPSI سالبة) يُقارن بالعتبة: كمون عمل فقط إذا بلغها.",
+    "en": "The algebraic sum (PPSE positive + PPSI negative) is compared with the threshold: an action potential only if it is reached."
+   }
+  },
+  "skill": {
+   "source_id": "v2/brain/svt_se05.json#skill_cards/S-NERV-06",
+   "skill_id": "S-NERV-06",
+   "short_title": {
+    "ar": "الإدماج العصبي",
+    "en": "Neural integration"
+   },
+   "key_idea": {
+    "ar": "العصبون بعد المشبكي يجمع جبرياً PPSE (+) و PPSI (-) في القطعة الابتدائية لمحوره. تجميع زمني: تنبيهات متقاربة من نفس العصبون؛ فضائي: عدة مشابك معاً. كمون عمل فقط إذا بلغ المجموع العتبة.",
+    "en": "The postsynaptic neuron adds PPSE (+) and PPSI (-) algebraically at the initial segment of its axon. Temporal summation: close stimuli from one neuron; spatial: several synapses at once. An action potential only if the sum reaches threshold."
+   },
+   "hint": {
+    "ar": "اجمع مع الإشارات ثم قارن بالعتبة.",
+    "en": "Add with the signs, then compare with the threshold."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "العتبة تحتاج +15 mV. يصل في آن واحد ثلاثة PPSE (+6 mV لكل منها) و PPSI (-5 mV). هل يتولد كمون عمل؟",
+     "en": "Threshold needs +15 mV. Three PPSEs (+6 mV each) and one PPSI (-5 mV) arrive together. Is there an action potential?"
+    },
+    "steps": [
+     {
+      "ar": "مجموع PPSE = 3 × 6 = +18 mV.",
+      "en": "PPSE sum = 3 x 6 = +18 mV."
+     },
+     {
+      "ar": "المجموع الجبري = 18 - 5 = +13 mV < 15 mV.",
+      "en": "Algebraic sum = 18 - 5 = +13 mV < 15 mV."
+     }
+    ],
+    "answer": {
+     "ar": "لا كمون عمل",
+     "en": "no action potential"
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "v2/out/3001/chapter_05/extras.json#q_v11",
+    "real_bac": false,
+    "prompt": {
+     "ar": "عصبون محرك يحتاج زوال استقطاب 15 mV لبلوغ العتبة. كل PPSE من العصبون A يعطي +6 mV. كم PPSE متقارباً من A يلزم لتوليد كمون عمل؟",
+     "en": "A motor neuron needs a 15 mV depolarisation to reach threshold. Each PPSE from neuron A gives +6 mV. How many close PPSEs from A are needed for an action potential?"
+    },
+    "options": {
+     "ar": [
+      "2",
+      "3",
+      "1"
+     ],
+     "en": [
+      "2",
+      "3",
+      "1"
+     ]
+    },
+    "correct_index": 1,
+    "wrong_index_with_this_mistake": [
+     0,
+     2
+    ],
+    "explanation": {
+     "ar": "2 × 6 = 12 mV < 15؛ 3 × 6 = 18 mV ≥ 15: يلزم 3.",
+     "en": "2 x 6 = 12 mV < 15; 3 x 6 = 18 mV >= 15: 3 are needed."
+    }
+   },
+   {
+    "source_id": "v2/out/3001/chapter_05/extras.json#q_v12",
+    "real_bac": false,
+    "prompt": {
+     "ar": "عصبون محرك يبلغ العتبة بعد زوال استقطاب 15 mV. يتلقى في آن واحد ثلاثة PPSE قيمة كل منها +6 mV و PPSI قيمته -5 mV. النتيجة:",
+     "en": "A motor neuron reaches threshold after a 15 mV depolarisation. At the same time it receives three PPSEs of +6 mV each and one PPSI of -5 mV. The result:"
+    },
+    "options": {
+     "ar": [
+      "كمون عمل صغير السعة",
+      "لا كمون عمل: المجموع +13 mV فقط",
+      "كمون عمل: المجموع +18 mV"
+     ],
+     "en": [
+      "a small action potential",
+      "no action potential: the sum is only +13 mV",
+      "an action potential: the sum is +18 mV"
+     ]
+    },
+    "correct_index": 1,
+    "wrong_index_with_this_mistake": [
+     2
+    ],
+    "explanation": {
+     "ar": "المجموع الجبري: 18 - 5 = 13 mV < 15 mV، فلا كمون عمل.",
+     "en": "Algebraic sum: 18 - 5 = 13 mV < 15 mV, so no action potential."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/svt/bac_steps.json#3001/count/S-NERV-06",
+   "fact_en": "In our index of real bac papers for module 3001 (SE SVT, 2008-2026, 736 scored questions in total), 9 scored questions use skill S-NERV-06, in 5 different years (2008-2018).",
+   "count": 9,
+   "total_scored_questions": 736,
+   "years_with_skill": 5,
+   "first_year": 2008,
+   "last_year": 2018
+  },
+  "figures": [
+   {
+    "figure_id": "v2/out/3001/chapter_05/svg/fig_5_1_receptor.svg",
+    "title_en": "Chemically gated receptor-channel"
+   },
+   {
+    "figure_id": "v2/out/3001/chapter_05/svg/fig_5_1_synapse.svg",
+    "title_en": "Chemical synapse"
+   },
+   {
+    "figure_id": "v2/out/3001/chapter_05/svg/fig_5_1_tetanus.svg",
+    "title_en": "Bac 2023 tetanus toxin"
+   },
+   {
+    "figure_id": "v2/out/3001/chapter_05/svg/fig_5_2_ach_freq.svg",
+    "title_en": "Bac 2012 Doc.2 fig a"
+   },
+   {
+    "figure_id": "v2/out/3001/chapter_05/svg/fig_5_2_ca.svg",
+    "title_en": "Bac 2012 Doc.2 fig b"
+   },
+   {
+    "figure_id": "v2/out/3001/chapter_05/svg/fig_5_2_coding.svg",
+    "title_en": "Change of coding at the synapse"
+   },
+   {
+    "figure_id": "v2/out/3001/chapter_05/svg/fig_5_2_epilepsy.svg",
+    "title_en": "Bac 2024 Doc.1 fig b"
+   },
+   {
+    "figure_id": "v2/out/3001/chapter_05/svg/fig_5_3_ions.svg",
+    "title_en": "Bac 2011 Doc.1"
+   },
+   {
+    "figure_id": "v2/out/3001/chapter_05/svg/fig_5_3_membrane.svg",
+    "title_en": "Bac 2022 membrane at rest"
+   },
+   {
+    "figure_id": "v2/out/3001/chapter_05/svg/fig_5_3_pump.svg",
+    "title_en": "Na+/K+ pump"
+   },
+   {
+    "figure_id": "v2/out/3001/chapter_05/svg/fig_5_4_ap.svg",
+    "title_en": "Action potential"
+   },
+   {
+    "figure_id": "v2/out/3001/chapter_05/svg/fig_5_4_channels2017.svg",
+    "title_en": "Bac 2017 Doc.2 table"
+   },
+   {
+    "figure_id": "v2/out/3001/chapter_05/svg/fig_5_4_currents.svg",
+    "title_en": "Ionic currents"
+   },
+   {
+    "figure_id": "v2/out/3001/chapter_05/svg/fig_5_4_ddt_curve.svg",
+    "title_en": "Bac 2019 Doc.1 curves"
+   },
+   {
+    "figure_id": "v2/out/3001/chapter_05/svg/fig_5_4_ddt_table.svg",
+    "title_en": "Bac 2019 Doc.1 table"
+   },
+   {
+    "figure_id": "v2/out/3001/chapter_05/svg/fig_5_5_2014.svg",
+    "title_en": "Bac 2014 Doc.2"
+   },
+   {
+    "figure_id": "v2/out/3001/chapter_05/svg/fig_5_5_psp.svg",
+    "title_en": "EPSP and IPSP"
+   },
+   {
+    "figure_id": "v2/out/3001/chapter_05/svg/fig_5_5_reflex.svg",
+    "title_en": "Myotatic reflex"
+   },
+   {
+    "figure_id": "v2/out/3001/chapter_05/svg/fig_5_5_summation.svg",
+    "title_en": "Temporal and spatial summation"
+   },
+   {
+    "figure_id": "v2/out/3001/chapter_05/svg/fig_5_6_pain.svg",
+    "title_en": "Pain synapse and morphine"
+   },
+   {
+    "figure_id": "v2/out/3001/chapter_05/svg/fig_5_6_pain2021.svg",
+    "title_en": "Bac 2021 S2-E3 Doc.1 fig a + fig b"
+   }
+  ]
+ }
+}

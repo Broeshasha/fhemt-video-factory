@@ -1,0 +1,172 @@
+{
+ "job": {
+  "id": "MIST-3016-MC-TECH-1004",
+  "kind": "mistake",
+  "subject": "tech",
+  "batch": "tm/civ_ch05",
+  "module": "3016",
+  "chapter": "chapter_05",
+  "also_modules": [],
+  "misconception": "MC-TECH-1004",
+  "quiz_options_using_it": 8,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3016/chapter_05/source.json#chapter.title",
+   "ar": "الخرسانة المسلحة: الشدّاد والعمود",
+   "en": "Reinforced concrete (BAEL): ties and columns"
+  },
+  "misconception": {
+   "source_id": "tm/brain/misconceptions/tech.json#MC-TECH-1004",
+   "misconception_id": "MC-TECH-1004",
+   "skill_id": "T-CIV-05-01",
+   "mistake": {
+    "ar": "يستعمل علاقة σ̄st لحالة تشققات أخرى (ضارة / ضارة جدا / غير ضارة)",
+    "en": "Uses the σ̄st formula of another cracking case (harmful / very harmful / not harmful)"
+   },
+   "fix": {
+    "ar": "ضارة: 2/3 fe و 110√(η·ft28) ؛ ضارة جدا: 1/2 fe و 90√(η·ft28)",
+    "en": "Harmful: 2/3 fe and 110√(η·ft28); very harmful: 1/2 fe and 90√(η·ft28)"
+   }
+  },
+  "skill": {
+   "source_id": "tm/brain/civ_ch05.json#skill_cards/T-CIV-05-01",
+   "skill_id": "T-CIV-05-01",
+   "short_title": {
+    "ar": "الحالات الحدية والمواد",
+    "en": "Limit states, materials"
+   },
+   "key_idea": {
+    "ar": "ELU للمقاومة: Nu = 1.35G + 1.5Q و fsu = fe/γs. ELS للاستعمال: Nser = G + Q و σ̄st حسب التشققات: ضارة min{2/3 fe ; 110√(η·ft28)}، ضارة جدا min{1/2 fe ; 90√(η·ft28)}، مع ft28 = 0.6 + 0.06fc28.",
+    "en": "ELU for strength: Nu = 1.35G + 1.5Q and fsu = fe/γs. ELS for use: Nser = G + Q and σ̄st by cracking: harmful min{2/3 fe ; 110√(η·ft28)}, very harmful min{1/2 fe ; 90√(η·ft28)}, with ft28 = 0.6 + 0.06fc28."
+   },
+   "hint": {
+    "ar": "اقرأ حالة التشققات أولا، وخذ الأصغر في σ̄st.",
+    "en": "Read the cracking case first, and take the min for σ̄st."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "fe = 400، η = 1.6، fc28 = 30، تشققات ضارة جدا. أوجد σ̄st.",
+     "en": "fe = 400, η = 1.6, fc28 = 30, very harmful cracking. Find σ̄st."
+    },
+    "steps": [
+     {
+      "ar": "ft28 = 0.6 + 0.06×30 = 2.4 MPa",
+      "en": "ft28 = 0.6 + 0.06×30 = 2.4 MPa"
+     },
+     {
+      "ar": "σ̄st = min{200 ; 90√(1.6×2.4)} = min{200 ; 176.36}",
+      "en": "σ̄st = min{200 ; 90√(1.6×2.4)} = min{200 ; 176.36}"
+     }
+    ],
+    "answer": {
+     "ar": "σ̄st = 176.36 MPa",
+     "en": "σ̄st = 176.36 MPa"
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "tm/out/3016/chapter_05/extras.json#q_a06",
+    "real_bac": false,
+    "prompt": {
+     "ar": "تشققات ضارة جدا، fe = 400 MPa، η = 1.6، ft28 = 2.4 MPa. ما σ̄st؟",
+     "en": "Very harmful cracking, fe = 400 MPa, η = 1.6, ft28 = 2.4 MPa. What is σ̄st?"
+    },
+    "options": {
+     "ar": [
+      "200 MPa",
+      "215.56 MPa",
+      "176.36 MPa"
+     ],
+     "en": [
+      "200 MPa",
+      "215.56 MPa",
+      "176.36 MPa"
+     ]
+    },
+    "correct_index": 2,
+    "wrong_index_with_this_mistake": [
+     1
+    ],
+    "explanation": {
+     "ar": "σ̄st = min{1/2×400 ; 90√(1.6×2.4)} = min{200 ; 176.36} = 176.36 MPa.",
+     "en": "σ̄st = min{1/2×400 ; 90√(1.6×2.4)} = min{200 ; 176.36} = 176.36 MPa."
+    }
+   },
+   {
+    "source_id": "tm/out/3016/chapter_05/extras.json#q_a07",
+    "real_bac": false,
+    "prompt": {
+     "ar": "تشققات ضارة، fe = 400 MPa، η = 1.6، ft28 = 2.1 MPa. ما σ̄st؟",
+     "en": "Harmful cracking, fe = 400 MPa, η = 1.6, ft28 = 2.1 MPa. What is σ̄st?"
+    },
+    "options": {
+     "ar": [
+      "266.67 MPa",
+      "164.97 MPa",
+      "201.63 MPa"
+     ],
+     "en": [
+      "266.67 MPa",
+      "164.97 MPa",
+      "201.63 MPa"
+     ]
+    },
+    "correct_index": 2,
+    "wrong_index_with_this_mistake": [
+     1
+    ],
+    "explanation": {
+     "ar": "σ̄st = min{2/3×400 ; 110√(1.6×2.1)} = min{266.67 ; 201.63} = 201.63 MPa.",
+     "en": "σ̄st = min{2/3×400 ; 110√(1.6×2.1)} = min{266.67 ; 201.63} = 201.63 MPa."
+    }
+   }
+  ],
+  "bac_fact": null,
+  "figures": [
+   {
+    "figure_id": "tm/out/3016/chapter_05/svg/civ_2019_s1_a2_key.svg",
+    "title_en": "civ_2019_s1_a2_key"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_05/svg/civ_2023_s2_a2_key.svg",
+    "title_en": "civ_2023_s2_a2_key"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_05/svg/civ_2025_s1_a2_key.svg",
+    "title_en": "civ_2025_s1_a2_key"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_05/svg/civ_2026_s2_a2_key.svg",
+    "title_en": "civ_2026_s2_a2_key"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_05/svg/civ_ch05_column.svg",
+    "title_en": "civ_ch05_column"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_05/svg/civ_ch05_layouts.svg",
+    "title_en": "civ_ch05_layouts"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_05/svg/civ_ch05_section.svg",
+    "title_en": "civ_ch05_section"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_05/svg/civ_ch05_tie.svg",
+    "title_en": "civ_ch05_tie"
+   }
+  ]
+ }
+}

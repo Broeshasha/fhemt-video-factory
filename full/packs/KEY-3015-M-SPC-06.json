@@ -1,0 +1,159 @@
+{
+ "job": {
+  "id": "KEY-3015-M-SPC-06",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch12",
+  "module": "3015",
+  "chapter": "chapter_12",
+  "also_modules": [],
+  "skill": "M-SPC-06",
+  "bac_count": 0,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "notebook"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3015/chapter_12/source.json#chapter.title",
+   "ar": "الهندسة في الفضاء",
+   "en": "Geometry in space"
+  },
+  "skill": {
+   "source_id": "tm/brain/tm_ch12.json#skill_cards/M-SPC-06",
+   "skill_id": "M-SPC-06",
+   "short_title": {
+    "ar": "مجموعات النقط",
+    "en": "Point sets"
+   },
+   "key_idea": {
+    "ar": "MA = MB: المستوي المحوري لـ [AB]. MA⃗·MB⃗ = 0: سطح الكرة الذي قطره [AB]. αMA⃗ + βMB⃗ + γMC⃗ = (α + β + γ)MG⃗ إذا كان المجموع ≠ 0، وشعاع ثابت إذا كان المجموع = 0. ‖kMG⃗‖ = r: سطح كرة مركزها G.",
+    "en": "MA = MB: bisector plane of [AB]. MA⃗·MB⃗ = 0: sphere with diameter [AB]. αMA⃗ + βMB⃗ + γMC⃗ = (α + β + γ)MG⃗ if the sum ≠ 0, a constant vector if the sum = 0. ‖kMG⃗‖ = r: a sphere centred at G."
+   },
+   "hint": {
+    "ar": "اختزل الشعاع أولا بالمرجح.",
+    "en": "First reduce the vector with the barycentre."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "A(2 ; 0 ; 1) ، B(0 ; 2 ; 1) ، C(1 ; 1 ; −2). عيّن مجموعة النقط M حيث ‖MA⃗ + MB⃗ + MC⃗‖ = 6.",
+     "en": "A(2 ; 0 ; 1), B(0 ; 2 ; 1), C(1 ; 1 ; −2). Find the set of points M with ‖MA⃗ + MB⃗ + MC⃗‖ = 6."
+    },
+    "steps": [
+     {
+      "ar": "G مركز ثقل ABC: G(1 ; 1 ; 0) و MA⃗ + MB⃗ + MC⃗ = 3MG⃗.",
+      "en": "G centroid of ABC: G(1 ; 1 ; 0) and MA⃗ + MB⃗ + MC⃗ = 3MG⃗."
+     },
+     {
+      "ar": "3MG = 6 ⇔ MG = 2.",
+      "en": "3MG = 6 ⇔ MG = 2."
+     }
+    ],
+    "answer": {
+     "ar": "سطح كرة مركزها G(1 ; 1 ; 0) ونصف قطرها 2",
+     "en": "The sphere with centre G(1 ; 1 ; 0) and radius 2"
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-304",
+    "misconception_id": "MC-MATH-304",
+    "skill_id": "M-SPC-06",
+    "mistake": {
+     "ar": "يعطي جواب المستوي في الفضاء: MA = MB مستقيم (لا مستو)، MA⃗·MB⃗ = 0 دائرة (لا سطح كرة)، أو يخلط بين المجموعتين",
+     "en": "gives the plane-geometry answer in space: MA = MB a line (not a plane), MA⃗·MB⃗ = 0 a circle (not a sphere), or mixes up the two sets"
+    },
+    "fix": {
+     "ar": "في الفضاء: MA = MB مستو محوري؛ MA⃗·MB⃗ = 0 سطح كرة قطره [AB]؛ AM⃗·u⃗ = k مستو.",
+     "en": "In space: MA = MB is a bisector plane; MA⃗·MB⃗ = 0 a sphere with diameter [AB]; AM⃗·u⃗ = k a plane."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-305",
+    "misconception_id": "MC-MATH-305",
+    "skill_id": "M-SPC-06",
+    "mistake": {
+     "ar": "يختزل αMA⃗ + βMB⃗ + γMC⃗ خطأ: ينسى المعامل α + β + γ، أو يستعمل مرجحا لما مجموع المعاملات معدوم",
+     "en": "reduces αMA⃗ + βMB⃗ + γMC⃗ wrongly: forgets the factor α + β + γ, or uses a barycentre when the sum is zero"
+    },
+    "fix": {
+     "ar": "المجموع ≠ 0: (α + β + γ)MG⃗؛ المجموع = 0: شعاع ثابت.",
+     "en": "Sum ≠ 0: (α + β + γ)MG⃗; sum = 0: a constant vector."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-306",
+    "misconception_id": "MC-MATH-306",
+    "skill_id": "M-SPC-06",
+    "mistake": {
+     "ar": "يحل |X| = k (k > 0) بحل واحد فقط وينسى X = −k (نقطة واحدة أو مستو واحد بدل اثنين)",
+     "en": "solves |X| = k (k > 0) with one solution only and forgets X = −k (one point or one plane instead of two)"
+    },
+    "fix": {
+     "ar": "|X| = k ⇔ X = k أو X = −k.",
+     "en": "|X| = k ⇔ X = k or X = −k."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "tm/brain/math/bac_steps.json#3015/count/M-SPC-06",
+   "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 0 scored questions use skill M-SPC-06.",
+   "count": 0,
+   "total_scored_questions": 494,
+   "years_with_skill": 0,
+   "first_year": null,
+   "last_year": null
+  },
+  "real_bac_item": [],
+  "figures": [
+   {
+    "figure_id": "tm/out/3015/chapter_12/svg/fig_01_cube_vectors.svg",
+    "title_en": "fig_01_cube_vectors"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_12/svg/fig_02_point_frame.svg",
+    "title_en": "fig_02_point_frame"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_12/svg/fig_03_normal_vector.svg",
+    "title_en": "fig_03_normal_vector"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_12/svg/fig_04_mediator_plane.svg",
+    "title_en": "fig_04_mediator_plane"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_12/svg/fig_05_projection_plane.svg",
+    "title_en": "fig_05_projection_plane"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_12/svg/fig_06_distance_line.svg",
+    "title_en": "fig_06_distance_line"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_12/svg/fig_07_line_param.svg",
+    "title_en": "fig_07_line_param"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_12/svg/fig_08_two_planes.svg",
+    "title_en": "fig_08_two_planes"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_12/svg/fig_09_skew_lines.svg",
+    "title_en": "fig_09_skew_lines"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_12/svg/fig_13_sphere_plane.svg",
+    "title_en": "fig_13_sphere_plane"
+   }
+  ]
+ }
+}

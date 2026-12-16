@@ -1,0 +1,345 @@
+{
+ "job": {
+  "id": "CH-3015-06",
+  "kind": "chapter",
+  "subject": "math",
+  "batch": "tm/tm_ch06",
+  "module": "3015",
+  "chapter": "chapter_06",
+  "also_modules": [],
+  "example_skill": "M-INT-06",
+  "styles": [
+   "big_numbers",
+   "notebook",
+   "math_motion"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   120
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3015/chapter_06/source.json#chapter.title",
+   "ar": "الدوال الأصلية والحساب التكاملي والمعادلات التفاضلية",
+   "en": "Primitives, integral calculus and differential equations"
+  },
+  "chapter_short_title": {
+   "ar": "الدوال الأصلية والتكامل",
+   "en": "Primitives and integrals"
+  },
+  "skills_in_programme_order": [
+   {
+    "source_id": "tm/brain/tm_ch06.json#skill_cards/M-INT-01",
+    "skill_id": "M-INT-01",
+    "short_title": {
+     "ar": "الدوال الأصلية",
+     "en": "Primitives"
+    },
+    "key_idea": {
+     "ar": "F أصلية لـ f على I إذا كان F′ = f على I. كل الأصليات هي F + c. للتحقق نشتق F. أصليات مألوفة: xⁿ → xⁿ⁺¹/(n + 1)، 1/x → ln x، eˣ → eˣ، ln x → x ln x − x.",
+     "en": "F is a primitive of f on I if F′ = f on I. All primitives are F + c. To check, differentiate F. Usual ones: xⁿ → xⁿ⁺¹/(n + 1), 1/x → ln x, eˣ → eˣ, ln x → x ln x − x."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch06.json#skill_cards/M-INT-02",
+    "skill_id": "M-INT-02",
+    "short_title": {
+     "ar": "الأشكال المركبة",
+     "en": "Composite forms"
+    },
+    "key_idea": {
+     "ar": "ابحث عن u ومشتقتها في العبارة: u′uⁿ → uⁿ⁺¹/(n + 1)، u′/u → ln|u|، u′eᵘ → eᵘ، u′/√u → 2√u. إذا نقص معامل ثابت نضرب ونقسم عليه.",
+     "en": "Look for u and its derivative in the expression: u′uⁿ → uⁿ⁺¹/(n + 1), u′/u → ln|u|, u′eᵘ → eᵘ, u′/√u → 2√u. If a constant factor is missing, multiply and divide by it."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch06.json#skill_cards/M-INT-03",
+    "skill_id": "M-INT-03",
+    "short_title": {
+     "ar": "أصلية بشرط؛ y′ = f(x)",
+     "en": "Condition; y′ = f(x)"
+    },
+    "key_idea": {
+     "ar": "الشرط F(x₀) = y₀ يعيّن الثابت c فيعطي أصلية واحدة. حلول المعادلة التفاضلية y′ = f(x) هي F + c ، والشرط y(x₀) = y₀ يختار حلا واحدا منها.",
+     "en": "The condition F(x₀) = y₀ fixes the constant c: one primitive only. The solutions of the differential equation y′ = f(x) are F + c, and a condition y(x₀) = y₀ picks one of them."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch06.json#skill_cards/M-INT-04",
+    "skill_id": "M-INT-04",
+    "short_title": {
+     "ar": "حساب تكامل",
+     "en": "Computing an integral"
+    },
+    "key_idea": {
+     "ar": "∫ₐᵇ f(x)dx = [F(x)]ₐᵇ = F(b) − F(a) مع F أي أصلية: عدد حقيقي. ∫ₐᵃ f = 0، ∫ᵇₐ f = −∫ₐᵇ f، علاقة شال ∫ₐᶜ = ∫ₐᵇ + ∫ᵇᶜ، والخطية.",
+     "en": "∫ₐᵇ f(x)dx = [F(x)]ₐᵇ = F(b) − F(a) with F any primitive: a real number. ∫ₐᵃ f = 0, ∫ᵇₐ f = −∫ₐᵇ f, Chasles ∫ₐᶜ = ∫ₐᵇ + ∫ᵇᶜ, and linearity."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch06.json#skill_cards/M-INT-05",
+    "skill_id": "M-INT-05",
+    "short_title": {
+     "ar": "حصر تكامل",
+     "en": "Bounding an integral"
+    },
+    "key_idea": {
+     "ar": "مع a ≤ b: f ≥ 0 ⇒ ∫ₐᵇ f ≥ 0؛ f ≤ g ⇒ ∫ₐᵇ f ≤ ∫ₐᵇ g؛ m ≤ f ≤ M ⇒ m(b − a) ≤ ∫ₐᵇ f ≤ M(b − a). تكامل دالة سالبة سالب.",
+     "en": "With a ≤ b: f ≥ 0 ⇒ ∫ₐᵇ f ≥ 0; f ≤ g ⇒ ∫ₐᵇ f ≤ ∫ₐᵇ g; m ≤ f ≤ M ⇒ m(b − a) ≤ ∫ₐᵇ f ≤ M(b − a). The integral of a negative function is negative."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch06.json#skill_cards/M-INT-06",
+    "skill_id": "M-INT-06",
+    "short_title": {
+     "ar": "المساحات",
+     "en": "Areas"
+    },
+    "key_idea": {
+     "ar": "المساحة بين (C_f) ومحور الفواصل: ∫ₐᵇ f إذا f ≥ 0، و −∫ₐᵇ f إذا f ≤ 0؛ نجزّئ عند تغير الإشارة. بين منحنيين: ∫(الأعلى − الأسفل). بالوحدة u cm: 1 ua = u² cm².",
+     "en": "Area between (C_f) and the x-axis: ∫ₐᵇ f if f ≥ 0, −∫ₐᵇ f if f ≤ 0; split where the sign changes. Between two curves: ∫(top − bottom). With the unit u cm: 1 au = u² cm²."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch06.json#skill_cards/M-INT-07",
+    "skill_id": "M-INT-07",
+    "short_title": {
+     "ar": "القيمة المتوسطة",
+     "en": "Mean value"
+    },
+    "key_idea": {
+     "ar": "μ = (1/(b − a))∫ₐᵇ f(x)dx: ارتفاع المستطيل الذي له نفس مساحة الحيز. إذا m ≤ f ≤ M فإن m ≤ μ ≤ M. السرعة المتوسطة هي القيمة المتوسطة للسرعة.",
+     "en": "μ = (1/(b − a))∫ₐᵇ f(x)dx: the height of the rectangle with the same area. If m ≤ f ≤ M then m ≤ μ ≤ M. The mean speed is the mean value of the speed."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch06.json#skill_cards/M-INT-08",
+    "skill_id": "M-INT-08",
+    "short_title": {
+     "ar": "المكاملة بالتجزئة",
+     "en": "Integration by parts"
+    },
+    "key_idea": {
+     "ar": "∫ₐᵇ uv′ = [uv]ₐᵇ − ∫ₐᵇ u′v. نختار u الذي تبسّطه المشتقة: كثير الحدود مع eˣ، و ln x مع كثير الحدود (ln x = 1 × ln x).",
+     "en": "∫ₐᵇ uv′ = [uv]ₐᵇ − ∫ₐᵇ u′v. Choose as u what differentiation simplifies: the polynomial with eˣ, ln x with a polynomial (ln x = 1 × ln x)."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch06.json#skill_cards/M-INT-09",
+    "skill_id": "M-INT-09",
+    "short_title": {
+     "ar": "دوال ومتتاليات بتكامل",
+     "en": "Integral functions, sequences"
+    },
+    "key_idea": {
+     "ar": "G(x) = ∫ₐˣ f(t)dt هي الأصلية لـ f التي تنعدم عند a: G′ = f و G(a) = 0. لمتتالية Iₙ: نحسبها، أو ندرس Iₙ₊₁ − Iₙ لاتجاه التغير، أو نحصرها لإيجاد النهاية؛ علاقة شال تبسّط المجاميع.",
+     "en": "G(x) = ∫ₐˣ f(t)dt is the primitive of f vanishing at a: G′ = f and G(a) = 0. For a sequence Iₙ: compute it, or study Iₙ₊₁ − Iₙ for its direction, or bound it for the limit; Chasles simplifies sums."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch06.json#skill_cards/M-INT-10",
+    "skill_id": "M-INT-10",
+    "short_title": {
+     "ar": "الحجم الدوراني",
+     "en": "Volume of revolution"
+    },
+    "key_idea": {
+     "ar": "دوران الحيز تحت y = f(x) على [a;b] حول محور الفواصل يعطي مجسما حجمه V = ∫ₐᵇ π[f(x)]²dx (وحدة حجوم). المسافة المقطوعة بسرعة v > 0 هي ∫ v(t)dt.",
+     "en": "Turning the region under y = f(x) on [a;b] around the x-axis gives a solid of volume V = ∫ₐᵇ π[f(x)]²dx (volume units). The distance travelled at speed v > 0 is ∫ v(t)dt."
+    }
+   }
+  ],
+  "bac_facts": [
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-INT-01",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 8 scored questions use skill M-INT-01, in 5 different years (2019-2026).",
+    "count": 8,
+    "total_scored_questions": 494,
+    "years_with_skill": 5,
+    "first_year": 2019,
+    "last_year": 2026
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-INT-02",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 1 scored questions use skill M-INT-02, in 1 different years (2025-2025).",
+    "count": 1,
+    "total_scored_questions": 494,
+    "years_with_skill": 1,
+    "first_year": 2025,
+    "last_year": 2025
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-INT-03",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 0 scored questions use skill M-INT-03.",
+    "count": 0,
+    "total_scored_questions": 494,
+    "years_with_skill": 0,
+    "first_year": null,
+    "last_year": null
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-INT-04",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 2 scored questions use skill M-INT-04, in 2 different years (2022-2023).",
+    "count": 2,
+    "total_scored_questions": 494,
+    "years_with_skill": 2,
+    "first_year": 2022,
+    "last_year": 2023
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-INT-05",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 4 scored questions use skill M-INT-05, in 3 different years (2018-2022).",
+    "count": 4,
+    "total_scored_questions": 494,
+    "years_with_skill": 3,
+    "first_year": 2018,
+    "last_year": 2022
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-INT-06",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 11 scored questions use skill M-INT-06, in 5 different years (2022-2026).",
+    "count": 11,
+    "total_scored_questions": 494,
+    "years_with_skill": 5,
+    "first_year": 2022,
+    "last_year": 2026
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-INT-07",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 0 scored questions use skill M-INT-07.",
+    "count": 0,
+    "total_scored_questions": 494,
+    "years_with_skill": 0,
+    "first_year": null,
+    "last_year": null
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-INT-08",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 2 scored questions use skill M-INT-08, in 1 different years (2024-2024).",
+    "count": 2,
+    "total_scored_questions": 494,
+    "years_with_skill": 1,
+    "first_year": 2024,
+    "last_year": 2024
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-INT-09",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 0 scored questions use skill M-INT-09.",
+    "count": 0,
+    "total_scored_questions": 494,
+    "years_with_skill": 0,
+    "first_year": null,
+    "last_year": null
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-INT-10",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 0 scored questions use skill M-INT-10.",
+    "count": 0,
+    "total_scored_questions": 494,
+    "years_with_skill": 0,
+    "first_year": null,
+    "last_year": null
+   }
+  ],
+  "one_worked_example": {
+   "source_id": "tm/brain/tm_ch06.json#skill_cards/M-INT-06",
+   "skill_id": "M-INT-06",
+   "short_title": {
+    "ar": "المساحات",
+    "en": "Areas"
+   },
+   "key_idea": {
+    "ar": "المساحة بين (C_f) ومحور الفواصل: ∫ₐᵇ f إذا f ≥ 0، و −∫ₐᵇ f إذا f ≤ 0؛ نجزّئ عند تغير الإشارة. بين منحنيين: ∫(الأعلى − الأسفل). بالوحدة u cm: 1 ua = u² cm².",
+    "en": "Area between (C_f) and the x-axis: ∫ₐᵇ f if f ≥ 0, −∫ₐᵇ f if f ≤ 0; split where the sign changes. Between two curves: ∫(top − bottom). With the unit u cm: 1 au = u² cm²."
+   },
+   "hint": {
+    "ar": "ادرس الوضع النسبي قبل أي تكامل.",
+    "en": "Study the relative position before any integral."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "وحدة الطول 2cm. احسب بـ cm² مساحة الحيز بين y = x و y = x² على [0;1].",
+     "en": "Unit 2 cm. Compute in cm² the area between y = x and y = x² on [0;1]."
+    },
+    "steps": [
+     {
+      "ar": "على [0;1]: x − x² = x(1 − x) ≥ 0، إذن y = x فوق.",
+      "en": "On [0;1]: x − x² = x(1 − x) ≥ 0, so y = x is on top."
+     },
+     {
+      "ar": "∫₀¹ (x − x²)dx = 1/2 − 1/3 = 1/6 ua.",
+      "en": "∫₀¹ (x − x²)dx = 1/2 − 1/3 = 1/6 au."
+     },
+     {
+      "ar": "1 ua = 4 cm²: (1/6) × 4 = 2/3.",
+      "en": "1 au = 4 cm²: (1/6) × 4 = 2/3."
+     }
+    ],
+    "answer": {
+     "ar": "𝒜 = 2/3 cm²",
+     "en": "𝒜 = 2/3 cm²"
+    }
+   }
+  },
+  "real_bac_item": [
+   {
+    "source_id": "tm/out/3015/chapter_06/practice.json#tp_01",
+    "bac_id": null,
+    "source": {
+     "type": "bac",
+     "year": 2025,
+     "session": "june",
+     "stream": "TM",
+     "subject_no": 1,
+     "exercise": 4,
+     "question": "II5ب",
+     "points": 0.25
+    },
+    "source_line": {},
+    "title": {
+     "ar": "📜 بكالوريا 2025 - تقني رياضي - الموضوع الأول - التمرين 4 - السؤال II5ب - (0,25 ن)",
+     "en": "📜 Bac 2025 (June) - Technical Maths stream - Subject 1 - Exercise 4 - Question II.5.b - (0.25 pts)"
+    },
+    "statement": {
+     "ar": "f الدّالة المعرّفة على ℝ بـ: f(x) = x + (x² + 1)e^{−x} ، (C_f) تمثيلها البياني في المستوي المنسوب إلى المعلم المتعامد والمتجانس (O; i⃗, j⃗) ( وحدة الطول 2cm ).\nمعطى: السؤال II5أ: h(x) = (−x² − 2x − 3)e^{−x} أصلية للدالة k(x) = (x² + 1)e^{−x} على ℝ.\nالسؤال: استنتج بالسّنتيمتر المربّع حساب A مساحة الحيّز المستوي المحدّد بالمنحني (C_f) والمستقيمات التي معادلاتها: y = x ، x = 0 و x = 1",
+     "en": "f is the function defined on ℝ by: f(x) = x + (x² + 1)e^{−x}. (C_f) is its graph in the plane with an orthonormal frame (O; i⃗, j⃗) (unit of length 2 cm).\nGiven: question II.5.a: h(x) = (−x² − 2x − 3)e^{−x} is a primitive of k(x) = (x² + 1)e^{−x} on ℝ.\nQuestion: Deduce the computation, in square centimetres, of A, the area of the plane region bounded by the curve (C_f) and the lines with equations: y = x, x = 0 and x = 1"
+    },
+    "parts": [
+     {
+      "points": 0.25,
+      "solution_steps": [
+       {
+        "ar": "f(x) − x = (x² + 1)e^{−x} = k(x) > 0 : (C_f) فوق y = x ، و A = 4∫₀¹ k(x)dx cm².",
+        "en": "f(x) − x = (x² + 1)e^{−x} = k(x) > 0: (C_f) is above y = x, and A = 4∫₀¹ k(x)dx cm²."
+       },
+       {
+        "ar": "A = 4(h(1) − h(0)) = 4(−6/e + 3) = (12 − 24/e) cm² ≈ 3,17 cm². (0,25 ن)",
+        "en": "A = 4(h(1) − h(0)) = 4(−6/e + 3) = (12 − 24/e) cm² ≈ 3.17 cm². (0.25 pt)"
+       },
+       {
+        "ar": "📋 الإجابة النموذجية (النص الرسمي): A = 4∫₀¹ k(x) dx = 4(h(1) − h(0)) = (12 − 24/e) cm²",
+        "en": "📋 Official model answer (translated): A = 4∫₀¹ k(x) dx = 4(h(1) − h(0)) = (12 − 24/e) cm²"
+       }
+      ],
+      "final_answer": {
+       "ar": "A = (12 − 24/e) cm²",
+       "en": "A = (12 − 24/e) cm²"
+      }
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "figure_id": "tm/out/3015/chapter_06/svg/fig_06_mean.svg",
+    "title_en": "fig_06_mean"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_06/svg/fig_09_revolution.svg",
+    "title_en": "fig_09_revolution"
+   }
+  ]
+ }
+}

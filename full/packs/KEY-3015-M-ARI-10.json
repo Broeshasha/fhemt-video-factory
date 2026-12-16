@@ -1,0 +1,140 @@
+{
+ "job": {
+  "id": "KEY-3015-M-ARI-10",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch08",
+  "module": "3015",
+  "chapter": "chapter_08",
+  "also_modules": [],
+  "skill": "M-ARI-10",
+  "bac_count": 2,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "whiteboard"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3015/chapter_08/source.json#chapter.title",
+   "ar": "الأعداد الأولية، المضاعف المشترك الأصغر، مبرهنتا بيزو وغوص",
+   "en": "Arithmetic II: primes, PPCM, Bézout, Gauss, equations ax + by = c"
+  },
+  "skill": {
+   "source_id": "tm/brain/tm_ch08.json#skill_cards/M-ARI-10",
+   "skill_id": "M-ARI-10",
+   "short_title": {
+    "ar": "مبرهنة بيزو",
+    "en": "Bézout's theorem"
+   },
+   "key_idea": {
+    "ar": "a و b أوليان فيما بينهما ⇔ يوجد عددان صحيحان α و β حيث αa + βb = 1. لعبارتين بدلالة n نبحث عن تركيبة تحذف n. تركيبة تساوي k ≠ 1 تعطي فقط PGCD | k.",
+    "en": "a and b coprime ⇔ there are integers α, β with αa + βb = 1. For two expressions in n, look for a combination that removes n. A combination equal to k ≠ 1 only gives PGCD | k."
+   },
+   "hint": {
+    "ar": "اضرب كل عبارة في معامل n في الأخرى.",
+    "en": "Multiply each expression by the other's coefficient of n."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "بيّن أنه من أجل كل عدد طبيعي n ، العددان 2n + 3 و 3n + 4 أوليان فيما بينهما.",
+     "en": "Show that for every natural number n, 2n + 3 and 3n + 4 are coprime."
+    },
+    "steps": [
+     {
+      "ar": "3(2n + 3) − 2(3n + 4) = 6n + 9 − 6n − 8 = 1.",
+      "en": "3(2n + 3) − 2(3n + 4) = 6n + 9 − 6n − 8 = 1."
+     },
+     {
+      "ar": "كل قاسم مشترك يقسم 1 (بيزو).",
+      "en": "Every common divisor divides 1 (Bézout)."
+     }
+    ],
+    "answer": {
+     "ar": "PGCD(2n + 3 ; 3n + 4) = 1",
+     "en": "PGCD(2n + 3 ; 3n + 4) = 1"
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-352",
+    "misconception_id": "MC-MATH-352",
+    "skill_id": "M-ARI-10",
+    "mistake": {
+     "ar": "يظن أن αa + βb = k (k ≠ 1) يعطي PGCD = k أو يثبت أن العددين أوليان فيما بينهما ، أو أن بيزو يتطلب a و b أوليين أو a + b = 1",
+     "en": "thinks αa + βb = k (k ≠ 1) gives PGCD = k or proves coprimality, or that Bézout needs a and b prime or a + b = 1"
+    },
+    "fix": {
+     "ar": "αa + βb = k يعطي فقط PGCD | k. بيزو: أوليان فيما بينهما ⇔ تركيبة تساوي 1.",
+     "en": "αa + βb = k only gives PGCD | k. Bézout: coprime ⇔ a combination equal to 1."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-353",
+    "misconception_id": "MC-MATH-353",
+    "skill_id": "M-ARI-10",
+    "mistake": {
+     "ar": "يكوّن التركيبة خطأ: حدود n لا تختفي ، أو خطأ في الإشارة أو المعامل (3a + 2b بدل 3a − 2b)",
+     "en": "builds the combination wrongly: the n terms do not cancel, or a sign or coefficient error (3a + 2b instead of 3a − 2b)"
+    },
+    "fix": {
+     "ar": "اضرب كل عدد في معامل n في الآخر ثم اطرح: 3(4n + 1) − 2(6n + 1) = 1.",
+     "en": "Multiply each number by the other's coefficient of n, then subtract: 3(4n + 1) − 2(6n + 1) = 1."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-354",
+    "misconception_id": "MC-MATH-354",
+    "skill_id": "M-ARI-10",
+    "mistake": {
+     "ar": "لا يستعمل التركيبة التي تساوي 1: يظن أن عبارتين بدلالة n قد يكون لهما قاسم مشترك من أجل بعض قيم n رغم أن αa + βb = 1",
+     "en": "does not use the combination equal to 1: thinks two expressions in n can share a divisor for some n although αa + βb = 1"
+    },
+    "fix": {
+     "ar": "9(7n + 4) − 7(9n + 5) = 1 من أجل كل n: كل قاسم مشترك يقسم 1.",
+     "en": "9(7n + 4) − 7(9n + 5) = 1 for every n: every common divisor divides 1."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-355",
+    "misconception_id": "MC-MATH-355",
+    "skill_id": "M-ARI-10",
+    "mistake": {
+     "ar": "يحسب PGCD ثلاثة أعداد خطأ: يأخذ PGCD عددين فقط أو أصغر الأعداد",
+     "en": "computes the PGCD of three numbers wrongly: takes the PGCD of only two of them or the smallest number"
+    },
+    "fix": {
+     "ar": "PGCD(a ; b ; c) = PGCD(PGCD(a ; b) ; c).",
+     "en": "PGCD(a ; b ; c) = PGCD(PGCD(a ; b) ; c)."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "tm/brain/math/bac_steps.json#3015/count/M-ARI-10",
+   "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 2 scored questions use skill M-ARI-10, in 2 different years (2019-2020).",
+   "count": 2,
+   "total_scored_questions": 494,
+   "years_with_skill": 2,
+   "first_year": 2019,
+   "last_year": 2020
+  },
+  "real_bac_item": [],
+  "figures": [
+   {
+    "figure_id": "tm/out/3015/chapter_08/svg/fig_01_factor_tree_7832.svg",
+    "title_en": "fig_01_factor_tree_7832"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_08/svg/fig_03_pgcd_ppcm_1000_480.svg",
+    "title_en": "fig_03_pgcd_ppcm_1000_480"
+   }
+  ]
+ }
+}

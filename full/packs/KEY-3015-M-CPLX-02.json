@@ -1,0 +1,155 @@
+{
+ "job": {
+  "id": "KEY-3015-M-CPLX-02",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch10",
+  "module": "3015",
+  "chapter": "chapter_10",
+  "also_modules": [],
+  "skill": "M-CPLX-02",
+  "bac_count": 1,
+  "styles": [
+   "wrong_right",
+   "notebook",
+   "math_motion"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3015/chapter_10/source.json#chapter.title",
+   "ar": "الأعداد المركبة",
+   "en": "Complex numbers"
+  },
+  "skill": {
+   "source_id": "tm/brain/tm_ch10.json#skill_cards/M-CPLX-02",
+   "skill_id": "M-CPLX-02",
+   "short_title": {
+    "ar": "المرافق والطويلة",
+    "en": "Conjugate and modulus"
+   },
+   "key_idea": {
+    "ar": "z̄ = x − iy و |z| = √(x² + y²)؛ z z̄ = |z|². |zz′| = |z||z′| و |z/z′| = |z|/|z′| لكن |z + z′| ≠ |z| + |z′| عموما. AB = |z_B − z_A|.",
+    "en": "z̄ = x − iy and |z| = √(x² + y²); z z̄ = |z|². |zz′| = |z||z′| and |z/z′| = |z|/|z′|, but in general |z + z′| ≠ |z| + |z′|. AB = |z_B − z_A|."
+   },
+   "hint": {
+    "ar": "الطويلة دائما عدد حقيقي موجب.",
+    "en": "A modulus is always a non-negative real."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "A(2 − i) و B(5 + 3i). احسب AB ثم |(2 − i)⁴|.",
+     "en": "A(2 − i) and B(5 + 3i). Compute AB, then |(2 − i)⁴|."
+    },
+    "steps": [
+     {
+      "ar": "z_B − z_A = 3 + 4i ، إذن AB = √(9 + 16) = 5.",
+      "en": "z_B − z_A = 3 + 4i, so AB = √(9 + 16) = 5."
+     },
+     {
+      "ar": "|2 − i| = √5 ، إذن |(2 − i)⁴| = (√5)⁴ = 25.",
+      "en": "|2 − i| = √5, so |(2 − i)⁴| = (√5)⁴ = 25."
+     }
+    ],
+    "answer": {
+     "ar": "AB = 5 ; |(2 − i)⁴| = 25",
+     "en": "AB = 5 ; |(2 − i)⁴| = 25"
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-242",
+    "misconception_id": "MC-MATH-242",
+    "skill_id": "M-CPLX-02",
+    "mistake": {
+     "ar": "يحسب الطويلة خطأ: |a + ib| = a + b أو |a| + |b| أو a² + b² (ينسى الجذر) أو √(a² − b²)",
+     "en": "computes the modulus wrongly: |a + ib| = a + b, |a| + |b|, a² + b² (forgets the root) or √(a² − b²)"
+    },
+    "fix": {
+     "ar": "|a + ib| = √(a² + b²)، و AB = |z_B − z_A|.",
+     "en": "|a + ib| = √(a² + b²), and AB = |z_B − z_A|."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-243",
+    "misconception_id": "MC-MATH-243",
+    "skill_id": "M-CPLX-02",
+    "mistake": {
+     "ar": "يطبق خواص الطويلة خطأ: |z + z′| = |z| + |z′|، |zⁿ| = n|z|، |z/z′| = |z| − |z′|، أو |kz| = k|z| مع k < 0",
+     "en": "applies the modulus rules wrongly: |z + z′| = |z| + |z′|, |zⁿ| = n|z|, |z/z′| = |z| − |z′|, or |kz| = k|z| with k < 0"
+    },
+    "fix": {
+     "ar": "|zz′| = |z||z′| ، |zⁿ| = |z|ⁿ ، |z/z′| = |z|/|z′| ، |kz| = |k||z|؛ لكن |z + z′| ≤ |z| + |z′| فقط.",
+     "en": "|zz′| = |z||z′|, |zⁿ| = |z|ⁿ, |z/z′| = |z|/|z′|, |kz| = |k||z|; but only |z + z′| ≤ |z| + |z′|."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-244",
+    "misconception_id": "MC-MATH-244",
+    "skill_id": "M-CPLX-02",
+    "mistake": {
+     "ar": "يخطئ في المرافق: يغيّر إشارة الجزء الحقيقي (أو الجزأين)، أو يخلط z̄ = z (حقيقي) مع z̄ = −z (تخيلي صرف)",
+     "en": "gets the conjugate wrong: changes the sign of the real part (or of both), or mixes up z̄ = z (real) and z̄ = −z (purely imaginary)"
+    },
+    "fix": {
+     "ar": "z̄ = x − iy: نغيّر إشارة الجزء التخيلي فقط. z حقيقي ⇔ z̄ = z ، تخيلي صرف ⇔ z̄ = −z.",
+     "en": "z̄ = x − iy: only the sign of the imaginary part changes. z real ⇔ z̄ = z, purely imaginary ⇔ z̄ = −z."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "tm/brain/math/bac_steps.json#3015/count/M-CPLX-02",
+   "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 1 scored questions use skill M-CPLX-02, in 1 different years (2019-2019).",
+   "count": 1,
+   "total_scored_questions": 494,
+   "years_with_skill": 1,
+   "first_year": 2019,
+   "last_year": 2019
+  },
+  "real_bac_item": [],
+  "figures": [
+   {
+    "figure_id": "tm/out/3015/chapter_10/svg/fig_01_plane.svg",
+    "title_en": "fig_01_plane"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_10/svg/fig_02_conjugate.svg",
+    "title_en": "fig_02_conjugate"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_10/svg/fig_03_distance.svg",
+    "title_en": "fig_03_distance"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_10/svg/fig_04_unit_circle.svg",
+    "title_en": "fig_04_unit_circle"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_10/svg/fig_05_powers_i.svg",
+    "title_en": "fig_05_powers_i"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_10/svg/fig_06_right_isosceles.svg",
+    "title_en": "fig_06_right_isosceles"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_10/svg/fig_07_equilateral.svg",
+    "title_en": "fig_07_equilateral"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_10/svg/fig_08_loci.svg",
+    "title_en": "fig_08_loci"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_10/svg/fig_09_parallelogram.svg",
+    "title_en": "fig_09_parallelogram"
+   }
+  ]
+ }
+}

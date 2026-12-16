@@ -1,0 +1,188 @@
+{
+ "job": {
+  "id": "MIST-3004-MC-MATH-109",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "v2/math_ch03",
+  "module": "3004",
+  "chapter": "chapter_03",
+  "also_modules": [
+   "3014"
+  ],
+  "misconception": "MC-MATH-109",
+  "quiz_options_using_it": 13,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3004/chapter_03/source.json#chapter.title",
+   "ar": "الدوال العددية (النهايات)",
+   "en": "Numerical functions: limits"
+  },
+  "misconception": {
+   "source_id": "v2/brain/misconceptions/math.json#MC-MATH-109",
+   "misconception_id": "MC-MATH-109",
+   "skill_id": "M-LIM-04",
+   "mistake": {
+    "ar": "يستعمل حدا خاطئا عند اللانهاية (الثابت أو حدا أدنى درجة) بدل الحدين الأعلى درجة",
+    "en": "uses the wrong term at infinity (the constant or a lower-degree term) instead of the leading terms"
+   },
+   "fix": {
+    "ar": "عند ±∞: كثير الحدود يتصرف كحده الأعلى درجة، والدالة الناطقة كحاصل قسمة الحدين الأعلى درجة.",
+    "en": "At ±∞ a polynomial behaves like its leading term, a rational function like the quotient of the leading terms."
+   }
+  },
+  "skill": {
+   "source_id": "v2/brain/math_ch03.json#skill_cards/M-LIM-04",
+   "skill_id": "M-LIM-04",
+   "short_title": {
+    "ar": "كثيرات الحدود والناطقة",
+    "en": "Polynomials & rationals"
+   },
+   "key_idea": {
+    "ar": "عند ±∞: كثير الحدود له نهاية حده الأعلى درجة، والدالة الناطقة لها نهاية حاصل قسمة الحدين الأعلى درجة. في 0/0 عند a: نحلل بإخراج (x − a) ثم نختزل.",
+    "en": "At ±∞ a polynomial has the limit of its leading term, a rational function that of the quotient of the leading terms. For 0/0 at a: factor out (x − a), then simplify."
+   },
+   "hint": {
+    "ar": "عند ±∞ احتفظ بالحدود الأعلى درجة فقط؛ عند 0/0 حلّل.",
+    "en": "At ±∞ keep only the leading terms; for 0/0 factor."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "احسب lim_{x→3} (x² − 9)/(x − 3).",
+     "en": "Compute lim_{x→3} (x² − 9)/(x − 3)."
+    },
+    "steps": [
+     {
+      "ar": "التعويض يعطي 0/0: حالة عدم تعيين.",
+      "en": "Plugging in gives 0/0: indeterminate."
+     },
+     {
+      "ar": "x² − 9 = (x − 3)(x + 3) فالكسر = x + 3 من أجل x ≠ 3.",
+      "en": "x² − 9 = (x − 3)(x + 3), so the fraction = x + 3 for x ≠ 3."
+     },
+     {
+      "ar": "x + 3 → 6.",
+      "en": "x + 3 → 6."
+     }
+    ],
+    "answer": {
+     "ar": "6",
+     "en": "6"
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "v2/out/3004/chapter_03/extras.json#q_001",
+    "real_bac": false,
+    "prompt": {
+     "ar": "lim_{x→3, x>3} (2x + 1)/(x − 3) = ?",
+     "en": "lim_{x→3⁺} (2x + 1)/(x − 3) = ?"
+    },
+    "options": {
+     "ar": [
+      "+∞",
+      "−∞",
+      "2",
+      "0"
+     ],
+     "en": [
+      "+∞",
+      "−∞",
+      "2",
+      "0"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     2
+    ],
+    "explanation": {
+     "ar": "البسط → 7 > 0 والمقام → 0⁺.",
+     "en": "Numerator → 7 > 0 and denominator → 0⁺."
+    }
+   },
+   {
+    "source_id": "v2/out/3004/chapter_03/extras.json#q_007",
+    "real_bac": false,
+    "prompt": {
+     "ar": "lim_{x→−∞} (−2x³ + 5x² − 1) = ?",
+     "en": "lim_{x→−∞} (−2x³ + 5x² − 1) = ?"
+    },
+    "options": {
+     "ar": [
+      "+∞",
+      "−∞",
+      "−2"
+     ],
+     "en": [
+      "+∞",
+      "−∞",
+      "−2"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     2
+    ],
+    "explanation": {
+     "ar": "الحد الأعلى درجة −2x³ → +∞ عند −∞.",
+     "en": "The leading term −2x³ → +∞ at −∞."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/math/bac_steps.json#3004/count/M-LIM-04",
+   "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 25 scored questions use skill M-LIM-04, in 17 different years (2008-2025).",
+   "count": 25,
+   "total_scored_questions": 1140,
+   "years_with_skill": 17,
+   "first_year": 2008,
+   "last_year": 2025
+  },
+  "figures": [
+   {
+    "figure_id": "v2/out/3004/chapter_03/svg/doc_2009_s1_e4_curve_f.svg",
+    "title_en": "doc_2009_s1_e4_curve_f"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_03/svg/doc_2013_s1_e4_table.svg",
+    "title_en": "doc_2013_s1_e4_table"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_03/svg/fig_01_three_asymptotes.svg",
+    "title_en": "fig_01_three_asymptotes"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_03/svg/fig_02_one_sided_2019.svg",
+    "title_en": "fig_02_one_sided_2019"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_03/svg/fig_03_squeeze.svg",
+    "title_en": "fig_03_squeeze"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_03/svg/fig_04_position_2024.svg",
+    "title_en": "fig_04_position_2024"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_03/svg/fig_05_oblique_2017.svg",
+    "title_en": "fig_05_oblique_2017"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_03/svg/fig_06_two_oblique_2010.svg",
+    "title_en": "fig_06_two_oblique_2010"
+   }
+  ]
+ }
+}

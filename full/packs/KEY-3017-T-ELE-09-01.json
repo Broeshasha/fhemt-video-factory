@@ -1,0 +1,325 @@
+{
+ "job": {
+  "id": "KEY-3017-T-ELE-09-01",
+  "kind": "key_idea",
+  "subject": "tech",
+  "batch": "tm/ele_ch09",
+  "module": "3017",
+  "chapter": "chapter_09",
+  "also_modules": [],
+  "skill": "T-ELE-09-01",
+  "bac_count": 0,
+  "styles": [
+   "whiteboard",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3017/chapter_09/source.json#chapter.title",
+   "ar": "المحول أحادي الطور، التغذية، التقويم المتحكم فيه",
+   "en": "Single-phase transformer, power supplies, controlled rectification"
+  },
+  "skill": {
+   "source_id": "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-01",
+   "skill_id": "T-ELE-09-01",
+   "short_title": {
+    "ar": "المحول والتجربتان",
+    "en": "Transformer and tests"
+   },
+   "key_idea": {
+    "ar": "I2N = S/U2N و I1N = S/U1N. نسبة التحويل m0 = U20/U1 = N2/N1. تجربة الفراغ (I2 = 0) تعطي P10 = Pf، وتجربة القصر (U1CC منخفض، I2CC = I2N) تعطي P1CC = Pj. ومن الجدول Pj = Ptot − Pf.",
+    "en": "I2N = S/U2N and I1N = S/U1N. m0 = U20/U1 = N2/N1. The no-load test (I2 = 0) gives P10 = Pf; the short-circuit test (low U1CC, I2CC = I2N) gives P1CC = Pj. From a table: Pj = Ptot − Pf."
+   },
+   "hint": {
+    "ar": "ثانوي مفتوح: الحديد؛ ثانوي مقصور: النحاس.",
+    "en": "Open secondary: iron; shorted secondary: copper."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "محول 63 VA ، 220/24 V ، U20 = 26.4 V. احسب I2N و m0.",
+     "en": "A 63 VA, 220/24 V transformer, U20 = 26.4 V. Find I2N and m0."
+    },
+    "steps": [
+     {
+      "ar": "I2N = 63/24",
+      "en": "I2N = 63/24"
+     },
+     {
+      "ar": "m0 = 26.4/220",
+      "en": "m0 = 26.4/220"
+     }
+    ],
+    "answer": {
+     "ar": "I2N = 2.625 A ، m0 = 0.12",
+     "en": "I2N = 2.625 A, m0 = 0.12"
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "tm/brain/misconceptions/tech.json#MC-TECH-0101",
+    "misconception_id": "MC-TECH-0101",
+    "skill_id": "T-ELE-09-01",
+    "mistake": {
+     "ar": "يقسم الاستطاعة على التوتر الخطأ لحساب التيار الاسمي (U1 بدل U2 أو العكس)",
+     "en": "Divides the power by the wrong voltage to get a nominal current"
+    },
+    "fix": {
+     "ar": "I1N = S/U1N و I2N = S/U2N",
+     "en": "I1N = S/U1N and I2N = S/U2N"
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/tech.json#MC-TECH-0102",
+    "misconception_id": "MC-TECH-0102",
+    "skill_id": "T-ELE-09-01",
+    "mistake": {
+     "ar": "يقلب نسبة التحويل: m0 = U1/U20 أو N1/N2",
+     "en": "Inverts the transformation ratio: m0 = U1/U20 or N1/N2"
+    },
+    "fix": {
+     "ar": "m0 = U20/U1 = N2/N1 (أصغر من 1 للمحول الخافض)",
+     "en": "m0 = U20/U1 = N2/N1 (below 1 for a step-down transformer)"
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/tech.json#MC-TECH-0103",
+    "misconception_id": "MC-TECH-0103",
+    "skill_id": "T-ELE-09-01",
+    "mistake": {
+     "ar": "يخلط بين التجربتين: يظن أن تجربة الفراغ تقيس ضياع جول وتجربة القصر تقيس ضياع الحديد",
+     "en": "Mixes up the tests: thinks the no-load test gives the Joule losses and the short-circuit test the iron losses"
+    },
+    "fix": {
+     "ar": "فراغ (I2 = 0) ⟹ Pf ؛ قصر (I2CC = I2N، U1CC منخفض) ⟹ Pj",
+     "en": "No load (I2 = 0) ⟹ Pf; short circuit (I2CC = I2N) ⟹ Pj"
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/tech.json#MC-TECH-0104",
+    "misconception_id": "MC-TECH-0104",
+    "skill_id": "T-ELE-09-01",
+    "mistake": {
+     "ar": "يظن أن تجربة القصر تُجرى تحت التوتر الاسمي",
+     "en": "Thinks the short-circuit test is made under the nominal voltage"
+    },
+    "fix": {
+     "ar": "U1CC منخفض حتى يبقى I2CC = I2N",
+     "en": "U1CC is low so that I2CC stays equal to I2N"
+    }
+   }
+  ],
+  "bac_fact": null,
+  "real_bac_item": [
+   {
+    "source_id": "tm/out/3017/chapter_09/practice.json#p_r01",
+    "bac_id": "tele2026_s2_a3",
+    "source": {
+     "type": "bac",
+     "bac_id": "tele2026_s2_a3",
+     "year": 2026,
+     "session": "june",
+     "stream": "TM",
+     "option": "ELE",
+     "subject_no": 2,
+     "part": "part 3: transformer supplying the pre-actuators (questions 17 to 20)",
+     "activity": null,
+     "points": 2.0,
+     "index_block": "2026-S2-B9"
+    },
+    "source_line": {},
+    "title": {
+     "ar": "📜 بكالوريا 2026 - تقني رياضي (هندسة كهربائية) - الموضوع الثاني - الجزء الثالث: دراسة محول تغذية المنفذات المتصدرة (الأسئلة 17 إلى 20) - (02 ن)",
+     "en": "📜 Bac 2026 - technical maths (electrical engineering) - subject 2 - part 3: transformer supplying the pre-actuators (questions 17 to 20) - (2 pts)"
+    },
+    "statement": {
+     "ar": "📜 بكالوريا 2026 - تقني رياضي (هندسة كهربائية) - الموضوع الثاني - الجزء الثالث: دراسة محول تغذية المنفذات المتصدرة (الأسئلة 17 إلى 20) - (02 ن)\n• دراسة محول تغذية المنفذات المتصدرة للمنشأة.\nالمحوّل المستعمل ذو المرجع 044217 يحمل الخصائص التالية: 630VA ; 220/24V ;50Hz\nأجريت عليه بعض القياسات أعطت ما يلي:\n(جدول القياسات) I2CC=I2N : P10 = 25,5W ؛ Ptotales = 80,9W\nالعمل المطلوب:\n17) احسب التّيار الاسمي في الثّانوي I2N\n18) احسب قيمة المقاومة المرجعة للثانوي RS.\n19) من أجل حمولة يمرّ فيها تيار اسمي I2N وذات معامل استطاعة cosφ2=0,6 .\nاحسب الاستطاعة الفعالة P2.\n20) احسب مردود المحوّل η.",
+     "en": "📜 Bac 2026 - technical maths (electrical engineering) - subject 2 - part 3: transformer supplying the pre-actuators (questions 17 to 20) - (2 pts)\n(English translation; the exam text is the Arabic one) Study of the transformer supplying the pre-actuators of the plant. The transformer used (reference 044217) has the ratings 630 VA; 220/24 V; 50 Hz. Some measurements gave the following:\n(Measurement table) I2CC = I2N: P10 = 25.5 W; P_totales = 80.9 W\nRequired work:\n17) Calculate the nominal secondary current I2N.\n18) Calculate the secondary-referred resistance RS.\n19) For a load carrying the nominal current I2N with power factor cosφ2 = 0.6: calculate the active power P2.\n20) Calculate the efficiency η of the transformer."
+    },
+    "parts": [
+     {
+      "points": 0.5,
+      "solution_steps": [
+       {
+        "ar": "SN = U2N × I2N ⇒ I2N = SN/U2N = 630/24 = 26,25 A (0,5 ن)",
+        "en": "SN = U2N × I2N ⇒ I2N = SN/U2N = 630/24 = 26.25 A (0.5 pt)"
+       },
+       {
+        "ar": "📋 من التصحيح الرسمي (الإجابة النموذجية).",
+        "en": "📋 From the official key (model answer)."
+       }
+      ],
+      "final_answer": {
+       "ar": "I2N = 26,25 A",
+       "en": "I2N = 26.25 A"
+      }
+     },
+     {
+      "points": 0.5,
+      "solution_steps": [
+       {
+        "ar": "P1CC = PT − P10 = 80,9 − 25,5 = 55,4W (0,25 ن)",
+        "en": "P1CC = PT − P10 = 80.9 − 25.5 = 55.4 W (0.25 pt)"
+       },
+       {
+        "ar": "RS = P1CC/I2CC² = 55,4/26,25² = 0,08Ω (0,25 ن)",
+        "en": "RS = P1CC/I2CC² = 55.4/26.25² = 0.08 Ω (0.25 pt)"
+       },
+       {
+        "ar": "📋 من التصحيح الرسمي (الإجابة النموذجية).",
+        "en": "📋 From the official key (model answer)."
+       }
+      ],
+      "final_answer": {
+       "ar": "RS ≈ 0,08 Ω",
+       "en": "RS ≈ 0.08 Ω"
+      }
+     },
+     {
+      "points": 0.5,
+      "solution_steps": [
+       {
+        "ar": "P2 = U2 × I2N × cosφ2 (0,25 ن)",
+        "en": "P2 = U2 × I2N × cosφ2 (0.25 pt)"
+       },
+       {
+        "ar": "P2 = 24 × 26,25 × 0,6 = 378W (0,25 ن)",
+        "en": "P2 = 24 × 26.25 × 0.6 = 378 W (0.25 pt)"
+       },
+       {
+        "ar": "تقبل الإجابة: P2 = SN × cosφ2 = 630 × 0,6 = 378W",
+        "en": "Also accepted: P2 = SN × cosφ2 = 630 × 0.6 = 378 W"
+       },
+       {
+        "ar": "📋 من التصحيح الرسمي (الإجابة النموذجية).",
+        "en": "📋 From the official key (model answer)."
+       }
+      ],
+      "final_answer": {
+       "ar": "P2 = 378 W",
+       "en": "P2 = 378 W"
+      }
+     },
+     {
+      "points": 0.5,
+      "solution_steps": [
+       {
+        "ar": "η = P2/(P2 + PT) (0,25 ن)",
+        "en": "η = P2/(P2 + PT) (0.25 pt)"
+       },
+       {
+        "ar": "η = 378/(378 + 80,9) = 378/458,8 = 0,82 = 82% (0,25 ن)",
+        "en": "η = 378/(378 + 80.9) = 378/458.8 = 0.82 = 82 % (0.25 pt)"
+       },
+       {
+        "ar": "ملاحظة (Fhemt): 378 + 80,9 = 458,9 (التصحيح يكتب 458,8)، والنتيجة 0,82 لا تتغير.",
+        "en": "Note (Fhemt): 378 + 80.9 = 458.9 (the key prints 458.8); the result 0.82 does not change."
+       },
+       {
+        "ar": "📋 من التصحيح الرسمي (الإجابة النموذجية).",
+        "en": "📋 From the official key (model answer)."
+       }
+      ],
+      "final_answer": {
+       "ar": "η ≈ 0,82 = 82 %",
+       "en": "η ≈ 0.82 = 82 %"
+      }
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_2020_s2_fig4.svg",
+    "title_en": "ele_2020_s2_fig4"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_2020_s2_key15.svg",
+    "title_en": "ele_2020_s2_key15"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_2022_s1_fig3.svg",
+    "title_en": "ele_2022_s1_fig3"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_2022_s2_fig2.svg",
+    "title_en": "ele_2022_s2_fig2"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_2022_s2_fig4.svg",
+    "title_en": "ele_2022_s2_fig4"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_2023_s1_fig2.svg",
+    "title_en": "ele_2023_s1_fig2"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_2025_s1_fig3.svg",
+    "title_en": "ele_2025_s1_fig3"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_2026_s1_fig3.svg",
+    "title_en": "ele_2026_s1_fig3"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_bridge.svg",
+    "title_en": "ele_ch09_bridge"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_chain.svg",
+    "title_en": "ele_ch09_chain"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_dcres.svg",
+    "title_en": "ele_ch09_dcres"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_eta.svg",
+    "title_en": "ele_ch09_eta"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_graetz.svg",
+    "title_en": "ele_ch09_graetz"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_model.svg",
+    "title_en": "ele_ch09_model"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_power.svg",
+    "title_en": "ele_ch09_power"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_tests.svg",
+    "title_en": "ele_ch09_tests"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_thy.svg",
+    "title_en": "ele_ch09_thy"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_transformer.svg",
+    "title_en": "ele_ch09_transformer"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_wave_hw.svg",
+    "title_en": "ele_ch09_wave_hw"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_wave_mixed.svg",
+    "title_en": "ele_ch09_wave_mixed"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_wave_supply.svg",
+    "title_en": "ele_ch09_wave_supply"
+   }
+  ]
+ }
+}

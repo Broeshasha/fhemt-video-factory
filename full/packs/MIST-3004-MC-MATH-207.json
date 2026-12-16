@@ -1,0 +1,222 @@
+{
+ "job": {
+  "id": "MIST-3004-MC-MATH-207",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "v2/math_prob",
+  "module": "3004",
+  "chapter": "chapter_07",
+  "also_modules": [
+   "3014"
+  ],
+  "misconception": "MC-MATH-207",
+  "quiz_options_using_it": 16,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3004/chapter_07/source.json#chapter.title",
+   "ar": "الاحتمالات",
+   "en": "Probability"
+  },
+  "misconception": {
+   "source_id": "v2/brain/misconceptions/math.json#MC-MATH-207",
+   "misconception_id": "MC-MATH-207",
+   "skill_id": "M-PROB-01",
+   "mistake": {
+    "ar": "يقسم الحالات الملائمة على الحالات غير الملائمة أو على عدد خاطئ، أو يعدّ حالة واحدة فقط",
+    "en": "divides the favourable cases by the unfavourable ones or by a wrong total, or counts one case only"
+   },
+   "fix": {
+    "ar": "في حالة تساوي الاحتمال: P(A) = عدد الحالات الملائمة ÷ عدد كل الحالات الممكنة.",
+    "en": "Under equiprobability: P(A) = number of favourable cases ÷ number of all possible cases."
+   }
+  },
+  "skill": {
+   "source_id": "v2/brain/math_prob.json#skill_cards/M-PROB-01",
+   "skill_id": "M-PROB-01",
+   "short_title": {
+    "ar": "تساوي الاحتمال والحوادث",
+    "en": "Equiprobability and events"
+   },
+   "key_idea": {
+    "ar": "في حالة تساوي الاحتمال: P(A) = الحالات الملائمة ÷ الحالات الممكنة. P(Ā) = 1 − P(A)، و«على الأقل واحد» = 1 − P(ولا واحد). P(A ∪ B) = P(A) + P(B) − P(A ∩ B).",
+    "en": "Under equiprobability: P(A) = favourable cases ÷ possible cases. P(Ā) = 1 − P(A), and 'at least one' = 1 − P(none). P(A ∪ B) = P(A) + P(B) − P(A ∩ B)."
+   },
+   "hint": {
+    "ar": "«على الأقل» ← فكّر في الحادثة العكسية.",
+    "en": "'At least' → think of the contrary event."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "نسحب 3 كريات في آن واحد من كيس فيه 4 حمراء و 6 سوداء. احسب احتمال الحصول على كرية حمراء على الأقل.",
+     "en": "We draw 3 balls at once from a bag with 4 red and 6 black balls. Compute the probability of getting at least one red ball."
+    },
+    "steps": [
+     {
+      "ar": "العكس: «ولا حمراء» أي 3 سوداء: C₆³/C₁₀³ = 20/120 = 1/6.",
+      "en": "Contrary: 'no red' = 3 black: C₆³/C₁₀³ = 20/120 = 1/6."
+     },
+     {
+      "ar": "P = 1 − 1/6.",
+      "en": "P = 1 − 1/6."
+     }
+    ],
+    "answer": {
+     "ar": "P = 5/6",
+     "en": "P = 5/6"
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "v2/out/3004/chapter_07/extras.json#q_004",
+    "real_bac": false,
+    "prompt": {
+     "ar": "كيس فيه 5 كريات تحمل الأرقام 0 ، 0 ، 1 ، 1 ، 1. نسحب كريتين في آن واحد، و X جداء الرقمين. P(X = 0) =",
+     "en": "A bag holds 5 balls numbered 0, 0, 1, 1, 1. We draw two balls at once; X is the product of the two numbers. P(X = 0) ="
+    },
+    "options": {
+     "ar": [
+      "7/10",
+      "3/10",
+      "1/10",
+      "2/5"
+     ],
+     "en": [
+      "7/10",
+      "3/10",
+      "1/10",
+      "2/5"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     2
+    ],
+    "explanation": {
+     "ar": "1 − C₃²/C₅² = 1 − 3/10 = 7/10.",
+     "en": "1 − C₃²/C₅² = 1 − 3/10 = 7/10."
+    }
+   },
+   {
+    "source_id": "v2/out/3004/chapter_07/extras.json#q_010",
+    "real_bac": false,
+    "prompt": {
+     "ar": "صندوق فيه 5 قطع منها 3 سليمة. نسحب 3 قطع على التوالي مع الإرجاع. احتمال أن تكون القطعة الأولى سليمة:",
+     "en": "A box holds 5 parts, 3 of them sound. We draw 3 parts successively with replacement. The probability that the first part is sound:"
+    },
+    "options": {
+     "ar": [
+      "3/5",
+      "27/125",
+      "1/5",
+      "36/125"
+     ],
+     "en": [
+      "3/5",
+      "27/125",
+      "1/5",
+      "36/125"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     2
+    ],
+    "explanation": {
+     "ar": "75/125 = 3/5 (2024).",
+     "en": "75/125 = 3/5 (2024)."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/math/bac_steps.json#3004/count/M-PROB-01",
+   "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 11 scored questions use skill M-PROB-01, in 6 different years (2018-2025).",
+   "count": 11,
+   "total_scored_questions": 1140,
+   "years_with_skill": 6,
+   "first_year": 2018,
+   "last_year": 2025
+  },
+  "figures": [
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/ans_2020_s1_e2_tree.svg",
+    "title_en": "ans_2020_s1_e2_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/ans_2020_s2_e2_tree.svg",
+    "title_en": "ans_2020_s2_e2_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/ans_2023_s1_e1_tree.svg",
+    "title_en": "ans_2023_s1_e1_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/ans_2024_s2_e1_tree.svg",
+    "title_en": "ans_2024_s2_e1_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/ans_2025_s1_e1_tree.svg",
+    "title_en": "ans_2025_s1_e1_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/ans_2025_s2_e2_tree.svg",
+    "title_en": "ans_2025_s2_e2_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/doc_2020_s1_e1_table.svg",
+    "title_en": "doc_2020_s1_e1_table"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/doc_2020_s1_e2_tree.svg",
+    "title_en": "doc_2020_s1_e2_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/doc_2020_s2_e2_tree.svg",
+    "title_en": "doc_2020_s2_e2_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/doc_2025_s1_e1_tree.svg",
+    "title_en": "doc_2025_s1_e1_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/doc_2025_s2_e2_tree.svg",
+    "title_en": "doc_2025_s2_e2_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/doc_2026_s2_e1_table.svg",
+    "title_en": "doc_2026_s2_e1_table"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/fig_01_law_table.svg",
+    "title_en": "fig_01_law_table"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/fig_02_arrangements_tree.svg",
+    "title_en": "fig_02_arrangements_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/fig_03_pascal.svg",
+    "title_en": "fig_03_pascal"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/fig_04_total_prob.svg",
+    "title_en": "fig_04_total_prob"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/fig_05_d2_hist.svg",
+    "title_en": "fig_05_d2_hist"
+   }
+  ]
+ }
+}

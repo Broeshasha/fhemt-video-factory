@@ -1,0 +1,189 @@
+{
+ "job": {
+  "id": "KEY-3004-M-PROB-11",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_prob",
+  "module": "3004",
+  "chapter": "chapter_07",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-PROB-11",
+  "bac_count": 0,
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "math_motion"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3004/chapter_07/source.json#chapter.title",
+   "ar": "الاحتمالات",
+   "en": "Probability"
+  },
+  "skill": {
+   "source_id": "v2/brain/math_prob.json#skill_cards/M-PROB-11",
+   "skill_id": "M-PROB-11",
+   "short_title": {
+    "ar": "القوانين المستمرة",
+    "en": "Continuous laws"
+   },
+   "key_idea": {
+    "ar": "دالة الكثافة f على [α;β]: مستمرة، موجبة، و ∫f = 1. P(c ≤ X ≤ d) = ∫ᶜᵈ f و P(X = c) = 0. المنتظم على [a;b]: f = 1/(b − a). الأسي: P(X ≤ t) = 1 − e^(−λt) و P(X > t) = e^(−λt).",
+    "en": "Density f on [α;β]: continuous, positive, ∫f = 1. P(c ≤ X ≤ d) = ∫ᶜᵈ f and P(X = c) = 0. Uniform on [a;b]: f = 1/(b − a). Exponential: P(X ≤ t) = 1 − e^(−λt), P(X > t) = e^(−λt)."
+   },
+   "hint": {
+    "ar": "الاحتمال = مساحة تحت منحنى الكثافة.",
+    "en": "Probability = area under the density curve."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "مدة حياة جهاز Y (بالأيام) تتبع القانون الأسي λ = 0,02. احسب P(Y > 100).",
+     "en": "The lifetime Y of a device (in days) follows the exponential law with λ = 0.02. Compute P(Y > 100)."
+    },
+    "steps": [
+     {
+      "ar": "P(Y > t) = e^(−λt).",
+      "en": "P(Y > t) = e^(−λt)."
+     },
+     {
+      "ar": "λt = 0,02 × 100 = 2.",
+      "en": "λt = 0.02 × 100 = 2."
+     }
+    ],
+    "answer": {
+     "ar": "P(Y > 100) = e^(−2) ≈ 0,135",
+     "en": "P(Y > 100) = e^(−2) ≈ 0.135"
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-233",
+    "misconception_id": "MC-MATH-233",
+    "skill_id": "M-PROB-11",
+    "mistake": {
+     "ar": "يستعمل دالة الكثافة خطأ: ينسى أن ∫f = 1 على المجال، يأخذ f(x) كاحتمال، أو يظن P(X = a) > 0",
+     "en": "uses a density wrongly: forgets that ∫f = 1 on the interval, takes f(x) as a probability, or thinks P(X = a) > 0"
+    },
+    "fix": {
+     "ar": "الاحتمال مساحة: P(c ≤ X ≤ d) = ∫ᶜᵈ f(x)dx، ∫ f = 1 على كل المجال، و P(X = a) = 0.",
+     "en": "A probability is an area: P(c ≤ X ≤ d) = ∫ᶜᵈ f(x)dx, ∫ f = 1 on the whole interval, and P(X = a) = 0."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-234",
+    "misconception_id": "MC-MATH-234",
+    "skill_id": "M-PROB-11",
+    "mistake": {
+     "ar": "في القانون الأسي يستعمل 1 − e^(−λt) لـ P(X > t)، أو λe^(−λt) (الكثافة)، أو e^(−t/λ)",
+     "en": "for the exponential law, uses 1 − e^(−λt) for P(X > t), or λe^(−λt) (the density), or e^(−t/λ)"
+    },
+    "fix": {
+     "ar": "P(X ≤ t) = 1 − e^(−λt) و P(X > t) = e^(−λt).",
+     "en": "P(X ≤ t) = 1 − e^(−λt) and P(X > t) = e^(−λt)."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-235",
+    "misconception_id": "MC-MATH-235",
+    "skill_id": "M-PROB-11",
+    "mistake": {
+     "ar": "في القانون المنتظم على [a;b] ينسى القسمة على b − a (يأخذ الطول، أو 1/b، أو كثافة خاطئة)",
+     "en": "for the uniform law on [a;b], forgets to divide by b − a (takes the length, 1/b or a wrong density)"
+    },
+    "fix": {
+     "ar": "f(x) = 1/(b − a) على [a;b]، و P(c ≤ X ≤ d) = (d − c)/(b − a).",
+     "en": "f(x) = 1/(b − a) on [a;b], and P(c ≤ X ≤ d) = (d − c)/(b − a)."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/math/bac_steps.json#3004/count/M-PROB-11",
+   "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 0 scored questions use skill M-PROB-11.",
+   "count": 0,
+   "total_scored_questions": 1140,
+   "years_with_skill": 0,
+   "first_year": null,
+   "last_year": null
+  },
+  "real_bac_item": [],
+  "figures": [
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/ans_2020_s1_e2_tree.svg",
+    "title_en": "ans_2020_s1_e2_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/ans_2020_s2_e2_tree.svg",
+    "title_en": "ans_2020_s2_e2_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/ans_2023_s1_e1_tree.svg",
+    "title_en": "ans_2023_s1_e1_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/ans_2024_s2_e1_tree.svg",
+    "title_en": "ans_2024_s2_e1_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/ans_2025_s1_e1_tree.svg",
+    "title_en": "ans_2025_s1_e1_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/ans_2025_s2_e2_tree.svg",
+    "title_en": "ans_2025_s2_e2_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/doc_2020_s1_e1_table.svg",
+    "title_en": "doc_2020_s1_e1_table"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/doc_2020_s1_e2_tree.svg",
+    "title_en": "doc_2020_s1_e2_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/doc_2020_s2_e2_tree.svg",
+    "title_en": "doc_2020_s2_e2_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/doc_2025_s1_e1_tree.svg",
+    "title_en": "doc_2025_s1_e1_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/doc_2025_s2_e2_tree.svg",
+    "title_en": "doc_2025_s2_e2_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/doc_2026_s2_e1_table.svg",
+    "title_en": "doc_2026_s2_e1_table"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/fig_01_law_table.svg",
+    "title_en": "fig_01_law_table"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/fig_02_arrangements_tree.svg",
+    "title_en": "fig_02_arrangements_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/fig_03_pascal.svg",
+    "title_en": "fig_03_pascal"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/fig_04_total_prob.svg",
+    "title_en": "fig_04_total_prob"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/fig_05_d2_hist.svg",
+    "title_en": "fig_05_d2_hist"
+   }
+  ]
+ }
+}

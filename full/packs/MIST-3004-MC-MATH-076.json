@@ -1,0 +1,212 @@
+{
+ "job": {
+  "id": "MIST-3004-MC-MATH-076",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "v2/math_ch01",
+  "module": "3004",
+  "chapter": "chapter_01",
+  "also_modules": [
+   "3014"
+  ],
+  "misconception": "MC-MATH-076",
+  "quiz_options_using_it": 14,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3004/chapter_01/source.json#chapter.title",
+   "ar": "الدوال العددية: الاشتقاقية والاستمرارية",
+   "en": "Numerical functions: differentiability and continuity"
+  },
+  "misconception": {
+   "source_id": "v2/brain/misconceptions/math.json#MC-MATH-076",
+   "misconception_id": "MC-MATH-076",
+   "skill_id": "M-DER-01",
+   "mistake": {
+    "ar": "يخلط التفسيرات البيانية: نهاية المعدل 0 ← مماس أفقي، ∞ ← مماس عمودي، نهايتان مختلفتان ← نقطة زاوية",
+    "en": "mixes up the graphical meanings: rate → 0 horizontal tangent, → ∞ vertical tangent, two different limits corner point"
+   },
+   "fix": {
+    "ar": "النهاية 0: (نصف) مماس أفقي؛ لانهائية: عمودي؛ نهايتان مختلفتان: نقطة زاوية.",
+    "en": "Limit 0: horizontal (half-)tangent; infinite: vertical; two different limits: corner point."
+   }
+  },
+  "skill": {
+   "source_id": "v2/brain/math_ch01.json#skill_cards/M-DER-01",
+   "skill_id": "M-DER-01",
+   "short_title": {
+    "ar": "العدد المشتق",
+    "en": "Derivative number"
+   },
+   "key_idea": {
+    "ar": "f تقبل الاشتقاق عند a إذا كانت نهاية (f(a + h) − f(a))/h عددا حقيقيا f′(a). نهايتان مختلفتان يمينا ويسارا: نقطة زاوية. نهاية لانهائية: نصف مماس عمودي. الاشتقاق ⇒ الاستمرار، والعكس خطأ.",
+    "en": "f is differentiable at a if (f(a + h) − f(a))/h has a real limit f′(a). Two different side limits: corner point. Infinite limit: vertical half-tangent. Differentiable ⇒ continuous, not the converse."
+   },
+   "hint": {
+    "ar": "احسب نهاية المعدل من كل جهة ثم فسّر النتيجة بيانيا.",
+    "en": "Compute the limit of the rate on each side, then interpret it graphically."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "f(x) = |x| + 4/(x + 1). هل f تقبل الاشتقاق عند 0؟",
+     "en": "f(x) = |x| + 4/(x + 1). Is f differentiable at 0?"
+    },
+    "steps": [
+     {
+      "ar": "(f(h) − f(0))/h = |h|/h − 4/(h + 1).",
+      "en": "(f(h) − f(0))/h = |h|/h − 4/(h + 1)."
+     },
+     {
+      "ar": "لما h → 0⁺: 1 − 4 = −3؛ لما h → 0⁻: −1 − 4 = −5.",
+      "en": "As h → 0⁺: 1 − 4 = −3; as h → 0⁻: −1 − 4 = −5."
+     }
+    ],
+    "answer": {
+     "ar": "لا: −3 ≠ −5، النقطة (0;4) نقطة زاوية (و f مستمرة عند 0).",
+     "en": "No: −3 ≠ −5, the point (0;4) is a corner point (f is continuous at 0)."
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "v2/out/3004/chapter_01/extras.json#q_008",
+    "real_bac": false,
+    "prompt": {
+     "ar": "f دالة و α عدد حقيقي حيث lim_{x→α} (f(x) − f(α))/(x − α) = 0. التفسير البياني لمنحنى f عند النقطة ذات الفاصلة α:",
+     "en": "f is a function and α a real number with lim_{x→α} (f(x) − f(α))/(x − α) = 0. Graphical meaning for the curve of f at the point of abscissa α:"
+    },
+    "options": {
+     "ar": [
+      "مماس يوازي حامل محور الفواصل",
+      "مماس عمودي",
+      "نقطة زاوية",
+      "مستقيم مقارب أفقي"
+     ],
+     "en": [
+      "Tangent parallel to the x-axis",
+      "Vertical tangent",
+      "Corner point",
+      "Horizontal asymptote"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     1,
+     2,
+     3
+    ],
+    "explanation": {
+     "ar": "النهاية هي f′(α) = 0: ميل المماس 0 (بكالوريا 2008).",
+     "en": "The limit is f′(α) = 0: the tangent has slope 0 (bac 2008)."
+    }
+   },
+   {
+    "source_id": "v2/out/3004/chapter_01/extras.json#q_e11",
+    "real_bac": false,
+    "prompt": {
+     "ar": "صحيح أم خطأ: إذا كان f′(a) = 0 فإن المماس لمنحنى f في النقطة ذات الفاصلة a يوازي حامل محور التراتيب.",
+     "en": "True or false: if f′(a) = 0, the tangent to the curve of f at the point of abscissa a is parallel to the y-axis."
+    },
+    "options": {
+     "ar": [
+      "صحيح",
+      "خطأ"
+     ],
+     "en": [
+      "True",
+      "False"
+     ]
+    },
+    "correct_index": 1,
+    "wrong_index_with_this_mistake": [
+     0
+    ],
+    "explanation": {
+     "ar": "خطأ: الميل f′(a) = 0 يعني مماسا أفقيا y = f(a) يوازي محور الفواصل.",
+     "en": "False: slope f′(a) = 0 means a horizontal tangent y = f(a), parallel to the x-axis."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/math/bac_steps.json#3004/count/M-DER-01",
+   "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 5 scored questions use skill M-DER-01, in 4 different years (2008-2026).",
+   "count": 5,
+   "total_scored_questions": 1140,
+   "years_with_skill": 4,
+   "first_year": 2008,
+   "last_year": 2026
+  },
+  "figures": [
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/card_01_tangent_x2.svg",
+    "title_en": "card_01_tangent_x2"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/card_02_x3.svg",
+    "title_en": "card_02_x3"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/doc_2008_s2_e4_curve_g.svg",
+    "title_en": "doc_2008_s2_e4_curve_g"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/doc_2013_s1_e4_table.svg",
+    "title_en": "doc_2013_s1_e4_table"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/doc_2022_s2_e1_curve_f.svg",
+    "title_en": "doc_2022_s2_e1_curve_f"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/fig_01_continuity.svg",
+    "title_en": "fig_01_continuity"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/fig_02_vertical_half_tangent.svg",
+    "title_en": "fig_02_vertical_half_tangent"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/fig_03_ivt.svg",
+    "title_en": "fig_03_ivt"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/fig_04_tangent_parallel.svg",
+    "title_en": "fig_04_tangent_parallel"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/fig_05_corner_point.svg",
+    "title_en": "fig_05_corner_point"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/fig_06_table_k.svg",
+    "title_en": "fig_06_table_k"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/fig_07_table_2025.svg",
+    "title_en": "fig_07_table_2025"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/fig_08_extrema.svg",
+    "title_en": "fig_08_extrema"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/fig_09_inflection.svg",
+    "title_en": "fig_09_inflection"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/p_08_curve_2017s.svg",
+    "title_en": "p_08_curve_2017s"
+   }
+  ]
+ }
+}

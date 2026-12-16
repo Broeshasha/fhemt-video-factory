@@ -1,0 +1,206 @@
+{
+ "job": {
+  "id": "MIST-3016-MC-TECH-0097",
+  "kind": "mistake",
+  "subject": "tech",
+  "batch": "tm/civ_ch02",
+  "module": "3016",
+  "chapter": "chapter_02",
+  "also_modules": [],
+  "misconception": "MC-TECH-0097",
+  "quiz_options_using_it": 11,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3016/chapter_02/source.json#chapter.title",
+   "ar": "مقاومة المواد والتحريضات البسيطة",
+   "en": "Strength of materials and simple loadings"
+  },
+  "misconception": {
+   "source_id": "tm/brain/misconceptions/tech.json#MC-TECH-0097",
+   "misconception_id": "MC-TECH-0097",
+   "skill_id": "T-CIV-02-06",
+   "mistake": {
+    "ar": "يخطئ في عدد مستويات القص أو لا يقسم القوة على البراغي",
+    "en": "Gets the number of shear planes wrong, or does not share the force between the bolts"
+   },
+   "fix": {
+    "ar": "τ = F / (n·m·π·d²/4): n براغي و m مستويات",
+    "en": "τ = F / (n·m·π·d²/4): n bolts, m planes"
+   }
+  },
+  "skill": {
+   "source_id": "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-06",
+   "skill_id": "T-CIV-02-06",
+   "short_title": {
+    "ar": "القص وحساب البراغي",
+    "en": "Shear and bolts"
+   },
+   "key_idea": {
+    "ar": "τ = T/S ≤ τ̄. لبراغي عددها n بمستويات قص m: τ = F/(n·m·π·d²/4)، ومنه d ≥ √(4F/(n·m·π·τ̄)). وصلة بسيطة m = 1، شوكة m = 2.",
+    "en": "τ = T/S ≤ τ̄. For n bolts with m shear planes: τ = F/(n·m·π·d²/4), so d ≥ √(4F/(n·m·π·τ̄)). Lap joint m = 1, fork m = 2."
+   },
+   "hint": {
+    "ar": "عد أسطح التماس التي يمر بها البرغي.",
+    "en": "Count the contact surfaces the bolt crosses."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "4 براغي، مستوى قص واحد، F = 40 kN و τ̄ = 1000 daN/cm². أوجد d.",
+     "en": "4 bolts, one shear plane, F = 40 kN and τ̄ = 1000 daN/cm². Find d."
+    },
+    "steps": [
+     {
+      "ar": "T = 4000/4 = 1000 daN ⇒ S ≥ 1 cm²",
+      "en": "T = 4000/4 = 1000 daN ⇒ S ≥ 1 cm²"
+     },
+     {
+      "ar": "d ≥ √(4/π) = 1.128 cm",
+      "en": "d ≥ √(4/π) = 1.128 cm"
+     }
+    ],
+    "answer": {
+     "ar": "d = 12 mm",
+     "en": "d = 12 mm"
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "tm/out/3016/chapter_02/extras.json#q_c02",
+    "real_bac": false,
+    "prompt": {
+     "ar": "كم مستوى قص في برغي يربط صفيحتين متراكبتين فقط؟",
+     "en": "How many shear planes does a bolt joining just two overlapping plates have?"
+    },
+    "options": {
+     "ar": [
+      "1",
+      "2",
+      "4"
+     ],
+     "en": [
+      "1",
+      "2",
+      "4"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     1,
+     2
+    ],
+    "explanation": {
+     "ar": "مستوى واحد: سطح التماس بين الصفيحتين.",
+     "en": "One plane: the contact surface between the two plates."
+    }
+   },
+   {
+    "source_id": "tm/out/3016/chapter_02/extras.json#q_c04",
+    "real_bac": false,
+    "prompt": {
+     "ar": "وصلة بسيطة بـ 4 براغي تنقل F = 40 kN. ما الجهد القاطع على برغي واحد؟",
+     "en": "A lap joint with 4 bolts carries F = 40 kN. What is the shear force on one bolt?"
+    },
+    "options": {
+     "ar": [
+      "160 kN",
+      "40 kN",
+      "10 kN"
+     ],
+     "en": [
+      "160 kN",
+      "40 kN",
+      "10 kN"
+     ]
+    },
+    "correct_index": 2,
+    "wrong_index_with_this_mistake": [
+     1,
+     0
+    ],
+    "explanation": {
+     "ar": "البراغي تتقاسم القوة: T = 40/4 = 10 kN.",
+     "en": "The bolts share the force: T = 40/4 = 10 kN."
+    }
+   }
+  ],
+  "bac_fact": null,
+  "figures": [
+   {
+    "figure_id": "tm/out/3016/chapter_02/svg/civ_2018_s1_a1_fig1.svg",
+    "title_en": "civ_2018_s1_a1_fig1"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_02/svg/civ_2018_s1_a1_sigma.svg",
+    "title_en": "civ_2018_s1_a1_sigma"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_02/svg/civ_2020_s1_a1_curve.svg",
+    "title_en": "civ_2020_s1_a1_curve"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_02/svg/civ_2021_s2_a1_fig1.svg",
+    "title_en": "civ_2021_s2_a1_fig1"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_02/svg/civ_2022_s1_a2_fig23.svg",
+    "title_en": "civ_2022_s1_a2_fig23"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_02/svg/civ_2024_s2_a1_fig1.svg",
+    "title_en": "civ_2024_s2_a1_fig1"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_02/svg/civ_2024_s2_a1_sigma.svg",
+    "title_en": "civ_2024_s2_a1_sigma"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_02/svg/civ_2026_s1_a1_fig1.svg",
+    "title_en": "civ_2026_s1_a1_fig1"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_02/svg/civ_2026_s1_a1_sigma.svg",
+    "title_en": "civ_2026_s1_a1_sigma"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_02/svg/civ_ch02_cut.svg",
+    "title_en": "civ_ch02_cut"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_02/svg/civ_ch02_ex_bar.svg",
+    "title_en": "civ_ch02_ex_bar"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_02/svg/civ_ch02_loadings.svg",
+    "title_en": "civ_ch02_loadings"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_02/svg/civ_ch02_ps1_bar.svg",
+    "title_en": "civ_ch02_ps1_bar"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_02/svg/civ_ch02_ps2_pin.svg",
+    "title_en": "civ_ch02_ps2_pin"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_02/svg/civ_ch02_shear.svg",
+    "title_en": "civ_ch02_shear"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_02/svg/civ_ch02_tensile.svg",
+    "title_en": "civ_ch02_tensile"
+   }
+  ]
+ }
+}

@@ -1,0 +1,222 @@
+{
+ "job": {
+  "id": "MIST-3017-MC-TECH-0103",
+  "kind": "mistake",
+  "subject": "tech",
+  "batch": "tm/ele_ch09",
+  "module": "3017",
+  "chapter": "chapter_09",
+  "also_modules": [],
+  "misconception": "MC-TECH-0103",
+  "quiz_options_using_it": 7,
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3017/chapter_09/source.json#chapter.title",
+   "ar": "المحول أحادي الطور، التغذية، التقويم المتحكم فيه",
+   "en": "Single-phase transformer, power supplies, controlled rectification"
+  },
+  "misconception": {
+   "source_id": "tm/brain/misconceptions/tech.json#MC-TECH-0103",
+   "misconception_id": "MC-TECH-0103",
+   "skill_id": "T-ELE-09-01",
+   "mistake": {
+    "ar": "يخلط بين التجربتين: يظن أن تجربة الفراغ تقيس ضياع جول وتجربة القصر تقيس ضياع الحديد",
+    "en": "Mixes up the tests: thinks the no-load test gives the Joule losses and the short-circuit test the iron losses"
+   },
+   "fix": {
+    "ar": "فراغ (I2 = 0) ⟹ Pf ؛ قصر (I2CC = I2N، U1CC منخفض) ⟹ Pj",
+    "en": "No load (I2 = 0) ⟹ Pf; short circuit (I2CC = I2N) ⟹ Pj"
+   }
+  },
+  "skill": {
+   "source_id": "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-01",
+   "skill_id": "T-ELE-09-01",
+   "short_title": {
+    "ar": "المحول والتجربتان",
+    "en": "Transformer and tests"
+   },
+   "key_idea": {
+    "ar": "I2N = S/U2N و I1N = S/U1N. نسبة التحويل m0 = U20/U1 = N2/N1. تجربة الفراغ (I2 = 0) تعطي P10 = Pf، وتجربة القصر (U1CC منخفض، I2CC = I2N) تعطي P1CC = Pj. ومن الجدول Pj = Ptot − Pf.",
+    "en": "I2N = S/U2N and I1N = S/U1N. m0 = U20/U1 = N2/N1. The no-load test (I2 = 0) gives P10 = Pf; the short-circuit test (low U1CC, I2CC = I2N) gives P1CC = Pj. From a table: Pj = Ptot − Pf."
+   },
+   "hint": {
+    "ar": "ثانوي مفتوح: الحديد؛ ثانوي مقصور: النحاس.",
+    "en": "Open secondary: iron; shorted secondary: copper."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "محول 63 VA ، 220/24 V ، U20 = 26.4 V. احسب I2N و m0.",
+     "en": "A 63 VA, 220/24 V transformer, U20 = 26.4 V. Find I2N and m0."
+    },
+    "steps": [
+     {
+      "ar": "I2N = 63/24",
+      "en": "I2N = 63/24"
+     },
+     {
+      "ar": "m0 = 26.4/220",
+      "en": "m0 = 26.4/220"
+     }
+    ],
+    "answer": {
+     "ar": "I2N = 2.625 A ، m0 = 0.12",
+     "en": "I2N = 2.625 A, m0 = 0.12"
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "tm/out/3017/chapter_09/extras.json#q_104",
+    "real_bac": false,
+    "prompt": {
+     "ar": "صحيح أم خطأ: في التجربة في الفراغ يكون الثانوي مفتوحا (I2 = 0) والواطمتر يقيس تقريبا الضياع في الحديد Pf.",
+     "en": "True or false: in the no-load test the secondary is open (I2 = 0) and the wattmeter reads about the iron losses Pf."
+    },
+    "options": {
+     "ar": [
+      "صحيح",
+      "خطأ"
+     ],
+     "en": [
+      "True",
+      "False"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     1
+    ],
+    "explanation": {
+     "ar": "I2 = 0 فلا ضياع جول تقريبا: P10 ≈ Pf.",
+     "en": "I2 = 0 so there are almost no Joule losses: P10 ≈ Pf."
+    }
+   },
+   {
+    "source_id": "tm/out/3017/chapter_09/extras.json#q_105",
+    "real_bac": false,
+    "prompt": {
+     "ar": "في تجربة قصر الدارة نغذي الأولي بتوتر منخفض U1CC حتى يصبح I2CC = I2N. ماذا يقيس الواطمتر؟",
+     "en": "In the short-circuit test the primary gets a low voltage U1CC until I2CC = I2N. What does the wattmeter read?"
+    },
+    "options": {
+     "ar": [
+      "الضياع في الحديد Pf",
+      "ضياع جول Pj (النحاس) الاسمي",
+      "الاستطاعة المفيدة P2"
+     ],
+     "en": [
+      "the iron losses Pf",
+      "the nominal Joule (copper) losses Pj",
+      "the useful power P2"
+     ]
+    },
+    "correct_index": 1,
+    "wrong_index_with_this_mistake": [
+     0
+    ],
+    "explanation": {
+     "ar": "الثانوي مقصور: P2 = 0، والتوتر منخفض: Pf صغير جدا. P1CC ≈ Pj.",
+     "en": "Secondary shorted: P2 = 0, and the voltage is low: Pf is tiny. P1CC ≈ Pj."
+    }
+   }
+  ],
+  "bac_fact": null,
+  "figures": [
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_2020_s2_fig4.svg",
+    "title_en": "ele_2020_s2_fig4"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_2020_s2_key15.svg",
+    "title_en": "ele_2020_s2_key15"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_2022_s1_fig3.svg",
+    "title_en": "ele_2022_s1_fig3"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_2022_s2_fig2.svg",
+    "title_en": "ele_2022_s2_fig2"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_2022_s2_fig4.svg",
+    "title_en": "ele_2022_s2_fig4"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_2023_s1_fig2.svg",
+    "title_en": "ele_2023_s1_fig2"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_2025_s1_fig3.svg",
+    "title_en": "ele_2025_s1_fig3"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_2026_s1_fig3.svg",
+    "title_en": "ele_2026_s1_fig3"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_bridge.svg",
+    "title_en": "ele_ch09_bridge"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_chain.svg",
+    "title_en": "ele_ch09_chain"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_dcres.svg",
+    "title_en": "ele_ch09_dcres"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_eta.svg",
+    "title_en": "ele_ch09_eta"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_graetz.svg",
+    "title_en": "ele_ch09_graetz"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_model.svg",
+    "title_en": "ele_ch09_model"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_power.svg",
+    "title_en": "ele_ch09_power"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_tests.svg",
+    "title_en": "ele_ch09_tests"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_thy.svg",
+    "title_en": "ele_ch09_thy"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_transformer.svg",
+    "title_en": "ele_ch09_transformer"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_wave_hw.svg",
+    "title_en": "ele_ch09_wave_hw"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_wave_mixed.svg",
+    "title_en": "ele_ch09_wave_mixed"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_wave_supply.svg",
+    "title_en": "ele_ch09_wave_supply"
+   }
+  ]
+ }
+}

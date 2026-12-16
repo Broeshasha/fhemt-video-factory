@@ -1,0 +1,110 @@
+{
+ "job": {
+  "id": "MIST-MC-MATH-001",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "math_ch02",
+  "module": "3004",
+  "misconception": "MC-MATH-001",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "out/3004/chapter_02/source.json#chapter.title",
+   "ar": "الدالتان الأسية واللوغاريتمية",
+   "en": "Exponential and logarithm functions"
+  },
+  "misconception": {
+   "source_id": "MC-MATH-001",
+   "skill_id": "M-EXP-01",
+   "mistake": {
+    "ar": "يجمع الأسس في مجموع: eᵃ + eᵇ = e^{a+b}",
+    "en": "adds exponents in a sum: eᵃ + eᵇ = e^{a+b}"
+   },
+   "fix": {
+    "ar": "القاعدة للجداء فقط: eᵃ × eᵇ = e^{a+b}؛ المجموع لا يُبسَّط هكذا.",
+    "en": "The rule is for a product: eᵃ × eᵇ = e^{a+b}; a sum does not simplify this way."
+   }
+  },
+  "skill": {
+   "source_id": "brain/math_ch02.json#skill_cards/M-EXP-01",
+   "skill_id": "M-EXP-01",
+   "short_title": {
+    "ar": "قواعد الدالة الأسية",
+    "en": "Exp rules"
+   },
+   "key_idea": {
+    "ar": "e⁰ = 1، eᵃ × eᵇ = e^{a+b}، eᵃ / eᵇ = e^{a−b}، e^{−a} = 1/eᵃ، (eᵃ)ⁿ = e^{na}. هذه القواعد للجداء والقسمة والقوة فقط، وليست للمجموع: eᵃ + eᵇ يبقى كما هو.",
+    "en": "e⁰ = 1, eᵃ × eᵇ = e^{a+b}, eᵃ / eᵇ = e^{a−b}, e^{−a} = 1/eᵃ, (eᵃ)ⁿ = e^{na}. These rules are for products, quotients and powers only, never for a sum: eᵃ + eᵇ stays as it is."
+   },
+   "hint": {
+    "ar": "اكتب العبارة جداء أو حاصل قسمة لقوى e، ثم اجمع الأسس أو اطرحها.",
+    "en": "Write everything as one product or quotient of powers of e, then add or subtract the exponents."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "بسّط A = (e^{2x} × e^{1−x}) / eˣ.",
+     "en": "Simplify A = (e^{2x} × e^{1−x}) / eˣ."
+    },
+    "steps": [
+     {
+      "ar": "الجداء: e^{2x} × e^{1−x} = e^{2x+1−x} = e^{x+1}.",
+      "en": "Product: e^{2x} × e^{1−x} = e^{2x+1−x} = e^{x+1}."
+     },
+     {
+      "ar": "القسمة: e^{x+1} / eˣ = e^{x+1−x} = e¹.",
+      "en": "Quotient: e^{x+1} / eˣ = e^{x+1−x} = e¹."
+     }
+    ],
+    "answer": {
+     "ar": "A = e",
+     "en": "A = e"
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "out/3004/chapter_02/extras.json#q_022",
+    "real_bac": false,
+    "prompt": {
+     "ar": "أي مساواة صحيحة من أجل كل عددين حقيقيين a > 0 و b > 0؟",
+     "en": "Which equality is true for all real numbers a > 0 and b > 0?"
+    },
+    "options": {
+     "ar": [
+      "eᵃ + eᵇ = e^{a+b}",
+      "ln(a + b) = ln a + ln b",
+      "eᵃeᵇ = e^{a+b}",
+      "ln(ab) = ln a × ln b"
+     ],
+     "en": [
+      "eᵃ + eᵇ = e^{a+b}",
+      "ln(a + b) = ln a + ln b",
+      "eᵃeᵇ = e^{a+b}",
+      "ln(ab) = ln a × ln b"
+     ]
+    },
+    "correct_index": 2,
+    "wrong_index_with_this_mistake": [
+     0
+    ],
+    "explanation": {
+     "ar": "الجداء في eˣ ↔ المجموع في الأس.",
+     "en": "Product of exponentials ↔ sum in the exponent."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "brain/math/bac_steps.json#3004/count/M-EXP-01",
+   "fact_en": "In our index of real bac papers for module 3004 (2008-2026, 1140 scored questions in total), 1 scored questions use skill M-EXP-01, in 1 different years (2010-2010).",
+   "count": 1,
+   "total_scored_questions": 1140,
+   "years_with_skill": 1,
+   "first_year": 2010,
+   "last_year": 2010
+  }
+ }
+}

@@ -1,0 +1,175 @@
+{
+ "job": {
+  "id": "MIST-3015-MC-MATH-162",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "tm/tm_ch05",
+  "module": "3015",
+  "chapter": "chapter_05",
+  "also_modules": [],
+  "misconception": "MC-MATH-162",
+  "quiz_options_using_it": 17,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3015/chapter_05/source.json#chapter.title",
+   "ar": "المتتاليات العددية",
+   "en": "Numerical sequences"
+  },
+  "misconception": {
+   "source_id": "tm/brain/misconceptions/math.json#MC-MATH-162",
+   "misconception_id": "MC-MATH-162",
+   "skill_id": "M-SEQ-03",
+   "mistake": {
+    "ar": "يحوّل متباينة خطأ: ينسى عملية (الجذر، إضافة عدد) أو لا يقلب الترتيب عند تربيع أعداد سالبة أو الضرب في سالب",
+    "en": "transforms an inequality wrongly: forgets an operation (square root, adding a number) or does not reverse the order when squaring negatives or multiplying by a negative"
+   },
+   "fix": {
+    "ar": "طبّق كل عملية على كل الأطراف: الجمع و √ والضرب في موجب تحفظ الترتيب؛ الضرب في سالب وتربيع السوالب يقلبانه.",
+    "en": "Apply each operation to every side: adding, √ and multiplying by a positive keep the order; multiplying by a negative and squaring negatives reverse it."
+   }
+  },
+  "skill": {
+   "source_id": "tm/brain/tm_ch05.json#skill_cards/M-SEQ-03",
+   "skill_id": "M-SEQ-03",
+   "short_title": {
+    "ar": "البرهان بالتراجع",
+    "en": "Proof by induction"
+   },
+   "key_idea": {
+    "ar": "خطوتان: التحقق من p(n₀)، ثم الوراثة: نفرض p(n) من أجل n كيفي ونبرهن p(n + 1). لحصر uₙ₊₁ = f(uₙ) مع f متزايدة: a < uₙ ≤ b ⇒ f(a) < uₙ₊₁ ≤ f(b)، ثم نقارن f(a) و f(b) بـ a و b.",
+    "en": "Two steps: check p(n₀), then heredity: assume p(n) for one arbitrary n and prove p(n + 1). To bound uₙ₊₁ = f(uₙ) with f increasing: a < uₙ ≤ b ⇒ f(a) < uₙ₊₁ ≤ f(b), then compare with a and b."
+   },
+   "hint": {
+    "ar": "ابدأ بالتحقق، ثم طبّق نفس العمليات على كل أطراف المتباينة.",
+    "en": "Start with the initial step, then apply the same operations to every side of the inequality."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "u₀ = 1 و uₙ₊₁ = √(uₙ + 6). برهن بالتراجع أن 0 < uₙ < 3 لكل n.",
+     "en": "u₀ = 1 and uₙ₊₁ = √(uₙ + 6). Prove by induction that 0 < uₙ < 3 for every n."
+    },
+    "steps": [
+     {
+      "ar": "التحقق: 0 < 1 < 3.",
+      "en": "Initial step: 0 < 1 < 3."
+     },
+     {
+      "ar": "الوراثة: 0 < uₙ < 3 ⇒ 6 < uₙ + 6 < 9 ⇒ √6 < uₙ₊₁ < 3.",
+      "en": "Heredity: 0 < uₙ < 3 ⇒ 6 < uₙ + 6 < 9 ⇒ √6 < uₙ₊₁ < 3."
+     },
+     {
+      "ar": "و √6 > 0، إذن 0 < uₙ₊₁ < 3.",
+      "en": "And √6 > 0, so 0 < uₙ₊₁ < 3."
+     }
+    ],
+    "answer": {
+     "ar": "0 < uₙ < 3 من أجل كل عدد طبيعي n.",
+     "en": "0 < uₙ < 3 for every natural number n."
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "tm/out/3015/chapter_05/extras.json#q_014",
+    "real_bac": false,
+    "prompt": {
+     "ar": "uₙ₊₁ = f(uₙ) حيث f متزايدة تماما على [−1;−1/2]، f(−1) = −1 و f(−1/2) = −7/13. من −1 < uₙ ≤ −1/2 نستنتج:",
+     "en": "uₙ₊₁ = f(uₙ) where f is strictly increasing on [−1;−1/2], f(−1) = −1 and f(−1/2) = −7/13. From −1 < uₙ ≤ −1/2 we get:"
+    },
+    "options": {
+     "ar": [
+      "−1 < uₙ₊₁ ≤ −7/13",
+      "−7/13 < uₙ₊₁ ≤ −1",
+      "uₙ₊₁ > −1/2",
+      "uₙ₊₁ ≤ −1"
+     ],
+     "en": [
+      "−1 < uₙ₊₁ ≤ −7/13",
+      "−7/13 < uₙ₊₁ ≤ −1",
+      "uₙ₊₁ > −1/2",
+      "uₙ₊₁ ≤ −1"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     2,
+     3
+    ],
+    "explanation": {
+     "ar": "f(−1) < f(uₙ) ≤ f(−1/2).",
+     "en": "f(−1) < f(uₙ) ≤ f(−1/2)."
+    }
+   },
+   {
+    "source_id": "tm/out/3015/chapter_05/extras.json#q_016",
+    "real_bac": false,
+    "prompt": {
+     "ar": "−2 ≤ vₙ < 0. إذن (vₙ)² ينتمي إلى:",
+     "en": "−2 ≤ vₙ < 0. Then (vₙ)² belongs to:"
+    },
+    "options": {
+     "ar": [
+      "[0;2[",
+      "[−4;0[",
+      "]0;4]",
+      "]0;2]"
+     ],
+     "en": [
+      "[0;2[",
+      "[−4;0[",
+      "]0;4]",
+      "]0;2]"
+     ]
+    },
+    "correct_index": 2,
+    "wrong_index_with_this_mistake": [
+     0,
+     1,
+     3
+    ],
+    "explanation": {
+     "ar": "التربيع يقلب الترتيب على الأعداد السالبة.",
+     "en": "Squaring reverses the order on negative numbers."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "tm/brain/math/bac_steps.json#3015/count/M-SEQ-03",
+   "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 13 scored questions use skill M-SEQ-03, in 8 different years (2018-2026).",
+   "count": 13,
+   "total_scored_questions": 494,
+   "years_with_skill": 8,
+   "first_year": 2018,
+   "last_year": 2026
+  },
+  "figures": [
+   {
+    "figure_id": "tm/out/3015/chapter_05/svg/fig_01_cobweb_2023.svg",
+    "title_en": "fig_01_cobweb_2023"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_05/svg/fig_04_arith_geom.svg",
+    "title_en": "fig_04_arith_geom"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_05/svg/fig_05_dominoes.svg",
+    "title_en": "fig_05_dominoes"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_05/svg/fig_07_qn.svg",
+    "title_en": "fig_07_qn"
+   }
+  ]
+ }
+}

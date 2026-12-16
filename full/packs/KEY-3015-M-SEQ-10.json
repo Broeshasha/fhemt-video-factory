@@ -1,0 +1,139 @@
+{
+ "job": {
+  "id": "KEY-3015-M-SEQ-10",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch05",
+  "module": "3015",
+  "chapter": "chapter_05",
+  "also_modules": [],
+  "skill": "M-SEQ-10",
+  "bac_count": 0,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "notebook"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3015/chapter_05/source.json#chapter.title",
+   "ar": "المتتاليات العددية",
+   "en": "Numerical sequences"
+  },
+  "skill": {
+   "source_id": "tm/brain/tm_ch05.json#skill_cards/M-SEQ-10",
+   "skill_id": "M-SEQ-10",
+   "short_title": {
+    "ar": "المتتاليتان المتجاورتان",
+    "en": "Adjacent sequences"
+   },
+   "key_idea": {
+    "ar": "(uₙ) و (vₙ) متجاورتان إذا كانت إحداهما متزايدة والأخرى متناقصة و lim(uₙ − vₙ) = 0. عندها تتقاربان نحو نفس النهاية λ مع uₙ ≤ λ ≤ vₙ. علاقة مثل uₙ + vₙ = c أو ℓ = f(ℓ) تعطي λ.",
+    "en": "(uₙ) and (vₙ) are adjacent if one is increasing, the other decreasing and lim(uₙ − vₙ) = 0. Then both converge to the same λ with uₙ ≤ λ ≤ vₙ. A relation such as uₙ + vₙ = c or ℓ = f(ℓ) gives λ."
+   },
+   "hint": {
+    "ar": "تحقق من الشروط الثلاثة، ثم مرّر علاقة إلى النهاية.",
+    "en": "Check the three conditions, then pass a relation to the limit."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "u₀ = 0، v₀ = 4، uₙ₊₁ = (1/2)uₙ + 1 و vₙ₊₁ = (1/2)vₙ + 1، (uₙ) متزايدة و (vₙ) متناقصة. بيّن أنهما متجاورتان وعيّن نهايتهما.",
+     "en": "u₀ = 0, v₀ = 4, uₙ₊₁ = (1/2)uₙ + 1 and vₙ₊₁ = (1/2)vₙ + 1, (uₙ) increasing and (vₙ) decreasing. Show they are adjacent and find their limit."
+    },
+    "steps": [
+     {
+      "ar": "vₙ₊₁ − uₙ₊₁ = (1/2)(vₙ − uₙ) إذن vₙ − uₙ = 4(1/2)ⁿ → 0.",
+      "en": "vₙ₊₁ − uₙ₊₁ = (1/2)(vₙ − uₙ), so vₙ − uₙ = 4(1/2)ⁿ → 0."
+     },
+     {
+      "ar": "متزايدة + متناقصة + الفرق → 0: متجاورتان.",
+      "en": "Increasing + decreasing + difference → 0: adjacent."
+     },
+     {
+      "ar": "ℓ = (1/2)ℓ + 1 ⇔ ℓ = 2.",
+      "en": "ℓ = (1/2)ℓ + 1 ⇔ ℓ = 2."
+     }
+    ],
+    "answer": {
+     "ar": "متجاورتان ونهايتهما المشتركة 2.",
+     "en": "Adjacent, with common limit 2."
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-179",
+    "misconception_id": "MC-MATH-179",
+    "skill_id": "M-SEQ-10",
+    "mistake": {
+     "ar": "يخطئ في تعريف التجاور: ينسى شرطا (متزايدة، متناقصة، الفرق → 0) أو يظن أن إشارة الفرق مهمة",
+     "en": "gets adjacency wrong: forgets a condition (increasing, decreasing, difference → 0) or thinks the sign of the difference matters"
+    },
+    "fix": {
+     "ar": "متجاورتان ⇔ إحداهما متزايدة والأخرى متناقصة و lim(uₙ − vₙ) = 0؛ وعندها تتقاربان نحو نفس النهاية.",
+     "en": "Adjacent ⇔ one increasing, the other decreasing and lim(uₙ − vₙ) = 0; then both converge to the same limit."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-180",
+    "misconception_id": "MC-MATH-180",
+    "skill_id": "M-SEQ-10",
+    "mistake": {
+     "ar": "يضع النهاية المشتركة في الجهة الخطأ (المتزايدة فوق λ)",
+     "en": "puts the common limit on the wrong side (the increasing sequence above λ)"
+    },
+    "fix": {
+     "ar": "uₙ (المتزايدة) ≤ λ ≤ vₙ (المتناقصة) من أجل كل n.",
+     "en": "uₙ (increasing) ≤ λ ≤ vₙ (decreasing) for every n."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-181",
+    "misconception_id": "MC-MATH-181",
+    "skill_id": "M-SEQ-10",
+    "mistake": {
+     "ar": "يحسب النهاية المشتركة خطأ (يأخذ c من uₙ + kvₙ = c دون حل ℓ + kℓ = c، أو يظن أن المتتاليتين تتقاطعان أو تتباعدان)",
+     "en": "computes the common limit wrongly (takes c from uₙ + kvₙ = c without solving ℓ + kℓ = c, or thinks the sequences cross or move apart)"
+    },
+    "fix": {
+     "ar": "نمرر العلاقة إلى النهاية: ℓ + kℓ = c ⇒ ℓ = c/(1 + k)؛ أو نحل ℓ = f(ℓ).",
+     "en": "Pass the relation to the limit: ℓ + kℓ = c ⇒ ℓ = c/(1 + k); or solve ℓ = f(ℓ)."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "tm/brain/math/bac_steps.json#3015/count/M-SEQ-10",
+   "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 0 scored questions use skill M-SEQ-10.",
+   "count": 0,
+   "total_scored_questions": 494,
+   "years_with_skill": 0,
+   "first_year": null,
+   "last_year": null
+  },
+  "real_bac_item": [],
+  "figures": [
+   {
+    "figure_id": "tm/out/3015/chapter_05/svg/fig_01_cobweb_2023.svg",
+    "title_en": "fig_01_cobweb_2023"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_05/svg/fig_04_arith_geom.svg",
+    "title_en": "fig_04_arith_geom"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_05/svg/fig_05_dominoes.svg",
+    "title_en": "fig_05_dominoes"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_05/svg/fig_07_qn.svg",
+    "title_en": "fig_07_qn"
+   }
+  ]
+ }
+}

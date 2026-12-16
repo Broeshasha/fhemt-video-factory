@@ -1,0 +1,206 @@
+{
+ "job": {
+  "id": "MIST-3016-MC-TECH-0087",
+  "kind": "mistake",
+  "subject": "tech",
+  "batch": "tm/civ_ch02",
+  "module": "3016",
+  "chapter": "chapter_02",
+  "also_modules": [],
+  "misconception": "MC-TECH-0087",
+  "quiz_options_using_it": 9,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3016/chapter_02/source.json#chapter.title",
+   "ar": "مقاومة المواد والتحريضات البسيطة",
+   "en": "Strength of materials and simple loadings"
+  },
+  "misconception": {
+   "source_id": "tm/brain/misconceptions/tech.json#MC-TECH-0087",
+   "misconception_id": "MC-TECH-0087",
+   "skill_id": "T-CIV-02-02",
+   "mistake": {
+    "ar": "يخطئ في مساحة المقطع (π·D² أو π·D/4 أو D بدل D/2، أنبوب بـ D − d)",
+    "en": "Gets the section area wrong (π·D², π·D/4, D instead of D/2, tube with D − d)"
+   },
+   "fix": {
+    "ar": "دائرة π·D²/4، أنبوب π(D² − d²)/4، مربع a²",
+    "en": "Circle π·D²/4, tube π(D² − d²)/4, square a²"
+   }
+  },
+  "skill": {
+   "source_id": "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-02",
+   "skill_id": "T-CIV-02-02",
+   "short_title": {
+    "ar": "الجهد N ومخطط σ",
+    "en": "Force N and σ diagram"
+   },
+   "key_idea": {
+    "ar": "في كل جزء: نقطع، نعزل جانبا واحدا، نرسم N خارجا من المقطع ونكتب ∑F/x = 0. N > 0 شد، N < 0 انضغاط. σ = N/S ثابت في كل جزء: مستطيل فوق المحور للشد وتحته للانضغاط.",
+    "en": "In each part: cut, isolate one side, draw N out of the section and write ∑F/x = 0. N > 0 tension, N < 0 compression. σ = N/S is constant per part: a rectangle above the axis for tension, below for compression."
+   },
+   "hint": {
+    "ar": "N يتغير فقط عند نقاط تطبيق القوى.",
+    "en": "N changes only where a force is applied."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "30 kN نحو اليسار ثم 50 kN نحو اليمين. أوجد N في الجزء الثاني.",
+     "en": "30 kN to the left, then 50 kN to the right. Find N in the second part."
+    },
+    "steps": [
+     {
+      "ar": "الجانب الأيسر: −30 + 50 + N = 0",
+      "en": "Left side: −30 + 50 + N = 0"
+     },
+     {
+      "ar": "N = −20 kN",
+      "en": "N = −20 kN"
+     }
+    ],
+    "answer": {
+     "ar": "N = −20 kN (انضغاط)",
+     "en": "N = −20 kN (compression)"
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "tm/out/3016/chapter_02/extras.json#q_a10",
+    "real_bac": false,
+    "prompt": {
+     "ar": "قضيب دائري قطره D = 20 mm يشده N = 31.4 kN. ما σ تقريبا (π = 3.14)؟",
+     "en": "A round bar of diameter D = 20 mm carries N = 31.4 kN in tension. What is σ approximately (π = 3.14)?"
+    },
+    "options": {
+     "ar": [
+      "1570 MPa",
+      "25 MPa",
+      "100 MPa"
+     ],
+     "en": [
+      "1570 MPa",
+      "25 MPa",
+      "100 MPa"
+     ]
+    },
+    "correct_index": 2,
+    "wrong_index_with_this_mistake": [
+     1,
+     0
+    ],
+    "explanation": {
+     "ar": "S = 3.14×20²/4 = 314 mm² ⇒ σ = 31400/314 = 100 MPa.",
+     "en": "S = 3.14×20²/4 = 314 mm² ⇒ σ = 31400/314 = 100 MPa."
+    }
+   },
+   {
+    "source_id": "tm/out/3016/chapter_02/extras.json#q_n05",
+    "real_bac": false,
+    "prompt": {
+     "ar": "قضيب دائري قطره D = 40 mm يحمل N = 60 kN. ما σ بالـ daN/cm² (π = 3.14)؟",
+     "en": "A round bar of diameter D = 40 mm carries N = 60 kN. What is σ in daN/cm² (π = 3.14)?"
+    },
+    "options": {
+     "ar": [
+      "477.71 daN/cm²",
+      "1910.83 daN/cm²",
+      "119.43 daN/cm²"
+     ],
+     "en": [
+      "477.71 daN/cm²",
+      "1910.83 daN/cm²",
+      "119.43 daN/cm²"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     2,
+     1
+    ],
+    "explanation": {
+     "ar": "σ = 4×60×10² / (3.14×4²) = 477.71 daN/cm².",
+     "en": "σ = 4×60×10² / (3.14×4²) = 477.71 daN/cm²."
+    }
+   }
+  ],
+  "bac_fact": null,
+  "figures": [
+   {
+    "figure_id": "tm/out/3016/chapter_02/svg/civ_2018_s1_a1_fig1.svg",
+    "title_en": "civ_2018_s1_a1_fig1"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_02/svg/civ_2018_s1_a1_sigma.svg",
+    "title_en": "civ_2018_s1_a1_sigma"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_02/svg/civ_2020_s1_a1_curve.svg",
+    "title_en": "civ_2020_s1_a1_curve"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_02/svg/civ_2021_s2_a1_fig1.svg",
+    "title_en": "civ_2021_s2_a1_fig1"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_02/svg/civ_2022_s1_a2_fig23.svg",
+    "title_en": "civ_2022_s1_a2_fig23"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_02/svg/civ_2024_s2_a1_fig1.svg",
+    "title_en": "civ_2024_s2_a1_fig1"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_02/svg/civ_2024_s2_a1_sigma.svg",
+    "title_en": "civ_2024_s2_a1_sigma"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_02/svg/civ_2026_s1_a1_fig1.svg",
+    "title_en": "civ_2026_s1_a1_fig1"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_02/svg/civ_2026_s1_a1_sigma.svg",
+    "title_en": "civ_2026_s1_a1_sigma"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_02/svg/civ_ch02_cut.svg",
+    "title_en": "civ_ch02_cut"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_02/svg/civ_ch02_ex_bar.svg",
+    "title_en": "civ_ch02_ex_bar"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_02/svg/civ_ch02_loadings.svg",
+    "title_en": "civ_ch02_loadings"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_02/svg/civ_ch02_ps1_bar.svg",
+    "title_en": "civ_ch02_ps1_bar"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_02/svg/civ_ch02_ps2_pin.svg",
+    "title_en": "civ_ch02_ps2_pin"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_02/svg/civ_ch02_shear.svg",
+    "title_en": "civ_ch02_shear"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_02/svg/civ_ch02_tensile.svg",
+    "title_en": "civ_ch02_tensile"
+   }
+  ]
+ }
+}

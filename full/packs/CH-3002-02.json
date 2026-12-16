@@ -1,0 +1,352 @@
+{
+ "job": {
+  "id": "CH-3002-02",
+  "kind": "chapter",
+  "subject": "phy",
+  "batch": "v2/phy_ch02",
+  "module": "3002",
+  "chapter": "chapter_02",
+  "also_modules": [
+   "3012"
+  ],
+  "example_skill": "P-RC-02",
+  "styles": [
+   "math_motion",
+   "big_numbers",
+   "whiteboard"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   120
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3002/chapter_02/source.json#chapter.title",
+   "ar": "دراسة ظواهر كهربائية",
+   "en": "Electrical phenomena (RC and RL circuits)"
+  },
+  "chapter_short_title": {
+   "ar": "الظواهر الكهربائية RC و RL",
+   "en": "RC and RL circuits"
+  },
+  "skills_in_programme_order": [
+   {
+    "source_id": "v2/brain/phy_ch02.json#skill_cards/P-RC-01",
+    "skill_id": "P-RC-01",
+    "short_title": {
+     "ar": "المكثفة: q = C·u",
+     "en": "Capacitor: q = C·u"
+    },
+    "key_idea": {
+     "ar": "لبوسا المكثفة يحملان +q و −q، و q = C·u_C (C بالفاراد). شدة التيار i = dq/dt = C·du_C/dt في اصطلاح المستقبل. الإلكترونات تنتقل عبر الدارة ولا تعبر العازل.",
+     "en": "The plates carry +q and −q, with q = C·u_C (C in farads). The current is i = dq/dt = C·du_C/dt (receiver convention). Electrons move through the circuit, never through the insulator."
+    }
+   },
+   {
+    "source_id": "v2/brain/phy_ch02.json#skill_cards/P-RC-02",
+    "skill_id": "P-RC-02",
+    "short_title": {
+     "ar": "معادلة الشحن",
+     "en": "Charging equation"
+    },
+    "key_idea": {
+     "ar": "قانون جمع التوترات u_R + u_C = E مع u_R = R·i = RC·du_C/dt يعطي RC·du_C/dt + u_C = E، أي du_C/dt + u_C/RC = E/RC. بالشحنة: dq/dt + q/RC = E/R.",
+     "en": "The voltage law u_R + u_C = E with u_R = R·i = RC·du_C/dt gives RC·du_C/dt + u_C = E, i.e. du_C/dt + u_C/RC = E/RC. With the charge: dq/dt + q/RC = E/R."
+    }
+   },
+   {
+    "source_id": "v2/brain/phy_ch02.json#skill_cards/P-RC-03",
+    "skill_id": "P-RC-03",
+    "short_title": {
+     "ar": "حل الشحن",
+     "en": "Charging solution"
+    },
+    "key_idea": {
+     "ar": "u_C = E(1 − e^{−t/RC}). u_C مستمر: u_C(0) = 0، فالتيار يبدأ أعظميا i(0) = E/R ثم يتناقص i = (E/R)e^{−t/RC}. في النظام الدائم u_C = E و i = 0.",
+     "en": "u_C = E(1 − e^{−t/RC}). u_C is continuous: u_C(0) = 0, so the current starts at i(0) = E/R and then falls, i = (E/R)e^{−t/RC}. In the steady state u_C = E and i = 0."
+    }
+   },
+   {
+    "source_id": "v2/brain/phy_ch02.json#skill_cards/P-RC-04",
+    "skill_id": "P-RC-04",
+    "short_title": {
+     "ar": "ثابت الزمن τ = RC",
+     "en": "Time constant τ = RC"
+    },
+    "key_idea": {
+     "ar": "τ = RC بالثانية. عند t = τ: u_C = 0,63 E في الشحن و 0,37 E في التفريغ؛ مماس المنحنى عند 0 يقطع المقارب عند τ. النظام الانتقالي ≈ 5τ. كلما كبر R أو C كان الشحن أبطأ.",
+     "en": "τ = RC in seconds. At t = τ: u_C = 0.63 E when charging, 0.37 E when discharging; the tangent at 0 meets the asymptote at τ. The transient lasts ≈ 5τ. Larger R or C = slower."
+    }
+   },
+   {
+    "source_id": "v2/brain/phy_ch02.json#skill_cards/P-RC-05",
+    "skill_id": "P-RC-05",
+    "short_title": {
+     "ar": "تفريغ المكثفة",
+     "en": "Discharging"
+    },
+    "key_idea": {
+     "ar": "دون مولد: RC·du_C/dt + u_C = 0، و u_C = E·e^{−t/RC} يبدأ من E ويتناقص نحو 0. بنفس توجيه الشحن q تتناقص فـ i = dq/dt < 0.",
+     "en": "No generator: RC·du_C/dt + u_C = 0, and u_C = E·e^{−t/RC} starts at E and tends to 0. With the charging orientation q decreases, so i = dq/dt < 0."
+    }
+   },
+   {
+    "source_id": "v2/brain/phy_ch02.json#skill_cards/P-RC-06",
+    "skill_id": "P-RC-06",
+    "short_title": {
+     "ar": "طاقة المكثفة",
+     "en": "Capacitor energy"
+    },
+    "key_idea": {
+     "ar": "E_C = ½·C·u_C² = q²/(2C). المكثفة تحتفظ بطاقتها بعد فصل المولد؛ في التفريغ تتحول حرارة (فعل جول). E_C تتناقص بثابت زمن τ/2.",
+     "en": "E_C = ½·C·u_C² = q²/(2C). A capacitor keeps its energy when unplugged; in a discharge it becomes heat (Joule effect). E_C decays with time constant τ/2."
+    }
+   },
+   {
+    "source_id": "v2/brain/phy_ch02.json#skill_cards/P-RL-01",
+    "skill_id": "P-RL-01",
+    "short_title": {
+     "ar": "الوشيعة واستمرارية i",
+     "en": "Coil, continuity of i"
+    },
+    "key_idea": {
+     "ar": "u_b = L·di/dt + r·i. الوشيعة تمانع تغير التيار: i مستمر، فعند الغلق i(0) = 0 و u_b(0) = E. في النظام الدائم di/dt = 0: الوشيعة ناقل أومي مقاومته r (سلك إذا كانت مثالية).",
+     "en": "u_b = L·di/dt + r·i. A coil opposes changes of the current: i is continuous, so at closing i(0) = 0 and u_b(0) = E. In the steady state di/dt = 0: the coil is a resistor r (a wire if ideal)."
+    }
+   },
+   {
+    "source_id": "v2/brain/phy_ch02.json#skill_cards/P-RL-02",
+    "skill_id": "P-RL-02",
+    "short_title": {
+     "ar": "الدارة RL: المعادلة والحل",
+     "en": "RL: equation, solution"
+    },
+    "key_idea": {
+     "ar": "L·di/dt + (R + r)·i = E، أي di/dt + ((R + r)/L)·i = E/L. الحل i = I0(1 − e^{−t/τ}) مع I0 = E/(R + r) في النظام الدائم.",
+     "en": "L·di/dt + (R + r)·i = E, i.e. di/dt + ((R + r)/L)·i = E/L. Solution i = I0(1 − e^{−t/τ}) with I0 = E/(R + r) in the steady state."
+    }
+   },
+   {
+    "source_id": "v2/brain/phy_ch02.json#skill_cards/P-RL-03",
+    "skill_id": "P-RL-03",
+    "short_title": {
+     "ar": "ثابت الزمن τ = L/(R + r)",
+     "en": "Time constant L/(R + r)"
+    },
+    "key_idea": {
+     "ar": "τ = L/(R + r) بالثانية. نواة حديدية تزيد L فيزيد τ؛ زيادة R تنقص τ (عكس الدارة RC حيث τ = RC يزداد مع R). نقرأ τ عند i = 0,63 I0.",
+     "en": "τ = L/(R + r) in seconds. An iron core increases L, so τ grows; a larger R makes τ smaller (unlike RC, where τ = RC grows with R). Read τ where i = 0.63 I0."
+    }
+   },
+   {
+    "source_id": "v2/brain/phy_ch02.json#skill_cards/P-RL-04",
+    "skill_id": "P-RL-04",
+    "short_title": {
+     "ar": "طاقة الوشيعة",
+     "en": "Coil energy"
+    },
+    "key_idea": {
+     "ar": "E_b = ½·L·i²؛ أعظمها ½·L·I0² في النظام الدائم. عند قطع التيار تحرر الوشيعة هذه الطاقة (شرارة بين طرفي القاطعة).",
+     "en": "E_b = ½·L·i²; its maximum ½·L·I0² is reached in the steady state. When the current is cut, the coil releases this energy (a spark at the switch)."
+    }
+   }
+  ],
+  "bac_facts": [
+   {
+    "source_id": "v2/brain/phy/bac_steps.json#3002/count/P-RC-01",
+    "fact_en": "In our index of real bac papers for module 3002 (SE Physics, 2008-2026, 1327 scored questions in total), 37 scored questions use skill P-RC-01, in 15 different years (2008-2026).",
+    "count": 37,
+    "total_scored_questions": 1327,
+    "years_with_skill": 15,
+    "first_year": 2008,
+    "last_year": 2026
+   },
+   {
+    "source_id": "v2/brain/phy/bac_steps.json#3002/count/P-RC-02",
+    "fact_en": "In our index of real bac papers for module 3002 (SE Physics, 2008-2026, 1327 scored questions in total), 71 scored questions use skill P-RC-02, in 16 different years (2008-2026).",
+    "count": 71,
+    "total_scored_questions": 1327,
+    "years_with_skill": 16,
+    "first_year": 2008,
+    "last_year": 2026
+   },
+   {
+    "source_id": "v2/brain/phy/bac_steps.json#3002/count/P-RC-03",
+    "fact_en": "In our index of real bac papers for module 3002 (SE Physics, 2008-2026, 1327 scored questions in total), 30 scored questions use skill P-RC-03, in 14 different years (2008-2025).",
+    "count": 30,
+    "total_scored_questions": 1327,
+    "years_with_skill": 14,
+    "first_year": 2008,
+    "last_year": 2025
+   },
+   {
+    "source_id": "v2/brain/phy/bac_steps.json#3002/count/P-RC-04",
+    "fact_en": "In our index of real bac papers for module 3002 (SE Physics, 2008-2026, 1327 scored questions in total), 49 scored questions use skill P-RC-04, in 16 different years (2008-2026).",
+    "count": 49,
+    "total_scored_questions": 1327,
+    "years_with_skill": 16,
+    "first_year": 2008,
+    "last_year": 2026
+   },
+   {
+    "source_id": "v2/brain/phy/bac_steps.json#3002/count/P-RC-05",
+    "fact_en": "In our index of real bac papers for module 3002 (SE Physics, 2008-2026, 1327 scored questions in total), 22 scored questions use skill P-RC-05, in 12 different years (2011-2026).",
+    "count": 22,
+    "total_scored_questions": 1327,
+    "years_with_skill": 12,
+    "first_year": 2011,
+    "last_year": 2026
+   },
+   {
+    "source_id": "v2/brain/phy/bac_steps.json#3002/count/P-RC-06",
+    "fact_en": "In our index of real bac papers for module 3002 (SE Physics, 2008-2026, 1327 scored questions in total), 17 scored questions use skill P-RC-06, in 8 different years (2009-2025).",
+    "count": 17,
+    "total_scored_questions": 1327,
+    "years_with_skill": 8,
+    "first_year": 2009,
+    "last_year": 2025
+   },
+   {
+    "source_id": "v2/brain/phy/bac_steps.json#3002/count/P-RL-01",
+    "fact_en": "In our index of real bac papers for module 3002 (SE Physics, 2008-2026, 1327 scored questions in total), 45 scored questions use skill P-RL-01, in 10 different years (2008-2026).",
+    "count": 45,
+    "total_scored_questions": 1327,
+    "years_with_skill": 10,
+    "first_year": 2008,
+    "last_year": 2026
+   },
+   {
+    "source_id": "v2/brain/phy/bac_steps.json#3002/count/P-RL-02",
+    "fact_en": "In our index of real bac papers for module 3002 (SE Physics, 2008-2026, 1327 scored questions in total), 36 scored questions use skill P-RL-02, in 10 different years (2008-2026).",
+    "count": 36,
+    "total_scored_questions": 1327,
+    "years_with_skill": 10,
+    "first_year": 2008,
+    "last_year": 2026
+   },
+   {
+    "source_id": "v2/brain/phy/bac_steps.json#3002/count/P-RL-03",
+    "fact_en": "In our index of real bac papers for module 3002 (SE Physics, 2008-2026, 1327 scored questions in total), 24 scored questions use skill P-RL-03, in 10 different years (2008-2026).",
+    "count": 24,
+    "total_scored_questions": 1327,
+    "years_with_skill": 10,
+    "first_year": 2008,
+    "last_year": 2026
+   },
+   {
+    "source_id": "v2/brain/phy/bac_steps.json#3002/count/P-RL-04",
+    "fact_en": "In our index of real bac papers for module 3002 (SE Physics, 2008-2026, 1327 scored questions in total), 6 scored questions use skill P-RL-04, in 6 different years (2008-2020).",
+    "count": 6,
+    "total_scored_questions": 1327,
+    "years_with_skill": 6,
+    "first_year": 2008,
+    "last_year": 2020
+   }
+  ],
+  "one_worked_example": {
+   "source_id": "v2/brain/phy_ch02.json#skill_cards/P-RC-02",
+   "skill_id": "P-RC-02",
+   "short_title": {
+    "ar": "معادلة الشحن",
+    "en": "Charging equation"
+   },
+   "key_idea": {
+    "ar": "قانون جمع التوترات u_R + u_C = E مع u_R = R·i = RC·du_C/dt يعطي RC·du_C/dt + u_C = E، أي du_C/dt + u_C/RC = E/RC. بالشحنة: dq/dt + q/RC = E/R.",
+    "en": "The voltage law u_R + u_C = E with u_R = R·i = RC·du_C/dt gives RC·du_C/dt + u_C = E, i.e. du_C/dt + u_C/RC = E/RC. With the charge: dq/dt + q/RC = E/R."
+   },
+   "hint": {
+    "ar": "اكتب u_R بدلالة المتغير المطلوب ثم اقسم كل الحدود.",
+    "en": "Write u_R with the requested variable, then divide every term."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "مكثفة C = 100 µF تُشحن عبر R = 1 kΩ بمولد E = 6 V. أوجد α و β في du_C/dt + α·u_C = β.",
+     "en": "C = 100 µF charges through R = 1 kΩ from E = 6 V. Find α and β in du_C/dt + α·u_C = β."
+    },
+    "steps": [
+     {
+      "ar": "RC = 10³ × 10⁻⁴ = 0,1 s.",
+      "en": "RC = 10³ × 10⁻⁴ = 0.1 s."
+     },
+     {
+      "ar": "α = 1/RC = 10 s⁻¹ و β = E/RC = 60 V/s.",
+      "en": "α = 1/RC = 10 s⁻¹ and β = E/RC = 60 V/s."
+     }
+    ],
+    "answer": {
+     "ar": "α = 10 s⁻¹ ، β = 60 V/s",
+     "en": "α = 10 s⁻¹; β = 60 V/s"
+    }
+   }
+  },
+  "real_bac_item": [],
+  "figures": [
+   {
+    "figure_id": "v2/out/3002/chapter_02/svg/ch02_bac2010_uc.svg",
+    "title_en": "ch02_bac2010_uc"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_02/svg/ch02_bac2012_u.svg",
+    "title_en": "ch02_bac2012_u"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_02/svg/ch02_bac2015_uc.svg",
+    "title_en": "ch02_bac2015_uc"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_02/svg/ch02_bac2022_q.svg",
+    "title_en": "ch02_bac2022_q"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_02/svg/ch02_bac2026_tauL.svg",
+    "title_en": "ch02_bac2026_tauL"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_02/svg/ch02_bac2026_tauR.svg",
+    "title_en": "ch02_bac2026_tauR"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_02/svg/ch02_capacitor.svg",
+    "title_en": "ch02_capacitor"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_02/svg/ch02_charge.svg",
+    "title_en": "ch02_charge"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_02/svg/ch02_coil_ub.svg",
+    "title_en": "ch02_coil_ub"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_02/svg/ch02_discharge.svg",
+    "title_en": "ch02_discharge"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_02/svg/ch02_discharge_circuit.svg",
+    "title_en": "ch02_discharge_circuit"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_02/svg/ch02_energy.svg",
+    "title_en": "ch02_energy"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_02/svg/ch02_rc_circuit.svg",
+    "title_en": "ch02_rc_circuit"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_02/svg/ch02_rl_circuit.svg",
+    "title_en": "ch02_rl_circuit"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_02/svg/ch02_rl_rise.svg",
+    "title_en": "ch02_rl_rise"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_02/svg/ch02_tau_three.svg",
+    "title_en": "ch02_tau_three"
+   }
+  ]
+ }
+}

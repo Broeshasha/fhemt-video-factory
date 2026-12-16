@@ -1,0 +1,162 @@
+{
+ "job": {
+  "id": "MIST-3015-MC-MATH-217",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "tm/tm_ch09",
+  "module": "3015",
+  "chapter": "chapter_09",
+  "also_modules": [],
+  "misconception": "MC-MATH-217",
+  "quiz_options_using_it": 17,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3015/chapter_09/source.json#chapter.title",
+   "ar": "الاحتمالات",
+   "en": "Probability"
+  },
+  "misconception": {
+   "source_id": "tm/brain/misconceptions/math.json#MC-MATH-217",
+   "misconception_id": "MC-MATH-217",
+   "skill_id": "M-PROB-04",
+   "mistake": {
+    "ar": "يختار نموذج العد الخطأ: Cₙᵖ لسحب على التوالي، Aₙᵖ لسحب في آن واحد، أو ينسى التكرار مع الإرجاع (nᵖ)",
+    "en": "uses the wrong counting model: Cₙᵖ for successive draws, Aₙᵖ for a draw at once, or forgets repetition with replacement (nᵖ)"
+   },
+   "fix": {
+    "ar": "في آن واحد ← Cₙᵖ؛ على التوالي دون إرجاع ← Aₙᵖ؛ على التوالي مع الإرجاع ← nᵖ.",
+    "en": "At once → Cₙᵖ; successively without replacement → Aₙᵖ; successively with replacement → nᵖ."
+   }
+  },
+  "skill": {
+   "source_id": "tm/brain/tm_ch09.json#skill_cards/M-PROB-04",
+   "skill_id": "M-PROB-04",
+   "short_title": {
+    "ar": "القوائم والترتيبات",
+    "en": "Lists and arrangements"
+   },
+   "key_idea": {
+    "ar": "على التوالي مع الإرجاع: nᵖ قائمة. على التوالي دون إرجاع: Aₙᵖ = n(n − 1)...(n − p + 1) = n!/(n − p)!. ترتيب كل العناصر: n! ، و 0! = 1.",
+    "en": "Successively with replacement: nᵖ lists. Successively without replacement: Aₙᵖ = n(n − 1)...(n − p + 1) = n!/(n − p)!. All elements in order: n!, and 0! = 1."
+   },
+   "hint": {
+    "ar": "هل الترتيب مهم؟ هل التكرار ممكن؟",
+    "en": "Does order matter? Is repetition possible?"
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "رمز من 4 أرقام (0 إلى 9). كم رمزا ممكنا؟ وكم رمزا أرقامه مختلفة مثنى مثنى؟",
+     "en": "A code of 4 digits (0 to 9). How many codes? How many with pairwise different digits?"
+    },
+    "steps": [
+     {
+      "ar": "مع التكرار: 10⁴ = 10000.",
+      "en": "With repetition: 10⁴ = 10000."
+     },
+     {
+      "ar": "دون تكرار: A₁₀⁴ = 10 × 9 × 8 × 7 = 5040.",
+      "en": "Without repetition: A₁₀⁴ = 10 × 9 × 8 × 7 = 5040."
+     }
+    ],
+    "answer": {
+     "ar": "10000 ; 5040",
+     "en": "10000 ; 5040"
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "tm/out/3015/chapter_09/extras.json#q_011",
+    "real_bac": false,
+    "prompt": {
+     "ar": "نسحب 3 كريات من 10 على التوالي دون إرجاع. عدد الحالات:",
+     "en": "We draw 3 balls out of 10 successively without replacement. The number of cases:"
+    },
+    "options": {
+     "ar": [
+      "720",
+      "1000",
+      "120",
+      "30"
+     ],
+     "en": [
+      "720",
+      "1000",
+      "120",
+      "30"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     1,
+     2
+    ],
+    "explanation": {
+     "ar": "A₁₀³ = 10 × 9 × 8.",
+     "en": "A₁₀³ = 10 × 9 × 8."
+    }
+   },
+   {
+    "source_id": "tm/out/3015/chapter_09/extras.json#q_012",
+    "real_bac": false,
+    "prompt": {
+     "ar": "نختار عشوائيا رئيسا ونائبا له من بين 3 رجال و 5 نساء. عدد اللجان الممكنة:",
+     "en": "We choose at random a president and a vice-president from 3 men and 5 women. The number of possible committees:"
+    },
+    "options": {
+     "ar": [
+      "56",
+      "28",
+      "64",
+      "15"
+     ],
+     "en": [
+      "56",
+      "28",
+      "64",
+      "15"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     1,
+     2
+    ],
+    "explanation": {
+     "ar": "A₈² = 56.",
+     "en": "A₈² = 56."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "tm/brain/math/bac_steps.json#3015/count/M-PROB-04",
+   "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 5 scored questions use skill M-PROB-04, in 4 different years (2020-2026).",
+   "count": 5,
+   "total_scored_questions": 494,
+   "years_with_skill": 4,
+   "first_year": 2020,
+   "last_year": 2026
+  },
+  "figures": [
+   {
+    "figure_id": "tm/out/3015/chapter_09/svg/fig_02_arrangements_tree.svg",
+    "title_en": "fig_02_arrangements_tree"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_09/svg/fig_03_pascal.svg",
+    "title_en": "fig_03_pascal"
+   }
+  ]
+ }
+}

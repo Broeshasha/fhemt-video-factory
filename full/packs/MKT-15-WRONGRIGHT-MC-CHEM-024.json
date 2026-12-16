@@ -1,0 +1,145 @@
+{
+ "job": {
+  "id": "MKT-15-WRONGRIGHT-MC-CHEM-024",
+  "kind": "mkt_wrong_right",
+  "subject": "chem",
+  "batch": "v2/chem_ch01",
+  "module": "3003",
+  "chapter": "chapter_01",
+  "misconception": "MC-CHEM-024",
+  "styles": [
+   "wrong_right",
+   "kinetic",
+   "big_numbers"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   15,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3003/chapter_01/source.json#chapter.title",
+   "ar": "المتابعة الزمنية لتحول كيميائي في وسط مائي",
+   "en": "Monitoring a chemical transformation in aqueous medium over time"
+  },
+  "misconception": {
+   "source_id": "v2/brain/misconceptions/chem.json#MC-CHEM-024",
+   "misconception_id": "MC-CHEM-024",
+   "skill_id": "C-KIN-09",
+   "mistake": {
+    "ar": "يقرأ \\(t_{1/2}\\) عند قيمة خاطئة (\\(x_{max}/2\\)، القيمة النهائية، الربع، أو نصف القيمة الابتدائية)",
+    "en": "reads t1/2 at a wrong value (x_max/2, the final value, a quarter, or half the initial value)"
+   },
+   "fix": {
+    "ar": "نقرأ عند منتصف القيمتين الابتدائية والنهائية لمقدار تآلفي في x.",
+    "en": "Read at the middle of the initial and final values of a quantity affine in x."
+   }
+  },
+  "skill": {
+   "source_id": "v2/brain/chem_ch01.json#skill_cards/C-KIN-09",
+   "skill_id": "C-KIN-09",
+   "short_title": {
+    "ar": "زمن نصف التفاعل",
+    "en": "Half-reaction time"
+   },
+   "key_idea": {
+    "ar": "\\(t_{1/2}\\) هو الزمن اللازم ليبلغ التقدم نصف قيمته النهائية \\(x_f/2\\) (لا نصف المدة، ولا \\(x_{max}/2\\) إن لم يكن تاما). على منحنى مقدار تآلفي في x نقرأه عند منتصف قيمتيه الابتدائية والنهائية.",
+    "en": "t1/2 is the time for the progress to reach half its final value x_f/2 (not half the duration, nor x_max/2 if incomplete). On any quantity affine in x, read it at the middle of its initial and final values."
+   },
+   "hint": {
+    "ar": "احسب منتصف القيمتين الابتدائية والنهائية ثم أسقط على محور الزمن.",
+    "en": "Compute the middle of the initial and final values, then project on the time axis."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "\\(\\sigma_0 = 0{,}43\\,\\mathrm{S/m}\\) و \\(\\sigma_f = 0{,}14\\,\\mathrm{S/m}\\). عند أي قيمة لـ σ نقرأ \\(t_{1/2}\\)؟",
+     "en": "σ0 = 0.43 S/m and σf = 0.14 S/m. At which σ do we read t1/2?"
+    },
+    "steps": [
+     {
+      "ar": "σ تآلفية في x، و \\(x(t_{1/2}) = x_f/2\\).",
+      "en": "σ is affine in x and x(t1/2) = x_f/2."
+     },
+     {
+      "ar": "\\(\\sigma = (0{,}43 + 0{,}14)/2 = 0{,}285\\,\\mathrm{S/m}\\).",
+      "en": "σ = (0.43 + 0.14)/2 = 0.285 S/m."
+     }
+    ],
+    "answer": {
+     "ar": "0,285 S/m",
+     "en": "0.285 S/m"
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "v2/out/3003/chapter_01/extras.json#q_014",
+    "real_bac": false,
+    "prompt": {
+     "ar": "زمن نصف التفاعل \\(t_{1/2}\\) هو الزمن اللازم لكي:",
+     "en": "The half-reaction time \\(t_{1/2}\\) is the time needed for:"
+    },
+    "options": {
+     "ar": [
+      "يصل التقدم إلى نصف قيمته النهائية",
+      "ينتهي نصف المدة الكلية",
+      "يُستهلك نصف كل المتفاعلات"
+     ],
+     "en": [
+      "the progress to reach half its final value",
+      "half the total duration to pass",
+      "half of every reactant to be used"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     2
+    ],
+    "explanation": {
+     "ar": "التعريف الرسمي يتكلم عن التقدم. «نصف المدة» هو الفخ الأشهر.",
+     "en": "The official definition is about the progress. 'Half the duration' is the classic trap."
+    }
+   },
+   {
+    "source_id": "v2/out/3003/chapter_01/extras.json#q_015",
+    "real_bac": false,
+    "prompt": {
+     "ar": "الألمنيوم يتفاعل مع حمض كلور الماء، والتركيز \\([\\mathrm{Al}^{3+}]\\) (منعدم في البداية) يبلغ \\([\\mathrm{Al}^{3+}]_{f}=10\\times 10^{-2}\\,\\mathrm{mol/L}\\) في النهاية. عند أي تركيز نقرأ \\(t_{1/2}\\) على المنحنى \\([\\mathrm{Al}^{3+}](t)\\)؟",
+     "en": "Aluminium reacts with hydrochloric acid and \\([\\mathrm{Al}^{3+}]\\) (zero at the start) reaches \\([\\mathrm{Al}^{3+}]_{f}=10\\times 10^{-2}\\,\\mathrm{mol/L}\\) at the end. At which concentration do we read \\(t_{1/2}\\) on the \\([\\mathrm{Al}^{3+}](t)\\) curve?"
+    },
+    "options": {
+     "ar": [
+      "\\(5\\times 10^{-2}\\,\\mathrm{mol/L}\\)",
+      "\\(10\\times 10^{-2}\\,\\mathrm{mol/L}\\)",
+      "\\(2{,}5\\times 10^{-2}\\,\\mathrm{mol/L}\\)"
+     ],
+     "en": [
+      "\\(5\\times 10^{-2}\\,\\mathrm{mol/L}\\)",
+      "\\(10\\times 10^{-2}\\,\\mathrm{mol/L}\\)",
+      "\\(2.5\\times 10^{-2}\\,\\mathrm{mol/L}\\)"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     1,
+     2
+    ],
+    "explanation": {
+     "ar": "\\([\\mathrm{Al}^{3+}]\\) متناسب مع \\(x\\): نصف القيمة النهائية \\(5\\times 10^{-2}\\,\\mathrm{mol/L}\\)، ثم \\(t_{1/2}=1{,}4\\,\\mathrm{min}\\) (2024).",
+     "en": "\\([\\mathrm{Al}^{3+}]\\propto x\\): half the final value is \\(5\\times 10^{-2}\\,\\mathrm{mol/L}\\), then \\(t_{1/2}=1.4\\,\\mathrm{min}\\) (2024)."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/chem/bac_steps.json#3003/count/C-KIN-09",
+   "fact_en": "In our index of real bac papers for module 3003 (SE Chemistry, 2008-2026, 531 scored questions in total), 23 scored questions use skill C-KIN-09, in 14 different years (2008-2024).",
+   "count": 23,
+   "total_scored_questions": 531,
+   "years_with_skill": 14,
+   "first_year": 2008,
+   "last_year": 2024
+  }
+ }
+}

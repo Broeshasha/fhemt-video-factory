@@ -1,0 +1,228 @@
+{
+ "job": {
+  "id": "KEY-3004-M-DER-01",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch01",
+  "module": "3004",
+  "chapter": "chapter_01",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-DER-01",
+  "bac_count": 5,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3004/chapter_01/source.json#chapter.title",
+   "ar": "الدوال العددية: الاشتقاقية والاستمرارية",
+   "en": "Numerical functions: differentiability and continuity"
+  },
+  "skill": {
+   "source_id": "v2/brain/math_ch01.json#skill_cards/M-DER-01",
+   "skill_id": "M-DER-01",
+   "short_title": {
+    "ar": "العدد المشتق",
+    "en": "Derivative number"
+   },
+   "key_idea": {
+    "ar": "f تقبل الاشتقاق عند a إذا كانت نهاية (f(a + h) − f(a))/h عددا حقيقيا f′(a). نهايتان مختلفتان يمينا ويسارا: نقطة زاوية. نهاية لانهائية: نصف مماس عمودي. الاشتقاق ⇒ الاستمرار، والعكس خطأ.",
+    "en": "f is differentiable at a if (f(a + h) − f(a))/h has a real limit f′(a). Two different side limits: corner point. Infinite limit: vertical half-tangent. Differentiable ⇒ continuous, not the converse."
+   },
+   "hint": {
+    "ar": "احسب نهاية المعدل من كل جهة ثم فسّر النتيجة بيانيا.",
+    "en": "Compute the limit of the rate on each side, then interpret it graphically."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "f(x) = |x| + 4/(x + 1). هل f تقبل الاشتقاق عند 0؟",
+     "en": "f(x) = |x| + 4/(x + 1). Is f differentiable at 0?"
+    },
+    "steps": [
+     {
+      "ar": "(f(h) − f(0))/h = |h|/h − 4/(h + 1).",
+      "en": "(f(h) − f(0))/h = |h|/h − 4/(h + 1)."
+     },
+     {
+      "ar": "لما h → 0⁺: 1 − 4 = −3؛ لما h → 0⁻: −1 − 4 = −5.",
+      "en": "As h → 0⁺: 1 − 4 = −3; as h → 0⁻: −1 − 4 = −5."
+     }
+    ],
+    "answer": {
+     "ar": "لا: −3 ≠ −5، النقطة (0;4) نقطة زاوية (و f مستمرة عند 0).",
+     "en": "No: −3 ≠ −5, the point (0;4) is a corner point (f is continuous at 0)."
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-074",
+    "misconception_id": "MC-MATH-074",
+    "skill_id": "M-DER-01",
+    "mistake": {
+     "ar": "يأخذ متوسط المعدلين يمينا ويسارا، أو يظن أن الاستمرار يستلزم قابلية الاشتقاق",
+     "en": "averages the left and right rates, or thinks continuous ⇒ differentiable"
+    },
+    "fix": {
+     "ar": "نهايتان مختلفتان للمعدل ⇒ غير قابلة للاشتقاق (نقطة زاوية)؛ الاستمرار وحده لا يكفي.",
+     "en": "Different side limits of the rate ⇒ not differentiable (corner point); continuity alone is not enough."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-075",
+    "misconception_id": "MC-MATH-075",
+    "skill_id": "M-DER-01",
+    "mistake": {
+     "ar": "يخلط العلاقة بين الاستمرار والاشتقاق (يظن أن عدم الاشتقاق يعني عدم الاستمرار، أو أن دالة قابلة للاشتقاق قد لا تكون مستمرة)",
+     "en": "mixes up the link between continuity and differentiability (not differentiable ⇒ not continuous, or differentiable but not continuous)"
+    },
+    "fix": {
+     "ar": "قابلة للاشتقاق ⇒ مستمرة؛ العكس خطأ (|x| عند 0).",
+     "en": "Differentiable ⇒ continuous; the converse is false (|x| at 0)."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-076",
+    "misconception_id": "MC-MATH-076",
+    "skill_id": "M-DER-01",
+    "mistake": {
+     "ar": "يخلط التفسيرات البيانية: نهاية المعدل 0 ← مماس أفقي، ∞ ← مماس عمودي، نهايتان مختلفتان ← نقطة زاوية",
+     "en": "mixes up the graphical meanings: rate → 0 horizontal tangent, → ∞ vertical tangent, two different limits corner point"
+    },
+    "fix": {
+     "ar": "النهاية 0: (نصف) مماس أفقي؛ لانهائية: عمودي؛ نهايتان مختلفتان: نقطة زاوية.",
+     "en": "Limit 0: horizontal (half-)tangent; infinite: vertical; two different limits: corner point."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/math/bac_steps.json#3004/count/M-DER-01",
+   "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 5 scored questions use skill M-DER-01, in 4 different years (2008-2026).",
+   "count": 5,
+   "total_scored_questions": 1140,
+   "years_with_skill": 4,
+   "first_year": 2008,
+   "last_year": 2026
+  },
+  "real_bac_item": [
+   {
+    "source_id": "v2/out/3014/chapter_01/practice.json#p_06",
+    "bac_id": null,
+    "source": {
+     "type": "bac",
+     "year": 2010,
+     "session": "june",
+     "stream": "M",
+     "subject_no": 1,
+     "exercise": 4,
+     "question": "II1",
+     "points": 0.5
+    },
+    "source_line": {},
+    "title": {
+     "ar": "📜 بكالوريا 2010 - رياضيات - الموضوع الأول - التمرين 4 - السؤال II1 - (0,5 ن)",
+     "en": "📜 Bac 2010 (June) - Mathematics stream - Subject 1 - Exercise 4 - Question II.1 - (0.5 pts)"
+    },
+    "statement": {
+     "ar": "f الدالة العددية المعرفة على ℝ كما يلي: f(x) = x³/(eˣ − 1) ; x ≠ 0 ، f(0) = 0 . (C_f) تمثيلها البياني في المستوي المنسوب إلى المعلم المتعامد المتجانس (O; i⃗, j⃗).\nالسؤال: بيّن أن الدالة f تقبل الاشتقاق عند x₀ = 0 ، اكتب معادلة لـ(T) مماس (C_f) عند المبدأ O.",
+     "en": "f is the numerical function defined on ℝ by: f(x) = x³/(eˣ − 1) for x ≠ 0, f(0) = 0. (C_f) is its graph in an orthonormal frame (O; i⃗, j⃗).\nQuestion: Show that f is differentiable at x₀ = 0, write an equation of (T), the tangent to (C_f) at the origin O."
+    },
+    "parts": [
+     {
+      "points": 0.5,
+      "solution_steps": [
+       {
+        "ar": "x²/(eˣ − 1) = x × x/(eˣ − 1) → 0 × 1 = 0 ، إذن f تقبل الاشتقاق عند 0 و f′(0) = 0.",
+        "en": "x²/(eˣ − 1) = x × x/(eˣ − 1) → 0 × 1 = 0, so f is differentiable at 0 and f′(0) = 0."
+       },
+       {
+        "ar": "(T): y = f′(0)(x − 0) + f(0) = 0.",
+        "en": "(T): y = f′(0)(x − 0) + f(0) = 0."
+       },
+       {
+        "ar": "📋 الإجابة النموذجية (النص الرسمي): II) 1) f تقبل الاشتقاق عند x₀ = 0 ؛ معادلة (T) هي y = 0",
+        "en": "📋 Official model answer (translated): f is differentiable at x₀ = 0; the equation of (T) is y = 0."
+       }
+      ],
+      "final_answer": {
+       "ar": "f′(0) = 0 ؛ (T): y = 0",
+       "en": "f′(0) = 0; (T): y = 0"
+      }
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/card_01_tangent_x2.svg",
+    "title_en": "card_01_tangent_x2"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/card_02_x3.svg",
+    "title_en": "card_02_x3"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/doc_2008_s2_e4_curve_g.svg",
+    "title_en": "doc_2008_s2_e4_curve_g"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/doc_2013_s1_e4_table.svg",
+    "title_en": "doc_2013_s1_e4_table"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/doc_2022_s2_e1_curve_f.svg",
+    "title_en": "doc_2022_s2_e1_curve_f"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/fig_01_continuity.svg",
+    "title_en": "fig_01_continuity"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/fig_02_vertical_half_tangent.svg",
+    "title_en": "fig_02_vertical_half_tangent"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/fig_03_ivt.svg",
+    "title_en": "fig_03_ivt"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/fig_04_tangent_parallel.svg",
+    "title_en": "fig_04_tangent_parallel"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/fig_05_corner_point.svg",
+    "title_en": "fig_05_corner_point"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/fig_06_table_k.svg",
+    "title_en": "fig_06_table_k"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/fig_07_table_2025.svg",
+    "title_en": "fig_07_table_2025"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/fig_08_extrema.svg",
+    "title_en": "fig_08_extrema"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/fig_09_inflection.svg",
+    "title_en": "fig_09_inflection"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/p_08_curve_2017s.svg",
+    "title_en": "p_08_curve_2017s"
+   }
+  ]
+ }
+}

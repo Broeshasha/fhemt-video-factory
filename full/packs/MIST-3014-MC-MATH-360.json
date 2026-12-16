@@ -1,0 +1,171 @@
+{
+ "job": {
+  "id": "MIST-3014-MC-MATH-360",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "v2/math_ari2",
+  "module": "3014",
+  "chapter": "chapter_08",
+  "also_modules": [],
+  "misconception": "MC-MATH-360",
+  "quiz_options_using_it": 9,
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3014/chapter_08/source.json#chapter.title",
+   "ar": "الأعداد الأولية، المضاعف المشترك الأصغر، مبرهنتا بيزو وغوص",
+   "en": "Arithmetic II: primes, PPCM, Bézout, Gauss, equations ax + by = c"
+  },
+  "misconception": {
+   "source_id": "v2/brain/misconceptions/math.json#MC-MATH-360",
+   "misconception_id": "MC-MATH-360",
+   "skill_id": "M-ARI-12",
+   "mistake": {
+    "ar": "يحسب PPCM خطأ: يأخذ العوامل المشتركة فقط ، أو الجداء ab دون القسمة على PGCD ، أو ab × PGCD أو ab ± PGCD",
+    "en": "computes the PPCM wrongly: takes only the common factors, the product ab without dividing by the PGCD, or ab × PGCD, ab ± PGCD"
+   },
+   "fix": {
+    "ar": "PPCM: كل العوامل بالأس الأكبر ، و PGCD × PPCM = ab.",
+    "en": "PPCM: all the factors with the greatest exponent, and PGCD × PPCM = ab."
+   }
+  },
+  "skill": {
+   "source_id": "v2/brain/math_ari2.json#skill_cards/M-ARI-12",
+   "skill_id": "M-ARI-12",
+   "short_title": {
+    "ar": "المضاعف المشترك الأصغر",
+    "en": "The PPCM"
+   },
+   "key_idea": {
+    "ar": "من التحليل: PGCD = العوامل المشتركة بالأس الأصغر ، PPCM = كل العوامل بالأس الأكبر. PGCD × PPCM = ab. إذا كان d = PGCD(a ; b) فإن a = da′ ، b = db′ مع a′ و b′ أوليين فيما بينهما و PPCM = da′b′.",
+    "en": "From the factorisations: PGCD = common factors with the smallest exponent, PPCM = all factors with the greatest exponent. PGCD × PPCM = ab. If d = PGCD(a ; b): a = da′, b = db′ with a′, b′ coprime and PPCM = da′b′."
+   },
+   "hint": {
+    "ar": "PPCM = ab ÷ PGCD.",
+    "en": "PPCM = ab ÷ PGCD."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "احسب PPCM(84 ; 120).",
+     "en": "Compute PPCM(84 ; 120)."
+    },
+    "steps": [
+     {
+      "ar": "84 = 2² × 3 × 7 , 120 = 2³ × 3 × 5.",
+      "en": "84 = 2² × 3 × 7 , 120 = 2³ × 3 × 5."
+     },
+     {
+      "ar": "PPCM = 2³ × 3 × 5 × 7 = 840 (84 × 120 ÷ 12 = 840).",
+      "en": "PPCM = 2³ × 3 × 5 × 7 = 840 (84 × 120 ÷ 12 = 840)."
+     }
+    ],
+    "answer": {
+     "ar": "PPCM(84 ; 120) = 840",
+     "en": "PPCM(84 ; 120) = 840"
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "v2/out/3014/chapter_08/extras.json#q_022",
+    "real_bac": false,
+    "prompt": {
+     "ar": "المضاعف المشترك الأصغر للعددين 1000 و 480 ، أي PPCM(1000 ; 480) ، يساوي:",
+     "en": "The least common multiple of 1000 and 480, PPCM(1000 ; 480), equals:"
+    },
+    "options": {
+     "ar": [
+      "480000",
+      "12000",
+      "40",
+      "2400"
+     ],
+     "en": [
+      "480000",
+      "12000",
+      "40",
+      "2400"
+     ]
+    },
+    "correct_index": 1,
+    "wrong_index_with_this_mistake": [
+     0,
+     3
+    ],
+    "explanation": {
+     "ar": "2⁵ × 3 × 5³.",
+     "en": "2⁵ × 3 × 5³."
+    }
+   },
+   {
+    "source_id": "v2/out/3014/chapter_08/extras.json#q_023",
+    "real_bac": false,
+    "prompt": {
+     "ar": "a و b عددان طبيعيان غير معدومين حيث PGCD(a ; b) = 6 و a × b = 432. PPCM(a ; b) يساوي:",
+     "en": "a and b are non-zero natural numbers with PGCD(a ; b) = 6 and a × b = 432. PPCM(a ; b) equals:"
+    },
+    "options": {
+     "ar": [
+      "426",
+      "2592",
+      "72",
+      "438"
+     ],
+     "en": [
+      "426",
+      "2592",
+      "72",
+      "438"
+     ]
+    },
+    "correct_index": 2,
+    "wrong_index_with_this_mistake": [
+     0,
+     1,
+     3
+    ],
+    "explanation": {
+     "ar": "432 / 6 = 72.",
+     "en": "432 / 6 = 72."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/math/bac_steps.json#3014/count/M-ARI-12",
+   "fact_en": "In our index of real bac papers for module 3014 (Maths-stream Maths, 2008-2026, 1174 scored questions in total), 5 scored questions use skill M-ARI-12, in 5 different years (2011-2026).",
+   "count": 5,
+   "total_scored_questions": 1174,
+   "years_with_skill": 5,
+   "first_year": 2011,
+   "last_year": 2026
+  },
+  "figures": [
+   {
+    "figure_id": "v2/out/3014/chapter_08/svg/fig_01_factor_tree_7832.svg",
+    "title_en": "fig_01_factor_tree_7832"
+   },
+   {
+    "figure_id": "v2/out/3014/chapter_08/svg/fig_02_euclid_up_2012.svg",
+    "title_en": "fig_02_euclid_up_2012"
+   },
+   {
+    "figure_id": "v2/out/3014/chapter_08/svg/fig_03_pgcd_ppcm_1000_480.svg",
+    "title_en": "fig_03_pgcd_ppcm_1000_480"
+   },
+   {
+    "figure_id": "v2/out/3014/chapter_08/svg/fig_04_integer_points_2014.svg",
+    "title_en": "fig_04_integer_points_2014"
+   }
+  ]
+ }
+}

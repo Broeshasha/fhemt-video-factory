@@ -1,0 +1,461 @@
+{
+ "job": {
+  "id": "CH-3015-02",
+  "kind": "chapter",
+  "subject": "math",
+  "batch": "tm/tm_ch02",
+  "module": "3015",
+  "chapter": "chapter_02",
+  "also_modules": [],
+  "example_skill": "M-EXP-07",
+  "styles": [
+   "big_numbers",
+   "whiteboard",
+   "math_motion"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   120
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3015/chapter_02/source.json#chapter.title",
+   "ar": "الدالتان الأسية واللوغاريتمية",
+   "en": "Exponential and logarithm functions"
+  },
+  "chapter_short_title": {
+   "ar": "الأسية واللوغاريتم",
+   "en": "Exp & ln"
+  },
+  "skills_in_programme_order": [
+   {
+    "source_id": "tm/brain/tm_ch02.json#skill_cards/M-EXP-01",
+    "skill_id": "M-EXP-01",
+    "short_title": {
+     "ar": "قواعد الدالة الأسية",
+     "en": "Exp rules"
+    },
+    "key_idea": {
+     "ar": "e⁰ = 1، eᵃ × eᵇ = e^{a+b}، eᵃ / eᵇ = e^{a−b}، e^{−a} = 1/eᵃ، (eᵃ)ⁿ = e^{na}. هذه القواعد للجداء والقسمة والقوة فقط، وليست للمجموع: eᵃ + eᵇ يبقى كما هو.",
+     "en": "e⁰ = 1, eᵃ × eᵇ = e^{a+b}, eᵃ / eᵇ = e^{a−b}, e^{−a} = 1/eᵃ, (eᵃ)ⁿ = e^{na}. These rules are for products, quotients and powers only, never for a sum: eᵃ + eᵇ stays as it is."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch02.json#skill_cards/M-EXP-02",
+    "skill_id": "M-EXP-02",
+    "short_title": {
+     "ar": "إشارة u(x)eˣ",
+     "en": "Sign of u(x)eˣ"
+    },
+    "key_idea": {
+     "ar": "eˣ > 0 من أجل كل عدد حقيقي x. إذن في جداء u(x)eˣ (أو u(x)e^{kx}) لا تغيّر الأسية الإشارة: إشارة u(x)eˣ هي إشارة u(x). ندرس u(x) فقط.",
+     "en": "eˣ > 0 for every real x. So in a product u(x)eˣ (or u(x)e^{kx}) the exponential never changes the sign: u(x)eˣ has the sign of u(x). Study u(x) only."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch02.json#skill_cards/M-EXP-03",
+    "skill_id": "M-EXP-03",
+    "short_title": {
+     "ar": "نهايات الدالة الأسية",
+     "en": "Limits of exp"
+    },
+    "key_idea": {
+     "ar": "lim_{x→+∞} eˣ = +∞ و lim_{x→−∞} eˣ = 0، إذن y = 0 مستقيم مقارب عند −∞. من أجل e^{kx} أو e^{u(x)}: نحسب أولا نهاية الأس ثم نستعمل النتيجتين. وعند −∞: xⁿeˣ → 0.",
+     "en": "lim_{x→+∞} eˣ = +∞ and lim_{x→−∞} eˣ = 0, so y = 0 is an asymptote at −∞. For e^{kx} or e^{u(x)}: first find the limit of the exponent, then use these two results. At −∞: xⁿeˣ → 0."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch02.json#skill_cards/M-EXP-04",
+    "skill_id": "M-EXP-04",
+    "short_title": {
+     "ar": "منحنى exp والمماس",
+     "en": "Exp curve and tangent"
+    },
+    "key_idea": {
+     "ar": "exp متزايدة تماما على ℝ، منحناها يشمل (0;1) و (1;e) ويبقى فوق محور الفواصل. المماس عند (0;1) هو y = x + 1. الدالة x ↦ e^{kx} متزايدة إذا k > 0 ومتناقصة إذا k < 0.",
+     "en": "exp is strictly increasing on ℝ; its curve passes through (0;1) and (1;e) and stays above the x-axis. The tangent at (0;1) is y = x + 1. x ↦ e^{kx} increases if k > 0 and decreases if k < 0."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch02.json#skill_cards/M-EXP-05",
+    "skill_id": "M-EXP-05",
+    "short_title": {
+     "ar": "معادلات ومتراجحات أسية",
+     "en": "Exp equations"
+    },
+    "key_idea": {
+     "ar": "eᴬ = eᴮ ⇔ A = B و eᴬ < eᴮ ⇔ A < B (exp متزايدة، يبقى الاتجاه). المعادلة eˣ = k لها الحل x = ln k إذا k > 0، ولا حل لها إذا k ≤ 0.",
+     "en": "eᴬ = eᴮ ⇔ A = B and eᴬ < eᴮ ⇔ A < B (exp is increasing, the direction stays). eˣ = k has the solution x = ln k when k > 0 and no solution when k ≤ 0."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch02.json#skill_cards/M-EXP-06",
+    "skill_id": "M-EXP-06",
+    "short_title": {
+     "ar": "وضع t = eˣ",
+     "en": "Put t = eˣ"
+    },
+    "key_idea": {
+     "ar": "في ae^{2x} + beˣ + c نضع t = eˣ (إذن e^{2x} = t²) فنحصل على at² + bt + c مع t > 0. نحل بالنسبة إلى t، نرفض كل t ≤ 0، ثم نرجع: x = ln t.",
+     "en": "In ae^{2x} + beˣ + c, put t = eˣ (so e^{2x} = t²) to get at² + bt + c with t > 0. Solve for t, reject every t ≤ 0, then go back: x = ln t."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch02.json#skill_cards/M-EXP-07",
+    "skill_id": "M-EXP-07",
+    "short_title": {
+     "ar": "مشتقة e^{u}",
+     "en": "Derivative of e^{u}"
+    },
+    "key_idea": {
+     "ar": "(e^{u})′ = u′e^{u}. في الجداء نستعمل (uv)′ = u′v + uv′، ثم نخرج الأسية عاملا مشتركا: إشارة f′ هي إشارة العامل الآخر.",
+     "en": "(e^{u})′ = u′e^{u}. For a product use (uv)′ = u′v + uv′, then factor out the exponential: the sign of f′ is the sign of the other factor."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch02.json#skill_cards/M-EXP-08",
+    "skill_id": "M-EXP-08",
+    "short_title": {
+     "ar": "ln و exp",
+     "en": "ln and exp"
+    },
+    "key_idea": {
+     "ar": "من أجل a > 0، ln a هو الحل الوحيد للمعادلة eˣ = a. الدالة ln معرفة على ]0;+∞[، ln 1 = 0، ln e = 1، e^{ln a} = a و ln(eᵇ) = b. منحنيا ln و exp متناظران بالنسبة إلى y = x.",
+     "en": "For a > 0, ln a is the only solution of eˣ = a. ln is defined on ]0;+∞[, ln 1 = 0, ln e = 1, e^{ln a} = a and ln(eᵇ) = b. The curves of ln and exp are symmetric about the line y = x."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch02.json#skill_cards/M-EXP-09",
+    "skill_id": "M-EXP-09",
+    "short_title": {
+     "ar": "قواعد ln",
+     "en": "ln rules"
+    },
+    "key_idea": {
+     "ar": "من أجل a > 0 و b > 0: ln(ab) = ln a + ln b، ln(a/b) = ln a − ln b، ln(1/b) = −ln b، ln(aⁿ) = n ln a. فخّ: ln(a + b) ليست لها قاعدة.",
+     "en": "For a > 0 and b > 0: ln(ab) = ln a + ln b, ln(a/b) = ln a − ln b, ln(1/b) = −ln b, ln(aⁿ) = n ln a. Trap: ln(a + b) has no rule."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch02.json#skill_cards/M-EXP-10",
+    "skill_id": "M-EXP-10",
+    "short_title": {
+     "ar": "معادلات لوغاريتمية وإشارة ln",
+     "en": "ln equations and sign"
+    },
+    "key_idea": {
+     "ar": "ln x < 0 على ]0;1[ و ln x > 0 على ]1;+∞[. للحل مع ln: 1) نكتب شرط الوجود (ما داخل كل ln موجب)، 2) نحل بـ ln A = ln B ⇔ A = B، 3) نبقي الحلول التي تحقق الشرط فقط.",
+     "en": "ln x < 0 on ]0;1[ and ln x > 0 on ]1;+∞[. To solve with ln: 1) write the existence condition (inside each ln > 0), 2) use ln A = ln B ⇔ A = B, 3) keep only the roots that satisfy the condition."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch02.json#skill_cards/M-EXP-11",
+    "skill_id": "M-EXP-11",
+    "short_title": {
+     "ar": "الدالة ln∘u",
+     "en": "The function ln∘u"
+    },
+    "key_idea": {
+     "ar": "ln(u(x)) معرفة فقط حيث u(x) > 0. مشتقتها u′/u، وبما أن u > 0 على مجموعة التعريف فإن ln∘u لها نفس اتجاه تغير u.",
+     "en": "ln(u(x)) exists only where u(x) > 0. Its derivative is u′/u, and since u > 0 on the domain, ln∘u has the same variations as u."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch02.json#skill_cards/M-EXP-12",
+    "skill_id": "M-EXP-12",
+    "short_title": {
+     "ar": "اللوغاريتم العشري",
+     "en": "Decimal logarithm"
+    },
+    "key_idea": {
+     "ar": "log x = ln x / ln 10. إذن log 10 = 1، log(10ⁿ) = n، و log x = n ⇔ x = 10ⁿ. في الكيمياء pH = −log[H₃O⁺]، إذن [H₃O⁺] = 10^{−pH}.",
+     "en": "log x = ln x / ln 10. So log 10 = 1, log(10ⁿ) = n, and log x = n ⇔ x = 10ⁿ. In chemistry pH = −log[H₃O⁺], so [H₃O⁺] = 10^{−pH}."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch02.json#skill_cards/M-EXP-13",
+    "skill_id": "M-EXP-13",
+    "short_title": {
+     "ar": "الإشارة من قيمة حدية",
+     "en": "Sign from an extremum"
+    },
+    "key_idea": {
+     "ar": "لإثبات g(x) > 0 (أو متراجحة f(x) ≥ h(x)) ندرس g = f − h: نحسب g′ ونعيّن القيمة الحدية الصغرى m. إذا كانت m > 0 فإن g(x) ≥ m > 0 من أجل كل x.",
+     "en": "To prove g(x) > 0 (or an inequality f(x) ≥ h(x)), study g = f − h: compute g′ and find its minimum m. If m > 0, then g(x) ≥ m > 0 for every x."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch02.json#skill_cards/M-EXP-14",
+    "skill_id": "M-EXP-14",
+    "short_title": {
+     "ar": "المعادلة y′ = ay + b",
+     "en": "The equation y′ = ay + b"
+    },
+    "key_idea": {
+     "ar": "حلول y′ = ay (a ≠ 0) هي y = Ce^{ax}. حلول y′ = ay + b هي y = Ce^{ax} − b/a، والعدد −b/a هو الحل الثابت. الشرط الابتدائي y(x₀) = y₀ يعطي C.",
+     "en": "The solutions of y′ = ay (a ≠ 0) are y = Ce^{ax}. The solutions of y′ = ay + b are y = Ce^{ax} − b/a; −b/a is the constant solution. An initial condition y(x₀) = y₀ gives C."
+    }
+   }
+  ],
+  "bac_facts": [
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-EXP-01",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 1 scored questions use skill M-EXP-01, in 1 different years (2021-2021).",
+    "count": 1,
+    "total_scored_questions": 494,
+    "years_with_skill": 1,
+    "first_year": 2021,
+    "last_year": 2021
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-EXP-02",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 3 scored questions use skill M-EXP-02, in 3 different years (2019-2024).",
+    "count": 3,
+    "total_scored_questions": 494,
+    "years_with_skill": 3,
+    "first_year": 2019,
+    "last_year": 2024
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-EXP-03",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 0 scored questions use skill M-EXP-03.",
+    "count": 0,
+    "total_scored_questions": 494,
+    "years_with_skill": 0,
+    "first_year": null,
+    "last_year": null
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-EXP-04",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 0 scored questions use skill M-EXP-04.",
+    "count": 0,
+    "total_scored_questions": 494,
+    "years_with_skill": 0,
+    "first_year": null,
+    "last_year": null
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-EXP-05",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 2 scored questions use skill M-EXP-05, in 2 different years (2021-2022).",
+    "count": 2,
+    "total_scored_questions": 494,
+    "years_with_skill": 2,
+    "first_year": 2021,
+    "last_year": 2022
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-EXP-06",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 0 scored questions use skill M-EXP-06.",
+    "count": 0,
+    "total_scored_questions": 494,
+    "years_with_skill": 0,
+    "first_year": null,
+    "last_year": null
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-EXP-07",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 16 scored questions use skill M-EXP-07, in 9 different years (2018-2026).",
+    "count": 16,
+    "total_scored_questions": 494,
+    "years_with_skill": 9,
+    "first_year": 2018,
+    "last_year": 2026
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-EXP-08",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 0 scored questions use skill M-EXP-08.",
+    "count": 0,
+    "total_scored_questions": 494,
+    "years_with_skill": 0,
+    "first_year": null,
+    "last_year": null
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-EXP-09",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 2 scored questions use skill M-EXP-09, in 2 different years (2021-2022).",
+    "count": 2,
+    "total_scored_questions": 494,
+    "years_with_skill": 2,
+    "first_year": 2021,
+    "last_year": 2022
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-EXP-10",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 5 scored questions use skill M-EXP-10, in 3 different years (2018-2024).",
+    "count": 5,
+    "total_scored_questions": 494,
+    "years_with_skill": 3,
+    "first_year": 2018,
+    "last_year": 2024
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-EXP-11",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 15 scored questions use skill M-EXP-11, in 8 different years (2018-2026).",
+    "count": 15,
+    "total_scored_questions": 494,
+    "years_with_skill": 8,
+    "first_year": 2018,
+    "last_year": 2026
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-EXP-12",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 0 scored questions use skill M-EXP-12.",
+    "count": 0,
+    "total_scored_questions": 494,
+    "years_with_skill": 0,
+    "first_year": null,
+    "last_year": null
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-EXP-13",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 4 scored questions use skill M-EXP-13, in 3 different years (2018-2025).",
+    "count": 4,
+    "total_scored_questions": 494,
+    "years_with_skill": 3,
+    "first_year": 2018,
+    "last_year": 2025
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-EXP-14",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 2 scored questions use skill M-EXP-14, in 2 different years (2021-2023).",
+    "count": 2,
+    "total_scored_questions": 494,
+    "years_with_skill": 2,
+    "first_year": 2021,
+    "last_year": 2023
+   }
+  ],
+  "one_worked_example": {
+   "source_id": "tm/brain/tm_ch02.json#skill_cards/M-EXP-07",
+   "skill_id": "M-EXP-07",
+   "short_title": {
+    "ar": "مشتقة e^{u}",
+    "en": "Derivative of e^{u}"
+   },
+   "key_idea": {
+    "ar": "(e^{u})′ = u′e^{u}. في الجداء نستعمل (uv)′ = u′v + uv′، ثم نخرج الأسية عاملا مشتركا: إشارة f′ هي إشارة العامل الآخر.",
+    "en": "(e^{u})′ = u′e^{u}. For a product use (uv)′ = u′v + uv′, then factor out the exponential: the sign of f′ is the sign of the other factor."
+   },
+   "hint": {
+    "ar": "احسب u′ أولا ثم اضرب؛ وأخرج e^{…} عاملا في الأخير.",
+    "en": "Find u′ first, then multiply; factor out e^{…} at the end."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "f(x) = xe^{−x}. احسب f′(x).",
+     "en": "f(x) = xe^{−x}. Compute f′(x)."
+    },
+    "steps": [
+     {
+      "ar": "(e^{−x})′ = −e^{−x}.",
+      "en": "(e^{−x})′ = −e^{−x}."
+     },
+     {
+      "ar": "f′(x) = 1 × e^{−x} + x × (−e^{−x}).",
+      "en": "f′(x) = 1 × e^{−x} + x × (−e^{−x})."
+     },
+     {
+      "ar": "نخرج e^{−x} عاملا مشتركا.",
+      "en": "Factor out e^{−x}."
+     }
+    ],
+    "answer": {
+     "ar": "f′(x) = (1 − x)e^{−x}",
+     "en": "f′(x) = (1 − x)e^{−x}"
+    }
+   }
+  },
+  "real_bac_item": [
+   {
+    "source_id": "tm/out/3015/chapter_02/practice.json#tp_10",
+    "bac_id": null,
+    "source": {
+     "type": "bac",
+     "year": 2018,
+     "session": "june",
+     "stream": "TM",
+     "subject_no": 1,
+     "exercise": 4,
+     "question": "2",
+     "points": 1.0
+    },
+    "source_line": {},
+    "title": {
+     "ar": "📜 بكالوريا 2018 - تقني رياضي - الموضوع الأول - التمرين 4 - السؤال 2 - (1 ن)",
+     "en": "📜 Bac 2018 (June) - Technical Maths stream - Subject 1 - Exercise 4 - Question 2 - (1 pts)"
+    },
+    "statement": {
+     "ar": "f الدالة العددية المعرفة على المجال ]−∞;1[ بـ: f(x) = (x/(x − 1))e^{−x} . و (C_f) تمثيلها البياني في المعلم المتعامد المتجانس (O; i⃗, j⃗).\nمعطى: السؤال 1 أعطى: lim_{x→−∞} f(x) = +∞ و lim_{x→1, x<1} f(x) = −∞.\nالسؤال: بيّن أنّه من أجل كل x من ]−∞;1[ : f′(x) = (−x² + x − 1)e^{−x}/(x − 1)² و ادرس اتجاه تغير الدالة f ثم شكّل جدول تغيراتها.",
+     "en": "f is the numerical function defined on the interval ]−∞;1[ by: f(x) = (x/(x − 1))e^{−x}, and (C_f) is its graph in the orthonormal frame (O; i⃗, j⃗).\nGiven: question 1 gave: lim_{x→−∞} f(x) = +∞ and lim_{x→1, x<1} f(x) = −∞.\nQuestion: Show that for every x of ]−∞;1[: f′(x) = (−x² + x − 1)e^{−x}/(x − 1)², study the direction of variation of the function f, then draw up its variation table."
+    },
+    "parts": [
+     {
+      "points": 1.0,
+      "solution_steps": [
+       {
+        "ar": "f′(x) = (−1/(x − 1)²)e^{−x} + (x/(x − 1))(−e^{−x}) = e^{−x}(−1 − x(x − 1))/(x − 1)² = (−x² + x − 1)e^{−x}/(x − 1)². (0,25 ن)",
+        "en": "f′(x) = (−1/(x − 1)²)e^{−x} + (x/(x − 1))(−e^{−x}) = e^{−x}(−1 − x(x − 1))/(x − 1)² = (−x² + x − 1)e^{−x}/(x − 1)². (0.25 pt)"
+       },
+       {
+        "ar": "مميز −x² + x − 1 هو 1 − 4 = −3 < 0 فهو سالب دائما ، و e^{−x} > 0 و (x − 1)² > 0: f′(x) < 0 ، و f متناقصة تماما على ]−∞;1[. (0,25 ن)",
+        "en": "The discriminant of −x² + x − 1 is 1 − 4 = −3 < 0, so it is always negative; e^{−x} > 0 and (x − 1)² > 0: f′(x) < 0, and f is strictly decreasing on ]−∞;1[. (0.25 pt)"
+       },
+       {
+        "ar": "جدول التغيرات: x من −∞ إلى 1 ؛ f′(x): − ؛ f تتناقص من +∞ إلى −∞. (0,5 ن)",
+        "en": "Variation table: x from −∞ to 1; f′(x): −; f decreases from +∞ to −∞. (0.5 pt)"
+       },
+       {
+        "ar": "📋 الإجابة النموذجية (النص الرسمي): بيان أن من أجل x ∈ ]−∞;1[ : f′(x) = ((−x² + x − 1)/(x − 1)²)e^{−x} من أجل x ∈ ]−∞;1[ : f′(x) < 0 . f دالة متناقصة تماما على كل المجال ]−∞;1[ جدول التغيرات.",
+        "en": "📋 Official model answer (translated): Showing that for x ∈ ]−∞;1[: f′(x) = ((−x² + x − 1)/(x − 1)²)e^{−x}; for x ∈ ]−∞;1[: f′(x) < 0; f is strictly decreasing on the whole interval ]−∞;1[; variation table."
+       },
+       {
+        "ar": "ملاحظة: ورقة الموضوع تطبع 7 نقاط لهذا التمرين، بينما سلّم التنقيط الرسمي يحسبه على 6 نقاط؛ العلامات المعروضة هنا تتبع سلّم التنقيط.",
+        "en": "Note: the exam paper prints 7 points for this exercise, while the official marking scale counts it out of 6 points; the marks shown here follow the scale."
+       }
+      ],
+      "final_answer": {
+       "ar": "f′(x) < 0: f متناقصة تماما على ]−∞;1[ من +∞ إلى −∞",
+       "en": "f′(x) < 0: f is strictly decreasing on ]−∞;1[, from +∞ to −∞"
+      }
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "figure_id": "tm/out/3015/chapter_02/svg/card_02_ln_curve.svg",
+    "title_en": "card_02_ln_curve"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_02/svg/fig_01_exp_curve.svg",
+    "title_en": "fig_01_exp_curve"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_02/svg/fig_02_ekx.svg",
+    "title_en": "fig_02_ekx"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_02/svg/fig_03_exp_ln_symmetry.svg",
+    "title_en": "fig_03_exp_ln_symmetry"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_02/svg/fig_04_ln_sign.svg",
+    "title_en": "fig_04_ln_sign"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_02/svg/fig_05_ln_translation.svg",
+    "title_en": "fig_05_ln_translation"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_02/svg/fig_06_abs_ln.svg",
+    "title_en": "fig_06_abs_ln"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_02/svg/fig_07_diffeq_family.svg",
+    "title_en": "fig_07_diffeq_family"
+   }
+  ]
+ }
+}

@@ -1,0 +1,311 @@
+{
+ "job": {
+  "id": "CH-3015-07",
+  "kind": "chapter",
+  "subject": "math",
+  "batch": "tm/tm_ch07",
+  "module": "3015",
+  "chapter": "chapter_07",
+  "also_modules": [],
+  "example_skill": "M-ARI-05",
+  "styles": [
+   "math_motion",
+   "big_numbers",
+   "kinetic"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   120
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3015/chapter_07/source.json#chapter.title",
+   "ar": "القسمة في ℤ والموافقات ونظم التعداد",
+   "en": "Arithmetic I: divisibility in ℤ, Euclidean division, congruences, numeration"
+  },
+  "chapter_short_title": {
+   "ar": "الحساب 1: القسمة والموافقات",
+   "en": "Arithmetic 1: congruences"
+  },
+  "skills_in_programme_order": [
+   {
+    "source_id": "tm/brain/tm_ch07.json#skill_cards/M-ARI-01",
+    "skill_id": "M-ARI-01",
+    "short_title": {
+     "ar": "قابلية القسمة",
+     "en": "Divisibility"
+    },
+    "key_idea": {
+     "ar": "a | b ⇔ b = ka مع k ∈ ℤ. إذا قسم d العددين a و b فإنه يقسم au + bv. لإيجاد n حيث (n + a) | (n + b) نكتب (n + b) − (n + a) = b − a ، ثم نأخذ كل القواسم (الموجبة والسالبة).",
+     "en": "a | b ⇔ b = ka with k ∈ ℤ. If d divides a and b, it divides au + bv. For (n + a) | (n + b): (n + b) − (n + a) = b − a, then take all the divisors (positive and negative)."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch07.json#skill_cards/M-ARI-02",
+    "skill_id": "M-ARI-02",
+    "short_title": {
+     "ar": "القسمة الإقليدية",
+     "en": "Euclidean division"
+    },
+    "key_idea": {
+     "ar": "من أجل a ∈ ℤ و b ∈ ℕ*: a = bq + r مع 0 ≤ r < b ، و q و r وحيدان. الباقي لا يكون سالبا ولا أكبر من أو يساوي b ، حتى لو كان a سالبا.",
+     "en": "For a ∈ ℤ and b ∈ ℕ*: a = bq + r with 0 ≤ r < b, q and r unique. The remainder is never negative nor ≥ b, even when a < 0."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch07.json#skill_cards/M-ARI-03",
+    "skill_id": "M-ARI-03",
+    "short_title": {
+     "ar": "القاسم المشترك الأكبر",
+     "en": "PGCD and Euclid"
+    },
+    "key_idea": {
+     "ar": "إذا كان a = bq + r فإن PGCD(a ; b) = PGCD(b ; r). خوارزمية إقليدس: PGCD هو آخر باق غير معدوم. a و b أوليان فيما بينهما ⇔ PGCD = 1 ، ومساواة au + bv = 1 تثبت ذلك.",
+     "en": "If a = bq + r then PGCD(a ; b) = PGCD(b ; r). Euclid: the PGCD is the last non-zero remainder. a and b coprime ⇔ PGCD = 1; an equality au + bv = 1 proves it."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch07.json#skill_cards/M-ARI-04",
+    "skill_id": "M-ARI-04",
+    "short_title": {
+     "ar": "الموافقات",
+     "en": "Congruences"
+    },
+    "key_idea": {
+     "ar": "a ≡ b [n] ⇔ n | a − b ⇔ لهما نفس الباقي. نجمع ونضرب ونرفع إلى قوة طرفي الموافقة ، لكن لا نقسم. نستعمل ممثلا سالبا مثل 9 ≡ −1 [5] لتبسيط القوى.",
+     "en": "a ≡ b [n] ⇔ n | a − b ⇔ the same remainder. Add, multiply and raise both sides to a power, but never divide. A negative representative (9 ≡ −1 [5]) simplifies powers."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch07.json#skill_cards/M-ARI-05",
+    "skill_id": "M-ARI-05",
+    "short_title": {
+     "ar": "بواقي aⁿ الدورية",
+     "en": "Remainders of aⁿ"
+    },
+    "key_idea": {
+     "ar": "نحسب aⁿ بترديد m حتى نصل إلى 1: إذا كان aᵖ ≡ 1 [m] (p أصغر عدد) فالبواقي دورية ودورها p. من أجل n = pk + r: aⁿ ≡ aʳ [m]. نختزل الأس بترديد p وليس بترديد m.",
+     "en": "Compute aⁿ modulo m until you reach 1: if aᵖ ≡ 1 [m] (p smallest) the remainders are periodic with period p. For n = pk + r: aⁿ ≡ aʳ [m]. Reduce the exponent modulo p, not modulo m."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch07.json#skill_cards/M-ARI-06",
+    "skill_id": "M-ARI-06",
+    "short_title": {
+     "ar": "معادلات وجمل الموافقات",
+     "en": "Congruence equations"
+    },
+    "key_idea": {
+     "ar": "ax ≡ b [n]: جرّب البواقي أو اضرب في مقلوب a. جملة {x ≡ r [m] ؛ x ≡ s [p]}: x = mk + r ، نعوّض في الثانية ونحل في k ، فنجد x ≡ t [mp]. نتحقق من الموافقتين.",
+     "en": "ax ≡ b [n]: try the remainders or multiply by an inverse of a. System {x ≡ r [m] ; x ≡ s [p]}: x = mk + r, substitute, solve for k: x ≡ t [mp]. Check both congruences."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch07.json#skill_cards/M-ARI-07",
+    "skill_id": "M-ARI-07",
+    "short_title": {
+     "ar": "أنظمة التعداد",
+     "en": "Numeral systems"
+    },
+    "key_idea": {
+     "ar": "(aₖ…a₁a₀)_b = aₖbᵏ + … + a₁b + a₀ مع 0 ≤ aᵢ < b. من العشري إلى الأساس b: قسمات متتابعة على b ونقرأ البواقي من الأخير. في الأساس 12: α = 10 و β = 11.",
+     "en": "(aₖ…a₁a₀)_b = aₖbᵏ + … + a₁b + a₀ with 0 ≤ aᵢ < b. Decimal to base b: successive divisions by b, read the remainders from the last. In base 12: α = 10, β = 11."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch07.json#skill_cards/M-ARI-08",
+    "skill_id": "M-ARI-08",
+    "short_title": {
+     "ar": "معايير قابلية القسمة",
+     "en": "Divisibility criteria"
+    },
+    "key_idea": {
+     "ar": "10 ≡ 1 [9] و [3]: العدد يوافق مجموع أرقامه. 10 ≡ −1 [11]: العدد يوافق a₀ − a₁ + a₂ − … . رقم الآحاد للقسمة على 2 و 5 و 10 ، وآخر رقمين للقسمة على 4.",
+     "en": "10 ≡ 1 [9] and [3]: a number is congruent to its digit sum. 10 ≡ −1 [11]: it is congruent to a₀ − a₁ + a₂ − … . Last digit for 2, 5, 10; last two digits for 4."
+    }
+   }
+  ],
+  "bac_facts": [
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-ARI-01",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 9 scored questions use skill M-ARI-01, in 4 different years (2019-2026).",
+    "count": 9,
+    "total_scored_questions": 494,
+    "years_with_skill": 4,
+    "first_year": 2019,
+    "last_year": 2026
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-ARI-02",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 2 scored questions use skill M-ARI-02, in 2 different years (2022-2026).",
+    "count": 2,
+    "total_scored_questions": 494,
+    "years_with_skill": 2,
+    "first_year": 2022,
+    "last_year": 2026
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-ARI-03",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 14 scored questions use skill M-ARI-03, in 8 different years (2019-2026).",
+    "count": 14,
+    "total_scored_questions": 494,
+    "years_with_skill": 8,
+    "first_year": 2019,
+    "last_year": 2026
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-ARI-04",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 14 scored questions use skill M-ARI-04, in 7 different years (2018-2026).",
+    "count": 14,
+    "total_scored_questions": 494,
+    "years_with_skill": 7,
+    "first_year": 2018,
+    "last_year": 2026
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-ARI-05",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 17 scored questions use skill M-ARI-05, in 9 different years (2018-2026).",
+    "count": 17,
+    "total_scored_questions": 494,
+    "years_with_skill": 9,
+    "first_year": 2018,
+    "last_year": 2026
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-ARI-06",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 8 scored questions use skill M-ARI-06, in 7 different years (2019-2026).",
+    "count": 8,
+    "total_scored_questions": 494,
+    "years_with_skill": 7,
+    "first_year": 2019,
+    "last_year": 2026
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-ARI-07",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 4 scored questions use skill M-ARI-07, in 4 different years (2020-2026).",
+    "count": 4,
+    "total_scored_questions": 494,
+    "years_with_skill": 4,
+    "first_year": 2020,
+    "last_year": 2026
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-ARI-08",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 0 scored questions use skill M-ARI-08.",
+    "count": 0,
+    "total_scored_questions": 494,
+    "years_with_skill": 0,
+    "first_year": null,
+    "last_year": null
+   }
+  ],
+  "one_worked_example": {
+   "source_id": "tm/brain/tm_ch07.json#skill_cards/M-ARI-05",
+   "skill_id": "M-ARI-05",
+   "short_title": {
+    "ar": "بواقي aⁿ الدورية",
+    "en": "Remainders of aⁿ"
+   },
+   "key_idea": {
+    "ar": "نحسب aⁿ بترديد m حتى نصل إلى 1: إذا كان aᵖ ≡ 1 [m] (p أصغر عدد) فالبواقي دورية ودورها p. من أجل n = pk + r: aⁿ ≡ aʳ [m]. نختزل الأس بترديد p وليس بترديد m.",
+    "en": "Compute aⁿ modulo m until you reach 1: if aᵖ ≡ 1 [m] (p smallest) the remainders are periodic with period p. For n = pk + r: aⁿ ≡ aʳ [m]. Reduce the exponent modulo p, not modulo m."
+   },
+   "hint": {
+    "ar": "اكتب الأس على الشكل pk + r.",
+    "en": "Write the exponent as pk + r."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "عيّن باقي القسمة الإقليدية للعدد 3^{2026} على 7.",
+     "en": "Find the remainder of the Euclidean division of 3^{2026} by 7."
+    },
+    "steps": [
+     {
+      "ar": "3ⁿ بترديد 7: 1 ، 3 ، 2 ، 6 ، 4 ، 5 ، ثم 3⁶ ≡ 1: الدور 6.",
+      "en": "3ⁿ modulo 7: 1, 3, 2, 6, 4, 5, then 3⁶ ≡ 1: period 6."
+     },
+     {
+      "ar": "2026 = 6 × 337 + 4 ⇒ 3^{2026} ≡ 3⁴ = 81 ≡ 4 [7].",
+      "en": "2026 = 6 × 337 + 4 ⇒ 3^{2026} ≡ 3⁴ = 81 ≡ 4 [7]."
+     }
+    ],
+    "answer": {
+     "ar": "الباقي 4",
+     "en": "The remainder is 4"
+    }
+   }
+  },
+  "real_bac_item": [
+   {
+    "source_id": "tm/out/3015/chapter_07/practice.json#tp_01",
+    "bac_id": null,
+    "source": {
+     "type": "bac",
+     "year": 2022,
+     "session": "june",
+     "stream": "TM",
+     "subject_no": 1,
+     "exercise": 1,
+     "question": "2",
+     "points": 1.5
+    },
+    "source_line": {},
+    "title": {
+     "ar": "📜 بكالوريا 2022 - تقني رياضي - الموضوع الأول - التمرين 1 - السؤال 2 - (1,5 ن)",
+     "en": "📜 Bac 2022 (June) - Technical Maths stream - Subject 1 - Exercise 1 - Question 2 - (1.5 pts)"
+    },
+    "statement": {
+     "ar": "a و b عددان طبيعيان حيث a = 2022 و b = 124\nالسؤال: أُدرس حسب قيم العدد الطبيعي n بواقي القسمة الإقليدية للعدد 5ⁿ على 7",
+     "en": "a and b are natural numbers where a = 2022 and b = 124\nQuestion: Study, according to the values of the natural number n, the remainders of the Euclidean division of the number 5ⁿ by 7"
+    },
+    "parts": [
+     {
+      "points": 1.5,
+      "solution_steps": [
+       {
+        "ar": "5⁰ ≡ 1 ، 5¹ ≡ 5 ، 5² ≡ 4 ، 5³ ≡ 6 ، 5⁴ ≡ 2 ، 5⁵ ≡ 3 ، 5⁶ ≡ 1 [7] : الدور 6. (0,75 ن)",
+        "en": "5⁰ ≡ 1, 5¹ ≡ 5, 5² ≡ 4, 5³ ≡ 6, 5⁴ ≡ 2, 5⁵ ≡ 3, 5⁶ ≡ 1 [7]: the period is 6. (0.75 pt)"
+       },
+       {
+        "ar": "5⁶ᵏ⁺ʳ ≡ 5ʳ [7] : n = 6k ، ... ، 6k + 5 ← 1 ، 5 ، 4 ، 6 ، 2 ، 3 (k ∈ ℕ). (0,75 ن)",
+        "en": "5⁶ᵏ⁺ʳ ≡ 5ʳ [7]: n = 6k, ..., 6k + 5 → 1, 5, 4, 6, 2, 3 (k ∈ ℕ). (0.75 pt)"
+       },
+       {
+        "ar": "📋 الإجابة النموذجية (النص الرسمي): بواقي القسمة الإقليدية للعدد 5ⁿ على 7 : 5⁰ ≡ 1[7] , 5¹ ≡ 5[7] , 5² ≡ 4[7] , 5³ ≡ 6[7] , 5⁴ ≡ 2[7] , 5⁵ ≡ 3[7] , 5⁶ ≡ 1[7] ؛ n : 6k | 6k+1 | 6k+2 | 6k+3 | 6k+4 | 6k+5 ؛ بواقي قسمة 5ⁿ على 7 : 1 | 5 | 4 | 6 | 2 | 3",
+        "en": "📋 Official model answer (translated): Remainders of the Euclidean division of 5ⁿ by 7: 5⁰ ≡ 1[7], 5¹ ≡ 5[7], 5² ≡ 4[7], 5³ ≡ 6[7], 5⁴ ≡ 2[7], 5⁵ ≡ 3[7], 5⁶ ≡ 1[7]; n: 6k | 6k+1 | 6k+2 | 6k+3 | 6k+4 | 6k+5; remainders of 5ⁿ divided by 7: 1 | 5 | 4 | 6 | 2 | 3"
+       }
+      ],
+      "final_answer": {
+       "ar": "الدور 6 : البواقي 1 ، 5 ، 4 ، 6 ، 2 ، 3",
+       "en": "Period 6: remainders 1, 5, 4, 6, 2, 3"
+      }
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "figure_id": "tm/out/3015/chapter_07/svg/fig_01_multiples.svg",
+    "title_en": "fig_01_multiples"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_07/svg/fig_03_clock7.svg",
+    "title_en": "fig_03_clock7"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_07/svg/fig_04_cycle_2008.svg",
+    "title_en": "fig_04_cycle_2008"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_07/svg/fig_05_system_2022.svg",
+    "title_en": "fig_05_system_2022"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_07/svg/fig_06_place_value_2013.svg",
+    "title_en": "fig_06_place_value_2013"
+   }
+  ]
+ }
+}

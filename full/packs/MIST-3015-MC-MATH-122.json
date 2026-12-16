@@ -1,0 +1,180 @@
+{
+ "job": {
+  "id": "MIST-3015-MC-MATH-122",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "tm/tm_ch03",
+  "module": "3015",
+  "chapter": "chapter_03",
+  "also_modules": [],
+  "misconception": "MC-MATH-122",
+  "quiz_options_using_it": 10,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3015/chapter_03/source.json#chapter.title",
+   "ar": "الدوال العددية (النهايات)",
+   "en": "Numerical functions: limits"
+  },
+  "misconception": {
+   "source_id": "tm/brain/misconceptions/math.json#MC-MATH-122",
+   "misconception_id": "MC-MATH-122",
+   "skill_id": "M-LIM-09",
+   "mistake": {
+    "ar": "يحذف حدا أو يحتفظ بحد خاطئ عند قراءة المقارب (ينسى أن الباقي يؤول إلى عدد، مثلا 4/(eˣ + 1) → 4 عند −∞)",
+    "en": "drops or keeps the wrong term when reading the asymptote (forgets that the rest tends to a number, e.g. 4/(eˣ + 1) → 4 at −∞)"
+   },
+   "fix": {
+    "ar": "اكتب f(x) = ax + b + r(x) وتحقق أن r(x) → 0 من تلك الجهة؛ إذا r → c فالمقارب y = ax + b + c.",
+    "en": "Write f(x) = ax + b + r(x) and check r(x) → 0 on that side; if r → c, the asymptote is y = ax + b + c."
+   }
+  },
+  "skill": {
+   "source_id": "tm/brain/tm_ch03.json#skill_cards/M-LIM-09",
+   "skill_id": "M-LIM-09",
+   "short_title": {
+    "ar": "المقارب المائل",
+    "en": "Oblique asymptote"
+   },
+   "key_idea": {
+    "ar": "y = ax + b مقارب مائل لـ (C_f) بجوار +∞ (أو −∞) إذا كان lim [f(x) − (ax + b)] = 0 من تلك الجهة. نكتب f(x) = ax + b + r(x) ونبيّن r(x) → 0. بنفس الفكرة: منحنى مقارب (y = x² أو y = ln x).",
+    "en": "y = ax + b is an oblique asymptote to (C_f) near +∞ (or −∞) when lim [f(x) − (ax + b)] = 0 on that side. Write f(x) = ax + b + r(x) and show r(x) → 0. Same idea: asymptotic curve (y = x², y = ln x)."
+   },
+   "hint": {
+    "ar": "احسب الفرق f(x) − (ax + b) وبسّطه ثم نهايته.",
+    "en": "Compute the difference f(x) − (ax + b), simplify it, then take its limit."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "f(x) = 2x + 1 + 3/(x − 1). بيّن أن y = 2x + 1 مقارب مائل لـ (C_f) بجوار +∞.",
+     "en": "f(x) = 2x + 1 + 3/(x − 1). Show that y = 2x + 1 is an oblique asymptote to (C_f) near +∞."
+    },
+    "steps": [
+     {
+      "ar": "f(x) − (2x + 1) = 3/(x − 1).",
+      "en": "f(x) − (2x + 1) = 3/(x − 1)."
+     },
+     {
+      "ar": "3/(x − 1) → 0 لما x → +∞.",
+      "en": "3/(x − 1) → 0 as x → +∞."
+     }
+    ],
+    "answer": {
+     "ar": "lim [f(x) − (2x + 1)] = 0 ، إذن y = 2x + 1 مقارب مائل بجوار +∞.",
+     "en": "lim [f(x) − (2x + 1)] = 0, so y = 2x + 1 is an oblique asymptote near +∞."
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "tm/out/3015/chapter_03/extras.json#q_022",
+    "real_bac": false,
+    "prompt": {
+     "ar": "f(x) = x + 2 + 4/(eˣ + 1). مقاربه المائل بجوار −∞:",
+     "en": "f(x) = x + 2 + 4/(eˣ + 1). Its oblique asymptote near −∞:"
+    },
+    "options": {
+     "ar": [
+      "y = x + 4",
+      "y = x + 6",
+      "y = x + 2",
+      "y = x − 2"
+     ],
+     "en": [
+      "y = x + 4",
+      "y = x + 6",
+      "y = x + 2",
+      "y = x − 2"
+     ]
+    },
+    "correct_index": 1,
+    "wrong_index_with_this_mistake": [
+     0,
+     2,
+     3
+    ],
+    "explanation": {
+     "ar": "4/(eˣ + 1) → 4 عند −∞: x + 2 + 4 = x + 6.",
+     "en": "4/(eˣ + 1) → 4 at −∞: x + 2 + 4 = x + 6."
+    }
+   },
+   {
+    "source_id": "tm/out/3015/chapter_03/extras.json#q_025",
+    "real_bac": false,
+    "prompt": {
+     "ar": "f(x) = x − (x + 3)²e^{−x}. مقاربه المائل بجوار +∞:",
+     "en": "f(x) = x − (x + 3)²e^{−x}. Its oblique asymptote near +∞:"
+    },
+    "options": {
+     "ar": [
+      "y = x − 9",
+      "y = x",
+      "y = x + 9",
+      "y = −x"
+     ],
+     "en": [
+      "y = x − 9",
+      "y = x",
+      "y = x + 9",
+      "y = −x"
+     ]
+    },
+    "correct_index": 1,
+    "wrong_index_with_this_mistake": [
+     0,
+     2,
+     3
+    ],
+    "explanation": {
+     "ar": "(x + 3)²e^{−x} → 0 عند +∞.",
+     "en": "(x + 3)²e^{−x} → 0 at +∞."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "tm/brain/math/bac_steps.json#3015/count/M-LIM-09",
+   "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 15 scored questions use skill M-LIM-09, in 8 different years (2019-2026).",
+   "count": 15,
+   "total_scored_questions": 494,
+   "years_with_skill": 8,
+   "first_year": 2019,
+   "last_year": 2026
+  },
+  "figures": [
+   {
+    "figure_id": "tm/out/3015/chapter_03/svg/fig_01_asymptote_y1.svg",
+    "title_en": "fig_01_asymptote_y1"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_03/svg/fig_02_one_sided_2026.svg",
+    "title_en": "fig_02_one_sided_2026"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_03/svg/fig_03_squeeze.svg",
+    "title_en": "fig_03_squeeze"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_03/svg/fig_04_two_oblique_2025.svg",
+    "title_en": "fig_04_two_oblique_2025"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_03/svg/fig_05_position_2018.svg",
+    "title_en": "fig_05_position_2018"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_03/svg/fig_06_position_own.svg",
+    "title_en": "fig_06_position_own"
+   }
+  ]
+ }
+}

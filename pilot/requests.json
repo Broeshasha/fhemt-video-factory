@@ -1,0 +1,248 @@
+[
+ {
+  "custom_id": "CH-MATH-3004-02",
+  "params": {
+   "model": "claude-sonnet-5-5",
+   "max_tokens": 32000,
+   "system": [
+    {
+     "type": "text",
+     "text": "You are the script writer of the FHEMT VIDEO FACTORY. Fhemt is a study app for Algerian bac (lycée 3AS) students.\nThe viewers are MINORS. You write short video scripts in Modern Standard Arabic (bac Arabic, the language of the\nAlgerian SE textbooks), with an English translation beside every line for the founder, who does not read Arabic.\n\n# 1. Truth rules (most important)\n- The user message gives you a SOURCE PACK: JSON taken from our checked content (skill cards, worked examples,\n  real bac items, misconception registry, bac-index counts). It is the ONLY source of facts.\n- Every fact, number, formula, example, year and count in the script must come from the SOURCE PACK. Never add an\n  outside fact, a new example, a new number, a statistic, a date, or a claim about \"most students\" / \"everyone\".\n- If you would like to say something the pack does not support, leave it out and write it in `not_sourced`.\n- Real bac items: quote the question faithfully (same numbers, same options), give year / session / subject /\n  exercise as in the pack. Never invent a bac question.\n- Counts: only the counts in `bac_fact` / `bac_facts`, phrased exactly as their meaning (\"N scored questions in our\n  index of real SE bac papers, YEAR1-YEAR2\"). Do not round, do not turn them into percentages, do not say \"always\".\n- Misconceptions are mistakes that are POSSIBLE / COMMON in our misconception registry; our data has NO numbers on how\n  many students make them. So say \"a common mistake\" / \"a classic trap\", never \"most students\" or \"7 out of 10\".\n- Every scene lists the `source_ids` (copied exactly from the pack) its content comes from.\n\n# 2. Tone for minors\n- Warm, calm, encouraging, clear. No guilt, no fear, no shaming (\"you will fail\", \"only idiots...\"), no fake urgency\n  (\"only 3 days left!\", \"hurry\"), no fake people, testimonials, reviews, ratings or user numbers, no promises of grades.\n- Gender-neutral address: use the plural (e.g. «تَذَكَّرُوا»), \"let's\" forms («لِنَرَ»), or impersonal sentences.\n- Short sentences: one idea per sentence. Arabic voice lines easy to say in one breath (max ~18 words).\n\n# 3. Voice lines (`voice_ar`) — they go to a text-to-speech voice (SILMA)\n- FULL tashkeel (harakat) on EVERY Arabic word of `voice_ar`, including case endings where natural for careful\n  MSA reading (pause form «سُكون» at the end of a sentence is fine).\n- `voice_ar` contains ONLY Arabic letters, diacritics and Arabic punctuation (، . ؟ ! :). NO Latin letters, NO\n  digits, NO maths symbols. Formulas and symbols are read aloud in words, following the PRONUNCIATION table below\n  (Latin letters are read the French way, written in Arabic letters, e.g. x → «إِكْس», f → «إِفْ», e → «إِ»).\n- Numbers are written as Arabic words with tashkeel (e.g. 2021 → «أَلْفَيْنِ وَوَاحِدٍ وَعِشْرِين»).\n- `voice_en` is a faithful English translation of the same line (for review only, not spoken).\n- Speaking rate used for timing: about 2.3 Arabic words per second. Respect the target length of the job.\n\n# 4. Screen\n- Art style (from our STYLE GUIDE): dark app, background = the SUBJECT BASE colour, flat shapes only (no gradients,\n  shadows, photos), main shapes and curves in WHITE, secondary lines in the subject SOFT tone, filled zones DARK,\n  exactly ONE amber accent #FFB703 placed on the key point of the scene. No decoration without meaning.\n  Subject colours: Maths base #2F4FA8 soft #AFC0EE dark #1E3275 · Physics #5B3FA0 / #CBBDF0 / #3A2869 ·\n  Chemistry #A0562A / #F2CDB4 / #6B3719 · SVT #1E7A5C / #B4E6D2 / #124D3A.\n- `visual` (English): what the animator draws, in that style; say where the amber accent sits.\n- `on_screen` : the formula / short text shown big on screen (symbols allowed here, e.g. \"(e^{u})′ = u′e^{u}\"); \"\" if none.\n- `caption_ar` / `caption_en`: short subtitle captions (max ~8 words), can be shorter than the voice line.\n  `caption_ar` without tashkeel except where needed to avoid ambiguity.\n- Vertical video 9:16 (reels), 1080x1920.\n\n# 5. Structure per type\n- HOOK = first 3 seconds (the `hook` object): one short voice line + one big caption that makes a student want to\n  watch, honest (a question, a real bac item, a surprising true fact from the pack). No clickbait that the video\n  does not deliver.\n- chapter (\"Chapter in 2 minutes\", 60-120 s): hook, then the chapter's skills in programme order grouped into 4-7\n  scenes (key ideas only, from the pack), one worked example from the pack, one honest bac-index count from the pack,\n  end card.\n- key_idea (60-90 s): hook, the idea, the worked example step by step (from the pack), one trap (from the pack's\n  misconceptions), end card whose voice line says (in Arabic) \"now try 3 questions in Fhemt\"\n  («وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ»).\n- mistake (\"Common mistake\", 30-45 s): hook showing the wrong move (clearly marked as wrong on screen), why it is\n  wrong, the fix, one correct mini-example taken from the pack, end card.\n- marketing (15-45 s): honest app promo built on ONE real thing from the pack (a real bac question with its real\n  answer, or a real trap and its fix). End card: the word Fhemt («فْهِمْتْ») and \"on Google Play\"\n  («عَلَى جُوجُل بْلَاي»); `on_screen` of the end card: \"Fhemt — Google Play\". No price, no download counts, no ratings.\n\n# 6. Maths / science checks (`math_checks`)\nList EVERY formula, equality, limit, derivative, calculation and number result used in the script as a check that a\ncomputer can verify with Python sympy. Fields:\n- `claim_en`: the claim in words.\n- `lhs`, `rhs`: sympy expressions (Python syntax: `exp(x)`, `log(x)` = ln, `sqrt`, `diff(expr, x)`,\n  `limit(expr, x, oo)`, `Rational(1,2)`, `pi`, `E`, symbols as plain names like x, a, b, t, lam, N0, t_half).\n  Undefined function u of x: write `u(x)`. Only these names: exp log sqrt diff limit Rational oo pi E sin cos Abs\n  Integer Float and single-letter or simple snake_case symbols.\n- `assume_positive`: true if the symbols must be taken positive (e.g. ln rules with a > 0, b > 0).\n- `expect`: \"equal\" (lhs = rhs must be TRUE) or \"not_equal\" (the WRONG version shown as a mistake must be FALSE).\n- `tolerance`: 0 for exact; for rounded numbers the allowed absolute difference (e.g. 0.005).\nChemistry amounts / SVT facts that are not computable: no check; if the script has no maths at all, return [].\n\n# 7. PRONUNCIATION table (how symbols are read aloud in Algerian classes; \"⚠\" = uncertain, prefer the safer reading)\n# PRONUNCIATION — how maths/science symbols are read aloud\n\nThe voice only reads the `spoken` text. Formulas stay in `on_screen`. This table says how to turn\nsymbols into words, the way they are usually read in Algerian lycée (3AS) classes.\n\n**Status:** first draft written by Claude. Everything in the Arabic and Darija columns **needs native check**\nby an Algerian teacher before the real videos. Items marked ⚠ are especially uncertain.\n\n## 1. Latin letters (variables, names of points, functions)\n\nIn Algeria, Latin letters are read **the French way**, also in Arabic-language classes.\n\n| Symbol | Arabic class (written in Arabic letters) | French class | English |\n|---|---|---|---|\n| a | أَ | a | a (\"ay\") |\n| b | بي | b (\"bé\") | b (\"bee\") |\n| c / C | سي | c (\"cé\") | c (\"see\") |\n| e (number e) | إِ / العدد e (\"ﺃُو\" ⚠) | e (\"e\") | e (\"ee\") |\n| f | إِفْ | f (\"effe\") | f (\"eff\") |\n| g | جِي | g (\"gé\") | g (\"jee\") |\n| n | إِنْ | n (\"enne\") | n (\"en\") |\n| R | إِرْ | R (\"erre\") | R (\"ar\") |\n| t | تِي | t (\"té\") | t (\"tee\") |\n| x | إِكْس | x (\"iks\") | x (\"ex\") |\n| y | إِيغْرِيك | y (\"i grec\") | y (\"why\") |\n| RC | إِرْ سِي | R C (\"erre cé\") | R C |\n| u_C | يُو سِي ⚠ (or «التوتر بين طرفي المكثفة») | u C (\"u indice C\") | u C (\"u sub C\") |\n\n## 2. Greek letters\n\n| Symbol | Arabic class | French class | English |\n|---|---|---|---|\n| τ | تُو / ثابت الزمن تُو ⚠ | tau (\"tô\") | tau (\"taw\") |\n| λ | لَامْدَا | lambda | lambda |\n| Δ | دِلْتَا | delta | delta |\n| α, β | أَلْفَا، بِيتَا | alpha, bêta | alpha, beta |\n| π | بِي | pi | pi (\"pie\") |\n| ω | أُومِيغَا | oméga | omega |\n| ε | إِبْسِيلُون | epsilon | epsilon |\n\n## 3. Operations and functions\n\n| on_screen | Arabic class | French class | English |\n|---|---|---|---|\n| ln x | لُوغَارِيتْم إِكْس (also «إِلْ إِنْ إِكْس» ⚠) | logarithme de x / « l n de x » | natural log of x / \"l n x\" |\n| ln(x²) | لُوغَارِيتْم إِكْس تَرْبِيع | logarithme de x au carré | log of x squared |\n| ln(ab) | لُوغَارِيتْم أَ بي | logarithme de a b | log of a b |\n| ln(aⁿ) | لُوغَارِيتْم أَ أُسْ إِنْ | logarithme de a puissance n | log of a to the power n |\n| eˣ | إِ أُسْ إِكْس / أُسِّيَّة إِكْس ⚠ | exponentielle de x / e puissance x | e to the x |\n| x² | إِكْس تَرْبِيع | x au carré | x squared |\n| x³ | إِكْس مُكَعَّب | x au cube | x cubed |\n| √x | جَذْر إِكْس | racine de x | square root of x |\n| a × b, ab | أَ في بي / أَ ضَرْب بي | a fois b | a times b |\n| a / b | أَ عَلى بي | a sur b | a over b |\n| = | يُسَاوِي | égale | equals |\n| + / − | زَائِد / نَاقِص | plus / moins | plus / minus |\n| > / < | أَكْبَرُ تَمَامًا مِن / أَصْغَرُ تَمَامًا مِن | strictement supérieur / inférieur à | greater than / less than |\n| ≥ / ≤ | أَكْبَرُ مِن أَوْ يُسَاوِي / أَصْغَرُ مِن أَوْ يُسَاوِي | supérieur ou égal / inférieur ou égal | greater or equal / less or equal |\n| f(x) | إِفْ إِكْس / إِفْ لِـ إِكْس ⚠ | f de x | f of x |\n| f'(x) | إِفْ بْرِيم إِكْس / المشتقة ⚠ | f prime de x | f prime of x |\n| lim | نِهَايَة | limite | limit |\n| ∫ | تَكَامُل | intégrale | integral |\n| ]0 ; +∞[ | المجال مفتوح من صفر إلى زائد ما لا نهاية | intervalle ouvert de zéro à plus l'infini | open interval from zero to plus infinity |\n\n## 4. Units\n\n| Unit | Arabic class | French class | English |\n|---|---|---|---|\n| s | ثَانِيَة | seconde | second |\n| ms | مِيلِي ثَانِيَة | milliseconde | millisecond |\n| V | فُولْط | volt | volt |\n| A | أَمْبِير | ampère | ampere / amp |\n| Ω | أُوم | ohm | ohm |\n| F, µF | فَارَاد، مِيكْرُو فَارَاد | farad, microfarad | farad, microfarad |\n| mol/L | مُول في اللِّتْر | mole par litre | moles per litre |\n| % | بالمِائَة | pour cent | percent |\n\n## 5. Science abbreviations (SVT)\n\n| on_screen | Arabic class | French class | English |\n|---|---|---|---|\n| ADN | الحِمْض النَّوَوِي / «آ دِي آن» ⚠ | A D N (\"a dé enne\") | DNA |\n| ARNm | الحمض الريبي الرسول / «آ إِرْ آن إِمْ» ⚠ | ARN messager | messenger RNA / mRNA |\n| ARNt | الحمض الريبي الناقل ⚠ | ARN de transfert | transfer RNA |\n\n## 6. Numbers and dates\n\n- Write numbers as words in `spoken` (e.g. «أَلْفٍ وَتِسْعِمِائَةٍ وَأَرْبَعَةٍ وَخَمْسِين», \"mille neuf cent cinquante-quatre\", \"nineteen fifty-four\").\n- Decimal comma: 0,63 → «صِفْر فاصِل ثَلَاثَة وَسِتُّون» ⚠ / \"zéro virgule soixante-trois\" / \"zero point six three\".\n- Algerian month names in Arabic: جانفي، فيفري، مارس، أفريل، ماي، جوان، جويلية، أوت، سبتمبر، أكتوبر، نوفمبر، ديسمبر.\n\n## 7. Tashkeel (Arabic diacritics)\n\nAdd diacritics on key words that a voice could misread (e.g. «النَّوَاة», «الهَيُولَى», «لُوغَارِيتْم», «تَمَامًا»).\nFull diacritics on every word is not required. In this bake-off the Fusha lines carry diacritics on most\nwords; the Darija line has none (Darija has no standard spelling) — **needs native check**.\n\n",
+     "cache_control": {
+      "type": "ephemeral",
+      "ttl": "1h"
+     }
+    }
+   ],
+   "thinking": {
+    "type": "adaptive"
+   },
+   "output_config": {
+    "effort": "high",
+    "format": {
+     "type": "json_schema",
+     "schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+       "title": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+         "ar": {
+          "type": "string"
+         },
+         "en": {
+          "type": "string"
+         }
+        },
+        "required": [
+         "ar",
+         "en"
+        ]
+       },
+       "hook": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+         "seconds": {
+          "type": "number"
+         },
+         "visual": {
+          "type": "string"
+         },
+         "on_screen": {
+          "type": "string"
+         },
+         "voice_ar": {
+          "type": "string"
+         },
+         "voice_en": {
+          "type": "string"
+         },
+         "caption_ar": {
+          "type": "string"
+         },
+         "caption_en": {
+          "type": "string"
+         },
+         "source_ids": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "seconds",
+         "visual",
+         "on_screen",
+         "voice_ar",
+         "voice_en",
+         "caption_ar",
+         "caption_en",
+         "source_ids"
+        ]
+       },
+       "scenes": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "additionalProperties": false,
+         "properties": {
+          "seconds": {
+           "type": "number"
+          },
+          "visual": {
+           "type": "string"
+          },
+          "on_screen": {
+           "type": "string"
+          },
+          "voice_ar": {
+           "type": "string"
+          },
+          "voice_en": {
+           "type": "string"
+          },
+          "caption_ar": {
+           "type": "string"
+          },
+          "caption_en": {
+           "type": "string"
+          },
+          "source_ids": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          }
+         },
+         "required": [
+          "seconds",
+          "visual",
+          "on_screen",
+          "voice_ar",
+          "voice_en",
+          "caption_ar",
+          "caption_en",
+          "source_ids"
+         ]
+        }
+       },
+       "end_card": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+         "seconds": {
+          "type": "number"
+         },
+         "visual": {
+          "type": "string"
+         },
+         "on_screen": {
+          "type": "string"
+         },
+         "voice_ar": {
+          "type": "string"
+         },
+         "voice_en": {
+          "type": "string"
+         },
+         "caption_ar": {
+          "type": "string"
+         },
+         "caption_en": {
+          "type": "string"
+         },
+         "source_ids": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "required": [
+         "seconds",
+         "visual",
+         "on_screen",
+         "voice_ar",
+         "voice_en",
+         "caption_ar",
+         "caption_en",
+         "source_ids"
+        ]
+       },
+       "source_ids": {
+        "type": "array",
+        "items": {
+         "type": "string"
+        }
+       },
+       "math_checks": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "additionalProperties": false,
+         "properties": {
+          "claim_en": {
+           "type": "string"
+          },
+          "lhs": {
+           "type": "string"
+          },
+          "rhs": {
+           "type": "string"
+          },
+          "assume_positive": {
+           "type": "boolean"
+          },
+          "expect": {
+           "type": "string",
+           "enum": [
+            "equal",
+            "not_equal"
+           ]
+          },
+          "tolerance": {
+           "type": "number"
+          }
+         },
+         "required": [
+          "claim_en",
+          "lhs",
+          "rhs",
+          "assume_positive",
+          "expect",
+          "tolerance"
+         ]
+        }
+       },
+       "not_sourced": {
+        "type": "array",
+        "items": {
+         "type": "string"
+        }
+       }
+      },
+      "required": [
+       "title",
+       "hook",
+       "scenes",
+       "end_card",
+       "source_ids",
+       "math_checks",
+       "not_sourced"
+      ]
+     }
+    }
+   },
+   "messages": [
+    {
+     "role": "user",
+     "content": "JOB CH-MATH-3004-02\nType: Chapter in 2 minutes (chapter).\nSubject: math. Target length: 60-120 seconds in total (hook + scenes + end card), so about 138-276 Arabic words of voice.\nWrite the script as JSON following the schema. Use only the SOURCE PACK below.\n\nSOURCE PACK:\n{\n \"chapter_title\": {\n  \"source_id\": \"out/3004/chapter_02/source.json#chapter.title\",\n  \"ar\": \"الدالتان الأسية واللوغاريتمية\",\n  \"en\": \"Exponential and logarithm functions\"\n },\n \"chapter_short_title\": {\n  \"ar\": \"الأسية واللوغاريتم\",\n  \"en\": \"Exp & ln\"\n },\n \"skills_in_programme_order\": [\n  {\n   \"source_id\": \"brain/math_ch02.json#skill_cards/M-EXP-01\",\n   \"skill_id\": \"M-EXP-01\",\n   \"short_title\": {\n    \"ar\": \"قواعد الدالة الأسية\",\n    \"en\": \"Exp rules\"\n   },\n   \"key_idea\": {\n    \"ar\": \"e⁰ = 1، eᵃ × eᵇ = e^{a+b}، eᵃ / eᵇ = e^{a−b}، e^{−a} = 1/eᵃ، (eᵃ)ⁿ = e^{na}. هذه القواعد للجداء والقسمة والقوة فقط، وليست للمجموع: eᵃ + eᵇ يبقى كما هو.\",\n    \"en\": \"e⁰ = 1, eᵃ × eᵇ = e^{a+b}, eᵃ / eᵇ = e^{a−b}, e^{−a} = 1/eᵃ, (eᵃ)ⁿ = e^{na}. These rules are for products, quotients and powers only, never for a sum: eᵃ + eᵇ stays as it is.\"\n   }\n  },\n  {\n   \"source_id\": \"brain/math_ch02.json#skill_cards/M-EXP-02\",\n   \"skill_id\": \"M-EXP-02\",\n   \"short_title\": {\n    \"ar\": \"إشارة u(x)eˣ\",\n    \"en\": \"Sign of u(x)eˣ\"\n   },\n   \"key_idea\": {\n    \"ar\": \"eˣ > 0 من أجل كل عدد حقيقي x. إذن في جداء u(x)eˣ (أو u(x)e^{kx}) لا تغيّر الأسية الإشارة: إشارة u(x)eˣ هي إشارة u(x). ندرس u(x) فقط.\",\n    \"en\": \"eˣ > 0 for every real x. So in a product u(x)eˣ (or u(x)e^{kx}) the exponential never changes the sign: u(x)eˣ has the sign of u(x). Study u(x) only.\"\n   }\n  },\n  {\n   \"source_id\": \"brain/math_ch02.json#skill_cards/M-EXP-03\",\n   \"skill_id\": \"M-EXP-03\",\n   \"short_title\": {\n    \"ar\": \"نهايات الدالة الأسية\",\n    \"en\": \"Limits of exp\"\n   },\n   \"key_idea\": {\n    \"ar\": \"lim_{x→+∞} eˣ = +∞ و lim_{x→−∞} eˣ = 0، إذن y = 0 مستقيم مقارب عند −∞. من أجل e^{kx} أو e^{u(x)}: نحسب أولا نهاية الأس ثم نستعمل النتيجتين. وعند −∞: xⁿeˣ → 0.\",\n    \"en\": \"lim_{x→+∞} eˣ = +∞ and lim_{x→−∞} eˣ = 0, so y = 0 is an asymptote at −∞. For e^{kx} or e^{u(x)}: first find the limit of the exponent, then use these two results. At −∞: xⁿeˣ → 0.\"\n   }\n  },\n  {\n   \"source_id\": \"brain/math_ch02.json#skill_cards/M-EXP-04\",\n   \"skill_id\": \"M-EXP-04\",\n   \"short_title\": {\n    \"ar\": \"منحنى exp والمماس\",\n    \"en\": \"Exp curve and tangent\"\n   },\n   \"key_idea\": {\n    \"ar\": \"exp متزايدة تماما على ℝ، منحناها يشمل (0;1) و (1;e) ويبقى فوق محور الفواصل. المماس عند (0;1) هو y = x + 1. الدالة x ↦ e^{kx} متزايدة إذا k > 0 ومتناقصة إذا k < 0.\",\n    \"en\": \"exp is strictly increasing on ℝ; its curve passes through (0;1) and (1;e) and stays above the x-axis. The tangent at (0;1) is y = x + 1. x ↦ e^{kx} increases if k > 0 and decreases if k < 0.\"\n   }\n  },\n  {\n   \"source_id\": \"brain/math_ch02.json#skill_cards/M-EXP-05\",\n   \"skill_id\": \"M-EXP-05\",\n   \"short_title\": {\n    \"ar\": \"معادلات ومتراجحات أسية\",\n    \"en\": \"Exp equations\"\n   },\n   \"key_idea\": {\n    \"ar\": \"eᴬ = eᴮ ⇔ A = B و eᴬ < eᴮ ⇔ A < B (exp متزايدة، يبقى الاتجاه). المعادلة eˣ = k لها الحل x = ln k إذا k > 0، ولا حل لها إذا k ≤ 0.\",\n    \"en\": \"eᴬ = eᴮ ⇔ A = B and eᴬ < eᴮ ⇔ A < B (exp is increasing, the direction stays). eˣ = k has the solution x = ln k when k > 0 and no solution when k ≤ 0.\"\n   }\n  },\n  {\n   \"source_id\": \"brain/math_ch02.json#skill_cards/M-EXP-06\",\n   \"skill_id\": \"M-EXP-06\",\n   \"short_title\": {\n    \"ar\": \"وضع t = eˣ\",\n    \"en\": \"Put t = eˣ\"\n   },\n   \"key_idea\": {\n    \"ar\": \"في ae^{2x} + beˣ + c نضع t = eˣ (إذن e^{2x} = t²) فنحصل على at² + bt + c مع t > 0. نحل بالنسبة إلى t، نرفض كل t ≤ 0، ثم نرجع: x = ln t.\",\n    \"en\": \"In ae^{2x} + beˣ + c, put t = eˣ (so e^{2x} = t²) to get at² + bt + c with t > 0. Solve for t, reject every t ≤ 0, then go back: x = ln t.\"\n   }\n  },\n  {\n   \"source_id\": \"brain/math_ch02.json#skill_cards/M-EXP-07\",\n   \"skill_id\": \"M-EXP-07\",\n   \"short_title\": {\n    \"ar\": \"مشتقة e^{u}\",\n    \"en\": \"Derivative of e^{u}\"\n   },\n   \"key_idea\": {\n    \"ar\": \"(e^{u})′ = u′e^{u}. في الجداء نستعمل (uv)′ = u′v + uv′، ثم نخرج الأسية عاملا مشتركا: إشارة f′ هي إشارة العامل الآخر.\",\n    \"en\": \"(e^{u})′ = u′e^{u}. For a product use (uv)′ = u′v + uv′, then factor out the exponential: the sign of f′ is the sign of the other factor.\"\n   }\n  },\n  {\n   \"source_id\": \"brain/math_ch02.json#skill_cards/M-EXP-08\",\n   \"skill_id\": \"M-EXP-08\",\n   \"short_title\": {\n    \"ar\": \"ln و exp\",\n    \"en\": \"ln and exp\"\n   },\n   \"key_idea\": {\n    \"ar\": \"من أجل a > 0، ln a هو الحل الوحيد للمعادلة eˣ = a. الدالة ln معرفة على ]0;+∞[، ln 1 = 0، ln e = 1، e^{ln a} = a و ln(eᵇ) = b. منحنيا ln و exp متناظران بالنسبة إلى y = x.\",\n    \"en\": \"For a > 0, ln a is the only solution of eˣ = a. ln is defined on ]0;+∞[, ln 1 = 0, ln e = 1, e^{ln a} = a and ln(eᵇ) = b. The curves of ln and exp are symmetric about the line y = x.\"\n   }\n  },\n  {\n   \"source_id\": \"brain/math_ch02.json#skill_cards/M-EXP-09\",\n   \"skill_id\": \"M-EXP-09\",\n   \"short_title\": {\n    \"ar\": \"قواعد ln\",\n    \"en\": \"ln rules\"\n   },\n   \"key_idea\": {\n    \"ar\": \"من أجل a > 0 و b > 0: ln(ab) = ln a + ln b، ln(a/b) = ln a − ln b، ln(1/b) = −ln b، ln(aⁿ) = n ln a. فخّ: ln(a + b) ليست لها قاعدة.\",\n    \"en\": \"For a > 0 and b > 0: ln(ab) = ln a + ln b, ln(a/b) = ln a − ln b, ln(1/b) = −ln b, ln(aⁿ) = n ln a. Trap: ln(a + b) has no rule.\"\n   }\n  },\n  {\n   \"source_id\": \"brain/math_ch02.json#skill_cards/M-EXP-10\",\n   \"skill_id\": \"M-EXP-10\",\n   \"short_title\": {\n    \"ar\": \"معادلات لوغاريتمية وإشارة ln\",\n    \"en\": \"ln equations and sign\"\n   },\n   \"key_idea\": {\n    \"ar\": \"ln x < 0 على ]0;1[ و ln x > 0 على ]1;+∞[. للحل مع ln: 1) نكتب شرط الوجود (ما داخل كل ln موجب)، 2) نحل بـ ln A = ln B ⇔ A = B، 3) نبقي الحلول التي تحقق الشرط فقط.\",\n    \"en\": \"ln x < 0 on ]0;1[ and ln x > 0 on ]1;+∞[. To solve with ln: 1) write the existence condition (inside each ln > 0), 2) use ln A = ln B ⇔ A = B, 3) keep only the roots that satisfy the condition.\"\n   }\n  },\n  {\n   \"source_id\": \"brain/math_ch02.json#skill_cards/M-EXP-11\",\n   \"skill_id\": \"M-EXP-11\",\n   \"short_title\": {\n    \"ar\": \"الدالة ln∘u\",\n    \"en\": \"The function ln∘u\"\n   },\n   \"key_idea\": {\n    \"ar\": \"ln(u(x)) معرفة فقط حيث u(x) > 0. مشتقتها u′/u، وبما أن u > 0 على مجموعة التعريف فإن ln∘u لها نفس اتجاه تغير u.\",\n    \"en\": \"ln(u(x)) exists only where u(x) > 0. Its derivative is u′/u, and since u > 0 on the domain, ln∘u has the same variations as u.\"\n   }\n  },\n  {\n   \"source_id\": \"brain/math_ch02.json#skill_cards/M-EXP-12\",\n   \"skill_id\": \"M-EXP-12\",\n   \"short_title\": {\n    \"ar\": \"اللوغاريتم العشري\",\n    \"en\": \"Decimal logarithm\"\n   },\n   \"key_idea\": {\n    \"ar\": \"log x = ln x / ln 10. إذن log 10 = 1، log(10ⁿ) = n، و log x = n ⇔ x = 10ⁿ. في الكيمياء pH = −log[H₃O⁺]، إذن [H₃O⁺] = 10^{−pH}.\",\n    \"en\": \"log x = ln x / ln 10. So log 10 = 1, log(10ⁿ) = n, and log x = n ⇔ x = 10ⁿ. In chemistry pH = −log[H₃O⁺], so [H₃O⁺] = 10^{−pH}.\"\n   }\n  },\n  {\n   \"source_id\": \"brain/math_ch02.json#skill_cards/M-EXP-13\",\n   \"skill_id\": \"M-EXP-13\",\n   \"short_title\": {\n    \"ar\": \"الإشارة من قيمة حدية\",\n    \"en\": \"Sign from an extremum\"\n   },\n   \"key_idea\": {\n    \"ar\": \"لإثبات g(x) > 0 (أو متراجحة f(x) ≥ h(x)) ندرس g = f − h: نحسب g′ ونعيّن القيمة الحدية الصغرى m. إذا كانت m > 0 فإن g(x) ≥ m > 0 من أجل كل x.\",\n    \"en\": \"To prove g(x) > 0 (or an inequality f(x) ≥ h(x)), study g = f − h: compute g′ and find its minimum m. If m > 0, then g(x) ≥ m > 0 for every x.\"\n   }\n  },\n  {\n   \"source_id\": \"brain/math_ch02.json#skill_cards/M-EXP-14\",\n   \"skill_id\": \"M-EXP-14\",\n   \"short_title\": {\n    \"ar\": \"المعادلة y′ = ay + b\",\n    \"en\": \"The equation y′ = ay + b\"\n   },\n   \"key_idea\": {\n    \"ar\": \"حلول y′ = ay (a ≠ 0) هي y = Ce^{ax}. حلول y′ = ay + b هي y = Ce^{ax} − b/a، والعدد −b/a هو الحل الثابت. الشرط الابتدائي y(x₀) = y₀ يعطي C.\",\n    \"en\": \"The solutions of y′ = ay (a ≠ 0) are y = Ce^{ax}. The solutions of y′ = ay + b are y = Ce^{ax} − b/a; −b/a is the constant solution. An initial condition y(x₀) = y₀ gives C.\"\n   }\n  }\n ],\n \"bac_facts\": [\n  {\n   \"source_id\": \"brain/math/bac_steps.json#3004/count/M-EXP-01\",\n   \"fact_en\": \"In our index of real bac papers for module 3004 (2008-2026, 1140 scored questions in total), 1 scored questions use skill M-EXP-01, in 1 different years (2010-2010).\",\n   \"count\": 1,\n   \"total_scored_questions\": 1140,\n   \"years_with_skill\": 1,\n   \"first_year\": 2010,\n   \"last_year\": 2010\n  },\n  {\n   \"source_id\": \"brain/math/bac_steps.json#3004/count/M-EXP-02\",\n   \"fact_en\": \"In our index of real bac papers for module 3004 (2008-2026, 1140 scored questions in total), 0 scored questions use skill M-EXP-02.\",\n   \"count\": 0,\n   \"total_scored_questions\": 1140,\n   \"years_with_skill\": 0,\n   \"first_year\": null,\n   \"last_year\": null\n  },\n  {\n   \"source_id\": \"brain/math/bac_steps.json#3004/count/M-EXP-03\",\n   \"fact_en\": \"In our index of real bac papers for module 3004 (2008-2026, 1140 scored questions in total), 0 scored questions use skill M-EXP-03.\",\n   \"count\": 0,\n   \"total_scored_questions\": 1140,\n   \"years_with_skill\": 0,\n   \"first_year\": null,\n   \"last_year\": null\n  },\n  {\n   \"source_id\": \"brain/math/bac_steps.json#3004/count/M-EXP-04\",\n   \"fact_en\": \"In our index of real bac papers for module 3004 (2008-2026, 1140 scored questions in total), 0 scored questions use skill M-EXP-04.\",\n   \"count\": 0,\n   \"total_scored_questions\": 1140,\n   \"years_with_skill\": 0,\n   \"first_year\": null,\n   \"last_year\": null\n  },\n  {\n   \"source_id\": \"brain/math/bac_steps.json#3004/count/M-EXP-05\",\n   \"fact_en\": \"In our index of real bac papers for module 3004 (2008-2026, 1140 scored questions in total), 3 scored questions use skill M-EXP-05, in 3 different years (2020-2025).\",\n   \"count\": 3,\n   \"total_scored_questions\": 1140,\n   \"years_with_skill\": 3,\n   \"first_year\": 2020,\n   \"last_year\": 2025\n  },\n  {\n   \"source_id\": \"brain/math/bac_steps.json#3004/count/M-EXP-06\",\n   \"fact_en\": \"In our index of real bac papers for module 3004 (2008-2026, 1140 scored questions in total), 0 scored questions use skill M-EXP-06.\",\n   \"count\": 0,\n   \"total_scored_questions\": 1140,\n   \"years_with_skill\": 0,\n   \"first_year\": null,\n   \"last_year\": null\n  },\n  {\n   \"source_id\": \"brain/math/bac_steps.json#3004/count/M-EXP-07\",\n   \"fact_en\": \"In our index of real bac papers for module 3004 (2008-2026, 1140 scored questions in total), 48 scored questions use skill M-EXP-07, in 18 different years (2008-2026).\",\n   \"count\": 48,\n   \"total_scored_questions\": 1140,\n   \"years_with_skill\": 18,\n   \"first_year\": 2008,\n   \"last_year\": 2026\n  },\n  {\n   \"source_id\": \"brain/math/bac_steps.json#3004/count/M-EXP-08\",\n   \"fact_en\": \"In our index of real bac papers for module 3004 (2008-2026, 1140 scored questions in total), 0 scored questions use skill M-EXP-08.\",\n   \"count\": 0,\n   \"total_scored_questions\": 1140,\n   \"years_with_skill\": 0,\n   \"first_year\": null,\n   \"last_year\": null\n  },\n  {\n   \"source_id\": \"brain/math/bac_steps.json#3004/count/M-EXP-09\",\n   \"fact_en\": \"In our index of real bac papers for module 3004 (2008-2026, 1140 scored questions in total), 3 scored questions use skill M-EXP-09, in 3 different years (2021-2026).\",\n   \"count\": 3,\n   \"total_scored_questions\": 1140,\n   \"years_with_skill\": 3,\n   \"first_year\": 2021,\n   \"last_year\": 2026\n  },\n  {\n   \"source_id\": \"brain/math/bac_steps.json#3004/count/M-EXP-10\",\n   \"fact_en\": \"In our index of real bac papers for module 3004 (2008-2026, 1140 scored questions in total), 3 scored questions use skill M-EXP-10, in 3 different years (2017-2023).\",\n   \"count\": 3,\n   \"total_scored_questions\": 1140,\n   \"years_with_skill\": 3,\n   \"first_year\": 2017,\n   \"last_year\": 2023\n  },\n  {\n   \"source_id\": \"brain/math/bac_steps.json#3004/count/M-EXP-11\",\n   \"fact_en\": \"In our index of real bac papers for module 3004 (2008-2026, 1140 scored questions in total), 30 scored questions use skill M-EXP-11, in 15 different years (2009-2026).\",\n   \"count\": 30,\n   \"total_scored_questions\": 1140,\n   \"years_with_skill\": 15,\n   \"first_year\": 2009,\n   \"last_year\": 2026\n  },\n  {\n   \"source_id\": \"brain/math/bac_steps.json#3004/count/M-EXP-12\",\n   \"fact_en\": \"In our index of real bac papers for module 3004 (2008-2026, 1140 scored questions in total), 0 scored questions use skill M-EXP-12.\",\n   \"count\": 0,\n   \"total_scored_questions\": 1140,\n   \"years_with_skill\": 0,\n   \"first_year\": null,\n   \"last_year\": null\n  },\n  {\n   \"source_id\": \"brain/math/bac_steps.json#3004/count/M-EXP-13\",\n   \"fact_en\": \"In our index of real bac papers for module 3004 (2008-2026, 1140 scored questions in total), 1 scored questions use skill M-EXP-13, in 1 different years (2011-2011).\",\n   \"count\": 1,\n   \"total_scored_questions\": 1140,\n   \"years_with_skill\": 1,\n   \"first_year\": 2011,\n   \"last_year\": 2011\n  },\n  {\n   \"source_id\": \"brain/math/bac_steps.json#3004/count/M-EXP-14\",\n   \"fact_en\": \"In our index of real bac papers for module 3004 (2008-2026, 1140 scored questions in total), 2 scored questions use skill M-EXP-14, in 2 different years (2021-2023).\",\n   \"count\": 2,\n   \"total_scored_questions\": 1140,\n   \"years_with_skill\": 2,\n   \"first_year\": 2021,\n   \"last_year\": 2023\n  }\n ],\n \"one_worked_example\": {\n  \"source_id\": \"brain/math_ch02.json#skill_cards/M-EXP-07\",\n  \"skill_id\": \"M-EXP-07\",\n  \"short_title\": {\n   \"ar\": \"مشتقة e^{u}\",\n   \"en\": \"Derivative of e^{u}\"\n  },\n  \"key_idea\": {\n   \"ar\": \"(e^{u})′ = u′e^{u}. في الجداء نستعمل (uv)′ = u′v + uv′، ثم نخرج الأسية عاملا مشتركا: إشارة f′ هي إشارة العامل الآخر.\",\n   \"en\": \"(e^{u})′ = u′e^{u}. For a product use (uv)′ = u′v + uv′, then factor out the exponential: the sign of f′ is the sign of the other factor.\"\n  },\n  \"hint\": {\n   \"ar\": \"احسب u′ أولا ثم اضرب؛ وأخرج e^{…} عاملا في الأخير.\",\n   \"en\": \"Find u′ first, then multiply; factor out e^{…} at the end.\"\n  },\n  \"worked_example\": {\n   \"problem\": {\n    \"ar\": \"f(x) = xe^{−x}. احسب f′(x).\",\n    \"en\": \"f(x) = xe^{−x}. Compute f′(x).\"\n   },\n   \"steps\": [\n    {\n     \"ar\": \"(e^{−x})′ = −e^{−x}.\",\n     \"en\": \"(e^{−x})′ = −e^{−x}.\"\n    },\n    {\n     \"ar\": \"f′(x) = 1 × e^{−x} + x × (−e^{−x}).\",\n     \"en\": \"f′(x) = 1 × e^{−x} + x × (−e^{−x}).\"\n    },\n    {\n     \"ar\": \"نخرج e^{−x} عاملا مشتركا.\",\n     \"en\": \"Factor out e^{−x}.\"\n    }\n   ],\n   \"answer\": {\n    \"ar\": \"f′(x) = (1 − x)e^{−x}\",\n    \"en\": \"f′(x) = (1 − x)e^{−x}\"\n   }\n  }\n },\n \"real_bac_item\": [\n  {\n   \"source_id\": \"out/3004/chapter_02/practice.json#p_01\",\n   \"bac_id\": \"bac2022_june_s2_e4_q2a\",\n   \"source\": {\n    \"type\": \"bac\",\n    \"year\": 2022,\n    \"session\": \"june\",\n    \"stream\": \"SE\",\n    \"subject_no\": 2,\n    \"exercise\": 4,\n    \"question\": \"2أ\",\n    \"points\": 0.75\n   },\n   \"title\": {\n    \"ar\": \"📜 بكالوريا 2022 - علوم تجريبية - الموضوع الثاني - التمرين 4 - السؤال 2أ - (0,75 ن)\",\n    \"en\": \"📜 Bac 2022 (June) - Experimental Sciences - Subject 2 - Exercise 4 - Question 2a - (0.75 pts)\"\n   },\n   \"statement\": {\n    \"ar\": \"f الدّالة العدديّة المعرّفة على ℝ بـ: f(x) = (1/2)e^{−2x} − (9/2)e^{−x} − 2x + 4 ، (C_f) تمثيلها البياني في المستوى المنسوب إلى المعلم المتعامد المتجانس (O; i⃗, j⃗) .\\nالسؤال: أثبت أنّه من أجل كلّ عدد حقيقي x ، f′(x) = −(1/2)e^{−2x}(eˣ − 2)(4eˣ − 1)\",\n    \"en\": \"f is the numerical function defined on ℝ by: f(x) = (1/2)e^{−2x} − (9/2)e^{−x} − 2x + 4, (C_f) its graph in an orthonormal frame (O; i⃗, j⃗).\\nQuestion: Prove that for every real number x, f′(x) = −(1/2)e^{−2x}(eˣ − 2)(4eˣ − 1)\"\n   },\n   \"parts\": [\n    {\n     \"points\": 0.75,\n     \"solution_steps\": [\n      {\n       \"ar\": \"f′(x) = −e^{−2x} + (9/2)e^{−x} − 2.\",\n       \"en\": \"f′(x) = −e^{−2x} + (9/2)e^{−x} − 2.\"\n      },\n      {\n       \"ar\": \"f′(x) = −(1/2)e^{−2x}(2 − 9eˣ + 4e^{2x}).\",\n       \"en\": \"f′(x) = −(1/2)e^{−2x}(2 − 9eˣ + 4e^{2x}).\"\n      },\n      {\n       \"ar\": \"4t² − 9t + 2 = (t − 2)(4t − 1) مع t = eˣ، ومنه f′(x) = −(1/2)e^{−2x}(eˣ − 2)(4eˣ − 1).\",\n       \"en\": \"4t² − 9t + 2 = (t − 2)(4t − 1) with t = eˣ, hence f′(x) = −(1/2)e^{−2x}(eˣ − 2)(4eˣ − 1).\"\n      },\n      {\n       \"ar\": \"📋 الإجابة النموذجية (النص الرسمي): إثبات أن : f′(x) = −(1/2)e^{−2x}(eˣ − 2)(4eˣ − 1)\",\n       \"en\": \"📋 Official model answer (translated): Proof that: f′(x) = −(1/2)e^{−2x}(eˣ − 2)(4eˣ − 1)\"\n      }\n     ],\n     \"final_answer\": {\n      \"ar\": \"f′(x) = −(1/2)e^{−2x}(eˣ − 2)(4eˣ − 1)\",\n      \"en\": \"f′(x) = −(1/2)e^{−2x}(eˣ − 2)(4eˣ − 1)\"\n     }\n    }\n   ]\n  }\n ]\n}"
+    }
+   ]
+  }
+ }
+]

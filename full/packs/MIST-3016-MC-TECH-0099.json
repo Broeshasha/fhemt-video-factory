@@ -1,0 +1,242 @@
+{
+ "job": {
+  "id": "MIST-3016-MC-TECH-0099",
+  "kind": "mistake",
+  "subject": "tech",
+  "batch": "tm/civ_ch03",
+  "module": "3016",
+  "chapter": "chapter_03",
+  "also_modules": [],
+  "misconception": "MC-TECH-0099",
+  "quiz_options_using_it": 6,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3016/chapter_03/source.json#chapter.title",
+   "ar": "الأنظمة المثلثة",
+   "en": "Triangulated systems (trusses)"
+  },
+  "misconception": {
+   "source_id": "tm/brain/misconceptions/tech.json#MC-TECH-0099",
+   "misconception_id": "MC-TECH-0099",
+   "skill_id": "T-CIV-03-01",
+   "mistake": {
+    "ar": "يخطئ في علاقة التحديد السكوني للنظام المثلثي (b = 2n أو b = n − 3 أو يقارن b بـ n)",
+    "en": "Gets the determinacy relation of a truss wrong (b = 2n, b = n − 3, or compares b with n)"
+   },
+   "fix": {
+    "ar": "b = 2n − 3: b عدد القضبان و n عدد كل العقد",
+    "en": "b = 2n − 3: b bars, n nodes (supports included)"
+   }
+  },
+  "skill": {
+   "source_id": "tm/brain/civ_ch03.json#skill_cards/T-CIV-03-01",
+   "skill_id": "T-CIV-03-01",
+   "short_title": {
+    "ar": "النظام المثلثي و b = 2n − 3",
+    "en": "Trusses and b = 2n − 3"
+   },
+   "key_idea": {
+    "ar": "قضبان مستقيمة وعقد مفصلية وحمولات في العقد: كل قضيب مشدود أو مضغوط فقط. على مسند مزدوج ومسند بسيط يكون النظام محددا سكونيا إذا كان b = 2n − 3؛ أكثر: فوق سكوني، أقل: غير مستقر.",
+    "en": "Straight bars, pinned nodes, loads at the nodes: each bar is only in tension or compression. On a pin and a roller the truss is statically determinate when b = 2n − 3; more bars: indeterminate, fewer: unstable."
+   },
+   "hint": {
+    "ar": "عد كل العقد بما فيها عقد المساند.",
+    "en": "Count all the nodes, support nodes included."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "نظام بـ 9 عقد و 15 قضيبا. هل هو محدد سكونيا؟",
+     "en": "A truss with 9 nodes and 15 bars. Is it statically determinate?"
+    },
+    "steps": [
+     {
+      "ar": "2n − 3 = 2×9 − 3 = 15",
+      "en": "2n − 3 = 2×9 − 3 = 15"
+     },
+     {
+      "ar": "b = 15 = 2n − 3",
+      "en": "b = 15 = 2n − 3"
+     }
+    ],
+    "answer": {
+     "ar": "نعم، محدد سكونيا",
+     "en": "Yes, statically determinate"
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "tm/out/3016/chapter_03/extras.json#q_a04",
+    "real_bac": false,
+    "prompt": {
+     "ar": "نظام مثلثي مستو بـ 4 عقد على مسند مزدوج ومسند بسيط. كم قضيبا يلزم ليكون محددا سكونيا؟",
+     "en": "A plane truss with 4 nodes on a pin and a roller. How many bars make it statically determinate?"
+    },
+    "options": {
+     "ar": [
+      "1",
+      "8",
+      "5"
+     ],
+     "en": [
+      "1",
+      "8",
+      "5"
+     ]
+    },
+    "correct_index": 2,
+    "wrong_index_with_this_mistake": [
+     1,
+     0
+    ],
+    "explanation": {
+     "ar": "b = 2n − 3 = 2×4 − 3 = 5.",
+     "en": "b = 2n − 3 = 2×4 − 3 = 5."
+    }
+   },
+   {
+    "source_id": "tm/out/3016/chapter_03/extras.json#q_a05",
+    "real_bac": false,
+    "prompt": {
+     "ar": "نظام مثلثي فيه 9 عقد و 15 قضيبا على مسند مزدوج ومسند بسيط. ما حالته؟",
+     "en": "A truss has 9 nodes and 15 bars, on a pin and a roller. What is its state?"
+    },
+    "options": {
+     "ar": [
+      "غير محدد سكونيا لأن b > n",
+      "محدد سكونيا: 2×9 − 3 = 15 = b",
+      "غير مستقر: 2×9 + 3 = 21 > b"
+     ],
+     "en": [
+      "Statically indeterminate because b > n",
+      "Statically determinate: 2×9 − 3 = 15 = b",
+      "Unstable: 2×9 + 3 = 21 > b"
+     ]
+    },
+    "correct_index": 1,
+    "wrong_index_with_this_mistake": [
+     0,
+     2
+    ],
+    "explanation": {
+     "ar": "نقارن b بـ 2n − 3 وليس بـ n: 15 = 15 ⇒ محدد سكونيا.",
+     "en": "Compare b with 2n − 3, not with n: 15 = 15 ⇒ statically determinate."
+    }
+   }
+  ],
+  "bac_fact": null,
+  "figures": [
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2018_s2_a2_fig2.svg",
+    "title_en": "civ_2018_s2_a2_fig2"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2018_s2_a2_tab.svg",
+    "title_en": "civ_2018_s2_a2_tab"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2019_s2_a2_fig2.svg",
+    "title_en": "civ_2019_s2_a2_fig2"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2019_s2_a2_tab.svg",
+    "title_en": "civ_2019_s2_a2_tab"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2020_s2_a1_fig1.svg",
+    "title_en": "civ_2020_s2_a1_fig1"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2020_s2_a1_tab.svg",
+    "title_en": "civ_2020_s2_a1_tab"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2021_s1_a1_fig1.svg",
+    "title_en": "civ_2021_s1_a1_fig1"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2021_s1_a1_tab.svg",
+    "title_en": "civ_2021_s1_a1_tab"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2022_s2_a1_fig1.svg",
+    "title_en": "civ_2022_s2_a1_fig1"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2022_s2_a1_tab.svg",
+    "title_en": "civ_2022_s2_a1_tab"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2023_s1_a1_fig2.svg",
+    "title_en": "civ_2023_s1_a1_fig2"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2023_s1_a1_tab.svg",
+    "title_en": "civ_2023_s1_a1_tab"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2024_s1_a2_fig3.svg",
+    "title_en": "civ_2024_s1_a2_fig3"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2024_s1_a2_tab.svg",
+    "title_en": "civ_2024_s1_a2_tab"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2025_s2_a1_fig1.svg",
+    "title_en": "civ_2025_s2_a1_fig1"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2025_s2_a1_tab.svg",
+    "title_en": "civ_2025_s2_a1_tab"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2026_s2_a1_fig1.svg",
+    "title_en": "civ_2026_s2_a1_fig1"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2026_s2_a1_tab.svg",
+    "title_en": "civ_2026_s2_a1_tab"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_ch03_bolt.svg",
+    "title_en": "civ_ch03_bolt"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_ch03_geom.svg",
+    "title_en": "civ_ch03_geom"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_ch03_joint.svg",
+    "title_en": "civ_ch03_joint"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_ch03_parts.svg",
+    "title_en": "civ_ch03_parts"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_ch03_ps1.svg",
+    "title_en": "civ_ch03_ps1"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_ch03_reac.svg",
+    "title_en": "civ_ch03_reac"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_ch03_zero.svg",
+    "title_en": "civ_ch03_zero"
+   }
+  ]
+ }
+}

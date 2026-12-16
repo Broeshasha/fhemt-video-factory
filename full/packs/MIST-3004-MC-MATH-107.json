@@ -1,0 +1,190 @@
+{
+ "job": {
+  "id": "MIST-3004-MC-MATH-107",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "v2/math_ch03",
+  "module": "3004",
+  "chapter": "chapter_03",
+  "also_modules": [
+   "3014"
+  ],
+  "misconception": "MC-MATH-107",
+  "quiz_options_using_it": 16,
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3004/chapter_03/source.json#chapter.title",
+   "ar": "الدوال العددية (النهايات)",
+   "en": "Numerical functions: limits"
+  },
+  "misconception": {
+   "source_id": "v2/brain/misconceptions/math.json#MC-MATH-107",
+   "misconception_id": "MC-MATH-107",
+   "skill_id": "M-LIM-03",
+   "mistake": {
+    "ar": "يعطي نتيجة لحالة عدم تعيين (∞ − ∞ = 0، 0 × ∞ = 0) أو يعتبر حالة معيّنة حالة عدم تعيين",
+    "en": "gives a result to an indeterminate form (∞ − ∞ = 0, 0 × ∞ = 0) or takes a determined form for an indeterminate one"
+   },
+   "fix": {
+    "ar": "حالات عدم التعيين: ∞ − ∞ ، 0 × ∞ ، ∞/∞ ، 0/0 فقط؛ نحوّل العبارة. ∞ + ∞ و ℓ × ∞ (ℓ ≠ 0) معيّنة.",
+    "en": "Indeterminate forms: only ∞ − ∞, 0 × ∞, ∞/∞, 0/0; transform them. ∞ + ∞ and ℓ × ∞ (ℓ ≠ 0) are determined."
+   }
+  },
+  "skill": {
+   "source_id": "v2/brain/math_ch03.json#skill_cards/M-LIM-03",
+   "skill_id": "M-LIM-03",
+   "short_title": {
+    "ar": "العمليات على النهايات",
+    "en": "Operations on limits"
+   },
+   "key_idea": {
+    "ar": "نطبق قواعد المجموع والجداء وحاصل القسمة مع قاعدة الإشارات. أربع حالات فقط غير معيّنة: ∞ − ∞ ، 0 × ∞ ، ∞/∞ ، 0/0؛ فيها نحوّل العبارة. ∞ + ∞ و ℓ × ∞ (ℓ ≠ 0) معيّنة.",
+    "en": "Apply the sum, product and quotient rules with the sign rule. Only four forms are indeterminate: ∞ − ∞, 0 × ∞, ∞/∞, 0/0; then transform the expression. ∞ + ∞ and ℓ × ∞ (ℓ ≠ 0) are determined."
+   },
+   "hint": {
+    "ar": "احسب نهاية كل جزء أولا، ثم انظر: هل هي حالة عدم تعيين؟",
+    "en": "First find the limit of each part, then ask: is it an indeterminate form?"
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "احسب lim_{x→+∞} (x² + 1)(1/x − 2).",
+     "en": "Compute lim_{x→+∞} (x² + 1)(1/x − 2)."
+    },
+    "steps": [
+     {
+      "ar": "x² + 1 → +∞.",
+      "en": "x² + 1 → +∞."
+     },
+     {
+      "ar": "1/x − 2 → −2 (لأن 1/x → 0).",
+      "en": "1/x − 2 → −2 (because 1/x → 0)."
+     },
+     {
+      "ar": "(+∞) × (−2) = −∞: ليست حالة عدم تعيين.",
+      "en": "(+∞) × (−2) = −∞: not an indeterminate form."
+     }
+    ],
+    "answer": {
+     "ar": "−∞",
+     "en": "−∞"
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "v2/out/3004/chapter_03/extras.json#q_004",
+    "real_bac": false,
+    "prompt": {
+     "ar": "f(x) = ((ln x)² − 3)ln x. lim_{x→0, x>0} f(x) = ?",
+     "en": "f(x) = ((ln x)² − 3)ln x. lim_{x→0⁺} f(x) = ?"
+    },
+    "options": {
+     "ar": [
+      "−∞",
+      "+∞",
+      "0"
+     ],
+     "en": [
+      "−∞",
+      "+∞",
+      "0"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     2
+    ],
+    "explanation": {
+     "ar": "(+∞) × (−∞) = −∞ (بكالوريا 2023).",
+     "en": "(+∞) × (−∞) = −∞ (bac 2023)."
+    }
+   },
+   {
+    "source_id": "v2/out/3004/chapter_03/extras.json#q_006",
+    "real_bac": false,
+    "prompt": {
+     "ar": "أي حالة ليست حالة عدم تعيين؟",
+     "en": "Which is NOT an indeterminate form?"
+    },
+    "options": {
+     "ar": [
+      "(+∞) + (+∞)",
+      "(+∞) − (+∞)",
+      "0 × ∞",
+      "0/0"
+     ],
+     "en": [
+      "(+∞) + (+∞)",
+      "(+∞) − (+∞)",
+      "0 × ∞",
+      "0/0"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     1,
+     2,
+     3
+    ],
+    "explanation": {
+     "ar": "مجموع لانهائيين موجبين هو +∞.",
+     "en": "The sum of two positive infinities is +∞."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/math/bac_steps.json#3004/count/M-LIM-03",
+   "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 3 scored questions use skill M-LIM-03, in 3 different years (2008-2016).",
+   "count": 3,
+   "total_scored_questions": 1140,
+   "years_with_skill": 3,
+   "first_year": 2008,
+   "last_year": 2016
+  },
+  "figures": [
+   {
+    "figure_id": "v2/out/3004/chapter_03/svg/doc_2009_s1_e4_curve_f.svg",
+    "title_en": "doc_2009_s1_e4_curve_f"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_03/svg/doc_2013_s1_e4_table.svg",
+    "title_en": "doc_2013_s1_e4_table"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_03/svg/fig_01_three_asymptotes.svg",
+    "title_en": "fig_01_three_asymptotes"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_03/svg/fig_02_one_sided_2019.svg",
+    "title_en": "fig_02_one_sided_2019"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_03/svg/fig_03_squeeze.svg",
+    "title_en": "fig_03_squeeze"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_03/svg/fig_04_position_2024.svg",
+    "title_en": "fig_04_position_2024"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_03/svg/fig_05_oblique_2017.svg",
+    "title_en": "fig_05_oblique_2017"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_03/svg/fig_06_two_oblique_2010.svg",
+    "title_en": "fig_06_two_oblique_2010"
+   }
+  ]
+ }
+}

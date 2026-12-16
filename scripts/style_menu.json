@@ -1,0 +1,95 @@
+{
+ "version": 1,
+ "note": "Machine copy of STYLE_MENU.md. Every scene of every script = exactly one template + its params. Param kinds: text_ar (short Arabic screen text, no Latin words except allowed maths/units), mixed (Arabic text that may hold inline maths/units), math (one formula, KaTeX/LaTeX), enum, number (a real number from the source pack), int (layout count, not a fact), figure (an id from the pack's figures list), list_* (items separated by ' || '), substring_of:<param> (must appear inside that param).",
+ "skins": {
+  "dark_board": "near-black board (#14161C), white chalk-like strokes, subject colour for secondary lines",
+  "light_paper": "off-white paper (#F7F4EC), dark ink (#1D1D1F), subject colour for secondary lines",
+  "soft_gradient": "soft vertical gradient from the subject DARK tone to the subject BASE tone, white shapes",
+  "chalkboard": "green-grey chalkboard (#2E3B36), white chalk strokes with a slight texture"
+ },
+ "subject_accent": {
+  "math": "#2F4FA8", "phy": "#5B3FA0", "chem": "#A0562A", "svt": "#1E7A5C", "hg": "#8A5A1F",
+  "philo": "#6B3E7E", "ar": "#A3245E", "tech": "#3D5A6C"
+ },
+ "spark": "#FFB703",
+ "styles": {
+  "math_motion": {"name": "Math Motion", "templates": {
+   "equation_morph": {"what": "formula A smoothly morphs into formula B; the changed part glows amber",
+    "params": {"from": "math", "to": "math", "accent": "math"}},
+   "term_slide": {"what": "one term slides across the equals sign (or up/down) and lands in the result",
+    "params": {"expr": "math", "term": "math", "direction": "enum:left|right|up|down", "result": "math"}},
+   "term_cancel": {"what": "terms are struck through and vanish; the simplified result stays",
+    "params": {"expr": "math", "cancel": "list_math:1-3", "result": "math"}},
+   "graph_draw": {"what": "axes appear, the curve draws itself left to right; amber spark on the key point",
+    "params": {"curve": "math", "x_min": "int", "x_max": "int", "marks": "list_mixed:0-3", "accent": "mixed"}}
+  }},
+  "whiteboard": {"name": "Whiteboard", "templates": {
+   "diagram_draw": {"what": "a diagram from our art library draws itself stroke by stroke",
+    "params": {"figure": "figure", "caption": "text_ar"}},
+   "marker_highlight": {"what": "a written line; a marker underlines / circles / boxes one part",
+    "params": {"text": "mixed", "highlight": "substring_of:text", "mark": "enum:underline|circle|box"}}
+  }},
+  "notebook": {"name": "Notebook", "templates": {
+   "handwritten_note": {"what": "lines appear in handwriting on a squared notebook page, one by one",
+    "params": {"lines": "list_mixed:1-4"}},
+   "sticky_note": {"what": "a sticky note slaps onto the page with one short reminder",
+    "params": {"text": "mixed", "color": "enum:amber|soft"}},
+   "highlighter": {"what": "a highlighter stroke passes over the key part of a written line",
+    "params": {"text": "mixed", "highlight": "substring_of:text"}}
+  }},
+  "wrong_right": {"name": "Wrong vs Right", "templates": {
+   "split": {"what": "split screen: left = wrong (red cross-out on the faulty part), right = right (amber on the fix)",
+    "params": {"wrong": "mixed", "right": "mixed", "cross_out": "substring_of:wrong", "fix": "substring_of:right"}}
+  }},
+  "bac_paper": {"name": "Bac Paper", "templates": {
+   "exam_sheet": {"what": "a clean exam sheet slides in: header line + the real question text",
+    "params": {"header": "text_ar", "question": "mixed"}},
+   "marker_circle": {"what": "a marker circles the key words of the question",
+    "params": {"text": "mixed", "circle": "substring_of:text"}},
+   "marks": {"what": "the points of this part appear in the margin, as on the official grid",
+    "params": {"part": "text_ar", "points": "number"}}
+  }},
+  "big_numbers": {"name": "Big Numbers", "templates": {
+   "count_up": {"what": "a big number counts up from 0 to the value; label below",
+    "params": {"value": "number", "label": "text_ar"}},
+   "growing_bars": {"what": "2-5 bars grow to their values, labels under each bar",
+    "params": {"bars": "list_bar:2-5"}},
+   "pop_icons": {"what": "a row of icons pops in one by one (layout only, not a statistic)",
+    "params": {"icon": "enum:check|cross|question|book|clock|star|bulb|pencil", "count": "int", "label": "text_ar"}}
+  }},
+  "quiz": {"name": "Quiz Countdown", "templates": {
+   "countdown": {"what": "question + 3 options, a 5-second ring timer runs down",
+    "params": {"question": "mixed", "option_a": "mixed", "option_b": "mixed", "option_c": "mixed",
+               "correct": "enum:a|b|c", "timer_s": "enum:5"}},
+   "reveal": {"what": "the right option turns amber, the others fade; one short reason",
+    "params": {"correct": "enum:a|b|c", "why": "mixed"}}
+  }},
+  "chat": {"name": "Text-message / POV", "templates": {
+   "chat": {"what": "phone chat bubbles appear one by one; 'me' on the right, an unnamed 'friend' on the left (no names, no photos, no reviews)",
+    "params": {"pov": "text_ar", "bubbles": "list_bubble:2-5"}}
+  }},
+  "kinetic": {"name": "Kinetic Text", "templates": {
+   "words": {"what": "bold words land in rhythm with the voice; one word in amber",
+    "params": {"words": "list_mixed:1-6", "accent": "item_of:words", "rhythm": "enum:slow|medium|fast"}}
+  }},
+  "universal": {"name": "Universal", "templates": {
+   "intro_sting": {"what": "1-second Fhemt sting: subject colour sweep, amber spark, chapter title",
+    "params": {"subject": "enum:math|phy|chem|svt|hg|philo|ar|tech", "title": "text_ar"}},
+   "end_card": {"what": "closing card: Fhemt logo, amber spark; cta decides the line under it",
+    "params": {"cta": "enum:try_3_questions|google_play|follow", "line": "text_ar"}},
+   "labelled_diagram": {"what": "a diagram from our art library with 1-5 Arabic labels pointing at parts; one label amber",
+    "params": {"figure": "figure", "labels": "list_text_ar:1-5", "accent_label": "item_of:labels"}}
+  }}
+ },
+ "limits": {"text_ar_chars": 40, "mixed_chars": 90, "question_chars": 180, "list_item_chars": 40,
+            "caption_ar_words": 7, "voice_words_per_line": 20},
+ "rules": [
+  "Every scene (hook, scenes, end card) uses exactly one template from this menu, with all its params and no others.",
+  "A script uses ONLY the styles assigned to its job (2 or 3 of them) plus the universal templates.",
+  "The hook uses the job's FIRST style (the opening style). The end card always uses universal.end_card.",
+  "Consecutive videos never share the same skin or the same opening style (the job plan assigns them).",
+  "Inside one video, no two scenes in a row use the same template.",
+  "Subject colour = accent only (secondary lines, labels). The amber spark #FFB703 marks ONE key point per scene.",
+  "Marketing videos rotate their opening style: Quiz -> Text-message -> Wrong vs Right -> Bac Paper."
+ ]
+}

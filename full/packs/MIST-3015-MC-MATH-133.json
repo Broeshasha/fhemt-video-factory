@@ -1,0 +1,184 @@
+{
+ "job": {
+  "id": "MIST-3015-MC-MATH-133",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "tm/tm_ch04",
+  "module": "3015",
+  "chapter": "chapter_04",
+  "also_modules": [],
+  "misconception": "MC-MATH-133",
+  "quiz_options_using_it": 11,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3015/chapter_04/source.json#chapter.title",
+   "ar": "التزايد المقارن ودراسة الدوال",
+   "en": "Comparative growth and function study"
+  },
+  "misconception": {
+   "source_id": "tm/brain/misconceptions/math.json#MC-MATH-133",
+   "misconception_id": "MC-MATH-133",
+   "skill_id": "M-STU-03",
+   "mistake": {
+    "ar": "يظن أن g تنعدم عند قيمتها الصغرى، أو يهمل أن صغرى موجبة تعطي g > 0 دائما",
+    "en": "thinks g vanishes at its minimum, or ignores that a positive minimum gives g > 0 everywhere"
+   },
+   "fix": {
+    "ar": "g(x) ≥ g(α): إذا كانت الصغرى g(α) > 0 فإن g(x) > 0 لكل x ولا تنعدم.",
+    "en": "g(x) ≥ g(α): if the minimum g(α) > 0, then g(x) > 0 for every x and g never vanishes."
+   }
+  },
+  "skill": {
+   "source_id": "tm/brain/tm_ch04.json#skill_cards/M-STU-03",
+   "skill_id": "M-STU-03",
+   "short_title": {
+    "ar": "الدالة المساعدة g",
+    "en": "Auxiliary function g"
+   },
+   "key_idea": {
+    "ar": "ندرس g (المشتقة، الجدول، النهايات)، نثبت وجود α ووحدانيته بمبرهنة القيم المتوسطة والرتابة التامة، ثم نستنتج إشارة g(x). إذا كانت الصغرى موجبة فإن g > 0 دائما.",
+    "en": "Study g (derivative, table, limits), prove α exists and is unique with the IVT and strict monotony, then deduce the sign of g(x). If the minimum is positive, g > 0 everywhere."
+   },
+   "hint": {
+    "ar": "الإشارة تُقرأ من الجدول: قبل وبعد كل صفر.",
+    "en": "Read the sign from the table: before and after each zero."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "g(x) = x − 2 − ln x على ]0;+∞[. ادرس إشارة g(x).",
+     "en": "g(x) = x − 2 − ln x on ]0;+∞[. Study the sign of g(x)."
+    },
+    "steps": [
+     {
+      "ar": "g′(x) = 1 − 1/x: g متناقصة على ]0;1] ومتزايدة على [1;+∞[، و g(1) = −1 < 0.",
+      "en": "g′(x) = 1 − 1/x: g decreases on ]0;1], increases on [1;+∞[, and g(1) = −1 < 0."
+     },
+     {
+      "ar": "g → +∞ عند 0⁺ وعند +∞: على كل جزء رتيب يوجد صفر وحيد، β ∈ ]0,1;0,2[ و α ∈ ]3,1;3,2[.",
+      "en": "g → +∞ at 0⁺ and at +∞: one zero on each monotonic part, β ∈ ]0.1;0.2[ and α ∈ ]3.1;3.2[."
+     }
+    ],
+    "answer": {
+     "ar": "g(x) > 0 على ]0;β[ ∪ ]α;+∞[ و g(x) < 0 على ]β;α[.",
+     "en": "g(x) > 0 on ]0;β[ ∪ ]α;+∞[ and g(x) < 0 on ]β;α[."
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "tm/out/3015/chapter_04/extras.json#q_013",
+    "real_bac": false,
+    "prompt": {
+     "ar": "g متزايدة تماما على ℝ و g(2) = 0. إشارة g(x) على ]−∞;2[:",
+     "en": "g is strictly increasing on ℝ and g(2) = 0. Sign of g(x) on ]−∞;2[:"
+    },
+    "options": {
+     "ar": [
+      "موجبة",
+      "سالبة",
+      "معدومة"
+     ],
+     "en": [
+      "positive",
+      "negative",
+      "zero"
+     ]
+    },
+    "correct_index": 1,
+    "wrong_index_with_this_mistake": [
+     2
+    ],
+    "explanation": {
+     "ar": "متزايدة: قبل صفرها تحت 0.",
+     "en": "Increasing: below 0 before its zero."
+    }
+   },
+   {
+    "source_id": "tm/out/3015/chapter_04/extras.json#q_014",
+    "real_bac": false,
+    "prompt": {
+     "ar": "g(α) ≃ 0,6 هي القيمة الصغرى لـ g على ]0;+∞[. إذن:",
+     "en": "g(α) ≃ 0.6 is the minimum of g on ]0;+∞[. Then:"
+    },
+    "options": {
+     "ar": [
+      "g(x) > 0 لكل x",
+      "g(x) < 0 لكل x",
+      "g تغيّر إشارتها عند α",
+      "g تنعدم عند α"
+     ],
+     "en": [
+      "g(x) > 0 for every x",
+      "g(x) < 0 for every x",
+      "g changes sign at α",
+      "g vanishes at α"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     1,
+     2,
+     3
+    ],
+    "explanation": {
+     "ar": "g(x) ≥ g(α) > 0.",
+     "en": "g(x) ≥ g(α) > 0."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "tm/brain/math/bac_steps.json#3015/count/M-STU-03",
+   "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 17 scored questions use skill M-STU-03, in 8 different years (2018-2025).",
+   "count": 17,
+   "total_scored_questions": 494,
+   "years_with_skill": 8,
+   "first_year": 2018,
+   "last_year": 2025
+  },
+  "figures": [
+   {
+    "figure_id": "tm/out/3015/chapter_04/svg/fig_01_powers.svg",
+    "title_en": "fig_01_powers"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_04/svg/fig_02_growth.svg",
+    "title_en": "fig_02_growth"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_04/svg/fig_04_table_f_2026.svg",
+    "title_en": "fig_04_table_f_2026"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_04/svg/fig_05_position_2024.svg",
+    "title_en": "fig_05_position_2024"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_04/svg/fig_06_h_2021.svg",
+    "title_en": "fig_06_h_2021"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_04/svg/fig_07_curve_2026.svg",
+    "title_en": "fig_07_curve_2026"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_04/svg/fig_09_param_2026.svg",
+    "title_en": "fig_09_param_2026"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_04/svg/fig_11_rectangle.svg",
+    "title_en": "fig_11_rectangle"
+   }
+  ]
+ }
+}

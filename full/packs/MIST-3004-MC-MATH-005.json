@@ -1,0 +1,215 @@
+{
+ "job": {
+  "id": "MIST-3004-MC-MATH-005",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "v2/math_ch02",
+  "module": "3004",
+  "chapter": "chapter_02",
+  "also_modules": [
+   "3014"
+  ],
+  "misconception": "MC-MATH-005",
+  "quiz_options_using_it": 10,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3004/chapter_02/source.json#chapter.title",
+   "ar": "الدالتان الأسية واللوغاريتمية",
+   "en": "Exponential and logarithm functions"
+  },
+  "misconception": {
+   "source_id": "v2/brain/misconceptions/math.json#MC-MATH-005",
+   "misconception_id": "MC-MATH-005",
+   "skill_id": "M-EXP-01",
+   "mistake": {
+    "ar": "يظن أن e⁰ = 0 أو e⁰ = e",
+    "en": "thinks e⁰ = 0 or e⁰ = e"
+   },
+   "fix": {
+    "ar": "e⁰ = 1 دائما، و e¹ = e.",
+    "en": "e⁰ = 1 always, and e¹ = e."
+   }
+  },
+  "skill": {
+   "source_id": "v2/brain/math_ch02.json#skill_cards/M-EXP-01",
+   "skill_id": "M-EXP-01",
+   "short_title": {
+    "ar": "قواعد الدالة الأسية",
+    "en": "Exp rules"
+   },
+   "key_idea": {
+    "ar": "e⁰ = 1، eᵃ × eᵇ = e^{a+b}، eᵃ / eᵇ = e^{a−b}، e^{−a} = 1/eᵃ، (eᵃ)ⁿ = e^{na}. هذه القواعد للجداء والقسمة والقوة فقط، وليست للمجموع: eᵃ + eᵇ يبقى كما هو.",
+    "en": "e⁰ = 1, eᵃ × eᵇ = e^{a+b}, eᵃ / eᵇ = e^{a−b}, e^{−a} = 1/eᵃ, (eᵃ)ⁿ = e^{na}. These rules are for products, quotients and powers only, never for a sum: eᵃ + eᵇ stays as it is."
+   },
+   "hint": {
+    "ar": "اكتب العبارة جداء أو حاصل قسمة لقوى e، ثم اجمع الأسس أو اطرحها.",
+    "en": "Write everything as one product or quotient of powers of e, then add or subtract the exponents."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "بسّط A = (e^{2x} × e^{1−x}) / eˣ.",
+     "en": "Simplify A = (e^{2x} × e^{1−x}) / eˣ."
+    },
+    "steps": [
+     {
+      "ar": "الجداء: e^{2x} × e^{1−x} = e^{2x+1−x} = e^{x+1}.",
+      "en": "Product: e^{2x} × e^{1−x} = e^{2x+1−x} = e^{x+1}."
+     },
+     {
+      "ar": "القسمة: e^{x+1} / eˣ = e^{x+1−x} = e¹.",
+      "en": "Quotient: e^{x+1} / eˣ = e^{x+1−x} = e¹."
+     }
+    ],
+    "answer": {
+     "ar": "A = e",
+     "en": "A = e"
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "v2/out/3004/chapter_02/extras.json#q_e01",
+    "real_bac": false,
+    "prompt": {
+     "ar": "صحيح أم خطأ: e⁰ = 1 .",
+     "en": "True or false: e⁰ = 1."
+    },
+    "options": {
+     "ar": [
+      "صحيح",
+      "خطأ"
+     ],
+     "en": [
+      "True",
+      "False"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     1
+    ],
+    "explanation": {
+     "ar": "حسب التعريف exp(0) = 1 ، إذن e⁰ = 1 .",
+     "en": "By definition exp(0) = 1, so e⁰ = 1."
+    }
+   },
+   {
+    "source_id": "v2/out/3004/chapter_02/extras.json#q_001",
+    "real_bac": false,
+    "prompt": {
+     "ar": "ما قيمة e^{−a} × eᵃ؟",
+     "en": "What is e^{−a} × eᵃ?"
+    },
+    "options": {
+     "ar": [
+      "0",
+      "1",
+      "e",
+      "e^{2a}"
+     ],
+     "en": [
+      "0",
+      "1",
+      "e",
+      "e^{2a}"
+     ]
+    },
+    "correct_index": 1,
+    "wrong_index_with_this_mistake": [
+     0,
+     2
+    ],
+    "explanation": {
+     "ar": "e^{−a+a} = e⁰ = 1.",
+     "en": "e^{−a+a} = e⁰ = 1."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/math/bac_steps.json#3004/count/M-EXP-01",
+   "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 1 scored questions use skill M-EXP-01, in 1 different years (2010-2010).",
+   "count": 1,
+   "total_scored_questions": 1140,
+   "years_with_skill": 1,
+   "first_year": 2010,
+   "last_year": 2010
+  },
+  "figures": [
+   {
+    "figure_id": "v2/out/3004/chapter_02/svg/card_02_ln_curve.svg",
+    "title_en": "card_02_ln_curve"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_02/svg/doc_2015_s1_e4_ln_line.svg",
+    "title_en": "doc_2015_s1_e4_ln_line"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_02/svg/doc_2022_s1_e1_curve_f.svg",
+    "title_en": "doc_2022_s1_e1_curve_f"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_02/svg/doc_2023_s1_e4_curve_gamma.svg",
+    "title_en": "doc_2023_s1_e4_curve_gamma"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_02/svg/doc_2024_s1_e4_table_g.svg",
+    "title_en": "doc_2024_s1_e4_table_g"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_02/svg/fig_01_exp_curve.svg",
+    "title_en": "fig_01_exp_curve"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_02/svg/fig_02_ekx.svg",
+    "title_en": "fig_02_ekx"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_02/svg/fig_03_exp_ln_symmetry.svg",
+    "title_en": "fig_03_exp_ln_symmetry"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_02/svg/fig_04_ln_sign.svg",
+    "title_en": "fig_04_ln_sign"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_02/svg/fig_05_ln_translation.svg",
+    "title_en": "fig_05_ln_translation"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_02/svg/fig_06_abs_ln.svg",
+    "title_en": "fig_06_abs_ln"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_02/svg/fig_07_diffeq_family.svg",
+    "title_en": "fig_07_diffeq_family"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_02/svg/fig_08_table_2026_g.svg",
+    "title_en": "fig_08_table_2026_g"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_02/svg/fig_09_table_2011_f.svg",
+    "title_en": "fig_09_table_2011_f"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_02/svg/fig_10_table_2010_f.svg",
+    "title_en": "fig_10_table_2010_f"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_02/svg/fig_11_trinomial_2020.svg",
+    "title_en": "fig_11_trinomial_2020"
+   }
+  ]
+ }
+}

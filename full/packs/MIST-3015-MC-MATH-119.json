@@ -1,0 +1,180 @@
+{
+ "job": {
+  "id": "MIST-3015-MC-MATH-119",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "tm/tm_ch03",
+  "module": "3015",
+  "chapter": "chapter_03",
+  "also_modules": [],
+  "misconception": "MC-MATH-119",
+  "quiz_options_using_it": 11,
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3015/chapter_03/source.json#chapter.title",
+   "ar": "الدوال العددية (النهايات)",
+   "en": "Numerical functions: limits"
+  },
+  "misconception": {
+   "source_id": "tm/brain/misconceptions/math.json#MC-MATH-119",
+   "misconception_id": "MC-MATH-119",
+   "skill_id": "M-LIM-08",
+   "mistake": {
+    "ar": "يحسب نهاية الدالة الخارجية عند النقطة الأصلية بدل نهاية الداخل (مثلا ln(…) → ln 0 أو e^{u} → e⁰)",
+    "en": "takes the outer function at the starting point instead of at the limit of the inside (e.g. ln(…) → ln 0, e^{u} → e⁰)"
+   },
+   "fix": {
+    "ar": "الداخل أولا: u(x) → b ، ثم الخارج: f(t) لما t → b.",
+    "en": "Inside first: u(x) → b, then the outside: f(t) as t → b."
+   }
+  },
+  "skill": {
+   "source_id": "tm/brain/tm_ch03.json#skill_cards/M-LIM-08",
+   "skill_id": "M-LIM-08",
+   "short_title": {
+    "ar": "نهاية دالة مركبة",
+    "en": "Limit of a composite"
+   },
+   "key_idea": {
+    "ar": "لحساب نهاية f(u(x)): نحسب أولا نهاية الداخل u(x) → b (مع الجهة إن لزم)، ثم نهاية f(t) لما t → b. أمثلة: e^{1/x}، ln((2x + 1)/(x + 3))، f(ln x).",
+    "en": "For the limit of f(u(x)): first the limit of the inside u(x) → b (with the side if needed), then the limit of f(t) as t → b. Examples: e^{1/x}, ln((2x + 1)/(x + 3)), f(ln x)."
+   },
+   "hint": {
+    "ar": "ضع t = الداخل: إلى أين يؤول t؟",
+    "en": "Put t = the inside: where does t go?"
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "احسب lim_{x→+∞} e^{(1 − 2x)/(x + 1)}.",
+     "en": "Compute lim_{x→+∞} e^{(1 − 2x)/(x + 1)}."
+    },
+    "steps": [
+     {
+      "ar": "الداخل: (1 − 2x)/(x + 1) → −2x/x = −2.",
+      "en": "The inside: (1 − 2x)/(x + 1) → −2x/x = −2."
+     },
+     {
+      "ar": "eᵗ → e^{−2} لما t → −2 (exp مستمرة).",
+      "en": "eᵗ → e^{−2} as t → −2 (exp is continuous)."
+     }
+    ],
+    "answer": {
+     "ar": "e^{−2}",
+     "en": "e^{−2}"
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "tm/out/3015/chapter_03/extras.json#q_018",
+    "real_bac": false,
+    "prompt": {
+     "ar": "lim_{x→+∞} ln((2x + 1)/(x + 3)) =",
+     "en": "lim_{x→+∞} ln((2x + 1)/(x + 3)) ="
+    },
+    "options": {
+     "ar": [
+      "ln(1/3)",
+      "+∞",
+      "0",
+      "ln 2"
+     ],
+     "en": [
+      "ln(1/3)",
+      "+∞",
+      "0",
+      "ln 2"
+     ]
+    },
+    "correct_index": 3,
+    "wrong_index_with_this_mistake": [
+     0,
+     1,
+     2
+    ],
+    "explanation": {
+     "ar": "الداخل → 2 ثم ln.",
+     "en": "The inside → 2, then ln."
+    }
+   },
+   {
+    "source_id": "tm/out/3015/chapter_03/extras.json#q_019",
+    "real_bac": false,
+    "prompt": {
+     "ar": "h(x) = f(ln x) و lim_{t→+∞} f(t) = +∞. lim_{x→+∞} h(x) =",
+     "en": "h(x) = f(ln x) and lim_{t→+∞} f(t) = +∞. lim_{x→+∞} h(x) ="
+    },
+    "options": {
+     "ar": [
+      "−∞",
+      "0",
+      "1",
+      "+∞"
+     ],
+     "en": [
+      "−∞",
+      "0",
+      "1",
+      "+∞"
+     ]
+    },
+    "correct_index": 3,
+    "wrong_index_with_this_mistake": [
+     0,
+     1,
+     2
+    ],
+    "explanation": {
+     "ar": "ln x → +∞ ثم f(t) → +∞.",
+     "en": "ln x → +∞, then f(t) → +∞."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "tm/brain/math/bac_steps.json#3015/count/M-LIM-08",
+   "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 0 scored questions use skill M-LIM-08.",
+   "count": 0,
+   "total_scored_questions": 494,
+   "years_with_skill": 0,
+   "first_year": null,
+   "last_year": null
+  },
+  "figures": [
+   {
+    "figure_id": "tm/out/3015/chapter_03/svg/fig_01_asymptote_y1.svg",
+    "title_en": "fig_01_asymptote_y1"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_03/svg/fig_02_one_sided_2026.svg",
+    "title_en": "fig_02_one_sided_2026"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_03/svg/fig_03_squeeze.svg",
+    "title_en": "fig_03_squeeze"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_03/svg/fig_04_two_oblique_2025.svg",
+    "title_en": "fig_04_two_oblique_2025"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_03/svg/fig_05_position_2018.svg",
+    "title_en": "fig_05_position_2018"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_03/svg/fig_06_position_own.svg",
+    "title_en": "fig_06_position_own"
+   }
+  ]
+ }
+}

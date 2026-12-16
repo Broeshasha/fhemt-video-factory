@@ -1,0 +1,349 @@
+{
+ "job": {
+  "id": "CH-3015-05",
+  "kind": "chapter",
+  "subject": "math",
+  "batch": "tm/tm_ch05",
+  "module": "3015",
+  "chapter": "chapter_05",
+  "also_modules": [],
+  "example_skill": "M-SEQ-09",
+  "styles": [
+   "math_motion",
+   "big_numbers",
+   "whiteboard"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   120
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3015/chapter_05/source.json#chapter.title",
+   "ar": "المتتاليات العددية",
+   "en": "Numerical sequences"
+  },
+  "chapter_short_title": {
+   "ar": "المتتاليات العددية",
+   "en": "Numerical sequences"
+  },
+  "skills_in_programme_order": [
+   {
+    "source_id": "tm/brain/tm_ch05.json#skill_cards/M-SEQ-01",
+    "skill_id": "M-SEQ-01",
+    "short_title": {
+     "ar": "الحدود والتمثيل البياني",
+     "en": "Terms and the graph"
+    },
+    "key_idea": {
+     "ar": "uₙ = f(n): نعوّض n. uₙ₊₁ = f(uₙ): كل حد من سابقه. بيانيا: من uₙ نصعد إلى المنحنى، ثم أفقيا إلى y = x، ثم ننزل: uₙ₊₁. سلّم = رتيبة، حلزون = ليست رتيبة؛ الحدود تقترب من تقاطع المنحنى و y = x.",
+     "en": "uₙ = f(n): replace n. uₙ₊₁ = f(uₙ): each term from the previous one. On the graph: from uₙ up to the curve, across to y = x, down: uₙ₊₁. Staircase = monotonic, spiral = not; the terms approach the crossing with y = x."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch05.json#skill_cards/M-SEQ-02",
+    "skill_id": "M-SEQ-02",
+    "short_title": {
+     "ar": "حسابية وهندسية",
+     "en": "Arithmetic and geometric"
+    },
+    "key_idea": {
+     "ar": "حسابية: uₙ₊₁ − uₙ = r ثابت و uₙ = uₚ + (n − p)r. هندسية: uₙ₊₁/uₙ = q ثابت و uₙ = uₚq^{n−p}. لإثبات النوع نحسب الفرق أو النسبة ونجد عددا لا يتعلق بـ n.",
+     "en": "Arithmetic: uₙ₊₁ − uₙ = r constant and uₙ = uₚ + (n − p)r. Geometric: uₙ₊₁/uₙ = q constant and uₙ = uₚq^{n−p}. To prove the type, compute the difference or the ratio and find a constant."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch05.json#skill_cards/M-SEQ-03",
+    "skill_id": "M-SEQ-03",
+    "short_title": {
+     "ar": "البرهان بالتراجع",
+     "en": "Proof by induction"
+    },
+    "key_idea": {
+     "ar": "خطوتان: التحقق من p(n₀)، ثم الوراثة: نفرض p(n) من أجل n كيفي ونبرهن p(n + 1). لحصر uₙ₊₁ = f(uₙ) مع f متزايدة: a < uₙ ≤ b ⇒ f(a) < uₙ₊₁ ≤ f(b)، ثم نقارن f(a) و f(b) بـ a و b.",
+     "en": "Two steps: check p(n₀), then heredity: assume p(n) for one arbitrary n and prove p(n + 1). To bound uₙ₊₁ = f(uₙ) with f increasing: a < uₙ ≤ b ⇒ f(a) < uₙ₊₁ ≤ f(b), then compare with a and b."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch05.json#skill_cards/M-SEQ-04",
+    "skill_id": "M-SEQ-04",
+    "short_title": {
+     "ar": "اتجاه تغير متتالية",
+     "en": "Direction of variation"
+    },
+    "key_idea": {
+     "ar": "ندرس إشارة uₙ₊₁ − uₙ (نحلل f(uₙ) − uₙ ونستعمل حصر uₙ)، أو نقارن uₙ₊₁/uₙ بـ 1 لما الحدود موجبة. f متزايدة لا تكفي: اتجاه (uₙ) يتعلق بـ u₀ و u₁. مثال مضاد بثلاثة حدود ينفي الرتابة.",
+     "en": "Study the sign of uₙ₊₁ − uₙ (factor f(uₙ) − uₙ and use the bounds of uₙ), or compare uₙ₊₁/uₙ with 1 for positive terms. An increasing f is not enough: the direction depends on u₀ and u₁. Three terms can deny monotony."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch05.json#skill_cards/M-SEQ-05",
+    "skill_id": "M-SEQ-05",
+    "short_title": {
+     "ar": "محدودة ومتقاربة",
+     "en": "Bounded and convergent"
+    },
+    "key_idea": {
+     "ar": "متزايدة ومحدودة من الأعلى (أو متناقصة ومحدودة من الأسفل) ⇒ متقاربة، دون معرفة النهاية. لما uₙ₊₁ = f(uₙ) و f مستمرة، النهاية ℓ تحقق f(ℓ) = ℓ: نحل ونحتفظ بالجذر الموافق لحصر uₙ.",
+     "en": "Increasing and bounded above (or decreasing and bounded below) ⇒ convergent, without knowing the limit. If uₙ₊₁ = f(uₙ) with f continuous, the limit solves f(ℓ) = ℓ: solve and keep the root that fits the bounds."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch05.json#skill_cards/M-SEQ-06",
+    "skill_id": "M-SEQ-06",
+    "short_title": {
+     "ar": "نهاية qⁿ",
+     "en": "Limit of qⁿ"
+    },
+    "key_idea": {
+     "ar": "−1 < q < 1: qⁿ → 0؛ q > 1: qⁿ → +∞؛ q ≤ −1: لا نهاية؛ q = 1: 1. المتتالية aqⁿ مع q > 1 تأخذ إشارة a. لمتتالية صريحة نستعمل العمليات على النهايات.",
+     "en": "−1 < q < 1: qⁿ → 0; q > 1: qⁿ → +∞; q ≤ −1: no limit; q = 1: 1. With q > 1, aqⁿ takes the sign of a. For an explicit sequence use the operations on limits."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch05.json#skill_cards/M-SEQ-07",
+    "skill_id": "M-SEQ-07",
+    "short_title": {
+     "ar": "الحصر والمقارنة",
+     "en": "Squeeze and comparison"
+    },
+    "key_idea": {
+     "ar": "إذا كان |uₙ − ℓ| ≤ vₙ و vₙ → 0 فإن uₙ → ℓ. إذا uₙ ≥ vₙ و vₙ → +∞ فإن uₙ → +∞. من |uₙ₊₁ − ℓ| ≤ k|uₙ − ℓ| (0 < k < 1) نستنتج بالتراجع |uₙ − ℓ| ≤ kⁿ|u₀ − ℓ|.",
+     "en": "If |uₙ − ℓ| ≤ vₙ and vₙ → 0 then uₙ → ℓ. If uₙ ≥ vₙ and vₙ → +∞ then uₙ → +∞. From |uₙ₊₁ − ℓ| ≤ k|uₙ − ℓ| (0 < k < 1), induction gives |uₙ − ℓ| ≤ kⁿ|u₀ − ℓ|."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch05.json#skill_cards/M-SEQ-08",
+    "skill_id": "M-SEQ-08",
+    "short_title": {
+     "ar": "المتتالية المساعدة",
+     "en": "Auxiliary sequence"
+    },
+    "key_idea": {
+     "ar": "لـ uₙ₊₁ = auₙ + b (a ≠ 1): ℓ = b/(1 − a) و vₙ = uₙ − ℓ هندسية أساسها a. نحسب v₀ = u₀ − ℓ، ثم vₙ = v₀aⁿ و uₙ = vₙ + ℓ، ونستنتج النهاية. لمتتالية مساعدة معطاة نبرهن vₙ₊₁ = q·vₙ.",
+     "en": "For uₙ₊₁ = auₙ + b (a ≠ 1): ℓ = b/(1 − a) and vₙ = uₙ − ℓ is geometric with ratio a. Compute v₀ = u₀ − ℓ, then vₙ = v₀aⁿ and uₙ = vₙ + ℓ, then the limit. For a given auxiliary sequence, show vₙ₊₁ = q·vₙ."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch05.json#skill_cards/M-SEQ-09",
+    "skill_id": "M-SEQ-09",
+    "short_title": {
+     "ar": "المجاميع والجداءات",
+     "en": "Sums and products"
+    },
+    "key_idea": {
+     "ar": "عدد الحدود = الأخير − الأول + 1. مجموع حسابي = (عدد الحدود/2)(الأول + الأخير). مجموع هندسي = الأول × (1 − q^{عدد الحدود})/(1 − q). مجموع ln = ln الجداء؛ جداء أسيات = أسية المجموع.",
+     "en": "Number of terms = last − first + 1. Arithmetic sum = (number/2)(first + last). Geometric sum = first × (1 − q^{number})/(1 − q). A sum of ln = ln of the product; a product of exponentials = exponential of the sum."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch05.json#skill_cards/M-SEQ-10",
+    "skill_id": "M-SEQ-10",
+    "short_title": {
+     "ar": "المتتاليتان المتجاورتان",
+     "en": "Adjacent sequences"
+    },
+    "key_idea": {
+     "ar": "(uₙ) و (vₙ) متجاورتان إذا كانت إحداهما متزايدة والأخرى متناقصة و lim(uₙ − vₙ) = 0. عندها تتقاربان نحو نفس النهاية λ مع uₙ ≤ λ ≤ vₙ. علاقة مثل uₙ + vₙ = c أو ℓ = f(ℓ) تعطي λ.",
+     "en": "(uₙ) and (vₙ) are adjacent if one is increasing, the other decreasing and lim(uₙ − vₙ) = 0. Then both converge to the same λ with uₙ ≤ λ ≤ vₙ. A relation such as uₙ + vₙ = c or ℓ = f(ℓ) gives λ."
+    }
+   }
+  ],
+  "bac_facts": [
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-SEQ-01",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 8 scored questions use skill M-SEQ-01, in 6 different years (2020-2026).",
+    "count": 8,
+    "total_scored_questions": 494,
+    "years_with_skill": 6,
+    "first_year": 2020,
+    "last_year": 2026
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-SEQ-02",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 12 scored questions use skill M-SEQ-02, in 7 different years (2018-2026).",
+    "count": 12,
+    "total_scored_questions": 494,
+    "years_with_skill": 7,
+    "first_year": 2018,
+    "last_year": 2026
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-SEQ-03",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 13 scored questions use skill M-SEQ-03, in 8 different years (2018-2026).",
+    "count": 13,
+    "total_scored_questions": 494,
+    "years_with_skill": 8,
+    "first_year": 2018,
+    "last_year": 2026
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-SEQ-04",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 14 scored questions use skill M-SEQ-04, in 7 different years (2018-2026).",
+    "count": 14,
+    "total_scored_questions": 494,
+    "years_with_skill": 7,
+    "first_year": 2018,
+    "last_year": 2026
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-SEQ-05",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 7 scored questions use skill M-SEQ-05, in 4 different years (2018-2022).",
+    "count": 7,
+    "total_scored_questions": 494,
+    "years_with_skill": 4,
+    "first_year": 2018,
+    "last_year": 2022
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-SEQ-06",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 10 scored questions use skill M-SEQ-06, in 6 different years (2018-2025).",
+    "count": 10,
+    "total_scored_questions": 494,
+    "years_with_skill": 6,
+    "first_year": 2018,
+    "last_year": 2025
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-SEQ-07",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 2 scored questions use skill M-SEQ-07, in 1 different years (2024-2024).",
+    "count": 2,
+    "total_scored_questions": 494,
+    "years_with_skill": 1,
+    "first_year": 2024,
+    "last_year": 2024
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-SEQ-08",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 20 scored questions use skill M-SEQ-08, in 9 different years (2018-2026).",
+    "count": 20,
+    "total_scored_questions": 494,
+    "years_with_skill": 9,
+    "first_year": 2018,
+    "last_year": 2026
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-SEQ-09",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 21 scored questions use skill M-SEQ-09, in 8 different years (2018-2026).",
+    "count": 21,
+    "total_scored_questions": 494,
+    "years_with_skill": 8,
+    "first_year": 2018,
+    "last_year": 2026
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-SEQ-10",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 0 scored questions use skill M-SEQ-10.",
+    "count": 0,
+    "total_scored_questions": 494,
+    "years_with_skill": 0,
+    "first_year": null,
+    "last_year": null
+   }
+  ],
+  "one_worked_example": {
+   "source_id": "tm/brain/tm_ch05.json#skill_cards/M-SEQ-09",
+   "skill_id": "M-SEQ-09",
+   "short_title": {
+    "ar": "المجاميع والجداءات",
+    "en": "Sums and products"
+   },
+   "key_idea": {
+    "ar": "عدد الحدود = الأخير − الأول + 1. مجموع حسابي = (عدد الحدود/2)(الأول + الأخير). مجموع هندسي = الأول × (1 − q^{عدد الحدود})/(1 − q). مجموع ln = ln الجداء؛ جداء أسيات = أسية المجموع.",
+    "en": "Number of terms = last − first + 1. Arithmetic sum = (number/2)(first + last). Geometric sum = first × (1 − q^{number})/(1 − q). A sum of ln = ln of the product; a product of exponentials = exponential of the sum."
+   },
+   "hint": {
+    "ar": "عدّ الحدود أولا.",
+    "en": "Count the terms first."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "احسب S = 2 + 6 + 18 + ⋯ + 2 × 3⁵.",
+     "en": "Compute S = 2 + 6 + 18 + ⋯ + 2 × 3⁵."
+    },
+    "steps": [
+     {
+      "ar": "هندسية أساسها 3 وحدها الأول 2، من 2 × 3⁰ إلى 2 × 3⁵: 6 حدود.",
+      "en": "Geometric with ratio 3 and first term 2, from 2 × 3⁰ to 2 × 3⁵: 6 terms."
+     },
+     {
+      "ar": "S = 2 × (1 − 3⁶)/(1 − 3) = 3⁶ − 1.",
+      "en": "S = 2 × (1 − 3⁶)/(1 − 3) = 3⁶ − 1."
+     }
+    ],
+    "answer": {
+     "ar": "S = 728.",
+     "en": "S = 728."
+    }
+   }
+  },
+  "real_bac_item": [
+   {
+    "source_id": "tm/out/3015/chapter_05/practice.json#tp_04",
+    "bac_id": null,
+    "source": {
+     "type": "bac",
+     "year": 2025,
+     "session": "june",
+     "stream": "TM",
+     "subject_no": 1,
+     "exercise": 2,
+     "question": "3ب",
+     "points": 0.25
+    },
+    "source_line": {},
+    "title": {
+     "ar": "📜 بكالوريا 2025 - تقني رياضي - الموضوع الأول - التمرين 2 - السؤال 3ب - (0,25 ن)",
+     "en": "📜 Bac 2025 (June) - Technical Maths stream - Subject 1 - Exercise 2 - Question 3.b - (0.25 pts)"
+    },
+    "statement": {
+     "ar": "معطى: (uₙ) معرّفة بـ u₀ = e² و uₙ₊₁ = 2√uₙ ، و vₙ = ln uₙ − 2ln 2. السؤال 2ب أعطى uₙ = 4e^{vₙ} ، والسؤال 3أ أعطى Sₙ = v₀ + v₁ + ⋯ + vₙ = 4(1 − ln 2)(1 − (1/2)ⁿ⁺¹).\nالسؤال: استنتج بدلالة n الجُداء pₙ حيث: pₙ = u₀ × u₁ × ⋯ × uₙ",
+     "en": "Given: (uₙ) is defined by u₀ = e² and uₙ₊₁ = 2√uₙ, and vₙ = ln uₙ − 2 ln 2. Question 2.b gave uₙ = 4e^{vₙ}, and question 3.a gave Sₙ = v₀ + v₁ + ⋯ + vₙ = 4(1 − ln 2)(1 − (1/2)ⁿ⁺¹).\nQuestion: Deduce, in terms of n, the product pₙ = u₀ × u₁ × ⋯ × uₙ"
+    },
+    "parts": [
+     {
+      "points": 0.25,
+      "solution_steps": [
+       {
+        "ar": "pₙ = (4e^{v₀}) × (4e^{v₁}) × ⋯ × (4e^{vₙ}) = 4ⁿ⁺¹ × e^{(v₀ + v₁ + ⋯ + vₙ)}.",
+        "en": "pₙ = (4e^{v₀}) × (4e^{v₁}) × ⋯ × (4e^{vₙ}) = 4ⁿ⁺¹ × e^{(v₀ + v₁ + ⋯ + vₙ)}."
+       },
+       {
+        "ar": "إذن pₙ = 4ⁿ⁺¹ × e^{Sₙ} = 4ⁿ⁺¹ × e^{4(1 − ln 2)(1 − (1/2)ⁿ⁺¹)}. (0,25 ن)",
+        "en": "So pₙ = 4ⁿ⁺¹ × e^{Sₙ} = 4ⁿ⁺¹ × e^{4(1 − ln 2)(1 − (1/2)ⁿ⁺¹)}. (0.25 pt)"
+       },
+       {
+        "ar": "📋 الإجابة النموذجية (النص الرسمي): Pₙ = 4ⁿ⁺¹ × e^{Sₙ}",
+        "en": "📋 Official model answer (translated): Pₙ = 4ⁿ⁺¹ × e^{Sₙ}"
+       }
+      ],
+      "final_answer": {
+       "ar": "pₙ = 4ⁿ⁺¹ × e^{Sₙ}",
+       "en": "pₙ = 4ⁿ⁺¹ × e^{Sₙ}"
+      }
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "figure_id": "tm/out/3015/chapter_05/svg/fig_01_cobweb_2023.svg",
+    "title_en": "fig_01_cobweb_2023"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_05/svg/fig_04_arith_geom.svg",
+    "title_en": "fig_04_arith_geom"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_05/svg/fig_05_dominoes.svg",
+    "title_en": "fig_05_dominoes"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_05/svg/fig_07_qn.svg",
+    "title_en": "fig_07_qn"
+   }
+  ]
+ }
+}

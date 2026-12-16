@@ -1,0 +1,227 @@
+{
+ "job": {
+  "id": "KEY-3004-M-PROB-09",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_prob",
+  "module": "3004",
+  "chapter": "chapter_07",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-PROB-09",
+  "bac_count": 4,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3004/chapter_07/source.json#chapter.title",
+   "ar": "الاحتمالات",
+   "en": "Probability"
+  },
+  "skill": {
+   "source_id": "v2/brain/math_prob.json#skill_cards/M-PROB-09",
+   "skill_id": "M-PROB-09",
+   "short_title": {
+    "ar": "الاحتمالات الكلية",
+    "en": "Total probability"
+   },
+   "key_idea": {
+    "ar": "إذا كانت (A₁ ، ... ، Aₙ) تجزئة: P(B) = Σ P(Aᵢ) × P_Aᵢ(B)، أي مجموع المسارات التي تنتهي بـ B. للاتجاه المعاكس: P_B(Aᵢ) = P(Aᵢ ∩ B)/P(B).",
+    "en": "If (A₁, ..., Aₙ) is a partition: P(B) = Σ P(Aᵢ) × P_Aᵢ(B), the sum of the paths ending in B. Reverse direction: P_B(Aᵢ) = P(Aᵢ ∩ B)/P(B)."
+   },
+   "hint": {
+    "ar": "ارسم الشجرة، وأحط كل المسارات نحو B.",
+    "en": "Draw the tree and circle every path to B."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "نرمي قطعة نقدية: وجه ← U₁ (3 حمراء و 1 سوداء)، ظهر ← U₂ (1 حمراء و 3 سوداء)، ونسحب كرية. احسب P(R) ثم P_R(U₁).",
+     "en": "We toss a coin: heads → U₁ (3 red, 1 black), tails → U₂ (1 red, 3 black), then draw a ball. Compute P(R), then P_R(U₁)."
+    },
+    "steps": [
+     {
+      "ar": "P(R) = (1/2)(3/4) + (1/2)(1/4) = 1/2.",
+      "en": "P(R) = (1/2)(3/4) + (1/2)(1/4) = 1/2."
+     },
+     {
+      "ar": "P_R(U₁) = (3/8)/(1/2).",
+      "en": "P_R(U₁) = (3/8)/(1/2)."
+     }
+    ],
+    "answer": {
+     "ar": "P(R) = 1/2, P_R(U₁) = 3/4",
+     "en": "P(R) = 1/2, P_R(U₁) = 3/4"
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-227",
+    "misconception_id": "MC-MATH-227",
+    "skill_id": "M-PROB-09",
+    "mistake": {
+     "ar": "يطبق دستور الاحتمالات الكلية خطأ: يجمع الاحتمالات الشرطية دون وزنها، يأخذ متوسطها، أو يكتفي بمسار واحد",
+     "en": "applies total probability wrongly: adds the conditional probabilities without weighting them, averages them, or keeps one path only"
+    },
+    "fix": {
+     "ar": "P(B) = P(A₁)P_{A₁}(B) + P(A₂)P_{A₂}(B): مجموع كل المسارات التي تنتهي بـ B.",
+     "en": "P(B) = P(A₁)P_{A₁}(B) + P(A₂)P_{A₂}(B): the sum of all the paths ending in B."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-228",
+    "misconception_id": "MC-MATH-228",
+    "skill_id": "M-PROB-09",
+    "mistake": {
+     "ar": "لحساب P_W(U₁) ينسى القسمة على P(W) (يعطي احتمال المسار) أو يعطي P(U₁)",
+     "en": "for P_W(U₁), forgets to divide by P(W) (gives the path probability) or gives P(U₁)"
+    },
+    "fix": {
+     "ar": "P_W(U₁) = P(U₁ ∩ W)/P(W): المسار مقسوما على مجموع كل المسارات نحو W.",
+     "en": "P_W(U₁) = P(U₁ ∩ W)/P(W): the path divided by the sum of all the paths to W."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/math/bac_steps.json#3004/count/M-PROB-09",
+   "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 4 scored questions use skill M-PROB-09, in 3 different years (2020-2025).",
+   "count": 4,
+   "total_scored_questions": 1140,
+   "years_with_skill": 3,
+   "first_year": 2020,
+   "last_year": 2025
+  },
+  "real_bac_item": [
+   {
+    "source_id": "v2/out/3004/chapter_07/practice.json#p_10",
+    "bac_id": null,
+    "source": {
+     "type": "bac",
+     "year": 2020,
+     "session": "june",
+     "stream": "SE",
+     "subject_no": 1,
+     "exercise": 2,
+     "question": "4",
+     "points": 1.0
+    },
+    "source_line": {},
+    "title": {
+     "ar": "📜 بكالوريا 2020 - علوم تجريبية - الموضوع الأول - التمرين 2 - السؤال 4 - (1 ن)",
+     "en": "📜 Bac 2020 (June) - Experimental Sciences - Subject 1 - Exercise 2 - Question 4 - (1 pts)"
+    },
+    "statement": {
+     "ar": "يحتوي وعاء U على 4 كريات حمراء و 6 سوداء، ويحتوي وعاء V على 5 كريات حمراء و 3 سوداء وكل الكريات متماثلة ولا نفرّق بينها عند اللّمس. نسحب عشوائيا كريتين في آنٍ واحد من أحد الوعاءين بالكيفية التالية: نقوم بسحب بطاقة واحدة عشوائيا من كيس يحتوي على 6 بطاقات متماثلة ومرقمة من 1 إلى 6 ، إذا تحصلنا على أحد الرقمين 3 أو 5 نسحب الكريتين من U و في باقي الحالات نسحب الكريتين من V . نسمّي A الحدث: \" الحصول على أحد الرقمين 3 أو 5 \" . نسمّي M الحدث: \" الحصول على كريتين من نفس اللّون\". [شجرة احتمالات: A ← M ، M̄ ؛ Ā ← M (13/28) ، M̄]\nالسؤال: احسب P_M̄(A) احتمال السّحب من الوعاء U علما أنّ الكريتين المسحوبتين مختلفتا اللّون؟",
+     "en": "Urn U holds 4 red and 6 black balls, urn V holds 5 red and 3 black balls (all identical). We draw two balls at once from one of the urns as follows: we draw one card at random from a bag of 6 identical cards numbered 1 to 6; if we get 3 or 5 we draw the two balls from U, otherwise from V. A is the event 'getting 3 or 5', M the event 'two balls of the same colour'. [Probability tree: A → M, M̄; Ā → M (13/28), M̄]\nQuestion: Compute P_M̄(A), the probability of drawing from urn U given that the two balls drawn are of different colours."
+    },
+    "parts": [
+     {
+      "points": 1.0,
+      "solution_steps": [
+       {
+        "ar": "P(A ∩ M̄) = (1/3)(8/15) = 8/45.",
+        "en": "P(A ∩ M̄) = (1/3)(8/15) = 8/45."
+       },
+       {
+        "ar": "P(M̄) = 1 − 293/630 = 337/630.",
+        "en": "P(M̄) = 1 − 293/630 = 337/630."
+       },
+       {
+        "ar": "P_M̄(A) = (8/45)(630/337) = 112/337.",
+        "en": "P_M̄(A) = (8/45)(630/337) = 112/337."
+       },
+       {
+        "ar": "📋 الإجابة النموذجية (النص الرسمي): P_M̄(A) = P(A ∩ M̄)/P(M̄) = ((1/3) × (8/15))/(1 − 293/630) = (8/45) × (630/337) = 112/337",
+        "en": "📋 Official model answer (translated): P_M̄(A) = P(A ∩ M̄)/P(M̄) = ((1/3) × (8/15))/(1 − 293/630) = (8/45) × (630/337) = 112/337"
+       }
+      ],
+      "final_answer": {
+       "ar": "112/337",
+       "en": "112/337"
+      }
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/ans_2020_s1_e2_tree.svg",
+    "title_en": "ans_2020_s1_e2_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/ans_2020_s2_e2_tree.svg",
+    "title_en": "ans_2020_s2_e2_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/ans_2023_s1_e1_tree.svg",
+    "title_en": "ans_2023_s1_e1_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/ans_2024_s2_e1_tree.svg",
+    "title_en": "ans_2024_s2_e1_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/ans_2025_s1_e1_tree.svg",
+    "title_en": "ans_2025_s1_e1_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/ans_2025_s2_e2_tree.svg",
+    "title_en": "ans_2025_s2_e2_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/doc_2020_s1_e1_table.svg",
+    "title_en": "doc_2020_s1_e1_table"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/doc_2020_s1_e2_tree.svg",
+    "title_en": "doc_2020_s1_e2_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/doc_2020_s2_e2_tree.svg",
+    "title_en": "doc_2020_s2_e2_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/doc_2025_s1_e1_tree.svg",
+    "title_en": "doc_2025_s1_e1_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/doc_2025_s2_e2_tree.svg",
+    "title_en": "doc_2025_s2_e2_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/doc_2026_s2_e1_table.svg",
+    "title_en": "doc_2026_s2_e1_table"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/fig_01_law_table.svg",
+    "title_en": "fig_01_law_table"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/fig_02_arrangements_tree.svg",
+    "title_en": "fig_02_arrangements_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/fig_03_pascal.svg",
+    "title_en": "fig_03_pascal"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/fig_04_total_prob.svg",
+    "title_en": "fig_04_total_prob"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/fig_05_d2_hist.svg",
+    "title_en": "fig_05_d2_hist"
+   }
+  ]
+ }
+}

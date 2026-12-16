@@ -1,0 +1,206 @@
+{
+ "job": {
+  "id": "MIST-3016-MC-TECH-0013",
+  "kind": "mistake",
+  "subject": "tech",
+  "batch": "tm/civ_ch04",
+  "module": "3016",
+  "chapter": "chapter_04",
+  "also_modules": [],
+  "misconception": "MC-TECH-0013",
+  "quiz_options_using_it": 6,
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "kinetic"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3016/chapter_04/source.json#chapter.title",
+   "ar": "الانحناء البسيط المستوي",
+   "en": "Simple plane bending"
+  },
+  "misconception": {
+   "source_id": "tm/brain/misconceptions/tech.json#MC-TECH-0013",
+   "misconception_id": "MC-TECH-0013",
+   "skill_id": "T-CIV-04-03",
+   "mistake": {
+    "ar": "ينسى قفزة T تحت قوة مركزة أو يخطئ قيمتها",
+    "en": "Forgets the jump of T under a point load or gets its size wrong"
+   },
+   "fix": {
+    "ar": "تحت قوة مركزة F يقفز T بمقدار F بالضبط",
+    "en": "Under a point load F, T jumps by exactly F"
+   }
+  },
+  "skill": {
+   "source_id": "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-03",
+   "skill_id": "T-CIV-04-03",
+   "short_title": {
+    "ar": "رسم منحنيي T و Mf",
+    "en": "Drawing T and Mf"
+   },
+   "key_idea": {
+    "ar": "بدون حمولة: T ثابت و Mf خطي. تحت q: T مستقيم ميله −q و Mf قطع مكافئ. تحت قوة مركزة: قفزة في T وزاوية في Mf. Mf الموجب يُرسم تحت المحور في الإجابات.",
+    "en": "No load: T constant, Mf linear. Under q: T a line of slope −q, Mf a parabola. Under a point load: a jump in T, a corner in Mf. In the keys positive Mf is drawn below the axis."
+   },
+   "hint": {
+    "ar": "ابدأ بالقيم عند حدود المقاطع ثم صل بينها حسب نوع الحمولة.",
+    "en": "Plot the values at segment ends first, then join them by the load rule."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "قوة P = 12 kN على بعد 2 m من A في رافدة 6 m (VA = 8، VB = 4). صف المنحنيين.",
+     "en": "P = 12 kN at 2 m from A on a 6 m beam (VA = 8, VB = 4). Describe the diagrams."
+    },
+    "steps": [
+     {
+      "ar": "T = 8 kN على [0;2] ثم قفزة 12: T = −4 kN على [2;6]",
+      "en": "T = 8 kN on [0;2], jump of 12: T = −4 kN on [2;6]"
+     },
+     {
+      "ar": "Mf خطي: 0 ثم 16 kN.m عند x = 2 ثم 0 عند B",
+      "en": "Mf linear: 0, then 16 kN.m at x = 2, then 0 at B"
+     }
+    ],
+    "answer": {
+     "ar": "T: 8 ثم −4؛ Mf: مثلث قمته 16 kN.m تحت القوة",
+     "en": "T: 8 then −4; Mf: a triangle peaking at 16 kN.m under the load"
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "tm/out/3016/chapter_04/extras.json#q_t30",
+    "real_bac": false,
+    "prompt": {
+     "ar": "ماذا يحدث لمنحنى T(x) تحت قوة مركزة F؟",
+     "en": "What happens to the T(x) diagram under a point load F?"
+    },
+    "options": {
+     "ar": [
+      "ينعدم T",
+      "يبقى متصلا مع زاوية فقط",
+      "قفزة تساوي F"
+     ],
+     "en": [
+      "T becomes zero",
+      "It stays continuous with only a corner",
+      "A jump equal to F"
+     ]
+    },
+    "correct_index": 2,
+    "wrong_index_with_this_mistake": [
+     1,
+     0
+    ],
+    "explanation": {
+     "ar": "القوة المركزة تسبب قفزة في T وزاوية في Mf.",
+     "en": "A point load makes a jump in T and a corner in Mf."
+    }
+   },
+   {
+    "source_id": "tm/out/3016/chapter_04/extras.json#q_t34",
+    "real_bac": false,
+    "prompt": {
+     "ar": "في منحنى T(x) لرافدة ينزل T من 53 kN إلى 37 kN فجأة عند x = 1 m. ماذا يوجد عند x = 1 m؟",
+     "en": "In the T(x) diagram of a beam, T drops suddenly from 53 kN to 37 kN at x = 1 m. What acts at x = 1 m?"
+    },
+    "options": {
+     "ar": [
+      "قوة مركزة 37 kN نحو الأسفل",
+      "قوة مركزة 90 kN نحو الأسفل",
+      "قوة مركزة 16 kN نحو الأسفل"
+     ],
+     "en": [
+      "A downward point load of 37 kN",
+      "A downward point load of 90 kN",
+      "A downward point load of 16 kN"
+     ]
+    },
+    "correct_index": 2,
+    "wrong_index_with_this_mistake": [
+     1,
+     0
+    ],
+    "explanation": {
+     "ar": "القفزة = 53 − 37 = 16 kN.",
+     "en": "The jump = 53 − 37 = 16 kN."
+    }
+   }
+  ],
+  "bac_fact": null,
+  "figures": [
+   {
+    "figure_id": "tm/out/3016/chapter_04/svg/civ_2022_s1_a1_fig1.svg",
+    "title_en": "civ_2022_s1_a1_fig1"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_04/svg/civ_2022_s1_a1_tmf.svg",
+    "title_en": "civ_2022_s1_a1_tmf"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_04/svg/civ_2023_s1_a2_fig3.svg",
+    "title_en": "civ_2023_s1_a2_fig3"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_04/svg/civ_2023_s1_a2_tmf.svg",
+    "title_en": "civ_2023_s1_a2_tmf"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_04/svg/civ_2026_s1_a2_fig2.svg",
+    "title_en": "civ_2026_s1_a2_fig2"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_04/svg/civ_2026_s1_a2_tmf.svg",
+    "title_en": "civ_2026_s1_a2_tmf"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_04/svg/civ_ch04_bs1_beam.svg",
+    "title_en": "civ_ch04_bs1_beam"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_04/svg/civ_ch04_bs1_tmf.svg",
+    "title_en": "civ_ch04_bs1_tmf"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_04/svg/civ_ch04_bs2_beam.svg",
+    "title_en": "civ_ch04_bs2_beam"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_04/svg/civ_ch04_cut.svg",
+    "title_en": "civ_ch04_cut"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_04/svg/civ_ch04_ipe.svg",
+    "title_en": "civ_ch04_ipe"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_04/svg/civ_ch04_l1_tmf.svg",
+    "title_en": "civ_ch04_l1_tmf"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_04/svg/civ_ch04_l2_tmf.svg",
+    "title_en": "civ_ch04_l2_tmf"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_04/svg/civ_ch04_rect.svg",
+    "title_en": "civ_ch04_rect"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_04/svg/civ_ch04_stress.svg",
+    "title_en": "civ_ch04_stress"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_04/svg/civ_ch04_supports.svg",
+    "title_en": "civ_ch04_supports"
+   }
+  ]
+ }
+}

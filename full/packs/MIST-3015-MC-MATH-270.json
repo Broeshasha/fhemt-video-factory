@@ -1,0 +1,189 @@
+{
+ "job": {
+  "id": "MIST-3015-MC-MATH-270",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "tm/tm_ch10",
+  "module": "3015",
+  "chapter": "chapter_10",
+  "also_modules": [],
+  "misconception": "MC-MATH-270",
+  "quiz_options_using_it": 13,
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3015/chapter_10/source.json#chapter.title",
+   "ar": "الأعداد المركبة",
+   "en": "Complex numbers"
+  },
+  "misconception": {
+   "source_id": "tm/brain/misconceptions/math.json#MC-MATH-270",
+   "misconception_id": "MC-MATH-270",
+   "skill_id": "M-CPLX-10",
+   "mistake": {
+    "ar": "ينسى القسمة على مجموع المعاملات (أو يقسم على عدد النقط) أو يخطئ في إشارة معامل سالب",
+    "en": "forgets to divide by the sum of the coefficients (or divides by the number of points) or slips on the sign of a negative coefficient"
+   },
+   "fix": {
+    "ar": "z_G = (αz_A + βz_B + γz_C)/(α + β + γ) مع α + β + γ ≠ 0.",
+    "en": "z_G = (αz_A + βz_B + γz_C)/(α + β + γ) with α + β + γ ≠ 0."
+   }
+  },
+  "skill": {
+   "source_id": "tm/brain/tm_ch10.json#skill_cards/M-CPLX-10",
+   "skill_id": "M-CPLX-10",
+   "short_title": {
+    "ar": "المرجح",
+    "en": "Barycentre"
+   },
+   "key_idea": {
+    "ar": "مرجح {(A;α),(B;β),(C;γ)} مع α + β + γ ≠ 0: z_G = (αz_A + βz_B + γz_C)/(α + β + γ). المنتصف (z_A + z_B)/2، مركز الثقل (z_A + z_B + z_C)/3.",
+    "en": "Barycentre of {(A;α),(B;β),(C;γ)} with α + β + γ ≠ 0: z_G = (αz_A + βz_B + γz_C)/(α + β + γ). Midpoint (z_A + z_B)/2, centroid (z_A + z_B + z_C)/3."
+   },
+   "hint": {
+    "ar": "تحقق أن مجموع المعاملات غير معدوم ثم اقسم عليه.",
+    "en": "Check that the sum of the coefficients is not 0, then divide by it."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "A(2i) ، B(3) ، C(−1 − i). عيّن لاحقة G مرجح {(A;1),(B;1),(C;2)}.",
+     "en": "A(2i), B(3), C(−1 − i). Find the affix of G, the barycentre of {(A;1),(B;1),(C;2)}."
+    },
+    "steps": [
+     {
+      "ar": "مجموع المعاملات 1 + 1 + 2 = 4 ≠ 0.",
+      "en": "Sum of the coefficients 1 + 1 + 2 = 4 ≠ 0."
+     },
+     {
+      "ar": "z_G = (2i + 3 + 2(−1 − i))/4 = 1/4.",
+      "en": "z_G = (2i + 3 + 2(−1 − i))/4 = 1/4."
+     }
+    ],
+    "answer": {
+     "ar": "z_G = 1/4",
+     "en": "z_G = 1/4"
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "tm/out/3015/chapter_10/extras.json#q_049",
+    "real_bac": false,
+    "prompt": {
+     "ar": "مركز ثقل المثلث ABC حيث A(3) ، B(3i) ، C(−3 − 3i):",
+     "en": "The centroid of triangle ABC where A(3), B(3i), C(−3 − 3i):"
+    },
+    "options": {
+     "ar": [
+      "1 + i",
+      "0",
+      "3",
+      "−1"
+     ],
+     "en": [
+      "1 + i",
+      "0",
+      "3",
+      "−1"
+     ]
+    },
+    "correct_index": 1,
+    "wrong_index_with_this_mistake": [
+     0
+    ],
+    "explanation": {
+     "ar": "(3 + 3i − 3 − 3i)/3.",
+     "en": "(3 + 3i − 3 − 3i)/3."
+    }
+   },
+   {
+    "source_id": "tm/out/3015/chapter_10/extras.json#q_050",
+    "real_bac": false,
+    "prompt": {
+     "ar": "A(1 − 2i) ، B(−2 + i) ، C(1 + 4i). مرجح {(A;1),(B;−1),(C;1)}:",
+     "en": "A(1 − 2i), B(−2 + i), C(1 + 4i). The barycentre of {(A;1),(B;−1),(C;1)}:"
+    },
+    "options": {
+     "ar": [
+      "4 + 3i",
+      "i",
+      "3i",
+      "4 + i"
+     ],
+     "en": [
+      "4 + 3i",
+      "i",
+      "3i",
+      "4 + i"
+     ]
+    },
+    "correct_index": 3,
+    "wrong_index_with_this_mistake": [
+     0,
+     1
+    ],
+    "explanation": {
+     "ar": "z_A − z_B + z_C.",
+     "en": "z_A − z_B + z_C."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "tm/brain/math/bac_steps.json#3015/count/M-CPLX-10",
+   "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 2 scored questions use skill M-CPLX-10, in 1 different years (2019-2019).",
+   "count": 2,
+   "total_scored_questions": 494,
+   "years_with_skill": 1,
+   "first_year": 2019,
+   "last_year": 2019
+  },
+  "figures": [
+   {
+    "figure_id": "tm/out/3015/chapter_10/svg/fig_01_plane.svg",
+    "title_en": "fig_01_plane"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_10/svg/fig_02_conjugate.svg",
+    "title_en": "fig_02_conjugate"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_10/svg/fig_03_distance.svg",
+    "title_en": "fig_03_distance"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_10/svg/fig_04_unit_circle.svg",
+    "title_en": "fig_04_unit_circle"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_10/svg/fig_05_powers_i.svg",
+    "title_en": "fig_05_powers_i"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_10/svg/fig_06_right_isosceles.svg",
+    "title_en": "fig_06_right_isosceles"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_10/svg/fig_07_equilateral.svg",
+    "title_en": "fig_07_equilateral"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_10/svg/fig_08_loci.svg",
+    "title_en": "fig_08_loci"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_10/svg/fig_09_parallelogram.svg",
+    "title_en": "fig_09_parallelogram"
+   }
+  ]
+ }
+}

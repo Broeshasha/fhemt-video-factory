@@ -1,0 +1,249 @@
+{
+ "job": {
+  "id": "KEY-3004-M-EXP-10",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch02",
+  "module": "3004",
+  "chapter": "chapter_02",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-EXP-10",
+  "bac_count": 3,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3004/chapter_02/source.json#chapter.title",
+   "ar": "الدالتان الأسية واللوغاريتمية",
+   "en": "Exponential and logarithm functions"
+  },
+  "skill": {
+   "source_id": "v2/brain/math_ch02.json#skill_cards/M-EXP-10",
+   "skill_id": "M-EXP-10",
+   "short_title": {
+    "ar": "معادلات لوغاريتمية وإشارة ln",
+    "en": "ln equations and sign"
+   },
+   "key_idea": {
+    "ar": "ln x < 0 على ]0;1[ و ln x > 0 على ]1;+∞[. للحل مع ln: 1) نكتب شرط الوجود (ما داخل كل ln موجب)، 2) نحل بـ ln A = ln B ⇔ A = B، 3) نبقي الحلول التي تحقق الشرط فقط.",
+    "en": "ln x < 0 on ]0;1[ and ln x > 0 on ]1;+∞[. To solve with ln: 1) write the existence condition (inside each ln > 0), 2) use ln A = ln B ⇔ A = B, 3) keep only the roots that satisfy the condition."
+   },
+   "hint": {
+    "ar": "الشرط أولا، الحل ثانيا، التحقق أخيرا.",
+    "en": "Condition first, solve second, check last."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "حل: ln x + ln(x − 2) = ln 3.",
+     "en": "Solve: ln x + ln(x − 2) = ln 3."
+    },
+    "steps": [
+     {
+      "ar": "الشرط: x > 0 و x − 2 > 0، أي x > 2.",
+      "en": "Condition: x > 0 and x − 2 > 0, so x > 2."
+     },
+     {
+      "ar": "ln(x(x − 2)) = ln 3 ⇔ x² − 2x − 3 = 0 ⇔ x = 3 أو x = −1.",
+      "en": "ln(x(x − 2)) = ln 3 ⇔ x² − 2x − 3 = 0 ⇔ x = 3 or x = −1."
+     },
+     {
+      "ar": "−1 لا يحقق x > 2: نرفضه.",
+      "en": "−1 does not satisfy x > 2: reject it."
+     }
+    ],
+    "answer": {
+     "ar": "S = {3}",
+     "en": "S = {3}"
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-042",
+    "misconception_id": "MC-MATH-042",
+    "skill_id": "M-EXP-10",
+    "mistake": {
+     "ar": "يخطئ في شرط الوجود: يقبل حلا خارج مجموعة التعريف أو يرفض حلا مقبولا",
+     "en": "mishandles the existence condition: keeps a root outside the domain or rejects a valid one"
+    },
+    "fix": {
+     "ar": "اكتب الشرط (كل ما داخل ln موجب تماما) أولا، ثم تحقق من كل حل.",
+     "en": "Write the condition first (everything inside ln > 0), then check every root."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-043",
+    "misconception_id": "MC-MATH-043",
+    "skill_id": "M-EXP-10",
+    "mistake": {
+     "ar": "يحل ln u = c بـ u = c أو u = 0 بدل u = eᶜ",
+     "en": "solves ln u = c with u = c or u = 0 instead of u = eᶜ"
+    },
+    "fix": {
+     "ar": "ln u = c ⇔ u = eᶜ؛ خاصة ln u = 0 ⇔ u = 1 و ln u = 1 ⇔ u = e.",
+     "en": "ln u = c ⇔ u = eᶜ; so ln u = 0 ⇔ u = 1 and ln u = 1 ⇔ u = e."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-044",
+    "misconception_id": "MC-MATH-044",
+    "skill_id": "M-EXP-10",
+    "mistake": {
+     "ar": "يظن أن ln x ≥ 0 على ]0;1[",
+     "en": "thinks ln x ≥ 0 on ]0;1["
+    },
+    "fix": {
+     "ar": "ln x < 0 على ]0;1[، ln 1 = 0، و ln x > 0 على ]1;+∞[.",
+     "en": "ln x < 0 on ]0;1[, ln 1 = 0, ln x > 0 on ]1;+∞[."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-045",
+    "misconception_id": "MC-MATH-045",
+    "skill_id": "M-EXP-10",
+    "mistake": {
+     "ar": "لا يدرس الإشارة عاملا عاملا (يخمن أو يستسلم)",
+     "en": "does not study the sign factor by factor (guesses or gives up)"
+    },
+    "fix": {
+     "ar": "حدد إشارة كل حد (مثل ln x على ]0;1[) ثم اجمع الإشارات.",
+     "en": "Find the sign of each term (like ln x on ]0;1[), then conclude."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/math/bac_steps.json#3004/count/M-EXP-10",
+   "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 3 scored questions use skill M-EXP-10, in 3 different years (2017-2023).",
+   "count": 3,
+   "total_scored_questions": 1140,
+   "years_with_skill": 3,
+   "first_year": 2017,
+   "last_year": 2023
+  },
+  "real_bac_item": [
+   {
+    "source_id": "v2/out/3004/chapter_02/practice.json#p_06",
+    "bac_id": null,
+    "source": {
+     "type": "bac",
+     "year": 2017,
+     "session": "special",
+     "stream": "SE",
+     "subject_no": 2,
+     "exercise": 4,
+     "question": "I3",
+     "points": 0.75
+    },
+    "source_line": {},
+    "title": {
+     "ar": "📜 بكالوريا 2017 - علوم تجريبية - الموضوع الثاني - التمرين 4 - السؤال I3 - (0,75 ن)",
+     "en": "📜 Bac 2017 (special session) - Experimental Sciences - Subject 2 - Exercise 4 - Question I3 - (0.75 pts)"
+    },
+    "statement": {
+     "ar": "نعتبر f الدالة العددية المعرّفة على ]−1/2;+∞[ كما يلي: f(x) = (1 + 2ln(2x + 1))/(2x + 1)² . (C_f) تمثيلها البياني في المستوي المنسوب إلى المعلم المتعامد والمتجانس (O; i⃗, j⃗) .\nالسؤال: حل في المجال ]−1/2;+∞[ المعادلة f(x) = 0 ، ثمّ استنتج إشارة f(x) .",
+     "en": "f is the numerical function defined on ]−1/2;+∞[ by: f(x) = (1 + 2ln(2x + 1))/(2x + 1)². (C_f) is its graph in an orthonormal frame (O; i⃗, j⃗).\nQuestion: Solve in ]−1/2;+∞[ the equation f(x) = 0, then deduce the sign of f(x)."
+    },
+    "parts": [
+     {
+      "points": 0.75,
+      "solution_steps": [
+       {
+        "ar": "x = (1/2)(1/√e − 1) ≈ −0,20 (ينتمي إلى ]−1/2;+∞[).",
+        "en": "x = (1/2)(1/√e − 1) ≈ −0.20 (it belongs to ]−1/2;+∞[)."
+       },
+       {
+        "ar": "1 + 2ln(2x + 1) متزايدة: f(x) < 0 على ]−1/2 ; (1/2)(1/√e − 1)[ و f(x) > 0 بعدها.",
+        "en": "1 + 2ln(2x + 1) is increasing: f(x) < 0 on ]−1/2 ; (1/2)(1/√e − 1)[ and f(x) > 0 after."
+       },
+       {
+        "ar": "📋 الإجابة النموذجية (النص الرسمي): حل في المجال ]−1/2;+∞[ المعادلة f(x) = 0 : f(x) = 0 معناه x = (1/2)(1/√e − 1) . إشارة f(x) : (سالبة على ]−1/2 ; (1/2)(1/√e − 1)[ ، موجبة على ](1/2)(1/√e − 1) ; +∞[)",
+        "en": "📋 Official model answer (translated): Solving f(x) = 0 in ]−1/2;+∞[: f(x) = 0 means x = (1/2)(1/√e − 1). Sign of f(x): negative on ]−1/2 ; (1/2)(1/√e − 1)[, positive on ](1/2)(1/√e − 1) ; +∞["
+       }
+      ],
+      "final_answer": {
+       "ar": "x = (1/2)(1/√e − 1) ؛ f سالبة قبله وموجبة بعده",
+       "en": "x = (1/2)(1/√e − 1); f negative before, positive after"
+      }
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "figure_id": "v2/out/3004/chapter_02/svg/card_02_ln_curve.svg",
+    "title_en": "card_02_ln_curve"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_02/svg/doc_2015_s1_e4_ln_line.svg",
+    "title_en": "doc_2015_s1_e4_ln_line"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_02/svg/doc_2022_s1_e1_curve_f.svg",
+    "title_en": "doc_2022_s1_e1_curve_f"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_02/svg/doc_2023_s1_e4_curve_gamma.svg",
+    "title_en": "doc_2023_s1_e4_curve_gamma"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_02/svg/doc_2024_s1_e4_table_g.svg",
+    "title_en": "doc_2024_s1_e4_table_g"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_02/svg/fig_01_exp_curve.svg",
+    "title_en": "fig_01_exp_curve"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_02/svg/fig_02_ekx.svg",
+    "title_en": "fig_02_ekx"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_02/svg/fig_03_exp_ln_symmetry.svg",
+    "title_en": "fig_03_exp_ln_symmetry"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_02/svg/fig_04_ln_sign.svg",
+    "title_en": "fig_04_ln_sign"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_02/svg/fig_05_ln_translation.svg",
+    "title_en": "fig_05_ln_translation"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_02/svg/fig_06_abs_ln.svg",
+    "title_en": "fig_06_abs_ln"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_02/svg/fig_07_diffeq_family.svg",
+    "title_en": "fig_07_diffeq_family"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_02/svg/fig_08_table_2026_g.svg",
+    "title_en": "fig_08_table_2026_g"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_02/svg/fig_09_table_2011_f.svg",
+    "title_en": "fig_09_table_2011_f"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_02/svg/fig_10_table_2010_f.svg",
+    "title_en": "fig_10_table_2010_f"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_02/svg/fig_11_trinomial_2020.svg",
+    "title_en": "fig_11_trinomial_2020"
+   }
+  ]
+ }
+}

@@ -1,0 +1,140 @@
+{
+ "job": {
+  "id": "KEY-3015-M-INT-04",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch06",
+  "module": "3015",
+  "chapter": "chapter_06",
+  "also_modules": [],
+  "skill": "M-INT-04",
+  "bac_count": 2,
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "math_motion"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3015/chapter_06/source.json#chapter.title",
+   "ar": "الدوال الأصلية والحساب التكاملي والمعادلات التفاضلية",
+   "en": "Primitives, integral calculus and differential equations"
+  },
+  "skill": {
+   "source_id": "tm/brain/tm_ch06.json#skill_cards/M-INT-04",
+   "skill_id": "M-INT-04",
+   "short_title": {
+    "ar": "حساب تكامل",
+    "en": "Computing an integral"
+   },
+   "key_idea": {
+    "ar": "∫ₐᵇ f(x)dx = [F(x)]ₐᵇ = F(b) − F(a) مع F أي أصلية: عدد حقيقي. ∫ₐᵃ f = 0، ∫ᵇₐ f = −∫ₐᵇ f، علاقة شال ∫ₐᶜ = ∫ₐᵇ + ∫ᵇᶜ، والخطية.",
+    "en": "∫ₐᵇ f(x)dx = [F(x)]ₐᵇ = F(b) − F(a) with F any primitive: a real number. ∫ₐᵃ f = 0, ∫ᵇₐ f = −∫ₐᵇ f, Chasles ∫ₐᶜ = ∫ₐᵇ + ∫ᵇᶜ, and linearity."
+   },
+   "hint": {
+    "ar": "أصلية أولا، ثم العلوي ناقص السفلي.",
+    "en": "A primitive first, then upper minus lower."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "احسب ∫₀¹ (2x + eˣ)dx.",
+     "en": "Compute ∫₀¹ (2x + eˣ)dx."
+    },
+    "steps": [
+     {
+      "ar": "أصلية: F(x) = x² + eˣ.",
+      "en": "Primitive: F(x) = x² + eˣ."
+     },
+     {
+      "ar": "F(1) − F(0) = (1 + e) − (0 + 1) = e.",
+      "en": "F(1) − F(0) = (1 + e) − (0 + 1) = e."
+     }
+    ],
+    "answer": {
+     "ar": "∫₀¹ (2x + eˣ)dx = e",
+     "en": "∫₀¹ (2x + eˣ)dx = e"
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-188",
+    "misconception_id": "MC-MATH-188",
+    "skill_id": "M-INT-04",
+    "mistake": {
+     "ar": "يخطئ في F(b) − F(a): يحسب F(b) فقط، يعوّض الحدين في f بدل F، أو يستعمل أصلية خاطئة",
+     "en": "gets F(b) − F(a) wrong: computes F(b) only, puts the bounds into f instead of F, or uses a wrong primitive"
+    },
+    "fix": {
+     "ar": "∫ₐᵇ f(x)dx = F(b) − F(a) حيث F أصلية لـ f: عوّض الحدين في F واطرح.",
+     "en": "∫ₐᵇ f(x)dx = F(b) − F(a) with F a primitive of f: put the bounds into F and subtract."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-189",
+    "misconception_id": "MC-MATH-189",
+    "skill_id": "M-INT-04",
+    "mistake": {
+     "ar": "يحسب F(a) − F(b) بدل F(b) − F(a)، أو يقلب الحدين دون تغيير الإشارة",
+     "en": "computes F(a) − F(b) instead of F(b) − F(a), or swaps the bounds without changing the sign"
+    },
+    "fix": {
+     "ar": "∫ₐᵇ f = F(b) − F(a) (العلوي ناقص السفلي)، و ∫ᵇₐ f = −∫ₐᵇ f.",
+     "en": "∫ₐᵇ f = F(b) − F(a) (upper minus lower), and ∫ᵇₐ f = −∫ₐᵇ f."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-190",
+    "misconception_id": "MC-MATH-190",
+    "skill_id": "M-INT-04",
+    "mistake": {
+     "ar": "يسيء استعمال علاقة شال أو الخطية (يطرح بدل أن يجمع، أو يضرب التكاملين)",
+     "en": "misuses the Chasles relation or linearity (subtracts instead of adding, or multiplies the integrals)"
+    },
+    "fix": {
+     "ar": "∫ₐᶜ f = ∫ₐᵇ f + ∫ᵇᶜ f، و ∫(αf + βg) = α∫f + β∫g؛ لا توجد قاعدة للجداء.",
+     "en": "∫ₐᶜ f = ∫ₐᵇ f + ∫ᵇᶜ f, and ∫(αf + βg) = α∫f + β∫g; there is no rule for a product."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-191",
+    "misconception_id": "MC-MATH-191",
+    "skill_id": "M-INT-04",
+    "mistake": {
+     "ar": "يخلط بين التكامل ∫ₐᵇ f (عدد) والأصلية (دالة أو عائلة دوال)",
+     "en": "confuses the integral ∫ₐᵇ f (a number) with a primitive (a function or a family of functions)"
+    },
+    "fix": {
+     "ar": "∫ₐᵇ f(x)dx = F(b) − F(a) عدد حقيقي؛ x متغير صامت.",
+     "en": "∫ₐᵇ f(x)dx = F(b) − F(a) is a real number; x is a dummy variable."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "tm/brain/math/bac_steps.json#3015/count/M-INT-04",
+   "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 2 scored questions use skill M-INT-04, in 2 different years (2022-2023).",
+   "count": 2,
+   "total_scored_questions": 494,
+   "years_with_skill": 2,
+   "first_year": 2022,
+   "last_year": 2023
+  },
+  "real_bac_item": [],
+  "figures": [
+   {
+    "figure_id": "tm/out/3015/chapter_06/svg/fig_06_mean.svg",
+    "title_en": "fig_06_mean"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_06/svg/fig_09_revolution.svg",
+    "title_en": "fig_09_revolution"
+   }
+  ]
+ }
+}

@@ -1,0 +1,224 @@
+{
+ "job": {
+  "id": "MIST-3004-MC-MATH-217",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "v2/math_prob",
+  "module": "3004",
+  "chapter": "chapter_07",
+  "also_modules": [
+   "3014"
+  ],
+  "misconception": "MC-MATH-217",
+  "quiz_options_using_it": 22,
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3004/chapter_07/source.json#chapter.title",
+   "ar": "الاحتمالات",
+   "en": "Probability"
+  },
+  "misconception": {
+   "source_id": "v2/brain/misconceptions/math.json#MC-MATH-217",
+   "misconception_id": "MC-MATH-217",
+   "skill_id": "M-PROB-04",
+   "mistake": {
+    "ar": "يختار نموذج العد الخطأ: Cₙᵖ لسحب على التوالي، Aₙᵖ لسحب في آن واحد، أو ينسى التكرار مع الإرجاع (nᵖ)",
+    "en": "uses the wrong counting model: Cₙᵖ for successive draws, Aₙᵖ for a draw at once, or forgets repetition with replacement (nᵖ)"
+   },
+   "fix": {
+    "ar": "في آن واحد ← Cₙᵖ؛ على التوالي دون إرجاع ← Aₙᵖ؛ على التوالي مع الإرجاع ← nᵖ.",
+    "en": "At once → Cₙᵖ; successively without replacement → Aₙᵖ; successively with replacement → nᵖ."
+   }
+  },
+  "skill": {
+   "source_id": "v2/brain/math_prob.json#skill_cards/M-PROB-04",
+   "skill_id": "M-PROB-04",
+   "short_title": {
+    "ar": "القوائم والترتيبات",
+    "en": "Lists and arrangements"
+   },
+   "key_idea": {
+    "ar": "على التوالي مع الإرجاع: nᵖ قائمة. على التوالي دون إرجاع: Aₙᵖ = n(n − 1)...(n − p + 1) = n!/(n − p)!. ترتيب كل العناصر: n! ، و 0! = 1.",
+    "en": "Successively with replacement: nᵖ lists. Successively without replacement: Aₙᵖ = n(n − 1)...(n − p + 1) = n!/(n − p)!. All elements in order: n!, and 0! = 1."
+   },
+   "hint": {
+    "ar": "هل الترتيب مهم؟ هل التكرار ممكن؟",
+    "en": "Does order matter? Is repetition possible?"
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "رمز من 4 أرقام (0 إلى 9). كم رمزا ممكنا؟ وكم رمزا أرقامه مختلفة مثنى مثنى؟",
+     "en": "A code of 4 digits (0 to 9). How many codes? How many with pairwise different digits?"
+    },
+    "steps": [
+     {
+      "ar": "مع التكرار: 10⁴ = 10000.",
+      "en": "With repetition: 10⁴ = 10000."
+     },
+     {
+      "ar": "دون تكرار: A₁₀⁴ = 10 × 9 × 8 × 7 = 5040.",
+      "en": "Without repetition: A₁₀⁴ = 10 × 9 × 8 × 7 = 5040."
+     }
+    ],
+    "answer": {
+     "ar": "10000 ; 5040",
+     "en": "10000 ; 5040"
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "v2/out/3004/chapter_07/extras.json#q_001",
+    "real_bac": false,
+    "prompt": {
+     "ar": "نسحب 3 كريات في آن واحد من 10. عدد الحالات:",
+     "en": "We draw 3 balls at once out of 10. Number of cases:"
+    },
+    "options": {
+     "ar": [
+      "C₁₀³ = 120",
+      "A₁₀³ = 720",
+      "10³ = 1000",
+      "3¹⁰"
+     ],
+     "en": [
+      "C₁₀³ = 120",
+      "A₁₀³ = 720",
+      "10³ = 1000",
+      "3¹⁰"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     1,
+     2
+    ],
+    "explanation": {
+     "ar": "في آن واحد ← توفيقات.",
+     "en": "At once → combinations."
+    }
+   },
+   {
+    "source_id": "v2/out/3004/chapter_07/extras.json#q_008",
+    "real_bac": false,
+    "prompt": {
+     "ar": "عدد الرموز من 3 أرقام مختلفة من {1;2;3;4;5}:",
+     "en": "Number of 3-digit codes with different digits from {1;2;3;4;5}:"
+    },
+    "options": {
+     "ar": [
+      "60",
+      "125",
+      "10",
+      "15"
+     ],
+     "en": [
+      "60",
+      "125",
+      "10",
+      "15"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     1,
+     2
+    ],
+    "explanation": {
+     "ar": "A₅³ = 5 × 4 × 3.",
+     "en": "A₅³ = 5 × 4 × 3."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/math/bac_steps.json#3004/count/M-PROB-04",
+   "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 3 scored questions use skill M-PROB-04, in 3 different years (2019-2026).",
+   "count": 3,
+   "total_scored_questions": 1140,
+   "years_with_skill": 3,
+   "first_year": 2019,
+   "last_year": 2026
+  },
+  "figures": [
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/ans_2020_s1_e2_tree.svg",
+    "title_en": "ans_2020_s1_e2_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/ans_2020_s2_e2_tree.svg",
+    "title_en": "ans_2020_s2_e2_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/ans_2023_s1_e1_tree.svg",
+    "title_en": "ans_2023_s1_e1_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/ans_2024_s2_e1_tree.svg",
+    "title_en": "ans_2024_s2_e1_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/ans_2025_s1_e1_tree.svg",
+    "title_en": "ans_2025_s1_e1_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/ans_2025_s2_e2_tree.svg",
+    "title_en": "ans_2025_s2_e2_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/doc_2020_s1_e1_table.svg",
+    "title_en": "doc_2020_s1_e1_table"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/doc_2020_s1_e2_tree.svg",
+    "title_en": "doc_2020_s1_e2_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/doc_2020_s2_e2_tree.svg",
+    "title_en": "doc_2020_s2_e2_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/doc_2025_s1_e1_tree.svg",
+    "title_en": "doc_2025_s1_e1_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/doc_2025_s2_e2_tree.svg",
+    "title_en": "doc_2025_s2_e2_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/doc_2026_s2_e1_table.svg",
+    "title_en": "doc_2026_s2_e1_table"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/fig_01_law_table.svg",
+    "title_en": "fig_01_law_table"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/fig_02_arrangements_tree.svg",
+    "title_en": "fig_02_arrangements_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/fig_03_pascal.svg",
+    "title_en": "fig_03_pascal"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/fig_04_total_prob.svg",
+    "title_en": "fig_04_total_prob"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/fig_05_d2_hist.svg",
+    "title_en": "fig_05_d2_hist"
+   }
+  ]
+ }
+}

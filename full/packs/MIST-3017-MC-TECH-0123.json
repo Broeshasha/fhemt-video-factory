@@ -1,0 +1,226 @@
+{
+ "job": {
+  "id": "MIST-3017-MC-TECH-0123",
+  "kind": "mistake",
+  "subject": "tech",
+  "batch": "tm/ele_ch09",
+  "module": "3017",
+  "chapter": "chapter_09",
+  "also_modules": [],
+  "misconception": "MC-TECH-0123",
+  "quiz_options_using_it": 9,
+  "styles": [
+   "whiteboard",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3017/chapter_09/source.json#chapter.title",
+   "ar": "المحول أحادي الطور، التغذية، التقويم المتحكم فيه",
+   "en": "Single-phase transformer, power supplies, controlled rectification"
+  },
+  "misconception": {
+   "source_id": "tm/brain/misconceptions/tech.json#MC-TECH-0123",
+   "misconception_id": "MC-TECH-0123",
+   "skill_id": "T-ELE-09-05",
+   "mistake": {
+    "ar": "يخلط بين وظائف عناصر دارة التغذية (تخفيض، تقويم، ترشيح، تثبيت)",
+    "en": "Mixes up the functions of the supply elements (step-down, rectification, filtering, regulation)"
+   },
+   "fix": {
+    "ar": "محول: تخفيض؛ جسر: تقويم؛ مكثفة: ترشيح؛ منظم: تثبيت",
+    "en": "Transformer: step-down; bridge: rectify; capacitor: filter; regulator: regulate"
+   }
+  },
+  "skill": {
+   "source_id": "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-05",
+   "skill_id": "T-ELE-09-05",
+   "short_title": {
+    "ar": "التغذية المستقرة",
+    "en": "Regulated supply"
+   },
+   "key_idea": {
+    "ar": "محول (تخفيض) ثم جسر غرايتس (تقويم ثنائي النوبة، u3 = |u2|) ثم مكثفة (ترشيح) ثم 78xx (تثبيت). Umax = U·√2 و Umoy = 2Umax/π بثنائيات مثالية.",
+    "en": "Transformer (step-down), Graetz bridge (full-wave, u3 = |u2|), capacitor (filtering), 78xx (regulation). Umax = U·√2 and Umoy = 2Umax/π with ideal diodes."
+   },
+   "hint": {
+    "ar": "وظيفة واحدة لكل عنصر.",
+    "en": "One function per element."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "محول 18 V وجسر غرايتس مثالي. احسب Umax و Umoy.",
+     "en": "An 18 V transformer and an ideal Graetz bridge. Find Umax and Umoy."
+    },
+    "steps": [
+     {
+      "ar": "Umax = 18√2",
+      "en": "Umax = 18√2"
+     },
+     {
+      "ar": "Umoy = 2 × 25.46/π",
+      "en": "Umoy = 2 × 25.46/π"
+     }
+    ],
+    "answer": {
+     "ar": "Umax ≈ 25.46 V ، Umoy ≈ 16.21 V",
+     "en": "Umax ≈ 25.46 V, Umoy ≈ 16.21 V"
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "tm/out/3017/chapter_09/extras.json#q_501",
+    "real_bac": false,
+    "prompt": {
+     "ar": "في دارة التغذية المستقرة، أي عنصر يقوم بوظيفة الترشيح؟",
+     "en": "In a regulated supply, which element performs the filtering?"
+    },
+    "options": {
+     "ar": [
+      "المكثفة C",
+      "المنظم 7812",
+      "جسر غرايتس"
+     ],
+     "en": [
+      "the capacitor C",
+      "the 7812 regulator",
+      "the Graetz bridge"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     2,
+     1
+    ],
+    "explanation": {
+     "ar": "الترشيح = المكثفة؛ التقويم = الجسر؛ التثبيت = المنظم.",
+     "en": "Filtering = capacitor; rectifying = bridge; regulating = regulator."
+    }
+   },
+   {
+    "source_id": "tm/out/3017/chapter_09/extras.json#q_502",
+    "real_bac": false,
+    "prompt": {
+     "ar": "ما وظيفة جسر غرايتس في دارة التغذية المستقرة؟",
+     "en": "What is the function of the Graetz bridge in a regulated supply?"
+    },
+    "options": {
+     "ar": [
+      "تثبيت التوتر",
+      "تقويم ثنائي النوبة",
+      "تخفيض التوتر"
+     ],
+     "en": [
+      "regulating the voltage",
+      "full-wave rectification",
+      "stepping the voltage down"
+     ]
+    },
+    "correct_index": 1,
+    "wrong_index_with_this_mistake": [
+     2,
+     0
+    ],
+    "explanation": {
+     "ar": "الجسر يجعل النوبتين موجبتين: تقويم ثنائي النوبة.",
+     "en": "The bridge makes both half-waves positive: full-wave rectification."
+    }
+   }
+  ],
+  "bac_fact": null,
+  "figures": [
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_2020_s2_fig4.svg",
+    "title_en": "ele_2020_s2_fig4"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_2020_s2_key15.svg",
+    "title_en": "ele_2020_s2_key15"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_2022_s1_fig3.svg",
+    "title_en": "ele_2022_s1_fig3"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_2022_s2_fig2.svg",
+    "title_en": "ele_2022_s2_fig2"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_2022_s2_fig4.svg",
+    "title_en": "ele_2022_s2_fig4"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_2023_s1_fig2.svg",
+    "title_en": "ele_2023_s1_fig2"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_2025_s1_fig3.svg",
+    "title_en": "ele_2025_s1_fig3"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_2026_s1_fig3.svg",
+    "title_en": "ele_2026_s1_fig3"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_bridge.svg",
+    "title_en": "ele_ch09_bridge"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_chain.svg",
+    "title_en": "ele_ch09_chain"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_dcres.svg",
+    "title_en": "ele_ch09_dcres"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_eta.svg",
+    "title_en": "ele_ch09_eta"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_graetz.svg",
+    "title_en": "ele_ch09_graetz"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_model.svg",
+    "title_en": "ele_ch09_model"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_power.svg",
+    "title_en": "ele_ch09_power"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_tests.svg",
+    "title_en": "ele_ch09_tests"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_thy.svg",
+    "title_en": "ele_ch09_thy"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_transformer.svg",
+    "title_en": "ele_ch09_transformer"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_wave_hw.svg",
+    "title_en": "ele_ch09_wave_hw"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_wave_mixed.svg",
+    "title_en": "ele_ch09_wave_mixed"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_wave_supply.svg",
+    "title_en": "ele_ch09_wave_supply"
+   }
+  ]
+ }
+}

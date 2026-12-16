@@ -1,0 +1,220 @@
+{
+ "job": {
+  "id": "KEY-3004-M-SEQ-05",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch05",
+  "module": "3004",
+  "chapter": "chapter_05",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-SEQ-05",
+  "bac_count": 28,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3004/chapter_05/source.json#chapter.title",
+   "ar": "المتتاليات العددية",
+   "en": "Numerical sequences"
+  },
+  "skill": {
+   "source_id": "v2/brain/math_ch05.json#skill_cards/M-SEQ-05",
+   "skill_id": "M-SEQ-05",
+   "short_title": {
+    "ar": "محدودة ومتقاربة",
+    "en": "Bounded and convergent"
+   },
+   "key_idea": {
+    "ar": "متزايدة ومحدودة من الأعلى (أو متناقصة ومحدودة من الأسفل) ⇒ متقاربة، دون معرفة النهاية. لما uₙ₊₁ = f(uₙ) و f مستمرة، النهاية ℓ تحقق f(ℓ) = ℓ: نحل ونحتفظ بالجذر الموافق لحصر uₙ.",
+    "en": "Increasing and bounded above (or decreasing and bounded below) ⇒ convergent, without knowing the limit. If uₙ₊₁ = f(uₙ) with f continuous, the limit solves f(ℓ) = ℓ: solve and keep the root that fits the bounds."
+   },
+   "hint": {
+    "ar": "اذكر الاتجاه والحاد معا، ثم حل f(ℓ) = ℓ.",
+    "en": "State the direction and the bound together, then solve f(ℓ) = ℓ."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "(uₙ) متزايدة، 2 ≤ uₙ < 5 و uₙ₊₁ = (2uₙ² + 5)/(2uₙ + 1). بيّن أنها متقاربة وعيّن نهايتها.",
+     "en": "(uₙ) is increasing, 2 ≤ uₙ < 5 and uₙ₊₁ = (2uₙ² + 5)/(2uₙ + 1). Show it converges and find its limit."
+    },
+    "steps": [
+     {
+      "ar": "متزايدة ومحدودة من الأعلى بـ 5: متقاربة.",
+      "en": "Increasing and bounded above by 5: convergent."
+     },
+     {
+      "ar": "ℓ = (2ℓ² + 5)/(2ℓ + 1) ⇔ 2ℓ² + ℓ = 2ℓ² + 5 ⇔ ℓ = 5.",
+      "en": "ℓ = (2ℓ² + 5)/(2ℓ + 1) ⇔ 2ℓ² + ℓ = 2ℓ² + 5 ⇔ ℓ = 5."
+     }
+    ],
+    "answer": {
+     "ar": "(uₙ) متقاربة ونهايتها 5.",
+     "en": "(uₙ) converges to 5."
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-166",
+    "misconception_id": "MC-MATH-166",
+    "skill_id": "M-SEQ-05",
+    "mistake": {
+     "ar": "يسيء استعمال مبرهنة التقارب الرتيب: رتيبة ⇒ متقاربة، أو الحاد هو النهاية حتما",
+     "en": "misuses the monotone convergence theorem: monotonic ⇒ convergent, or the bound is necessarily the limit"
+    },
+    "fix": {
+     "ar": "متزايدة ومحدودة من الأعلى ⇒ متقاربة ونهايتها ≤ الحاد؛ المبرهنة لا تعطي قيمة النهاية.",
+     "en": "Increasing and bounded above ⇒ convergent, with limit ≤ the bound; the theorem does not give the value."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-167",
+    "misconception_id": "MC-MATH-167",
+    "skill_id": "M-SEQ-05",
+    "mistake": {
+     "ar": "يخلط بين محدودة من الأعلى ومن الأسفل، أو بين محدودة ومتقاربة",
+     "en": "mixes up bounded above and bounded below, or bounded and convergent"
+    },
+    "fix": {
+     "ar": "uₙ ≥ m: محدودة من الأسفل؛ uₙ ≤ M: من الأعلى؛ المحدودة ليست بالضرورة متقاربة ((−1)ⁿ).",
+     "en": "uₙ ≥ m: bounded below; uₙ ≤ M: bounded above; bounded does not mean convergent ((−1)ⁿ)."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-168",
+    "misconception_id": "MC-MATH-168",
+    "skill_id": "M-SEQ-05",
+    "mistake": {
+     "ar": "يحل ℓ = f(ℓ) خطأ أو يحتفظ بجذر لا يوافق حصر uₙ",
+     "en": "solves ℓ = f(ℓ) wrongly or keeps a root that does not fit the bounds of uₙ"
+    },
+    "fix": {
+     "ar": "حل f(ℓ) = ℓ ثم احتفظ بالجذر الذي يحترم حصر uₙ (مثلا uₙ > 0 ⇒ ℓ ≥ 0).",
+     "en": "Solve f(ℓ) = ℓ, then keep the root that respects the bounds of uₙ (e.g. uₙ > 0 ⇒ ℓ ≥ 0)."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/math/bac_steps.json#3004/count/M-SEQ-05",
+   "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 28 scored questions use skill M-SEQ-05, in 16 different years (2008-2026).",
+   "count": 28,
+   "total_scored_questions": 1140,
+   "years_with_skill": 16,
+   "first_year": 2008,
+   "last_year": 2026
+  },
+  "real_bac_item": [
+   {
+    "source_id": "v2/out/3014/chapter_05/practice.json#p_05",
+    "bac_id": null,
+    "source": {
+     "type": "bac",
+     "year": 2021,
+     "session": "june",
+     "stream": "M",
+     "subject_no": 2,
+     "exercise": 1,
+     "question": "1ب",
+     "points": 0.75
+    },
+    "source_line": {},
+    "title": {
+     "ar": "📜 بكالوريا 2021 - رياضيات - الموضوع الثاني - التمرين 1 - السؤال 1ب - (0,75 ن)",
+     "en": "📜 Bac 2021 (June) - Mathematics stream - Subject 2 - Exercise 1 - Question 1.b - (0.75 pts)"
+    },
+    "statement": {
+     "ar": "المتتالية العددية (uₙ) معرّفة بِـ: u₀ = 1 و من أجل كلّ عدد طبيعي n : uₙ₊₁ = √(2 + (1/2)uₙ²)\nبرهن بالتراجع أنّه من أجل كلّ عدد طبيعي n : 0 < uₙ < 2\nالسؤال: بيّن أنّ المتتالية (uₙ) متزايدة تماما ثمّ استنتج أنّها متقاربة.",
+     "en": "The numerical sequence (uₙ) is defined by: u₀ = 1 and for every natural number n: uₙ₊₁ = √(2 + (1/2)uₙ²)\nProve by induction that for every natural number n: 0 < uₙ < 2\nQuestion: Show that the sequence (uₙ) is strictly increasing, then deduce that it is convergent."
+    },
+    "parts": [
+     {
+      "points": 0.75,
+      "solution_steps": [
+       {
+        "ar": "uₙ₊₁² − uₙ² = 2 − (1/2)uₙ² = (4 − uₙ²)/2 > 0 لأن 0 < uₙ < 2.",
+        "en": "uₙ₊₁² − uₙ² = 2 − (1/2)uₙ² = (4 − uₙ²)/2 > 0 because 0 < uₙ < 2."
+       },
+       {
+        "ar": "الحدود موجبة إذن uₙ₊₁ > uₙ: (uₙ) متزايدة تماما.",
+        "en": "The terms are positive, so uₙ₊₁ > uₙ: (uₙ) is strictly increasing."
+       },
+       {
+        "ar": "(uₙ) متزايدة تماما ومحدودة من الأعلى بـ 2 فهي متقاربة.",
+        "en": "(uₙ) is strictly increasing and bounded above by 2, so it is convergent."
+       },
+       {
+        "ar": "📋 الإجابة النموذجية (النص الرسمي): (uₙ) متزايدة تماما ، (uₙ) متقاربة.",
+        "en": "📋 Official model answer (translated): (uₙ) is strictly increasing, (uₙ) is convergent."
+       },
+       {
+        "ar": "الخطوات أعلاه حل مقترح من Fhemt (نص الإجابة النموذجية يعيد صياغة السؤال فقط).",
+        "en": "The steps above are Fhemt's suggestion (the model-answer text only restates the question)."
+       }
+      ],
+      "final_answer": {
+       "ar": "متزايدة تماما ومتقاربة",
+       "en": "strictly increasing and convergent"
+      }
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/doc_2022_s1_e3_lines.svg",
+    "title_en": "doc_2022_s1_e3_lines"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/doc_2025_s1_e2_curve.svg",
+    "title_en": "doc_2025_s1_e2_curve"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/doc_2026_s2_e3_curve.svg",
+    "title_en": "doc_2026_s2_e3_curve"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/fig_01_cobweb_2026s1.svg",
+    "title_en": "fig_01_cobweb_2026s1"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/fig_02_cobweb_2008.svg",
+    "title_en": "fig_02_cobweb_2008"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/fig_03_cobweb_2022.svg",
+    "title_en": "fig_03_cobweb_2022"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/fig_05_arith_geom.svg",
+    "title_en": "fig_05_arith_geom"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/fig_06_dominoes.svg",
+    "title_en": "fig_06_dominoes"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/fig_07_qn.svg",
+    "title_en": "fig_07_qn"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/fig_08_adjacent.svg",
+    "title_en": "fig_08_adjacent"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/fig_11_cobweb_2025.svg",
+    "title_en": "fig_11_cobweb_2025"
+   }
+  ]
+ }
+}

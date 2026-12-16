@@ -1,0 +1,361 @@
+{
+ "job": {
+  "id": "KEY-3016-T-CIV-03-03",
+  "kind": "key_idea",
+  "subject": "tech",
+  "batch": "tm/civ_ch03",
+  "module": "3016",
+  "chapter": "chapter_03",
+  "also_modules": [],
+  "skill": "T-CIV-03-03",
+  "bac_count": 0,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3016/chapter_03/source.json#chapter.title",
+   "ar": "الأنظمة المثلثة",
+   "en": "Triangulated systems (trusses)"
+  },
+  "skill": {
+   "source_id": "tm/brain/civ_ch03.json#skill_cards/T-CIV-03-03",
+   "skill_id": "T-CIV-03-03",
+   "short_title": {
+    "ar": "عزل العقد",
+    "en": "Method of joints"
+   },
+   "key_idea": {
+    "ar": "بعد ردود الأفعال نبدأ بعقدة فيها مجهولان على الأكثر. نرسم كل جهد خارجا من العقدة ونسقطه ثم نكتب ∑F/x = 0 و ∑F/y = 0. N > 0 شد، N < 0 انضغاط، N = 0 قضيب تركيبي. ندون القيم والطبيعة في جدول.",
+    "en": "After the reactions, start at a node with at most two unknowns. Draw each force leaving the node and project it, then write ∑F/x = 0 and ∑F/y = 0. N > 0 tension, N < 0 compression, N = 0 zero bar. Results in a table."
+   },
+   "hint": {
+    "ar": "في عقدة المسند ابدأ بـ ∑F/y.",
+    "en": "At a support node, start with ∑F/y."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "العقدة A: V_A = 40 kN، قضيب أفقي AD وقضيب AC مع sin α = 0.6. أوجد N_AC.",
+     "en": "Node A: V_A = 40 kN, a horizontal bar AD and bar AC with sin α = 0.6. Find N_AC."
+    },
+    "steps": [
+     {
+      "ar": "∑F/y = 0: 40 + 0.6·N_AC = 0",
+      "en": "∑F/y = 0: 40 + 0.6·N_AC = 0"
+     },
+     {
+      "ar": "N_AC = −40/0.6",
+      "en": "N_AC = −40/0.6"
+     }
+    ],
+    "answer": {
+     "ar": "N_AC = −66.67 kN (انضغاط)",
+     "en": "N_AC = −66.67 kN (compression)"
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "tm/brain/misconceptions/tech.json#MC-TECH-0404",
+    "misconception_id": "MC-TECH-0404",
+    "skill_id": "T-CIV-03-03",
+    "mistake": {
+     "ar": "يبدأ عزل العقد بعقدة فيها أكثر من مجهولين أو يرتب الخطوات خطأ",
+     "en": "Starts the method of joints at a node with more than two unknowns, or puts the steps in the wrong order"
+    },
+    "fix": {
+     "ar": "ردود الأفعال أولا، ثم عقدة فيها مجهولان على الأكثر",
+     "en": "Reactions first, then a node with at most two unknowns"
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/tech.json#MC-TECH-0405",
+    "misconception_id": "MC-TECH-0405",
+    "skill_id": "T-CIV-03-03",
+    "mistake": {
+     "ar": "ينسى الحمولة الخارجية أو رد الفعل المطبق في العقدة المعزولة",
+     "en": "Forgets the external load or the reaction acting at the isolated node"
+    },
+    "fix": {
+     "ar": "اكتب كل القوى في العقدة: الحمولات وردود الأفعال وجهود القضبان",
+     "en": "Write every force at the node: loads, reactions and bar forces"
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/tech.json#MC-TECH-0406",
+    "misconception_id": "MC-TECH-0406",
+    "skill_id": "T-CIV-03-03",
+    "mistake": {
+     "ar": "لا يتعرف على القضيب التركيبي أو يعطي جهدا معدوما لقضيب محمل",
+     "en": "Misses a zero bar, or calls a loaded bar zero"
+    },
+    "fix": {
+     "ar": "عقدة بدون حمولة بثلاثة قضبان، اثنان على استقامة: الثالث N = 0",
+     "en": "Unloaded node with three bars, two in line: the third has N = 0"
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/tech.json#MC-TECH-0407",
+    "misconception_id": "MC-TECH-0407",
+    "skill_id": "T-CIV-03-03",
+    "mistake": {
+     "ar": "لا يسقط جهد القضيب المائل (يكتبه كاملا) أو يضرب بدل أن يقسم على sin α",
+     "en": "Does not project the inclined bar force (writes it whole), or multiplies instead of dividing by sin α"
+    },
+    "fix": {
+     "ar": "N·cos α على x و N·sin α على y، ثم N = القوة / sin α",
+     "en": "N·cos α on x and N·sin α on y, then N = force / sin α"
+    }
+   }
+  ],
+  "bac_fact": null,
+  "real_bac_item": [
+   {
+    "source_id": "tm/out/3016/chapter_03/practice.json#p_r01",
+    "bac_id": "tciv2018_s2_a2",
+    "source": {
+     "type": "bac",
+     "bac_id": "tciv2018_s2_a2",
+     "year": 2018,
+     "session": "june",
+     "stream": "TM",
+     "option": "CIV",
+     "subject_no": 2,
+     "part": "applied mechanics",
+     "activity": 2,
+     "points": 6,
+     "index_block": "2018-S2-B2"
+    },
+    "source_line": {},
+    "title": {
+     "ar": "📜 بكالوريا 2018 - تقني رياضي (هندسة مدنية) - الموضوع الثاني - الميكانيك التّطبيقية، النشاط الثاني - (06 ن)",
+     "en": "📜 Bac 2018 - technical maths (civil engineering) - subject 2 - applied mechanics, activity 2 - (6 pts)"
+    },
+    "statement": {
+     "ar": "📜 بكالوريا 2018 - تقني رياضي (هندسة مدنية) - الموضوع الثاني - الميكانيك التّطبيقية، النشاط الثاني - (06 ن)\nالنّشاط الثّاني: دراسة نظام مثلّثي (06 نقاط)\nليكن النّظام المثلّثي الموضّح في (الشكل رقم 02) حيث (A) مسند بسيط و (B) مسند مضاعف.\nتُعطى:\nCos(α)= 0.832 ، Sin(α)= 0.554\n(وصف الشكل رقم 02: الوتر السفلي A - B طوله 6,00 (3,00 + 3,00)؛ الوتر العلوي C - D - E أفقي على ارتفاع 2,00، C فوق منتصف AB، D فوق B، E على بعد 3,00 بعد B؛ القضبان AB، AC، CD، DE، CB، DB، EB؛ α زاوية AC مع الأفق وزاوية EB مع ED؛ A مسند بسيط و B مسند مضاعف؛ F1=15KN أفقية نحو اليمين في C، F2=20KN شاقولية نحو الأسفل في C، F3=30KN شاقولية نحو الأسفل في E.)\nالعمل المطلوب:\n1) تأكد أنّ النّظام محدّد سكونيا.\n2) أُحسب ردود الأفعال في المسندين A و B .\n3) أوجد الجهود الدّاخلية في القضبان باستعمال الطّريقة التّحليلية (طريقة عزل العقد) مبيّنا طبيعتها ثم دوّن النّتائج في جدول.\n4) أُحسب مساحة مقطع القضيب BC الأكثر تحميلا حيث NBC=54.15 KN والإجهاد المسموح به σ̄ = 1600daN/cm² .",
+     "en": "📜 Bac 2018 - technical maths (civil engineering) - subject 2 - applied mechanics, activity 2 - (6 pts)\n(English translation; the exam text is the Arabic one) Activity 2: study of a truss (6 points). Consider the truss shown in figure 02, where (A) is a simple (roller) support and (B) a double (pinned) support.\nGiven:\nCos(α) = 0.832, Sin(α) = 0.554\n(Description of figure 02: bottom chord A - B, 6.00 long (3.00 + 3.00); horizontal top chord C - D - E, 2.00 high, C above the middle of AB, D above B, E 3.00 beyond B; bars AB, AC, CD, DE, CB, DB, EB; α = angle of AC with the horizontal and of EB with ED; A simple support, B double support; F1 = 15 KN horizontal to the right at C, F2 = 20 KN vertical downward at C, F3 = 30 KN vertical downward at E.)\nRequired work:\n1) Check that the truss is statically determinate.\n2) Calculate the support reactions at A and B.\n3) Find the internal forces in the bars using the analytical method (method of joints), giving their nature, then write the results in a table.\n4) Calculate the section area of the most loaded bar BC, with NBC = 54.15 KN and the allowable stress σ̄ = 1600 daN/cm²."
+    },
+    "parts": [
+     {
+      "points": 0.25,
+      "solution_steps": [
+       {
+        "ar": "2n − b = 2(5) − 7 = 3 ⇒ النّظام محدّد سكونيا (0,25 ن)",
+        "en": "2n − b = 2(5) − 7 = 3 ⇒ the truss is statically determinate (0.25 pt)"
+       },
+       {
+        "ar": "📋 من التصحيح الرسمي (الإجابة النموذجية).",
+        "en": "📋 From the official key (model answer)."
+       }
+      ],
+      "final_answer": {
+       "ar": "n = 5 و b = 7: 2n − b = 3 = عدد مجاهيل المسندين ⇒ محدد سكونيا",
+       "en": "n = 5 and b = 7: 2n − b = 3 = number of support unknowns ⇒ statically determinate"
+      }
+     },
+     {
+      "points": 0.75,
+      "solution_steps": [
+       {
+        "ar": "∑Fx = 0 ⇒ HB = −15KN (0,25 ن)",
+        "en": "∑Fx = 0 ⇒ HB = −15 KN (0.25 pt)"
+       },
+       {
+        "ar": "∑M/A = 0 ⇒ 6VB = 9F3 + 3F2 + 2F1 ⇒ VB = 60KN (0,25 ن)",
+        "en": "∑M/A = 0 ⇒ 6VB = 9F3 + 3F2 + 2F1 ⇒ VB = 60 KN (0.25 pt)"
+       },
+       {
+        "ar": "∑M/B = 0 ⇒ 6VA = −2F1 + 3F2 − 3F3 ⇒ VA = −10KN (0,25 ن)",
+        "en": "∑M/B = 0 ⇒ 6VA = −2F1 + 3F2 − 3F3 ⇒ VA = −10 KN (0.25 pt)"
+       },
+       {
+        "ar": "📋 من التصحيح الرسمي (الإجابة النموذجية).",
+        "en": "📋 From the official key (model answer)."
+       }
+      ],
+      "final_answer": {
+       "ar": "HB = −15 KN ، VB = 60 KN ، VA = −10 KN (أي نحو الأسفل)",
+       "en": "HB = −15 KN, VB = 60 KN, VA = −10 KN (i.e. downward)"
+      }
+     },
+     {
+      "points": 4.25,
+      "solution_steps": [
+       {
+        "ar": "عزل العقدة A: ∑Fy = 0 ⇒ VA + NAC sinα = 0 ⇒ NAC = 18.05KN (0,5 ن)",
+        "en": "Joint A: ∑Fy = 0 ⇒ VA + NAC·sinα = 0 ⇒ NAC = 18.05 KN (0.5 pt)"
+       },
+       {
+        "ar": "∑Fx = 0 ⇒ NAB + NAC cosα = 0 ⇒ NAB = −15.01KN (0,5 ن)",
+        "en": "∑Fx = 0 ⇒ NAB + NAC·cosα = 0 ⇒ NAB = −15.01 KN (0.5 pt)"
+       },
+       {
+        "ar": "عزل العقدة C: ∑Fy = 0 ⇒ −F2 − NCB sinα − NCA sinα = 0 ⇒ NCB = −54.15KN (0,5 ن)",
+        "en": "Joint C: ∑Fy = 0 ⇒ −F2 − NCB·sinα − NCA·sinα = 0 ⇒ NCB = −54.15 KN (0.5 pt)"
+       },
+       {
+        "ar": "∑Fx = 0 ⇒ NCD + F1 + NCB cosα − NCA cosα = 0 ⇒ NCD = 45.05KN (0,5 ن)",
+        "en": "∑Fx = 0 ⇒ NCD + F1 + NCB·cosα − NCA·cosα = 0 ⇒ NCD = 45.05 KN (0.5 pt)"
+       },
+       {
+        "ar": "عزل العقدة D: ∑Fy = 0 ⇒ NDB = 0 (0,5 ن)",
+        "en": "Joint D: ∑Fy = 0 ⇒ NDB = 0 (0.5 pt)"
+       },
+       {
+        "ar": "∑Fx = 0 ⇒ −NDC + NDE = 0 ⇒ NDC = NDE = 45.05KN (0,5 ن)",
+        "en": "∑Fx = 0 ⇒ −NDC + NDE = 0 ⇒ NDC = NDE = 45.05 KN (0.5 pt)"
+       },
+       {
+        "ar": "عزل العقدة E: ∑Fy = 0 ⇒ −F3 − NEB sinα = 0 ⇒ NEB = −54.15KN (0,5 ن)",
+        "en": "Joint E: ∑Fy = 0 ⇒ −F3 − NEB·sinα = 0 ⇒ NEB = −54.15 KN (0.5 pt)"
+       },
+       {
+        "ar": "تدوين النّتائج في جدول: AB 15.01 انضغاط ؛ AC 18.05 شد ؛ CD 45.05 شد ؛ CB 54.15 انضغاط ؛ DE 45.05 شد ؛ DB 0 تركيبي ؛ EB 54.15 انضغاط (KN) (0,75 ن)",
+        "en": "Results table: AB 15.01 compression; AC 18.05 tension; CD 45.05 tension; CB 54.15 compression; DE 45.05 tension; DB 0 zero bar; EB 54.15 compression (KN) (0.75 pt)"
+       },
+       {
+        "ar": "📋 من التصحيح الرسمي (الإجابة النموذجية).",
+        "en": "📋 From the official key (model answer)."
+       }
+      ],
+      "final_answer": {
+       "ar": "AB 15.01 انضغاط، AC 18.05 شد، CD 45.05 شد، CB 54.15 انضغاط، DE 45.05 شد، DB 0 تركيبي، EB 54.15 انضغاط (KN)",
+       "en": "AB 15.01 compression, AC 18.05 tension, CD 45.05 tension, CB 54.15 compression, DE 45.05 tension, DB 0 zero bar, EB 54.15 compression (KN)"
+      }
+     },
+     {
+      "points": 0.75,
+      "solution_steps": [
+       {
+        "ar": "σmax ≤ σ̄ ⇒ NBC/S ≤ σ̄ (0,25 ن)",
+        "en": "σmax ≤ σ̄ ⇒ NBC/S ≤ σ̄ (0.25 pt)"
+       },
+       {
+        "ar": "S ≥ 3.38cm² (0,5 ن)",
+        "en": "S ≥ 3.38 cm² (0.5 pt)"
+       },
+       {
+        "ar": "📋 من التصحيح الرسمي (الإجابة النموذجية).",
+        "en": "📋 From the official key (model answer)."
+       }
+      ],
+      "final_answer": {
+       "ar": "S ≥ 3.38 cm²",
+       "en": "S ≥ 3.38 cm²"
+      }
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2018_s2_a2_fig2.svg",
+    "title_en": "civ_2018_s2_a2_fig2"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2018_s2_a2_tab.svg",
+    "title_en": "civ_2018_s2_a2_tab"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2019_s2_a2_fig2.svg",
+    "title_en": "civ_2019_s2_a2_fig2"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2019_s2_a2_tab.svg",
+    "title_en": "civ_2019_s2_a2_tab"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2020_s2_a1_fig1.svg",
+    "title_en": "civ_2020_s2_a1_fig1"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2020_s2_a1_tab.svg",
+    "title_en": "civ_2020_s2_a1_tab"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2021_s1_a1_fig1.svg",
+    "title_en": "civ_2021_s1_a1_fig1"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2021_s1_a1_tab.svg",
+    "title_en": "civ_2021_s1_a1_tab"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2022_s2_a1_fig1.svg",
+    "title_en": "civ_2022_s2_a1_fig1"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2022_s2_a1_tab.svg",
+    "title_en": "civ_2022_s2_a1_tab"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2023_s1_a1_fig2.svg",
+    "title_en": "civ_2023_s1_a1_fig2"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2023_s1_a1_tab.svg",
+    "title_en": "civ_2023_s1_a1_tab"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2024_s1_a2_fig3.svg",
+    "title_en": "civ_2024_s1_a2_fig3"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2024_s1_a2_tab.svg",
+    "title_en": "civ_2024_s1_a2_tab"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2025_s2_a1_fig1.svg",
+    "title_en": "civ_2025_s2_a1_fig1"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2025_s2_a1_tab.svg",
+    "title_en": "civ_2025_s2_a1_tab"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2026_s2_a1_fig1.svg",
+    "title_en": "civ_2026_s2_a1_fig1"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2026_s2_a1_tab.svg",
+    "title_en": "civ_2026_s2_a1_tab"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_ch03_bolt.svg",
+    "title_en": "civ_ch03_bolt"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_ch03_geom.svg",
+    "title_en": "civ_ch03_geom"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_ch03_joint.svg",
+    "title_en": "civ_ch03_joint"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_ch03_parts.svg",
+    "title_en": "civ_ch03_parts"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_ch03_ps1.svg",
+    "title_en": "civ_ch03_ps1"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_ch03_reac.svg",
+    "title_en": "civ_ch03_reac"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_ch03_zero.svg",
+    "title_en": "civ_ch03_zero"
+   }
+  ]
+ }
+}

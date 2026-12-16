@@ -1,0 +1,174 @@
+{
+ "job": {
+  "id": "KEY-3015-M-INT-08",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch06",
+  "module": "3015",
+  "chapter": "chapter_06",
+  "also_modules": [],
+  "skill": "M-INT-08",
+  "bac_count": 2,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3015/chapter_06/source.json#chapter.title",
+   "ar": "الدوال الأصلية والحساب التكاملي والمعادلات التفاضلية",
+   "en": "Primitives, integral calculus and differential equations"
+  },
+  "skill": {
+   "source_id": "tm/brain/tm_ch06.json#skill_cards/M-INT-08",
+   "skill_id": "M-INT-08",
+   "short_title": {
+    "ar": "المكاملة بالتجزئة",
+    "en": "Integration by parts"
+   },
+   "key_idea": {
+    "ar": "∫ₐᵇ uv′ = [uv]ₐᵇ − ∫ₐᵇ u′v. نختار u الذي تبسّطه المشتقة: كثير الحدود مع eˣ، و ln x مع كثير الحدود (ln x = 1 × ln x).",
+    "en": "∫ₐᵇ uv′ = [uv]ₐᵇ − ∫ₐᵇ u′v. Choose as u what differentiation simplifies: the polynomial with eˣ, ln x with a polynomial (ln x = 1 × ln x)."
+   },
+   "hint": {
+    "ar": "اكتب u و u′ و v′ و v في جدول صغير.",
+    "en": "Write u, u′, v′, v in a small table."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "احسب ∫₀¹ xeˣdx.",
+     "en": "Compute ∫₀¹ xeˣdx."
+    },
+    "steps": [
+     {
+      "ar": "u = x، u′ = 1، v′ = eˣ، v = eˣ.",
+      "en": "u = x, u′ = 1, v′ = eˣ, v = eˣ."
+     },
+     {
+      "ar": "[xeˣ]₀¹ − ∫₀¹ eˣdx = e − (e − 1).",
+      "en": "[xeˣ]₀¹ − ∫₀¹ eˣdx = e − (e − 1)."
+     }
+    ],
+    "answer": {
+     "ar": "∫₀¹ xeˣdx = 1",
+     "en": "∫₀¹ xeˣdx = 1"
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-198",
+    "misconception_id": "MC-MATH-198",
+    "skill_id": "M-INT-08",
+    "mistake": {
+     "ar": "يكتب دستور التجزئة خطأ (+ بدل −، أو uv′ عند الحدين، أو [u′v′])",
+     "en": "writes the by-parts formula wrongly (+ instead of −, uv′ at the bounds, or [u′v′])"
+    },
+    "fix": {
+     "ar": "∫ₐᵇ uv′ = [uv]ₐᵇ − ∫ₐᵇ u′v (من (uv)′ = u′v + uv′).",
+     "en": "∫ₐᵇ uv′ = [uv]ₐᵇ − ∫ₐᵇ u′v (from (uv)′ = u′v + uv′)."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-199",
+    "misconception_id": "MC-MATH-199",
+    "skill_id": "M-INT-08",
+    "mistake": {
+     "ar": "يختار u و v′ خطأ (u = eˣ بدل كثير الحدود، u = x بدل ln x) أو يظن أن التجزئة لا تنفع",
+     "en": "chooses u and v′ wrongly (u = eˣ instead of the polynomial, u = x instead of ln x) or thinks parts do not work"
+    },
+    "fix": {
+     "ar": "مع eˣ: u = كثير الحدود (تنقص درجته)؛ مع ln x: u = ln x (مشتقته 1/x).",
+     "en": "With eˣ: u = the polynomial (its degree drops); with ln x: u = ln x (derivative 1/x)."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-200",
+    "misconception_id": "MC-MATH-200",
+    "skill_id": "M-INT-08",
+    "mistake": {
+     "ar": "يضيع حدا أو معاملا في حساب التجزئة (ينسى − ∫u′v أو 1/a في أصلية e^{ax}، أو يخطئ عند الحدين)",
+     "en": "loses a term or a factor in the by-parts computation (forgets − ∫u′v or the 1/a of e^{ax}, or slips at the bounds)"
+    },
+    "fix": {
+     "ar": "اكتب u، u′، v′، v كاملة، ثم [uv]ₐᵇ − ∫ₐᵇ u′v، واشتق النتيجة للتحقق.",
+     "en": "Write u, u′, v′, v in full, then [uv]ₐᵇ − ∫ₐᵇ u′v, and differentiate the result to check."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "tm/brain/math/bac_steps.json#3015/count/M-INT-08",
+   "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 2 scored questions use skill M-INT-08, in 1 different years (2024-2024).",
+   "count": 2,
+   "total_scored_questions": 494,
+   "years_with_skill": 1,
+   "first_year": 2024,
+   "last_year": 2024
+  },
+  "real_bac_item": [
+   {
+    "source_id": "tm/out/3015/chapter_06/practice.json#tp_02",
+    "bac_id": null,
+    "source": {
+     "type": "bac",
+     "year": 2024,
+     "session": "june",
+     "stream": "TM",
+     "subject_no": 1,
+     "exercise": 4,
+     "question": "II6ب",
+     "points": 0.5
+    },
+    "source_line": {},
+    "title": {
+     "ar": "📜 بكالوريا 2024 - تقني رياضي - الموضوع الأول - التمرين 4 - السؤال II6ب - (0,5 ن)",
+     "en": "📜 Bac 2024 (June) - Technical Maths stream - Subject 1 - Exercise 4 - Question II.6.b - (0.5 pts)"
+    },
+    "statement": {
+     "ar": "f الدّالة العددية المعرّفة على ℝ بـ: f(x) = −x + (x + 1)eˣ و (C_f) تمثيلها البياني في المستوي المنسوب إلى المعلم المتعامد والمتجانس (O; i⃗, j⃗) ، (وحدة الطول 2cm)\nمعطى: السؤال II6أ: ∫_{−1}^{0} xeˣ dx = 2/e − 1 .\nالسؤال: استنتج بالسنتيمتر المربع ، A مساحة الحيّز المستوي المحدّد بـ (C_f) والمستقيمات التي معادلاتها: y = −x ، x = −1 ، x = 0",
+     "en": "f is the numerical function defined on ℝ by: f(x) = −x + (x + 1)eˣ, and (C_f) is its graph in the plane with an orthonormal frame (O; i⃗, j⃗) (unit of length 2 cm).\nGiven: question II.6.a: ∫_{−1}^{0} xeˣ dx = 2/e − 1.\nQuestion: Deduce, in square centimetres, A, the area of the plane region bounded by (C_f) and the lines with equations: y = −x, x = −1, x = 0"
+    },
+    "parts": [
+     {
+      "points": 0.5,
+      "solution_steps": [
+       {
+        "ar": "f(x) − (−x) = (x + 1)eˣ ≥ 0 على [−1;0] : (C_f) فوق y = −x. ∫_{−1}^{0} (f(x) + x)dx = (2/e − 1) + (1 − 1/e) = 1/e ua. (0,25 ن)",
+        "en": "f(x) − (−x) = (x + 1)eˣ ≥ 0 on [−1;0]: (C_f) is above y = −x. ∫_{−1}^{0} (f(x) + x)dx = (2/e − 1) + (1 − 1/e) = 1/e au. (0.25 pt)"
+       },
+       {
+        "ar": "1 ua = 2 cm × 2 cm = 4 cm² ، إذن A = 4/e cm² ≈ 1,47 cm². (0,25 ن)",
+        "en": "1 au = 2 cm × 2 cm = 4 cm², so A = 4/e cm² ≈ 1.47 cm². (0.25 pt)"
+       },
+       {
+        "ar": "📋 الإجابة النموذجية (النص الرسمي): ∫_{−1}^{0} (f(x) + x)dx = 1/e ومنه: A = 4/e cm²",
+        "en": "📋 Official model answer (translated): ∫_{−1}^{0} (f(x) + x)dx = 1/e, so: A = 4/e cm²"
+       }
+      ],
+      "final_answer": {
+       "ar": "A = 4/e cm²",
+       "en": "A = 4/e cm²"
+      }
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "figure_id": "tm/out/3015/chapter_06/svg/fig_06_mean.svg",
+    "title_en": "fig_06_mean"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_06/svg/fig_09_revolution.svg",
+    "title_en": "fig_09_revolution"
+   }
+  ]
+ }
+}

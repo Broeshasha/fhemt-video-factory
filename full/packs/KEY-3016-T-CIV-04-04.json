@@ -1,0 +1,365 @@
+{
+ "job": {
+  "id": "KEY-3016-T-CIV-04-04",
+  "kind": "key_idea",
+  "subject": "tech",
+  "batch": "tm/civ_ch04",
+  "module": "3016",
+  "chapter": "chapter_04",
+  "also_modules": [],
+  "skill": "T-CIV-04-04",
+  "bac_count": 0,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3016/chapter_04/source.json#chapter.title",
+   "ar": "الانحناء البسيط المستوي",
+   "en": "Simple plane bending"
+  },
+  "skill": {
+   "source_id": "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-04",
+   "skill_id": "T-CIV-04-04",
+   "short_title": {
+    "ar": "القيم العظمى Tmax و Mfmax",
+    "en": "Tmax and Mfmax"
+   },
+   "key_idea": {
+    "ar": "Mfmax في المقطع الذي ينعدم فيه T ويغير إشارته: حل T(x) = 0 ثم احسب Mf. قارن أيضا |Mf| عند المساند والوثاقة. Tmax أكبر |T| (عادة عند مسند).",
+    "en": "Mfmax is in the segment where T is zero and changes sign: solve T(x) = 0, then compute Mf. Also compare |Mf| at supports and the fixed end. Tmax = the largest |T|."
+   },
+   "hint": {
+    "ar": "رافدة بمسندين و q: qL²/8. ظفر: عند الوثاقة.",
+    "en": "Two supports with q: qL²/8. Cantilever: at the fixed end."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "على [1;4]: T(x) = −6x + 21 و Mf(x) = −3x² + 21x − 6. أوجد Mfmax.",
+     "en": "On [1;4]: T(x) = −6x + 21 and Mf(x) = −3x² + 21x − 6. Find Mfmax."
+    },
+    "steps": [
+     {
+      "ar": "T(x) = 0 ⇒ x = 3.5 m",
+      "en": "T(x) = 0 ⇒ x = 3.5 m"
+     },
+     {
+      "ar": "Mf(3.5) = −36.75 + 73.5 − 6",
+      "en": "Mf(3.5) = −36.75 + 73.5 − 6"
+     }
+    ],
+    "answer": {
+     "ar": "Mfmax = 30.75 kN.m عند x = 3.5 m",
+     "en": "Mfmax = 30.75 kN.m at x = 3.5 m"
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "tm/brain/misconceptions/tech.json#MC-TECH-0016",
+    "misconception_id": "MC-TECH-0016",
+    "skill_id": "T-CIV-04-04",
+    "mistake": {
+     "ar": "يأخذ Mfmax تحت القوة المركزة أو في الوسط دائما بدل البحث عن T = 0",
+     "en": "Takes Mfmax under the point load or at mid-span instead of finding T = 0"
+    },
+    "fix": {
+     "ar": "Mfmax حيث يغير T إشارته؛ وفي الظفر عند الوثاقة",
+     "en": "Mfmax where T changes sign; for a cantilever, at the fixed end"
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/tech.json#MC-TECH-0017",
+    "misconception_id": "MC-TECH-0017",
+    "skill_id": "T-CIV-04-04",
+    "mistake": {
+     "ar": "يأخذ Mfmax حيث يكون T أعظميا",
+     "en": "Takes Mfmax where T is maximum"
+    },
+    "fix": {
+     "ar": "Mf أعظمي حيث T = 0 (ميل Mf معدوم)، لا حيث T أعظمي",
+     "en": "Mf is extreme where T = 0 (zero slope), not where T is largest"
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/tech.json#MC-TECH-0018",
+    "misconception_id": "MC-TECH-0018",
+    "skill_id": "T-CIV-04-04",
+    "mistake": {
+     "ar": "يخلط صيغ الحالات الكلاسيكية: qL²/2 مكان qL²/8 أو العكس",
+     "en": "Mixes up the classic formulas: qL²/2 instead of qL²/8 or the reverse"
+    },
+    "fix": {
+     "ar": "مسندان: qL²/8؛ ظفر: qL²/2",
+     "en": "Two supports: qL²/8; cantilever: qL²/2"
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/tech.json#MC-TECH-0019",
+    "misconception_id": "MC-TECH-0019",
+    "skill_id": "T-CIV-04-04",
+    "mistake": {
+     "ar": "يستعمل PL/2 أو PL لقوة في وسط رافدة بمسندين",
+     "en": "Uses PL/2 or PL for a mid-span load on a beam with two supports"
+    },
+    "fix": {
+     "ar": "قوة P في الوسط: Mfmax = PL/4",
+     "en": "Load P at mid-span: Mfmax = PL/4"
+    }
+   }
+  ],
+  "bac_fact": null,
+  "real_bac_item": [
+   {
+    "source_id": "tm/out/3016/chapter_04/practice.json#p_r01",
+    "bac_id": "tciv2022_s1_a1",
+    "source": {
+     "type": "bac",
+     "bac_id": "tciv2022_s1_a1",
+     "year": 2022,
+     "session": "june",
+     "stream": "TM",
+     "option": "CIV",
+     "subject_no": 1,
+     "part": "applied mechanics",
+     "activity": 1,
+     "points": 7,
+     "index_block": "2022-S1-B1"
+    },
+    "source_line": {},
+    "title": {
+     "ar": "📜 بكالوريا 2022 - تقني رياضي (هندسة مدنية) - الموضوع الأول - الميكانيك المطبّقة، النشاط الأول - (07 ن)",
+     "en": "📜 Bac 2022 - technical maths (civil engineering) - subject 1 - applied mechanics, activity 1 - (7 pts)"
+    },
+    "statement": {
+     "ar": "📜 بكالوريا 2022 - تقني رياضي (هندسة مدنية) - الموضوع الأول - الميكانيك المطبّقة، النشاط الأول - (07 ن)\nالنشاط الأول: الانحناء البسيط المستوي (07 نقاط)\nرافدة معدنية من نوع مجنّب IPE مُرتكِزة على مسندين A و B، مُحمّلة كما هو مبيّن في الشكل (1).\nالمسند A: مزدوج\nالمسند B: بسيط\n(وصف الشكل (1): رافدة طولها 6.00 m: المسافات 2.00 / 2.00 / 2.00؛ F = 30 kN مطبقة في A، q₁ = 6 kN/m من x = 2 إلى B، q₂ = 6 kN/m من x = 4 إلى B.)\nالعمل المطلوب:\n1) احسب ردود الأفعال عند المسندين A و B.\n2) اكتب معادلات الجهد القاطع T(x) وعزم الانحناء Mf(x) على طول الرّافدة.\n3) ارسم المنحنيات البيانية للجهد القاطع T(x) وعزم الانحناء Mf(x) على طول الرّافدة.\n4) حدّد من الجدول المُرفق (1) المجنّب IPE اللاّزم والكافي الذي يحقّق شرط المقاومة علما أنّ:\n– عزم الانحناء الأقصى: Mf max = 28.33kN.m والاجهاد المسموح به: σ̄ = 1600 daN/cm²\n- الجدول المُرفق (1): انظر الجدول.",
+     "en": "📜 Bac 2022 - technical maths (civil engineering) - subject 1 - applied mechanics, activity 1 - (7 pts)\n(English translation; the exam text is the Arabic one) Activity 1: simple plane bending (7 points). A steel beam with an IPE profile rests on two supports A and B and is loaded as shown in figure (1). Support A: double (pinned). Support B: simple (roller).\n(Description of figure (1): beam 6.00 m long, spans 2.00 / 2.00 / 2.00; F = 30 kN applied at A, q1 = 6 kN/m from x = 2 to B, q2 = 6 kN/m from x = 4 to B.)\nRequired work:\n1) Calculate the support reactions at A and B.\n2) Write the equations of the shear force T(x) and of the bending moment Mf(x) along the beam.\n3) Draw the diagrams of the shear force T(x) and of the bending moment Mf(x) along the beam.\n4) From the attached table (1), choose the necessary and sufficient IPE profile that meets the strength condition, given:\n– maximum bending moment: Mf max = 28.33 kN.m and allowable stress: σ̄ = 1600 daN/cm²\n- Attached table (1): see the table."
+    },
+    "parts": [
+     {
+      "points": 1.25,
+      "solution_steps": [
+       {
+        "ar": "∑F/xx' = 0 → HA = 0 (0,25 ن)",
+        "en": "∑F/xx' = 0 → HA = 0 (0.25 pt)"
+       },
+       {
+        "ar": "∑F/yy' = 0 → VA + VB = 66 ......... (1)",
+        "en": "∑F/yy' = 0 → VA + VB = 66 ......... (1)"
+       },
+       {
+        "ar": "∑MF/A = 0 → −(VB×6) + (q₁×4×4) + (q₂×2×5) = 0 → −(VB×6) + (6×4×4) + (6×2×5) = 0 → VB = 26kN (0,5 ن)",
+        "en": "∑M/A = 0 → −(VB×6) + (q1×4×4) + (q2×2×5) = 0 → −(VB×6) + (6×4×4) + (6×2×5) = 0 → VB = 26 kN (0.5 pt)"
+       },
+       {
+        "ar": "∑MF/B = 0 → (VA×6) − (q₁×4×2) − (q₂×2×1) − (F×6) = 0 → (VA×6) − (6×4×2) − (6×2×1) − (30×6) = 0 → VA = 40kN (0,5 ن)",
+        "en": "∑M/B = 0 → (VA×6) − (q1×4×2) − (q2×2×1) − (F×6) = 0 → (VA×6) − (6×4×2) − (6×2×1) − (30×6) = 0 → VA = 40 kN (0.5 pt)"
+       },
+       {
+        "ar": "من خلال العلاقة (1) نتحقق من صحة النتائج: VA + VB = 66 → 40 + 26 = 66 إذن النتائج صحيحة",
+        "en": "With relation (1) we check: VA + VB = 66 → 40 + 26 = 66, so the results are correct"
+       },
+       {
+        "ar": "📋 من التصحيح الرسمي (الإجابة النموذجية).",
+        "en": "📋 From the official key (model answer)."
+       }
+      ],
+      "final_answer": {
+       "ar": "HA = 0 ، VA = 40 kN ، VB = 26 kN",
+       "en": "HA = 0, VA = 40 kN, VB = 26 kN"
+      }
+     },
+     {
+      "points": 3.0,
+      "solution_steps": [
+       {
+        "ar": "القطع 1-1: 0 ≤ x ≤ 2: ∑Fy = 0 → −T(x) + VA − F = 0 → T(x) = 40 − 30 → T(x) = 10 (0,25 ن)",
+        "en": "Section 1-1: 0 ≤ x ≤ 2: ∑Fy = 0 → −T(x) + VA − F = 0 → T(x) = 40 − 30 → T(x) = 10 (0.25 pt)"
+       },
+       {
+        "ar": "T(0) = 10KN ، T(2) = 10KN (0,25 ن)",
+        "en": "T(0) = 10 kN, T(2) = 10 kN (0.25 pt)"
+       },
+       {
+        "ar": "∑M = 0 → −Mf(x) + VA.x − F.x = 0 → Mf(x) = 40x − 30x → Mf(x) = 10x (0,25 ن)",
+        "en": "∑M = 0 → −Mf(x) + VA·x − F·x = 0 → Mf(x) = 40x − 30x → Mf(x) = 10x (0.25 pt)"
+       },
+       {
+        "ar": "Mf(0) = 0 ، Mf(2) = 20KN.m (0,25 ن)",
+        "en": "Mf(0) = 0, Mf(2) = 20 kN.m (0.25 pt)"
+       },
+       {
+        "ar": "القطع 2-2: 2 ≤ x ≤ 4: −T(x) − q₁(x−2) + VA − F = 0 → T(x) = 40 − 30 − 6(x−2) → T(x) = −6x + 22 (0,25 ن)",
+        "en": "Section 2-2: 2 ≤ x ≤ 4: −T(x) − q1(x−2) + VA − F = 0 → T(x) = 40 − 30 − 6(x−2) → T(x) = −6x + 22 (0.25 pt)"
+       },
+       {
+        "ar": "T(2) = 10KN ، T(4) = −2KN (0,25 ن)",
+        "en": "T(2) = 10 kN, T(4) = −2 kN (0.25 pt)"
+       },
+       {
+        "ar": "−Mf(x) + VA.x − F.x − q₁(x−2)²/2 = 0 → Mf(x) = 40x − 30x − 3(x² − 4x + 4) → Mf(x) = −3x² + 22x − 12 (0,25 ن)",
+        "en": "−Mf(x) + VA·x − F·x − q1(x−2)²/2 = 0 → Mf(x) = 40x − 30x − 3(x² − 4x + 4) → Mf(x) = −3x² + 22x − 12 (0.25 pt)"
+       },
+       {
+        "ar": "Mf(2) = 20kN.m ، Mf(4) = 28kN.m (0,25 ن)",
+        "en": "Mf(2) = 20 kN.m, Mf(4) = 28 kN.m (0.25 pt)"
+       },
+       {
+        "ar": "تحديد القيمة الأعظمية لعزم الانحناء في المجال [2 ; 4]: T(2) = 10kN > 0 و T(4) = −2kN < 0 → T(x) = 0 → −6x + 22 = 0 → x = 3.67m → Mf(3.67) = 28.33kN.m",
+        "en": "Maximum bending moment on [2 ; 4]: T(2) = 10 kN > 0 and T(4) = −2 kN < 0 → T(x) = 0 → −6x + 22 = 0 → x = 3.67 m → Mf(3.67) = 28.33 kN.m"
+       },
+       {
+        "ar": "القطع 3-3: 4 ≤ x ≤ 6 (الجزء المقطوع على اليمين): T(x) + VB − q₁(6−x) − q₂(6−x) = 0 → T(x) = −26 + 6(6−x) + 6(6−x) → T(x) = −12x + 46 (0,25 ن)",
+        "en": "Section 3-3: 4 ≤ x ≤ 6 (part kept on the right): T(x) + VB − q1(6−x) − q2(6−x) = 0 → T(x) = −26 + 6(6−x) + 6(6−x) → T(x) = −12x + 46 (0.25 pt)"
+       },
+       {
+        "ar": "T(4) = −2KN ، T(6) = −26KN (0,25 ن)",
+        "en": "T(4) = −2 kN, T(6) = −26 kN (0.25 pt)"
+       },
+       {
+        "ar": "Mf(x) − VB(6−x) + q₁(6−x)²/2 + q₂(6−x)²/2 = 0 → Mf(x) = 26(6−x) − 3(x² − 12x + 36) − 3(x² − 12x + 36) → Mf(x) = −6x² + 46x − 60 (0,25 ن)",
+        "en": "Mf(x) − VB(6−x) + q1(6−x)²/2 + q2(6−x)²/2 = 0 → Mf(x) = 26(6−x) − 3(x² − 12x + 36) − 3(x² − 12x + 36) → Mf(x) = −6x² + 46x − 60 (0.25 pt)"
+       },
+       {
+        "ar": "Mf(4) = 28kN.m ، Mf(6) = 0 (0,25 ن)",
+        "en": "Mf(4) = 28 kN.m, Mf(6) = 0 (0.25 pt)"
+       },
+       {
+        "ar": "📋 من التصحيح الرسمي (الإجابة النموذجية).",
+        "en": "📋 From the official key (model answer)."
+       }
+      ],
+      "final_answer": {
+       "ar": "T(x) = 10 ؛ −6x + 22 ؛ −12x + 46 و Mf(x) = 10x ؛ −3x² + 22x − 12 ؛ −6x² + 46x − 60",
+       "en": "T(x) = 10; −6x + 22; −12x + 46 and Mf(x) = 10x; −3x² + 22x − 12; −6x² + 46x − 60"
+      }
+     },
+     {
+      "points": 1.75,
+      "solution_steps": [
+       {
+        "ar": "منحنى T(x): 10 ، 10 ، −2 ، −26 (ينعدم عند x = 3.67m) (0,75 ن)",
+        "en": "T(x) diagram: 10, 10, −2, −26 (zero at x = 3.67 m) (0.75 pt)"
+       },
+       {
+        "ar": "منحنى Mf(x): 0 ، 20 ، 28.33 ، 28 ، 0 (0,75 ن)",
+        "en": "Mf(x) diagram: 0, 20, 28.33, 28, 0 (0.75 pt)"
+       },
+       {
+        "ar": "Mfmax = 28.33 kN.m (0,25 ن)",
+        "en": "Mfmax = 28.33 kN.m (0.25 pt)"
+       },
+       {
+        "ar": "📋 من التصحيح الرسمي (الإجابة النموذجية).",
+        "en": "📋 From the official key (model answer)."
+       }
+      ],
+      "final_answer": {
+       "ar": "انظر المنحنيين المرسومين؛ Mf max = 28.33 kN.m عند x = 3.67 m",
+       "en": "See the drawn diagrams; Mf max = 28.33 kN.m at x = 3.67 m"
+      }
+     },
+     {
+      "points": 1.0,
+      "solution_steps": [
+       {
+        "ar": "σmax ≤ σ̄ → Mfmax / W/xx' ≤ σ̄ → W/xx' ≥ Mfmax / σ̄ (0,5 ن)",
+        "en": "σmax ≤ σ̄ → Mfmax / W/xx' ≤ σ̄ → W/xx' ≥ Mfmax / σ̄ (0.5 pt)"
+       },
+       {
+        "ar": "→ W/xx' ≥ 28.33×10⁴ / 1600 → W/xx' ≥ 177.06cm³ (0,25 ن)",
+        "en": "→ W/xx' ≥ 28.33×10⁴ / 1600 → W/xx' ≥ 177.06 cm³ (0.25 pt)"
+       },
+       {
+        "ar": "من الجدول نختار: W/XX' = 184 cm³ ← إذن المجنب اللازم والكافي هو: IPE 200 (0,25 ن)",
+        "en": "From the table we choose W/XX' = 184 cm³, so the necessary and sufficient profile is IPE 200 (0.25 pt)"
+       },
+       {
+        "ar": "📋 من التصحيح الرسمي (الإجابة النموذجية).",
+        "en": "📋 From the official key (model answer)."
+       }
+      ],
+      "final_answer": {
+       "ar": "W/xx' ≥ 177.06 cm³ ⇒ IPE 200",
+       "en": "W/xx' ≥ 177.06 cm³ ⇒ IPE 200"
+      }
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "figure_id": "tm/out/3016/chapter_04/svg/civ_2022_s1_a1_fig1.svg",
+    "title_en": "civ_2022_s1_a1_fig1"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_04/svg/civ_2022_s1_a1_tmf.svg",
+    "title_en": "civ_2022_s1_a1_tmf"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_04/svg/civ_2023_s1_a2_fig3.svg",
+    "title_en": "civ_2023_s1_a2_fig3"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_04/svg/civ_2023_s1_a2_tmf.svg",
+    "title_en": "civ_2023_s1_a2_tmf"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_04/svg/civ_2026_s1_a2_fig2.svg",
+    "title_en": "civ_2026_s1_a2_fig2"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_04/svg/civ_2026_s1_a2_tmf.svg",
+    "title_en": "civ_2026_s1_a2_tmf"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_04/svg/civ_ch04_bs1_beam.svg",
+    "title_en": "civ_ch04_bs1_beam"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_04/svg/civ_ch04_bs1_tmf.svg",
+    "title_en": "civ_ch04_bs1_tmf"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_04/svg/civ_ch04_bs2_beam.svg",
+    "title_en": "civ_ch04_bs2_beam"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_04/svg/civ_ch04_cut.svg",
+    "title_en": "civ_ch04_cut"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_04/svg/civ_ch04_ipe.svg",
+    "title_en": "civ_ch04_ipe"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_04/svg/civ_ch04_l1_tmf.svg",
+    "title_en": "civ_ch04_l1_tmf"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_04/svg/civ_ch04_l2_tmf.svg",
+    "title_en": "civ_ch04_l2_tmf"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_04/svg/civ_ch04_rect.svg",
+    "title_en": "civ_ch04_rect"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_04/svg/civ_ch04_stress.svg",
+    "title_en": "civ_ch04_stress"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_04/svg/civ_ch04_supports.svg",
+    "title_en": "civ_ch04_supports"
+   }
+  ]
+ }
+}

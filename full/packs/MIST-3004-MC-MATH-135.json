@@ -1,0 +1,240 @@
+{
+ "job": {
+  "id": "MIST-3004-MC-MATH-135",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "v2/math_ch04",
+  "module": "3004",
+  "chapter": "chapter_04",
+  "also_modules": [
+   "3014"
+  ],
+  "misconception": "MC-MATH-135",
+  "quiz_options_using_it": 13,
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3004/chapter_04/source.json#chapter.title",
+   "ar": "التزايد المقارن ودراسة الدوال",
+   "en": "Comparative growth and function study"
+  },
+  "misconception": {
+   "source_id": "v2/brain/misconceptions/math.json#MC-MATH-135",
+   "misconception_id": "MC-MATH-135",
+   "skill_id": "M-STU-04",
+   "mistake": {
+    "ar": "لا يستعمل g(α) = 0 لتعويض الحد الصعب (يترك e^α أو ln α أو يعوّض بخطأ)",
+    "en": "does not use g(α) = 0 to replace the hard term (keeps e^α or ln α, or substitutes with a slip)"
+   },
+   "fix": {
+    "ar": "استخرج e^α أو ln α من g(α) = 0 ثم عوّضه في f(α) وبسّط.",
+    "en": "Extract e^α or ln α from g(α) = 0, substitute it in f(α) and simplify."
+   }
+  },
+  "skill": {
+   "source_id": "v2/brain/math_ch04.json#skill_cards/M-STU-04",
+   "skill_id": "M-STU-04",
+   "short_title": {
+    "ar": "حساب f(α) وحصره",
+    "en": "Computing and bounding f(α)"
+   },
+   "key_idea": {
+    "ar": "من g(α) = 0 نستخرج e^α أو ln α ونعوّضه في f(α) لنحصل على عبارة بسيطة (كثير حدود في α غالبا). ثم نحصر f(α) انطلاقا من حصر α، مع مراعاة اتجاه تغير العبارة.",
+    "en": "From g(α) = 0 extract e^α or ln α and substitute it in f(α) to get a simple expression (often a polynomial in α). Then bound f(α) from the bounds of α, taking the monotony into account."
+   },
+   "hint": {
+    "ar": "ابحث في g(α) = 0 عن الحد الصعب الموجود في f(α).",
+    "en": "Look in g(α) = 0 for the hard term that appears in f(α)."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "α يحقق α − 2 − ln α = 0 و 3,14 < α < 3,15. f(x) = x ln x − x². بيّن أن f(α) = −2α ثم احصره.",
+     "en": "α satisfies α − 2 − ln α = 0 and 3.14 < α < 3.15. f(x) = x ln x − x². Show that f(α) = −2α, then bound it."
+    },
+    "steps": [
+     {
+      "ar": "ln α = α − 2.",
+      "en": "ln α = α − 2."
+     },
+     {
+      "ar": "f(α) = α(α − 2) − α² = −2α.",
+      "en": "f(α) = α(α − 2) − α² = −2α."
+     },
+     {
+      "ar": "الضرب في −2 يعكس الترتيب: −6,3 < −2α < −6,28.",
+      "en": "Multiplying by −2 reverses the order: −6.3 < −2α < −6.28."
+     }
+    ],
+    "answer": {
+     "ar": "f(α) = −2α و −6,3 < f(α) < −6,28.",
+     "en": "f(α) = −2α and −6.3 < f(α) < −6.28."
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "v2/out/3004/chapter_04/extras.json#q_e04",
+    "real_bac": false,
+    "prompt": {
+     "ar": "α > 0 يحقق e^α = 3/α. إذن αe^α = ؟",
+     "en": "α > 0 satisfies e^α = 3/α. Then αe^α = ?"
+    },
+    "options": {
+     "ar": [
+      "3",
+      "3α",
+      "3/α²",
+      "1"
+     ],
+     "en": [
+      "3",
+      "3α",
+      "3/α²",
+      "1"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     1,
+     2
+    ],
+    "explanation": {
+     "ar": "نضرب طرفي e^α = 3/α في α: αe^α = 3.",
+     "en": "Multiply both sides of e^α = 3/α by α: αe^α = 3."
+    }
+   },
+   {
+    "source_id": "v2/out/3004/chapter_04/extras.json#q_e05",
+    "real_bac": false,
+    "prompt": {
+     "ar": "α > 0 يحقق ln α = 1 − 2α، و f(x) = x² + ln x. إذن f(α) =",
+     "en": "α > 0 satisfies ln α = 1 − 2α, and f(x) = x² + ln x. Then f(α) ="
+    },
+    "options": {
+     "ar": [
+      "(α − 1)²",
+      "(α + 1)²",
+      "α² + 1",
+      "α² − 2α"
+     ],
+     "en": [
+      "(α − 1)²",
+      "(α + 1)²",
+      "α² + 1",
+      "α² − 2α"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     2,
+     3
+    ],
+    "explanation": {
+     "ar": "f(α) = α² + 1 − 2α = (α − 1)²: نعوّض ln α.",
+     "en": "f(α) = α² + 1 − 2α = (α − 1)²: replace ln α."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/math/bac_steps.json#3004/count/M-STU-04",
+   "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 14 scored questions use skill M-STU-04, in 11 different years (2008-2026).",
+   "count": 14,
+   "total_scored_questions": 1140,
+   "years_with_skill": 11,
+   "first_year": 2008,
+   "last_year": 2026
+  },
+  "figures": [
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/doc_2008_s2_e4_curve_g.svg",
+    "title_en": "doc_2008_s2_e4_curve_g"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/doc_2013_s1_e4_table.svg",
+    "title_en": "doc_2013_s1_e4_table"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/doc_2025_s2_e4_curve_g.svg",
+    "title_en": "doc_2025_s2_e4_curve_g"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_01_powers.svg",
+    "title_en": "fig_01_powers"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_02_growth.svg",
+    "title_en": "fig_02_growth"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_03_table_g_2026.svg",
+    "title_en": "fig_03_table_g_2026"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_04_sign_g_2026.svg",
+    "title_en": "fig_04_sign_g_2026"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_05_table_f_2026s2.svg",
+    "title_en": "fig_05_table_f_2026s2"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_06_position_2025.svg",
+    "title_en": "fig_06_position_2025"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_07_centre_2026.svg",
+    "title_en": "fig_07_centre_2026"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_08_translation_2010.svg",
+    "title_en": "fig_08_translation_2010"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_09_h_2023.svg",
+    "title_en": "fig_09_h_2023"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_10_curve_2026s1.svg",
+    "title_en": "fig_10_curve_2026s1"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_11_param_2026s1.svg",
+    "title_en": "fig_11_param_2026s1"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_12_curve_2025s2.svg",
+    "title_en": "fig_12_curve_2025s2"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_13_corner_2009.svg",
+    "title_en": "fig_13_corner_2009"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_14_param_2010s2.svg",
+    "title_en": "fig_14_param_2010s2"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_15_param_2025s1.svg",
+    "title_en": "fig_15_param_2025s1"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_16_absf_2013.svg",
+    "title_en": "fig_16_absf_2013"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_17_rectangle.svg",
+    "title_en": "fig_17_rectangle"
+   }
+  ]
+ }
+}

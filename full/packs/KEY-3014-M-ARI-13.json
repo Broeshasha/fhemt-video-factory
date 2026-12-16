@@ -1,0 +1,195 @@
+{
+ "job": {
+  "id": "KEY-3014-M-ARI-13",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ari2",
+  "module": "3014",
+  "chapter": "chapter_08",
+  "also_modules": [],
+  "skill": "M-ARI-13",
+  "bac_count": 38,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3014/chapter_08/source.json#chapter.title",
+   "ar": "الأعداد الأولية، المضاعف المشترك الأصغر، مبرهنتا بيزو وغوص",
+   "en": "Arithmetic II: primes, PPCM, Bézout, Gauss, equations ax + by = c"
+  },
+  "skill": {
+   "source_id": "v2/brain/math_ari2.json#skill_cards/M-ARI-13",
+   "skill_id": "M-ARI-13",
+   "short_title": {
+    "ar": "حل ax + by = c",
+    "en": "Solving ax + by = c"
+   },
+   "key_idea": {
+    "ar": "توجد حلول ⇔ PGCD(a ; b) يقسم c (نقسم عليه أولا). نجد حلا خاصا (x₀ ; y₀) ، نطرح فنحصل على a(x − x₀) = b(y − y₀) ، ثم غوص: x = bk + x₀ و y = ak + y₀ مع k ∈ ℤ.",
+    "en": "Solutions exist ⇔ PGCD(a ; b) divides c (divide by it first). Find a particular solution (x₀ ; y₀), subtract: a(x − x₀) = b(y − y₀), then Gauss: x = bk + x₀, y = ak + y₀, k ∈ ℤ."
+   },
+   "hint": {
+    "ar": "تحقق من الحل العام بالتعويض.",
+    "en": "Check the general solution by substituting."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "حل في ℤ² المعادلة 5x − 3y = 2.",
+     "en": "Solve in ℤ² the equation 5x − 3y = 2."
+    },
+    "steps": [
+     {
+      "ar": "(1 ; 1) حل خاص: 5 − 3 = 2.",
+      "en": "(1 ; 1) is a particular solution: 5 − 3 = 2."
+     },
+     {
+      "ar": "5(x − 1) = 3(y − 1) و PGCD(5 ; 3) = 1 ، إذن x − 1 = 3k و y − 1 = 5k.",
+      "en": "5(x − 1) = 3(y − 1) and PGCD(5 ; 3) = 1, so x − 1 = 3k and y − 1 = 5k."
+     }
+    ],
+    "answer": {
+     "ar": "(x ; y) = (3k + 1 ; 5k + 1), k ∈ ℤ",
+     "en": "(x ; y) = (3k + 1 ; 5k + 1), k ∈ ℤ"
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-361",
+    "misconception_id": "MC-MATH-361",
+    "skill_id": "M-ARI-13",
+    "mistake": {
+     "ar": "يحكم على وجود حلول ax + by = c خطأ: ينسى أن PGCD(a ; b) يجب أن يقسم c",
+     "en": "decides wrongly whether ax + by = c has solutions: forgets that PGCD(a ; b) must divide c"
+    },
+    "fix": {
+     "ar": "ax + by = c لها حلول في ℤ² ⇔ PGCD(a ; b) يقسم c.",
+     "en": "ax + by = c has solutions in ℤ² ⇔ PGCD(a ; b) divides c."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-362",
+    "misconception_id": "MC-MATH-362",
+    "skill_id": "M-ARI-13",
+    "mistake": {
+     "ar": "يكتب الحل العام خطأ: يبدّل المعاملين (x = ak + x₀) ، أو إشارة خاطئة في y ، أو ينسى الحل الخاص",
+     "en": "writes the general solution wrongly: swaps the coefficients (x = ak + x₀), a wrong sign in y, or forgets the particular solution"
+    },
+    "fix": {
+     "ar": "ax − by = c و (x₀ ; y₀) حل: a(x − x₀) = b(y − y₀) ⇒ x = bk + x₀ ، y = ak + y₀. تحقق بالتعويض.",
+     "en": "ax − by = c with (x₀ ; y₀) a solution: a(x − x₀) = b(y − y₀) ⇒ x = bk + x₀, y = ak + y₀. Check by substituting."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-363",
+    "misconception_id": "MC-MATH-363",
+    "skill_id": "M-ARI-13",
+    "mistake": {
+     "ar": "يحصر الوسيط k في ℕ (أو في مجموعة منتهية) في الحل العام لـ ax + by = c في ℤ²",
+     "en": "restricts the parameter k to ℕ (or to a finite set) in the general solution of ax + by = c in ℤ²"
+    },
+    "fix": {
+     "ar": "في ℤ² الوسيط k يأخذ كل القيم الصحيحة: k = −1 يعطي حلا أيضا.",
+     "en": "In ℤ² the parameter k takes every integer value: k = −1 also gives a solution."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-364",
+    "misconception_id": "MC-MATH-364",
+    "skill_id": "M-ARI-13",
+    "mistake": {
+     "ar": "يختزل ax + by = c بترديد عدد خطأ: لا يقسم على PGCD أولا ، أو يأخذ c أو −c بدل باقيه الصحيح",
+     "en": "reduces ax + by = c modulo a number wrongly: does not divide by the PGCD first, or takes c or −c instead of the right remainder"
+    },
+    "fix": {
+     "ar": "قسّم على PGCD ثم اختزل: 3x − 21y = 78 ⇒ x − 7y = 26 ⇒ x ≡ 26 ≡ 5 [7].",
+     "en": "Divide by the PGCD, then reduce: 3x − 21y = 78 ⇒ x − 7y = 26 ⇒ x ≡ 26 ≡ 5 [7]."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/math/bac_steps.json#3014/count/M-ARI-13",
+   "fact_en": "In our index of real bac papers for module 3014 (Maths-stream Maths, 2008-2026, 1174 scored questions in total), 38 scored questions use skill M-ARI-13, in 18 different years (2008-2026).",
+   "count": 38,
+   "total_scored_questions": 1174,
+   "years_with_skill": 18,
+   "first_year": 2008,
+   "last_year": 2026
+  },
+  "real_bac_item": [
+   {
+    "source_id": "v2/out/3014/chapter_08/practice.json#p_07",
+    "bac_id": null,
+    "source": {
+     "type": "bac",
+     "year": 2010,
+     "session": "june",
+     "stream": "M",
+     "subject_no": 1,
+     "exercise": 1,
+     "question": "1ب",
+     "points": 0.5
+    },
+    "source_line": {},
+    "title": {
+     "ar": "📜 بكالوريا 2010 - رياضيات - الموضوع الأول - التمرين 1 - السؤال 1ب - (0,5 ن)",
+     "en": "📜 Bac 2010 (June) - Mathematics stream - Subject 1 - Exercise 1 - Question 1.b - (0.5 pts)"
+    },
+    "statement": {
+     "ar": "نعتبر المعادلة: (1) 7x + 65y = 2009 ، حيث: x و y عددان صحيحان.\nبيّن أنّه إذا كانت الثنائية (x , y) حلا للمعادلة (1) فإنّ y مضاعف للعدد 7 .\nالسؤال: حل المعادلة (1).",
+     "en": "We consider the equation: (1) 7x + 65y = 2009, where x and y are integers.\nShow that if the pair (x , y) is a solution of the equation (1) then y is a multiple of the number 7.\nQuestion: Solve the equation (1)."
+    },
+    "parts": [
+     {
+      "points": 0.5,
+      "solution_steps": [
+       {
+        "ar": "y = 7k ، فـ 7x + 455k = 2009 ، أي x = 287 − 65k.",
+        "en": "y = 7k, so 7x + 455k = 2009, i.e. x = 287 − 65k."
+       },
+       {
+        "ar": "بالعكس: 7(287 − 65k) + 65 × 7k = 2009. الحلول (x , y) = (287 − 65k , 7k) ، k ∈ ℤ.",
+        "en": "Conversely: 7(287 − 65k) + 65 × 7k = 2009. The solutions (x , y) = (287 − 65k , 7k), k ∈ ℤ."
+       },
+       {
+        "ar": "📋 الإجابة النموذجية (النص الرسمي): ب- حل المعادلة (1) هي (x,y) حيث (x,y) = (287 − 65k , 7k) مع k ∈ ℤ",
+        "en": "📋 Official model answer (translated): b- The solutions of the equation (1) are (x,y) where (x,y) = (287 − 65k , 7k) with k ∈ ℤ"
+       }
+      ],
+      "final_answer": {
+       "ar": "(287 − 65k , 7k) ، k ∈ ℤ",
+       "en": "(287 − 65k , 7k), k ∈ ℤ"
+      }
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "figure_id": "v2/out/3014/chapter_08/svg/fig_01_factor_tree_7832.svg",
+    "title_en": "fig_01_factor_tree_7832"
+   },
+   {
+    "figure_id": "v2/out/3014/chapter_08/svg/fig_02_euclid_up_2012.svg",
+    "title_en": "fig_02_euclid_up_2012"
+   },
+   {
+    "figure_id": "v2/out/3014/chapter_08/svg/fig_03_pgcd_ppcm_1000_480.svg",
+    "title_en": "fig_03_pgcd_ppcm_1000_480"
+   },
+   {
+    "figure_id": "v2/out/3014/chapter_08/svg/fig_04_integer_points_2014.svg",
+    "title_en": "fig_04_integer_points_2014"
+   }
+  ]
+ }
+}

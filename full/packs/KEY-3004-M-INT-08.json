@@ -1,0 +1,208 @@
+{
+ "job": {
+  "id": "KEY-3004-M-INT-08",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch06",
+  "module": "3004",
+  "chapter": "chapter_06",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-INT-08",
+  "bac_count": 5,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3004/chapter_06/source.json#chapter.title",
+   "ar": "الدوال الأصلية والحساب التكاملي",
+   "en": "Primitives and integral calculus"
+  },
+  "skill": {
+   "source_id": "v2/brain/math_ch06.json#skill_cards/M-INT-08",
+   "skill_id": "M-INT-08",
+   "short_title": {
+    "ar": "المكاملة بالتجزئة",
+    "en": "Integration by parts"
+   },
+   "key_idea": {
+    "ar": "∫ₐᵇ uv′ = [uv]ₐᵇ − ∫ₐᵇ u′v. نختار u الذي تبسّطه المشتقة: كثير الحدود مع eˣ، و ln x مع كثير الحدود (ln x = 1 × ln x).",
+    "en": "∫ₐᵇ uv′ = [uv]ₐᵇ − ∫ₐᵇ u′v. Choose as u what differentiation simplifies: the polynomial with eˣ, ln x with a polynomial (ln x = 1 × ln x)."
+   },
+   "hint": {
+    "ar": "اكتب u و u′ و v′ و v في جدول صغير.",
+    "en": "Write u, u′, v′, v in a small table."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "احسب ∫₀¹ xeˣdx.",
+     "en": "Compute ∫₀¹ xeˣdx."
+    },
+    "steps": [
+     {
+      "ar": "u = x، u′ = 1، v′ = eˣ، v = eˣ.",
+      "en": "u = x, u′ = 1, v′ = eˣ, v = eˣ."
+     },
+     {
+      "ar": "[xeˣ]₀¹ − ∫₀¹ eˣdx = e − (e − 1).",
+      "en": "[xeˣ]₀¹ − ∫₀¹ eˣdx = e − (e − 1)."
+     }
+    ],
+    "answer": {
+     "ar": "∫₀¹ xeˣdx = 1",
+     "en": "∫₀¹ xeˣdx = 1"
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-198",
+    "misconception_id": "MC-MATH-198",
+    "skill_id": "M-INT-08",
+    "mistake": {
+     "ar": "يكتب دستور التجزئة خطأ (+ بدل −، أو uv′ عند الحدين، أو [u′v′])",
+     "en": "writes the by-parts formula wrongly (+ instead of −, uv′ at the bounds, or [u′v′])"
+    },
+    "fix": {
+     "ar": "∫ₐᵇ uv′ = [uv]ₐᵇ − ∫ₐᵇ u′v (من (uv)′ = u′v + uv′).",
+     "en": "∫ₐᵇ uv′ = [uv]ₐᵇ − ∫ₐᵇ u′v (from (uv)′ = u′v + uv′)."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-199",
+    "misconception_id": "MC-MATH-199",
+    "skill_id": "M-INT-08",
+    "mistake": {
+     "ar": "يختار u و v′ خطأ (u = eˣ بدل كثير الحدود، u = x بدل ln x) أو يظن أن التجزئة لا تنفع",
+     "en": "chooses u and v′ wrongly (u = eˣ instead of the polynomial, u = x instead of ln x) or thinks parts do not work"
+    },
+    "fix": {
+     "ar": "مع eˣ: u = كثير الحدود (تنقص درجته)؛ مع ln x: u = ln x (مشتقته 1/x).",
+     "en": "With eˣ: u = the polynomial (its degree drops); with ln x: u = ln x (derivative 1/x)."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-200",
+    "misconception_id": "MC-MATH-200",
+    "skill_id": "M-INT-08",
+    "mistake": {
+     "ar": "يضيع حدا أو معاملا في حساب التجزئة (ينسى − ∫u′v أو 1/a في أصلية e^{ax}، أو يخطئ عند الحدين)",
+     "en": "loses a term or a factor in the by-parts computation (forgets − ∫u′v or the 1/a of e^{ax}, or slips at the bounds)"
+    },
+    "fix": {
+     "ar": "اكتب u، u′، v′، v كاملة، ثم [uv]ₐᵇ − ∫ₐᵇ u′v، واشتق النتيجة للتحقق.",
+     "en": "Write u, u′, v′, v in full, then [uv]ₐᵇ − ∫ₐᵇ u′v, and differentiate the result to check."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/math/bac_steps.json#3004/count/M-INT-08",
+   "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 5 scored questions use skill M-INT-08, in 5 different years (2018-2026).",
+   "count": 5,
+   "total_scored_questions": 1140,
+   "years_with_skill": 5,
+   "first_year": 2018,
+   "last_year": 2026
+  },
+  "real_bac_item": [
+   {
+    "source_id": "v2/out/3004/chapter_06/practice.json#p_08",
+    "bac_id": null,
+    "source": {
+     "type": "bac",
+     "year": 2018,
+     "session": "june",
+     "stream": "SE",
+     "subject_no": 1,
+     "exercise": 4,
+     "question": "II6ب",
+     "points": 0.25
+    },
+    "source_line": {},
+    "title": {
+     "ar": "📜 بكالوريا 2018 - علوم تجريبية - الموضوع الأول - التمرين 4 - السؤال II6ب - (0,25 ن)",
+     "en": "📜 Bac 2018 (June) - Experimental Sciences - Subject 1 - Exercise 4 - Question II6b - (0.25 pts)"
+    },
+    "statement": {
+     "ar": "لتكن f الدالة المعرفة على ℝ بـ : f(x) = 2x + 1 − xe^{−x} وليكن (C_f) تمثيلها البياني في المستوي المنسوب إلى المعلم المتعامد المتجانس (O; i⃗, j⃗) .\nباستعمال المكاملة بالتجزئة عيّن على ℝ الدالة الأصلية للدالة x ↦ xe^{−x} والتي تنعدم من أجل x = 1 .\nالسؤال: احسب العدد A مساحة الحيز المستوي المحدد بالمنحنى (C_f) والمستقيمات التي معادلاتها x = 1 ، x = 3 و y = 2x + 1 .",
+     "en": "f is defined on ℝ by f(x) = 2x + 1 − xe^{−x}; (C_f) its curve.\nQuestion: Compute the number A, the area of the region bounded by (C_f) and the lines x = 1, x = 3 and y = 2x + 1."
+    },
+    "parts": [
+     {
+      "points": 0.25,
+      "solution_steps": [
+       {
+        "ar": "A = ∫₁³ xe^{−x}dx = F(3) − F(1) = −4e^{−3} + 2e^{−1} ua.",
+        "en": "A = ∫₁³ xe^{−x}dx = F(3) − F(1) = −4e^{−3} + 2e^{−1} au."
+       },
+       {
+        "ar": "ورقة التصحيح كتبت (2x − 1) − f(x): الصحيح (2x + 1) − f(x) ، والنتيجة صحيحة.",
+        "en": "The marking sheet writes (2x − 1) − f(x): the correct integrand is (2x + 1) − f(x); the result is correct."
+       },
+       {
+        "ar": "📋 الإجابة النموذجية (النص الرسمي): A = ∫₁³ ((2x − 1) − f(x))dx = 2e^{−1} − 4e^{−3} u a",
+        "en": "📋 Official model answer (translated): A = ∫₁³ ((2x − 1) − f(x))dx = 2e^{−1} − 4e^{−3} area units [sheet slip: the integrand is (2x + 1) − f(x)]"
+       }
+      ],
+      "final_answer": {
+       "ar": "A = 2e^{−1} − 4e^{−3} ua",
+       "en": "A = 2e^{−1} − 4e^{−3} au"
+      }
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "figure_id": "v2/out/3004/chapter_06/svg/fig_01_family.svg",
+    "title_en": "fig_01_family"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_06/svg/fig_02_area_def.svg",
+    "title_en": "fig_02_area_def"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_06/svg/fig_03_signed.svg",
+    "title_en": "fig_03_signed"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_06/svg/fig_04_2024s1.svg",
+    "title_en": "fig_04_2024s1"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_06/svg/fig_05_2011s2.svg",
+    "title_en": "fig_05_2011s2"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_06/svg/fig_06_2016s1.svg",
+    "title_en": "fig_06_2016s1"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_06/svg/fig_07_mean.svg",
+    "title_en": "fig_07_mean"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_06/svg/fig_08_revolution.svg",
+    "title_en": "fig_08_revolution"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_06/svg/fig_09_2026s2.svg",
+    "title_en": "fig_09_2026s2"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_06/svg/fig_10_2016s2.svg",
+    "title_en": "fig_10_2016s2"
+   }
+  ]
+ }
+}

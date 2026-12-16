@@ -1,0 +1,204 @@
+{
+ "job": {
+  "id": "KEY-3004-M-LIM-06",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch03",
+  "module": "3004",
+  "chapter": "chapter_03",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-LIM-06",
+  "bac_count": 4,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3004/chapter_03/source.json#chapter.title",
+   "ar": "الدوال العددية (النهايات)",
+   "en": "Numerical functions: limits"
+  },
+  "skill": {
+   "source_id": "v2/brain/math_ch03.json#skill_cards/M-LIM-06",
+   "skill_id": "M-LIM-06",
+   "short_title": {
+    "ar": "نهايات اللوغاريتم",
+    "en": "Limits with ln"
+   },
+   "key_idea": {
+    "ar": "ln x → −∞ عند 0⁺ و +∞ عند +∞. x يغلب ln x: (ln x)/x → 0 عند +∞ و x ln x → 0 عند 0⁺؛ و ln(1 + x)/x → 1 عند 0. لفرق لوغاريتمات نكتب ln واحدا: ln a − ln b = ln(a/b) و x = ln eˣ.",
+    "en": "ln x → −∞ at 0⁺ and +∞ at +∞. x beats ln x: (ln x)/x → 0 at +∞ and x ln x → 0 at 0⁺; and ln(1 + x)/x → 1 at 0. For a difference of logs write one ln: ln a − ln b = ln(a/b), x = ln eˣ."
+   },
+   "hint": {
+    "ar": "في x − k ln x عند +∞ أخرج x عاملا واستعمل (ln x)/x → 0.",
+    "en": "In x − k ln x at +∞, factor out x and use (ln x)/x → 0."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "احسب lim_{x→+∞} (x − 3ln x) و lim_{x→0, x>0} (x − 3ln x).",
+     "en": "Compute lim_{x→+∞} (x − 3ln x) and lim_{x→0, x>0} (x − 3ln x)."
+    },
+    "steps": [
+     {
+      "ar": "عند +∞: حالة ∞ − ∞؛ x − 3ln x = x(1 − 3(ln x)/x).",
+      "en": "At +∞: form ∞ − ∞; x − 3ln x = x(1 − 3(ln x)/x)."
+     },
+     {
+      "ar": "(ln x)/x → 0 فالقوس → 1 والنهاية +∞.",
+      "en": "(ln x)/x → 0, so the bracket → 1 and the limit is +∞."
+     },
+     {
+      "ar": "عند 0⁺: ln x → −∞ فـ −3ln x → +∞ و x → 0: النهاية +∞.",
+      "en": "At 0⁺: ln x → −∞, so −3ln x → +∞ and x → 0: the limit is +∞."
+     }
+    ],
+    "answer": {
+     "ar": "+∞ في الحالتين.",
+     "en": "+∞ in both cases."
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-114",
+    "misconception_id": "MC-MATH-114",
+    "skill_id": "M-LIM-06",
+    "mistake": {
+     "ar": "يظن أن ln x يغلب x ((ln x)/x → ∞ عند +∞ أو x ln x → −∞ عند 0⁺)",
+     "en": "thinks ln x beats x ((ln x)/x → ∞ at +∞, or x ln x → −∞ at 0⁺)"
+    },
+    "fix": {
+     "ar": "x يغلب ln x: (ln x)/x → 0 عند +∞ و x ln x → 0 عند 0⁺.",
+     "en": "x beats ln x: (ln x)/x → 0 at +∞ and x ln x → 0 at 0⁺."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-115",
+    "misconception_id": "MC-MATH-115",
+    "skill_id": "M-LIM-06",
+    "mistake": {
+     "ar": "يظن أن ln x → 0 أو +∞ لما x → 0⁺ (أو يعامل ln x كثابت)",
+     "en": "thinks ln x → 0 or +∞ when x → 0⁺ (or treats ln x as a constant)"
+    },
+    "fix": {
+     "ar": "ln x → −∞ لما x → 0⁺: محور التراتيب مقارب لمنحنى ln.",
+     "en": "ln x → −∞ when x → 0⁺: the y-axis is an asymptote of the curve of ln."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-116",
+    "misconception_id": "MC-MATH-116",
+    "skill_id": "M-LIM-06",
+    "mistake": {
+     "ar": "يترك ∞ − ∞ مع ln (ln a − ln b أو x − ln(eˣ − 1)) بدل جمعها في ln واحد",
+     "en": "leaves ∞ − ∞ with ln (ln a − ln b, x − ln(eˣ − 1)) instead of combining into one ln"
+    },
+    "fix": {
+     "ar": "اجمع في ln واحد: ln a − ln b = ln(a/b) و x = ln eˣ، ثم احسب نهاية ما بداخل ln.",
+     "en": "Combine into one ln: ln a − ln b = ln(a/b), x = ln eˣ, then find the limit of the inside."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/math/bac_steps.json#3004/count/M-LIM-06",
+   "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 4 scored questions use skill M-LIM-06, in 4 different years (2016-2023).",
+   "count": 4,
+   "total_scored_questions": 1140,
+   "years_with_skill": 4,
+   "first_year": 2016,
+   "last_year": 2023
+  },
+  "real_bac_item": [
+   {
+    "source_id": "v2/out/3004/chapter_03/practice.json#p_02",
+    "bac_id": null,
+    "source": {
+     "type": "bac",
+     "year": 2014,
+     "session": "june",
+     "stream": "SE",
+     "subject_no": 1,
+     "exercise": 4,
+     "question": "1أ",
+     "points": 1.0
+    },
+    "source_line": {},
+    "title": {
+     "ar": "📜 بكالوريا 2014 - علوم تجريبية - الموضوع الأول - التمرين 4 - السؤال 1أ - (1 ن)",
+     "en": "📜 Bac 2014 (June) - Experimental Sciences - Subject 1 - Exercise 4 - Question 1a - (1 pts)"
+    },
+    "statement": {
+     "ar": "نعتبر الدالة العددية f المعرّفة على المجال ]0;+∞[ كما يلي: f(x) = 1 + 2lnx/x و (C_f) تمثيلها البياني في المستوي المنسوب إلى المعلم المتعامد والمتجانس (O; i⃗, j⃗) .\nالسؤال: احسب lim_{x→0, x>0} f(x) و lim_{x→+∞} f(x) ؛ فسّر النتيجتين هندسيا.",
+     "en": "Consider the function f defined on ]0;+∞[ by f(x) = 1 + 2ln x/x, and (C_f) its graph in an orthonormal frame (O; i⃗, j⃗).\nQuestion: Compute lim_{x→0⁺} f(x) and lim_{x→+∞} f(x); interpret both results geometrically."
+    },
+    "parts": [
+     {
+      "points": 1.0,
+      "solution_steps": [
+       {
+        "ar": "lim_{x→0⁺} f(x) = 1 + (−∞) = −∞ ؛ x = 0 مستقيم مقارب.",
+        "en": "lim_{x→0⁺} f(x) = 1 + (−∞) = −∞; x = 0 is an asymptote."
+       },
+       {
+        "ar": "lim_{x→+∞} f(x) = 1 + 0 = 1 ؛ y = 1 مستقيم مقارب بجوار +∞.",
+        "en": "lim_{x→+∞} f(x) = 1 + 0 = 1; y = 1 is an asymptote near +∞."
+       },
+       {
+        "ar": "📋 الإجابة النموذجية (النص الرسمي): lim_{x→0, x>0} f(x) = −∞ ؛ المستقيم ذو المعادلة x = 0 هو مستقيم مقارب للمنحنى (C_f) . lim_{x→+∞} f(x) = 1 ؛ المستقيم ذو المعادلة y = 1 هو مستقيم مقارب لـ (C_f) .",
+        "en": "📋 Official model answer (translated): lim_{x→0⁺} f(x) = −∞; the line with equation x = 0 is an asymptote to (C_f). lim_{x→+∞} f(x) = 1; the line with equation y = 1 is an asymptote to (C_f)"
+       }
+      ],
+      "final_answer": {
+       "ar": "−∞ ثم x = 0 ؛ 1 ثم y = 1",
+       "en": "−∞ then x = 0; 1 then y = 1"
+      }
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "figure_id": "v2/out/3004/chapter_03/svg/doc_2009_s1_e4_curve_f.svg",
+    "title_en": "doc_2009_s1_e4_curve_f"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_03/svg/doc_2013_s1_e4_table.svg",
+    "title_en": "doc_2013_s1_e4_table"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_03/svg/fig_01_three_asymptotes.svg",
+    "title_en": "fig_01_three_asymptotes"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_03/svg/fig_02_one_sided_2019.svg",
+    "title_en": "fig_02_one_sided_2019"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_03/svg/fig_03_squeeze.svg",
+    "title_en": "fig_03_squeeze"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_03/svg/fig_04_position_2024.svg",
+    "title_en": "fig_04_position_2024"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_03/svg/fig_05_oblique_2017.svg",
+    "title_en": "fig_05_oblique_2017"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_03/svg/fig_06_two_oblique_2010.svg",
+    "title_en": "fig_06_two_oblique_2010"
+   }
+  ]
+ }
+}

@@ -1,0 +1,219 @@
+{
+ "job": {
+  "id": "MIST-3002-MC-PHY-079",
+  "kind": "mistake",
+  "subject": "phy",
+  "batch": "v2/phy_ch03",
+  "module": "3002",
+  "chapter": "chapter_03",
+  "also_modules": [
+   "3012"
+  ],
+  "misconception": "MC-PHY-079",
+  "quiz_options_using_it": 6,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3002/chapter_03/source.json#chapter.title",
+   "ar": "تطور جملة ميكانيكية",
+   "en": "Evolution of a mechanical system"
+  },
+  "misconception": {
+   "source_id": "v2/brain/misconceptions/phy.json#MC-PHY-079",
+   "misconception_id": "MC-PHY-079",
+   "skill_id": "P-MEC-02",
+   "mistake": {
+    "ar": "يظن أن التسارع منعدم أو مماسي في الحركة الدائرية المنتظمة",
+    "en": "thinks the acceleration is zero or tangential in uniform circular motion"
+   },
+   "fix": {
+    "ar": "السرعة ثابتة لكن اتجاهها يتغير: a = v²/r ناظمي نحو المركز.",
+    "en": "Constant speed but changing direction: a = v²/r, normal, towards the centre."
+   }
+  },
+  "skill": {
+   "source_id": "v2/brain/phy_ch03.json#skill_cards/P-MEC-02",
+   "skill_id": "P-MEC-02",
+   "short_title": {
+    "ar": "شعاعا السرعة والتسارع",
+    "en": "Velocity and acceleration"
+   },
+   "key_idea": {
+    "ar": "v = dOM/dt و a = dv/dt. من تسجيل: v_i = M_(i−1)M_(i+1)/2τ. في معلم فريني: a_t = dv/dt مماسي و a_n = v²/r ناظمي نحو المركز؛ في حركة دائرية منتظمة a = a_n.",
+    "en": "v = dOM/dt and a = dv/dt. From a record: v_i = M_(i−1)M_(i+1)/2τ. Frenet frame: a_t = dv/dt (tangent) and a_n = v²/r (normal, towards the centre); in uniform circular motion a = a_n."
+   },
+   "hint": {
+    "ar": "خذ الموضعين المجاورين خلال 2τ.",
+    "en": "Use the two neighbouring positions over 2τ."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "تسجيل كل τ = 40 ms، و M1M3 = 4,0 cm. احسب v2.",
+     "en": "A record every τ = 40 ms, with M1M3 = 4.0 cm. Find v2."
+    },
+    "steps": [
+     {
+      "ar": "v2 = M1M3/2τ.",
+      "en": "v2 = M1M3/2τ."
+     },
+     {
+      "ar": "v2 = 0,040/0,080 = 0,5 m/s.",
+      "en": "v2 = 0.040/0.080 = 0.5 m/s."
+     }
+    ],
+    "answer": {
+     "ar": "v2 = 0,5 m/s",
+     "en": "v2 = 0.5 m/s"
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "v2/out/3002/chapter_03/extras.json#q_005",
+    "real_bac": false,
+    "prompt": {
+     "ar": "في حركة دائرية منتظمة، شعاع التسارع:",
+     "en": "In uniform circular motion, the acceleration vector:"
+    },
+    "options": {
+     "ar": [
+      "معدوم",
+      "مماسي",
+      "ناظمي نحو المركز"
+     ],
+     "en": [
+      "is zero",
+      "is tangential",
+      "is normal, towards the centre"
+     ]
+    },
+    "correct_index": 2,
+    "wrong_index_with_this_mistake": [
+     0,
+     1
+    ],
+    "explanation": {
+     "ar": "\\(a_t = 0\\) و \\(a_n = v^2/r\\).",
+     "en": "a_t = 0 and a_n = v²/r."
+    }
+   },
+   {
+    "source_id": "v2/out/3002/chapter_03/extras.json#q_e03",
+    "real_bac": false,
+    "prompt": {
+     "ar": "نقطة تتحرك بسرعة ثابتة \\(v = 4\\,\\mathrm{m/s}\\) على دائرة نصف قطرها \\(r = 2\\,\\mathrm{m}\\). تسارعها الناظمي \\(a_n = v^2/r\\):",
+     "en": "A point moves at a constant speed v = 4 m/s on a circle of radius r = 2 m. Its normal acceleration a_n = v²/r is:"
+    },
+    "options": {
+     "ar": [
+      "\\(0\\)",
+      "\\(8\\,\\mathrm{m/s^2}\\)",
+      "\\(2\\,\\mathrm{m/s^2}\\)"
+     ],
+     "en": [
+      "0",
+      "8 m/s²",
+      "2 m/s²"
+     ]
+    },
+    "correct_index": 1,
+    "wrong_index_with_this_mistake": [
+     0
+    ],
+    "explanation": {
+     "ar": "\\(a_n = 4^2/2 = 8\\,\\mathrm{m/s^2}\\): السرعة ثابتة لكن اتجاهها يتغير.",
+     "en": "a_n = 4²/2 = 8 m/s²: the speed is constant but its direction changes."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/phy/bac_steps.json#3002/count/P-MEC-02",
+   "fact_en": "In our index of real bac papers for module 3002 (SE Physics, 2008-2026, 1327 scored questions in total), 27 scored questions use skill P-MEC-02, in 15 different years (2011-2026).",
+   "count": 27,
+   "total_scored_questions": 1327,
+   "years_with_skill": 15,
+   "first_year": 2011,
+   "last_year": 2026
+  },
+  "figures": [
+   {
+    "figure_id": "v2/out/3002/chapter_03/svg/ch03_bac2009_av.svg",
+    "title_en": "ch03_bac2009_av"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_03/svg/ch03_bac2012_v.svg",
+    "title_en": "ch03_bac2012_v"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_03/svg/ch03_bac2013_v.svg",
+    "title_en": "ch03_bac2013_v"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_03/svg/ch03_bac2015_T2.svg",
+    "title_en": "ch03_bac2015_T2"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_03/svg/ch03_bac2018_graphs.svg",
+    "title_en": "ch03_bac2018_graphs"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_03/svg/ch03_bac2021_v.svg",
+    "title_en": "ch03_bac2021_v"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_03/svg/ch03_bac2022_a.svg",
+    "title_en": "ch03_bac2022_a"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_03/svg/ch03_bac2026_record.svg",
+    "title_en": "ch03_bac2026_record"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_03/svg/ch03_ellipse.svg",
+    "title_en": "ch03_ellipse"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_03/svg/ch03_fluid_forces.svg",
+    "title_en": "ch03_fluid_forces"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_03/svg/ch03_frenet.svg",
+    "title_en": "ch03_frenet"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_03/svg/ch03_incline.svg",
+    "title_en": "ch03_incline"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_03/svg/ch03_orbit.svg",
+    "title_en": "ch03_orbit"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_03/svg/ch03_projectile.svg",
+    "title_en": "ch03_projectile"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_03/svg/ch03_record_method.svg",
+    "title_en": "ch03_record_method"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_03/svg/ch03_vlim.svg",
+    "title_en": "ch03_vlim"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_03/svg/ch03_vt_area.svg",
+    "title_en": "ch03_vt_area"
+   }
+  ]
+ }
+}

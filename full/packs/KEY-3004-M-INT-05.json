@@ -1,0 +1,199 @@
+{
+ "job": {
+  "id": "KEY-3004-M-INT-05",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch06",
+  "module": "3004",
+  "chapter": "chapter_06",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-INT-05",
+  "bac_count": 1,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3004/chapter_06/source.json#chapter.title",
+   "ar": "الدوال الأصلية والحساب التكاملي",
+   "en": "Primitives and integral calculus"
+  },
+  "skill": {
+   "source_id": "v2/brain/math_ch06.json#skill_cards/M-INT-05",
+   "skill_id": "M-INT-05",
+   "short_title": {
+    "ar": "حصر تكامل",
+    "en": "Bounding an integral"
+   },
+   "key_idea": {
+    "ar": "مع a ≤ b: f ≥ 0 ⇒ ∫ₐᵇ f ≥ 0؛ f ≤ g ⇒ ∫ₐᵇ f ≤ ∫ₐᵇ g؛ m ≤ f ≤ M ⇒ m(b − a) ≤ ∫ₐᵇ f ≤ M(b − a). تكامل دالة سالبة سالب.",
+    "en": "With a ≤ b: f ≥ 0 ⇒ ∫ₐᵇ f ≥ 0; f ≤ g ⇒ ∫ₐᵇ f ≤ ∫ₐᵇ g; m ≤ f ≤ M ⇒ m(b − a) ≤ ∫ₐᵇ f ≤ M(b − a). The integral of a negative function is negative."
+   },
+   "hint": {
+    "ar": "احصر f أولا، ثم اضرب في طول المجال.",
+    "en": "Bound f first, then multiply by the length."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "بيّن أن 1/2 ≤ ∫₀¹ dx/(1 + x) ≤ 1.",
+     "en": "Show that 1/2 ≤ ∫₀¹ dx/(1 + x) ≤ 1."
+    },
+    "steps": [
+     {
+      "ar": "على [0;1]: 1 ≤ 1 + x ≤ 2 إذن 1/2 ≤ 1/(1 + x) ≤ 1.",
+      "en": "On [0;1]: 1 ≤ 1 + x ≤ 2, so 1/2 ≤ 1/(1 + x) ≤ 1."
+     },
+     {
+      "ar": "الطول 1 − 0 = 1: (1/2) × 1 ≤ I ≤ 1 × 1.",
+      "en": "Length 1 − 0 = 1: (1/2) × 1 ≤ I ≤ 1 × 1."
+     }
+    ],
+    "answer": {
+     "ar": "1/2 ≤ I ≤ 1 (وفعلا I = ln 2).",
+     "en": "1/2 ≤ I ≤ 1 (in fact I = ln 2)."
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-192",
+    "misconception_id": "MC-MATH-192",
+    "skill_id": "M-INT-05",
+    "mistake": {
+     "ar": "يستعمل الحصر m ≤ f ≤ M خطأ في حصر التكامل: ينسى الضرب في الطول b − a، يقسم عليه، أو يضرب في b",
+     "en": "uses m ≤ f ≤ M wrongly to bound the integral: forgets to multiply by the length b − a, divides by it, or multiplies by b"
+    },
+    "fix": {
+     "ar": "a < b و m ≤ f ≤ M ⇒ m(b − a) ≤ ∫ₐᵇ f ≤ M(b − a).",
+     "en": "a < b and m ≤ f ≤ M ⇒ m(b − a) ≤ ∫ₐᵇ f ≤ M(b − a)."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-193",
+    "misconception_id": "MC-MATH-193",
+    "skill_id": "M-INT-05",
+    "mistake": {
+     "ar": "يسيء استعمال الإيجابية والمقارنة: يظن أن التكامل لا يكون سالبا، يقلب f ≤ g ⇒ ∫f ≤ ∫g، أو ينسى أن الحدين يجب أن يكونا مرتبين",
+     "en": "misuses positivity and comparison: thinks an integral is never negative, reverses f ≤ g ⇒ ∫f ≤ ∫g, or forgets that the bounds must be in order"
+    },
+    "fix": {
+     "ar": "مع a ≤ b: f ≥ 0 ⇒ ∫ₐᵇ f ≥ 0، و f ≤ g ⇒ ∫ₐᵇ f ≤ ∫ₐᵇ g. تكامل دالة سالبة سالب.",
+     "en": "With a ≤ b: f ≥ 0 ⇒ ∫ₐᵇ f ≥ 0, and f ≤ g ⇒ ∫ₐᵇ f ≤ ∫ₐᵇ g. The integral of a negative function is negative."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/math/bac_steps.json#3004/count/M-INT-05",
+   "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 1 scored questions use skill M-INT-05, in 1 different years (2016-2016).",
+   "count": 1,
+   "total_scored_questions": 1140,
+   "years_with_skill": 1,
+   "first_year": 2016,
+   "last_year": 2016
+  },
+  "real_bac_item": [
+   {
+    "source_id": "v2/out/3014/chapter_06/practice.json#p_08",
+    "bac_id": null,
+    "source": {
+     "type": "bac",
+     "year": 2018,
+     "session": "june",
+     "stream": "M",
+     "subject_no": 1,
+     "exercise": 4,
+     "question": "7",
+     "points": 0.25
+    },
+    "source_line": {},
+    "title": {
+     "ar": "📜 بكالوريا 2018 - رياضيات - الموضوع الأول - التمرين 4 - السؤال 7 - (0,25 ن)",
+     "en": "📜 Bac 2018 (June) - Mathematics stream - Subject 1 - Exercise 4 - Question 7 - (0.25 pts)"
+    },
+    "statement": {
+     "ar": "f الدالة العددية المعرفة على [0;1[ ∪ ]1;+∞[ بـ : { f(x) = x + 1 − 1/ln x ; x ∈ ℝ*₊ − {1} ؛ f(0) = 1 ( يرمز بـ ln الى اللوغاريتم النيبيري) (C_f) التمثيل البياني للدالة f في المستوي المنسوب إلى المعلم المتعامد المتجانس (O; i⃗, j⃗) .\nh الدالة العددية المعرفة على المجال ]1;+∞[ بـ : h(x) = 1 − x + x ln x .\nبيّن أنّه من أجل كل x > 1 : f(x) − x + 1/(x ln x) = h(x)/(x ln x) و استنتج أنه من أجل x > 1 : x − 1/(x ln x) < f(x) < x + 1 .\nالسؤال: 𝒜 مساحة الحيّز من المستوي المحدّد بالمنحني (C_f) وحامل محور الفواصل والمستقيمين اللذين معادلتيهما: x = α و x = e .(e هو أساس اللوغاريتم النيبيري). ـ بيّن أنّ (1/2)(e² − α²) − ln(α + 1) < 𝒜 < (1/2)(e − α)(e + α + 2) .",
+     "en": "f is the numerical function defined on [0;1[ ∪ ]1;+∞[ by: { f(x) = x + 1 − 1/ln x ; x ∈ ℝ*₊ − {1}; f(0) = 1 (ln denotes the natural logarithm) (C_f) is the graph of f in the plane with an orthonormal frame (O; i⃗, j⃗).\nh is the numerical function defined on the interval ]1;+∞[ by: h(x) = 1 − x + x ln x.\nShow that for every x > 1: f(x) − x + 1/(x ln x) = h(x)/(x ln x), and deduce that for x > 1: x − 1/(x ln x) < f(x) < x + 1.\nQuestion: 𝒜 is the area of the region of the plane bounded by the curve (C_f), the x-axis and the two lines with equations: x = α and x = e. (e is the base of the natural logarithm). − Show that (1/2)(e² − α²) − ln(α + 1) < 𝒜 < (1/2)(e − α)(e + α + 2)."
+    },
+    "parts": [
+     {
+      "points": 0.25,
+      "solution_steps": [
+       {
+        "ar": "بالمقارنة على [α;e]: ∫_α^e (x − 1/(x ln x))dx < 𝒜 < ∫_α^e (x + 1)dx",
+        "en": "By comparison on [α;e]: ∫_α^e (x − 1/(x ln x))dx < 𝒜 < ∫_α^e (x + 1)dx"
+       },
+       {
+        "ar": "∫_α^e (x − 1/(x ln x))dx = (1/2)(e² − α²) − [ln(ln x)]_α^e = (1/2)(e² − α²) + ln(ln α) = (1/2)(e² − α²) − ln(α + 1) (لأن f(α) = 0 يعطي ln α = 1/(α + 1) ومنه ln(ln α) = −ln(α + 1))",
+        "en": "∫_α^e (x − 1/(x ln x))dx = (1/2)(e² − α²) − [ln(ln x)]_α^e = (1/2)(e² − α²) + ln(ln α) = (1/2)(e² − α²) − ln(α + 1) (because f(α) = 0 gives ln α = 1/(α + 1), so ln(ln α) = −ln(α + 1))"
+       },
+       {
+        "ar": "∫_α^e (x + 1)dx = (1/2)(e² − α²) + (e − α) = (1/2)(e − α)(e + α + 2)",
+        "en": "∫_α^e (x + 1)dx = (1/2)(e² − α²) + (e − α) = (1/2)(e − α)(e + α + 2)"
+       },
+       {
+        "ar": "📋 الإجابة النموذجية (النص الرسمي): لدينا: ∫_α^e (x − 1/(x ln x))dx < 𝒜 < ∫_α^e (x + 1)dx و منه : (1/2)(e² − α²) − ln(α + 1) < 𝒜 < (1/2)(e − α)(e + α + 2)",
+        "en": "📋 Official model answer (translated): We have: ∫_α^e (x − 1/(x ln x))dx < 𝒜 < ∫_α^e (x + 1)dx, hence: (1/2)(e² − α²) − ln(α + 1) < 𝒜 < (1/2)(e − α)(e + α + 2)"
+       }
+      ],
+      "final_answer": {
+       "ar": "(1/2)(e² − α²) − ln(α + 1) < 𝒜 < (1/2)(e − α)(e + α + 2)",
+       "en": "(1/2)(e² − α²) − ln(α + 1) < 𝒜 < (1/2)(e − α)(e + α + 2)"
+      }
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "figure_id": "v2/out/3004/chapter_06/svg/fig_01_family.svg",
+    "title_en": "fig_01_family"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_06/svg/fig_02_area_def.svg",
+    "title_en": "fig_02_area_def"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_06/svg/fig_03_signed.svg",
+    "title_en": "fig_03_signed"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_06/svg/fig_04_2024s1.svg",
+    "title_en": "fig_04_2024s1"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_06/svg/fig_05_2011s2.svg",
+    "title_en": "fig_05_2011s2"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_06/svg/fig_06_2016s1.svg",
+    "title_en": "fig_06_2016s1"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_06/svg/fig_07_mean.svg",
+    "title_en": "fig_07_mean"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_06/svg/fig_08_revolution.svg",
+    "title_en": "fig_08_revolution"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_06/svg/fig_09_2026s2.svg",
+    "title_en": "fig_09_2026s2"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_06/svg/fig_10_2016s2.svg",
+    "title_en": "fig_10_2016s2"
+   }
+  ]
+ }
+}

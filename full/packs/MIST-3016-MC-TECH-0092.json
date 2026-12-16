@@ -1,0 +1,205 @@
+{
+ "job": {
+  "id": "MIST-3016-MC-TECH-0092",
+  "kind": "mistake",
+  "subject": "tech",
+  "batch": "tm/civ_ch02",
+  "module": "3016",
+  "chapter": "chapter_02",
+  "also_modules": [],
+  "misconception": "MC-TECH-0092",
+  "quiz_options_using_it": 11,
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "kinetic"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3016/chapter_02/source.json#chapter.title",
+   "ar": "مقاومة المواد والتحريضات البسيطة",
+   "en": "Strength of materials and simple loadings"
+  },
+  "misconception": {
+   "source_id": "tm/brain/misconceptions/tech.json#MC-TECH-0092",
+   "misconception_id": "MC-TECH-0092",
+   "skill_id": "T-CIV-02-03",
+   "mistake": {
+    "ar": "يخطئ في المادة أو في الوحدات (kN مع mm مع daN/cm²) عند حساب E أو ΔL",
+    "en": "Picks the wrong material or mixes units (kN, mm, daN/cm²) when computing E or ΔL"
+   },
+   "fix": {
+    "ar": "وحدات متجانسة، ثم قارن E بجدول المواد",
+    "en": "Consistent units, then compare E with the materials table"
+   }
+  },
+  "skill": {
+   "source_id": "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-03",
+   "skill_id": "T-CIV-02-03",
+   "short_title": {
+    "ar": "تجربة الشد و E",
+    "en": "Tensile test and E"
+   },
+   "key_idea": {
+    "ar": "σ = F/S و ε = ΔL/L. المجال المرن مستقيم حتى σe؛ أعلى نقطة σr. E = σe/εe مع تحويل ε من % (0.28% = 0.0028). نقارن E بالجدول: فولاذ 2.1×10⁶، نحاس 0.9×10⁶ daN/cm².",
+    "en": "σ = F/S and ε = ΔL/L. The elastic zone is straight up to σe; the highest point is σr. E = σe/εe with ε converted from % (0.28% = 0.0028). Compare E with the table: steel 2.1×10⁶, copper 0.9×10⁶ daN/cm²."
+   },
+   "hint": {
+    "ar": "حوّل ε من النسبة المئوية قبل القسمة.",
+    "en": "Convert ε from percent before dividing."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "σe = 2520 daN/cm² عند εe = 0.28%. أوجد E والمادة.",
+     "en": "σe = 2520 daN/cm² at εe = 0.28%. Find E and the material."
+    },
+    "steps": [
+     {
+      "ar": "E = 2520 / (0.28×10⁻²)",
+      "en": "E = 2520 / (0.28×10⁻²)"
+     },
+     {
+      "ar": "= 900000 daN/cm²",
+      "en": "= 900000 daN/cm²"
+     }
+    ],
+    "answer": {
+     "ar": "E = 900000 daN/cm²: النحاس",
+     "en": "E = 900000 daN/cm²: copper"
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "tm/out/3016/chapter_02/extras.json#q_t06",
+    "real_bac": false,
+    "prompt": {
+     "ar": "مادة معامل مرونتها E = 7×10⁴ N/mm². حسب جداول البكالوريا، ما هي؟",
+     "en": "A material has E = 7×10⁴ N/mm². According to the bac tables, what is it?"
+    },
+    "options": {
+     "ar": [
+      "النحاس",
+      "الفولاذ",
+      "الألمنيوم"
+     ],
+     "en": [
+      "Copper",
+      "Steel",
+      "Aluminium"
+     ]
+    },
+    "correct_index": 2,
+    "wrong_index_with_this_mistake": [
+     1,
+     0
+    ],
+    "explanation": {
+     "ar": "الفولاذ 2.1×10⁵، النحاس 0.9×10⁵، الألمنيوم 7×10⁴ N/mm².",
+     "en": "Steel 2.1×10⁵, copper 0.9×10⁵, aluminium 7×10⁴ N/mm²."
+    }
+   },
+   {
+    "source_id": "tm/out/3016/chapter_02/extras.json#q_t08",
+    "real_bac": false,
+    "prompt": {
+     "ar": "منحنيا شد لمادتين (a) و (b): (a) يبلغ 420 N/mm² عند 0.2% و (b) يبلغ 210 N/mm² عند 0.3% (نهاية المجال المرن). ما الصحيح؟",
+     "en": "Tensile curves of two materials: (a) reaches 420 N/mm² at 0.2% and (b) 210 N/mm² at 0.3% (end of the elastic zone). Which is right?"
+    },
+    "options": {
+     "ar": [
+      "Ea = 2.1×10⁵ و Eb = 7×10⁴ N/mm²: (a) أكثر صلابة",
+      "Eb > Ea لأن εe(b) أكبر",
+      "Ea = 2100 و Eb = 700 N/mm²"
+     ],
+     "en": [
+      "Ea = 2.1×10⁵ and Eb = 7×10⁴ N/mm²: (a) is stiffer",
+      "Eb > Ea because εe(b) is larger",
+      "Ea = 2100 and Eb = 700 N/mm²"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     1
+    ],
+    "explanation": {
+     "ar": "Ea = 420/0.002 = 210000 ، Eb = 210/0.003 = 70000 N/mm².",
+     "en": "Ea = 420/0.002 = 210000, Eb = 210/0.003 = 70000 N/mm²."
+    }
+   }
+  ],
+  "bac_fact": null,
+  "figures": [
+   {
+    "figure_id": "tm/out/3016/chapter_02/svg/civ_2018_s1_a1_fig1.svg",
+    "title_en": "civ_2018_s1_a1_fig1"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_02/svg/civ_2018_s1_a1_sigma.svg",
+    "title_en": "civ_2018_s1_a1_sigma"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_02/svg/civ_2020_s1_a1_curve.svg",
+    "title_en": "civ_2020_s1_a1_curve"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_02/svg/civ_2021_s2_a1_fig1.svg",
+    "title_en": "civ_2021_s2_a1_fig1"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_02/svg/civ_2022_s1_a2_fig23.svg",
+    "title_en": "civ_2022_s1_a2_fig23"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_02/svg/civ_2024_s2_a1_fig1.svg",
+    "title_en": "civ_2024_s2_a1_fig1"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_02/svg/civ_2024_s2_a1_sigma.svg",
+    "title_en": "civ_2024_s2_a1_sigma"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_02/svg/civ_2026_s1_a1_fig1.svg",
+    "title_en": "civ_2026_s1_a1_fig1"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_02/svg/civ_2026_s1_a1_sigma.svg",
+    "title_en": "civ_2026_s1_a1_sigma"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_02/svg/civ_ch02_cut.svg",
+    "title_en": "civ_ch02_cut"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_02/svg/civ_ch02_ex_bar.svg",
+    "title_en": "civ_ch02_ex_bar"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_02/svg/civ_ch02_loadings.svg",
+    "title_en": "civ_ch02_loadings"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_02/svg/civ_ch02_ps1_bar.svg",
+    "title_en": "civ_ch02_ps1_bar"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_02/svg/civ_ch02_ps2_pin.svg",
+    "title_en": "civ_ch02_ps2_pin"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_02/svg/civ_ch02_shear.svg",
+    "title_en": "civ_ch02_shear"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_02/svg/civ_ch02_tensile.svg",
+    "title_en": "civ_ch02_tensile"
+   }
+  ]
+ }
+}

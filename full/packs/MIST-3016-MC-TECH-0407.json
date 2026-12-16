@@ -1,0 +1,240 @@
+{
+ "job": {
+  "id": "MIST-3016-MC-TECH-0407",
+  "kind": "mistake",
+  "subject": "tech",
+  "batch": "tm/civ_ch03",
+  "module": "3016",
+  "chapter": "chapter_03",
+  "also_modules": [],
+  "misconception": "MC-TECH-0407",
+  "quiz_options_using_it": 7,
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "kinetic"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3016/chapter_03/source.json#chapter.title",
+   "ar": "الأنظمة المثلثة",
+   "en": "Triangulated systems (trusses)"
+  },
+  "misconception": {
+   "source_id": "tm/brain/misconceptions/tech.json#MC-TECH-0407",
+   "misconception_id": "MC-TECH-0407",
+   "skill_id": "T-CIV-03-03",
+   "mistake": {
+    "ar": "لا يسقط جهد القضيب المائل (يكتبه كاملا) أو يضرب بدل أن يقسم على sin α",
+    "en": "Does not project the inclined bar force (writes it whole), or multiplies instead of dividing by sin α"
+   },
+   "fix": {
+    "ar": "N·cos α على x و N·sin α على y، ثم N = القوة / sin α",
+    "en": "N·cos α on x and N·sin α on y, then N = force / sin α"
+   }
+  },
+  "skill": {
+   "source_id": "tm/brain/civ_ch03.json#skill_cards/T-CIV-03-03",
+   "skill_id": "T-CIV-03-03",
+   "short_title": {
+    "ar": "عزل العقد",
+    "en": "Method of joints"
+   },
+   "key_idea": {
+    "ar": "بعد ردود الأفعال نبدأ بعقدة فيها مجهولان على الأكثر. نرسم كل جهد خارجا من العقدة ونسقطه ثم نكتب ∑F/x = 0 و ∑F/y = 0. N > 0 شد، N < 0 انضغاط، N = 0 قضيب تركيبي. ندون القيم والطبيعة في جدول.",
+    "en": "After the reactions, start at a node with at most two unknowns. Draw each force leaving the node and project it, then write ∑F/x = 0 and ∑F/y = 0. N > 0 tension, N < 0 compression, N = 0 zero bar. Results in a table."
+   },
+   "hint": {
+    "ar": "في عقدة المسند ابدأ بـ ∑F/y.",
+    "en": "At a support node, start with ∑F/y."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "العقدة A: V_A = 40 kN، قضيب أفقي AD وقضيب AC مع sin α = 0.6. أوجد N_AC.",
+     "en": "Node A: V_A = 40 kN, a horizontal bar AD and bar AC with sin α = 0.6. Find N_AC."
+    },
+    "steps": [
+     {
+      "ar": "∑F/y = 0: 40 + 0.6·N_AC = 0",
+      "en": "∑F/y = 0: 40 + 0.6·N_AC = 0"
+     },
+     {
+      "ar": "N_AC = −40/0.6",
+      "en": "N_AC = −40/0.6"
+     }
+    ],
+    "answer": {
+     "ar": "N_AC = −66.67 kN (انضغاط)",
+     "en": "N_AC = −66.67 kN (compression)"
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "tm/out/3016/chapter_03/extras.json#q_c04",
+    "real_bac": false,
+    "prompt": {
+     "ar": "نظام مثلثي: A(0 ; 0) مسند مزدوج، B(8 ; 0) مسند بسيط، D(4 ; 0) و C(4 ; 3) (بالمتر)؛ القضبان AD و DB و AC و CB و CD؛ حمولة 60 kN شاقولية نحو الأسفل في C و 20 kN نحو الأسفل في D. V_A = 40 kN و sin α = 0.6 للقضيب AC. ما N_AC؟",
+     "en": "A truss: A(0; 0) pin support, B(8; 0) roller support, D(4; 0) and C(4; 3) (in metres); bars AD, DB, AC, CB and CD; a load of 60 kN vertically down at C and 20 kN down at D. V_A = 40 kN and sin α = 0.6 for bar AC. What is N_AC?"
+    },
+    "options": {
+     "ar": [
+      "66.67 kN",
+      "−66.67 kN",
+      "−24 kN"
+     ],
+     "en": [
+      "66.67 kN",
+      "−66.67 kN",
+      "−24 kN"
+     ]
+    },
+    "correct_index": 1,
+    "wrong_index_with_this_mistake": [
+     2
+    ],
+    "explanation": {
+     "ar": "العقدة A: 40 + N_AC×0.6 = 0 ⇒ N_AC = −66.67 kN (انضغاط).",
+     "en": "Node A: 40 + N_AC×0.6 = 0 ⇒ N_AC = −66.67 kN (compression)."
+    }
+   },
+   {
+    "source_id": "tm/out/3016/chapter_03/extras.json#q_c05",
+    "real_bac": false,
+    "prompt": {
+     "ar": "نظام مثلثي: A(0 ; 0) مسند مزدوج، B(8 ; 0) مسند بسيط، D(4 ; 0) و C(4 ; 3) (بالمتر)؛ القضبان AD و DB و AC و CB و CD؛ حمولة 60 kN شاقولية نحو الأسفل في C و 20 kN نحو الأسفل في D. وجدنا N_AC = −66.67 kN و cos α = 0.8. ما N_AD؟",
+     "en": "A truss: A(0; 0) pin support, B(8; 0) roller support, D(4; 0) and C(4; 3) (in metres); bars AD, DB, AC, CB and CD; a load of 60 kN vertically down at C and 20 kN down at D. We found N_AC = −66.67 kN and cos α = 0.8. What is N_AD?"
+    },
+    "options": {
+     "ar": [
+      "53.33 kN",
+      "−53.33 kN",
+      "66.67 kN"
+     ],
+     "en": [
+      "53.33 kN",
+      "−53.33 kN",
+      "66.67 kN"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     2
+    ],
+    "explanation": {
+     "ar": "العقدة A: N_AD + N_AC×0.8 = 0 ⇒ N_AD = 53.33 kN (شد).",
+     "en": "Node A: N_AD + N_AC×0.8 = 0 ⇒ N_AD = 53.33 kN (tension)."
+    }
+   }
+  ],
+  "bac_fact": null,
+  "figures": [
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2018_s2_a2_fig2.svg",
+    "title_en": "civ_2018_s2_a2_fig2"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2018_s2_a2_tab.svg",
+    "title_en": "civ_2018_s2_a2_tab"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2019_s2_a2_fig2.svg",
+    "title_en": "civ_2019_s2_a2_fig2"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2019_s2_a2_tab.svg",
+    "title_en": "civ_2019_s2_a2_tab"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2020_s2_a1_fig1.svg",
+    "title_en": "civ_2020_s2_a1_fig1"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2020_s2_a1_tab.svg",
+    "title_en": "civ_2020_s2_a1_tab"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2021_s1_a1_fig1.svg",
+    "title_en": "civ_2021_s1_a1_fig1"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2021_s1_a1_tab.svg",
+    "title_en": "civ_2021_s1_a1_tab"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2022_s2_a1_fig1.svg",
+    "title_en": "civ_2022_s2_a1_fig1"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2022_s2_a1_tab.svg",
+    "title_en": "civ_2022_s2_a1_tab"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2023_s1_a1_fig2.svg",
+    "title_en": "civ_2023_s1_a1_fig2"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2023_s1_a1_tab.svg",
+    "title_en": "civ_2023_s1_a1_tab"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2024_s1_a2_fig3.svg",
+    "title_en": "civ_2024_s1_a2_fig3"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2024_s1_a2_tab.svg",
+    "title_en": "civ_2024_s1_a2_tab"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2025_s2_a1_fig1.svg",
+    "title_en": "civ_2025_s2_a1_fig1"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2025_s2_a1_tab.svg",
+    "title_en": "civ_2025_s2_a1_tab"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2026_s2_a1_fig1.svg",
+    "title_en": "civ_2026_s2_a1_fig1"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2026_s2_a1_tab.svg",
+    "title_en": "civ_2026_s2_a1_tab"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_ch03_bolt.svg",
+    "title_en": "civ_ch03_bolt"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_ch03_geom.svg",
+    "title_en": "civ_ch03_geom"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_ch03_joint.svg",
+    "title_en": "civ_ch03_joint"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_ch03_parts.svg",
+    "title_en": "civ_ch03_parts"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_ch03_ps1.svg",
+    "title_en": "civ_ch03_ps1"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_ch03_reac.svg",
+    "title_en": "civ_ch03_reac"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_ch03_zero.svg",
+    "title_en": "civ_ch03_zero"
+   }
+  ]
+ }
+}

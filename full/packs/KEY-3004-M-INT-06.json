@@ -1,0 +1,212 @@
+{
+ "job": {
+  "id": "KEY-3004-M-INT-06",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch06",
+  "module": "3004",
+  "chapter": "chapter_06",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-INT-06",
+  "bac_count": 22,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3004/chapter_06/source.json#chapter.title",
+   "ar": "الدوال الأصلية والحساب التكاملي",
+   "en": "Primitives and integral calculus"
+  },
+  "skill": {
+   "source_id": "v2/brain/math_ch06.json#skill_cards/M-INT-06",
+   "skill_id": "M-INT-06",
+   "short_title": {
+    "ar": "المساحات",
+    "en": "Areas"
+   },
+   "key_idea": {
+    "ar": "المساحة بين (C_f) ومحور الفواصل: ∫ₐᵇ f إذا f ≥ 0، و −∫ₐᵇ f إذا f ≤ 0؛ نجزّئ عند تغير الإشارة. بين منحنيين: ∫(الأعلى − الأسفل). بالوحدة u cm: 1 ua = u² cm².",
+    "en": "Area between (C_f) and the x-axis: ∫ₐᵇ f if f ≥ 0, −∫ₐᵇ f if f ≤ 0; split where the sign changes. Between two curves: ∫(top − bottom). With the unit u cm: 1 au = u² cm²."
+   },
+   "hint": {
+    "ar": "ادرس الوضع النسبي قبل أي تكامل.",
+    "en": "Study the relative position before any integral."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "وحدة الطول 2cm. احسب بـ cm² مساحة الحيز بين y = x و y = x² على [0;1].",
+     "en": "Unit 2 cm. Compute in cm² the area between y = x and y = x² on [0;1]."
+    },
+    "steps": [
+     {
+      "ar": "على [0;1]: x − x² = x(1 − x) ≥ 0، إذن y = x فوق.",
+      "en": "On [0;1]: x − x² = x(1 − x) ≥ 0, so y = x is on top."
+     },
+     {
+      "ar": "∫₀¹ (x − x²)dx = 1/2 − 1/3 = 1/6 ua.",
+      "en": "∫₀¹ (x − x²)dx = 1/2 − 1/3 = 1/6 au."
+     },
+     {
+      "ar": "1 ua = 4 cm²: (1/6) × 4 = 2/3.",
+      "en": "1 au = 4 cm²: (1/6) × 4 = 2/3."
+     }
+    ],
+    "answer": {
+     "ar": "𝒜 = 2/3 cm²",
+     "en": "𝒜 = 2/3 cm²"
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-194",
+    "misconception_id": "MC-MATH-194",
+    "skill_id": "M-INT-06",
+    "mistake": {
+     "ar": "يأخذ تكامل دالة سالبة كمساحة (مساحة سالبة)، أو لا يجزّئ عند تغيّر إشارة f",
+     "en": "takes the integral of a negative function as the area (a negative area), or does not split where f changes sign"
+    },
+    "fix": {
+     "ar": "f ≤ 0 ⇒ المساحة = −∫ₐᵇ f؛ إذا تغيرت الإشارة نجزّئ بعلاقة شال ونجمع القيم المطلقة.",
+     "en": "f ≤ 0 ⇒ area = −∫ₐᵇ f; if the sign changes, split with Chasles and add the absolute values."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-195",
+    "misconception_id": "MC-MATH-195",
+    "skill_id": "M-INT-06",
+    "mistake": {
+     "ar": "يحوّل ua إلى cm² خطأ: يضرب في الوحدة (2) بدل مربعها (4)، أو لا يحوّل",
+     "en": "converts au to cm² wrongly: multiplies by the unit (2) instead of its square (4), or does not convert"
+    },
+    "fix": {
+     "ar": "وحدة الطول u cm على المحورين ⇒ 1 ua = u² cm².",
+     "en": "Unit of length u cm on both axes ⇒ 1 au = u² cm²."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-196",
+    "misconception_id": "MC-MATH-196",
+    "skill_id": "M-INT-06",
+    "mistake": {
+     "ar": "يطرح المنحنيين بترتيب خاطئ (الأسفل − الأعلى) أو يهمل الوضع النسبي (يأخذ دالة واحدة أو يجمع)",
+     "en": "subtracts the curves in the wrong order (bottom − top) or ignores the relative position (takes one function only, or adds)"
+    },
+    "fix": {
+     "ar": "المساحة بين منحنيين = ∫ₐᵇ (الأعلى − الأسفل)dx: ادرس إشارة الفرق أولا.",
+     "en": "Area between two curves = ∫ₐᵇ (top − bottom)dx: study the sign of the difference first."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/math/bac_steps.json#3004/count/M-INT-06",
+   "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 22 scored questions use skill M-INT-06, in 11 different years (2009-2026).",
+   "count": 22,
+   "total_scored_questions": 1140,
+   "years_with_skill": 11,
+   "first_year": 2009,
+   "last_year": 2026
+  },
+  "real_bac_item": [
+   {
+    "source_id": "v2/out/3004/chapter_06/practice.json#p_05",
+    "bac_id": null,
+    "source": {
+     "type": "bac",
+     "year": 2016,
+     "session": "june_b",
+     "stream": "SE",
+     "subject_no": 1,
+     "exercise": 4,
+     "question": "II2ب",
+     "points": 0.5
+    },
+    "source_line": {},
+    "title": {
+     "ar": "📜 بكالوريا 2016 - علوم تجريبية - الموضوع الأول - التمرين 4 - السؤال II2ب - (0,5 ن)",
+     "en": "📜 Bac 2016 (June (paper B)) - Experimental Sciences - Subject 1 - Exercise 4 - Question II2b - (0.5 pts)"
+    },
+    "statement": {
+     "ar": "لتكن الدالة f المعرّفة على ]−1;+∞[ بـ: f(x) = e/(x + 1) + ln(x + 1)/(x + 1)² . (C_f) تمثيلها البياني في المعلم المتعامد والمتجانس (O; i⃗, j⃗) .\nبيّن أنّ الدالة: x ↦ −(1/(x + 1))[1 + ln(x + 1)] هي دالة أصلية للدالة x ↦ ln(x + 1)/(x + 1)² على المجال ]−1;+∞[ .\nالسؤال: احسب مساحة الحيّز المستوي المحدّد بالمنحنى (C_f) وحامل محور الفواصل والمستقيمين اللّذين معادلتاهما على التوالي: x = 0 و x = 1 .",
+     "en": "Same f.\nQuestion: Compute the area of the plane region bounded by (C_f), the x-axis and the lines x = 0 and x = 1."
+    },
+    "parts": [
+     {
+      "points": 0.5,
+      "solution_steps": [
+       {
+        "ar": "S = [e ln(x + 1) − (1 + ln(x + 1))/(x + 1)]₀¹ = e ln2 − (1 + ln2)/2 + 1.",
+        "en": "S = [e ln(x + 1) − (1 + ln(x + 1))/(x + 1)]₀¹ = e ln2 − (1 + ln2)/2 + 1."
+       },
+       {
+        "ar": "S = (1 + (2e − 1)ln2)/2 ua ≈ 2,04 ua.",
+        "en": "S = (1 + (2e − 1)ln2)/2 au ≈ 2.04 au."
+       },
+       {
+        "ar": "📋 الإجابة النموذجية (النص الرسمي): حساب المساحة : S = ∫₀¹ f(x)dx = ∫₀¹ (e/(x + 1) + ln(x + 1)/(x + 1)²)dx ومنه : S = [e ln(x + 1) − (1/(x + 1))(1 + ln(x + 1))]₀¹ = (1 + (2e − 1)ln2)/2 u.a",
+        "en": "📋 Official model answer (translated): S = ∫₀¹ f(x)dx = ∫₀¹ (e/(x + 1) + ln(x + 1)/(x + 1)²)dx, hence S = [e ln(x + 1) − (1/(x + 1))(1 + ln(x + 1))]₀¹ = (1 + (2e − 1)ln2)/2 area units"
+       }
+      ],
+      "final_answer": {
+       "ar": "(1 + (2e − 1)ln2)/2 ua",
+       "en": "(1 + (2e − 1)ln2)/2 au"
+      }
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "figure_id": "v2/out/3004/chapter_06/svg/fig_01_family.svg",
+    "title_en": "fig_01_family"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_06/svg/fig_02_area_def.svg",
+    "title_en": "fig_02_area_def"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_06/svg/fig_03_signed.svg",
+    "title_en": "fig_03_signed"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_06/svg/fig_04_2024s1.svg",
+    "title_en": "fig_04_2024s1"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_06/svg/fig_05_2011s2.svg",
+    "title_en": "fig_05_2011s2"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_06/svg/fig_06_2016s1.svg",
+    "title_en": "fig_06_2016s1"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_06/svg/fig_07_mean.svg",
+    "title_en": "fig_07_mean"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_06/svg/fig_08_revolution.svg",
+    "title_en": "fig_08_revolution"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_06/svg/fig_09_2026s2.svg",
+    "title_en": "fig_09_2026s2"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_06/svg/fig_10_2016s2.svg",
+    "title_en": "fig_10_2016s2"
+   }
+  ]
+ }
+}

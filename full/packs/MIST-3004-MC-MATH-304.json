@@ -1,0 +1,208 @@
+{
+ "job": {
+  "id": "MIST-3004-MC-MATH-304",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "v2/math_space",
+  "module": "3004",
+  "chapter": "chapter_10",
+  "also_modules": [
+   "3014"
+  ],
+  "misconception": "MC-MATH-304",
+  "quiz_options_using_it": 15,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3004/chapter_10/source.json#chapter.title",
+   "ar": "الهندسة في الفضاء",
+   "en": "Geometry in space"
+  },
+  "misconception": {
+   "source_id": "v2/brain/misconceptions/math.json#MC-MATH-304",
+   "misconception_id": "MC-MATH-304",
+   "skill_id": "M-SPC-06",
+   "mistake": {
+    "ar": "يعطي جواب المستوي في الفضاء: MA = MB مستقيم (لا مستو)، MA⃗·MB⃗ = 0 دائرة (لا سطح كرة)، أو يخلط بين المجموعتين",
+    "en": "gives the plane-geometry answer in space: MA = MB a line (not a plane), MA⃗·MB⃗ = 0 a circle (not a sphere), or mixes up the two sets"
+   },
+   "fix": {
+    "ar": "في الفضاء: MA = MB مستو محوري؛ MA⃗·MB⃗ = 0 سطح كرة قطره [AB]؛ AM⃗·u⃗ = k مستو.",
+    "en": "In space: MA = MB is a bisector plane; MA⃗·MB⃗ = 0 a sphere with diameter [AB]; AM⃗·u⃗ = k a plane."
+   }
+  },
+  "skill": {
+   "source_id": "v2/brain/math_space.json#skill_cards/M-SPC-06",
+   "skill_id": "M-SPC-06",
+   "short_title": {
+    "ar": "مجموعات النقط",
+    "en": "Point sets"
+   },
+   "key_idea": {
+    "ar": "MA = MB: المستوي المحوري لـ [AB]. MA⃗·MB⃗ = 0: سطح الكرة الذي قطره [AB]. αMA⃗ + βMB⃗ + γMC⃗ = (α + β + γ)MG⃗ إذا كان المجموع ≠ 0، وشعاع ثابت إذا كان المجموع = 0. ‖kMG⃗‖ = r: سطح كرة مركزها G.",
+    "en": "MA = MB: bisector plane of [AB]. MA⃗·MB⃗ = 0: sphere with diameter [AB]. αMA⃗ + βMB⃗ + γMC⃗ = (α + β + γ)MG⃗ if the sum ≠ 0, a constant vector if the sum = 0. ‖kMG⃗‖ = r: a sphere centred at G."
+   },
+   "hint": {
+    "ar": "اختزل الشعاع أولا بالمرجح.",
+    "en": "First reduce the vector with the barycentre."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "A(2 ; 0 ; 1) ، B(0 ; 2 ; 1) ، C(1 ; 1 ; −2). عيّن مجموعة النقط M حيث ‖MA⃗ + MB⃗ + MC⃗‖ = 6.",
+     "en": "A(2 ; 0 ; 1), B(0 ; 2 ; 1), C(1 ; 1 ; −2). Find the set of points M with ‖MA⃗ + MB⃗ + MC⃗‖ = 6."
+    },
+    "steps": [
+     {
+      "ar": "G مركز ثقل ABC: G(1 ; 1 ; 0) و MA⃗ + MB⃗ + MC⃗ = 3MG⃗.",
+      "en": "G centroid of ABC: G(1 ; 1 ; 0) and MA⃗ + MB⃗ + MC⃗ = 3MG⃗."
+     },
+     {
+      "ar": "3MG = 6 ⇔ MG = 2.",
+      "en": "3MG = 6 ⇔ MG = 2."
+     }
+    ],
+    "answer": {
+     "ar": "سطح كرة مركزها G(1 ; 1 ; 0) ونصف قطرها 2",
+     "en": "The sphere with centre G(1 ; 1 ; 0) and radius 2"
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "v2/out/3004/chapter_10/extras.json#q_015",
+    "real_bac": false,
+    "prompt": {
+     "ar": "G مركز ثقل المثلث ABC. مجموعة النقط M من الفضاء حيث ‖MA⃗ + MB⃗ + MC⃗‖ = 3 هي:",
+     "en": "G is the centroid of the triangle ABC. The set of points M of space with ‖MA⃗ + MB⃗ + MC⃗‖ = 3 is:"
+    },
+    "options": {
+     "ar": [
+      "سطح كرة مركزها G ونصف قطرها 1",
+      "سطح كرة نصف قطرها 3",
+      "مستو",
+      "النقطة G"
+     ],
+     "en": [
+      "sphere of centre G, radius 1",
+      "sphere of radius 3",
+      "a plane",
+      "the point G"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     2,
+     3
+    ],
+    "explanation": {
+     "ar": "3MG = 3.",
+     "en": "3MG = 3."
+    }
+   },
+   {
+    "source_id": "v2/out/3004/chapter_10/extras.json#q_016",
+    "real_bac": false,
+    "prompt": {
+     "ar": "G ، B ، C نقط من الفضاء مع C ≠ B. مجموعة النقط M حيث GM⃗·CB⃗ = 0 هي:",
+     "en": "G, B, C are points of space with C ≠ B. The set of points M with GM⃗·CB⃗ = 0 is:"
+    },
+    "options": {
+     "ar": [
+      "مستو يشمل G ، CB⃗ ناظمي له",
+      "المستقيم (CB)",
+      "سطح كرة",
+      "المستوي المحوري لـ [CB]"
+     ],
+     "en": [
+      "plane through G with normal CB⃗",
+      "the line (CB)",
+      "a sphere",
+      "perpendicular bisector plane of [CB]"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     1,
+     2
+    ],
+    "explanation": {
+     "ar": "GM⃗ ⊥ CB⃗: المستوي الذي يشمل G و CB⃗ ناظمي له (بكالوريا 2017).",
+     "en": "GM⃗ ⊥ CB⃗: the plane through G with normal CB⃗ (bac 2017)."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/math/bac_steps.json#3004/count/M-SPC-06",
+   "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 6 scored questions use skill M-SPC-06, in 4 different years (2012-2016).",
+   "count": 6,
+   "total_scored_questions": 1140,
+   "years_with_skill": 4,
+   "first_year": 2012,
+   "last_year": 2016
+  },
+  "figures": [
+   {
+    "figure_id": "v2/out/3004/chapter_10/svg/fig_01_cube_vectors.svg",
+    "title_en": "fig_01_cube_vectors"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_10/svg/fig_02_point_frame.svg",
+    "title_en": "fig_02_point_frame"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_10/svg/fig_03_normal_vector.svg",
+    "title_en": "fig_03_normal_vector"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_10/svg/fig_04_plane_2017.svg",
+    "title_en": "fig_04_plane_2017"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_10/svg/fig_05_projection.svg",
+    "title_en": "fig_05_projection"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_10/svg/fig_06_tetra_2018.svg",
+    "title_en": "fig_06_tetra_2018"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_10/svg/fig_07_line_param.svg",
+    "title_en": "fig_07_line_param"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_10/svg/fig_08_two_planes.svg",
+    "title_en": "fig_08_two_planes"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_10/svg/fig_09_skew_lines.svg",
+    "title_en": "fig_09_skew_lines"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_10/svg/fig_10_three_planes.svg",
+    "title_en": "fig_10_three_planes"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_10/svg/fig_11_sphere.svg",
+    "title_en": "fig_11_sphere"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_10/svg/fig_12_bisector_planes.svg",
+    "title_en": "fig_12_bisector_planes"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_10/svg/fig_13_mediator_plane.svg",
+    "title_en": "fig_13_mediator_plane"
+   }
+  ]
+ }
+}

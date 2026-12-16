@@ -1,0 +1,212 @@
+{
+ "job": {
+  "id": "MIST-3004-MC-MATH-272",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "v2/math_trans",
+  "module": "3004",
+  "chapter": "chapter_09",
+  "also_modules": [
+   "3014"
+  ],
+  "misconception": "MC-MATH-272",
+  "quiz_options_using_it": 22,
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3004/chapter_09/source.json#chapter.title",
+   "ar": "التحويلات النقطية",
+   "en": "Point transformations"
+  },
+  "misconception": {
+   "source_id": "v2/brain/misconceptions/math.json#MC-MATH-272",
+   "misconception_id": "MC-MATH-272",
+   "skill_id": "M-TRF-04",
+   "mistake": {
+    "ar": "يخطئ في طبيعة z′ = az + b: يسمي z′ = z + b تحاكيا، أو az (a حقيقي) دورانا، أو e^{iθ}z تحاكيا أو انسحابا",
+    "en": "gets the nature of z′ = az + b wrong: calls z′ = z + b a homothety, az (a real) a rotation, or e^{iθ}z a homothety or a translation"
+   },
+   "fix": {
+    "ar": "a = 1 انسحاب؛ a حقيقي ≠ 1 تحاك؛ |a| = 1 و a ≠ 1 دوران؛ غير ذلك تشابه نسبته |a|.",
+    "en": "a = 1 translation; a real ≠ 1 homothety; |a| = 1 and a ≠ 1 rotation; otherwise a similarity of ratio |a|."
+   }
+  },
+  "skill": {
+   "source_id": "v2/brain/math_trans.json#skill_cards/M-TRF-04",
+   "skill_id": "M-TRF-04",
+   "short_title": {
+    "ar": "طبيعة z′ = az + b",
+    "en": "Nature of z′ = az + b"
+   },
+   "key_idea": {
+    "ar": "a = 1: انسحاب شعاعه b. a حقيقي ≠ 1: تحاك نسبته a. |a| = 1 و a ≠ 1: دوران زاويته arg(a). غير ذلك: تشابه نسبته |a| وزاويته arg(a). المركز: ω = b/(1 − a).",
+    "en": "a = 1: translation of vector b. a real ≠ 1: homothety of ratio a. |a| = 1, a ≠ 1: rotation of angle arg(a). Otherwise: similarity of ratio |a| and angle arg(a). Centre: ω = b/(1 − a)."
+   },
+   "hint": {
+    "ar": "انظر إلى a فقط لتعرف الطبيعة.",
+    "en": "Look only at a to find the nature."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "عيّن طبيعة التحويل z′ = (1 + i)z − i وعناصره المميزة.",
+     "en": "Find the nature of z′ = (1 + i)z − i and its characteristic elements."
+    },
+    "steps": [
+     {
+      "ar": "a = 1 + i = √2e^{iπ/4}: |a| = √2 ≠ 1 و a غير حقيقي.",
+      "en": "a = 1 + i = √2e^{iπ/4}: |a| = √2 ≠ 1 and a is not real."
+     },
+     {
+      "ar": "ω = −i/(1 − (1 + i)) = −i/(−i) = 1.",
+      "en": "ω = −i/(1 − (1 + i)) = −i/(−i) = 1."
+     }
+    ],
+    "answer": {
+     "ar": "تشابه مباشر: المركز Ω(1)، النسبة √2، الزاوية π/4",
+     "en": "Direct similarity: centre Ω(1), ratio √2, angle π/4"
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "v2/out/3004/chapter_09/extras.json#q_001",
+    "real_bac": false,
+    "prompt": {
+     "ar": "التحويل النقطي الذي كتابته المركبة z′ = z − 3i هو:",
+     "en": "The point transformation with complex form z′ = z − 3i is:"
+    },
+    "options": {
+     "ar": [
+      "انسحاب شعاعه (0 ; −3)",
+      "تحاك نسبته −3",
+      "دوران",
+      "تشابه نسبته 3"
+     ],
+     "en": [
+      "translation of vector (0 ; −3)",
+      "homothety of ratio −3",
+      "rotation",
+      "similarity of ratio 3"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     1,
+     2,
+     3
+    ],
+    "explanation": {
+     "ar": "a = 1: انسحاب شعاعه لاحقته −3i أي (0 ; −3).",
+     "en": "a = 1: a translation of vector with affix −3i, i.e. (0 ; −3)."
+    }
+   },
+   {
+    "source_id": "v2/out/3004/chapter_09/extras.json#q_004",
+    "real_bac": false,
+    "prompt": {
+     "ar": "A ، C ، D نقط من المستوي المركب مع (z_D − z_A)/(z_C − z_A) = −2. هذا يعني:",
+     "en": "A, C, D are points of the complex plane with (z_D − z_A)/(z_C − z_A) = −2. This means:"
+    },
+    "options": {
+     "ar": [
+      "D صورة C بالتحاكي الذي مركزه A ونسبته −2",
+      "D صورة C بالدوران الذي مركزه A وزاويته π",
+      "AD = AC",
+      "C منتصف [AD]"
+     ],
+     "en": [
+      "D is the image of C by the homothety of centre A and ratio −2",
+      "D is the image of C by the rotation of centre A and angle π",
+      "AD = AC",
+      "C is the midpoint of [AD]"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     1
+    ],
+    "explanation": {
+     "ar": "z_D − z_A = −2(z_C − z_A).",
+     "en": "z_D − z_A = −2(z_C − z_A)."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/math/bac_steps.json#3004/count/M-TRF-04",
+   "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 20 scored questions use skill M-TRF-04, in 11 different years (2008-2019).",
+   "count": 20,
+   "total_scored_questions": 1140,
+   "years_with_skill": 11,
+   "first_year": 2008,
+   "last_year": 2019
+  },
+  "figures": [
+   {
+    "figure_id": "v2/out/3004/chapter_09/svg/doc_2016_s1_e3_gamma.svg",
+    "title_en": "doc_2016_s1_e3_gamma"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_09/svg/doc_2016b_s2_e2_F.svg",
+    "title_en": "doc_2016b_s2_e2_F"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_09/svg/doc_2017_s1_e3_semicircles.svg",
+    "title_en": "doc_2017_s1_e3_semicircles"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_09/svg/doc_2017sp_s1_e3_images.svg",
+    "title_en": "doc_2017sp_s1_e3_images"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_09/svg/fig_01_translation.svg",
+    "title_en": "fig_01_translation"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_09/svg/fig_02_homothety.svg",
+    "title_en": "fig_02_homothety"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_09/svg/fig_03_translation_2019.svg",
+    "title_en": "fig_03_translation_2019"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_09/svg/fig_04_rotation.svg",
+    "title_en": "fig_04_rotation"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_09/svg/fig_05_rotation_2014.svg",
+    "title_en": "fig_05_rotation_2014"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_09/svg/fig_06_similarity_2010.svg",
+    "title_en": "fig_06_similarity_2010"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_09/svg/fig_07_similarity_2018.svg",
+    "title_en": "fig_07_similarity_2018"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_09/svg/fig_08_area_2014.svg",
+    "title_en": "fig_08_area_2014"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_09/svg/fig_09_bisector_2015.svg",
+    "title_en": "fig_09_bisector_2015"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_09/svg/fig_10_composition.svg",
+    "title_en": "fig_10_composition"
+   }
+  ]
+ }
+}

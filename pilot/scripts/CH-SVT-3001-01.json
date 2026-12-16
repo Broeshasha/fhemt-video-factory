@@ -1,0 +1,248 @@
+{
+ "id": "CH-SVT-3001-01",
+ "job": {
+  "id": "CH-SVT-3001-01",
+  "kind": "chapter",
+  "subject": "svt",
+  "batch": "svt_se01",
+  "module": "3001",
+  "example_skill": "S-PROT-02",
+  "target_s": [
+   60,
+   120
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "script": {
+  "title": {
+   "ar": "تركيب البروتين في دقيقتين",
+   "en": "Protein synthesis in 2 minutes"
+  },
+  "hook": {
+   "seconds": 3,
+   "visual": "Background Maths-style dark app screen in SVT base #1E7A5C. A white flat outline of a cell nucleus on the left and a white ribosome-like dot cluster on the right, joined by a soft #B4E6D2 dotted line. One amber #FFB703 question mark sits on the dotted line between them.",
+   "on_screen": "ADN ← ؟ ← بروتين",
+   "voice_ar": "كَيْفَ تَتَحَوَّلُ المُورِثَةُ إِلَى بُرُوتِينٍ؟",
+   "voice_en": "How does a gene turn into a protein?",
+   "caption_ar": "كيف تتحول المورثة إلى بروتين؟",
+   "caption_en": "How does a gene become a protein?",
+   "source_ids": [
+    "out/3001/chapter_01/source.json#chapter.title"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 10,
+    "visual": "SVT green base #1E7A5C. White flat cell: a dark-green (#124D3A) nucleus containing a white DNA double line, and the cytoplasm around it. A short soft-tone (#B4E6D2) strand leaves the nucleus toward the cytoplasm; the amber #FFB703 accent is on this leaving strand labelled mRNA.",
+    "on_screen": "ADN (نواة) → ARNm → بروتين (هيولى)",
+    "voice_ar": "يُصْنَعُ البُرُوتِينُ فِي الهَيُولَى، وَيَبْقَى الحِمْضُ النَّوَوِيُّ فِي النَّوَاةِ. نُسْخَةٌ وَسِيطَةٌ تَنْقُلُ المَعْلُومَةَ: الحِمْضُ الرِّيبِيُّ الرَّسُولُ.",
+    "voice_en": "The protein is made in the cytoplasm, and DNA stays in the nucleus. An intermediate copy carries the information: messenger RNA.",
+    "caption_ar": "البروتين يُصنع في الهيولى",
+    "caption_en": "Proteins are made in the cytoplasm",
+    "source_ids": [
+     "brain/svt_se01.json#skill_cards/S-PROT-01"
+    ]
+   },
+   {
+    "seconds": 10,
+    "visual": "SVT green base. Inside the dark-green nucleus, a white DNA double line opens like a zipper; a white enzyme blob (RNA polymerase) sits on it. One strand is drawn in white and a new soft-tone strand forms against it; the amber #FFB703 accent marks the single copied (transcribed) strand.",
+    "on_screen": "الاستنساخ: A-U ، T-A ، C-G ، G-C",
+    "voice_ar": "فِي النَّوَاةِ، يَفْتَحُ أَنْزِيمُ بُولِيمِرَازِ الحِمْضِ الرِّيبِيِّ الحِمْضَ النَّوَوِيَّ، وَيَنْسَخُ سِلْسِلَةً وَاحِدَةً بِالتَّكَامُلِ. هَذِهِ هِيَ السِّلْسِلَةُ النَّاسِخَةُ.",
+    "voice_en": "In the nucleus, RNA polymerase opens DNA and copies one strand by pairing. This is the transcribed strand.",
+    "caption_ar": "الاستنساخ: سلسلة واحدة بالتكامل",
+    "caption_en": "Transcription: one strand, by pairing",
+    "source_ids": [
+     "brain/svt_se01.json#skill_cards/S-PROT-02"
+    ]
+   },
+   {
+    "seconds": 16,
+    "visual": "SVT green base. Two rows of white codon blocks: top row TAC GGA TTC (transcribed strand), bottom row (soft #B4E6D2) AUG CCU AAG appearing one block at a time with arrows between pairs. Amber #FFB703 accent on the first result block AUG.",
+    "on_screen": "TAC GGA TTC → AUG CCU AAG  (لا T في الـ ARN)",
+    "voice_ar": "لِنُجَرِّبْ: السِّلْسِلَةُ النَّاسِخَةُ هِيَ: تِي أَ سِي، جِي جِي أَ، تِي تِي سِي. نُكَمِّلُ كُلَّ قَاعِدَةٍ، فَنَحْصُلُ عَلَى: أَ يُو جِي، سِي سِي يُو، أَ أَ جِي. وَتَذَكَّرُوا: لَا تِي فِي الحِمْضِ الرِّيبِيِّ أَبَدًا.",
+    "voice_en": "Let's try: the transcribed strand is T A C, G G A, T T C. We pair each base and get A U G, C C U, A A G. And remember: never a T in RNA.",
+    "caption_ar": "TAC GGA TTC ← AUG CCU AAG",
+    "caption_en": "TAC GGA TTC → AUG CCU AAG",
+    "source_ids": [
+     "brain/svt_se01.json#skill_cards/S-PROT-02"
+    ]
+   },
+   {
+    "seconds": 15,
+    "visual": "SVT green base. A white three-block codon (three small squares) with the label 4³ = 64 next to it. A split bar: a large soft-tone (#B4E6D2) part for 61 codons → 20 amino acids, and a small dark (#124D3A) part for 3 stop codons. Amber #FFB703 accent on the AUG codon block marked start.",
+    "on_screen": "4³ = 64 = 61 + 3  |  AUG = بداية",
+    "voice_ar": "الرَّامِزَةُ ثَلَاثُ قَوَاعِدَ، فَعَدَدُ الرَّامِزَاتِ: أَرْبَعَةٌ أُسْ ثَلَاثَةٍ يُسَاوِي أَرْبَعَةً وَسِتِّينَ. وَاحِدَةٌ وَسِتُّونَ رَامِزَةً تُشَفِّرُ لِعِشْرِينَ حِمْضًا أَمِينِيًّا، وَثَلَاثُ رَامِزَاتٍ لِلتَّوَقُّفِ. وَأَ يُو جِي هِيَ البِدَايَةُ.",
+    "voice_en": "A codon is three bases, so the number of codons is four to the power three, equals sixty-four. Sixty-one codons code for twenty amino acids, and three codons are stops. And A U G is the start.",
+    "caption_ar": "الرامزة = ثلاث قواعد",
+    "caption_en": "A codon = three bases",
+    "source_ids": [
+     "brain/svt_se01.json#skill_cards/S-PROT-03"
+    ]
+   },
+   {
+    "seconds": 14,
+    "visual": "SVT green base. A white ribosome made of two flat shapes (small subunit under, large subunit on top) sitting on a soft-tone mRNA line. A white tRNA shape holding a small circle (amino acid) pairs with a codon through its anticodon. A chain of circles grows with small links; amber #FFB703 accent on the peptide bond between the last two circles.",
+    "on_screen": "بداية ← استطالة ← نهاية (رامزة توقف)",
+    "voice_ar": "يَحْمِلُ الحِمْضُ الرِّيبِيُّ النَّاقِلُ حِمْضًا أَمِينِيًّا، وَيَتَعَرَّفُ عَلَى الرَّامِزَةِ بِرَامِزَتِهِ المُضَادَّةِ. وَيَقْرَأُ الرِّيبُوزُومُ الرِّسَالَةَ: بِدَايَةٌ، ثُمَّ اسْتِطَالَةٌ بِرَوَابِطَ بِبْتِيدِيَّةٍ، ثُمَّ نِهَايَةٌ عِنْدَ رَامِزَةِ تَوَقُّفٍ.",
+    "voice_en": "tRNA carries an amino acid and recognises the codon with its complementary anticodon. The ribosome reads the message: initiation, then elongation with peptide bonds, then termination at a stop codon.",
+    "caption_ar": "الترجمة: بداية، استطالة، نهاية",
+    "caption_en": "Translation: start, elongate, stop",
+    "source_ids": [
+     "brain/svt_se01.json#skill_cards/S-PROT-04",
+     "brain/svt_se01.json#skill_cards/S-PROT-05"
+    ]
+   },
+   {
+    "seconds": 20,
+    "visual": "SVT green base. Left: a white row of three boxes DNA → mRNA → amino acids with small arrows. Right: two white curves of labelled uracil and labelled amino acids over time, soft-tone axes. Amber #FFB703 accent on the formula bracket (عدد القواعد − 6) ÷ 3.",
+    "on_screen": "(عدد القواعد − 6) ÷ 3",
+    "voice_ar": "فِي التَّمَارِينِ، نَنْتَقِلُ مِنَ الحِمْضِ النَّوَوِيِّ إِلَى الرَّسُولِ، ثُمَّ إِلَى الأَحْمَاضِ الأَمِينِيَّةِ بِجَدْوَلِ الشَّفْرَةِ. عَدَدُ الأَحْمَاضِ فِي البُرُوتِينِ الوَظِيفِيِّ: عَدَدُ القَوَاعِدِ نَاقِصُ سِتَّةٍ، عَلَى ثَلَاثَةٍ. وَفِي التَّجَارِبِ، اليُورَاسِيلُ المُشِعُّ يَقِيسُ الاسْتِنْسَاخَ، وَالأَحْمَاضُ الأَمِينِيَّةُ المُشِعَّةُ تَقِيسُ التَّرْجَمَةَ.",
+    "voice_en": "In exercises we go from DNA to mRNA, then to amino acids with the code table. The number of amino acids in the functional protein is: number of bases minus six, over three. In experiments, labelled uracil measures transcription, and labelled amino acids measure translation.",
+    "caption_ar": "من المورثة إلى البروتين",
+    "caption_en": "From gene to protein",
+    "source_ids": [
+     "brain/svt_se01.json#skill_cards/S-PROT-06",
+     "brain/svt_se01.json#skill_cards/S-PROT-07"
+    ]
+   },
+   {
+    "seconds": 16,
+    "visual": "SVT green base. A white flat calendar-like bar from 2008 to 2025 in soft tone with small white ticks; a big white number 30 on the left. A small white paper icon labelled 2017 (جوان) on the right. Amber #FFB703 accent on the number 30.",
+    "on_screen": "30 سؤالاً منقطاً — أدوات الترجمة (2008–2025)",
+    "voice_ar": "فِي فِهْرِسِنَا لِامْتِحَانَاتِ البَاكَالُورْيَا الحَقِيقِيَّةِ، ثَلَاثُونَ سُؤَالًا مُنَقَّطًا يَخُصُّ أَدَوَاتِ التَّرْجَمَةِ، مِنْ سَنَةِ أَلْفَيْنِ وَثَمَانِيَةٍ إِلَى أَلْفَيْنِ وَخَمْسَةٍ وَعِشْرِينَ. وَفِي جُوَان أَلْفَيْنِ وَسَبْعَةَ عَشَرَ، طُلِبَ ذِكْرُ عَنَاصِرِ مَرْحَلَتَيِ الاسْتِنْسَاخِ وَالتَّرْجَمَةِ.",
+    "voice_en": "In our index of real bac papers, thirty scored questions are about the translation tools, from 2008 to 2025. And in June 2017, the question asked for the elements of the transcription and translation stages.",
+    "caption_ar": "30 سؤالاً منقطاً في فهرسنا",
+    "caption_en": "30 scored questions in our index",
+    "source_ids": [
+     "brain/svt/bac_steps.json#3001/count/S-PROT-04",
+     "out/3001/chapter_01/practice.json#p_02"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "visual": "SVT green base #1E7A5C, centred white word Fhemt; soft-tone line under it. Amber #FFB703 accent on a small check mark after the word.",
+   "on_screen": "Fhemt",
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا 3 أسئلة في فهمت",
+   "caption_en": "Try 3 questions in Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "out/3001/chapter_01/source.json#chapter.title",
+   "brain/svt_se01.json#skill_cards/S-PROT-01",
+   "brain/svt_se01.json#skill_cards/S-PROT-02",
+   "brain/svt_se01.json#skill_cards/S-PROT-03",
+   "brain/svt_se01.json#skill_cards/S-PROT-04",
+   "brain/svt_se01.json#skill_cards/S-PROT-05",
+   "brain/svt_se01.json#skill_cards/S-PROT-06",
+   "brain/svt_se01.json#skill_cards/S-PROT-07",
+   "brain/svt/bac_steps.json#3001/count/S-PROT-04",
+   "out/3001/chapter_01/practice.json#p_02"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Number of possible codons: 4 to the power 3 equals 64",
+    "lhs": "4**3",
+    "rhs": "64",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "61 coding codons plus 3 stop codons equals 64",
+    "lhs": "61 + 3",
+    "rhs": "64",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Amino acids in functional protein = (number of bases - 6) / 3",
+    "lhs": "(N - 6)/3",
+    "rhs": "N/3 - 2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The French-style readings of the base letters A, U, T, C, G in voice_ar (أَ، يُو، تِي، سِي، جِي) follow the pronunciation table, but U (يُو) is not in the table and needs native check.",
+   "Polysome, ATP/activation, and folding of the polypeptide are in the pack but left out of this video for time.",
+   "The sentence about June 2017 only says what the pack states (elements of the two stages); the marking scheme was not mentioned."
+  ]
+ },
+ "checks": {
+  "sympy": [
+   {
+    "claim_en": "Number of possible codons: 4 to the power 3 equals 64",
+    "lhs": "4**3",
+    "rhs": "64",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "64",
+     "rhs": "64"
+    }
+   },
+   {
+    "claim_en": "61 coding codons plus 3 stop codons equals 64",
+    "lhs": "61 + 3",
+    "rhs": "64",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "64",
+     "rhs": "64"
+    }
+   },
+   {
+    "claim_en": "Amino acids in functional protein = (number of bases - 6) / 3",
+    "lhs": "(N - 6)/3",
+    "rhs": "N/3 - 2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "N/3 - 2",
+     "rhs": "N/3 - 2"
+    }
+   }
+  ],
+  "numbers_not_in_pack": [],
+  "bad_source_ids": [],
+  "voice_ar_non_arabic": [],
+  "words": 195,
+  "words_diacritised": 195,
+  "tashkeel_pct": 100.0,
+  "est_seconds": 85,
+  "declared_seconds": 108
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 6770,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 6770,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 5834,
+  "output_tokens": 10169,
+  "output_tokens_details": {
+   "thinking_tokens": 5113
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.07022
+}

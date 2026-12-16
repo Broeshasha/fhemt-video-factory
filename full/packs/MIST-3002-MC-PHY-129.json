@@ -1,0 +1,196 @@
+{
+ "job": {
+  "id": "MIST-3002-MC-PHY-129",
+  "kind": "mistake",
+  "subject": "phy",
+  "batch": "v2/phy_ch04",
+  "module": "3002",
+  "chapter": "chapter_04",
+  "also_modules": [
+   "3012"
+  ],
+  "misconception": "MC-PHY-129",
+  "quiz_options_using_it": 15,
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "kinetic"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3002/chapter_04/source.json#chapter.title",
+   "ar": "التطورات المهتزة",
+   "en": "Oscillating evolutions"
+  },
+  "misconception": {
+   "source_id": "v2/brain/misconceptions/phy.json#MC-PHY-129",
+   "misconception_id": "MC-PHY-129",
+   "skill_id": "P-OSC-02",
+   "mistake": {
+    "ar": "يخلط بين \\(\\omega_0\\) (rad/s) و \\(f_0\\) (Hz) و \\(T_0\\) (s): ينسى \\(2\\pi\\) أو يأخذ واحدا مكان الآخر",
+    "en": "mixes up ω0 (rad/s), f0 (Hz) and T0 (s): forgets the 2π or takes one for another"
+   },
+   "fix": {
+    "ar": "\\(\\omega_0 = 2\\pi f_0 = 2\\pi/T_0\\) و \\(f_0 = 1/T_0\\).",
+    "en": "ω0 = 2π f0 = 2π/T0 and f0 = 1/T0."
+   }
+  },
+  "skill": {
+   "source_id": "v2/brain/phy_ch04.json#skill_cards/P-OSC-02",
+   "skill_id": "P-OSC-02",
+   "short_title": {
+    "ar": "الدور والتواتر الذاتيان",
+    "en": "Natural period, frequency"
+   },
+   "key_idea": {
+    "ar": "T0 = 2π√(m/k) و ω0 = 2π/T0 = √(k/m) و f0 = 1/T0. الكتلة بالكيلوغرام. كتلة × 4 ⇒ دور × 2. من n اهتزازة خلال Δt: T0 = Δt/n، وعلى البيان بين قمتين متتاليتين.",
+    "en": "T0 = 2π√(m/k), ω0 = 2π/T0 = √(k/m), f0 = 1/T0. Mass in kg. Mass × 4 ⇒ period × 2. From n oscillations in Δt: T0 = Δt/n; on a graph, between two consecutive peaks."
+   },
+   "hint": {
+    "ar": "حوّل الغرام إلى كيلوغرام قبل الحساب.",
+    "en": "Convert grams to kilograms before computing."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "جسم كتلته 400 g مربوط بنابض k = 40 N/m. احسب T0 و f0.",
+     "en": "A 400 g body hangs on a spring k = 40 N/m. Find T0 and f0."
+    },
+    "steps": [
+     {
+      "ar": "m = 0,4 kg ⇒ T0 = 2π√(0,4/40) = 2π × 0,1 ≈ 0,628 s.",
+      "en": "m = 0.4 kg ⇒ T0 = 2π√(0.4/40) = 2π × 0.1 ≈ 0.628 s."
+     },
+     {
+      "ar": "f0 = 1/T0 ≈ 1,59 Hz.",
+      "en": "f0 = 1/T0 ≈ 1.59 Hz."
+     }
+    ],
+    "answer": {
+     "ar": "T0 ≈ 0,628 s ، f0 ≈ 1,59 Hz",
+     "en": "T0 ≈ 0.628 s; f0 ≈ 1.59 Hz"
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "v2/out/3002/chapter_04/extras.json#q_003",
+    "real_bac": false,
+    "prompt": {
+     "ar": "هزاز دوره الذاتي \\(T_0 = 0{,}2\\,\\mathrm{s}\\). نبضه الذاتي \\(\\omega_0\\) هو:",
+     "en": "An oscillator has a natural period T0 = 0.2 s. Its natural angular frequency ω0 is:"
+    },
+    "options": {
+     "ar": [
+      "\\(10\\pi\\,rad/s\\)",
+      "\\(0{,}4\\pi\\,rad/s\\)",
+      "\\(5\\,rad/s\\)"
+     ],
+     "en": [
+      "10π rad/s",
+      "0.4π rad/s",
+      "5 rad/s"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     1,
+     2
+    ],
+    "explanation": {
+     "ar": "\\(\\omega_0 = 2\\pi/T_0\\) (بكالوريا 2016).",
+     "en": "ω0 = 2π/T0 (bac 2016)."
+    }
+   },
+   {
+    "source_id": "v2/out/3002/chapter_04/extras.json#q_e12",
+    "real_bac": false,
+    "prompt": {
+     "ar": "هزاز دوره الذاتي \\(T_0 = 0{,}5\\,\\mathrm{s}\\). تواتره الذاتي \\(f_0\\):",
+     "en": "An oscillator has a natural period T0 = 0.5 s. Its natural frequency f0 is:"
+    },
+    "options": {
+     "ar": [
+      "\\(12{,}6\\,\\mathrm{Hz}\\)",
+      "\\(2\\,\\mathrm{Hz}\\)",
+      "\\(0{,}5\\,\\mathrm{Hz}\\)"
+     ],
+     "en": [
+      "12.6 Hz",
+      "2 Hz",
+      "0.5 Hz"
+     ]
+    },
+    "correct_index": 1,
+    "wrong_index_with_this_mistake": [
+     0,
+     2
+    ],
+    "explanation": {
+     "ar": "\\(f_0 = 1/T_0 = 2\\,\\mathrm{Hz}\\) (و 12,6 هي \\(\\omega_0\\) بـ rad/s).",
+     "en": "f0 = 1/T0 = 2 Hz (12.6 is ω0 in rad/s)."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/phy/bac_steps.json#3002/count/P-OSC-02",
+   "fact_en": "In our index of real bac papers for module 3002 (SE Physics, 2008-2026, 1327 scored questions in total), 4 scored questions use skill P-OSC-02, in 2 different years (2016-2019).",
+   "count": 4,
+   "total_scored_questions": 1327,
+   "years_with_skill": 2,
+   "first_year": 2016,
+   "last_year": 2019
+  },
+  "figures": [
+   {
+    "figure_id": "v2/out/3002/chapter_04/svg/ch04_bac2016_spring.svg",
+    "title_en": "ch04_bac2016_spring"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_04/svg/ch04_bac2017J_uc.svg",
+    "title_en": "ch04_bac2017J_uc"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_04/svg/ch04_bac2017S_rlc.svg",
+    "title_en": "ch04_bac2017S_rlc"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_04/svg/ch04_bac2019_uc.svg",
+    "title_en": "ch04_bac2019_uc"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_04/svg/ch04_damping.svg",
+    "title_en": "ch04_damping"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_04/svg/ch04_energy.svg",
+    "title_en": "ch04_energy"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_04/svg/ch04_regimes.svg",
+    "title_en": "ch04_regimes"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_04/svg/ch04_rlc_circuit.svg",
+    "title_en": "ch04_rlc_circuit"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_04/svg/ch04_simple_pendulum.svg",
+    "title_en": "ch04_simple_pendulum"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_04/svg/ch04_spring_forces.svg",
+    "title_en": "ch04_spring_forces"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_04/svg/ch04_xt_sine.svg",
+    "title_en": "ch04_xt_sine"
+   }
+  ]
+ }
+}

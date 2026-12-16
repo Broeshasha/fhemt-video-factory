@@ -1,0 +1,207 @@
+{
+ "job": {
+  "id": "KEY-3004-M-SEQ-03",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch05",
+  "module": "3004",
+  "chapter": "chapter_05",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-SEQ-03",
+  "bac_count": 30,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3004/chapter_05/source.json#chapter.title",
+   "ar": "المتتاليات العددية",
+   "en": "Numerical sequences"
+  },
+  "skill": {
+   "source_id": "v2/brain/math_ch05.json#skill_cards/M-SEQ-03",
+   "skill_id": "M-SEQ-03",
+   "short_title": {
+    "ar": "البرهان بالتراجع",
+    "en": "Proof by induction"
+   },
+   "key_idea": {
+    "ar": "خطوتان: التحقق من p(n₀)، ثم الوراثة: نفرض p(n) من أجل n كيفي ونبرهن p(n + 1). لحصر uₙ₊₁ = f(uₙ) مع f متزايدة: a < uₙ ≤ b ⇒ f(a) < uₙ₊₁ ≤ f(b)، ثم نقارن f(a) و f(b) بـ a و b.",
+    "en": "Two steps: check p(n₀), then heredity: assume p(n) for one arbitrary n and prove p(n + 1). To bound uₙ₊₁ = f(uₙ) with f increasing: a < uₙ ≤ b ⇒ f(a) < uₙ₊₁ ≤ f(b), then compare with a and b."
+   },
+   "hint": {
+    "ar": "ابدأ بالتحقق، ثم طبّق نفس العمليات على كل أطراف المتباينة.",
+    "en": "Start with the initial step, then apply the same operations to every side of the inequality."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "u₀ = 1 و uₙ₊₁ = √(uₙ + 6). برهن بالتراجع أن 0 < uₙ < 3 لكل n.",
+     "en": "u₀ = 1 and uₙ₊₁ = √(uₙ + 6). Prove by induction that 0 < uₙ < 3 for every n."
+    },
+    "steps": [
+     {
+      "ar": "التحقق: 0 < 1 < 3.",
+      "en": "Initial step: 0 < 1 < 3."
+     },
+     {
+      "ar": "الوراثة: 0 < uₙ < 3 ⇒ 6 < uₙ + 6 < 9 ⇒ √6 < uₙ₊₁ < 3.",
+      "en": "Heredity: 0 < uₙ < 3 ⇒ 6 < uₙ + 6 < 9 ⇒ √6 < uₙ₊₁ < 3."
+     },
+     {
+      "ar": "و √6 > 0، إذن 0 < uₙ₊₁ < 3.",
+      "en": "And √6 > 0, so 0 < uₙ₊₁ < 3."
+     }
+    ],
+    "answer": {
+     "ar": "0 < uₙ < 3 من أجل كل عدد طبيعي n.",
+     "en": "0 < uₙ < 3 for every natural number n."
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-161",
+    "misconception_id": "MC-MATH-161",
+    "skill_id": "M-SEQ-03",
+    "mistake": {
+     "ar": "يخطئ في بنية البرهان بالتراجع: يفرض p(n) لكل n، يهمل التحقق، أو يظن أن التحقق من بعض الحدود يكفي",
+     "en": "gets the structure of induction wrong: assumes p(n) for every n, skips the initial step, or thinks checking a few terms is enough"
+    },
+    "fix": {
+     "ar": "نتحقق من p(n₀)، ثم نفرض p(n) من أجل n واحد كيفي ونبرهن p(n + 1).",
+     "en": "Check p(n₀), then assume p(n) for ONE arbitrary n and prove p(n + 1)."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-162",
+    "misconception_id": "MC-MATH-162",
+    "skill_id": "M-SEQ-03",
+    "mistake": {
+     "ar": "يحوّل متباينة خطأ: ينسى عملية (الجذر، إضافة عدد) أو لا يقلب الترتيب عند تربيع أعداد سالبة أو الضرب في سالب",
+     "en": "transforms an inequality wrongly: forgets an operation (square root, adding a number) or does not reverse the order when squaring negatives or multiplying by a negative"
+    },
+    "fix": {
+     "ar": "طبّق كل عملية على كل الأطراف: الجمع و √ والضرب في موجب تحفظ الترتيب؛ الضرب في سالب وتربيع السوالب يقلبانه.",
+     "en": "Apply each operation to every side: adding, √ and multiplying by a positive keep the order; multiplying by a negative and squaring negatives reverse it."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/math/bac_steps.json#3004/count/M-SEQ-03",
+   "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 30 scored questions use skill M-SEQ-03, in 16 different years (2008-2026).",
+   "count": 30,
+   "total_scored_questions": 1140,
+   "years_with_skill": 16,
+   "first_year": 2008,
+   "last_year": 2026
+  },
+  "real_bac_item": [
+   {
+    "source_id": "v2/out/3004/chapter_05/practice.json#p_02",
+    "bac_id": null,
+    "source": {
+     "type": "bac",
+     "year": 2020,
+     "session": "june",
+     "stream": "SE",
+     "subject_no": 1,
+     "exercise": 3,
+     "question": "1",
+     "points": 1.0
+    },
+    "source_line": {},
+    "title": {
+     "ar": "📜 بكالوريا 2020 - علوم تجريبية - الموضوع الأول - التمرين 3 - السؤال 1 - (1 ن)",
+     "en": "📜 Bac 2020 (June) - Experimental Sciences - Subject 1 - Exercise 3 - Question 1 - (1 pts)"
+    },
+    "statement": {
+     "ar": "المتتالية العددية (uₙ) معرّفة بِـ : u₀ = α (α عدد حقيقي)، ومن أجل كل عدد طبيعي n : uₙ₊₁ = (3/4)uₙ − 1 .\nالسؤال: نفرض أنّ α = −4 . برهن بالتّراجع أنّه من أجل كل عدد طبيعي n : uₙ = −4 .",
+     "en": "u₀ = α (a real number) and uₙ₊₁ = (3/4)uₙ − 1.\nQuestion: Assume α = −4. Prove by induction that for every natural number n: uₙ = −4."
+    },
+    "parts": [
+     {
+      "points": 1.0,
+      "solution_steps": [
+       {
+        "ar": "التحقق: u₀ = α = −4.",
+        "en": "Initial step: u₀ = α = −4."
+       },
+       {
+        "ar": "نفرض uₙ = −4 ، إذن uₙ₊₁ = (3/4)(−4) − 1 = −3 − 1 = −4.",
+        "en": "Assume uₙ = −4, then uₙ₊₁ = (3/4)(−4) − 1 = −3 − 1 = −4."
+       },
+       {
+        "ar": "ومنه من أجل كل n من ℕ ، uₙ = −4 (متتالية ثابتة).",
+        "en": "Hence for every n in ℕ, uₙ = −4 (a constant sequence)."
+       },
+       {
+        "ar": "📋 الإجابة النموذجية (النص الرسمي): لدينا: u₀ = −4 ، من أجل n كيفي من ℕ نفرض أنّ: uₙ = −4 ، نجد: uₙ₊₁ = −4 ، بالتّالي من أجل كل n من ℕ : uₙ = −4 .",
+        "en": "📋 Official model answer (translated): We have u₀ = −4; for an arbitrary n in ℕ assume uₙ = −4, we find uₙ₊₁ = −4, therefore for every n in ℕ: uₙ = −4."
+       }
+      ],
+      "final_answer": {
+       "ar": "uₙ = −4 لكل n",
+       "en": "uₙ = −4 for every n"
+      }
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/doc_2022_s1_e3_lines.svg",
+    "title_en": "doc_2022_s1_e3_lines"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/doc_2025_s1_e2_curve.svg",
+    "title_en": "doc_2025_s1_e2_curve"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/doc_2026_s2_e3_curve.svg",
+    "title_en": "doc_2026_s2_e3_curve"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/fig_01_cobweb_2026s1.svg",
+    "title_en": "fig_01_cobweb_2026s1"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/fig_02_cobweb_2008.svg",
+    "title_en": "fig_02_cobweb_2008"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/fig_03_cobweb_2022.svg",
+    "title_en": "fig_03_cobweb_2022"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/fig_05_arith_geom.svg",
+    "title_en": "fig_05_arith_geom"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/fig_06_dominoes.svg",
+    "title_en": "fig_06_dominoes"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/fig_07_qn.svg",
+    "title_en": "fig_07_qn"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/fig_08_adjacent.svg",
+    "title_en": "fig_08_adjacent"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/fig_11_cobweb_2025.svg",
+    "title_en": "fig_11_cobweb_2025"
+   }
+  ]
+ }
+}

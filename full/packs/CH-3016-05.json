@@ -1,0 +1,287 @@
+{
+ "job": {
+  "id": "CH-3016-05",
+  "kind": "chapter",
+  "subject": "tech",
+  "batch": "tm/civ_ch05",
+  "module": "3016",
+  "chapter": "chapter_05",
+  "also_modules": [],
+  "example_skill": "T-CIV-05-01",
+  "styles": [
+   "whiteboard",
+   "math_motion",
+   "notebook"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   120
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3016/chapter_05/source.json#chapter.title",
+   "ar": "الخرسانة المسلحة: الشدّاد والعمود",
+   "en": "Reinforced concrete (BAEL): ties and columns"
+  },
+  "chapter_short_title": {
+   "ar": "الخرسانة المسلحة",
+   "en": "Reinforced concrete"
+  },
+  "skills_in_programme_order": [
+   {
+    "source_id": "tm/brain/civ_ch05.json#skill_cards/T-CIV-05-01",
+    "skill_id": "T-CIV-05-01",
+    "short_title": {
+     "ar": "الحالات الحدية والمواد",
+     "en": "Limit states, materials"
+    },
+    "key_idea": {
+     "ar": "ELU للمقاومة: Nu = 1.35G + 1.5Q و fsu = fe/γs. ELS للاستعمال: Nser = G + Q و σ̄st حسب التشققات: ضارة min{2/3 fe ; 110√(η·ft28)}، ضارة جدا min{1/2 fe ; 90√(η·ft28)}، مع ft28 = 0.6 + 0.06fc28.",
+     "en": "ELU for strength: Nu = 1.35G + 1.5Q and fsu = fe/γs. ELS for use: Nser = G + Q and σ̄st by cracking: harmful min{2/3 fe ; 110√(η·ft28)}, very harmful min{1/2 fe ; 90√(η·ft28)}, with ft28 = 0.6 + 0.06fc28."
+    }
+   },
+   {
+    "source_id": "tm/brain/civ_ch05.json#skill_cards/T-CIV-05-02",
+    "skill_id": "T-CIV-05-02",
+    "short_title": {
+     "ar": "تسليح الشدّاد",
+     "en": "Steel of a tie"
+    },
+    "key_idea": {
+     "ar": "الخرسانة المشدودة مهملة. Au = Nu/fsu و Aser = Nser/σ̄st ثم A = max(Au ; Aser). نختار من الجدول As ≥ A، ثم نتحقق من عدم الهشاشة As·fe ≥ B·ft28 بالمقطع الحقيقي.",
+     "en": "Tensioned concrete is ignored. Au = Nu/fsu and Aser = Nser/σ̄st, then A = max(Au ; Aser). Choose As ≥ A from the table, then check non-fragility As·fe ≥ B·ft28 with the real section."
+    }
+   },
+   {
+    "source_id": "tm/brain/civ_ch05.json#skill_cards/T-CIV-05-03",
+    "skill_id": "T-CIV-05-03",
+    "short_title": {
+     "ar": "تسليح العمود",
+     "en": "Steel of a column"
+    },
+    "key_idea": {
+     "ar": "lf = 0.7 l0، λ = 2√3·lf/a، α = 0.85/(1 + 0.2(λ/35)²)، Br = (a − 2)(b − 2). A = [Nu/α − Br·fc28/(0.9γb)]·γs/fe ثم Amin = max(4u ; 0.2%B) ≤ A ≤ 5%B.",
+     "en": "lf = 0.7 l0, λ = 2√3·lf/a, α = 0.85/(1 + 0.2(λ/35)²), Br = (a − 2)(b − 2). A = [Nu/α − Br·fc28/(0.9γb)]·γs/fe, then Amin = max(4u ; 0.2%B) ≤ A ≤ 5%B."
+    }
+   },
+   {
+    "source_id": "tm/brain/civ_ch05.json#skill_cards/T-CIV-05-04",
+    "skill_id": "T-CIV-05-04",
+    "short_title": {
+     "ar": "القضبان ورسم المقطع",
+     "en": "Bars and the sketch"
+    },
+    "key_idea": {
+     "ar": "As من الجدول ≥ A بعدد متناظر وقضيب في كل زاوية (يمكن مزج قطرين). الرسم: الأبعاد، التغليف c، nHAØ، الإطار Øt ≥ Øl/3 وماسك لقضبان المنتصف. محور القضيب على c + Øt + Øl/2 من الوجه.",
+     "en": "As from the table ≥ A, symmetric number, a bar in each corner (two diameters allowed). Sketch: dimensions, cover c, nHAØ, frame Øt ≥ Øl/3, a link for the middle bars. Bar axis at c + Øt + Øl/2 from the face."
+    }
+   },
+   {
+    "source_id": "tm/brain/civ_ch05.json#skill_cards/T-CIV-05-05",
+    "skill_id": "T-CIV-05-05",
+    "short_title": {
+     "ar": "الوحدات في التسليح",
+     "en": "Units for steel sections"
+    },
+    "key_idea": {
+     "ar": "A = N/σ: بالـ MN و MPa تخرج A بالـ m² فنضرب في 10⁴ لنحصل على cm². أو بالـ daN و daN/cm² مباشرة (1 MPa = 10 daN/cm²، 1 kN = 100 daN). في عدم الهشاشة نفس الوحدات في الطرفين.",
+     "en": "A = N/σ: in MN and MPa, A comes out in m², so multiply by 10⁴ for cm². Or in daN and daN/cm² directly (1 MPa = 10 daN/cm², 1 kN = 100 daN). In non-fragility use the same units on both sides."
+    }
+   }
+  ],
+  "bac_facts": [],
+  "one_worked_example": {
+   "source_id": "tm/brain/civ_ch05.json#skill_cards/T-CIV-05-01",
+   "skill_id": "T-CIV-05-01",
+   "short_title": {
+    "ar": "الحالات الحدية والمواد",
+    "en": "Limit states, materials"
+   },
+   "key_idea": {
+    "ar": "ELU للمقاومة: Nu = 1.35G + 1.5Q و fsu = fe/γs. ELS للاستعمال: Nser = G + Q و σ̄st حسب التشققات: ضارة min{2/3 fe ; 110√(η·ft28)}، ضارة جدا min{1/2 fe ; 90√(η·ft28)}، مع ft28 = 0.6 + 0.06fc28.",
+    "en": "ELU for strength: Nu = 1.35G + 1.5Q and fsu = fe/γs. ELS for use: Nser = G + Q and σ̄st by cracking: harmful min{2/3 fe ; 110√(η·ft28)}, very harmful min{1/2 fe ; 90√(η·ft28)}, with ft28 = 0.6 + 0.06fc28."
+   },
+   "hint": {
+    "ar": "اقرأ حالة التشققات أولا، وخذ الأصغر في σ̄st.",
+    "en": "Read the cracking case first, and take the min for σ̄st."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "fe = 400، η = 1.6، fc28 = 30، تشققات ضارة جدا. أوجد σ̄st.",
+     "en": "fe = 400, η = 1.6, fc28 = 30, very harmful cracking. Find σ̄st."
+    },
+    "steps": [
+     {
+      "ar": "ft28 = 0.6 + 0.06×30 = 2.4 MPa",
+      "en": "ft28 = 0.6 + 0.06×30 = 2.4 MPa"
+     },
+     {
+      "ar": "σ̄st = min{200 ; 90√(1.6×2.4)} = min{200 ; 176.36}",
+      "en": "σ̄st = min{200 ; 90√(1.6×2.4)} = min{200 ; 176.36}"
+     }
+    ],
+    "answer": {
+     "ar": "σ̄st = 176.36 MPa",
+     "en": "σ̄st = 176.36 MPa"
+    }
+   }
+  },
+  "real_bac_item": [
+   {
+    "source_id": "tm/out/3016/chapter_05/practice.json#p_r01",
+    "bac_id": "tciv2019_s1_a2",
+    "source": {
+     "type": "bac",
+     "bac_id": "tciv2019_s1_a2",
+     "year": 2019,
+     "session": "june",
+     "stream": "TM",
+     "option": "CIV",
+     "subject_no": 1,
+     "part": "applied mechanics",
+     "activity": 2,
+     "points": 5,
+     "index_block": "2019-S1-B2"
+    },
+    "source_line": {},
+    "title": {
+     "ar": "📜 بكالوريا 2019 - تقني رياضي (هندسة مدنية) - الموضوع الأول - الميكانيك المطبّقة، النشاط الثاني - (05 ن)",
+     "en": "📜 Bac 2019 - technical maths (civil engineering) - subject 1 - applied mechanics, activity 2 - (5 pts)"
+    },
+    "statement": {
+     "ar": "📜 بكالوريا 2019 - تقني رياضي (هندسة مدنية) - الموضوع الأول - الميكانيك المطبّقة، النشاط الثاني - (05 ن)\nالنّشاط الثّاني: دراسة شدّاد (05 نقاط)\nلدينا شدّاد (Tirant) من الخرسانة المسلحة ذو مقطع مربع طول ضلعه a = 35cm ، خاضع لتحريض الشّد البسيط .\nالمعطيات:\n▪ الحمولات الدائمة G = 0.25 MN\n▪ حمولات التشغيل Q = 0.15 MN\n▪ الفولاذ المستعمل: FeE400 ، η=1.6 ، γS = 1.15 ، الفولاذ عالي الالتحام HA.\n▪ مقاومة الخرسانة عند 28 يوما fc28 = 35MPa\n▪ حالة التشقّقات ضارّة جدّا.\nالعمل المطلوب:\n1) احسب مقطع التّسليح الطولي للشّداد.\n2) تحقّق من شرط عدم الهشاشة.\n3) اقترح رسما لمقطع تسليح الشّدّاد.\nتعطى العلاقات التالية:\nAsu = Nu / fsu\nAser = Nser / σ̄st\nAs = Max (Asu , Aser)\nA.fe ≥ B.ft28\nft28 = 0.6 + 0.06fc28\nNu = 1.35 G + 1.5Q\nNser = G + Q\nfsu = fe / γs\nσ̄st = Min(2/3 fe ; 110√(η.ft28))\nσ̄st = Min(1/2 fe ; 90√(η.ft28))\nجدول التسليح (أدناه)",
+     "en": "📜 Bac 2019 - technical maths (civil engineering) - subject 1 - applied mechanics, activity 2 - (5 pts)\n(English translation; the exam text is the Arabic one) Activity 2: study of a tie (5 points). We have a reinforced-concrete tie (tirant) with a square section of side a = 35 cm, in simple tension.\nData:\n▪ permanent loads G = 0.25 MN\n▪ operating (live) loads Q = 0.15 MN\n▪ steel used: FeE400, η = 1.6, γS = 1.15, high-bond steel HA.\n▪ concrete strength at 28 days fc28 = 35 MPa\n▪ cracking: very harmful.\nRequired work:\n1) Calculate the longitudinal reinforcement section of the tie.\n2) Check the non-fragility condition.\n3) Propose a sketch of the tie's reinforced section.\nThe following relations are given:\nAsu = Nu / fsu\nAser = Nser / σ̄st\nAs = Max (Asu , Aser)\nA·fe ≥ B·ft28\nft28 = 0.6 + 0.06fc28\nNu = 1.35 G + 1.5Q\nNser = G + Q\nfsu = fe / γs\nσ̄st = Min(2/3 fe ; 110√(η·ft28))\nσ̄st = Min(1/2 fe ; 90√(η·ft28))\nReinforcement table (below)"
+    },
+    "parts": [
+     {
+      "points": 4.0,
+      "solution_steps": [
+       {
+        "ar": "في حالة الحد النهائي الأخير ELU: Nu = 1.35G + 1.5Q → Nu = 1.35 × 0.25 + 1.5 × 0.15 ؛ Nu = 0.5625 MN (0,25 ن)",
+        "en": "Ultimate limit state ELU: Nu = 1.35G + 1.5Q → Nu = 1.35 × 0.25 + 1.5 × 0.15; Nu = 0.5625 MN (0.25 pt)"
+       },
+       {
+        "ar": "الشد البسيط ← مدار A ← εs = 10 ‰",
+        "en": "Simple tension ← pivot A ← εs = 10 ‰"
+       },
+       {
+        "ar": "fsu = Fe/γs → fsu = 400/1.15 = 347.82 MPa (0,25 ن)",
+        "en": "fsu = Fe/γs → fsu = 400/1.15 = 347.82 MPa (0.25 pt)"
+       },
+       {
+        "ar": "Asu = Nu/fsu → Asu = 5625/347.82 → Asu = 16.17 cm² (0,75 ن)",
+        "en": "Asu = Nu/fsu → Asu = 5625/347.82 → Asu = 16.17 cm² (0.75 pt)"
+       },
+       {
+        "ar": "في حالة الحد النهائي للتشغيل ELS: Nser = G + Q → Nser = 0.25 + 0.15 → Nser = 0.40 MN (0,25 ن)",
+        "en": "Serviceability limit state ELS: Nser = G + Q → Nser = 0.25 + 0.15 → Nser = 0.40 MN (0.25 pt)"
+       },
+       {
+        "ar": "التشققات ضارة جدا: ft28 = 0.6 + 0.06fc28 → ft28 = 0.6 + 0.06 × 35 → ft28 = 2.7 MPa (0,25 ن)",
+        "en": "Very harmful cracking: ft28 = 0.6 + 0.06fc28 → ft28 = 0.6 + 0.06 × 35 → ft28 = 2.7 MPa (0.25 pt)"
+       },
+       {
+        "ar": "σ̄st = Min(1/2 Fe ; 90√(η.ft28)) → σ̄st = Min(1/2 × 400 ; 90√(1.6 × 2.7)) ؛ σ̄st = Min(200 ; 187.07) → σ̄st = 187.07 MPa (0,5 ن)",
+        "en": "σ̄st = Min(1/2 Fe ; 90√(η·ft28)) → σ̄st = Min(1/2 × 400 ; 90√(1.6 × 2.7)); σ̄st = Min(200 ; 187.07) → σ̄st = 187.07 MPa (0.5 pt)"
+       },
+       {
+        "ar": "Aser = Nser/σ̄st → Aser = 4000/187.06 → Aser = 21.38 cm² (0,75 ن)",
+        "en": "Aser = Nser/σ̄st → Aser = 4000/187.06 → Aser = 21.38 cm² (0.75 pt)"
+       },
+       {
+        "ar": "المقطع النظري للتسليح: As = Max(Asu , Aser) → As = Max(16.17 ,21.38) ؛ As = 21.38 cm² (0,5 ن)",
+        "en": "Theoretical reinforcement section: As = Max(Asu, Aser) → As = Max(16.17, 21.38); As = 21.38 cm² (0.5 pt)"
+       },
+       {
+        "ar": "نختار من الجدول: 8 HA 20 → As = 25.13 cm² (0,5 ن)",
+        "en": "From the table we choose: 8 HA 20 → As = 25.13 cm² (0.5 pt)"
+       },
+       {
+        "ar": "📋 من التصحيح الرسمي (الإجابة النموذجية).",
+        "en": "📋 From the official key (model answer)."
+       }
+      ],
+      "final_answer": {
+       "ar": "Asu = 16.17 cm² ، Aser = 21.38 cm² ⇒ As = 21.38 cm² ⇒ 8HA20 (25.13 cm²)",
+       "en": "Asu = 16.17 cm², Aser = 21.38 cm² ⇒ As = 21.38 cm² ⇒ 8HA20 (25.13 cm²)"
+      }
+     },
+     {
+      "points": 0.5,
+      "solution_steps": [
+       {
+        "ar": "A.Fe ≥ B.ft28 → 25.13 × 400 ≥ (35 × 35) × 2.7 (0,25 ن)",
+        "en": "A·Fe ≥ B·ft28 → 25.13 × 400 ≥ (35 × 35) × 2.7 (0.25 pt)"
+       },
+       {
+        "ar": "10052 ≥ 3307.5 محققة (0,25 ن)",
+        "en": "10052 ≥ 3307.5: verified (0.25 pt)"
+       },
+       {
+        "ar": "📋 من التصحيح الرسمي (الإجابة النموذجية).",
+        "en": "📋 From the official key (model answer)."
+       }
+      ],
+      "final_answer": {
+       "ar": "10052 ≥ 3307.5: شرط عدم الهشاشة محقق",
+       "en": "10052 ≥ 3307.5: the non-fragility condition is met"
+      }
+     },
+     {
+      "points": 0.5,
+      "solution_steps": [
+       {
+        "ar": "رسم مقطع تسليح الشداد: مربع 35 × 35، 8HA20 (4 في الزوايا و 4 في منتصفات الأضلاع) وإطارات Ø8 - تقبل الاقتراحات الأخرى الصحيحة (0,5 ن)",
+        "en": "Sketch of the tie's reinforced section: square 35 × 35, 8HA20 (4 at the corners and 4 at mid-sides) and Ø8 ties - other correct proposals are accepted (0.5 pt)"
+       },
+       {
+        "ar": "📋 من التصحيح الرسمي (الإجابة النموذجية).",
+        "en": "📋 From the official key (model answer)."
+       }
+      ],
+      "final_answer": {
+       "ar": "مقطع 35 × 35 فيه 8HA20 مع إطار Ø8 (انظر رسم الإجابة النموذجية)",
+       "en": "35 × 35 section with 8HA20 and Ø8 ties (see the official key sketch)"
+      }
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "figure_id": "tm/out/3016/chapter_05/svg/civ_2019_s1_a2_key.svg",
+    "title_en": "civ_2019_s1_a2_key"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_05/svg/civ_2023_s2_a2_key.svg",
+    "title_en": "civ_2023_s2_a2_key"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_05/svg/civ_2025_s1_a2_key.svg",
+    "title_en": "civ_2025_s1_a2_key"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_05/svg/civ_2026_s2_a2_key.svg",
+    "title_en": "civ_2026_s2_a2_key"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_05/svg/civ_ch05_column.svg",
+    "title_en": "civ_ch05_column"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_05/svg/civ_ch05_layouts.svg",
+    "title_en": "civ_ch05_layouts"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_05/svg/civ_ch05_section.svg",
+    "title_en": "civ_ch05_section"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_05/svg/civ_ch05_tie.svg",
+    "title_en": "civ_ch05_tie"
+   }
+  ]
+ }
+}

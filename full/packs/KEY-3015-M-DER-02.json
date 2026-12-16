@@ -1,0 +1,243 @@
+{
+ "job": {
+  "id": "KEY-3015-M-DER-02",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch01",
+  "module": "3015",
+  "chapter": "chapter_01",
+  "also_modules": [],
+  "skill": "M-DER-02",
+  "bac_count": 27,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3015/chapter_01/source.json#chapter.title",
+   "ar": "الدوال العددية: الاشتقاقية والاستمرارية",
+   "en": "Numerical functions: differentiability and continuity"
+  },
+  "skill": {
+   "source_id": "tm/brain/tm_ch01.json#skill_cards/M-DER-02",
+   "skill_id": "M-DER-02",
+   "short_title": {
+    "ar": "المماس",
+    "en": "Tangent line"
+   },
+   "key_idea": {
+    "ar": "المماس لمنحنى f في النقطة ذات الفاصلة a: y = f′(a)(x − a) + f(a). مماس يوازي مستقيما ميله m: نحل f′(x) = m. التقريب التآلفي: f(a + h) ≈ f(a) + h f′(a) لما h صغير.",
+    "en": "Tangent to the curve of f at the point of abscissa a: y = f′(a)(x − a) + f(a). Tangent parallel to a line of slope m: solve f′(x) = m. Affine approximation: f(a + h) ≈ f(a) + h f′(a) for small h."
+   },
+   "hint": {
+    "ar": "احسب f(a) و f′(a) أولا، ثم عوّض في y = f′(a)(x − a) + f(a).",
+    "en": "First compute f(a) and f′(a), then substitute into y = f′(a)(x − a) + f(a)."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "f(x) = 1 + 2 ln x / x. اكتب معادلة المماس في النقطة ذات الفاصلة 1.",
+     "en": "f(x) = 1 + 2 ln x / x. Write the tangent at the point of abscissa 1."
+    },
+    "steps": [
+     {
+      "ar": "f(1) = 1 + 0 = 1.",
+      "en": "f(1) = 1 + 0 = 1."
+     },
+     {
+      "ar": "f′(x) = 2(1 − ln x)/x² إذن f′(1) = 2.",
+      "en": "f′(x) = 2(1 − ln x)/x², so f′(1) = 2."
+     },
+     {
+      "ar": "y = 2(x − 1) + 1.",
+      "en": "y = 2(x − 1) + 1."
+     }
+    ],
+    "answer": {
+     "ar": "y = 2x − 1",
+     "en": "y = 2x − 1"
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-077",
+    "misconception_id": "MC-MATH-077",
+    "skill_id": "M-DER-02",
+    "mistake": {
+     "ar": "يخلط ميل المماس f′(a) مع الترتيبة f(a) أو الفاصلة a",
+     "en": "mixes up the slope f′(a) with the ordinate f(a) or the abscissa a"
+    },
+    "fix": {
+     "ar": "الميل = f′(a)؛ و f(a) هي ترتيبة النقطة.",
+     "en": "Slope = f′(a); f(a) is the ordinate of the point."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-078",
+    "misconception_id": "MC-MATH-078",
+    "skill_id": "M-DER-02",
+    "mistake": {
+     "ar": "لمماس يوازي مستقيما (ميله m) يحل معادلة خاطئة أو يحتفظ بحل واحد فقط",
+     "en": "for a tangent parallel to a line (slope m), solves the wrong equation or keeps only one solution"
+    },
+    "fix": {
+     "ar": "حل f′(x) = m واحتفظ بكل الحلول التي تنتمي إلى مجال التعريف.",
+     "en": "Solve f′(x) = m and keep every solution in the domain."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-079",
+    "misconception_id": "MC-MATH-079",
+    "skill_id": "M-DER-02",
+    "mistake": {
+     "ar": "في التقريب التآلفي يستعمل ميلا خاطئا أو ينسى إضافة f(a)",
+     "en": "affine approximation: uses a wrong slope or forgets to add f(a)"
+    },
+    "fix": {
+     "ar": "f(a + h) ≈ f(a) + h·f′(a).",
+     "en": "f(a + h) ≈ f(a) + h·f′(a)."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-T001",
+    "misconception_id": "MC-MATH-T001",
+    "skill_id": "M-DER-02",
+    "mistake": {
+     "ar": "يحسب f(x₀) بخطأ في الإشارة أو بحذف حد، فيكون للمماس معامل التوجيه الصحيح لكن الترتيب إلى المبدأ خاطئ",
+     "en": "computes f(x₀) with a sign slip or a lost term, so the tangent has the right slope but the wrong intercept"
+    },
+    "fix": {
+     "ar": "احسب f(x₀) من عبارة f نفسها (لا من f′) ثم اكتب y = f′(x₀)(x − x₀) + f(x₀)",
+     "en": "compute f(x₀) from f itself (not from f′), then write y = f′(x₀)(x − x₀) + f(x₀)"
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "tm/brain/math/bac_steps.json#3015/count/M-DER-02",
+   "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 27 scored questions use skill M-DER-02, in 9 different years (2018-2026).",
+   "count": 27,
+   "total_scored_questions": 494,
+   "years_with_skill": 9,
+   "first_year": 2018,
+   "last_year": 2026
+  },
+  "real_bac_item": [
+   {
+    "source_id": "tm/out/3015/chapter_01/practice.json#tp_04",
+    "bac_id": null,
+    "source": {
+     "type": "bac",
+     "year": 2022,
+     "session": "june",
+     "stream": "TM",
+     "subject_no": 1,
+     "exercise": 4,
+     "question": "3جـ",
+     "points": 0.5
+    },
+    "source_line": {},
+    "title": {
+     "ar": "📜 بكالوريا 2022 - تقني رياضي - الموضوع الأول - التمرين 4 - السؤال 3جـ - (0,5 ن)",
+     "en": "📜 Bac 2022 (June) - Technical Maths stream - Subject 1 - Exercise 4 - Question 3.c - (0.5 pts)"
+    },
+    "statement": {
+     "ar": "f الدّالة العددية المعرّفة على المجال ]0;+∞[ بـ : f(x) = 1 + (x − 1)ln x (C_f) تمثيلها البياني في المستوي المنسوب إلى المعلم المتعامد المتجانس (O, i⃗; j⃗) حيث ‖i⃗‖ = 2cm\nh الدّالة العددية المعرّفة على ]0;+∞[ كما يلي : h(x) = x − 2 + ln x\nمعطى: من الأسئلة السابقة: f′(x) = ln x + (x − 1)/x و ln(α) = 2 − α.\nالسؤال: بيّن أنّ y = ((−α² + 3α − 1)/α) x معادلة لـ (T) مماس (C_f) في النقطة ذات الفاصلة α",
+     "en": "f is the numerical function defined on the interval ]0;+∞[ by: f(x) = 1 + (x − 1)ln x. (C_f) is its graph in the plane with an orthonormal frame (O, i⃗; j⃗) where ‖i⃗‖ = 2 cm.\nh is the numerical function defined on ]0;+∞[ by: h(x) = x − 2 + ln x\nGiven: from the previous questions: f′(x) = ln x + (x − 1)/x and ln(α) = 2 − α.\nQuestion: Show that y = ((−α² + 3α − 1)/α)x is an equation of (T), the tangent to (C_f) at the point with abscissa α"
+    },
+    "parts": [
+     {
+      "points": 0.5,
+      "solution_steps": [
+       {
+        "ar": "(T): y = f′(α)(x − α) + f(α).",
+        "en": "(T): y = f′(α)(x − α) + f(α)."
+       },
+       {
+        "ar": "f′(α) = ln α + (α − 1)/α = 2 − α + (α − 1)/α = (−α² + 3α − 1)/α.",
+        "en": "f′(α) = ln α + (α − 1)/α = 2 − α + (α − 1)/α = (−α² + 3α − 1)/α."
+       },
+       {
+        "ar": "f(α) = 1 + (α − 1)ln α = 1 + (α − 1)(2 − α) = −α² + 3α − 1.",
+        "en": "f(α) = 1 + (α − 1)ln α = 1 + (α − 1)(2 − α) = −α² + 3α − 1."
+       },
+       {
+        "ar": "y = ((−α² + 3α − 1)/α)x − (−α² + 3α − 1) + (−α² + 3α − 1) = ((−α² + 3α − 1)/α)x. (0,5 ن)",
+        "en": "y = ((−α² + 3α − 1)/α)x − (−α² + 3α − 1) + (−α² + 3α − 1) = ((−α² + 3α − 1)/α)x. (0.5 pt)"
+       },
+       {
+        "ar": "📋 الإجابة النموذجية (النص الرسمي): y = f′(α)(x − α) + f(α) = (ln α + (α − 1)/α)(x − α) + 1 + (α − 1)ln α ، (T): y = ((−α² + 3α − 1)/α)x",
+        "en": "📋 Official model answer (translated): y = f′(α)(x − α) + f(α) = (ln α + (α − 1)/α)(x − α) + 1 + (α − 1)ln α, (T): y = ((−α² + 3α − 1)/α)x"
+       }
+      ],
+      "final_answer": {
+       "ar": "(T): y = ((−α² + 3α − 1)/α)x",
+       "en": "(T): y = ((−α² + 3α − 1)/α)x"
+      }
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/card_01_tangent_x2.svg",
+    "title_en": "card_01_tangent_x2"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/card_02_x3.svg",
+    "title_en": "card_02_x3"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_01_continuity.svg",
+    "title_en": "fig_01_continuity"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_02_one_sided.svg",
+    "title_en": "fig_02_one_sided"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_03_extension.svg",
+    "title_en": "fig_03_extension"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_04_vertical_half_tangent.svg",
+    "title_en": "fig_04_vertical_half_tangent"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_05_ivt.svg",
+    "title_en": "fig_05_ivt"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_06_two_roots.svg",
+    "title_en": "fig_06_two_roots"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_07_two_tangents.svg",
+    "title_en": "fig_07_two_tangents"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_08_corner_point.svg",
+    "title_en": "fig_08_corner_point"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_09_half_tangent_h.svg",
+    "title_en": "fig_09_half_tangent_h"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_11_extrema.svg",
+    "title_en": "fig_11_extrema"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_13_inflection.svg",
+    "title_en": "fig_13_inflection"
+   }
+  ]
+ }
+}

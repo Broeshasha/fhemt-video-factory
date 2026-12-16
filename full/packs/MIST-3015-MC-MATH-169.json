@@ -1,0 +1,172 @@
+{
+ "job": {
+  "id": "MIST-3015-MC-MATH-169",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "tm/tm_ch05",
+  "module": "3015",
+  "chapter": "chapter_05",
+  "also_modules": [],
+  "misconception": "MC-MATH-169",
+  "quiz_options_using_it": 24,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3015/chapter_05/source.json#chapter.title",
+   "ar": "المتتاليات العددية",
+   "en": "Numerical sequences"
+  },
+  "misconception": {
+   "source_id": "tm/brain/misconceptions/math.json#MC-MATH-169",
+   "misconception_id": "MC-MATH-169",
+   "skill_id": "M-SEQ-06",
+   "mistake": {
+    "ar": "يخطئ في نهاية qⁿ: يظن qⁿ → q أو 1 أو +∞ لما |q| < 1، أو أن (−1)ⁿ أو (−2)ⁿ لها نهاية",
+    "en": "gets lim qⁿ wrong: thinks qⁿ → q, 1 or +∞ for |q| < 1, or that (−1)ⁿ or (−2)ⁿ has a limit"
+   },
+   "fix": {
+    "ar": "|q| < 1: qⁿ → 0؛ q > 1: +∞؛ q ≤ −1: لا نهاية؛ q = 1: 1.",
+    "en": "|q| < 1: qⁿ → 0; q > 1: +∞; q ≤ −1: no limit; q = 1: 1."
+   }
+  },
+  "skill": {
+   "source_id": "tm/brain/tm_ch05.json#skill_cards/M-SEQ-06",
+   "skill_id": "M-SEQ-06",
+   "short_title": {
+    "ar": "نهاية qⁿ",
+    "en": "Limit of qⁿ"
+   },
+   "key_idea": {
+    "ar": "−1 < q < 1: qⁿ → 0؛ q > 1: qⁿ → +∞؛ q ≤ −1: لا نهاية؛ q = 1: 1. المتتالية aqⁿ مع q > 1 تأخذ إشارة a. لمتتالية صريحة نستعمل العمليات على النهايات.",
+    "en": "−1 < q < 1: qⁿ → 0; q > 1: qⁿ → +∞; q ≤ −1: no limit; q = 1: 1. With q > 1, aqⁿ takes the sign of a. For an explicit sequence use the operations on limits."
+   },
+   "hint": {
+    "ar": "حدد موضع q بالنسبة إلى −1 و 1 أولا.",
+    "en": "Place q with respect to −1 and 1 first."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "uₙ = 4 − 3(2/5)ⁿ. احسب lim_{n→+∞} uₙ.",
+     "en": "uₙ = 4 − 3(2/5)ⁿ. Compute lim_{n→+∞} uₙ."
+    },
+    "steps": [
+     {
+      "ar": "−1 < 2/5 < 1 إذن (2/5)ⁿ → 0.",
+      "en": "−1 < 2/5 < 1, so (2/5)ⁿ → 0."
+     },
+     {
+      "ar": "uₙ → 4 − 3 × 0 = 4.",
+      "en": "uₙ → 4 − 3 × 0 = 4."
+     }
+    ],
+    "answer": {
+     "ar": "lim uₙ = 4.",
+     "en": "lim uₙ = 4."
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "tm/out/3015/chapter_05/extras.json#q_025",
+    "real_bac": false,
+    "prompt": {
+     "ar": "lim_{n→+∞} 3(10/11)ⁿ =",
+     "en": "lim_{n→+∞} 3(10/11)ⁿ ="
+    },
+    "options": {
+     "ar": [
+      "3",
+      "0",
+      "10/11",
+      "+∞"
+     ],
+     "en": [
+      "3",
+      "0",
+      "10/11",
+      "+∞"
+     ]
+    },
+    "correct_index": 1,
+    "wrong_index_with_this_mistake": [
+     0,
+     2,
+     3
+    ],
+    "explanation": {
+     "ar": "−1 < 10/11 < 1.",
+     "en": "−1 < 10/11 < 1."
+    }
+   },
+   {
+    "source_id": "tm/out/3015/chapter_05/extras.json#q_026",
+    "real_bac": false,
+    "prompt": {
+     "ar": "lim_{n→+∞} (−1/3)ⁿ =",
+     "en": "lim_{n→+∞} (−1/3)ⁿ ="
+    },
+    "options": {
+     "ar": [
+      "−∞",
+      "1",
+      "غير موجودة",
+      "0"
+     ],
+     "en": [
+      "−∞",
+      "1",
+      "does not exist",
+      "0"
+     ]
+    },
+    "correct_index": 3,
+    "wrong_index_with_this_mistake": [
+     0,
+     1,
+     2
+    ],
+    "explanation": {
+     "ar": "−1 < −1/3 < 1: النهاية 0.",
+     "en": "−1 < −1/3 < 1: the limit is 0."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "tm/brain/math/bac_steps.json#3015/count/M-SEQ-06",
+   "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 10 scored questions use skill M-SEQ-06, in 6 different years (2018-2025).",
+   "count": 10,
+   "total_scored_questions": 494,
+   "years_with_skill": 6,
+   "first_year": 2018,
+   "last_year": 2025
+  },
+  "figures": [
+   {
+    "figure_id": "tm/out/3015/chapter_05/svg/fig_01_cobweb_2023.svg",
+    "title_en": "fig_01_cobweb_2023"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_05/svg/fig_04_arith_geom.svg",
+    "title_en": "fig_04_arith_geom"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_05/svg/fig_05_dominoes.svg",
+    "title_en": "fig_05_dominoes"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_05/svg/fig_07_qn.svg",
+    "title_en": "fig_07_qn"
+   }
+  ]
+ }
+}

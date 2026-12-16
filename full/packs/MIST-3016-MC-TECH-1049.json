@@ -1,0 +1,205 @@
+{
+ "job": {
+  "id": "MIST-3016-MC-TECH-1049",
+  "kind": "mistake",
+  "subject": "tech",
+  "batch": "tm/civ_ch07",
+  "module": "3016",
+  "chapter": "chapter_07",
+  "also_modules": [],
+  "misconception": "MC-TECH-1049",
+  "quiz_options_using_it": 10,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3016/chapter_07/source.json#chapter.title",
+   "ar": "الطبوغرافيا: السمت، الإحداثيات، المساحات، المراقبة",
+   "en": "Topography: bearings, coordinates, areas, monitoring"
+  },
+  "misconception": {
+   "source_id": "tm/brain/misconceptions/tech.json#MC-TECH-1049",
+   "misconception_id": "MC-TECH-1049",
+   "skill_id": "T-CIV-07-03",
+   "mistake": {
+    "ar": "يخطئ في قاعدة المساحة (ينسى ½ أو القيمة المطلقة، أو يضرب Xn في Yn)",
+    "en": "Gets the area rule wrong (forgets ½ or the absolute value, or multiplies Xn by Yn)"
+   },
+   "fix": {
+    "ar": "S = ½ |Σ Xn(Yn−1 − Yn+1)|",
+    "en": "S = ½ |Σ Xn(Yn−1 − Yn+1)|"
+   }
+  },
+  "skill": {
+   "source_id": "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-03",
+   "skill_id": "T-CIV-07-03",
+   "short_title": {
+    "ar": "المساحة بالإحداثيات القائمة",
+    "en": "Area by coordinates"
+   },
+   "key_idea": {
+    "ar": "S = ½ |Σ Xn(Yn−1 − Yn+1)|: الرؤوس بالترتيب حول المضلع، قبل الأول الأخير وبعد الأخير الأول. القيمة المطلقة والنصف. مساحة جزء: مباشرة أو بالطرح من الكلية. الوحدة m².",
+    "en": "S = ½ |Σ Xn(Yn−1 − Yn+1)|: vertices in order, before the first comes the last, after the last the first. Absolute value and half. A part: directly or by subtraction from the total. Unit m²."
+   },
+   "hint": {
+    "ar": "اكتب جدولا: Xn ، Yn−1 − Yn+1 ، الجداء.",
+    "en": "Make a table: Xn, Yn−1 − Yn+1, product."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "المضلع (0 ; 0) ، (0 ; 40) ، (50 ; 40) ، (60 ; 0). أوجد S.",
+     "en": "Polygon (0; 0), (0; 40), (50; 40), (60; 0). Find S."
+    },
+    "steps": [
+     {
+      "ar": "الحدود: 0 ، 0 ، 50 × 40 = 2000 ، 60 × 40 = 2400",
+      "en": "Terms: 0, 0, 50 × 40 = 2000, 60 × 40 = 2400"
+     },
+     {
+      "ar": "Σ = 4400 ⇒ S = 4400/2",
+      "en": "Σ = 4400 ⇒ S = 4400/2"
+     }
+    ],
+    "answer": {
+     "ar": "S = 2200 m²",
+     "en": "S = 2200 m²"
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "tm/out/3016/chapter_07/extras.json#q_c01",
+    "real_bac": false,
+    "prompt": {
+     "ar": "ما قاعدة المساحة بالإحداثيات القائمة؟",
+     "en": "What is the area rule by cartesian coordinates?"
+    },
+    "options": {
+     "ar": [
+      "S = ½ Σ Xn·Yn",
+      "S = ½ |Σ Xn(Yn−1 − Yn+1)|",
+      "S = |Σ Xn(Yn−1 − Yn+1)|"
+     ],
+     "en": [
+      "S = ½ Σ Xn·Yn",
+      "S = ½ |Σ Xn(Yn−1 − Yn+1)|",
+      "S = |Σ Xn(Yn−1 − Yn+1)|"
+     ]
+    },
+    "correct_index": 1,
+    "wrong_index_with_this_mistake": [
+     2,
+     0
+    ],
+    "explanation": {
+     "ar": "نصف القيمة المطلقة للمجموع Σ Xn(Yn−1 − Yn+1).",
+     "en": "Half the absolute value of the sum Σ Xn(Yn−1 − Yn+1)."
+    }
+   },
+   {
+    "source_id": "tm/out/3016/chapter_07/extras.json#q_c03",
+    "real_bac": false,
+    "prompt": {
+     "ar": "المضلع 1(0 ; 0) ، 2(0 ; 40) ، 3(50 ; 40) ، 4(60 ; 0). ما مساحته؟",
+     "en": "Polygon 1(0; 0), 2(0; 40), 3(50; 40), 4(60; 0). What is its area?"
+    },
+    "options": {
+     "ar": [
+      "4400 m²",
+      "200 m²",
+      "2200 m²"
+     ],
+     "en": [
+      "4400 m²",
+      "200 m²",
+      "2200 m²"
+     ]
+    },
+    "correct_index": 2,
+    "wrong_index_with_this_mistake": [
+     0
+    ],
+    "explanation": {
+     "ar": "Σ = 0 + 0 + 2000 + 2400 = 4400 ⇒ S = 2200 m².",
+     "en": "Σ = 0 + 0 + 2000 + 2400 = 4400 ⇒ S = 2200 m²."
+    }
+   }
+  ],
+  "bac_fact": null,
+  "figures": [
+   {
+    "figure_id": "tm/out/3016/chapter_07/svg/civ_2018_s1_a3_fig1.svg",
+    "title_en": "civ_2018_s1_a3_fig1"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_07/svg/civ_2018_s2_a3_fig3.svg",
+    "title_en": "civ_2018_s2_a3_fig3"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_07/svg/civ_2019_s1_a3_fig2.svg",
+    "title_en": "civ_2019_s1_a3_fig2"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_07/svg/civ_2019_s2_a3_fig3.svg",
+    "title_en": "civ_2019_s2_a3_fig3"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_07/svg/civ_2020_s1_a3_fig2.svg",
+    "title_en": "civ_2020_s1_a3_fig2"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_07/svg/civ_2021_s1_a3_fig3.svg",
+    "title_en": "civ_2021_s1_a3_fig3"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_07/svg/civ_2021_s2_a3_fig3.svg",
+    "title_en": "civ_2021_s2_a3_fig3"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_07/svg/civ_2022_s1_a3_fig4.svg",
+    "title_en": "civ_2022_s1_a3_fig4"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_07/svg/civ_2023_s2_a3_fig3.svg",
+    "title_en": "civ_2023_s2_a3_fig3"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_07/svg/civ_2024_s1_a4_fig5.svg",
+    "title_en": "civ_2024_s1_a4_fig5"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_07/svg/civ_2025_s1_a3_fig3.svg",
+    "title_en": "civ_2025_s1_a3_fig3"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_07/svg/civ_2026_s1_a3_fig3.svg",
+    "title_en": "civ_2026_s1_a3_fig3"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_07/svg/civ_ch07_bearing.svg",
+    "title_en": "civ_ch07_bearing"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_07/svg/civ_ch07_level.svg",
+    "title_en": "civ_ch07_level"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_07/svg/civ_ch07_plumb.svg",
+    "title_en": "civ_ch07_plumb"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_07/svg/civ_ch07_polar.svg",
+    "title_en": "civ_ch07_polar"
+   }
+  ]
+ }
+}

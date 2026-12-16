@@ -1,0 +1,195 @@
+{
+ "job": {
+  "id": "KEY-3015-M-SEQ-04",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch05",
+  "module": "3015",
+  "chapter": "chapter_05",
+  "also_modules": [],
+  "skill": "M-SEQ-04",
+  "bac_count": 14,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3015/chapter_05/source.json#chapter.title",
+   "ar": "المتتاليات العددية",
+   "en": "Numerical sequences"
+  },
+  "skill": {
+   "source_id": "tm/brain/tm_ch05.json#skill_cards/M-SEQ-04",
+   "skill_id": "M-SEQ-04",
+   "short_title": {
+    "ar": "اتجاه تغير متتالية",
+    "en": "Direction of variation"
+   },
+   "key_idea": {
+    "ar": "ندرس إشارة uₙ₊₁ − uₙ (نحلل f(uₙ) − uₙ ونستعمل حصر uₙ)، أو نقارن uₙ₊₁/uₙ بـ 1 لما الحدود موجبة. f متزايدة لا تكفي: اتجاه (uₙ) يتعلق بـ u₀ و u₁. مثال مضاد بثلاثة حدود ينفي الرتابة.",
+    "en": "Study the sign of uₙ₊₁ − uₙ (factor f(uₙ) − uₙ and use the bounds of uₙ), or compare uₙ₊₁/uₙ with 1 for positive terms. An increasing f is not enough: the direction depends on u₀ and u₁. Three terms can deny monotony."
+   },
+   "hint": {
+    "ar": "احسب uₙ₊₁ − uₙ واكتبه جداء عوامل إشارتها معلومة.",
+    "en": "Compute uₙ₊₁ − uₙ and write it as a product of factors with known signs."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "uₙ₊₁ = (1/2)uₙ + 1/3 و uₙ > 2/3 لكل n. ادرس اتجاه تغير (uₙ).",
+     "en": "uₙ₊₁ = (1/2)uₙ + 1/3 and uₙ > 2/3 for every n. Study the direction of variation of (uₙ)."
+    },
+    "steps": [
+     {
+      "ar": "uₙ₊₁ − uₙ = −(1/2)uₙ + 1/3 = −(1/2)(uₙ − 2/3).",
+      "en": "uₙ₊₁ − uₙ = −(1/2)uₙ + 1/3 = −(1/2)(uₙ − 2/3)."
+     },
+     {
+      "ar": "uₙ − 2/3 > 0 إذن الفرق < 0.",
+      "en": "uₙ − 2/3 > 0, so the difference is < 0."
+     }
+    ],
+    "answer": {
+     "ar": "(uₙ) متناقصة تماما.",
+     "en": "(uₙ) is strictly decreasing."
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-156",
+    "misconception_id": "MC-MATH-156",
+    "skill_id": "M-SEQ-04",
+    "mistake": {
+     "ar": "يظن أن f متزايدة تعطي (uₙ) متزايدة (أو f متناقصة تعطي (uₙ) متناقصة) لما uₙ₊₁ = f(uₙ)",
+     "en": "thinks an increasing f makes (uₙ) increasing (or a decreasing f makes it decreasing) when uₙ₊₁ = f(uₙ)"
+    },
+    "fix": {
+     "ar": "f متزايدة: (uₙ) رتيبة واتجاهها يتعلق بمقارنة u₀ و u₁؛ f متناقصة: حلزون (ليست رتيبة). ادرس uₙ₊₁ − uₙ.",
+     "en": "Increasing f: (uₙ) is monotonic, its direction depends on u₀ vs u₁; decreasing f: a spiral (not monotonic). Study uₙ₊₁ − uₙ."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-163",
+    "misconception_id": "MC-MATH-163",
+    "skill_id": "M-SEQ-04",
+    "mistake": {
+     "ar": "يستنتج اتجاه التغير من إشارة خاطئة (إشارة uₙ أو f، أو يقرأ فرقا موجبا على أنه تناقص)",
+     "en": "deduces the direction of variation from the wrong sign (sign of uₙ or of f, or reads a positive difference as decreasing)"
+    },
+    "fix": {
+     "ar": "uₙ₊₁ − uₙ > 0 ⇒ متزايدة؛ < 0 ⇒ متناقصة. استعمل حصر uₙ لإيجاد إشارة الفرق.",
+     "en": "uₙ₊₁ − uₙ > 0 ⇒ increasing; < 0 ⇒ decreasing. Use the bounds of uₙ to get the sign of the difference."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-164",
+    "misconception_id": "MC-MATH-164",
+    "skill_id": "M-SEQ-04",
+    "mistake": {
+     "ar": "يقارن uₙ₊₁/uₙ بـ 0 بدل 1، أو يستعمل النسبة مع حدود غير معلومة الإشارة",
+     "en": "compares uₙ₊₁/uₙ with 0 instead of 1, or uses the ratio when the sign of the terms is unknown"
+    },
+    "fix": {
+     "ar": "حدود موجبة: uₙ₊₁/uₙ < 1 ⇒ متناقصة، > 1 ⇒ متزايدة.",
+     "en": "Positive terms: uₙ₊₁/uₙ < 1 ⇒ decreasing, > 1 ⇒ increasing."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-165",
+    "misconception_id": "MC-MATH-165",
+    "skill_id": "M-SEQ-04",
+    "mistake": {
+     "ar": "يظن أن متتالية تصعد ثم تنزل رتيبة، أو يصف متتالية رتيبة بأنها ثابتة أو غير رتيبة دون حساب",
+     "en": "thinks a sequence that goes up then down is monotonic, or calls a monotonic sequence constant / not monotonic without computing"
+    },
+    "fix": {
+     "ar": "u₀ < u₁ و u₁ > u₂ يكفيان لنفي الرتابة؛ لإثباتها ادرس إشارة uₙ₊₁ − uₙ لكل n.",
+     "en": "u₀ < u₁ and u₁ > u₂ are enough to deny monotony; to prove it, study the sign of uₙ₊₁ − uₙ for every n."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "tm/brain/math/bac_steps.json#3015/count/M-SEQ-04",
+   "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 14 scored questions use skill M-SEQ-04, in 7 different years (2018-2026).",
+   "count": 14,
+   "total_scored_questions": 494,
+   "years_with_skill": 7,
+   "first_year": 2018,
+   "last_year": 2026
+  },
+  "real_bac_item": [
+   {
+    "source_id": "tm/out/3015/chapter_05/practice.json#tp_02",
+    "bac_id": null,
+    "source": {
+     "type": "bac",
+     "year": 2025,
+     "session": "june",
+     "stream": "TM",
+     "subject_no": 1,
+     "exercise": 2,
+     "question": "1جـ",
+     "points": 0.5
+    },
+    "source_line": {},
+    "title": {
+     "ar": "📜 بكالوريا 2025 - تقني رياضي - الموضوع الأول - التمرين 2 - السؤال 1جـ - (0,5 ن)",
+     "en": "📜 Bac 2025 (June) - Technical Maths stream - Subject 1 - Exercise 2 - Question 1.c - (0.5 pts)"
+    },
+    "statement": {
+     "ar": "(uₙ) المتتالية العددية المعرّفة بـ: u₀ = e² ومن أجل كلّ عدد طبيعي n ، uₙ₊₁ = 2√uₙ\nمعطى: السؤال 1ب أعطى: من أجل كل n ، 4 < uₙ ≤ e².\nالسؤال: ادرس اتّجاه تغيّر المتتالية (uₙ)",
+     "en": "(uₙ) is the numerical sequence defined by: u₀ = e² and, for every natural number n, uₙ₊₁ = 2√uₙ.\nGiven: Question 1.b gave: for every n, 4 < uₙ ≤ e².\nQuestion: Study the direction of variation of the sequence (uₙ)"
+    },
+    "parts": [
+     {
+      "points": 0.5,
+      "solution_steps": [
+       {
+        "ar": "uₙ₊₁ − uₙ = 2√uₙ − uₙ = √uₙ(2 − √uₙ).",
+        "en": "uₙ₊₁ − uₙ = 2√uₙ − uₙ = √uₙ(2 − √uₙ)."
+       },
+       {
+        "ar": "uₙ > 4 : √uₙ > 2 ، إذن uₙ₊₁ − uₙ < 0 : (uₙ) متناقصة تماما. (0,5 ن)",
+        "en": "uₙ > 4: √uₙ > 2, so uₙ₊₁ − uₙ < 0: (uₙ) is strictly decreasing. (0.5 pt)"
+       },
+       {
+        "ar": "📋 الإجابة النموذجية (النص الرسمي): من أجل كلّ عدد طبيعي n ، uₙ₊₁ − uₙ = √uₙ(2 − √uₙ) ، (uₙ) متناقصة تماما.",
+        "en": "📋 Official model answer (translated): For every natural number n, uₙ₊₁ − uₙ = √uₙ(2 − √uₙ); (uₙ) is strictly decreasing."
+       }
+      ],
+      "final_answer": {
+       "ar": "uₙ₊₁ − uₙ = √uₙ(2 − √uₙ) < 0 : (uₙ) متناقصة تماما",
+       "en": "uₙ₊₁ − uₙ = √uₙ(2 − √uₙ) < 0: (uₙ) is strictly decreasing"
+      }
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "figure_id": "tm/out/3015/chapter_05/svg/fig_01_cobweb_2023.svg",
+    "title_en": "fig_01_cobweb_2023"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_05/svg/fig_04_arith_geom.svg",
+    "title_en": "fig_04_arith_geom"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_05/svg/fig_05_dominoes.svg",
+    "title_en": "fig_05_dominoes"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_05/svg/fig_07_qn.svg",
+    "title_en": "fig_07_qn"
+   }
+  ]
+ }
+}

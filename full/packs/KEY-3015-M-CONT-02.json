@@ -1,0 +1,235 @@
+{
+ "job": {
+  "id": "KEY-3015-M-CONT-02",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch01",
+  "module": "3015",
+  "chapter": "chapter_01",
+  "also_modules": [],
+  "skill": "M-CONT-02",
+  "bac_count": 15,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3015/chapter_01/source.json#chapter.title",
+   "ar": "الدوال العددية: الاشتقاقية والاستمرارية",
+   "en": "Numerical functions: differentiability and continuity"
+  },
+  "skill": {
+   "source_id": "tm/brain/tm_ch01.json#skill_cards/M-CONT-02",
+   "skill_id": "M-CONT-02",
+   "short_title": {
+    "ar": "مبرهنة القيم المتوسطة",
+    "en": "Intermediate values"
+   },
+   "key_idea": {
+    "ar": "f مستمرة على [a;b] و k بين f(a) و f(b) ⇒ يوجد c على الأقل حيث f(c) = k. إذا كانت f أيضا رتيبة تماما فالحل c وحيد. لحصر α نبحث عن تغيّر إشارة f بين قيمتين متقاربتين.",
+    "en": "f continuous on [a;b] and k between f(a) and f(b) ⇒ there is at least one c with f(c) = k. If f is also strictly monotonic, c is unique. To bracket α, look for a sign change of f between two close values."
+   },
+   "hint": {
+    "ar": "اكتب الشروط الثلاثة: مستمرة، رتيبة تماما، f(a) × f(b) < 0.",
+    "en": "Write the three conditions: continuous, strictly monotonic, f(a) × f(b) < 0."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "بيّن أن m(x) = x³ + x − 1 = 0 تقبل حلا وحيدا α حيث 0,6 < α < 0,7.",
+     "en": "Show that m(x) = x³ + x − 1 = 0 has a unique solution α with 0.6 < α < 0.7."
+    },
+    "steps": [
+     {
+      "ar": "m مستمرة على ℝ (كثير حدود) و m′(x) = 3x² + 1 > 0: m متزايدة تماما.",
+      "en": "m is continuous on ℝ (polynomial) and m′(x) = 3x² + 1 > 0: m is strictly increasing."
+     },
+     {
+      "ar": "m(0,6) = −0,184 < 0 و m(0,7) = 0,043 > 0.",
+      "en": "m(0.6) = −0.184 < 0 and m(0.7) = 0.043 > 0."
+     }
+    ],
+    "answer": {
+     "ar": "حسب مبرهنة القيم المتوسطة: حل وحيد α و 0,6 < α < 0,7.",
+     "en": "By the IVT: a unique solution α and 0.6 < α < 0.7."
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-067",
+    "misconception_id": "MC-MATH-067",
+    "skill_id": "M-CONT-02",
+    "mistake": {
+     "ar": "ينسى أن الرتابة التامة ضرورية للوحدانية، أو يظن أن الرتابة وحدها تكفي",
+     "en": "forgets that strict monotony is needed for uniqueness, or thinks monotony alone is enough"
+    },
+    "fix": {
+     "ar": "حل وحيد: مستمرة + رتيبة تماما + f(a) و f(b) من إشارتين مختلفتين.",
+     "en": "Unique solution: continuous + strictly monotonic + f(a) and f(b) of opposite signs."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-068",
+    "misconception_id": "MC-MATH-068",
+    "skill_id": "M-CONT-02",
+    "mistake": {
+     "ar": "يستعمل f(a) × f(b) > 0، أو يظن أن f(a) × f(b) > 0 يثبت عدم وجود حل، أو يشك في الحل رغم تغيّر الإشارة",
+     "en": "uses f(a) × f(b) > 0, thinks f(a) × f(b) > 0 proves there is no solution, or doubts a solution despite a sign change"
+    },
+    "fix": {
+     "ar": "إشارتان مختلفتان مع الاستمرار تعطيان حلا؛ نفس الإشارة لا تثبت شيئا.",
+     "en": "Opposite signs with continuity give a solution; the same sign proves nothing."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-069",
+    "misconception_id": "MC-MATH-069",
+    "skill_id": "M-CONT-02",
+    "mistake": {
+     "ar": "يخلط الوجود بالوحدانية: يظن أن المبرهنة وحدها تعطي c وحيدا (أو تحتاج الرتابة)، أو أن f تساوي k في كل مكان",
+     "en": "mixes up existence and uniqueness: thinks the IVT alone gives a unique c (or needs monotony), or that f equals k everywhere"
+    },
+    "fix": {
+     "ar": "مبرهنة القيم المتوسطة تعطي c واحدا على الأقل؛ الوحدانية تحتاج الرتابة التامة.",
+     "en": "The IVT gives at least one c; uniqueness needs strict monotony."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-070",
+    "misconception_id": "MC-MATH-070",
+    "skill_id": "M-CONT-02",
+    "mistake": {
+     "ar": "يضع α في مجال لا تتغير فيه الإشارة",
+     "en": "places α in an interval where the sign does not change"
+    },
+    "fix": {
+     "ar": "α بين القيمتين اللتين تتغير عندهما إشارة f(x).",
+     "en": "α lies between the two values where f(x) changes sign."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "tm/brain/math/bac_steps.json#3015/count/M-CONT-02",
+   "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 15 scored questions use skill M-CONT-02, in 8 different years (2018-2026).",
+   "count": 15,
+   "total_scored_questions": 494,
+   "years_with_skill": 8,
+   "first_year": 2018,
+   "last_year": 2026
+  },
+  "real_bac_item": [
+   {
+    "source_id": "tm/out/3015/chapter_01/practice.json#tp_01",
+    "bac_id": null,
+    "source": {
+     "type": "bac",
+     "year": 2021,
+     "session": "june",
+     "stream": "TM",
+     "subject_no": 2,
+     "exercise": 4,
+     "question": "I2أ",
+     "points": 0.5
+    },
+    "source_line": {},
+    "title": {
+     "ar": "📜 بكالوريا 2021 - تقني رياضي - الموضوع الثاني - التمرين 4 - السؤال I2أ - (0,5 ن)",
+     "en": "📜 Bac 2021 (June) - Technical Maths stream - Subject 2 - Exercise 4 - Question I.2.a - (0.5 pts)"
+    },
+    "statement": {
+     "ar": "الدّالة العددية g معرّفة على المجال ]0;+∞[ بِـ: g(x) = 2ln x − 1 − 1/x²\nالسؤال: بيِّن أنّ المعادلة g(x) = 0 تقبل حلا وحيدا α حيث: 1,89 < α < 1,90",
+     "en": "The numerical function g is defined on the interval ]0;+∞[ by: g(x) = 2 ln x − 1 − 1/x²\nQuestion: Show that the equation g(x) = 0 has a unique solution α with 1.89 < α < 1.90"
+    },
+    "parts": [
+     {
+      "points": 0.5,
+      "solution_steps": [
+       {
+        "ar": "g مستمرة ومتزايدة تماما على ]0;+∞[ لأنّ g′(x) = 2/x + 2/x³ > 0 ، إذن على [1,89 ; 1,90].",
+        "en": "g is continuous and strictly increasing on ]0;+∞[ since g′(x) = 2/x + 2/x³ > 0, so on [1.89 ; 1.90]."
+       },
+       {
+        "ar": "g(1,89) ≃ −0,0068 < 0 و g(1,90) ≃ 0,0067 > 0.",
+        "en": "g(1.89) ≈ −0.0068 < 0 and g(1.90) ≈ 0.0067 > 0."
+       },
+       {
+        "ar": "إذن g(x) = 0 تقبل حلا وحيدا α حيث 1,89 < α < 1,90. (0,5 ن)",
+        "en": "So g(x) = 0 has a unique solution α with 1.89 < α < 1.90. (0.5 pt)"
+       },
+       {
+        "ar": "📋 الإجابة النموذجية (النص الرسمي): g مستمرة ومتزايدة تماما على [1,89;1,90] g(1,89) ≃ −0,0068 و g(1,90) ≃ 0,0067",
+        "en": "📋 Official model answer (translated): g is continuous and strictly increasing on [1.89;1.90]; g(1.89) ≈ −0.0068 and g(1.90) ≈ 0.0067."
+       }
+      ],
+      "final_answer": {
+       "ar": "حل وحيد α حيث 1,89 < α < 1,90",
+       "en": "a unique solution α with 1.89 < α < 1.90"
+      }
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/card_01_tangent_x2.svg",
+    "title_en": "card_01_tangent_x2"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/card_02_x3.svg",
+    "title_en": "card_02_x3"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_01_continuity.svg",
+    "title_en": "fig_01_continuity"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_02_one_sided.svg",
+    "title_en": "fig_02_one_sided"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_03_extension.svg",
+    "title_en": "fig_03_extension"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_04_vertical_half_tangent.svg",
+    "title_en": "fig_04_vertical_half_tangent"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_05_ivt.svg",
+    "title_en": "fig_05_ivt"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_06_two_roots.svg",
+    "title_en": "fig_06_two_roots"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_07_two_tangents.svg",
+    "title_en": "fig_07_two_tangents"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_08_corner_point.svg",
+    "title_en": "fig_08_corner_point"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_09_half_tangent_h.svg",
+    "title_en": "fig_09_half_tangent_h"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_11_extrema.svg",
+    "title_en": "fig_11_extrema"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_13_inflection.svg",
+    "title_en": "fig_13_inflection"
+   }
+  ]
+ }
+}

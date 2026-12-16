@@ -1,0 +1,220 @@
+{
+ "job": {
+  "id": "MIST-3004-MC-MATH-095",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "v2/math_ch01",
+  "module": "3004",
+  "chapter": "chapter_01",
+  "also_modules": [
+   "3014"
+  ],
+  "misconception": "MC-MATH-095",
+  "quiz_options_using_it": 22,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3004/chapter_01/source.json#chapter.title",
+   "ar": "الدوال العددية: الاشتقاقية والاستمرارية",
+   "en": "Numerical functions: differentiability and continuity"
+  },
+  "misconception": {
+   "source_id": "v2/brain/misconceptions/math.json#MC-MATH-095",
+   "misconception_id": "MC-MATH-095",
+   "skill_id": "M-DER-07",
+   "mistake": {
+    "ar": "يأخذ صفر f أو f′ أو نقطة تقاطع مع محور، أو قيمة حدية، مكان نقطة الانعطاف",
+    "en": "takes a zero of f or f′, a point on an axis or an extremum as the inflection point"
+   },
+   "fix": {
+    "ar": "فاصلة الانعطاف هي حيث تغيّر f″ إشارتها (المماس يخترق المنحنى).",
+    "en": "The inflection abscissa is where f″ changes sign (the tangent crosses the curve)."
+   }
+  },
+  "skill": {
+   "source_id": "v2/brain/math_ch01.json#skill_cards/M-DER-07",
+   "skill_id": "M-DER-07",
+   "short_title": {
+    "ar": "نقطة الانعطاف",
+    "en": "Inflection point"
+   },
+   "key_idea": {
+    "ar": "M(x₀ ; f(x₀)) نقطة انعطاف إذا انعدمت f″ عند x₀ وغيّرت إشارتها: المنحنى يخترق مماسه هناك. f″(x₀) = 0 وحده لا يكفي (x⁴ عند 0). العوامل الموجبة دائما (eˣ، x²) لا تغيّر الإشارة.",
+    "en": "M(x₀ ; f(x₀)) is an inflection point if f″ vanishes at x₀ and changes sign: the curve crosses its tangent there. f″(x₀) = 0 alone is not enough (x⁴ at 0). Always-positive factors (eˣ, x²) never change the sign."
+   },
+   "hint": {
+    "ar": "احسب f″ وادرس إشارتها، ثم احسب f(x₀) في عبارة f.",
+    "en": "Compute f″, study its sign, then compute f(x₀) with f."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "f(x) = x² + 2x − 4x ln x على ]0;+∞[. عيّن نقطة الانعطاف.",
+     "en": "f(x) = x² + 2x − 4x ln x on ]0;+∞[. Find the inflection point."
+    },
+    "steps": [
+     {
+      "ar": "f′(x) = 2x − 2 − 4 ln x ، f″(x) = 2 − 4/x = 2(x − 2)/x.",
+      "en": "f′(x) = 2x − 2 − 4 ln x, f″(x) = 2 − 4/x = 2(x − 2)/x."
+     },
+     {
+      "ar": "f″ تنعدم عند 2 وتغيّر إشارتها (x > 0).",
+      "en": "f″ vanishes at 2 and changes sign (x > 0)."
+     },
+     {
+      "ar": "f(2) = 4 + 4 − 8 ln 2 = 8 − 8 ln 2.",
+      "en": "f(2) = 4 + 4 − 8 ln 2 = 8 − 8 ln 2."
+     }
+    ],
+    "answer": {
+     "ar": "A(2 ; 8 − 8 ln 2)",
+     "en": "A(2 ; 8 − 8 ln 2)"
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "v2/out/3004/chapter_01/extras.json#q_017",
+    "real_bac": false,
+    "prompt": {
+     "ar": "M₀(x₀;f(x₀)) نقطة انعطاف إذا كانت f″:",
+     "en": "M₀(x₀;f(x₀)) is an inflection point if f″:"
+    },
+    "options": {
+     "ar": [
+      "تنعدم عند x₀ وتغيّر إشارتها",
+      "تنعدم عند x₀ فقط",
+      "موجبة عند x₀",
+      "لا تنعدم أبدا"
+     ],
+     "en": [
+      "vanishes at x₀ and changes sign",
+      "only vanishes at x₀",
+      "is positive at x₀",
+      "never vanishes"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     2,
+     3
+    ],
+    "explanation": {
+     "ar": "الكلمتان معا مطلوبتان في الإجابة النموذجية 2025.",
+     "en": "Both words are required in the 2025 model answer."
+    }
+   },
+   {
+    "source_id": "v2/out/3004/chapter_01/extras.json#q_018",
+    "real_bac": false,
+    "prompt": {
+     "ar": "f(x) = x² + 2x − 4x ln x. نقطة الانعطاف:",
+     "en": "f(x) = x² + 2x − 4x ln x. The inflection point:"
+    },
+    "options": {
+     "ar": [
+      "A(2 ; 8 − 8ln2)",
+      "A(1 ; 3)",
+      "A(2 ; 0)",
+      "A(e ; e²)"
+     ],
+     "en": [
+      "A(2 ; 8 − 8 ln 2)",
+      "A(1 ; 3)",
+      "A(2 ; 0)",
+      "A(e ; e²)"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     1,
+     3
+    ],
+    "explanation": {
+     "ar": "f″(x) = 2(x − 2)/x تنعدم عند 2 وتغيّر إشارتها، و f(2) = 4 + 4 − 8ln2 (بكالوريا 2026).",
+     "en": "f″(x) = 2(x − 2)/x vanishes at 2 and changes sign, and f(2) = 4 + 4 − 8 ln 2 (bac 2026)."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/math/bac_steps.json#3004/count/M-DER-07",
+   "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 6 scored questions use skill M-DER-07, in 6 different years (2008-2026).",
+   "count": 6,
+   "total_scored_questions": 1140,
+   "years_with_skill": 6,
+   "first_year": 2008,
+   "last_year": 2026
+  },
+  "figures": [
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/card_01_tangent_x2.svg",
+    "title_en": "card_01_tangent_x2"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/card_02_x3.svg",
+    "title_en": "card_02_x3"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/doc_2008_s2_e4_curve_g.svg",
+    "title_en": "doc_2008_s2_e4_curve_g"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/doc_2013_s1_e4_table.svg",
+    "title_en": "doc_2013_s1_e4_table"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/doc_2022_s2_e1_curve_f.svg",
+    "title_en": "doc_2022_s2_e1_curve_f"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/fig_01_continuity.svg",
+    "title_en": "fig_01_continuity"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/fig_02_vertical_half_tangent.svg",
+    "title_en": "fig_02_vertical_half_tangent"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/fig_03_ivt.svg",
+    "title_en": "fig_03_ivt"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/fig_04_tangent_parallel.svg",
+    "title_en": "fig_04_tangent_parallel"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/fig_05_corner_point.svg",
+    "title_en": "fig_05_corner_point"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/fig_06_table_k.svg",
+    "title_en": "fig_06_table_k"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/fig_07_table_2025.svg",
+    "title_en": "fig_07_table_2025"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/fig_08_extrema.svg",
+    "title_en": "fig_08_extrema"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/fig_09_inflection.svg",
+    "title_en": "fig_09_inflection"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_01/svg/p_08_curve_2017s.svg",
+    "title_en": "p_08_curve_2017s"
+   }
+  ]
+ }
+}

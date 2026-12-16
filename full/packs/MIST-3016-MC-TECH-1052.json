@@ -1,0 +1,205 @@
+{
+ "job": {
+  "id": "MIST-3016-MC-TECH-1052",
+  "kind": "mistake",
+  "subject": "tech",
+  "batch": "tm/civ_ch07",
+  "module": "3016",
+  "chapter": "chapter_07",
+  "also_modules": [],
+  "misconception": "MC-TECH-1052",
+  "quiz_options_using_it": 9,
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "kinetic"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3016/chapter_07/source.json#chapter.title",
+   "ar": "الطبوغرافيا: السمت، الإحداثيات، المساحات، المراقبة",
+   "en": "Topography: bearings, coordinates, areas, monitoring"
+  },
+  "misconception": {
+   "source_id": "tm/brain/misconceptions/tech.json#MC-TECH-1052",
+   "misconception_id": "MC-TECH-1052",
+   "skill_id": "T-CIV-07-04",
+   "mistake": {
+    "ar": "يخطئ في القاعدة القطبية (ينسى ½، أو يأخذ سمتا واحدا أو مجموع السمتين)",
+    "en": "Gets the polar rule wrong (forgets ½, takes one bearing or the sum of the bearings)"
+   },
+   "fix": {
+    "ar": "S = ½·L1·L2·sin(G2 − G1)",
+    "en": "S = ½·L1·L2·sin(G2 − G1)"
+   }
+  },
+  "skill": {
+   "source_id": "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-04",
+   "skill_id": "T-CIV-07-04",
+   "short_title": {
+    "ar": "المساحة القطبية",
+    "en": "Polar area"
+   },
+   "key_idea": {
+    "ar": "من محطة، لكل رأس L و G. كل شعاعين متتاليين: ½·L1·L2·sin(G2 − G1)، ونجمع. المحطة خارج القطعة تعطي حدا سالبا. إذا عبر الفرق 0 gr نضيف 400. النتيجة تساوي المساحة بالإحداثيات القائمة.",
+    "en": "From a station, L and G for each vertex. Two successive rays: ½·L1·L2·sin(G2 − G1), then add. A station outside gives a negative term. If the difference crosses 0 gr, add 400. Same result as the cartesian method."
+   },
+   "hint": {
+    "ar": "sin لفرق السمتين، والنصف.",
+    "en": "sin of the bearing difference, and the half."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "من A: B (50 m ؛ 60 gr) و C (70 m ؛ 100 gr). أوجد SABC.",
+     "en": "From A: B (50 m; 60 gr) and C (70 m; 100 gr). Find SABC."
+    },
+    "steps": [
+     {
+      "ar": "الزاوية: 100 − 60 = 40 gr",
+      "en": "Angle: 100 − 60 = 40 gr"
+     },
+     {
+      "ar": "S = ½ × 50 × 70 × sin 40",
+      "en": "S = ½ × 50 × 70 × sin 40"
+     }
+    ],
+    "answer": {
+     "ar": "SABC = 1028.62 m²",
+     "en": "SABC = 1028.62 m²"
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "tm/out/3016/chapter_07/extras.json#q_d01",
+    "real_bac": false,
+    "prompt": {
+     "ar": "ما مساحة المثلث بين المحطة ونقطتين (L1 ؛ G1) و (L2 ؛ G2)؟",
+     "en": "What is the area of the triangle between the station and two points (L1; G1) and (L2; G2)?"
+    },
+    "options": {
+     "ar": [
+      "½·L1·L2·cos(G2 − G1)",
+      "L1·L2·sin(G2 − G1)",
+      "½·L1·L2·sin(G2 − G1)"
+     ],
+     "en": [
+      "½·L1·L2·cos(G2 − G1)",
+      "L1·L2·sin(G2 − G1)",
+      "½·L1·L2·sin(G2 − G1)"
+     ]
+    },
+    "correct_index": 2,
+    "wrong_index_with_this_mistake": [
+     1
+    ],
+    "explanation": {
+     "ar": "نصف جداء الضلعين في جيب الزاوية بينهما.",
+     "en": "Half the product of the two sides times the sine of the angle between them."
+    }
+   },
+   {
+    "source_id": "tm/out/3016/chapter_07/extras.json#q_d02",
+    "real_bac": false,
+    "prompt": {
+     "ar": "في القاعدة القطبية، ما الزاوية التي نأخذ جيبها؟",
+     "en": "In the polar rule, which angle's sine is taken?"
+    },
+    "options": {
+     "ar": [
+      "مجموع السمتين G1 + G2",
+      "سمت أحد الشعاعين",
+      "فرق سمتي الشعاعين G2 − G1"
+     ],
+     "en": [
+      "The sum of the bearings G1 + G2",
+      "The bearing of one ray",
+      "The difference of the two bearings G2 − G1"
+     ]
+    },
+    "correct_index": 2,
+    "wrong_index_with_this_mistake": [
+     1,
+     0
+    ],
+    "explanation": {
+     "ar": "الزاوية عند المحطة بين الشعاعين هي G2 − G1.",
+     "en": "The angle at the station between the two rays is G2 − G1."
+    }
+   }
+  ],
+  "bac_fact": null,
+  "figures": [
+   {
+    "figure_id": "tm/out/3016/chapter_07/svg/civ_2018_s1_a3_fig1.svg",
+    "title_en": "civ_2018_s1_a3_fig1"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_07/svg/civ_2018_s2_a3_fig3.svg",
+    "title_en": "civ_2018_s2_a3_fig3"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_07/svg/civ_2019_s1_a3_fig2.svg",
+    "title_en": "civ_2019_s1_a3_fig2"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_07/svg/civ_2019_s2_a3_fig3.svg",
+    "title_en": "civ_2019_s2_a3_fig3"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_07/svg/civ_2020_s1_a3_fig2.svg",
+    "title_en": "civ_2020_s1_a3_fig2"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_07/svg/civ_2021_s1_a3_fig3.svg",
+    "title_en": "civ_2021_s1_a3_fig3"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_07/svg/civ_2021_s2_a3_fig3.svg",
+    "title_en": "civ_2021_s2_a3_fig3"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_07/svg/civ_2022_s1_a3_fig4.svg",
+    "title_en": "civ_2022_s1_a3_fig4"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_07/svg/civ_2023_s2_a3_fig3.svg",
+    "title_en": "civ_2023_s2_a3_fig3"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_07/svg/civ_2024_s1_a4_fig5.svg",
+    "title_en": "civ_2024_s1_a4_fig5"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_07/svg/civ_2025_s1_a3_fig3.svg",
+    "title_en": "civ_2025_s1_a3_fig3"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_07/svg/civ_2026_s1_a3_fig3.svg",
+    "title_en": "civ_2026_s1_a3_fig3"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_07/svg/civ_ch07_bearing.svg",
+    "title_en": "civ_ch07_bearing"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_07/svg/civ_ch07_level.svg",
+    "title_en": "civ_ch07_level"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_07/svg/civ_ch07_plumb.svg",
+    "title_en": "civ_ch07_plumb"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_07/svg/civ_ch07_polar.svg",
+    "title_en": "civ_ch07_polar"
+   }
+  ]
+ }
+}

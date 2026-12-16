@@ -1,0 +1,114 @@
+{
+ "job": {
+  "id": "KEY-3015-M-INT-02",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch06",
+  "module": "3015",
+  "chapter": "chapter_06",
+  "also_modules": [],
+  "skill": "M-INT-02",
+  "bac_count": 1,
+  "styles": [
+   "wrong_right",
+   "kinetic",
+   "math_motion"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3015/chapter_06/source.json#chapter.title",
+   "ar": "الدوال الأصلية والحساب التكاملي والمعادلات التفاضلية",
+   "en": "Primitives, integral calculus and differential equations"
+  },
+  "skill": {
+   "source_id": "tm/brain/tm_ch06.json#skill_cards/M-INT-02",
+   "skill_id": "M-INT-02",
+   "short_title": {
+    "ar": "الأشكال المركبة",
+    "en": "Composite forms"
+   },
+   "key_idea": {
+    "ar": "ابحث عن u ومشتقتها في العبارة: u′uⁿ → uⁿ⁺¹/(n + 1)، u′/u → ln|u|، u′eᵘ → eᵘ، u′/√u → 2√u. إذا نقص معامل ثابت نضرب ونقسم عليه.",
+    "en": "Look for u and its derivative in the expression: u′uⁿ → uⁿ⁺¹/(n + 1), u′/u → ln|u|, u′eᵘ → eᵘ, u′/√u → 2√u. If a constant factor is missing, multiply and divide by it."
+   },
+   "hint": {
+    "ar": "ما هو u؟ وهل u′ موجودة (ربما بمعامل ثابت)؟",
+    "en": "What is u? Is u′ there (maybe up to a constant factor)?"
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "أوجد دالة أصلية لـ f(x) = 3x/(x² + 4) على ℝ.",
+     "en": "Find a primitive of f(x) = 3x/(x² + 4) on ℝ."
+    },
+    "steps": [
+     {
+      "ar": "u = x² + 4 > 0 و u′ = 2x، إذن f = (3/2) × u′/u.",
+      "en": "u = x² + 4 > 0 and u′ = 2x, so f = (3/2) × u′/u."
+     },
+     {
+      "ar": "أصلية u′/u هي ln u.",
+      "en": "A primitive of u′/u is ln u."
+     }
+    ],
+    "answer": {
+     "ar": "F(x) = (3/2)ln(x² + 4)",
+     "en": "F(x) = (3/2)ln(x² + 4)"
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-184",
+    "misconception_id": "MC-MATH-184",
+    "skill_id": "M-INT-02",
+    "mistake": {
+     "ar": "لا يقسم على مشتقة الداخل: أصلية e^{ax+b} هي e^{ax+b} أو a·e^{ax+b}، أو يكامل الأس",
+     "en": "does not divide by the inner derivative: primitive of e^{ax+b} = e^{ax+b} or a·e^{ax+b}, or integrates the exponent"
+    },
+    "fix": {
+     "ar": "(e^{ax+b})′ = a·e^{ax+b}، إذن أصلية e^{ax+b} هي (1/a)e^{ax+b}.",
+     "en": "(e^{ax+b})′ = a·e^{ax+b}, so a primitive of e^{ax+b} is (1/a)e^{ax+b}."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-185",
+    "misconception_id": "MC-MATH-185",
+    "skill_id": "M-INT-02",
+    "mistake": {
+     "ar": "يستعمل شكلا خاطئا لـ u′/u أو u′uⁿ أو u′/√u: يعطي 1/u أو −1/u، أو لا يقسم على n + 1، أو ينسى معاملا",
+     "en": "uses the wrong form for u′/u, u′uⁿ or u′/√u: gives 1/u or −1/u, does not divide by n + 1, or forgets a factor"
+    },
+    "fix": {
+     "ar": "u′/u → ln|u|؛ u′uⁿ → uⁿ⁺¹/(n + 1)؛ u′/√u → 2√u. عدّل المعامل الثابت ثم اشتق للتحقق.",
+     "en": "u′/u → ln|u|; u′uⁿ → uⁿ⁺¹/(n + 1); u′/√u → 2√u. Adjust the constant factor, then differentiate to check."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "tm/brain/math/bac_steps.json#3015/count/M-INT-02",
+   "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 1 scored questions use skill M-INT-02, in 1 different years (2025-2025).",
+   "count": 1,
+   "total_scored_questions": 494,
+   "years_with_skill": 1,
+   "first_year": 2025,
+   "last_year": 2025
+  },
+  "real_bac_item": [],
+  "figures": [
+   {
+    "figure_id": "tm/out/3015/chapter_06/svg/fig_06_mean.svg",
+    "title_en": "fig_06_mean"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_06/svg/fig_09_revolution.svg",
+    "title_en": "fig_09_revolution"
+   }
+  ]
+ }
+}

@@ -1,0 +1,200 @@
+{
+ "job": {
+  "id": "MIST-3004-MC-MATH-157",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "v2/math_ch05",
+  "module": "3004",
+  "chapter": "chapter_05",
+  "also_modules": [
+   "3014"
+  ],
+  "misconception": "MC-MATH-157",
+  "quiz_options_using_it": 18,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3004/chapter_05/source.json#chapter.title",
+   "ar": "المتتاليات العددية",
+   "en": "Numerical sequences"
+  },
+  "misconception": {
+   "source_id": "v2/brain/misconceptions/math.json#MC-MATH-157",
+   "misconception_id": "MC-MATH-157",
+   "skill_id": "M-SEQ-02",
+   "mistake": {
+    "ar": "يخلط بين صيغتي الحسابية والهندسية (يضيف الأساس بدل الضرب أو العكس) أو يخطئ في عدد الخطوات",
+    "en": "mixes up the arithmetic and geometric formulas (adds the ratio instead of multiplying, or the reverse) or uses the wrong number of steps"
+   },
+   "fix": {
+    "ar": "حسابية: uₙ = u₀ + nr (نضيف r عدد n مرة)؛ هندسية: uₙ = u₀qⁿ (نضرب في q عدد n مرة).",
+    "en": "Arithmetic: uₙ = u₀ + nr (add r, n times); geometric: uₙ = u₀qⁿ (multiply by q, n times)."
+   }
+  },
+  "skill": {
+   "source_id": "v2/brain/math_ch05.json#skill_cards/M-SEQ-02",
+   "skill_id": "M-SEQ-02",
+   "short_title": {
+    "ar": "حسابية وهندسية",
+    "en": "Arithmetic and geometric"
+   },
+   "key_idea": {
+    "ar": "حسابية: uₙ₊₁ − uₙ = r ثابت و uₙ = uₚ + (n − p)r. هندسية: uₙ₊₁/uₙ = q ثابت و uₙ = uₚq^{n−p}. لإثبات النوع نحسب الفرق أو النسبة ونجد عددا لا يتعلق بـ n.",
+    "en": "Arithmetic: uₙ₊₁ − uₙ = r constant and uₙ = uₚ + (n − p)r. Geometric: uₙ₊₁/uₙ = q constant and uₙ = uₚq^{n−p}. To prove the type, compute the difference or the ratio and find a constant."
+   },
+   "hint": {
+    "ar": "احسب uₙ₊₁/uₙ أو uₙ₊₁ − uₙ وبسّط.",
+    "en": "Compute uₙ₊₁/uₙ or uₙ₊₁ − uₙ and simplify."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "vₙ = 3 × 2ⁿ⁺¹. بيّن أن (vₙ) هندسية وعيّن أساسها وحدها الأول v₀.",
+     "en": "vₙ = 3 × 2ⁿ⁺¹. Show that (vₙ) is geometric; give its ratio and v₀."
+    },
+    "steps": [
+     {
+      "ar": "vₙ₊₁/vₙ = 3 × 2ⁿ⁺²/(3 × 2ⁿ⁺¹) = 2.",
+      "en": "vₙ₊₁/vₙ = 3 × 2ⁿ⁺²/(3 × 2ⁿ⁺¹) = 2."
+     },
+     {
+      "ar": "v₀ = 3 × 2 = 6.",
+      "en": "v₀ = 3 × 2 = 6."
+     }
+    ],
+    "answer": {
+     "ar": "هندسية أساسها 2 وحدها الأول v₀ = 6.",
+     "en": "Geometric with ratio 2 and v₀ = 6."
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "v2/out/3004/chapter_05/extras.json#q_004",
+    "real_bac": false,
+    "prompt": {
+     "ar": "(uₙ) هندسية، u₀ = 3 ، q = 2. u₅ = ?",
+     "en": "(uₙ) geometric, u₀ = 3, q = 2. u₅ = ?"
+    },
+    "options": {
+     "ar": [
+      "96",
+      "48",
+      "13",
+      "30"
+     ],
+     "en": [
+      "96",
+      "48",
+      "13",
+      "30"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     1,
+     2,
+     3
+    ],
+    "explanation": {
+     "ar": "3 × 2⁵ = 96.",
+     "en": "3 × 2⁵ = 96."
+    }
+   },
+   {
+    "source_id": "v2/out/3004/chapter_05/extras.json#q_009",
+    "real_bac": false,
+    "prompt": {
+     "ar": "u₀ = −4 و uₙ₊₁ = (3/4)uₙ − 1. uₙ = ?",
+     "en": "u₀ = −4 and uₙ₊₁ = (3/4)uₙ − 1. uₙ = ?"
+    },
+    "options": {
+     "ar": [
+      "−4 لكل n",
+      "−4(3/4)ⁿ",
+      "(3/4)ⁿ − 4",
+      "−4 − n"
+     ],
+     "en": [
+      "−4 for every n",
+      "−4(3/4)ⁿ",
+      "(3/4)ⁿ − 4",
+      "−4 − n"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     1
+    ],
+    "explanation": {
+     "ar": "(3/4)(−4) − 1 = −4: متتالية ثابتة (بكالوريا 2020).",
+     "en": "(3/4)(−4) − 1 = −4: constant sequence (bac 2020)."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/math/bac_steps.json#3004/count/M-SEQ-02",
+   "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 40 scored questions use skill M-SEQ-02, in 19 different years (2008-2026).",
+   "count": 40,
+   "total_scored_questions": 1140,
+   "years_with_skill": 19,
+   "first_year": 2008,
+   "last_year": 2026
+  },
+  "figures": [
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/doc_2022_s1_e3_lines.svg",
+    "title_en": "doc_2022_s1_e3_lines"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/doc_2025_s1_e2_curve.svg",
+    "title_en": "doc_2025_s1_e2_curve"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/doc_2026_s2_e3_curve.svg",
+    "title_en": "doc_2026_s2_e3_curve"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/fig_01_cobweb_2026s1.svg",
+    "title_en": "fig_01_cobweb_2026s1"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/fig_02_cobweb_2008.svg",
+    "title_en": "fig_02_cobweb_2008"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/fig_03_cobweb_2022.svg",
+    "title_en": "fig_03_cobweb_2022"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/fig_05_arith_geom.svg",
+    "title_en": "fig_05_arith_geom"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/fig_06_dominoes.svg",
+    "title_en": "fig_06_dominoes"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/fig_07_qn.svg",
+    "title_en": "fig_07_qn"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/fig_08_adjacent.svg",
+    "title_en": "fig_08_adjacent"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/fig_11_cobweb_2025.svg",
+    "title_en": "fig_11_cobweb_2025"
+   }
+  ]
+ }
+}

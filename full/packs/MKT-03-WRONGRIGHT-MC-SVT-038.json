@@ -1,0 +1,149 @@
+{
+ "job": {
+  "id": "MKT-03-WRONGRIGHT-MC-SVT-038",
+  "kind": "mkt_wrong_right",
+  "subject": "svt",
+  "batch": "v2/svt_se02",
+  "module": "3001",
+  "chapter": "chapter_02",
+  "misconception": "MC-SVT-038",
+  "styles": [
+   "wrong_right",
+   "kinetic",
+   "big_numbers"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   15,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3001/chapter_02/source.json#chapter.title",
+   "ar": "العلاقة بين بنية البروتين ووظيفته",
+   "en": "Structure-function relationship of proteins"
+  },
+  "misconception": {
+   "source_id": "v2/brain/misconceptions/svt.json#MC-SVT-038",
+   "misconception_id": "MC-SVT-038",
+   "skill_id": "S-STR-02",
+   "mistake": {
+    "ar": "يخطئ في pHi: يظن أن الحمض الأميني معدوم الشحنة في pH = 7 أو في pH غير pHi، أو أنه يبقى مشحونا ويهاجر عند pHi",
+    "en": "misreads the pHi: thinks the amino acid is uncharged at pH 7 or at a pH other than its pHi, or charged and moving at its pHi"
+   },
+   "fix": {
+    "ar": "عند pH = pHi فقط تكون الشحنة الإجمالية معدومة (شاردة ثنائية القطب) فلا يهاجر.",
+    "en": "Only at pH = pHi is the net charge zero (dipolar ion), so it does not move."
+   }
+  },
+  "skill": {
+   "source_id": "v2/brain/svt_se02.json#skill_cards/S-STR-02",
+   "skill_id": "S-STR-02",
+   "short_title": {
+    "ar": "الشحنة و pHi",
+    "en": "Charge and pHi"
+   },
+   "key_idea": {
+    "ar": "الحمض الأميني حمقلي. pH < pHi: يكتسب H+ فيصبح موجبا (NH3+). pH > pHi: يفقد H+ فيصبح سالبا (COO-). pH = pHi: شاردة ثنائية القطب، شحنة إجمالية معدومة.",
+    "en": "An amino acid is amphoteric. pH < pHi: it gains H+ and is positive (NH3+). pH > pHi: it loses H+ and is negative (COO-). pH = pHi: dipolar ion, zero net charge."
+   },
+   "hint": {
+    "ar": "قارن pH الوسط مع pHi قبل أي شيء.",
+    "en": "First compare the pH of the medium with the pHi."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "الألانين (pHi = 6). اكتب شكله في pH = 2 و pH = 6 و pH = 11.",
+     "en": "Alanine (pHi = 6). Write its form at pH 2, 6 and 11."
+    },
+    "steps": [
+     {
+      "ar": "pH = 2 < 6: H3N+-CH(CH3)-COOH، موجب.",
+      "en": "pH 2 < 6: H3N+-CH(CH3)-COOH, positive."
+     },
+     {
+      "ar": "pH = 6 = pHi: H3N+-CH(CH3)-COO-، معدوم الشحنة.",
+      "en": "pH 6 = pHi: H3N+-CH(CH3)-COO-, zero charge."
+     },
+     {
+      "ar": "pH = 11 > 6: H2N-CH(CH3)-COO-، سالب.",
+      "en": "pH 11 > 6: H2N-CH(CH3)-COO-, negative."
+     }
+    ],
+    "answer": {
+     "ar": "موجب، معدوم، سالب",
+     "en": "positive, zero, negative"
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "v2/out/3001/chapter_02/extras.json#q_005",
+    "real_bac": false,
+    "prompt": {
+     "ar": "عندما يكون pH الوسط = pHi، الحمض الأميني:",
+     "en": "When the pH of the medium = pHi, the amino acid:"
+    },
+    "options": {
+     "ar": [
+      "يهاجر نحو القطب السالب",
+      "لا يهاجر",
+      "يهاجر نحو القطب الموجب"
+     ],
+     "en": [
+      "migrates to the negative pole",
+      "does not migrate",
+      "migrates to the positive pole"
+     ]
+    },
+    "correct_index": 1,
+    "wrong_index_with_this_mistake": [
+     0,
+     2
+    ],
+    "explanation": {
+     "ar": "الشحنة الإجمالية معدومة (شاردة ثنائية القطب).",
+     "en": "The net charge is zero (dipolar ion)."
+    }
+   },
+   {
+    "source_id": "v2/out/3001/chapter_02/extras.json#q_006",
+    "real_bac": true,
+    "prompt": {
+     "ar": "بكالوريا 2010: في تجربة هجرة كهربائية، الوحدة (س) هاجرت نحو القطب الموجب في pH = 6. إذن pHi لها:",
+     "en": "Bac 2010: in an electrophoresis experiment, unit X moved to the positive pole at pH = 6. So its pHi is:"
+    },
+    "options": {
+     "ar": [
+      "أصغر من 6",
+      "يساوي 6",
+      "أكبر من 6"
+     ],
+     "en": [
+      "below 6",
+      "equal to 6",
+      "above 6"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     1
+    ],
+    "explanation": {
+     "ar": "سالبة الشحنة إذن pH > pHi: pHi < 6.",
+     "en": "It is negative, so pH > pHi: pHi < 6."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/svt/bac_steps.json#3001/count/S-STR-02",
+   "fact_en": "In our index of real bac papers for module 3001 (SE SVT, 2008-2026, 736 scored questions in total), 13 scored questions use skill S-STR-02, in 4 different years (2010-2026).",
+   "count": 13,
+   "total_scored_questions": 736,
+   "years_with_skill": 4,
+   "first_year": 2010,
+   "last_year": 2026
+  }
+ }
+}

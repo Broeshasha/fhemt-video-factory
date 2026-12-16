@@ -1,0 +1,152 @@
+{
+ "job": {
+  "id": "MKT-22-CHAT-MC-MATH-273",
+  "kind": "mkt_chat",
+  "subject": "math",
+  "batch": "v2/math_trans",
+  "module": "3004",
+  "chapter": "chapter_09",
+  "misconception": "MC-MATH-273",
+  "styles": [
+   "chat",
+   "kinetic",
+   "big_numbers"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   15,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3004/chapter_09/source.json#chapter.title",
+   "ar": "التحويلات النقطية",
+   "en": "Point transformations"
+  },
+  "misconception": {
+   "source_id": "v2/brain/misconceptions/math.json#MC-MATH-273",
+   "misconception_id": "MC-MATH-273",
+   "skill_id": "M-TRF-04",
+   "mistake": {
+    "ar": "يحسب المركز خطأ: b أو −b أو b/(1 + a) أو b/(a − 1) أو يأخذ a أو نقطة أخرى بدل b/(1 − a)",
+    "en": "computes the centre wrongly: b, −b, b/(1 + a), b/(a − 1), or takes a or another point instead of b/(1 − a)"
+   },
+   "fix": {
+    "ar": "المركز هو النقطة الصامدة: ω = aω + b إذن ω = b/(1 − a).",
+    "en": "The centre is the fixed point: ω = aω + b, so ω = b/(1 − a)."
+   }
+  },
+  "skill": {
+   "source_id": "v2/brain/math_trans.json#skill_cards/M-TRF-04",
+   "skill_id": "M-TRF-04",
+   "short_title": {
+    "ar": "طبيعة z′ = az + b",
+    "en": "Nature of z′ = az + b"
+   },
+   "key_idea": {
+    "ar": "a = 1: انسحاب شعاعه b. a حقيقي ≠ 1: تحاك نسبته a. |a| = 1 و a ≠ 1: دوران زاويته arg(a). غير ذلك: تشابه نسبته |a| وزاويته arg(a). المركز: ω = b/(1 − a).",
+    "en": "a = 1: translation of vector b. a real ≠ 1: homothety of ratio a. |a| = 1, a ≠ 1: rotation of angle arg(a). Otherwise: similarity of ratio |a| and angle arg(a). Centre: ω = b/(1 − a)."
+   },
+   "hint": {
+    "ar": "انظر إلى a فقط لتعرف الطبيعة.",
+    "en": "Look only at a to find the nature."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "عيّن طبيعة التحويل z′ = (1 + i)z − i وعناصره المميزة.",
+     "en": "Find the nature of z′ = (1 + i)z − i and its characteristic elements."
+    },
+    "steps": [
+     {
+      "ar": "a = 1 + i = √2e^{iπ/4}: |a| = √2 ≠ 1 و a غير حقيقي.",
+      "en": "a = 1 + i = √2e^{iπ/4}: |a| = √2 ≠ 1 and a is not real."
+     },
+     {
+      "ar": "ω = −i/(1 − (1 + i)) = −i/(−i) = 1.",
+      "en": "ω = −i/(1 − (1 + i)) = −i/(−i) = 1."
+     }
+    ],
+    "answer": {
+     "ar": "تشابه مباشر: المركز Ω(1)، النسبة √2، الزاوية π/4",
+     "en": "Direct similarity: centre Ω(1), ratio √2, angle π/4"
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "v2/out/3004/chapter_09/extras.json#q_002",
+    "real_bac": false,
+    "prompt": {
+     "ar": "التحاكي الذي كتابته المركبة z′ = −2z + 6. لاحقة مركزه:",
+     "en": "The homothety with complex form z′ = −2z + 6. The affix of its centre:"
+    },
+    "options": {
+     "ar": [
+      "2",
+      "6",
+      "−2",
+      "3"
+     ],
+     "en": [
+      "2",
+      "6",
+      "−2",
+      "3"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     1,
+     2,
+     3
+    ],
+    "explanation": {
+     "ar": "6/(1 − (−2)) = 2.",
+     "en": "6/(1 − (−2)) = 2."
+    }
+   },
+   {
+    "source_id": "v2/out/3004/chapter_09/extras.json#q_012",
+    "real_bac": false,
+    "prompt": {
+     "ar": "لاحقة مركز التشابه المباشر الذي كتابته المركبة z′ = (1 + i)z + 2i:",
+     "en": "The affix of the centre of the direct similarity with complex form z′ = (1 + i)z + 2i:"
+    },
+    "options": {
+     "ar": [
+      "−2",
+      "2",
+      "2i",
+      "−2i"
+     ],
+     "en": [
+      "−2",
+      "2",
+      "2i",
+      "−2i"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     1,
+     2,
+     3
+    ],
+    "explanation": {
+     "ar": "2i/(1 − 1 − i) = 2i/(−i) = −2.",
+     "en": "2i/(1 − 1 − i) = 2i/(−i) = −2."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/math/bac_steps.json#3004/count/M-TRF-04",
+   "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 20 scored questions use skill M-TRF-04, in 11 different years (2008-2019).",
+   "count": 20,
+   "total_scored_questions": 1140,
+   "years_with_skill": 11,
+   "first_year": 2008,
+   "last_year": 2019
+  }
+ }
+}

@@ -1,0 +1,327 @@
+{
+ "job": {
+  "id": "CH-3015-11",
+  "kind": "chapter",
+  "subject": "math",
+  "batch": "tm/tm_ch11",
+  "module": "3015",
+  "chapter": "chapter_11",
+  "also_modules": [],
+  "example_skill": "M-TRF-01",
+  "styles": [
+   "math_motion",
+   "big_numbers",
+   "whiteboard"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   120
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3015/chapter_11/source.json#chapter.title",
+   "ar": "التحويلات النقطية",
+   "en": "Point transformations"
+  },
+  "chapter_short_title": {
+   "ar": "التحويلات النقطية",
+   "en": "Point transformations"
+  },
+  "skills_in_programme_order": [
+   {
+    "source_id": "tm/brain/tm_ch11.json#skill_cards/M-TRF-01",
+    "skill_id": "M-TRF-01",
+    "short_title": {
+     "ar": "الانسحاب والتحاكي",
+     "en": "Translation, homothety"
+    },
+    "key_idea": {
+     "ar": "الانسحاب الذي شعاعه u⃗(b): z′ = z + b. التحاكي الذي مركزه Ω(ω) ونسبته k (حقيقي غير معدوم، قد يكون سالبا): z′ − ω = k(z − ω). مركز z′ = kz + b هو b/(1 − k).",
+     "en": "Translation of vector u⃗(b): z′ = z + b. Homothety of centre Ω(ω) and ratio k (non-zero real, may be negative): z′ − ω = k(z − ω). Centre of z′ = kz + b: b/(1 − k)."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch11.json#skill_cards/M-TRF-02",
+    "skill_id": "M-TRF-02",
+    "short_title": {
+     "ar": "الدوران",
+     "en": "Rotation"
+    },
+    "key_idea": {
+     "ar": "الدوران الذي مركزه Ω(ω) وزاويته θ: z′ − ω = e^{iθ}(z − ω). لأن |e^{iθ}| = 1 فإن ΩM′ = ΩM. أمثلة: z′ = iz (π/2)، z′ = −iz (−π/2)، z′ = −z (π).",
+     "en": "Rotation of centre Ω(ω) and angle θ: z′ − ω = e^{iθ}(z − ω). Since |e^{iθ}| = 1, ΩM′ = ΩM. Examples: z′ = iz (π/2), z′ = −iz (−π/2), z′ = −z (π)."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch11.json#skill_cards/M-TRF-03",
+    "skill_id": "M-TRF-03",
+    "short_title": {
+     "ar": "التشابه المباشر",
+     "en": "Direct similarity"
+    },
+    "key_idea": {
+     "ar": "التشابه المباشر يحفظ نسب الأطوال والزوايا الموجهة. التشابه الذي مركزه Ω(ω) ونسبته k > 0 وزاويته θ: z′ − ω = ke^{iθ}(z − ω)، ثم z′ = az + b. الانسحاب والتحاكي والدوران تشابهات.",
+     "en": "A direct similarity keeps ratios of lengths and oriented angles. Centre Ω(ω), ratio k > 0, angle θ: z′ − ω = ke^{iθ}(z − ω), then z′ = az + b. Translations, homotheties and rotations are similarities."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch11.json#skill_cards/M-TRF-04",
+    "skill_id": "M-TRF-04",
+    "short_title": {
+     "ar": "طبيعة z′ = az + b",
+     "en": "Nature of z′ = az + b"
+    },
+    "key_idea": {
+     "ar": "a = 1: انسحاب شعاعه b. a حقيقي ≠ 1: تحاك نسبته a. |a| = 1 و a ≠ 1: دوران زاويته arg(a). غير ذلك: تشابه نسبته |a| وزاويته arg(a). المركز: ω = b/(1 − a).",
+     "en": "a = 1: translation of vector b. a real ≠ 1: homothety of ratio a. |a| = 1, a ≠ 1: rotation of angle arg(a). Otherwise: similarity of ratio |a| and angle arg(a). Centre: ω = b/(1 − a)."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch11.json#skill_cards/M-TRF-05",
+    "skill_id": "M-TRF-05",
+    "short_title": {
+     "ar": "من نقطة إلى صورتها",
+     "en": "From a point to its image"
+    },
+    "key_idea": {
+     "ar": "C صورة B بتشابه مركزه A: q = (z_C − z_A)/(z_B − z_A)، النسبة |q| = AC/AB والزاوية arg(q) = (AB⃗ ; AC⃗). q حقيقي: تحاك؛ |q| = 1: دوران. ثم نستنتج طبيعة المثلث ABC.",
+     "en": "C image of B by a similarity of centre A: q = (z_C − z_A)/(z_B − z_A), ratio |q| = AC/AB, angle arg(q) = (AB⃗ ; AC⃗). q real: homothety; |q| = 1: rotation. Then the nature of triangle ABC."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch11.json#skill_cards/M-TRF-06",
+    "skill_id": "M-TRF-06",
+    "short_title": {
+     "ar": "تركيب التشابهات",
+     "en": "Composing similarities"
+    },
+    "key_idea": {
+     "ar": "S₂ ∘ S₁ (نطبق S₁ أولا) تشابه نسبته k₁k₂ وزاويته θ₁ + θ₂. إذا كان المركز واحدا فهو مركز المركب. التحاكي (Ω ; k < 0) = تشابه نسبته |k| وزاويته π. مركزان مختلفان: نركب الكتابتين المركبتين.",
+     "en": "S₂ ∘ S₁ (S₁ first) is a similarity of ratio k₁k₂ and angle θ₁ + θ₂. Same centre: it is the centre of the composition. Homothety (Ω ; k < 0) = similarity of ratio |k| and angle π. Different centres: compose the complex forms."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch11.json#skill_cards/M-TRF-07",
+    "skill_id": "M-TRF-07",
+    "short_title": {
+     "ar": "صور الأشكال والمساحات",
+     "en": "Images and areas"
+    },
+    "key_idea": {
+     "ar": "التشابه الذي نسبته k يحفظ الاستقامية والمنتصف والزوايا والتوازي والتعامد. الأطوال × k والمساحات × k². صورة الدائرة (F ; R) هي الدائرة (S(F) ; kR).",
+     "en": "A similarity of ratio k keeps alignment, midpoints, angles, parallelism and orthogonality. Lengths × k, areas × k². Image of the circle (F ; R): the circle (S(F) ; kR)."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch11.json#skill_cards/M-TRF-08",
+    "skill_id": "M-TRF-08",
+    "short_title": {
+     "ar": "تكرار تشابه",
+     "en": "Iterating a similarity"
+    },
+    "key_idea": {
+     "ar": "Sⁿ للتشابه (Ω ; k ; θ) هو التشابه (Ω ; kⁿ ; nθ). إذا كان Aₙ₊₁ = S(Aₙ) فإن zₙ − ω = aⁿ(z₀ − ω) (متتالية هندسية، نبرهن بالتراجع). Sⁿ تحاك ⇔ nθ = kπ.",
+     "en": "Sⁿ of the similarity (Ω ; k ; θ) is the similarity (Ω ; kⁿ ; nθ). If Aₙ₊₁ = S(Aₙ) then zₙ − ω = aⁿ(z₀ − ω) (geometric sequence, proof by induction). Sⁿ is a homothety ⇔ nθ = kπ."
+    }
+   }
+  ],
+  "bac_facts": [
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-TRF-01",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 2 scored questions use skill M-TRF-01, in 1 different years (2018-2018).",
+    "count": 2,
+    "total_scored_questions": 494,
+    "years_with_skill": 1,
+    "first_year": 2018,
+    "last_year": 2018
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-TRF-02",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 2 scored questions use skill M-TRF-02, in 2 different years (2018-2019).",
+    "count": 2,
+    "total_scored_questions": 494,
+    "years_with_skill": 2,
+    "first_year": 2018,
+    "last_year": 2019
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-TRF-03",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 1 scored questions use skill M-TRF-03, in 1 different years (2019-2019).",
+    "count": 1,
+    "total_scored_questions": 494,
+    "years_with_skill": 1,
+    "first_year": 2019,
+    "last_year": 2019
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-TRF-04",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 2 scored questions use skill M-TRF-04, in 1 different years (2019-2019).",
+    "count": 2,
+    "total_scored_questions": 494,
+    "years_with_skill": 1,
+    "first_year": 2019,
+    "last_year": 2019
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-TRF-05",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 2 scored questions use skill M-TRF-05, in 2 different years (2018-2019).",
+    "count": 2,
+    "total_scored_questions": 494,
+    "years_with_skill": 2,
+    "first_year": 2018,
+    "last_year": 2019
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-TRF-06",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 1 scored questions use skill M-TRF-06, in 1 different years (2019-2019).",
+    "count": 1,
+    "total_scored_questions": 494,
+    "years_with_skill": 1,
+    "first_year": 2019,
+    "last_year": 2019
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-TRF-07",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 1 scored questions use skill M-TRF-07, in 1 different years (2019-2019).",
+    "count": 1,
+    "total_scored_questions": 494,
+    "years_with_skill": 1,
+    "first_year": 2019,
+    "last_year": 2019
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-TRF-08",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 0 scored questions use skill M-TRF-08.",
+    "count": 0,
+    "total_scored_questions": 494,
+    "years_with_skill": 0,
+    "first_year": null,
+    "last_year": null
+   }
+  ],
+  "one_worked_example": {
+   "source_id": "tm/brain/tm_ch11.json#skill_cards/M-TRF-01",
+   "skill_id": "M-TRF-01",
+   "short_title": {
+    "ar": "الانسحاب والتحاكي",
+    "en": "Translation, homothety"
+   },
+   "key_idea": {
+    "ar": "الانسحاب الذي شعاعه u⃗(b): z′ = z + b. التحاكي الذي مركزه Ω(ω) ونسبته k (حقيقي غير معدوم، قد يكون سالبا): z′ − ω = k(z − ω). مركز z′ = kz + b هو b/(1 − k).",
+    "en": "Translation of vector u⃗(b): z′ = z + b. Homothety of centre Ω(ω) and ratio k (non-zero real, may be negative): z′ − ω = k(z − ω). Centre of z′ = kz + b: b/(1 − k)."
+   },
+   "hint": {
+    "ar": "ابدأ دائما من z′ − ω = k(z − ω) ثم انشر.",
+    "en": "Always start from z′ − ω = k(z − ω), then expand."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "h التحاكي الذي مركزه Ω(1 + i) ونسبته −2. اكتب كتابته المركبة ثم عيّن صورة A(3 + 2i).",
+     "en": "h is the homothety of centre Ω(1 + i) and ratio −2. Write its complex form, then find the image of A(3 + 2i)."
+    },
+    "steps": [
+     {
+      "ar": "z′ − (1 + i) = −2(z − (1 + i)) ، إذن z′ = −2z + 3 + 3i.",
+      "en": "z′ − (1 + i) = −2(z − (1 + i)), so z′ = −2z + 3 + 3i."
+     },
+     {
+      "ar": "z_A′ = −2(3 + 2i) + 3 + 3i = −3 − i.",
+      "en": "z_A′ = −2(3 + 2i) + 3 + 3i = −3 − i."
+     }
+    ],
+    "answer": {
+     "ar": "z′ = −2z + 3 + 3i ؛ A′(−3 − i)",
+     "en": "z′ = −2z + 3 + 3i ; A′(−3 − i)"
+    }
+   }
+  },
+  "real_bac_item": [
+   {
+    "source_id": "tm/out/3015/chapter_11/practice.json#tp_03",
+    "bac_id": null,
+    "source": {
+     "type": "bac",
+     "year": 2018,
+     "session": "june",
+     "stream": "TM",
+     "subject_no": 2,
+     "exercise": 3,
+     "question": "II2",
+     "points": 0.5
+    },
+    "source_line": {},
+    "title": {
+     "ar": "📜 بكالوريا 2018 - تقني رياضي - الموضوع الثاني - التمرين 3 - السؤال II2 - (0,5 ن)",
+     "en": "📜 Bac 2018 (June) - Technical Maths stream - Subject 2 - Exercise 3 - Question II.2 - (0.5 pts)"
+    },
+    "statement": {
+     "ar": "المستوي المركب منسوب إلى المعلم المتعامد المتجانس (O; u⃗, v⃗). نعتبر النقط A، B و C لاحقاتها z_A = 4 ، z_B = 1 + i√3 و z_C = 1 − i√3 .\nمعطى: السؤال II1أ: المثلث ABC متقايس الأضلاع.\nالسؤال: اوجد لاحقة النقطة D صورة النقطة A بالانسحاب الذي شعاعه CB⃗ و استنتج بدقة طبيعة الرباعي ACBD .",
+     "en": "The complex plane has the orthonormal frame (O; u⃗, v⃗). Consider the points A, B and C with affixes z_A = 4, z_B = 1 + i√3 and z_C = 1 − i√3.\nGiven: question II.1a: the triangle ABC is equilateral.\nQuestion: Find the affix of the point D, image of the point A by the translation of vector CB⃗, and deduce precisely the nature of the quadrilateral ACBD."
+    },
+    "parts": [
+     {
+      "points": 0.5,
+      "solution_steps": [
+       {
+        "ar": "D صورة A بالانسحاب الذي شعاعه CB⃗ ⇔ AD⃗ = CB⃗ ⇔ z_D − z_A = z_B − z_C = 2i√3 ، إذن z_D = 4 + 2√3 i. (0,25 ن)",
+        "en": "D is the image of A by the translation of vector CB⃗ ⇔ AD⃗ = CB⃗ ⇔ z_D − z_A = z_B − z_C = 2i√3, so z_D = 4 + 2√3 i. (0.25 pt)"
+       },
+       {
+        "ar": "AD⃗ = CB⃗ : ACBD متوازي أضلاع، و AC = CB (ABC متقايس الأضلاع): ACBD معيّن. (0,25 ن)",
+        "en": "AD⃗ = CB⃗: ACBD is a parallelogram, and AC = CB (ABC is equilateral): ACBD is a rhombus. (0.25 pt)"
+       },
+       {
+        "ar": "📋 الإجابة النموذجية (النص الرسمي): T_{CB⃗}(A) = D معناه AD⃗ = CB⃗ أي : z_D − z_A = z_B − z_C و منه : z_D = 4 + 2√3i . الرباعي ACBD معيّن.",
+        "en": "📋 Official model answer (translated): T_{CB⃗}(A) = D means AD⃗ = CB⃗, i.e. z_D − z_A = z_B − z_C, hence z_D = 4 + 2√3i. The quadrilateral ACBD is a rhombus."
+       },
+       {
+        "ar": "ملاحظة: ورقة الموضوع تطبع 5 نقاط لهذا التمرين، بينما سلّم التنقيط الرسمي يحسبه على 4 نقاط؛ العلامات المعروضة هنا تتبع سلّم التنقيط.",
+        "en": "Note: the exam paper prints 5 points for this exercise, while the official marking scale counts it out of 4 points; the marks shown here follow the scale."
+       }
+      ],
+      "final_answer": {
+       "ar": "z_D = 4 + 2√3 i ؛ ACBD معيّن",
+       "en": "z_D = 4 + 2√3 i; ACBD is a rhombus"
+      }
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "figure_id": "tm/out/3015/chapter_11/svg/fig_01_translation.svg",
+    "title_en": "fig_01_translation"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_11/svg/fig_02_homothety_2010.svg",
+    "title_en": "fig_02_homothety_2010"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_11/svg/fig_03_rotation_2010.svg",
+    "title_en": "fig_03_rotation_2010"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_11/svg/fig_04_rotation_2019.svg",
+    "title_en": "fig_04_rotation_2019"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_11/svg/fig_06_similitude_2014.svg",
+    "title_en": "fig_06_similitude_2014"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_11/svg/fig_08_composition_2013.svg",
+    "title_en": "fig_08_composition_2013"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_11/svg/fig_09_area.svg",
+    "title_en": "fig_09_area"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_11/svg/fig_10_gamma_image_2012.svg",
+    "title_en": "fig_10_gamma_image_2012"
+   }
+  ]
+ }
+}

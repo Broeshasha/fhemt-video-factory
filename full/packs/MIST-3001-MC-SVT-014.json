@@ -1,0 +1,258 @@
+{
+ "job": {
+  "id": "MIST-3001-MC-SVT-014",
+  "kind": "mistake",
+  "subject": "svt",
+  "batch": "v2/svt_se01",
+  "module": "3001",
+  "chapter": "chapter_01",
+  "also_modules": [],
+  "misconception": "MC-SVT-014",
+  "quiz_options_using_it": 8,
+  "styles": [
+   "whiteboard",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3001/chapter_01/source.json#chapter.title",
+   "ar": "تركيب البروتين",
+   "en": "Protein synthesis"
+  },
+  "misconception": {
+   "source_id": "v2/brain/misconceptions/svt.json#MC-SVT-014",
+   "misconception_id": "MC-SVT-014",
+   "skill_id": "S-PROT-03",
+   "mistake": {
+    "ar": "يخلط بين أعداد الشفرة: 64 رامزة، 61 تشفر، 3 توقف، 20 حمضا أمينيا، أو يعد القواعد بدل الرامزات",
+    "en": "mixes up the numbers of the code: 64 codons, 61 coding, 3 stop, 20 amino acids, or counts bases instead of codons"
+   },
+   "fix": {
+    "ar": "4³ = 64 رامزة = 61 تشفر + 3 توقف؛ الرامزة = 3 قواعد.",
+    "en": "4³ = 64 codons = 61 coding + 3 stop; one codon = 3 bases."
+   }
+  },
+  "skill": {
+   "source_id": "v2/brain/svt_se01.json#skill_cards/S-PROT-03",
+   "skill_id": "S-PROT-03",
+   "short_title": {
+    "ar": "الشفرة الوراثية",
+    "en": "The genetic code"
+   },
+   "key_idea": {
+    "ar": "الرامزة = 3 قواعد (4³ = 64). 61 رامزة تشفر لـ 20 حمضا أمينيا، و 3 رامزات توقف (UAA، UAG، UGA) لا تشفر لشيء. AUG بداية + ميثيونين. الشفرة مترادفة (عدة رامزات لحمض واحد) وعامة.",
+    "en": "A codon = 3 bases (4³ = 64). 61 codons code for 20 amino acids; 3 stop codons (UAA, UAG, UGA) code for none. AUG = start + methionine. The code is redundant and universal."
+   },
+   "hint": {
+    "ar": "اقرأ ثلاث قواعد ثلاث قواعد، بدءا من AUG.",
+    "en": "Read three bases at a time, starting from AUG."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "لماذا لا تكفي رامزة من قاعدتين لترميز 20 حمضا أمينيا؟",
+     "en": "Why would a two-base codon not be enough for 20 amino acids?"
+    },
+    "steps": [
+     {
+      "ar": "قاعدتان: 4 × 4 = 16 تركيبا فقط < 20.",
+      "en": "Two bases: 4 × 4 = 16 combinations < 20."
+     },
+     {
+      "ar": "ثلاث قواعد: 4 × 4 × 4 = 64 ≥ 20.",
+      "en": "Three bases: 4 × 4 × 4 = 64 ≥ 20."
+     }
+    ],
+    "answer": {
+     "ar": "الرامزة ثلاثية القواعد",
+     "en": "the codon is a triplet"
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "v2/out/3001/chapter_01/extras.json#q_009",
+    "real_bac": false,
+    "prompt": {
+     "ar": "عدد رامزات التوقف في الشفرة الوراثية:",
+     "en": "Number of stop codons in the genetic code:"
+    },
+    "options": {
+     "ar": [
+      "3",
+      "1",
+      "61",
+      "64"
+     ],
+     "en": [
+      "3",
+      "1",
+      "61",
+      "64"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     1,
+     2,
+     3
+    ],
+    "explanation": {
+     "ar": "UAA و UAG و UGA. 61 هو عدد الرامزات التي تشفر لأحماض أمينية.",
+     "en": "UAA, UAG and UGA. 61 is the number of codons coding for amino acids."
+    }
+   },
+   {
+    "source_id": "v2/out/3001/chapter_01/extras.json#q_010",
+    "real_bac": false,
+    "prompt": {
+     "ar": "قطعة ARNm: AUG GCU UAC UGG UAA. عدد الأحماض الأمينية في السلسلة المتشكلة:",
+     "en": "mRNA piece: AUG GCU UAC UGG UAA. Number of amino acids in the chain made:"
+    },
+    "options": {
+     "ar": [
+      "4",
+      "5",
+      "15",
+      "3"
+     ],
+     "en": [
+      "4",
+      "5",
+      "15",
+      "3"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     2
+    ],
+    "explanation": {
+     "ar": "5 رامزات منها رامزة توقف لا تُترجم: 4. الخيار 15 يعدّ القواعد بدل الرامزات.",
+     "en": "5 codons, one is a stop that is not translated: 4. The option 15 counts bases, not codons."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/svt/bac_steps.json#3001/count/S-PROT-03",
+   "fact_en": "In our index of real bac papers for module 3001 (SE SVT, 2008-2026, 736 scored questions in total), 21 scored questions use skill S-PROT-03, in 14 different years (2008-2025).",
+   "count": 21,
+   "total_scored_questions": 736,
+   "years_with_skill": 14,
+   "first_year": 2008,
+   "last_year": 2025
+  },
+  "figures": [
+   {
+    "figure_id": "v2/out/3001/chapter_01/svg/fig_1_1_autorad.svg",
+    "title_en": "Autoradiography"
+   },
+   {
+    "figure_id": "v2/out/3001/chapter_01/svg/fig_1_1_nucleotide.svg",
+    "title_en": "Ribonucleotide"
+   },
+   {
+    "figure_id": "v2/out/3001/chapter_01/svg/fig_1_2_ml901.svg",
+    "title_en": "ML901"
+   },
+   {
+    "figure_id": "v2/out/3001/chapter_01/svg/fig_1_2_transcription.svg",
+    "title_en": "Transcription"
+   },
+   {
+    "figure_id": "v2/out/3001/chapter_01/svg/fig_1_3_reading.svg",
+    "title_en": "Reading mRNA"
+   },
+   {
+    "figure_id": "v2/out/3001/chapter_01/svg/fig_1_4_activation.svg",
+    "title_en": "Activation"
+   },
+   {
+    "figure_id": "v2/out/3001/chapter_01/svg/fig_1_4_ribosome.svg",
+    "title_en": "Ribosome"
+   },
+   {
+    "figure_id": "v2/out/3001/chapter_01/svg/fig_1_4_trna.svg",
+    "title_en": "tRNA"
+   },
+   {
+    "figure_id": "v2/out/3001/chapter_01/svg/fig_1_5_elong.svg",
+    "title_en": "Elongation"
+   },
+   {
+    "figure_id": "v2/out/3001/chapter_01/svg/fig_1_5_polysome.svg",
+    "title_en": "Polysome"
+   },
+   {
+    "figure_id": "v2/out/3001/chapter_01/svg/fig_1_5_steps.svg",
+    "title_en": "Translation steps"
+   },
+   {
+    "figure_id": "v2/out/3001/chapter_01/svg/fig_1_6_strip.svg",
+    "title_en": "R1 vs R2"
+   },
+   {
+    "figure_id": "v2/out/3001/chapter_01/svg/fig_1_6_summary.svg",
+    "title_en": "Gene to protein"
+   },
+   {
+    "figure_id": "v2/out/3001/chapter_01/svg/fig_1_bac_2009doc1.svg",
+    "title_en": "بكالوريا 2009: الوثيقة (1)"
+   },
+   {
+    "figure_id": "v2/out/3001/chapter_01/svg/fig_1_bac_2009doc2.svg",
+    "title_en": "بكالوريا 2009: الوثيقة (2)"
+   },
+   {
+    "figure_id": "v2/out/3001/chapter_01/svg/fig_1_bac_2010doc1.svg",
+    "title_en": "بكالوريا 2010: الوثيقة (1)"
+   },
+   {
+    "figure_id": "v2/out/3001/chapter_01/svg/fig_1_bac_2011doc1.svg",
+    "title_en": "بكالوريا 2011: الوثيقة (1)"
+   },
+   {
+    "figure_id": "v2/out/3001/chapter_01/svg/fig_1_bac_2013doc2.svg",
+    "title_en": "Bac 2013 S1-E1 Doc.2"
+   },
+   {
+    "figure_id": "v2/out/3001/chapter_01/svg/fig_1_bac_2014doc2.svg",
+    "title_en": "بكالوريا 2014: الوثيقة (2)"
+   },
+   {
+    "figure_id": "v2/out/3001/chapter_01/svg/fig_1_bac_2016Adoc2.svg",
+    "title_en": "بكالوريا 2016: الوثيقة (2)"
+   },
+   {
+    "figure_id": "v2/out/3001/chapter_01/svg/fig_1_bac_2016Bdoc2.svg",
+    "title_en": "بكالوريا 2016: الوثيقة (2)"
+   },
+   {
+    "figure_id": "v2/out/3001/chapter_01/svg/fig_1_bac_2017doc.svg",
+    "title_en": "بكالوريا 2017: الوثيقة"
+   },
+   {
+    "figure_id": "v2/out/3001/chapter_01/svg/fig_1_bac_2020doc2.svg",
+    "title_en": "بكالوريا 2020: الوثيقة (2)"
+   },
+   {
+    "figure_id": "v2/out/3001/chapter_01/svg/fig_1_bac_2021doc2.svg",
+    "title_en": "بكالوريا 2021: الوثيقة (2)"
+   },
+   {
+    "figure_id": "v2/out/3001/chapter_01/svg/fig_1_bac_2024doc.svg",
+    "title_en": "بكالوريا 2024: الوثيقة"
+   },
+   {
+    "figure_id": "v2/out/3001/chapter_01/svg/fig_1_bac_2025doc.svg",
+    "title_en": "بكالوريا 2025: الوثيقة"
+   }
+  ]
+ }
+}

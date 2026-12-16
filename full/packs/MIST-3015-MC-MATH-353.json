@@ -1,0 +1,164 @@
+{
+ "job": {
+  "id": "MIST-3015-MC-MATH-353",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "tm/tm_ch08",
+  "module": "3015",
+  "chapter": "chapter_08",
+  "also_modules": [],
+  "misconception": "MC-MATH-353",
+  "quiz_options_using_it": 12,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3015/chapter_08/source.json#chapter.title",
+   "ar": "الأعداد الأولية، المضاعف المشترك الأصغر، مبرهنتا بيزو وغوص",
+   "en": "Arithmetic II: primes, PPCM, Bézout, Gauss, equations ax + by = c"
+  },
+  "misconception": {
+   "source_id": "tm/brain/misconceptions/math.json#MC-MATH-353",
+   "misconception_id": "MC-MATH-353",
+   "skill_id": "M-ARI-10",
+   "mistake": {
+    "ar": "يكوّن التركيبة خطأ: حدود n لا تختفي ، أو خطأ في الإشارة أو المعامل (3a + 2b بدل 3a − 2b)",
+    "en": "builds the combination wrongly: the n terms do not cancel, or a sign or coefficient error (3a + 2b instead of 3a − 2b)"
+   },
+   "fix": {
+    "ar": "اضرب كل عدد في معامل n في الآخر ثم اطرح: 3(4n + 1) − 2(6n + 1) = 1.",
+    "en": "Multiply each number by the other's coefficient of n, then subtract: 3(4n + 1) − 2(6n + 1) = 1."
+   }
+  },
+  "skill": {
+   "source_id": "tm/brain/tm_ch08.json#skill_cards/M-ARI-10",
+   "skill_id": "M-ARI-10",
+   "short_title": {
+    "ar": "مبرهنة بيزو",
+    "en": "Bézout's theorem"
+   },
+   "key_idea": {
+    "ar": "a و b أوليان فيما بينهما ⇔ يوجد عددان صحيحان α و β حيث αa + βb = 1. لعبارتين بدلالة n نبحث عن تركيبة تحذف n. تركيبة تساوي k ≠ 1 تعطي فقط PGCD | k.",
+    "en": "a and b coprime ⇔ there are integers α, β with αa + βb = 1. For two expressions in n, look for a combination that removes n. A combination equal to k ≠ 1 only gives PGCD | k."
+   },
+   "hint": {
+    "ar": "اضرب كل عبارة في معامل n في الأخرى.",
+    "en": "Multiply each expression by the other's coefficient of n."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "بيّن أنه من أجل كل عدد طبيعي n ، العددان 2n + 3 و 3n + 4 أوليان فيما بينهما.",
+     "en": "Show that for every natural number n, 2n + 3 and 3n + 4 are coprime."
+    },
+    "steps": [
+     {
+      "ar": "3(2n + 3) − 2(3n + 4) = 6n + 9 − 6n − 8 = 1.",
+      "en": "3(2n + 3) − 2(3n + 4) = 6n + 9 − 6n − 8 = 1."
+     },
+     {
+      "ar": "كل قاسم مشترك يقسم 1 (بيزو).",
+      "en": "Every common divisor divides 1 (Bézout)."
+     }
+    ],
+    "answer": {
+     "ar": "PGCD(2n + 3 ; 3n + 4) = 1",
+     "en": "PGCD(2n + 3 ; 3n + 4) = 1"
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "tm/out/3015/chapter_08/extras.json#q_009",
+    "real_bac": false,
+    "prompt": {
+     "ar": "n عدد طبيعي ، a = 4n + 3 و b = 6n + 4. أي تركيبة تساوي 1 من أجل كل n؟",
+     "en": "n is a natural number, a = 4n + 3 and b = 6n + 4. Which combination equals 1 for every n?"
+    },
+    "options": {
+     "ar": [
+      "a − b",
+      "3a + 2b",
+      "2a − 3b",
+      "3a − 2b"
+     ],
+     "en": [
+      "a − b",
+      "3a + 2b",
+      "2a − 3b",
+      "3a − 2b"
+     ]
+    },
+    "correct_index": 3,
+    "wrong_index_with_this_mistake": [
+     0,
+     1,
+     2
+    ],
+    "explanation": {
+     "ar": "12n + 9 − 12n − 8 = 1.",
+     "en": "12n + 9 − 12n − 8 = 1."
+    }
+   },
+   {
+    "source_id": "tm/out/3015/chapter_08/extras.json#q_012",
+    "real_bac": false,
+    "prompt": {
+     "ar": "n عدد صحيح. العبارة 8(5n + 2) − 5(8n + 3) تساوي:",
+     "en": "n is an integer. The expression 8(5n + 2) − 5(8n + 3) equals:"
+    },
+    "options": {
+     "ar": [
+      "1",
+      "−1",
+      "2",
+      "0"
+     ],
+     "en": [
+      "1",
+      "−1",
+      "2",
+      "0"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     1,
+     2,
+     3
+    ],
+    "explanation": {
+     "ar": "16 − 15 = 1.",
+     "en": "16 − 15 = 1."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "tm/brain/math/bac_steps.json#3015/count/M-ARI-10",
+   "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 2 scored questions use skill M-ARI-10, in 2 different years (2019-2020).",
+   "count": 2,
+   "total_scored_questions": 494,
+   "years_with_skill": 2,
+   "first_year": 2019,
+   "last_year": 2020
+  },
+  "figures": [
+   {
+    "figure_id": "tm/out/3015/chapter_08/svg/fig_01_factor_tree_7832.svg",
+    "title_en": "fig_01_factor_tree_7832"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_08/svg/fig_03_pgcd_ppcm_1000_480.svg",
+    "title_en": "fig_03_pgcd_ppcm_1000_480"
+   }
+  ]
+ }
+}

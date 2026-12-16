@@ -1,0 +1,210 @@
+{
+ "job": {
+  "id": "KEY-3015-M-CPLX-08",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch10",
+  "module": "3015",
+  "chapter": "chapter_10",
+  "also_modules": [],
+  "skill": "M-CPLX-08",
+  "bac_count": 6,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3015/chapter_10/source.json#chapter.title",
+   "ar": "الأعداد المركبة",
+   "en": "Complex numbers"
+  },
+  "skill": {
+   "source_id": "tm/brain/tm_ch10.json#skill_cards/M-CPLX-08",
+   "skill_id": "M-CPLX-08",
+   "short_title": {
+    "ar": "التفسير الهندسي",
+    "en": "Geometric meaning"
+   },
+   "key_idea": {
+    "ar": "L = (z_C − z_A)/(z_B − z_A): |L| = AC/AB و arg L = (AB⃗ ; AC⃗). L حقيقي ⇔ استقامية؛ تخيلي صرف ⇔ قائم في A؛ L = ±i قائم ومتساوي الساقين؛ L = e^{±iπ/3} متقايس الأضلاع.",
+    "en": "L = (z_C − z_A)/(z_B − z_A): |L| = AC/AB and arg L = (AB⃗ ; AC⃗). L real ⇔ collinear; purely imaginary ⇔ right angle at A; L = ±i right isosceles; L = e^{±iπ/3} equilateral."
+   },
+   "hint": {
+    "ar": "اقرأ الطويلة والعمدة كليهما.",
+    "en": "Read both the modulus and the argument."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "A(1 + i) ، B(3 + 2i) ، C(−i). احسب L = (z_C − z_A)/(z_B − z_A) واستنتج طبيعة ABC.",
+     "en": "A(1 + i), B(3 + 2i), C(−i). Compute L = (z_C − z_A)/(z_B − z_A) and deduce the nature of ABC."
+    },
+    "steps": [
+     {
+      "ar": "z_C − z_A = −1 − 2i و z_B − z_A = 2 + i.",
+      "en": "z_C − z_A = −1 − 2i and z_B − z_A = 2 + i."
+     },
+     {
+      "ar": "L = (−1 − 2i)(2 − i)/5 = (−2 + i − 4i + 2i²)/5 = (−4 − 3i)/5.",
+      "en": "L = (−1 − 2i)(2 − i)/5 = (−2 + i − 4i + 2i²)/5 = (−4 − 3i)/5."
+     },
+     {
+      "ar": "|L| = 1 إذن AC = AB.",
+      "en": "|L| = 1, so AC = AB."
+     }
+    ],
+    "answer": {
+     "ar": "ABC متساوي الساقين رأسه A",
+     "en": "ABC is isosceles at A"
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-263",
+    "misconception_id": "MC-MATH-263",
+    "skill_id": "M-CPLX-08",
+    "mistake": {
+     "ar": "يقرأ طبيعة المثلث من النسبة خطأ: عمدة π/2 ⇒ متساوي الساقين أيضا (يهمل الطويلة)، أو e^{iπ/3} ⇒ قائم",
+     "en": "reads the nature of the triangle wrongly: argument π/2 ⇒ isosceles too (ignores the modulus), or e^{iπ/3} ⇒ right-angled"
+    },
+    "fix": {
+     "ar": "الطويلة تعطي AC/AB والعمدة تعطي الزاوية: ±i قائم ومتساوي الساقين، ki قائم فقط، e^{±iπ/3} متقايس الأضلاع.",
+     "en": "The modulus gives AC/AB and the argument the angle: ±i right isosceles, ki right-angled only, e^{±iπ/3} equilateral."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-264",
+    "misconception_id": "MC-MATH-264",
+    "skill_id": "M-CPLX-08",
+    "mistake": {
+     "ar": "يخلط بين نسبة حقيقية (استقامية / توازي) ونسبة تخيلية صرفة (تعامد)",
+     "en": "mixes up a real ratio (collinear / parallel) with a purely imaginary ratio (perpendicular)"
+    },
+    "fix": {
+     "ar": "النسبة حقيقية ⇔ الزاوية 0 أو π (استقامية)؛ تخيلية صرفة ⇔ الزاوية ±π/2 (تعامد).",
+     "en": "Real ratio ⇔ angle 0 or π (collinear); purely imaginary ⇔ angle ±π/2 (perpendicular)."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-265",
+    "misconception_id": "MC-MATH-265",
+    "skill_id": "M-CPLX-08",
+    "mistake": {
+     "ar": "يكتب لاحقة شعاع أو شرط متوازي الأضلاع بترتيب خاطئ (z_A − z_B لـ AB⃗، أو يقلب النسبة)",
+     "en": "writes the affix of a vector or the parallelogram condition in the wrong order (z_A − z_B for AB⃗, or turns the ratio upside down)"
+    },
+    "fix": {
+     "ar": "لاحقة AB⃗ = z_B − z_A (النهاية ناقص البداية)؛ ABCD متوازي أضلاع ⇔ z_B − z_A = z_C − z_D.",
+     "en": "Affix of AB⃗ = z_B − z_A (end minus start); ABCD is a parallelogram ⇔ z_B − z_A = z_C − z_D."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "tm/brain/math/bac_steps.json#3015/count/M-CPLX-08",
+   "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 6 scored questions use skill M-CPLX-08, in 2 different years (2018-2019).",
+   "count": 6,
+   "total_scored_questions": 494,
+   "years_with_skill": 2,
+   "first_year": 2018,
+   "last_year": 2019
+  },
+  "real_bac_item": [
+   {
+    "source_id": "tm/out/3015/chapter_10/practice.json#tp_03",
+    "bac_id": null,
+    "source": {
+     "type": "bac",
+     "year": 2018,
+     "session": "june",
+     "stream": "TM",
+     "subject_no": 1,
+     "exercise": 3,
+     "question": "II4ب",
+     "points": 0.25
+    },
+    "source_line": {},
+    "title": {
+     "ar": "📜 بكالوريا 2018 - تقني رياضي - الموضوع الأول - التمرين 3 - السؤال II4ب - (0,25 ن)",
+     "en": "📜 Bac 2018 (June) - Technical Maths stream - Subject 1 - Exercise 3 - Question II.4.b - (0.25 pts)"
+    },
+    "statement": {
+     "ar": "المستوي المركب منسوب إلى المعلم المتعامد المتجانس (o; u⃗, v⃗) . لتكن النقطتين A و B لاحقتاهما z_A = √2 + i√2 و z_B = z̄_A ( z̄_A يرمز الى مرافق z_A )\nمعطى: السؤالان II2 و II3: لاحقة النقطة C هي z_C = −√2 + 3i√2 ، ولاحقة النقطة D هي z_D = −√2 − i√2. السؤال II4أ: المثلث ACD قائم في A ومتساوي الساقين.\nالسؤال: اوجد لاحقة النقطة E بحيث يكون الرباعي ACED مربعا.",
+     "en": "The complex plane has the orthonormal frame (O; u⃗, v⃗). Let A and B be the two points with affixes z_A = √2 + i√2 and z_B = z̄_A (z̄_A denotes the conjugate of z_A).\nGiven: questions II.2 and II.3: the point C has affix z_C = −√2 + 3i√2 and the point D has affix z_D = −√2 − i√2. Question II.4a: the triangle ACD is right-angled at A and isosceles.\nQuestion: Find the affix of the point E such that the quadrilateral ACED is a square."
+    },
+    "parts": [
+     {
+      "points": 0.25,
+      "solution_steps": [
+       {
+        "ar": "ACED مربع ⇔ ACED متوازي أضلاع (لأن ACD قائم ومتساوي الساقين في A) ⇔ CE⃗ = AD⃗ ⇔ z_E − z_C = z_D − z_A.",
+        "en": "ACED is a square ⇔ ACED is a parallelogram (because ACD is right isosceles at A) ⇔ CE⃗ = AD⃗ ⇔ z_E − z_C = z_D − z_A."
+       },
+       {
+        "ar": "z_E = z_C + z_D − z_A = (−√2 + 3i√2) + (−√2 − i√2) − (√2 + i√2) = −3√2 + i√2. (0,25 ن)",
+        "en": "z_E = z_C + z_D − z_A = (−√2 + 3i√2) + (−√2 − i√2) − (√2 + i√2) = −3√2 + i√2. (0.25 pt)"
+       },
+       {
+        "ar": "📋 الإجابة النموذجية (النص الرسمي): لاحقة النقطة E : z_E − z_C = z_D − z_A نجد z_E = −3√2 + i√2 ......",
+        "en": "📋 Official model answer (translated): Affix of the point E: z_E − z_C = z_D − z_A, we find z_E = −3√2 + i√2"
+       },
+       {
+        "ar": "ملاحظة: ورقة الموضوع تطبع 5 نقاط لهذا التمرين، بينما سلّم التنقيط الرسمي يحسبه على 6 نقاط؛ العلامات المعروضة هنا تتبع سلّم التنقيط. كذلك في سلّم التنقيط الرسمي أسطر العلامات لهذا الجزء غير محاذية بدقة لأسطر الإجابة؛ توزيع العلامات المعروض هنا هو القراءة الأرجح.",
+        "en": "Note: the exam paper prints 5 points for this exercise, while the official marking scale counts it out of 6 points; the marks shown here follow the scale. Also, on the official marking scale the mark rows of this part are not exactly in line with the answer rows; the split of the marks shown here is the most likely reading."
+       }
+      ],
+      "final_answer": {
+       "ar": "z_E = −3√2 + i√2",
+       "en": "z_E = −3√2 + i√2"
+      }
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "figure_id": "tm/out/3015/chapter_10/svg/fig_01_plane.svg",
+    "title_en": "fig_01_plane"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_10/svg/fig_02_conjugate.svg",
+    "title_en": "fig_02_conjugate"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_10/svg/fig_03_distance.svg",
+    "title_en": "fig_03_distance"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_10/svg/fig_04_unit_circle.svg",
+    "title_en": "fig_04_unit_circle"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_10/svg/fig_05_powers_i.svg",
+    "title_en": "fig_05_powers_i"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_10/svg/fig_06_right_isosceles.svg",
+    "title_en": "fig_06_right_isosceles"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_10/svg/fig_07_equilateral.svg",
+    "title_en": "fig_07_equilateral"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_10/svg/fig_08_loci.svg",
+    "title_en": "fig_08_loci"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_10/svg/fig_09_parallelogram.svg",
+    "title_en": "fig_09_parallelogram"
+   }
+  ]
+ }
+}

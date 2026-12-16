@@ -1,0 +1,220 @@
+{
+ "job": {
+  "id": "KEY-3004-M-SEQ-08",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch05",
+  "module": "3004",
+  "chapter": "chapter_05",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-SEQ-08",
+  "bac_count": 33,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3004/chapter_05/source.json#chapter.title",
+   "ar": "المتتاليات العددية",
+   "en": "Numerical sequences"
+  },
+  "skill": {
+   "source_id": "v2/brain/math_ch05.json#skill_cards/M-SEQ-08",
+   "skill_id": "M-SEQ-08",
+   "short_title": {
+    "ar": "المتتالية المساعدة",
+    "en": "Auxiliary sequence"
+   },
+   "key_idea": {
+    "ar": "لـ uₙ₊₁ = auₙ + b (a ≠ 1): ℓ = b/(1 − a) و vₙ = uₙ − ℓ هندسية أساسها a. نحسب v₀ = u₀ − ℓ، ثم vₙ = v₀aⁿ و uₙ = vₙ + ℓ، ونستنتج النهاية. لمتتالية مساعدة معطاة نبرهن vₙ₊₁ = q·vₙ.",
+    "en": "For uₙ₊₁ = auₙ + b (a ≠ 1): ℓ = b/(1 − a) and vₙ = uₙ − ℓ is geometric with ratio a. Compute v₀ = u₀ − ℓ, then vₙ = v₀aⁿ and uₙ = vₙ + ℓ, then the limit. For a given auxiliary sequence, show vₙ₊₁ = q·vₙ."
+   },
+   "hint": {
+    "ar": "ابدأ بحل ℓ = aℓ + b.",
+    "en": "Start by solving ℓ = aℓ + b."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "u₀ = 5/2 و uₙ₊₁ = (2/3)uₙ + 2. اكتب uₙ بدلالة n واحسب نهايتها.",
+     "en": "u₀ = 5/2 and uₙ₊₁ = (2/3)uₙ + 2. Write uₙ in terms of n and find its limit."
+    },
+    "steps": [
+     {
+      "ar": "ℓ = (2/3)ℓ + 2 ⇔ ℓ = 6؛ vₙ = uₙ − 6 هندسية أساسها 2/3.",
+      "en": "ℓ = (2/3)ℓ + 2 ⇔ ℓ = 6; vₙ = uₙ − 6 is geometric with ratio 2/3."
+     },
+     {
+      "ar": "v₀ = 5/2 − 6 = −7/2، إذن vₙ = −(7/2)(2/3)ⁿ.",
+      "en": "v₀ = 5/2 − 6 = −7/2, so vₙ = −(7/2)(2/3)ⁿ."
+     },
+     {
+      "ar": "uₙ = 6 − (7/2)(2/3)ⁿ → 6.",
+      "en": "uₙ = 6 − (7/2)(2/3)ⁿ → 6."
+     }
+    ],
+    "answer": {
+     "ar": "uₙ = 6 − (7/2)(2/3)ⁿ و lim uₙ = 6.",
+     "en": "uₙ = 6 − (7/2)(2/3)ⁿ and lim uₙ = 6."
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-172",
+    "misconception_id": "MC-MATH-172",
+    "skill_id": "M-SEQ-08",
+    "mistake": {
+     "ar": "يحسب ℓ = b/(1 − a) خطأ (b/a أو b/(1 + a) أو b، أو خطأ في الإشارة)",
+     "en": "computes ℓ = b/(1 − a) wrongly (b/a, b/(1 + a), b, or a sign slip)"
+    },
+    "fix": {
+     "ar": "ℓ = aℓ + b ⇔ ℓ(1 − a) = b ⇔ ℓ = b/(1 − a).",
+     "en": "ℓ = aℓ + b ⇔ ℓ(1 − a) = b ⇔ ℓ = b/(1 − a)."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-173",
+    "misconception_id": "MC-MATH-173",
+    "skill_id": "M-SEQ-08",
+    "mistake": {
+     "ar": "يختار متتالية مساعدة خاطئة (uₙ − b أو uₙ + ℓ) أو يقبل أساسا يتعلق بـ n",
+     "en": "picks the wrong auxiliary sequence (uₙ − b, uₙ + ℓ) or accepts a ratio that depends on n"
+    },
+    "fix": {
+     "ar": "vₙ = uₙ − ℓ؛ ونبرهن vₙ₊₁ = q·vₙ حيث q عدد ثابت لا يتعلق بـ n.",
+     "en": "vₙ = uₙ − ℓ; show vₙ₊₁ = q·vₙ with q a constant independent of n."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-174",
+    "misconception_id": "MC-MATH-174",
+    "skill_id": "M-SEQ-08",
+    "mistake": {
+     "ar": "يرجع من vₙ إلى uₙ خطأ (ينسى ℓ، خطأ في الإشارة أو في v₀)",
+     "en": "goes back from vₙ to uₙ wrongly (forgets ℓ, a sign slip, or a wrong v₀)"
+    },
+    "fix": {
+     "ar": "v₀ = u₀ − ℓ، vₙ = v₀aⁿ، ثم uₙ = vₙ + ℓ ونهايتها ℓ لما |a| < 1.",
+     "en": "v₀ = u₀ − ℓ, vₙ = v₀aⁿ, then uₙ = vₙ + ℓ, with limit ℓ when |a| < 1."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/math/bac_steps.json#3004/count/M-SEQ-08",
+   "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 33 scored questions use skill M-SEQ-08, in 14 different years (2008-2023).",
+   "count": 33,
+   "total_scored_questions": 1140,
+   "years_with_skill": 14,
+   "first_year": 2008,
+   "last_year": 2023
+  },
+  "real_bac_item": [
+   {
+    "source_id": "v2/out/3004/chapter_05/practice.json#p_04",
+    "bac_id": null,
+    "source": {
+     "type": "bac",
+     "year": 2024,
+     "session": "june",
+     "stream": "SE",
+     "subject_no": 1,
+     "exercise": 3,
+     "question": "2أ",
+     "points": 1.25
+    },
+    "source_line": {},
+    "title": {
+     "ar": "📜 بكالوريا 2024 - علوم تجريبية - الموضوع الأول - التمرين 3 - السؤال 2أ - (1,25 ن)",
+     "en": "📜 Bac 2024 (June) - Experimental Sciences - Subject 1 - Exercise 3 - Question 2a - (1.25 pts)"
+    },
+    "statement": {
+     "ar": "(uₙ) المتتالية العددية المعرّفة بـ: u₀ = 0 و من أجل كلّ عدد طبيعي n ، uₙ₊₁ = (4 − uₙ)/(2 + uₙ)\n(vₙ) المتتالية العددية المعرّفة على ℕ بـ: vₙ = (uₙ − 1)/(uₙ + 4)\nالسؤال: أثبت أنّ المتتالية (vₙ) هندسية أساسها −2/3 ثم اكتب عبارة vₙ بدلالة n",
+     "en": "(uₙ) is defined by u₀ = 0 and uₙ₊₁ = (4 − uₙ)/(2 + uₙ). (vₙ) is defined on ℕ by vₙ = (uₙ − 1)/(uₙ + 4).\nQuestion: Prove that (vₙ) is geometric with ratio −2/3, then write the expression of vₙ in terms of n."
+    },
+    "parts": [
+     {
+      "points": 1.25,
+      "solution_steps": [
+       {
+        "ar": "uₙ₊₁ − 1 = −2(uₙ − 1)/(2 + uₙ) و uₙ₊₁ + 4 = 3(uₙ + 4)/(2 + uₙ).",
+        "en": "uₙ₊₁ − 1 = −2(uₙ − 1)/(2 + uₙ) and uₙ₊₁ + 4 = 3(uₙ + 4)/(2 + uₙ)."
+       },
+       {
+        "ar": "vₙ₊₁ = −(2/3)(uₙ − 1)/(uₙ + 4) = −(2/3)vₙ: هندسية أساسها −2/3.",
+        "en": "vₙ₊₁ = −(2/3)(uₙ − 1)/(uₙ + 4) = −(2/3)vₙ: geometric with ratio −2/3."
+       },
+       {
+        "ar": "v₀ = −1/4 ومنه vₙ = −(1/4)(−2/3)ⁿ.",
+        "en": "v₀ = −1/4, so vₙ = −(1/4)(−2/3)ⁿ."
+       },
+       {
+        "ar": "📋 الإجابة النموذجية (النص الرسمي): vₙ₊₁ = −(2/3)vₙ ، vₙ = −(1/4)(−2/3)ⁿ",
+        "en": "📋 Official model answer (translated): vₙ₊₁ = −(2/3)vₙ, vₙ = −(1/4)(−2/3)ⁿ"
+       }
+      ],
+      "final_answer": {
+       "ar": "vₙ = −(1/4)(−2/3)ⁿ",
+       "en": "vₙ = −(1/4)(−2/3)ⁿ"
+      }
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/doc_2022_s1_e3_lines.svg",
+    "title_en": "doc_2022_s1_e3_lines"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/doc_2025_s1_e2_curve.svg",
+    "title_en": "doc_2025_s1_e2_curve"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/doc_2026_s2_e3_curve.svg",
+    "title_en": "doc_2026_s2_e3_curve"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/fig_01_cobweb_2026s1.svg",
+    "title_en": "fig_01_cobweb_2026s1"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/fig_02_cobweb_2008.svg",
+    "title_en": "fig_02_cobweb_2008"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/fig_03_cobweb_2022.svg",
+    "title_en": "fig_03_cobweb_2022"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/fig_05_arith_geom.svg",
+    "title_en": "fig_05_arith_geom"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/fig_06_dominoes.svg",
+    "title_en": "fig_06_dominoes"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/fig_07_qn.svg",
+    "title_en": "fig_07_qn"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/fig_08_adjacent.svg",
+    "title_en": "fig_08_adjacent"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/fig_11_cobweb_2025.svg",
+    "title_en": "fig_11_cobweb_2025"
+   }
+  ]
+ }
+}

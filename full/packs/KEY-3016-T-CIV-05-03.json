@@ -1,0 +1,156 @@
+{
+ "job": {
+  "id": "KEY-3016-T-CIV-05-03",
+  "kind": "key_idea",
+  "subject": "tech",
+  "batch": "tm/civ_ch05",
+  "module": "3016",
+  "chapter": "chapter_05",
+  "also_modules": [],
+  "skill": "T-CIV-05-03",
+  "bac_count": 0,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "whiteboard"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3016/chapter_05/source.json#chapter.title",
+   "ar": "الخرسانة المسلحة: الشدّاد والعمود",
+   "en": "Reinforced concrete (BAEL): ties and columns"
+  },
+  "skill": {
+   "source_id": "tm/brain/civ_ch05.json#skill_cards/T-CIV-05-03",
+   "skill_id": "T-CIV-05-03",
+   "short_title": {
+    "ar": "تسليح العمود",
+    "en": "Steel of a column"
+   },
+   "key_idea": {
+    "ar": "lf = 0.7 l0، λ = 2√3·lf/a، α = 0.85/(1 + 0.2(λ/35)²)، Br = (a − 2)(b − 2). A = [Nu/α − Br·fc28/(0.9γb)]·γs/fe ثم Amin = max(4u ; 0.2%B) ≤ A ≤ 5%B.",
+    "en": "lf = 0.7 l0, λ = 2√3·lf/a, α = 0.85/(1 + 0.2(λ/35)²), Br = (a − 2)(b − 2). A = [Nu/α − Br·fc28/(0.9γb)]·γs/fe, then Amin = max(4u ; 0.2%B) ≤ A ≤ 5%B."
+   },
+   "hint": {
+    "ar": "Br بالـ m² قبل الضرب في fc28؛ u بالمتر.",
+    "en": "Br in m² before multiplying by fc28; u in metres."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "عمود 30 × 30، lf = 2.10 m. أوجد λ و α.",
+     "en": "Column 30 × 30, lf = 2.10 m. Find λ and α."
+    },
+    "steps": [
+     {
+      "ar": "λ = 2√3×210/30 = 24.25",
+      "en": "λ = 2√3×210/30 = 24.25"
+     },
+     {
+      "ar": "β = 1 + 0.2(24.25/35)² = 1.096",
+      "en": "β = 1 + 0.2(24.25/35)² = 1.096"
+     }
+    ],
+    "answer": {
+     "ar": "α = 0.85/1.096 = 0.776",
+     "en": "α = 0.85/1.096 = 0.776"
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "tm/brain/misconceptions/tech.json#MC-TECH-1014",
+    "misconception_id": "MC-TECH-1014",
+    "skill_id": "T-CIV-05-03",
+    "mistake": {
+     "ar": "يستعمل B = a×b بدل المقطع المصغر Br = (a − 2)(b − 2)",
+     "en": "Uses B = a×b instead of the reduced section Br = (a − 2)(b − 2)"
+    },
+    "fix": {
+     "ar": "Br: نحذف 1 cm من كل وجه",
+     "en": "Br: remove 1 cm from every face"
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/tech.json#MC-TECH-1015",
+    "misconception_id": "MC-TECH-1015",
+    "skill_id": "T-CIV-05-03",
+    "mistake": {
+     "ar": "يخطئ في lf أو λ (lf = l0 في بناية، λ = lf/a، أو الضلع الأكبر)",
+     "en": "Gets lf or λ wrong (lf = l0 in a building, λ = lf/a, or the larger side)"
+    },
+    "fix": {
+     "ar": "lf = 0.7 l0 ؛ λ = 2√3·lf/a بالضلع الأصغر",
+     "en": "lf = 0.7 l0; λ = 2√3·lf/a with the smaller side"
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/tech.json#MC-TECH-1016",
+    "misconception_id": "MC-TECH-1016",
+    "skill_id": "T-CIV-05-03",
+    "mistake": {
+     "ar": "يخطئ في α (α = 0.85·β، أو ينسى β، أو α > 0.85)",
+     "en": "Gets α wrong (α = 0.85·β, forgets β, or α > 0.85)"
+    },
+    "fix": {
+     "ar": "α = 0.85/β مع β = 1 + 0.2(λ/35)²",
+     "en": "α = 0.85/β with β = 1 + 0.2(λ/35)²"
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/tech.json#MC-TECH-1017",
+    "misconception_id": "MC-TECH-1017",
+    "skill_id": "T-CIV-05-03",
+    "mistake": {
+     "ar": "يخطئ في حدود تسليح العمود (u بالـ cm، أو 0.2% و 5% من B، أو ينسى Amin)",
+     "en": "Gets the column steel limits wrong (u in cm, 0.2% / 5% of B, or forgets Amin)"
+    },
+    "fix": {
+     "ar": "Amin = max(4u ; 0.2%B) مع u بالمتر، Amax = 5%B",
+     "en": "Amin = max(4u ; 0.2%B) with u in metres, Amax = 5%B"
+    }
+   }
+  ],
+  "bac_fact": null,
+  "real_bac_item": [],
+  "figures": [
+   {
+    "figure_id": "tm/out/3016/chapter_05/svg/civ_2019_s1_a2_key.svg",
+    "title_en": "civ_2019_s1_a2_key"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_05/svg/civ_2023_s2_a2_key.svg",
+    "title_en": "civ_2023_s2_a2_key"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_05/svg/civ_2025_s1_a2_key.svg",
+    "title_en": "civ_2025_s1_a2_key"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_05/svg/civ_2026_s2_a2_key.svg",
+    "title_en": "civ_2026_s2_a2_key"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_05/svg/civ_ch05_column.svg",
+    "title_en": "civ_ch05_column"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_05/svg/civ_ch05_layouts.svg",
+    "title_en": "civ_ch05_layouts"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_05/svg/civ_ch05_section.svg",
+    "title_en": "civ_ch05_section"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_05/svg/civ_ch05_tie.svg",
+    "title_en": "civ_ch05_tie"
+   }
+  ]
+ }
+}

@@ -1,0 +1,180 @@
+{
+ "job": {
+  "id": "MIST-3014-MC-MATH-334",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "v2/math_ari1",
+  "module": "3014",
+  "chapter": "chapter_07",
+  "also_modules": [],
+  "misconception": "MC-MATH-334",
+  "quiz_options_using_it": 21,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3014/chapter_07/source.json#chapter.title",
+   "ar": "القسمة في ℤ والموافقات ونظم التعداد",
+   "en": "Arithmetic I: divisibility in ℤ, Euclidean division, congruences, numeration"
+  },
+  "misconception": {
+   "source_id": "v2/brain/misconceptions/math.json#MC-MATH-334",
+   "misconception_id": "MC-MATH-334",
+   "skill_id": "M-ARI-04",
+   "mistake": {
+    "ar": "يحسب قوة بترديد n خطأ: لا يختزل الأساس أولا، يضرب في الأس، يخطئ في إشارة (−1)ᵏ، أو ينسى الحد الثابت",
+    "en": "computes a power modulo n wrongly: does not reduce the base first, multiplies by the exponent, gets (−1)ᵏ wrong, or forgets the constant term"
+   },
+   "fix": {
+    "ar": "اختزل الأساس (2021 ≡ −1 [6]) ثم aᵖ ≡ bᵖ ، ثم أضف الحدود الأخرى.",
+    "en": "Reduce the base (2021 ≡ −1 [6]), then aᵖ ≡ bᵖ, then add the other terms."
+   }
+  },
+  "skill": {
+   "source_id": "v2/brain/math_ari1.json#skill_cards/M-ARI-04",
+   "skill_id": "M-ARI-04",
+   "short_title": {
+    "ar": "الموافقات",
+    "en": "Congruences"
+   },
+   "key_idea": {
+    "ar": "a ≡ b [n] ⇔ n | a − b ⇔ لهما نفس الباقي. نجمع ونضرب ونرفع إلى قوة طرفي الموافقة ، لكن لا نقسم. نستعمل ممثلا سالبا مثل 9 ≡ −1 [5] لتبسيط القوى.",
+    "en": "a ≡ b [n] ⇔ n | a − b ⇔ the same remainder. Add, multiply and raise both sides to a power, but never divide. A negative representative (9 ≡ −1 [5]) simplifies powers."
+   },
+   "hint": {
+    "ar": "اختزل الأساس أولا.",
+    "en": "Reduce the base first."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "بيّن أنه من أجل كل عدد طبيعي n ، 7 يقسم 3^{2n} − 2ⁿ.",
+     "en": "Show that for every natural number n, 7 divides 3^{2n} − 2ⁿ."
+    },
+    "steps": [
+     {
+      "ar": "3^{2n} = 9ⁿ , 9 ≡ 2 [7].",
+      "en": "3^{2n} = 9ⁿ , 9 ≡ 2 [7]."
+     },
+     {
+      "ar": "9ⁿ ≡ 2ⁿ [7] ⇒ 3^{2n} − 2ⁿ ≡ 0 [7].",
+      "en": "9ⁿ ≡ 2ⁿ [7] ⇒ 3^{2n} − 2ⁿ ≡ 0 [7]."
+     }
+    ],
+    "answer": {
+     "ar": "7 يقسم 3^{2n} − 2ⁿ",
+     "en": "7 divides 3^{2n} − 2ⁿ"
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "v2/out/3014/chapter_07/extras.json#q_006",
+    "real_bac": false,
+    "prompt": {
+     "ar": "باقي قسمة 3³ⁿ − 1 على 13 (n طبيعي):",
+     "en": "The remainder of 3³ⁿ − 1 divided by 13 (n natural):"
+    },
+    "options": {
+     "ar": [
+      "12",
+      "2",
+      "1",
+      "0"
+     ],
+     "en": [
+      "12",
+      "2",
+      "1",
+      "0"
+     ]
+    },
+    "correct_index": 3,
+    "wrong_index_with_this_mistake": [
+     0,
+     1,
+     2
+    ],
+    "explanation": {
+     "ar": "27 ≡ 1 [13] إذن 27ⁿ − 1 ≡ 0.",
+     "en": "27 ≡ 1 [13] so 27ⁿ − 1 ≡ 0."
+    }
+   },
+   {
+    "source_id": "v2/out/3014/chapter_07/extras.json#q_017",
+    "real_bac": false,
+    "prompt": {
+     "ar": "n عدد طبيعي. العدد 2021²ⁿ + 1441ⁿ + 4 بترديد 6 يوافق:",
+     "en": "n is a natural number. The number 2021²ⁿ + 1441ⁿ + 4 modulo 6 is congruent to:"
+    },
+    "options": {
+     "ar": [
+      "0",
+      "2",
+      "4",
+      "5"
+     ],
+     "en": [
+      "0",
+      "2",
+      "4",
+      "5"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     1,
+     2,
+     3
+    ],
+    "explanation": {
+     "ar": "1 + 1 + 4 = 6 ≡ 0.",
+     "en": "1 + 1 + 4 = 6 ≡ 0."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/math/bac_steps.json#3014/count/M-ARI-04",
+   "fact_en": "In our index of real bac papers for module 3014 (Maths-stream Maths, 2008-2026, 1174 scored questions in total), 33 scored questions use skill M-ARI-04, in 14 different years (2008-2026).",
+   "count": 33,
+   "total_scored_questions": 1174,
+   "years_with_skill": 14,
+   "first_year": 2008,
+   "last_year": 2026
+  },
+  "figures": [
+   {
+    "figure_id": "v2/out/3014/chapter_07/svg/fig_01_multiples.svg",
+    "title_en": "fig_01_multiples"
+   },
+   {
+    "figure_id": "v2/out/3014/chapter_07/svg/fig_02_euclid_2014.svg",
+    "title_en": "fig_02_euclid_2014"
+   },
+   {
+    "figure_id": "v2/out/3014/chapter_07/svg/fig_03_clock7.svg",
+    "title_en": "fig_03_clock7"
+   },
+   {
+    "figure_id": "v2/out/3014/chapter_07/svg/fig_04_cycle_2008.svg",
+    "title_en": "fig_04_cycle_2008"
+   },
+   {
+    "figure_id": "v2/out/3014/chapter_07/svg/fig_05_system_2022.svg",
+    "title_en": "fig_05_system_2022"
+   },
+   {
+    "figure_id": "v2/out/3014/chapter_07/svg/fig_06_place_value_2013.svg",
+    "title_en": "fig_06_place_value_2013"
+   }
+  ]
+ }
+}

@@ -1,0 +1,206 @@
+{
+ "job": {
+  "id": "MIST-3015-MC-MATH-076",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "tm/tm_ch01",
+  "module": "3015",
+  "chapter": "chapter_01",
+  "also_modules": [],
+  "misconception": "MC-MATH-076",
+  "quiz_options_using_it": 9,
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3015/chapter_01/source.json#chapter.title",
+   "ar": "الدوال العددية: الاشتقاقية والاستمرارية",
+   "en": "Numerical functions: differentiability and continuity"
+  },
+  "misconception": {
+   "source_id": "tm/brain/misconceptions/math.json#MC-MATH-076",
+   "misconception_id": "MC-MATH-076",
+   "skill_id": "M-DER-01",
+   "mistake": {
+    "ar": "يخلط التفسيرات البيانية: نهاية المعدل 0 ← مماس أفقي، ∞ ← مماس عمودي، نهايتان مختلفتان ← نقطة زاوية",
+    "en": "mixes up the graphical meanings: rate → 0 horizontal tangent, → ∞ vertical tangent, two different limits corner point"
+   },
+   "fix": {
+    "ar": "النهاية 0: (نصف) مماس أفقي؛ لانهائية: عمودي؛ نهايتان مختلفتان: نقطة زاوية.",
+    "en": "Limit 0: horizontal (half-)tangent; infinite: vertical; two different limits: corner point."
+   }
+  },
+  "skill": {
+   "source_id": "tm/brain/tm_ch01.json#skill_cards/M-DER-01",
+   "skill_id": "M-DER-01",
+   "short_title": {
+    "ar": "العدد المشتق",
+    "en": "Derivative number"
+   },
+   "key_idea": {
+    "ar": "f تقبل الاشتقاق عند a إذا كانت نهاية (f(a + h) − f(a))/h عددا حقيقيا f′(a). نهايتان مختلفتان يمينا ويسارا: نقطة زاوية. نهاية لانهائية: نصف مماس عمودي. الاشتقاق ⇒ الاستمرار، والعكس خطأ.",
+    "en": "f is differentiable at a if (f(a + h) − f(a))/h has a real limit f′(a). Two different side limits: corner point. Infinite limit: vertical half-tangent. Differentiable ⇒ continuous, not the converse."
+   },
+   "hint": {
+    "ar": "احسب نهاية المعدل من كل جهة ثم فسّر النتيجة بيانيا.",
+    "en": "Compute the limit of the rate on each side, then interpret it graphically."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "f(x) = |x| + 4/(x + 1). هل f تقبل الاشتقاق عند 0؟",
+     "en": "f(x) = |x| + 4/(x + 1). Is f differentiable at 0?"
+    },
+    "steps": [
+     {
+      "ar": "(f(h) − f(0))/h = |h|/h − 4/(h + 1).",
+      "en": "(f(h) − f(0))/h = |h|/h − 4/(h + 1)."
+     },
+     {
+      "ar": "لما h → 0⁺: 1 − 4 = −3؛ لما h → 0⁻: −1 − 4 = −5.",
+      "en": "As h → 0⁺: 1 − 4 = −3; as h → 0⁻: −1 − 4 = −5."
+     }
+    ],
+    "answer": {
+     "ar": "لا: −3 ≠ −5، النقطة (0;4) نقطة زاوية (و f مستمرة عند 0).",
+     "en": "No: −3 ≠ −5, the point (0;4) is a corner point (f is continuous at 0)."
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "tm/out/3015/chapter_01/extras.json#q_010",
+    "real_bac": false,
+    "prompt": {
+     "ar": "lim_{x→0, x>0} (f(x) − f(0))/x = 0. التفسير البياني:",
+     "en": "lim_{x→0, x>0} (f(x) − f(0))/x = 0. Graphical meaning:"
+    },
+    "options": {
+     "ar": [
+      "نقطة زاوية",
+      "مستقيم مقارب أفقي",
+      "نصف مماس عمودي",
+      "نصف مماس يوازي حامل محور الفواصل"
+     ],
+     "en": [
+      "Corner point",
+      "Horizontal asymptote",
+      "Vertical half-tangent",
+      "Half-tangent parallel to the x-axis"
+     ]
+    },
+    "correct_index": 3,
+    "wrong_index_with_this_mistake": [
+     0,
+     1,
+     2
+    ],
+    "explanation": {
+     "ar": "النهاية هي f′_d(0) = 0: ميل نصف المماس 0.",
+     "en": "The limit is f′_d(0) = 0: the half-tangent has slope 0."
+    }
+   },
+   {
+    "source_id": "tm/out/3015/chapter_01/extras.json#q_022",
+    "real_bac": false,
+    "prompt": {
+     "ar": "f(x) = x + 2 + 4/(eˣ + 1). معادلة المماس عند نقطة الانعطاف ω(0;4):",
+     "en": "f(x) = x + 2 + 4/(eˣ + 1). Tangent at the inflection point ω(0;4):"
+    },
+    "options": {
+     "ar": [
+      "y = 2x + 4",
+      "y = 4",
+      "y = x + 4",
+      "x = 0"
+     ],
+     "en": [
+      "y = 2x + 4",
+      "y = 4",
+      "y = x + 4",
+      "x = 0"
+     ]
+    },
+    "correct_index": 1,
+    "wrong_index_with_this_mistake": [
+     3
+    ],
+    "explanation": {
+     "ar": "f′(0) = (1 − 1)²/(1 + 1)² = 0: مماس أفقي y = 4. y = x + 4 تأتي من f′(0) = 1 (نسيان الكسر).",
+     "en": "f′(0) = (1 − 1)²/(1 + 1)² = 0: horizontal tangent y = 4. y = x + 4 comes from f′(0) = 1 (fraction forgotten)."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "tm/brain/math/bac_steps.json#3015/count/M-DER-01",
+   "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 0 scored questions use skill M-DER-01.",
+   "count": 0,
+   "total_scored_questions": 494,
+   "years_with_skill": 0,
+   "first_year": null,
+   "last_year": null
+  },
+  "figures": [
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/card_01_tangent_x2.svg",
+    "title_en": "card_01_tangent_x2"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/card_02_x3.svg",
+    "title_en": "card_02_x3"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_01_continuity.svg",
+    "title_en": "fig_01_continuity"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_02_one_sided.svg",
+    "title_en": "fig_02_one_sided"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_03_extension.svg",
+    "title_en": "fig_03_extension"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_04_vertical_half_tangent.svg",
+    "title_en": "fig_04_vertical_half_tangent"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_05_ivt.svg",
+    "title_en": "fig_05_ivt"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_06_two_roots.svg",
+    "title_en": "fig_06_two_roots"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_07_two_tangents.svg",
+    "title_en": "fig_07_two_tangents"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_08_corner_point.svg",
+    "title_en": "fig_08_corner_point"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_09_half_tangent_h.svg",
+    "title_en": "fig_09_half_tangent_h"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_11_extrema.svg",
+    "title_en": "fig_11_extrema"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_13_inflection.svg",
+    "title_en": "fig_13_inflection"
+   }
+  ]
+ }
+}

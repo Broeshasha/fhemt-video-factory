@@ -1,0 +1,78 @@
+{
+ "job": {
+  "id": "MKT-MISTAKE-MC-PHY-016",
+  "kind": "marketing_mistake",
+  "subject": "phy",
+  "batch": "phy_ch01",
+  "module": "3002",
+  "misconception": "MC-PHY-016",
+  "target_s": [
+   15,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "out/3002/chapter_01/source.json#chapter.title",
+   "ar": "دراسة تحولات نووية",
+   "en": "Nuclear transformations"
+  },
+  "misconception": {
+   "source_id": "MC-PHY-016",
+   "skill_id": "P-NUC-05",
+   "mistake": {
+    "ar": "يعامل التناقص كأنه خطي (متناسب مع الزمن) لا أسي",
+    "en": "treats the decay as linear, not exponential"
+   },
+   "fix": {
+    "ar": "كل t½ يُقسم العدد على 2: بعد n نصف عمر يبقى N₀/2ⁿ.",
+    "en": "Each t½ divides by 2: after n half-lives N₀/2ⁿ remains."
+   }
+  },
+  "skill": {
+   "source_id": "brain/phy_ch01.json#skill_cards/P-NUC-05",
+   "skill_id": "P-NUC-05",
+   "short_title": {
+    "ar": "زمن نصف العمر",
+    "en": "Half-life"
+   },
+   "key_idea": {
+    "ar": "t½ هو الزمن الذي يتفكك خلاله نصف الأنوية: t½ = ln2/λ = 0,693 τ. بعد n نصف عمر يبقى N₀/2ⁿ. حوّل λ إلى s⁻¹ عند الحاجة.",
+    "en": "t½ is the time for half of the nuclei to decay: t½ = ln2/λ = 0.693 τ. After n half-lives N₀/2ⁿ remains. Convert λ to s⁻¹ when needed."
+   },
+   "hint": {
+    "ar": "ln2 في البسط: t½ = ln2/λ، و t½ أصغر من τ.",
+    "en": "ln2 on top: t½ = ln2/λ, and t½ is smaller than τ."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "λ = 0,0693 لكل يوم. احسب t½، ثم ما يبقى من 800 نواة بعد 30 يوما.",
+     "en": "λ = 0.0693 per day. Find t½, then what is left of 800 nuclei after 30 days."
+    },
+    "steps": [
+     {
+      "ar": "t½ = 0,693/0,0693 = 10 أيام.",
+      "en": "t½ = 0.693/0.0693 = 10 days."
+     },
+     {
+      "ar": "30 يوما = 3 t½: يبقى 800/2³ = 100.",
+      "en": "30 days = 3 t½: 800/2³ = 100 remain."
+     }
+    ],
+    "answer": {
+     "ar": "t½ = 10 أيام، يبقى 100 نواة",
+     "en": "t½ = 10 days, 100 nuclei remain"
+    }
+   }
+  },
+  "bac_fact": {
+   "source_id": "brain/phy/bac_steps.json#3002/count/P-NUC-05",
+   "fact_en": "In our index of real bac papers for module 3002 (2008-2026, 1327 scored questions in total), 34 scored questions use skill P-NUC-05, in 16 different years (2008-2026).",
+   "count": 34,
+   "total_scored_questions": 1327,
+   "years_with_skill": 16,
+   "first_year": 2008,
+   "last_year": 2026
+  }
+ }
+}

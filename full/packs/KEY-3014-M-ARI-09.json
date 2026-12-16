@@ -1,0 +1,207 @@
+{
+ "job": {
+  "id": "KEY-3014-M-ARI-09",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ari2",
+  "module": "3014",
+  "chapter": "chapter_08",
+  "also_modules": [],
+  "skill": "M-ARI-09",
+  "bac_count": 17,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3014/chapter_08/source.json#chapter.title",
+   "ar": "الأعداد الأولية، المضاعف المشترك الأصغر، مبرهنتا بيزو وغوص",
+   "en": "Arithmetic II: primes, PPCM, Bézout, Gauss, equations ax + by = c"
+  },
+  "skill": {
+   "source_id": "v2/brain/math_ari2.json#skill_cards/M-ARI-09",
+   "skill_id": "M-ARI-09",
+   "short_title": {
+    "ar": "الأعداد الأولية",
+    "en": "Prime numbers"
+   },
+   "key_idea": {
+    "ar": "العدد الأولي له قاسمان مختلفان بالضبط (1 ليس أوليا). لإثبات أن N أولي نجرّب الأعداد الأولية p حيث p² ≤ N. عدد قواسم pᵃqᵇ هو (a + 1)(b + 1). إذا قسم عدد أولي الجداء ab فإنه يقسم a أو b.",
+    "en": "A prime has exactly two divisors (1 is not prime). To prove N is prime, try the primes p with p² ≤ N. pᵃqᵇ has (a + 1)(b + 1) divisors. A prime that divides ab divides a or b."
+   },
+   "hint": {
+    "ar": "توقف عندما يصبح p² أكبر من N.",
+    "en": "Stop when p² is bigger than N."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "هل العدد 221 أولي؟",
+     "en": "Is 221 a prime number?"
+    },
+    "steps": [
+     {
+      "ar": "14² = 196 < 221 < 225 = 15²: نجرّب 2 ، 3 ، 5 ، 7 ، 11 ، 13.",
+      "en": "14² = 196 < 221 < 225 = 15²: try 2, 3, 5, 7, 11, 13."
+     },
+     {
+      "ar": "221 = 13 × 17.",
+      "en": "221 = 13 × 17."
+     }
+    ],
+    "answer": {
+     "ar": "221 ليس أوليا",
+     "en": "221 is not prime"
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-346",
+    "misconception_id": "MC-MATH-346",
+    "skill_id": "M-ARI-09",
+    "mistake": {
+     "ar": "يظن أن 1 عدد أولي، أو يأخذ عددا فرديا غير أولي (21 ، 51 ، 91) على أنه أولي دون البحث عن قاسم",
+     "en": "thinks 1 is a prime number, or takes an odd non-prime number (21, 51, 91) for a prime without looking for a divisor"
+    },
+    "fix": {
+     "ar": "العدد الأولي له قاسمان مختلفان بالضبط: 1 ليس أوليا ، و 51 = 3 × 17.",
+     "en": "A prime has exactly two different divisors: 1 is not prime, and 51 = 3 × 17."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-347",
+    "misconception_id": "MC-MATH-347",
+    "skill_id": "M-ARI-09",
+    "mistake": {
+     "ar": "في اختبار أولية N يجرّب الأعداد الأولية حتى N أو N/2 أو عددا مربعه أكبر من N ، أو يتوقف قبل √N",
+     "en": "to test whether N is prime, tries the primes up to N or N/2 or one whose square exceeds N, or stops before √N"
+    },
+    "fix": {
+     "ar": "نجرّب الأعداد الأولية p حيث p² ≤ N فقط.",
+     "en": "Try only the primes p with p² ≤ N."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-348",
+    "misconception_id": "MC-MATH-348",
+    "skill_id": "M-ARI-09",
+    "mistake": {
+     "ar": "يحسب عدد قواسم pᵃqᵇ… خطأ: يجمع الأسس أو يضربها دون إضافة 1 ، أو يعد العوامل الأولية فقط",
+     "en": "counts the divisors of pᵃqᵇ… wrongly: adds or multiplies the exponents without adding 1, or counts only the prime factors"
+    },
+    "fix": {
+     "ar": "عدد قواسم pᵃqᵇrᶜ هو (a + 1)(b + 1)(c + 1).",
+     "en": "The number of divisors of pᵃqᵇrᶜ is (a + 1)(b + 1)(c + 1)."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-349",
+    "misconception_id": "MC-MATH-349",
+    "skill_id": "M-ARI-09",
+    "mistake": {
+     "ar": "يكتب «تحليلا إلى عوامل أولية» بعوامل غير أولية (10 ، 6 ، 45) أو بأس خاطئ",
+     "en": "writes a \"prime factorisation\" with non-prime factors (10, 6, 45) or a wrong exponent"
+    },
+    "fix": {
+     "ar": "نقسم على 2 ثم 3 ثم 5 ... حتى نصل إلى 1: كل العوامل أولية.",
+     "en": "Divide by 2, then 3, then 5, … until you reach 1: every factor is prime."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/math/bac_steps.json#3014/count/M-ARI-09",
+   "fact_en": "In our index of real bac papers for module 3014 (Maths-stream Maths, 2008-2026, 1174 scored questions in total), 17 scored questions use skill M-ARI-09, in 10 different years (2009-2026).",
+   "count": 17,
+   "total_scored_questions": 1174,
+   "years_with_skill": 10,
+   "first_year": 2009,
+   "last_year": 2026
+  },
+  "real_bac_item": [
+   {
+    "source_id": "v2/out/3014/chapter_08/practice.json#p_06",
+    "bac_id": null,
+    "source": {
+     "type": "bac",
+     "year": 2017,
+     "session": "june",
+     "stream": "M",
+     "subject_no": 1,
+     "exercise": 2,
+     "question": "3",
+     "points": 1.25
+    },
+    "source_line": {},
+    "title": {
+     "ar": "📜 بكالوريا 2017 - رياضيات - الموضوع الأول - التمرين 2 - السؤال 3 - (1,25 ن)",
+     "en": "📜 Bac 2017 (June) - Mathematics stream - Subject 1 - Exercise 2 - Question 3 - (1.25 pts)"
+    },
+    "statement": {
+     "ar": "السؤال: تحقق أنّ كلا من 2017 و 1009 عدد أوّلي، ثم عيّن الثنائيات (a ; b) من الأعداد الطبيعية التي تحقق: 2m − d = 2017 حيث m = PPCM(a;b) , d = PGCD(a;b)",
+     "en": "Question: Check that each of 2017 and 1009 is a prime number, then find the pairs (a ; b) of natural numbers satisfying: 2m − d = 2017 where m = PPCM(a;b), d = PGCD(a;b)"
+    },
+    "parts": [
+     {
+      "points": 1.25,
+      "solution_steps": [
+       {
+        "ar": "2017: لا يقبل القسمة على أي عدد أولي حتى 43 (47² > 2017) ؛ 1009: لا يقبل القسمة على أي عدد أولي حتى 31 (37² > 1009): العددان أوليان.",
+        "en": "2017: not divisible by any prime up to 43 (47² > 2017); 1009: not divisible by any prime up to 31 (37² > 1009): both are prime."
+       },
+       {
+        "ar": "d(2a′b′ − 1) = 2017 و 2017 أولي: d = 1 أو d = 2017.",
+        "en": "d(2a′b′ − 1) = 2017 and 2017 is prime: d = 1 or d = 2017."
+       },
+       {
+        "ar": "d = 1: 2a′b′ − 1 = 2017 ، a′b′ = 1009 (أولي): (a ; b) ∈ {(1;1009) ; (1009;1)}.",
+        "en": "d = 1: 2a′b′ − 1 = 2017, a′b′ = 1009 (prime): (a ; b) ∈ {(1;1009) ; (1009;1)}."
+       },
+       {
+        "ar": "d = 2017: 2a′b′ − 1 = 1 ، a′b′ = 1: (a ; b) = (2017 ; 2017) (تحقق: m = d = 2017 و 2 × 2017 − 2017 = 2017).",
+        "en": "d = 2017: 2a′b′ − 1 = 1, a′b′ = 1: (a ; b) = (2017 ; 2017) (check: m = d = 2017 and 2 × 2017 − 2017 = 2017)."
+       },
+       {
+        "ar": "📋 الإجابة النموذجية (النص الرسمي): التحقق أنّ كلا من 2017 و 1009 عدد أوّلي . 2m − d = 2017 تكافئ { a′b′ = 2017/d + 1 ; a = a′d;b = b′d ; pgcd(a′,b′) = 1 . ومنه : (a ; b) ∈ {(1;1009),(1009;1)}",
+        "en": "📋 Official model answer (translated): Checking that each of 2017 and 1009 is a prime number. 2m − d = 2017 is equivalent to { a′b′ = 2017/d + 1 ; a = a′d ; b = b′d ; pgcd(a′,b′) = 1 }. Hence: (a ; b) ∈ {(1;1009),(1009;1)}"
+       },
+       {
+        "ar": "ملاحظة: في الإجابة النموذجية «a′b′ = 2017/d + 1» والصواب 2a′b′ = 2017/d + 1 (لأن 2m − d = d(2a′b′ − 1))، وهي لا تذكر الحالة d = 2017 التي تعطي الثنائية (2017 ; 2017). المجموعة الكاملة: {(1;1009) ; (1009;1) ; (2017;2017)}.",
+        "en": "Note: the model answer writes 'a′b′ = 2017/d + 1'; the correct relation is 2a′b′ = 2017/d + 1 (because 2m − d = d(2a′b′ − 1)), and it misses the case d = 2017, which gives the pair (2017 ; 2017). The complete set: {(1;1009) ; (1009;1) ; (2017;2017)}."
+       }
+      ],
+      "final_answer": {
+       "ar": "(1;1009) ، (1009;1) ، (2017;2017)",
+       "en": "(1;1009), (1009;1), (2017;2017)"
+      }
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "figure_id": "v2/out/3014/chapter_08/svg/fig_01_factor_tree_7832.svg",
+    "title_en": "fig_01_factor_tree_7832"
+   },
+   {
+    "figure_id": "v2/out/3014/chapter_08/svg/fig_02_euclid_up_2012.svg",
+    "title_en": "fig_02_euclid_up_2012"
+   },
+   {
+    "figure_id": "v2/out/3014/chapter_08/svg/fig_03_pgcd_ppcm_1000_480.svg",
+    "title_en": "fig_03_pgcd_ppcm_1000_480"
+   },
+   {
+    "figure_id": "v2/out/3014/chapter_08/svg/fig_04_integer_points_2014.svg",
+    "title_en": "fig_04_integer_points_2014"
+   }
+  ]
+ }
+}

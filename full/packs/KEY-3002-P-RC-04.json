@@ -1,0 +1,198 @@
+{
+ "job": {
+  "id": "KEY-3002-P-RC-04",
+  "kind": "key_idea",
+  "subject": "phy",
+  "batch": "v2/phy_ch02",
+  "module": "3002",
+  "chapter": "chapter_02",
+  "also_modules": [
+   "3012"
+  ],
+  "skill": "P-RC-04",
+  "bac_count": 49,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "notebook"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3002/chapter_02/source.json#chapter.title",
+   "ar": "دراسة ظواهر كهربائية",
+   "en": "Electrical phenomena (RC and RL circuits)"
+  },
+  "skill": {
+   "source_id": "v2/brain/phy_ch02.json#skill_cards/P-RC-04",
+   "skill_id": "P-RC-04",
+   "short_title": {
+    "ar": "ثابت الزمن τ = RC",
+    "en": "Time constant τ = RC"
+   },
+   "key_idea": {
+    "ar": "τ = RC بالثانية. عند t = τ: u_C = 0,63 E في الشحن و 0,37 E في التفريغ؛ مماس المنحنى عند 0 يقطع المقارب عند τ. النظام الانتقالي ≈ 5τ. كلما كبر R أو C كان الشحن أبطأ.",
+    "en": "τ = RC in seconds. At t = τ: u_C = 0.63 E when charging, 0.37 E when discharging; the tangent at 0 meets the asymptote at τ. The transient lasts ≈ 5τ. Larger R or C = slower."
+   },
+   "hint": {
+    "ar": "حوّل µF و kΩ إلى الوحدات الدولية قبل الضرب.",
+    "en": "Convert µF and kΩ to SI units before multiplying."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "R = 4,7 kΩ و C = 10 µF. احسب τ ومدة النظام الانتقالي.",
+     "en": "R = 4.7 kΩ and C = 10 µF. Find τ and the duration of the transient."
+    },
+    "steps": [
+     {
+      "ar": "τ = 4,7 × 10³ × 10 × 10⁻⁶ = 4,7 × 10⁻² s.",
+      "en": "τ = 4.7 × 10³ × 10 × 10⁻⁶ = 4.7 × 10⁻² s."
+     },
+     {
+      "ar": "5τ ≈ 0,24 s.",
+      "en": "5τ ≈ 0.24 s."
+     }
+    ],
+    "answer": {
+     "ar": "τ = 47 ms ، 5τ ≈ 0,24 s",
+     "en": "τ = 47 ms; 5τ ≈ 0.24 s"
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "v2/brain/misconceptions/phy.json#MC-PHY-053",
+    "misconception_id": "MC-PHY-053",
+    "skill_id": "P-RC-04",
+    "mistake": {
+     "ar": "يخلط 63 % (الشحن) مع 37 % (التفريغ) عند t = τ، أو يستعمل 50 %",
+     "en": "mixes up 63 % (charging) and 37 % (discharge) at t = τ, or uses 50 %"
+    },
+    "fix": {
+     "ar": "عند τ: الشحن 1 − e⁻¹ ≈ 0,63؛ التفريغ e⁻¹ ≈ 0,37.",
+     "en": "At τ: charging 1 − e⁻¹ ≈ 0.63; discharge e⁻¹ ≈ 0.37."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/phy.json#MC-PHY-054",
+    "misconception_id": "MC-PHY-054",
+    "skill_id": "P-RC-04",
+    "mistake": {
+     "ar": "يقلب τ = RC (يكتب R/C أو C/R، أو C = τ·R)",
+     "en": "inverts τ = RC (writes R/C or C/R, or C = τ·R)"
+    },
+    "fix": {
+     "ar": "τ = RC، إذن C = τ/R و R = τ/C.",
+     "en": "τ = RC, so C = τ/R and R = τ/C."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/phy.json#MC-PHY-055",
+    "misconception_id": "MC-PHY-055",
+    "skill_id": "P-RC-04",
+    "mistake": {
+     "ar": "يظن أن النظام الانتقالي يدوم τ أو 2τ",
+     "en": "thinks the transient lasts τ or 2τ"
+    },
+    "fix": {
+     "ar": "عمليا ينتهي النظام الانتقالي بعد 5τ (99 %).",
+     "en": "In practice the transient lasts 5τ (99 %)."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/phy.json#MC-PHY-056",
+    "misconception_id": "MC-PHY-056",
+    "skill_id": "P-RC-04",
+    "mistake": {
+     "ar": "يخطئ في أثر R أو C على سرعة الشحن، أو ينسب التأخر للمولد أو العازل",
+     "en": "gets the effect of R or C on the speed wrong, or blames the delay on the generator or the insulator"
+    },
+    "fix": {
+     "ar": "الناقل الأومي يحد التيار؛ كلما كبر RC كان الشحن أبطأ.",
+     "en": "The resistor limits the current; the larger RC, the slower the charging."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/phy/bac_steps.json#3002/count/P-RC-04",
+   "fact_en": "In our index of real bac papers for module 3002 (SE Physics, 2008-2026, 1327 scored questions in total), 49 scored questions use skill P-RC-04, in 16 different years (2008-2026).",
+   "count": 49,
+   "total_scored_questions": 1327,
+   "years_with_skill": 16,
+   "first_year": 2008,
+   "last_year": 2026
+  },
+  "real_bac_item": [],
+  "figures": [
+   {
+    "figure_id": "v2/out/3002/chapter_02/svg/ch02_bac2010_uc.svg",
+    "title_en": "ch02_bac2010_uc"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_02/svg/ch02_bac2012_u.svg",
+    "title_en": "ch02_bac2012_u"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_02/svg/ch02_bac2015_uc.svg",
+    "title_en": "ch02_bac2015_uc"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_02/svg/ch02_bac2022_q.svg",
+    "title_en": "ch02_bac2022_q"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_02/svg/ch02_bac2026_tauL.svg",
+    "title_en": "ch02_bac2026_tauL"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_02/svg/ch02_bac2026_tauR.svg",
+    "title_en": "ch02_bac2026_tauR"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_02/svg/ch02_capacitor.svg",
+    "title_en": "ch02_capacitor"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_02/svg/ch02_charge.svg",
+    "title_en": "ch02_charge"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_02/svg/ch02_coil_ub.svg",
+    "title_en": "ch02_coil_ub"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_02/svg/ch02_discharge.svg",
+    "title_en": "ch02_discharge"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_02/svg/ch02_discharge_circuit.svg",
+    "title_en": "ch02_discharge_circuit"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_02/svg/ch02_energy.svg",
+    "title_en": "ch02_energy"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_02/svg/ch02_rc_circuit.svg",
+    "title_en": "ch02_rc_circuit"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_02/svg/ch02_rl_circuit.svg",
+    "title_en": "ch02_rl_circuit"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_02/svg/ch02_rl_rise.svg",
+    "title_en": "ch02_rl_rise"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_02/svg/ch02_tau_three.svg",
+    "title_en": "ch02_tau_three"
+   }
+  ]
+ }
+}

@@ -1,0 +1,195 @@
+{
+ "job": {
+  "id": "KEY-3015-M-SEQ-09",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch05",
+  "module": "3015",
+  "chapter": "chapter_05",
+  "also_modules": [],
+  "skill": "M-SEQ-09",
+  "bac_count": 21,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3015/chapter_05/source.json#chapter.title",
+   "ar": "المتتاليات العددية",
+   "en": "Numerical sequences"
+  },
+  "skill": {
+   "source_id": "tm/brain/tm_ch05.json#skill_cards/M-SEQ-09",
+   "skill_id": "M-SEQ-09",
+   "short_title": {
+    "ar": "المجاميع والجداءات",
+    "en": "Sums and products"
+   },
+   "key_idea": {
+    "ar": "عدد الحدود = الأخير − الأول + 1. مجموع حسابي = (عدد الحدود/2)(الأول + الأخير). مجموع هندسي = الأول × (1 − q^{عدد الحدود})/(1 − q). مجموع ln = ln الجداء؛ جداء أسيات = أسية المجموع.",
+    "en": "Number of terms = last − first + 1. Arithmetic sum = (number/2)(first + last). Geometric sum = first × (1 − q^{number})/(1 − q). A sum of ln = ln of the product; a product of exponentials = exponential of the sum."
+   },
+   "hint": {
+    "ar": "عدّ الحدود أولا.",
+    "en": "Count the terms first."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "احسب S = 2 + 6 + 18 + ⋯ + 2 × 3⁵.",
+     "en": "Compute S = 2 + 6 + 18 + ⋯ + 2 × 3⁵."
+    },
+    "steps": [
+     {
+      "ar": "هندسية أساسها 3 وحدها الأول 2، من 2 × 3⁰ إلى 2 × 3⁵: 6 حدود.",
+      "en": "Geometric with ratio 3 and first term 2, from 2 × 3⁰ to 2 × 3⁵: 6 terms."
+     },
+     {
+      "ar": "S = 2 × (1 − 3⁶)/(1 − 3) = 3⁶ − 1.",
+      "en": "S = 2 × (1 − 3⁶)/(1 − 3) = 3⁶ − 1."
+     }
+    ],
+    "answer": {
+     "ar": "S = 728.",
+     "en": "S = 728."
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-175",
+    "misconception_id": "MC-MATH-175",
+    "skill_id": "M-SEQ-09",
+    "mistake": {
+     "ar": "يخطئ في عدد حدود مجموع (الأخير − الأول دون + 1)",
+     "en": "miscounts the terms of a sum (last − first, without + 1)"
+    },
+    "fix": {
+     "ar": "عدد الحدود = دليل الأخير − دليل الأول + 1؛ u₀ + ⋯ + uₙ فيه n + 1 حدا.",
+     "en": "Number of terms = last index − first index + 1; u₀ + ⋯ + uₙ has n + 1 terms."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-176",
+    "misconception_id": "MC-MATH-176",
+    "skill_id": "M-SEQ-09",
+    "mistake": {
+     "ar": "يستعمل صيغة خاطئة لمجموع حسابي (ينسى القسمة على 2 أو يخطئ في الأول والأخير)",
+     "en": "uses a wrong arithmetic-sum formula (forgets to divide by 2 or uses the wrong first / last term)"
+    },
+    "fix": {
+     "ar": "المجموع = (عدد الحدود/2)(الأول + الأخير)، مثلا 1 + ⋯ + n = n(n + 1)/2.",
+     "en": "Sum = (number of terms/2)(first + last), e.g. 1 + ⋯ + n = n(n + 1)/2."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-177",
+    "misconception_id": "MC-MATH-177",
+    "skill_id": "M-SEQ-09",
+    "mistake": {
+     "ar": "يحوّل مجموع لوغاريتمات خطأ (ln المجموع، أو يحتفظ بحد واحد)",
+     "en": "turns a sum of logarithms into the wrong thing (ln of the sum, or keeps one term only)"
+    },
+    "fix": {
+     "ar": "ln a + ln b = ln(ab): مجموع اللوغاريتمات هو ln الجداء.",
+     "en": "ln a + ln b = ln(ab): a sum of ln is the ln of the product."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-178",
+    "misconception_id": "MC-MATH-178",
+    "skill_id": "M-SEQ-09",
+    "mistake": {
+     "ar": "يحسب جداء عوامل متساوية أو قوى خطأ (يضرب الأسس بدل جمعها، أو يخطئ في عدد العوامل)",
+     "en": "computes a product of equal factors or of powers wrongly (multiplies the exponents instead of adding them, or miscounts the factors)"
+    },
+    "fix": {
+     "ar": "a × a × ⋯ (k عاملا) = aᵏ؛ و 2⁰ × 2¹ × ⋯ × 2ⁿ = 2^{0 + 1 + ⋯ + n}.",
+     "en": "a × a × ⋯ (k factors) = aᵏ; 2⁰ × 2¹ × ⋯ × 2ⁿ = 2^{0 + 1 + ⋯ + n}."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "tm/brain/math/bac_steps.json#3015/count/M-SEQ-09",
+   "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 21 scored questions use skill M-SEQ-09, in 8 different years (2018-2026).",
+   "count": 21,
+   "total_scored_questions": 494,
+   "years_with_skill": 8,
+   "first_year": 2018,
+   "last_year": 2026
+  },
+  "real_bac_item": [
+   {
+    "source_id": "tm/out/3015/chapter_05/practice.json#tp_04",
+    "bac_id": null,
+    "source": {
+     "type": "bac",
+     "year": 2025,
+     "session": "june",
+     "stream": "TM",
+     "subject_no": 1,
+     "exercise": 2,
+     "question": "3ب",
+     "points": 0.25
+    },
+    "source_line": {},
+    "title": {
+     "ar": "📜 بكالوريا 2025 - تقني رياضي - الموضوع الأول - التمرين 2 - السؤال 3ب - (0,25 ن)",
+     "en": "📜 Bac 2025 (June) - Technical Maths stream - Subject 1 - Exercise 2 - Question 3.b - (0.25 pts)"
+    },
+    "statement": {
+     "ar": "معطى: (uₙ) معرّفة بـ u₀ = e² و uₙ₊₁ = 2√uₙ ، و vₙ = ln uₙ − 2ln 2. السؤال 2ب أعطى uₙ = 4e^{vₙ} ، والسؤال 3أ أعطى Sₙ = v₀ + v₁ + ⋯ + vₙ = 4(1 − ln 2)(1 − (1/2)ⁿ⁺¹).\nالسؤال: استنتج بدلالة n الجُداء pₙ حيث: pₙ = u₀ × u₁ × ⋯ × uₙ",
+     "en": "Given: (uₙ) is defined by u₀ = e² and uₙ₊₁ = 2√uₙ, and vₙ = ln uₙ − 2 ln 2. Question 2.b gave uₙ = 4e^{vₙ}, and question 3.a gave Sₙ = v₀ + v₁ + ⋯ + vₙ = 4(1 − ln 2)(1 − (1/2)ⁿ⁺¹).\nQuestion: Deduce, in terms of n, the product pₙ = u₀ × u₁ × ⋯ × uₙ"
+    },
+    "parts": [
+     {
+      "points": 0.25,
+      "solution_steps": [
+       {
+        "ar": "pₙ = (4e^{v₀}) × (4e^{v₁}) × ⋯ × (4e^{vₙ}) = 4ⁿ⁺¹ × e^{(v₀ + v₁ + ⋯ + vₙ)}.",
+        "en": "pₙ = (4e^{v₀}) × (4e^{v₁}) × ⋯ × (4e^{vₙ}) = 4ⁿ⁺¹ × e^{(v₀ + v₁ + ⋯ + vₙ)}."
+       },
+       {
+        "ar": "إذن pₙ = 4ⁿ⁺¹ × e^{Sₙ} = 4ⁿ⁺¹ × e^{4(1 − ln 2)(1 − (1/2)ⁿ⁺¹)}. (0,25 ن)",
+        "en": "So pₙ = 4ⁿ⁺¹ × e^{Sₙ} = 4ⁿ⁺¹ × e^{4(1 − ln 2)(1 − (1/2)ⁿ⁺¹)}. (0.25 pt)"
+       },
+       {
+        "ar": "📋 الإجابة النموذجية (النص الرسمي): Pₙ = 4ⁿ⁺¹ × e^{Sₙ}",
+        "en": "📋 Official model answer (translated): Pₙ = 4ⁿ⁺¹ × e^{Sₙ}"
+       }
+      ],
+      "final_answer": {
+       "ar": "pₙ = 4ⁿ⁺¹ × e^{Sₙ}",
+       "en": "pₙ = 4ⁿ⁺¹ × e^{Sₙ}"
+      }
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "figure_id": "tm/out/3015/chapter_05/svg/fig_01_cobweb_2023.svg",
+    "title_en": "fig_01_cobweb_2023"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_05/svg/fig_04_arith_geom.svg",
+    "title_en": "fig_04_arith_geom"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_05/svg/fig_05_dominoes.svg",
+    "title_en": "fig_05_dominoes"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_05/svg/fig_07_qn.svg",
+    "title_en": "fig_07_qn"
+   }
+  ]
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "job": {
+  "id": "KEY-3015-M-INT-03",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch06",
+  "module": "3015",
+  "chapter": "chapter_06",
+  "also_modules": [],
+  "skill": "M-INT-03",
+  "bac_count": 0,
+  "styles": [
+   "wrong_right",
+   "kinetic",
+   "math_motion"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3015/chapter_06/source.json#chapter.title",
+   "ar": "الدوال الأصلية والحساب التكاملي والمعادلات التفاضلية",
+   "en": "Primitives, integral calculus and differential equations"
+  },
+  "skill": {
+   "source_id": "tm/brain/tm_ch06.json#skill_cards/M-INT-03",
+   "skill_id": "M-INT-03",
+   "short_title": {
+    "ar": "أصلية بشرط؛ y′ = f(x)",
+    "en": "Condition; y′ = f(x)"
+   },
+   "key_idea": {
+    "ar": "الشرط F(x₀) = y₀ يعيّن الثابت c فيعطي أصلية واحدة. حلول المعادلة التفاضلية y′ = f(x) هي F + c ، والشرط y(x₀) = y₀ يختار حلا واحدا منها.",
+    "en": "The condition F(x₀) = y₀ fixes the constant c: one primitive only. The solutions of the differential equation y′ = f(x) are F + c, and a condition y(x₀) = y₀ picks one of them."
+   },
+   "hint": {
+    "ar": "اكتب + c أولا، ثم عوّض الشرط.",
+    "en": "Write + c first, then use the condition."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "أوجد الأصلية F لـ f(x) = 3x² − 2x على ℝ التي تحقق F(1) = 2.",
+     "en": "Find the primitive F of f(x) = 3x² − 2x on ℝ such that F(1) = 2."
+    },
+    "steps": [
+     {
+      "ar": "F(x) = x³ − x² + c.",
+      "en": "F(x) = x³ − x² + c."
+     },
+     {
+      "ar": "F(1) = 1 − 1 + c = 2 إذن c = 2.",
+      "en": "F(1) = 1 − 1 + c = 2, so c = 2."
+     }
+    ],
+    "answer": {
+     "ar": "F(x) = x³ − x² + 2",
+     "en": "F(x) = x³ − x² + 2"
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-186",
+    "misconception_id": "MC-MATH-186",
+    "skill_id": "M-INT-03",
+    "mistake": {
+     "ar": "يحل y″ = f(x) خطأ: ثابت واحد فقط (أو لا شيء)، شكل خاطئ للثوابت (يلزم c₁x + c₂)، أو يستعمل شرطا واحدا",
+     "en": "solves y″ = f(x) wrongly: one constant only (or none), a wrong form for the constants (c₁x + c₂ is needed), or uses only one condition"
+    },
+    "fix": {
+     "ar": "نأخذ أصلية مرتين: y = G(x) + c₁x + c₂، ونعيّن c₁ من شرط على y′ و c₂ من شرط على y.",
+     "en": "Take a primitive twice: y = G(x) + c₁x + c₂; c₁ comes from a condition on y′, c₂ from a condition on y."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-187",
+    "misconception_id": "MC-MATH-187",
+    "skill_id": "M-INT-03",
+    "mistake": {
+     "ar": "يخلط بين y′ = f(x) و y′ = ay + b (المجهول y في الطرف الثاني)",
+     "en": "mixes up y′ = f(x) with y′ = ay + b (the unknown y on the right-hand side)"
+    },
+    "fix": {
+     "ar": "y′ = f(x): الطرف الثاني لا يحتوي y، والحل أصلية. إذا ظهر y فهي معادلة من نوع آخر.",
+     "en": "y′ = f(x): the right-hand side has no y and the solution is a primitive. If y appears, it is another type."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-T003",
+    "misconception_id": "MC-MATH-T003",
+    "skill_id": "M-INT-03",
+    "mistake": {
+     "ar": "ينسى الثابت c في حلول y′ = f(x) (يعطي دالة واحدة)، أو يستعمل الشرط خطأ: يأخذ c = y₀ دون حساب F(x₀)، أو يعوّض x₀ في f بدل F",
+     "en": "forgets the constant c in the solutions of y′ = f(x) (gives one function only), or uses the condition wrongly: takes c = y₀ without computing F(x₀), or puts x₀ into f instead of F"
+    },
+    "fix": {
+     "ar": "اكتب أولا y = F(x) + c ، ثم F(x₀) + c = y₀ تعطي c = y₀ − F(x₀).",
+     "en": "First write y = F(x) + c; then F(x₀) + c = y₀ gives c = y₀ − F(x₀)."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "tm/brain/math/bac_steps.json#3015/count/M-INT-03",
+   "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 0 scored questions use skill M-INT-03.",
+   "count": 0,
+   "total_scored_questions": 494,
+   "years_with_skill": 0,
+   "first_year": null,
+   "last_year": null
+  },
+  "real_bac_item": [],
+  "figures": [
+   {
+    "figure_id": "tm/out/3015/chapter_06/svg/fig_06_mean.svg",
+    "title_en": "fig_06_mean"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_06/svg/fig_09_revolution.svg",
+    "title_en": "fig_09_revolution"
+   }
+  ]
+ }
+}

@@ -1,0 +1,237 @@
+{
+ "job": {
+  "id": "MIST-3004-MC-MATH-137",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "v2/math_ch04",
+  "module": "3004",
+  "chapter": "chapter_04",
+  "also_modules": [
+   "3014"
+  ],
+  "misconception": "MC-MATH-137",
+  "quiz_options_using_it": 13,
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3004/chapter_04/source.json#chapter.title",
+   "ar": "التزايد المقارن ودراسة الدوال",
+   "en": "Comparative growth and function study"
+  },
+  "misconception": {
+   "source_id": "v2/brain/misconceptions/math.json#MC-MATH-137",
+   "misconception_id": "MC-MATH-137",
+   "skill_id": "M-STU-05",
+   "mistake": {
+    "ar": "يقرأ إشارة f′ من عامل خاطئ (يهمل عاملا تتغير إشارته مثل (x − a)³ أو x)",
+    "en": "reads the sign of f′ from the wrong factor (ignores a factor whose sign changes, such as (x − a)³ or x)"
+   },
+   "fix": {
+    "ar": "احذف فقط العوامل الموجبة تماما (مربع، أسية)؛ العوامل الأخرى تدخل في جدول الإشارة.",
+    "en": "Drop only the strictly positive factors (a square, an exponential); the others go into the sign table."
+   }
+  },
+  "skill": {
+   "source_id": "v2/brain/math_ch04.json#skill_cards/M-STU-05",
+   "skill_id": "M-STU-05",
+   "short_title": {
+    "ar": "جدول التغيرات",
+    "en": "Table of variations"
+   },
+   "key_idea": {
+    "ar": "نكتب f′(x) على شكل جداء أو حاصل قسمة، نحذف العوامل الموجبة تماما (مربع، أسية) وندرس إشارة الباقي. الجدول الكامل: إشارة f′، الأسهم، النهايات، القيم الحدية، و ‖ عند كل قيمة مستثناة.",
+    "en": "Write f′(x) as a product or quotient, drop the strictly positive factors (a square, an exponential) and study the sign of the rest. Full table: sign of f′, arrows, limits, extreme values, and ‖ at each excluded value."
+   },
+   "hint": {
+    "ar": "اكتب الجملة: «إشارة f′(x) من إشارة …».",
+    "en": "Write the sentence: 'the sign of f′(x) is the sign of …'."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "f(x) = (x² + 3)/(x − 1) على ℝ − {1}. احسب f′(x) وعيّن القيم الحدية.",
+     "en": "f(x) = (x² + 3)/(x − 1) on ℝ − {1}. Compute f′(x) and find the extreme values."
+    },
+    "steps": [
+     {
+      "ar": "f′(x) = (2x(x − 1) − (x² + 3))/(x − 1)² = (x² − 2x − 3)/(x − 1)² = (x − 3)(x + 1)/(x − 1)².",
+      "en": "f′(x) = (2x(x − 1) − (x² + 3))/(x − 1)² = (x² − 2x − 3)/(x − 1)² = (x − 3)(x + 1)/(x − 1)²."
+     },
+     {
+      "ar": "إشارة f′ من إشارة (x − 3)(x + 1): + ثم − (مع ‖ عند 1) ثم +.",
+      "en": "The sign of f′ is that of (x − 3)(x + 1): + then − (with ‖ at 1) then +."
+     },
+     {
+      "ar": "f(−1) = 4/(−2) = −2 و f(3) = 12/2 = 6.",
+      "en": "f(−1) = 4/(−2) = −2 and f(3) = 12/2 = 6."
+     }
+    ],
+    "answer": {
+     "ar": "قيمة كبرى محلية −2 عند −1 وصغرى محلية 6 عند 3.",
+     "en": "Local maximum −2 at −1 and local minimum 6 at 3."
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "v2/out/3004/chapter_04/extras.json#q_010",
+    "real_bac": false,
+    "prompt": {
+     "ar": "f قابلة للاشتقاق على ℝ و f′(x) = (eˣ − 1)(2eˣ + 1). f متناقصة على:",
+     "en": "f is differentiable on ℝ and f′(x) = (eˣ − 1)(2eˣ + 1). f is decreasing on:"
+    },
+    "options": {
+     "ar": [
+      "]−∞;0]",
+      "[0;+∞[",
+      "ℝ",
+      "]−∞;−1]"
+     ],
+     "en": [
+      "]−∞;0]",
+      "[0;+∞[",
+      "ℝ",
+      "]−∞;−1]"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     1
+    ],
+    "explanation": {
+     "ar": "2eˣ + 1 > 0 و eˣ − 1 < 0 ⇔ x < 0.",
+     "en": "2eˣ + 1 > 0 and eˣ − 1 < 0 ⇔ x < 0."
+    }
+   },
+   {
+    "source_id": "v2/out/3004/chapter_04/extras.json#q_e06",
+    "real_bac": false,
+    "prompt": {
+     "ar": "f′(x) = (x + 2)/(x² + 1) على ℝ. إشارة f′(x) هي إشارة:",
+     "en": "f′(x) = (x + 2)/(x² + 1) on ℝ. The sign of f′(x) is the sign of:"
+    },
+    "options": {
+     "ar": [
+      "x + 2",
+      "x² + 1",
+      "−(x + 2)"
+     ],
+     "en": [
+      "x + 2",
+      "x² + 1",
+      "−(x + 2)"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     1,
+     2
+    ],
+    "explanation": {
+     "ar": "المقام x² + 1 > 0 دائما، فالإشارة إشارة البسط x + 2.",
+     "en": "The denominator x² + 1 > 0 always, so the sign is that of x + 2."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/math/bac_steps.json#3004/count/M-STU-05",
+   "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 71 scored questions use skill M-STU-05, in 19 different years (2008-2026).",
+   "count": 71,
+   "total_scored_questions": 1140,
+   "years_with_skill": 19,
+   "first_year": 2008,
+   "last_year": 2026
+  },
+  "figures": [
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/doc_2008_s2_e4_curve_g.svg",
+    "title_en": "doc_2008_s2_e4_curve_g"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/doc_2013_s1_e4_table.svg",
+    "title_en": "doc_2013_s1_e4_table"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/doc_2025_s2_e4_curve_g.svg",
+    "title_en": "doc_2025_s2_e4_curve_g"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_01_powers.svg",
+    "title_en": "fig_01_powers"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_02_growth.svg",
+    "title_en": "fig_02_growth"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_03_table_g_2026.svg",
+    "title_en": "fig_03_table_g_2026"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_04_sign_g_2026.svg",
+    "title_en": "fig_04_sign_g_2026"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_05_table_f_2026s2.svg",
+    "title_en": "fig_05_table_f_2026s2"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_06_position_2025.svg",
+    "title_en": "fig_06_position_2025"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_07_centre_2026.svg",
+    "title_en": "fig_07_centre_2026"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_08_translation_2010.svg",
+    "title_en": "fig_08_translation_2010"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_09_h_2023.svg",
+    "title_en": "fig_09_h_2023"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_10_curve_2026s1.svg",
+    "title_en": "fig_10_curve_2026s1"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_11_param_2026s1.svg",
+    "title_en": "fig_11_param_2026s1"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_12_curve_2025s2.svg",
+    "title_en": "fig_12_curve_2025s2"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_13_corner_2009.svg",
+    "title_en": "fig_13_corner_2009"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_14_param_2010s2.svg",
+    "title_en": "fig_14_param_2010s2"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_15_param_2025s1.svg",
+    "title_en": "fig_15_param_2025s1"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_16_absf_2013.svg",
+    "title_en": "fig_16_absf_2013"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_17_rectangle.svg",
+    "title_en": "fig_17_rectangle"
+   }
+  ]
+ }
+}

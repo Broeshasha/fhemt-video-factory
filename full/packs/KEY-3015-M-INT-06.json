@@ -1,0 +1,178 @@
+{
+ "job": {
+  "id": "KEY-3015-M-INT-06",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch06",
+  "module": "3015",
+  "chapter": "chapter_06",
+  "also_modules": [],
+  "skill": "M-INT-06",
+  "bac_count": 11,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3015/chapter_06/source.json#chapter.title",
+   "ar": "الدوال الأصلية والحساب التكاملي والمعادلات التفاضلية",
+   "en": "Primitives, integral calculus and differential equations"
+  },
+  "skill": {
+   "source_id": "tm/brain/tm_ch06.json#skill_cards/M-INT-06",
+   "skill_id": "M-INT-06",
+   "short_title": {
+    "ar": "المساحات",
+    "en": "Areas"
+   },
+   "key_idea": {
+    "ar": "المساحة بين (C_f) ومحور الفواصل: ∫ₐᵇ f إذا f ≥ 0، و −∫ₐᵇ f إذا f ≤ 0؛ نجزّئ عند تغير الإشارة. بين منحنيين: ∫(الأعلى − الأسفل). بالوحدة u cm: 1 ua = u² cm².",
+    "en": "Area between (C_f) and the x-axis: ∫ₐᵇ f if f ≥ 0, −∫ₐᵇ f if f ≤ 0; split where the sign changes. Between two curves: ∫(top − bottom). With the unit u cm: 1 au = u² cm²."
+   },
+   "hint": {
+    "ar": "ادرس الوضع النسبي قبل أي تكامل.",
+    "en": "Study the relative position before any integral."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "وحدة الطول 2cm. احسب بـ cm² مساحة الحيز بين y = x و y = x² على [0;1].",
+     "en": "Unit 2 cm. Compute in cm² the area between y = x and y = x² on [0;1]."
+    },
+    "steps": [
+     {
+      "ar": "على [0;1]: x − x² = x(1 − x) ≥ 0، إذن y = x فوق.",
+      "en": "On [0;1]: x − x² = x(1 − x) ≥ 0, so y = x is on top."
+     },
+     {
+      "ar": "∫₀¹ (x − x²)dx = 1/2 − 1/3 = 1/6 ua.",
+      "en": "∫₀¹ (x − x²)dx = 1/2 − 1/3 = 1/6 au."
+     },
+     {
+      "ar": "1 ua = 4 cm²: (1/6) × 4 = 2/3.",
+      "en": "1 au = 4 cm²: (1/6) × 4 = 2/3."
+     }
+    ],
+    "answer": {
+     "ar": "𝒜 = 2/3 cm²",
+     "en": "𝒜 = 2/3 cm²"
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-194",
+    "misconception_id": "MC-MATH-194",
+    "skill_id": "M-INT-06",
+    "mistake": {
+     "ar": "يأخذ تكامل دالة سالبة كمساحة (مساحة سالبة)، أو لا يجزّئ عند تغيّر إشارة f",
+     "en": "takes the integral of a negative function as the area (a negative area), or does not split where f changes sign"
+    },
+    "fix": {
+     "ar": "f ≤ 0 ⇒ المساحة = −∫ₐᵇ f؛ إذا تغيرت الإشارة نجزّئ بعلاقة شال ونجمع القيم المطلقة.",
+     "en": "f ≤ 0 ⇒ area = −∫ₐᵇ f; if the sign changes, split with Chasles and add the absolute values."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-195",
+    "misconception_id": "MC-MATH-195",
+    "skill_id": "M-INT-06",
+    "mistake": {
+     "ar": "يحوّل ua إلى cm² خطأ: يضرب في الوحدة (2) بدل مربعها (4)، أو لا يحوّل",
+     "en": "converts au to cm² wrongly: multiplies by the unit (2) instead of its square (4), or does not convert"
+    },
+    "fix": {
+     "ar": "وحدة الطول u cm على المحورين ⇒ 1 ua = u² cm².",
+     "en": "Unit of length u cm on both axes ⇒ 1 au = u² cm²."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-196",
+    "misconception_id": "MC-MATH-196",
+    "skill_id": "M-INT-06",
+    "mistake": {
+     "ar": "يطرح المنحنيين بترتيب خاطئ (الأسفل − الأعلى) أو يهمل الوضع النسبي (يأخذ دالة واحدة أو يجمع)",
+     "en": "subtracts the curves in the wrong order (bottom − top) or ignores the relative position (takes one function only, or adds)"
+    },
+    "fix": {
+     "ar": "المساحة بين منحنيين = ∫ₐᵇ (الأعلى − الأسفل)dx: ادرس إشارة الفرق أولا.",
+     "en": "Area between two curves = ∫ₐᵇ (top − bottom)dx: study the sign of the difference first."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "tm/brain/math/bac_steps.json#3015/count/M-INT-06",
+   "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 11 scored questions use skill M-INT-06, in 5 different years (2022-2026).",
+   "count": 11,
+   "total_scored_questions": 494,
+   "years_with_skill": 5,
+   "first_year": 2022,
+   "last_year": 2026
+  },
+  "real_bac_item": [
+   {
+    "source_id": "tm/out/3015/chapter_06/practice.json#tp_01",
+    "bac_id": null,
+    "source": {
+     "type": "bac",
+     "year": 2025,
+     "session": "june",
+     "stream": "TM",
+     "subject_no": 1,
+     "exercise": 4,
+     "question": "II5ب",
+     "points": 0.25
+    },
+    "source_line": {},
+    "title": {
+     "ar": "📜 بكالوريا 2025 - تقني رياضي - الموضوع الأول - التمرين 4 - السؤال II5ب - (0,25 ن)",
+     "en": "📜 Bac 2025 (June) - Technical Maths stream - Subject 1 - Exercise 4 - Question II.5.b - (0.25 pts)"
+    },
+    "statement": {
+     "ar": "f الدّالة المعرّفة على ℝ بـ: f(x) = x + (x² + 1)e^{−x} ، (C_f) تمثيلها البياني في المستوي المنسوب إلى المعلم المتعامد والمتجانس (O; i⃗, j⃗) ( وحدة الطول 2cm ).\nمعطى: السؤال II5أ: h(x) = (−x² − 2x − 3)e^{−x} أصلية للدالة k(x) = (x² + 1)e^{−x} على ℝ.\nالسؤال: استنتج بالسّنتيمتر المربّع حساب A مساحة الحيّز المستوي المحدّد بالمنحني (C_f) والمستقيمات التي معادلاتها: y = x ، x = 0 و x = 1",
+     "en": "f is the function defined on ℝ by: f(x) = x + (x² + 1)e^{−x}. (C_f) is its graph in the plane with an orthonormal frame (O; i⃗, j⃗) (unit of length 2 cm).\nGiven: question II.5.a: h(x) = (−x² − 2x − 3)e^{−x} is a primitive of k(x) = (x² + 1)e^{−x} on ℝ.\nQuestion: Deduce the computation, in square centimetres, of A, the area of the plane region bounded by the curve (C_f) and the lines with equations: y = x, x = 0 and x = 1"
+    },
+    "parts": [
+     {
+      "points": 0.25,
+      "solution_steps": [
+       {
+        "ar": "f(x) − x = (x² + 1)e^{−x} = k(x) > 0 : (C_f) فوق y = x ، و A = 4∫₀¹ k(x)dx cm².",
+        "en": "f(x) − x = (x² + 1)e^{−x} = k(x) > 0: (C_f) is above y = x, and A = 4∫₀¹ k(x)dx cm²."
+       },
+       {
+        "ar": "A = 4(h(1) − h(0)) = 4(−6/e + 3) = (12 − 24/e) cm² ≈ 3,17 cm². (0,25 ن)",
+        "en": "A = 4(h(1) − h(0)) = 4(−6/e + 3) = (12 − 24/e) cm² ≈ 3.17 cm². (0.25 pt)"
+       },
+       {
+        "ar": "📋 الإجابة النموذجية (النص الرسمي): A = 4∫₀¹ k(x) dx = 4(h(1) − h(0)) = (12 − 24/e) cm²",
+        "en": "📋 Official model answer (translated): A = 4∫₀¹ k(x) dx = 4(h(1) − h(0)) = (12 − 24/e) cm²"
+       }
+      ],
+      "final_answer": {
+       "ar": "A = (12 − 24/e) cm²",
+       "en": "A = (12 − 24/e) cm²"
+      }
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "figure_id": "tm/out/3015/chapter_06/svg/fig_06_mean.svg",
+    "title_en": "fig_06_mean"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_06/svg/fig_09_revolution.svg",
+    "title_en": "fig_09_revolution"
+   }
+  ]
+ }
+}

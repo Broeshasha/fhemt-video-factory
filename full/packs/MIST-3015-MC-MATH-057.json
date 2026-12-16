@@ -1,0 +1,184 @@
+{
+ "job": {
+  "id": "MIST-3015-MC-MATH-057",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "tm/tm_ch02",
+  "module": "3015",
+  "chapter": "chapter_02",
+  "also_modules": [],
+  "misconception": "MC-MATH-057",
+  "quiz_options_using_it": 7,
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3015/chapter_02/source.json#chapter.title",
+   "ar": "الدالتان الأسية واللوغاريتمية",
+   "en": "Exponential and logarithm functions"
+  },
+  "misconception": {
+   "source_id": "tm/brain/misconceptions/math.json#MC-MATH-057",
+   "misconception_id": "MC-MATH-057",
+   "skill_id": "M-EXP-14",
+   "mistake": {
+    "ar": "يخطئ في شكل الحل (أس خاطئ أو يبدل a و b)",
+    "en": "uses the wrong form of the solution (wrong exponent or a and b swapped)"
+   },
+   "fix": {
+    "ar": "y′ = ay + b ⇔ y = Ce^{ax} − b/a، و a هو معامل y.",
+    "en": "y′ = ay + b ⇔ y = Ce^{ax} − b/a, where a is the coefficient of y."
+   }
+  },
+  "skill": {
+   "source_id": "tm/brain/tm_ch02.json#skill_cards/M-EXP-14",
+   "skill_id": "M-EXP-14",
+   "short_title": {
+    "ar": "المعادلة y′ = ay + b",
+    "en": "The equation y′ = ay + b"
+   },
+   "key_idea": {
+    "ar": "حلول y′ = ay (a ≠ 0) هي y = Ce^{ax}. حلول y′ = ay + b هي y = Ce^{ax} − b/a، والعدد −b/a هو الحل الثابت. الشرط الابتدائي y(x₀) = y₀ يعطي C.",
+    "en": "The solutions of y′ = ay (a ≠ 0) are y = Ce^{ax}. The solutions of y′ = ay + b are y = Ce^{ax} − b/a; −b/a is the constant solution. An initial condition y(x₀) = y₀ gives C."
+   },
+   "hint": {
+    "ar": "اكتب المعادلة أولا على الشكل y′ = ay + b ثم اقرأ a و b.",
+    "en": "Rewrite it as y′ = ay + b first, then read a and b."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "حل y′ = 2y − 4 مع y(0) = 5.",
+     "en": "Solve y′ = 2y − 4 with y(0) = 5."
+    },
+    "steps": [
+     {
+      "ar": "a = 2 و b = −4: y = Ce^{2x} − (−4)/2 = Ce^{2x} + 2.",
+      "en": "a = 2, b = −4: y = Ce^{2x} − (−4)/2 = Ce^{2x} + 2."
+     },
+     {
+      "ar": "y(0) = C + 2 = 5 إذن C = 3.",
+      "en": "y(0) = C + 2 = 5, so C = 3."
+     }
+    ],
+    "answer": {
+     "ar": "y = 3e^{2x} + 2",
+     "en": "y = 3e^{2x} + 2"
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "tm/out/3015/chapter_02/extras.json#q_e12",
+    "real_bac": false,
+    "prompt": {
+     "ar": "الحل العام للمعادلة التفاضلية y′ = 2y هو (k ثابت حقيقي):",
+     "en": "The general solution of the differential equation y′ = 2y is (k a real constant):"
+    },
+    "options": {
+     "ar": [
+      "y = ke^{x/2}",
+      "y = ke^{2x}",
+      "y = 2eˣ + k"
+     ],
+     "en": [
+      "y = ke^{x/2}",
+      "y = ke^{2x}",
+      "y = 2eˣ + k"
+     ]
+    },
+    "correct_index": 1,
+    "wrong_index_with_this_mistake": [
+     2,
+     0
+    ],
+    "explanation": {
+     "ar": "حلول y′ = ay هي y = ke^{ax} ؛ هنا a = 2 .",
+     "en": "The solutions of y′ = ay are y = ke^{ax}; here a = 2."
+    }
+   },
+   {
+    "source_id": "tm/out/3015/chapter_02/extras.json#q_032",
+    "real_bac": false,
+    "prompt": {
+     "ar": "الحل العام للمعادلة التفاضلية y′ = 2y + 6 (C ثابت حقيقي):",
+     "en": "General solution of the differential equation y′ = 2y + 6 (C is a real constant):"
+    },
+    "options": {
+     "ar": [
+      "Ce^{2x} + 3",
+      "Ce^{6x} + 2",
+      "Ce^{2x} − 3",
+      "Ce^{−2x} − 3"
+     ],
+     "en": [
+      "Ce^{2x} + 3",
+      "Ce^{6x} + 2",
+      "Ce^{2x} − 3",
+      "Ce^{−2x} − 3"
+     ]
+    },
+    "correct_index": 2,
+    "wrong_index_with_this_mistake": [
+     1,
+     3
+    ],
+    "explanation": {
+     "ar": "−b/a = −6/2 = −3.",
+     "en": "−b/a = −6/2 = −3."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "tm/brain/math/bac_steps.json#3015/count/M-EXP-14",
+   "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 2 scored questions use skill M-EXP-14, in 2 different years (2021-2023).",
+   "count": 2,
+   "total_scored_questions": 494,
+   "years_with_skill": 2,
+   "first_year": 2021,
+   "last_year": 2023
+  },
+  "figures": [
+   {
+    "figure_id": "tm/out/3015/chapter_02/svg/card_02_ln_curve.svg",
+    "title_en": "card_02_ln_curve"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_02/svg/fig_01_exp_curve.svg",
+    "title_en": "fig_01_exp_curve"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_02/svg/fig_02_ekx.svg",
+    "title_en": "fig_02_ekx"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_02/svg/fig_03_exp_ln_symmetry.svg",
+    "title_en": "fig_03_exp_ln_symmetry"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_02/svg/fig_04_ln_sign.svg",
+    "title_en": "fig_04_ln_sign"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_02/svg/fig_05_ln_translation.svg",
+    "title_en": "fig_05_ln_translation"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_02/svg/fig_06_abs_ln.svg",
+    "title_en": "fig_06_abs_ln"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_02/svg/fig_07_diffeq_family.svg",
+    "title_en": "fig_07_diffeq_family"
+   }
+  ]
+ }
+}

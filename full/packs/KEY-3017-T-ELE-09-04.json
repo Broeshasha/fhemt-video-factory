@@ -1,0 +1,275 @@
+{
+ "job": {
+  "id": "KEY-3017-T-ELE-09-04",
+  "kind": "key_idea",
+  "subject": "tech",
+  "batch": "tm/ele_ch09",
+  "module": "3017",
+  "chapter": "chapter_09",
+  "also_modules": [],
+  "skill": "T-ELE-09-04",
+  "bac_count": 0,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3017/chapter_09/source.json#chapter.title",
+   "ar": "المحول أحادي الطور، التغذية، التقويم المتحكم فيه",
+   "en": "Single-phase transformer, power supplies, controlled rectification"
+  },
+  "skill": {
+   "source_id": "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-04",
+   "skill_id": "T-ELE-09-04",
+   "short_title": {
+    "ar": "التقويم المتحكم فيه",
+    "en": "Controlled rectification"
+   },
+   "key_idea": {
+    "ar": "المقداح يمرر إذا كان vAK > 0 مع نبضة على البوابة، من α إلى π (β = π − α). مقداح واحد: Vmoy = Vmax(1 + cos α)/(2π)؛ جسر مختلط: Vmoy = Vmax(1 + cos α)/π؛ Imoy = Vmoy/R وكل مقداح Imoy/2.",
+    "en": "The thyristor conducts if vAK > 0 with a gate pulse, from α to π (β = π − α). One thyristor: Vmoy = Vmax(1 + cos α)/(2π); mixed bridge: Vmoy = Vmax(1 + cos α)/π; Imoy = Vmoy/R, each thyristor Imoy/2."
+   },
+   "hint": {
+    "ar": "Vmax = V·√2 أولا، ثم اختر 2π أو π.",
+    "en": "First Vmax = V·√2, then choose 2π or π."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "جسر مختلط على 220 V ، α = 60° ، R = 50 Ω. احسب Vmoy و Imoy.",
+     "en": "A mixed bridge on 220 V, α = 60°, R = 50 Ω. Find Vmoy and Imoy."
+    },
+    "steps": [
+     {
+      "ar": "Vmax = 220√2 ≈ 311.13 V",
+      "en": "Vmax = 220√2 ≈ 311.13 V"
+     },
+     {
+      "ar": "Vmoy = 311.13 × 1.5/π",
+      "en": "Vmoy = 311.13 × 1.5/π"
+     }
+    ],
+    "answer": {
+     "ar": "Vmoy ≈ 148.55 V ، Imoy ≈ 2.97 A",
+     "en": "Vmoy ≈ 148.55 V, Imoy ≈ 2.97 A"
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "tm/brain/misconceptions/tech.json#MC-TECH-0116",
+    "misconception_id": "MC-TECH-0116",
+    "skill_id": "T-ELE-09-04",
+    "mistake": {
+     "ar": "يخلط بين علاقتي التقويم أحادي النوبة (2π) والجسر المختلط (π)",
+     "en": "Mixes up the half-wave (2π) and mixed-bridge (π) average formulas"
+    },
+    "fix": {
+     "ar": "مقداح واحد: /(2π) ؛ جسر مختلط: /π",
+     "en": "One thyristor: /(2π); mixed bridge: /π"
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/tech.json#MC-TECH-0117",
+    "misconception_id": "MC-TECH-0117",
+    "skill_id": "T-ELE-09-04",
+    "mistake": {
+     "ar": "يكتب (1 − cos α) بدل (1 + cos α)",
+     "en": "Writes (1 − cos α) instead of (1 + cos α)"
+    },
+    "fix": {
+     "ar": "Vmoy = Vmax(1 + cos α)/... : α = 0 يعطي أكبر قيمة",
+     "en": "Vmoy = Vmax(1 + cos α)/...: α = 0 gives the largest value"
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/tech.json#MC-TECH-0118",
+    "misconception_id": "MC-TECH-0118",
+    "skill_id": "T-ELE-09-04",
+    "mistake": {
+     "ar": "يخلط بين زاوية القدح α وزاوية التمرير β أو مجال التمرير",
+     "en": "Mixes up the firing angle α and the conduction angle β or interval"
+    },
+    "fix": {
+     "ar": "التمرير من α إلى π: β = π − α",
+     "en": "Conduction from α to π: β = π − α"
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/tech.json#MC-TECH-0119",
+    "misconception_id": "MC-TECH-0119",
+    "skill_id": "T-ELE-09-04",
+    "mistake": {
+     "ar": "يظن أن المقداح يمرر بمجرد أن يكون vAK > 0 (أو حتى سالبا) دون نبضة",
+     "en": "Thinks a thyristor conducts as soon as vAK > 0 (or even negative) with no pulse"
+    },
+    "fix": {
+     "ar": "شرطان: vAK > 0 ونبضة على البوابة",
+     "en": "Two conditions: vAK > 0 and a gate pulse"
+    }
+   }
+  ],
+  "bac_fact": null,
+  "real_bac_item": [
+   {
+    "source_id": "tm/out/3017/chapter_09/practice.json#p_r02",
+    "bac_id": "tele2026_s1_a4",
+    "source": {
+     "type": "bac",
+     "bac_id": "tele2026_s1_a4",
+     "year": 2026,
+     "session": "june",
+     "stream": "TM",
+     "option": "ELE",
+     "subject_no": 1,
+     "part": "part 4: heater supply circuit Rch (questions 19 and 20)",
+     "activity": null,
+     "points": 1.0,
+     "index_block": "2026-S1-B10"
+    },
+    "source_line": {},
+    "title": {
+     "ar": "📜 بكالوريا 2026 - تقني رياضي (هندسة كهربائية) - الموضوع الأول - الجزء الرابع: دارة تغذية مقاومة التّسخين Rch (السؤالان 19 و 20) - (01 ن)",
+     "en": "📜 Bac 2026 - technical maths (electrical engineering) - subject 1 - part 4: heater supply circuit Rch (questions 19 and 20) - (1 pts)"
+    },
+    "statement": {
+     "ar": "📜 بكالوريا 2026 - تقني رياضي (هندسة كهربائية) - الموضوع الأول - الجزء الرابع: دارة تغذية مقاومة التّسخين Rch (السؤالان 19 و 20) - (01 ن)\n• دارة تغذية مقاومة التّسخين Rch (الشّكل03) صفحة 5:\n(وصف الشكل 03: المقداح Th على التسلسل مع مقاومة التسخين Rch = 47Ω والتلامس KRch، تغذية V(t)=220√2sin314t، وعلى بوابة المقداح دارة تحكم.)\nالعمل المطلوب:\n19) احسب القيمة المتوسطة لتوتر الحمولة VRch moy إذا علمت أن ITh moy = 1,8A\n20) احسب زاوية القدح α",
+     "en": "📜 Bac 2026 - technical maths (electrical engineering) - subject 1 - part 4: heater supply circuit Rch (questions 19 and 20) - (1 pts)\n(English translation; the exam text is the Arabic one) Supply circuit of the heating resistor Rch (figure 03, page 5).\n(Figure 03: thyristor Th in series with the heating resistor Rch = 47 Ω and the contact KRch, supply V(t) = 220√2 sin 314t, a control circuit on the gate.)\nRequired work:\n19) Calculate the average load voltage VRch moy, given ITh moy = 1.8 A.\n20) Calculate the firing angle α."
+    },
+    "parts": [
+     {
+      "points": 0.5,
+      "solution_steps": [
+       {
+        "ar": "VRchmoy = Rch × IThmoy = 47×1,8 = 84,6V (0,5 ن)",
+        "en": "VRchmoy = Rch × IThmoy = 47×1.8 = 84.6 V (0.5 pt)"
+       },
+       {
+        "ar": "📋 من التصحيح الرسمي (الإجابة النموذجية).",
+        "en": "📋 From the official key (model answer)."
+       }
+      ],
+      "final_answer": {
+       "ar": "VRch moy = 84,6 V",
+       "en": "VRch moy = 84.6 V"
+      }
+     },
+     {
+      "points": 0.5,
+      "solution_steps": [
+       {
+        "ar": "VRchmoy = Vmax/2π (1+cosα) ⇒ cosα = VRchmoy×2π/Vmax − 1 = 84,6×6,28/(220×√2) − 1 (0,25 ن)",
+        "en": "VRchmoy = Vmax/2π (1+cosα) ⇒ cosα = VRchmoy×2π/Vmax − 1 = 84.6×6.28/(220×√2) − 1 (0.25 pt)"
+       },
+       {
+        "ar": "cosα = 0,707 ⇒ α = 45° (0,25 ن)",
+        "en": "cosα = 0.707 ⇒ α = 45° (0.25 pt)"
+       },
+       {
+        "ar": "📋 من التصحيح الرسمي (الإجابة النموذجية).",
+        "en": "📋 From the official key (model answer)."
+       }
+      ],
+      "final_answer": {
+       "ar": "α = 45°",
+       "en": "α = 45°"
+      }
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_2020_s2_fig4.svg",
+    "title_en": "ele_2020_s2_fig4"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_2020_s2_key15.svg",
+    "title_en": "ele_2020_s2_key15"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_2022_s1_fig3.svg",
+    "title_en": "ele_2022_s1_fig3"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_2022_s2_fig2.svg",
+    "title_en": "ele_2022_s2_fig2"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_2022_s2_fig4.svg",
+    "title_en": "ele_2022_s2_fig4"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_2023_s1_fig2.svg",
+    "title_en": "ele_2023_s1_fig2"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_2025_s1_fig3.svg",
+    "title_en": "ele_2025_s1_fig3"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_2026_s1_fig3.svg",
+    "title_en": "ele_2026_s1_fig3"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_bridge.svg",
+    "title_en": "ele_ch09_bridge"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_chain.svg",
+    "title_en": "ele_ch09_chain"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_dcres.svg",
+    "title_en": "ele_ch09_dcres"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_eta.svg",
+    "title_en": "ele_ch09_eta"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_graetz.svg",
+    "title_en": "ele_ch09_graetz"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_model.svg",
+    "title_en": "ele_ch09_model"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_power.svg",
+    "title_en": "ele_ch09_power"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_tests.svg",
+    "title_en": "ele_ch09_tests"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_thy.svg",
+    "title_en": "ele_ch09_thy"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_transformer.svg",
+    "title_en": "ele_ch09_transformer"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_wave_hw.svg",
+    "title_en": "ele_ch09_wave_hw"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_wave_mixed.svg",
+    "title_en": "ele_ch09_wave_mixed"
+   },
+   {
+    "figure_id": "tm/out/3017/chapter_09/svg/ele_ch09_wave_supply.svg",
+    "title_en": "ele_ch09_wave_supply"
+   }
+  ]
+ }
+}

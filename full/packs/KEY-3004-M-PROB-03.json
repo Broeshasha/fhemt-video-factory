@@ -1,0 +1,257 @@
+{
+ "job": {
+  "id": "KEY-3004-M-PROB-03",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_prob",
+  "module": "3004",
+  "chapter": "chapter_07",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-PROB-03",
+  "bac_count": 10,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3004/chapter_07/source.json#chapter.title",
+   "ar": "الاحتمالات",
+   "en": "Probability"
+  },
+  "skill": {
+   "source_id": "v2/brain/math_prob.json#skill_cards/M-PROB-03",
+   "skill_id": "M-PROB-03",
+   "short_title": {
+    "ar": "الأمل والتباين",
+    "en": "Expectation and variance"
+   },
+   "key_idea": {
+    "ar": "E(X) = Σxᵢpᵢ. V(X) = Σxᵢ²pᵢ − E(X)² و σ = √V. E(aX + b) = aE(X) + b و V(aX + b) = a²V(X). لعبة في صالح اللاعب إذا E > 0.",
+    "en": "E(X) = Σxᵢpᵢ. V(X) = Σxᵢ²pᵢ − E(X)² and σ = √V. E(aX + b) = aE(X) + b and V(aX + b) = a²V(X). A game favours the player if E > 0."
+   },
+   "hint": {
+    "ar": "اضرب كل قيمة في احتمالها ثم اجمع.",
+    "en": "Multiply each value by its probability, then add."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "X يأخذ 0 ، 1 ، 2 باحتمالات 1/4 ، 1/2 ، 1/4. احسب E(X) و V(X) ثم V(3X − 1).",
+     "en": "X takes 0, 1, 2 with probabilities 1/4, 1/2, 1/4. Compute E(X), V(X), then V(3X − 1)."
+    },
+    "steps": [
+     {
+      "ar": "E(X) = 0 + 1/2 + 2/4 = 1.",
+      "en": "E(X) = 0 + 1/2 + 2/4 = 1."
+     },
+     {
+      "ar": "Σxᵢ²pᵢ = 1/2 + 4/4 = 3/2 ، إذن V(X) = 3/2 − 1 = 1/2.",
+      "en": "Σxᵢ²pᵢ = 1/2 + 4/4 = 3/2, so V(X) = 3/2 − 1 = 1/2."
+     },
+     {
+      "ar": "V(3X − 1) = 9 × 1/2.",
+      "en": "V(3X − 1) = 9 × 1/2."
+     }
+    ],
+    "answer": {
+     "ar": "E(X) = 1, V(X) = 1/2, V(3X − 1) = 9/2",
+     "en": "E(X) = 1, V(X) = 1/2, V(3X − 1) = 9/2"
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-213",
+    "misconception_id": "MC-MATH-213",
+    "skill_id": "M-PROB-03",
+    "mistake": {
+     "ar": "يحسب E(X) كمتوسط القيم دون الاحتمالات، أو يجمع القيم أو الاحتمالات، أو ينسى حدا من Σxᵢpᵢ",
+     "en": "computes E(X) as the mean of the values without the probabilities, adds the values or the probabilities, or forgets a term of Σxᵢpᵢ"
+    },
+    "fix": {
+     "ar": "E(X) = x₁p₁ + x₂p₂ + ... + xₙpₙ: كل قيمة مضروبة في احتمالها.",
+     "en": "E(X) = x₁p₁ + x₂p₂ + ... + xₙpₙ: each value times its probability."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-214",
+    "misconception_id": "MC-MATH-214",
+    "skill_id": "M-PROB-03",
+    "mistake": {
+     "ar": "يخلط بين E(X) و E(X²)، أو بين V(X) و σ(X) (ينسى المربع أو الجذر)",
+     "en": "confuses E(X) with E(X²), or V(X) with σ(X) (forgets the square or the square root)"
+    },
+    "fix": {
+     "ar": "V(X) = Σxᵢ²pᵢ − [E(X)]² و σ(X) = √V(X).",
+     "en": "V(X) = Σxᵢ²pᵢ − [E(X)]² and σ(X) = √V(X)."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-215",
+    "misconception_id": "MC-MATH-215",
+    "skill_id": "M-PROB-03",
+    "mistake": {
+     "ar": "يحوّل E أو V أو σ لـ aX + b خطأ: V(aX + b) = aV(X) + b أو aV(X)، σ(aX + b) = aσ + b، أو ينسى b في E",
+     "en": "transforms E, V or σ of aX + b wrongly: V(aX + b) = aV(X) + b or aV(X), σ(aX + b) = aσ + b, or forgets b in E"
+    },
+    "fix": {
+     "ar": "E(aX + b) = aE(X) + b، V(aX + b) = a²V(X)، σ(aX + b) = |a|σ(X).",
+     "en": "E(aX + b) = aE(X) + b, V(aX + b) = a²V(X), σ(aX + b) = |a|σ(X)."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-216",
+    "misconception_id": "MC-MATH-216",
+    "skill_id": "M-PROB-03",
+    "mistake": {
+     "ar": "يحكم على اللعبة من احتمال الخسارة وحده أو من أكبر ربح، بدل إشارة E(X)",
+     "en": "judges the game from the probability of losing alone or from the biggest gain, instead of the sign of E(X)"
+    },
+    "fix": {
+     "ar": "اللعبة في صالح اللاعب إذا E(X) > 0، عادلة إذا E(X) = 0، وضده إذا E(X) < 0.",
+     "en": "The game favours the player if E(X) > 0, is fair if E(X) = 0, and is against him if E(X) < 0."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/math/bac_steps.json#3004/count/M-PROB-03",
+   "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 10 scored questions use skill M-PROB-03, in 6 different years (2020-2026).",
+   "count": 10,
+   "total_scored_questions": 1140,
+   "years_with_skill": 6,
+   "first_year": 2020,
+   "last_year": 2026
+  },
+  "real_bac_item": [
+   {
+    "source_id": "v2/out/3004/chapter_07/practice.json#p_03",
+    "bac_id": null,
+    "source": {
+     "type": "bac",
+     "year": 2026,
+     "session": "june",
+     "stream": "SE",
+     "subject_no": 2,
+     "exercise": 1,
+     "question": "II2",
+     "points": 1.0
+    },
+    "source_line": {},
+    "title": {
+     "ar": "📜 بكالوريا 2026 - علوم تجريبية - الموضوع الثاني - التمرين 1 - السؤال II2 - (1 ن)",
+     "en": "📜 Bac 2026 (June) - Experimental Sciences - Subject 2 - Exercise 1 - Question II2 - (1 pts)"
+    },
+    "statement": {
+     "ar": "نفرض أنّ الكيس يحتوي على كريّة واحدة خضراء ، 3 كريّات حمراء و 6 كريّات بيضاء. نسحب عشوائيا وفي آن واحد ثلاث كريّات من هذا الكيس ونعتبر الحوادث: A : « الحصول على كريّة حمراء واحدة فقط » ، B : « الحصول على كريّتين بالضبط من نفس اللّون » C : « الحصول على ثلاث كريّات ليست كلّها من نفس اللّون »\nالسؤال: X المتغيّر العشوائي الذي يرفق بكلّ عملية سحب لثلاث كريّات، عدد الألوان التي تحملها الكريّات المسحوبة. - بيّن أنّ: P(X = 2) = 27/40 وعيّن قانون احتمال المتغيّر العشوائي X ثمّ احسب أمله الرياضياتي E(X)",
+     "en": "Assume the bag contains one green ball, 3 red balls and 6 white balls. We draw three balls at random and at once. Events A: 'exactly one red ball', B: 'exactly two balls of the same colour', C: 'three balls not all of the same colour'.\nQuestion: X is the random variable giving, for each draw of three balls, the number of colours of the balls drawn. Show that P(X = 2) = 27/40, determine the probability law of X, then compute its expectation E(X)."
+    },
+    "parts": [
+     {
+      "points": 1.0,
+      "solution_steps": [
+       {
+        "ar": "X(Ω) = {1;2;3}. P(X = 2) = P(B) = 27/40.",
+        "en": "X(Ω) = {1;2;3}. P(X = 2) = P(B) = 27/40."
+       },
+       {
+        "ar": "P(X = 1) = (C₆³ + C₃³)/120 = 21/120 = 7/40 ؛ P(X = 3) = C₁¹C₃¹C₆¹/120 = 18/120 = 6/40 (المجموع 1).",
+        "en": "P(X = 1) = (C₆³ + C₃³)/120 = 21/120 = 7/40; P(X = 3) = C₁¹C₃¹C₆¹/120 = 18/120 = 6/40 (sum 1)."
+       },
+       {
+        "ar": "E(X) = (7 + 54 + 18)/40 = 79/40.",
+        "en": "E(X) = (7 + 54 + 18)/40 = 79/40."
+       },
+       {
+        "ar": "📋 الإجابة النموذجية (النص الرسمي): P(X = 2) = P(B) = 27/40 ؛ xᵢ : 1 ، 2 ، 3 ؛ P(X = xᵢ) : 7/40 ، 27/40 ، 6/40 ، E(X) = 79/40",
+        "en": "📋 Official model answer (translated): P(X = 2) = P(B) = 27/40; xᵢ: 1, 2, 3; P(X = xᵢ): 7/40, 27/40, 6/40, E(X) = 79/40"
+       }
+      ],
+      "final_answer": {
+       "ar": "7/40 ، 27/40 ، 6/40 ؛ E(X) = 79/40",
+       "en": "7/40, 27/40, 6/40; E(X) = 79/40"
+      }
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/ans_2020_s1_e2_tree.svg",
+    "title_en": "ans_2020_s1_e2_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/ans_2020_s2_e2_tree.svg",
+    "title_en": "ans_2020_s2_e2_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/ans_2023_s1_e1_tree.svg",
+    "title_en": "ans_2023_s1_e1_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/ans_2024_s2_e1_tree.svg",
+    "title_en": "ans_2024_s2_e1_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/ans_2025_s1_e1_tree.svg",
+    "title_en": "ans_2025_s1_e1_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/ans_2025_s2_e2_tree.svg",
+    "title_en": "ans_2025_s2_e2_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/doc_2020_s1_e1_table.svg",
+    "title_en": "doc_2020_s1_e1_table"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/doc_2020_s1_e2_tree.svg",
+    "title_en": "doc_2020_s1_e2_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/doc_2020_s2_e2_tree.svg",
+    "title_en": "doc_2020_s2_e2_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/doc_2025_s1_e1_tree.svg",
+    "title_en": "doc_2025_s1_e1_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/doc_2025_s2_e2_tree.svg",
+    "title_en": "doc_2025_s2_e2_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/doc_2026_s2_e1_table.svg",
+    "title_en": "doc_2026_s2_e1_table"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/fig_01_law_table.svg",
+    "title_en": "fig_01_law_table"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/fig_02_arrangements_tree.svg",
+    "title_en": "fig_02_arrangements_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/fig_03_pascal.svg",
+    "title_en": "fig_03_pascal"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/fig_04_total_prob.svg",
+    "title_en": "fig_04_total_prob"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/fig_05_d2_hist.svg",
+    "title_en": "fig_05_d2_hist"
+   }
+  ]
+ }
+}

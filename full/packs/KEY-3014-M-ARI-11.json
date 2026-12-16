@@ -1,0 +1,203 @@
+{
+ "job": {
+  "id": "KEY-3014-M-ARI-11",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ari2",
+  "module": "3014",
+  "chapter": "chapter_08",
+  "also_modules": [],
+  "skill": "M-ARI-11",
+  "bac_count": 2,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3014/chapter_08/source.json#chapter.title",
+   "ar": "الأعداد الأولية، المضاعف المشترك الأصغر، مبرهنتا بيزو وغوص",
+   "en": "Arithmetic II: primes, PPCM, Bézout, Gauss, equations ax + by = c"
+  },
+  "skill": {
+   "source_id": "v2/brain/math_ari2.json#skill_cards/M-ARI-11",
+   "skill_id": "M-ARI-11",
+   "short_title": {
+    "ar": "مبرهنة غوص",
+    "en": "Gauss's theorem"
+   },
+   "key_idea": {
+    "ar": "إذا كان a يقسم bc و PGCD(a ; b) = 1 فإن a يقسم c. لا نطبقها دون شرط الأولية فيما بينهما (6 | 4 × 3 و 6 ∤ 3). إذا قسم a و b العدد n وكانا أوليين فيما بينهما فإن ab يقسم n.",
+    "en": "If a divides bc and PGCD(a ; b) = 1 then a divides c. Never without that condition (6 | 4 × 3 but 6 ∤ 3). If a and b divide n and are coprime, ab divides n."
+   },
+   "hint": {
+    "ar": "تحقق أولا من PGCD = 1.",
+    "en": "Check PGCD = 1 first."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "x و y عددان صحيحان حيث 4x = 9y. عيّن كل الثنائيات (x ; y).",
+     "en": "x and y are integers with 4x = 9y. Find all the pairs (x ; y)."
+    },
+    "steps": [
+     {
+      "ar": "9 يقسم 4x و PGCD(9 ; 4) = 1 ، إذن 9 يقسم x: x = 9k.",
+      "en": "9 divides 4x and PGCD(9 ; 4) = 1, so 9 divides x: x = 9k."
+     },
+     {
+      "ar": "4 × 9k = 9y ⇒ y = 4k.",
+      "en": "4 × 9k = 9y ⇒ y = 4k."
+     }
+    ],
+    "answer": {
+     "ar": "(x ; y) = (9k ; 4k), k ∈ ℤ",
+     "en": "(x ; y) = (9k ; 4k), k ∈ ℤ"
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-356",
+    "misconception_id": "MC-MATH-356",
+    "skill_id": "M-ARI-11",
+    "mistake": {
+     "ar": "يطبق غوص دون التحقق من PGCD(a ; b) = 1 (6 | 4c ⇒ 6 | c) ، أو يرفض استنتاجا صحيحا مع عددين أوليين فيما بينهما",
+     "en": "applies Gauss without checking PGCD(a ; b) = 1 (6 | 4c ⇒ 6 | c), or rejects a correct deduction with coprime numbers"
+    },
+    "fix": {
+     "ar": "غوص: a | bc و PGCD(a ; b) = 1 ⇒ a | c. مثال مضاد: 6 | 4 × 3 و 6 ∤ 3.",
+     "en": "Gauss: a | bc and PGCD(a ; b) = 1 ⇒ a | c. Counterexample: 6 | 4 × 3 but 6 ∤ 3."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-357",
+    "misconception_id": "MC-MATH-357",
+    "skill_id": "M-ARI-11",
+    "mistake": {
+     "ar": "بعد ax = by يستنتج القاسم الخطأ: يقول إن a (معامل x نفسه) يقسم x بدل b ، أو يأخذ c أو جزءا منه",
+     "en": "after ax = by deduces the wrong divisor: says a (the coefficient of x itself) divides x instead of b, or uses c or part of it"
+    },
+    "fix": {
+     "ar": "ax = by مع PGCD(a ; b) = 1: b يقسم ax ، إذن b يقسم x (و a يقسم y).",
+     "en": "ax = by with PGCD(a ; b) = 1: b divides ax, so b divides x (and a divides y)."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-358",
+    "misconception_id": "MC-MATH-358",
+    "skill_id": "M-ARI-11",
+    "mistake": {
+     "ar": "ينسى أن غوص يعطي شرطا لازما فقط: يحتفظ بقيم دون التحقق منها في الشرط الأصلي",
+     "en": "forgets that Gauss gives only a necessary condition: keeps values without checking them in the original condition"
+    },
+    "fix": {
+     "ar": "بعد إيجاد القيم الممكنة نعوّض كل قيمة في الشرط الأصلي ونرفض ما لا يحققه.",
+     "en": "After finding the possible values, put each one back in the original condition and reject those that fail."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-359",
+    "misconception_id": "MC-MATH-359",
+    "skill_id": "M-ARI-11",
+    "mistake": {
+     "ar": "من a | n و b | n (أوليان فيما بينهما) يستنتج a + b | n أو a² | n بدل ab | n",
+     "en": "from a | n and b | n (coprime) deduces a + b | n or a² | n instead of ab | n"
+    },
+    "fix": {
+     "ar": "a | n و b | n و PGCD(a ; b) = 1 ⇒ ab | n (7 و 11 ⇒ 77).",
+     "en": "a | n, b | n and PGCD(a ; b) = 1 ⇒ ab | n (7 and 11 ⇒ 77)."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/math/bac_steps.json#3014/count/M-ARI-11",
+   "fact_en": "In our index of real bac papers for module 3014 (Maths-stream Maths, 2008-2026, 1174 scored questions in total), 2 scored questions use skill M-ARI-11, in 2 different years (2019-2020).",
+   "count": 2,
+   "total_scored_questions": 1174,
+   "years_with_skill": 2,
+   "first_year": 2019,
+   "last_year": 2020
+  },
+  "real_bac_item": [
+   {
+    "source_id": "v2/out/3014/chapter_08/practice.json#p_04",
+    "bac_id": null,
+    "source": {
+     "type": "bac",
+     "year": 2020,
+     "session": "june",
+     "stream": "M",
+     "subject_no": 1,
+     "exercise": 3,
+     "question": "3ب",
+     "points": 1.0
+    },
+    "source_line": {},
+    "title": {
+     "ar": "📜 بكالوريا 2020 - رياضيات - الموضوع الأول - التمرين 3 - السؤال 3ب - (1 ن)",
+     "en": "📜 Bac 2020 (June) - Mathematics stream - Subject 1 - Exercise 3 - Question 3.b - (1 pts)"
+    },
+    "statement": {
+     "ar": "ليكن n عددا طبيعيا أكبر تماما من 1. نعتبر الأعداد الطبيعية a ، b و c حيث : a = 4n + 1 ، b = 6n + 1 و c = 3n + 2 .\nنسمي β القاسم المشترك الأكبر للعددين a و bc .\nنسمي α القاسم المشترك الأكبر للعددين a و c . أثبت أنّ α يقسم 5 ، ثمّ عين الأعداد الطبيعية n بحيث يكون: α = 5 .\nأثبت أنّ α يقسم β .\nالسؤال: أثبت أنّ العددين β و b أوليان فيما بينهما ثمّ استنتج أنّ: α = β .",
+     "en": "Let n be a natural number strictly greater than 1. We consider the natural numbers a, b and c where: a = 4n + 1, b = 6n + 1 and c = 3n + 2.\nWe call β the greatest common divisor of the numbers a and bc.\nWe call α the greatest common divisor of the numbers a and c. Prove that α divides 5, then find the natural numbers n such that: α = 5.\nProve that α divides β.\nQuestion: Prove that the two numbers β and b are coprime then deduce that: α = β."
+    },
+    "parts": [
+     {
+      "points": 1.0,
+      "solution_steps": [
+       {
+        "ar": "ليكن d قاسما مشتركا لـ β و b. β يقسم a ، فـ d يقسم a و b ، إذن d يقسم PGCD(a ; b) = 1: β و b أوليان فيما بينهما.",
+        "en": "Let d be a common divisor of β and b. β divides a, so d divides a and b, so d divides PGCD(a ; b) = 1: β and b are coprime."
+       },
+       {
+        "ar": "β يقسم bc و PGCD(β ; b) = 1 ، فحسب غوص β يقسم c. و β يقسم a ، إذن β يقسم PGCD(a ; c) = α.",
+        "en": "β divides bc and PGCD(β ; b) = 1, so by Gauss β divides c. And β divides a, so β divides PGCD(a ; c) = α."
+       },
+       {
+        "ar": "α يقسم β و β يقسم α (وهما موجبان)، إذن α = β.",
+        "en": "α divides β and β divides α (both positive), so α = β."
+       },
+       {
+        "ar": "📋 الإجابة النموذجية (النص الرسمي): إثبات أنّ β و b أوليان فيما بينهما: نفرض أنّ d قاسم مشترك لـ β و b (d|β و d|b) ومنه (d|a و α|b) وبالتّالي d|pgcd(a,b) أي: d = 1 ملاحظة: يمكن استعمال مبرهنة بيزو استنتاج أنّ: α = β : (β|bc و β∧b = 1) ومنه (β|c و β|a) وعليه β|α (β|α و α|β) معناه α = β",
+        "en": "📋 Official model answer (translated): Proving that β and b are coprime: assume that d is a common divisor of β and b (d|β and d|b), hence (d|a and α|b) and therefore d|pgcd(a,b), i.e. d = 1. Remark: Bézout's theorem can be used. Deducing that α = β: (β|bc and β∧b = 1) hence (β|c and β|a) and so β|α; (β|α and α|β) means α = β"
+       },
+       {
+        "ar": "ملاحظة: في الإجابة النموذجية «(d|a و α|b)» خطأ مطبعي، والمقصود «(d|a و d|b)» لأن d هو القاسم المشترك المفروض.",
+        "en": "Note: in the model answer '(d|a and α|b)' is a typo; '(d|a and d|b)' is meant, because d is the assumed common divisor."
+       }
+      ],
+      "final_answer": {
+       "ar": "β ∧ b = 1 و α = β",
+       "en": "β ∧ b = 1 and α = β"
+      }
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "figure_id": "v2/out/3014/chapter_08/svg/fig_01_factor_tree_7832.svg",
+    "title_en": "fig_01_factor_tree_7832"
+   },
+   {
+    "figure_id": "v2/out/3014/chapter_08/svg/fig_02_euclid_up_2012.svg",
+    "title_en": "fig_02_euclid_up_2012"
+   },
+   {
+    "figure_id": "v2/out/3014/chapter_08/svg/fig_03_pgcd_ppcm_1000_480.svg",
+    "title_en": "fig_03_pgcd_ppcm_1000_480"
+   },
+   {
+    "figure_id": "v2/out/3014/chapter_08/svg/fig_04_integer_points_2014.svg",
+    "title_en": "fig_04_integer_points_2014"
+   }
+  ]
+ }
+}

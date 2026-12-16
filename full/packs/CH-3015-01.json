@@ -1,0 +1,397 @@
+{
+ "job": {
+  "id": "CH-3015-01",
+  "kind": "chapter",
+  "subject": "math",
+  "batch": "tm/tm_ch01",
+  "module": "3015",
+  "chapter": "chapter_01",
+  "also_modules": [],
+  "example_skill": "M-DER-02",
+  "styles": [
+   "math_motion",
+   "big_numbers",
+   "kinetic"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   120
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3015/chapter_01/source.json#chapter.title",
+   "ar": "الدوال العددية: الاشتقاقية والاستمرارية",
+   "en": "Numerical functions: differentiability and continuity"
+  },
+  "chapter_short_title": {
+   "ar": "الاستمرارية والاشتقاق",
+   "en": "Continuity & derivatives"
+  },
+  "skills_in_programme_order": [
+   {
+    "source_id": "tm/brain/tm_ch01.json#skill_cards/M-CONT-01",
+    "skill_id": "M-CONT-01",
+    "short_title": {
+     "ar": "الاستمرارية",
+     "en": "Continuity"
+    },
+    "key_idea": {
+     "ar": "f مستمرة عند a إذا كان lim_{x→a} f(x) = f(a). من اليمين: x > a، من اليسار: x < a. الدوال المألوفة مستمرة على مجالات تعريفها. إذا كانت النهاية ℓ موجودة و f غير معرفة عند a، نمدّد f بوضع f(a) = ℓ.",
+     "en": "f is continuous at a when lim_{x→a} f(x) = f(a). Right: x > a; left: x < a. Usual functions are continuous on their domain. If the limit ℓ exists and f is not defined at a, extend f with f(a) = ℓ."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch01.json#skill_cards/M-CONT-02",
+    "skill_id": "M-CONT-02",
+    "short_title": {
+     "ar": "مبرهنة القيم المتوسطة",
+     "en": "Intermediate values"
+    },
+    "key_idea": {
+     "ar": "f مستمرة على [a;b] و k بين f(a) و f(b) ⇒ يوجد c على الأقل حيث f(c) = k. إذا كانت f أيضا رتيبة تماما فالحل c وحيد. لحصر α نبحث عن تغيّر إشارة f بين قيمتين متقاربتين.",
+     "en": "f continuous on [a;b] and k between f(a) and f(b) ⇒ there is at least one c with f(c) = k. If f is also strictly monotonic, c is unique. To bracket α, look for a sign change of f between two close values."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch01.json#skill_cards/M-DER-01",
+    "skill_id": "M-DER-01",
+    "short_title": {
+     "ar": "العدد المشتق",
+     "en": "Derivative number"
+    },
+    "key_idea": {
+     "ar": "f تقبل الاشتقاق عند a إذا كانت نهاية (f(a + h) − f(a))/h عددا حقيقيا f′(a). نهايتان مختلفتان يمينا ويسارا: نقطة زاوية. نهاية لانهائية: نصف مماس عمودي. الاشتقاق ⇒ الاستمرار، والعكس خطأ.",
+     "en": "f is differentiable at a if (f(a + h) − f(a))/h has a real limit f′(a). Two different side limits: corner point. Infinite limit: vertical half-tangent. Differentiable ⇒ continuous, not the converse."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch01.json#skill_cards/M-DER-02",
+    "skill_id": "M-DER-02",
+    "short_title": {
+     "ar": "المماس",
+     "en": "Tangent line"
+    },
+    "key_idea": {
+     "ar": "المماس لمنحنى f في النقطة ذات الفاصلة a: y = f′(a)(x − a) + f(a). مماس يوازي مستقيما ميله m: نحل f′(x) = m. التقريب التآلفي: f(a + h) ≈ f(a) + h f′(a) لما h صغير.",
+     "en": "Tangent to the curve of f at the point of abscissa a: y = f′(a)(x − a) + f(a). Tangent parallel to a line of slope m: solve f′(x) = m. Affine approximation: f(a + h) ≈ f(a) + h f′(a) for small h."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch01.json#skill_cards/M-DER-03",
+    "skill_id": "M-DER-03",
+    "short_title": {
+     "ar": "قواعد الاشتقاق",
+     "en": "Derivative rules"
+    },
+    "key_idea": {
+     "ar": "(xⁿ)′ = nxⁿ⁻¹، (u + v)′ = u′ + v′، (uv)′ = u′v + uv′، (u/v)′ = (u′v − uv′)/v². للدالة (ax + b)/(cx + d): المشتق (ad − bc)/(cx + d)².",
+     "en": "(xⁿ)′ = nxⁿ⁻¹, (u + v)′ = u′ + v′, (uv)′ = u′v + uv′, (u/v)′ = (u′v − uv′)/v². For (ax + b)/(cx + d): derivative (ad − bc)/(cx + d)²."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch01.json#skill_cards/M-DER-04",
+    "skill_id": "M-DER-04",
+    "short_title": {
+     "ar": "مشتق دالة مركبة",
+     "en": "Composite derivative"
+    },
+    "key_idea": {
+     "ar": "(f(u))′ = u′ × f′(u). حالات خاصة: (f(ax + b))′ = a f′(ax + b)، (uⁿ)′ = n u′ uⁿ⁻¹، (√u)′ = u′/(2√u)، (sin u)′ = u′ cos u. لا تنس u′!",
+     "en": "(f(u))′ = u′ × f′(u). Special cases: (f(ax + b))′ = a f′(ax + b), (uⁿ)′ = n u′ uⁿ⁻¹, (√u)′ = u′/(2√u), (sin u)′ = u′ cos u. Never forget u′!"
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch01.json#skill_cards/M-DER-05",
+    "skill_id": "M-DER-05",
+    "short_title": {
+     "ar": "المشتقات المتتابعة",
+     "en": "Successive derivatives"
+    },
+    "key_idea": {
+     "ar": "f″ = (f′)′ و f⁽ⁿ⁺¹⁾ = (f⁽ⁿ⁾)′. نحسب f′ و f″ و f‴ لنخمّن عبارة f⁽ⁿ⁾ ثم نبرهنها بالتراجع: نشتق f⁽ⁿ⁾ ونجد نفس العبارة مع n + 1.",
+     "en": "f″ = (f′)′ and f⁽ⁿ⁺¹⁾ = (f⁽ⁿ⁾)′. Compute f′, f″, f‴ to guess f⁽ⁿ⁾, then prove it by induction: differentiate f⁽ⁿ⁾ and get the formula with n + 1."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch01.json#skill_cards/M-DER-06",
+    "skill_id": "M-DER-06",
+    "short_title": {
+     "ar": "اتجاه التغير والقيم الحدية",
+     "en": "Variations, extrema"
+    },
+    "key_idea": {
+     "ar": "f′ > 0 على مجال (مع انعدام في قيم معزولة) ⇒ f متزايدة تماما؛ f′ < 0 ⇒ متناقصة تماما. إذا انعدمت f′ عند c وغيّرت إشارتها فإن f(c) قيمة حدية محلية. f′(c) = 0 وحده لا يكفي (x³ عند 0).",
+     "en": "f′ > 0 on an interval (isolated zeros allowed) ⇒ f strictly increasing; f′ < 0 ⇒ strictly decreasing. If f′ vanishes at c and changes sign, f(c) is a local extremum. f′(c) = 0 alone is not enough (x³ at 0)."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch01.json#skill_cards/M-DER-07",
+    "skill_id": "M-DER-07",
+    "short_title": {
+     "ar": "نقطة الانعطاف",
+     "en": "Inflection point"
+    },
+    "key_idea": {
+     "ar": "M(x₀ ; f(x₀)) نقطة انعطاف إذا انعدمت f″ عند x₀ وغيّرت إشارتها: المنحنى يخترق مماسه هناك. f″(x₀) = 0 وحده لا يكفي (x⁴ عند 0). العوامل الموجبة دائما (eˣ، x²) لا تغيّر الإشارة.",
+     "en": "M(x₀ ; f(x₀)) is an inflection point if f″ vanishes at x₀ and changes sign: the curve crosses its tangent there. f″(x₀) = 0 alone is not enough (x⁴ at 0). Always-positive factors (eˣ, x²) never change the sign."
+    }
+   },
+   {
+    "source_id": "tm/brain/tm_ch01.json#skill_cards/M-DER-08",
+    "skill_id": "M-DER-08",
+    "short_title": {
+     "ar": "حل y′ = f(x)",
+     "en": "Solving y′ = f(x)"
+    },
+    "key_idea": {
+     "ar": "حل y′ = f(x) على I هو إيجاد دالة g تقبل الاشتقاق حيث g′ = f. الحلول هي g + c (عدد لانهائي). شرط ابتدائي y(x₀) = y₀ يعيّن c.",
+     "en": "Solving y′ = f(x) on I means finding a differentiable g with g′ = f. The solutions are g + c (infinitely many). An initial condition y(x₀) = y₀ fixes c."
+    }
+   }
+  ],
+  "bac_facts": [
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-CONT-01",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 0 scored questions use skill M-CONT-01.",
+    "count": 0,
+    "total_scored_questions": 494,
+    "years_with_skill": 0,
+    "first_year": null,
+    "last_year": null
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-CONT-02",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 15 scored questions use skill M-CONT-02, in 8 different years (2018-2026).",
+    "count": 15,
+    "total_scored_questions": 494,
+    "years_with_skill": 8,
+    "first_year": 2018,
+    "last_year": 2026
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-DER-01",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 0 scored questions use skill M-DER-01.",
+    "count": 0,
+    "total_scored_questions": 494,
+    "years_with_skill": 0,
+    "first_year": null,
+    "last_year": null
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-DER-02",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 27 scored questions use skill M-DER-02, in 9 different years (2018-2026).",
+    "count": 27,
+    "total_scored_questions": 494,
+    "years_with_skill": 9,
+    "first_year": 2018,
+    "last_year": 2026
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-DER-03",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 10 scored questions use skill M-DER-03, in 7 different years (2018-2026).",
+    "count": 10,
+    "total_scored_questions": 494,
+    "years_with_skill": 7,
+    "first_year": 2018,
+    "last_year": 2026
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-DER-04",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 0 scored questions use skill M-DER-04.",
+    "count": 0,
+    "total_scored_questions": 494,
+    "years_with_skill": 0,
+    "first_year": null,
+    "last_year": null
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-DER-05",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 2 scored questions use skill M-DER-05, in 2 different years (2022-2025).",
+    "count": 2,
+    "total_scored_questions": 494,
+    "years_with_skill": 2,
+    "first_year": 2022,
+    "last_year": 2025
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-DER-06",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 2 scored questions use skill M-DER-06, in 2 different years (2022-2025).",
+    "count": 2,
+    "total_scored_questions": 494,
+    "years_with_skill": 2,
+    "first_year": 2022,
+    "last_year": 2025
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-DER-07",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 6 scored questions use skill M-DER-07, in 3 different years (2020-2025).",
+    "count": 6,
+    "total_scored_questions": 494,
+    "years_with_skill": 3,
+    "first_year": 2020,
+    "last_year": 2025
+   },
+   {
+    "source_id": "tm/brain/math/bac_steps.json#3015/count/M-DER-08",
+    "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 0 scored questions use skill M-DER-08.",
+    "count": 0,
+    "total_scored_questions": 494,
+    "years_with_skill": 0,
+    "first_year": null,
+    "last_year": null
+   }
+  ],
+  "one_worked_example": {
+   "source_id": "tm/brain/tm_ch01.json#skill_cards/M-DER-02",
+   "skill_id": "M-DER-02",
+   "short_title": {
+    "ar": "المماس",
+    "en": "Tangent line"
+   },
+   "key_idea": {
+    "ar": "المماس لمنحنى f في النقطة ذات الفاصلة a: y = f′(a)(x − a) + f(a). مماس يوازي مستقيما ميله m: نحل f′(x) = m. التقريب التآلفي: f(a + h) ≈ f(a) + h f′(a) لما h صغير.",
+    "en": "Tangent to the curve of f at the point of abscissa a: y = f′(a)(x − a) + f(a). Tangent parallel to a line of slope m: solve f′(x) = m. Affine approximation: f(a + h) ≈ f(a) + h f′(a) for small h."
+   },
+   "hint": {
+    "ar": "احسب f(a) و f′(a) أولا، ثم عوّض في y = f′(a)(x − a) + f(a).",
+    "en": "First compute f(a) and f′(a), then substitute into y = f′(a)(x − a) + f(a)."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "f(x) = 1 + 2 ln x / x. اكتب معادلة المماس في النقطة ذات الفاصلة 1.",
+     "en": "f(x) = 1 + 2 ln x / x. Write the tangent at the point of abscissa 1."
+    },
+    "steps": [
+     {
+      "ar": "f(1) = 1 + 0 = 1.",
+      "en": "f(1) = 1 + 0 = 1."
+     },
+     {
+      "ar": "f′(x) = 2(1 − ln x)/x² إذن f′(1) = 2.",
+      "en": "f′(x) = 2(1 − ln x)/x², so f′(1) = 2."
+     },
+     {
+      "ar": "y = 2(x − 1) + 1.",
+      "en": "y = 2(x − 1) + 1."
+     }
+    ],
+    "answer": {
+     "ar": "y = 2x − 1",
+     "en": "y = 2x − 1"
+    }
+   }
+  },
+  "real_bac_item": [
+   {
+    "source_id": "tm/out/3015/chapter_01/practice.json#tp_04",
+    "bac_id": null,
+    "source": {
+     "type": "bac",
+     "year": 2022,
+     "session": "june",
+     "stream": "TM",
+     "subject_no": 1,
+     "exercise": 4,
+     "question": "3جـ",
+     "points": 0.5
+    },
+    "source_line": {},
+    "title": {
+     "ar": "📜 بكالوريا 2022 - تقني رياضي - الموضوع الأول - التمرين 4 - السؤال 3جـ - (0,5 ن)",
+     "en": "📜 Bac 2022 (June) - Technical Maths stream - Subject 1 - Exercise 4 - Question 3.c - (0.5 pts)"
+    },
+    "statement": {
+     "ar": "f الدّالة العددية المعرّفة على المجال ]0;+∞[ بـ : f(x) = 1 + (x − 1)ln x (C_f) تمثيلها البياني في المستوي المنسوب إلى المعلم المتعامد المتجانس (O, i⃗; j⃗) حيث ‖i⃗‖ = 2cm\nh الدّالة العددية المعرّفة على ]0;+∞[ كما يلي : h(x) = x − 2 + ln x\nمعطى: من الأسئلة السابقة: f′(x) = ln x + (x − 1)/x و ln(α) = 2 − α.\nالسؤال: بيّن أنّ y = ((−α² + 3α − 1)/α) x معادلة لـ (T) مماس (C_f) في النقطة ذات الفاصلة α",
+     "en": "f is the numerical function defined on the interval ]0;+∞[ by: f(x) = 1 + (x − 1)ln x. (C_f) is its graph in the plane with an orthonormal frame (O, i⃗; j⃗) where ‖i⃗‖ = 2 cm.\nh is the numerical function defined on ]0;+∞[ by: h(x) = x − 2 + ln x\nGiven: from the previous questions: f′(x) = ln x + (x − 1)/x and ln(α) = 2 − α.\nQuestion: Show that y = ((−α² + 3α − 1)/α)x is an equation of (T), the tangent to (C_f) at the point with abscissa α"
+    },
+    "parts": [
+     {
+      "points": 0.5,
+      "solution_steps": [
+       {
+        "ar": "(T): y = f′(α)(x − α) + f(α).",
+        "en": "(T): y = f′(α)(x − α) + f(α)."
+       },
+       {
+        "ar": "f′(α) = ln α + (α − 1)/α = 2 − α + (α − 1)/α = (−α² + 3α − 1)/α.",
+        "en": "f′(α) = ln α + (α − 1)/α = 2 − α + (α − 1)/α = (−α² + 3α − 1)/α."
+       },
+       {
+        "ar": "f(α) = 1 + (α − 1)ln α = 1 + (α − 1)(2 − α) = −α² + 3α − 1.",
+        "en": "f(α) = 1 + (α − 1)ln α = 1 + (α − 1)(2 − α) = −α² + 3α − 1."
+       },
+       {
+        "ar": "y = ((−α² + 3α − 1)/α)x − (−α² + 3α − 1) + (−α² + 3α − 1) = ((−α² + 3α − 1)/α)x. (0,5 ن)",
+        "en": "y = ((−α² + 3α − 1)/α)x − (−α² + 3α − 1) + (−α² + 3α − 1) = ((−α² + 3α − 1)/α)x. (0.5 pt)"
+       },
+       {
+        "ar": "📋 الإجابة النموذجية (النص الرسمي): y = f′(α)(x − α) + f(α) = (ln α + (α − 1)/α)(x − α) + 1 + (α − 1)ln α ، (T): y = ((−α² + 3α − 1)/α)x",
+        "en": "📋 Official model answer (translated): y = f′(α)(x − α) + f(α) = (ln α + (α − 1)/α)(x − α) + 1 + (α − 1)ln α, (T): y = ((−α² + 3α − 1)/α)x"
+       }
+      ],
+      "final_answer": {
+       "ar": "(T): y = ((−α² + 3α − 1)/α)x",
+       "en": "(T): y = ((−α² + 3α − 1)/α)x"
+      }
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/card_01_tangent_x2.svg",
+    "title_en": "card_01_tangent_x2"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/card_02_x3.svg",
+    "title_en": "card_02_x3"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_01_continuity.svg",
+    "title_en": "fig_01_continuity"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_02_one_sided.svg",
+    "title_en": "fig_02_one_sided"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_03_extension.svg",
+    "title_en": "fig_03_extension"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_04_vertical_half_tangent.svg",
+    "title_en": "fig_04_vertical_half_tangent"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_05_ivt.svg",
+    "title_en": "fig_05_ivt"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_06_two_roots.svg",
+    "title_en": "fig_06_two_roots"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_07_two_tangents.svg",
+    "title_en": "fig_07_two_tangents"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_08_corner_point.svg",
+    "title_en": "fig_08_corner_point"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_09_half_tangent_h.svg",
+    "title_en": "fig_09_half_tangent_h"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_11_extrema.svg",
+    "title_en": "fig_11_extrema"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_13_inflection.svg",
+    "title_en": "fig_13_inflection"
+   }
+  ]
+ }
+}

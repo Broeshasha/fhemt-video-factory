@@ -1,0 +1,140 @@
+{
+ "job": {
+  "id": "KEY-3015-M-PROB-12",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch09",
+  "module": "3015",
+  "chapter": "chapter_09",
+  "also_modules": [],
+  "skill": "M-PROB-12",
+  "bac_count": 1,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "whiteboard"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3015/chapter_09/source.json#chapter.title",
+   "ar": "الاحتمالات",
+   "en": "Probability"
+  },
+  "skill": {
+   "source_id": "tm/brain/tm_ch09.json#skill_cards/M-PROB-12",
+   "skill_id": "M-PROB-12",
+   "short_title": {
+    "ar": "النمذجة والمحاكاة",
+    "en": "Modelling and simulation"
+   },
+   "key_idea": {
+    "ar": "النموذج = Ω وقانون احتمال عليها. المحاكاة: لاحتمال k/10 نأخذ k رقما عشوائيا من 0 إلى 9 ونكرر كثيرا؛ التواترات تتذبذب وتقترب من الاحتمالات كلما زاد عدد التجارب.",
+    "en": "The model = Ω and a probability law on it. Simulation: for a probability k/10 take k random digits from 0 to 9 and repeat many times; the frequencies fluctuate and get closer to the probabilities as the number of trials grows."
+   },
+   "hint": {
+    "ar": "عدد الأرقام المختارة ÷ 10 يجب أن يساوي الاحتمال.",
+    "en": "The number of digits chosen ÷ 10 must equal the probability."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "صندوق فيه 3 كريات حمراء و 7 سوداء. نحاكي سحبة برقم عشوائي من 0 إلى 9. أعطت محاكاة 1000 سحبة 291 كرية حمراء. ما القاعدة؟ وما تواتر الأحمر؟",
+     "en": "A box holds 3 red balls and 7 black. We simulate a draw with a random digit from 0 to 9. A simulation of 1000 draws gave 291 red balls. Which rule? What is the frequency of red?"
+    },
+    "steps": [
+     {
+      "ar": "P(حمراء) = 3/10 : الأرقام 0 ، 1 ، 2 ← حمراء، ومن 3 إلى 9 ← سوداء.",
+      "en": "P(red) = 3/10: the digits 0, 1, 2 → red, 3 to 9 → black."
+     },
+     {
+      "ar": "f = 291/1000 = 0,291 قريب من 0,3 (تذبذب العينة).",
+      "en": "f = 291/1000 = 0.291, close to 0.3 (sampling fluctuation)."
+     }
+    ],
+    "answer": {
+     "ar": "0 ، 1 ، 2 ← حمراء ؛ f = 0,291",
+     "en": "0, 1, 2 → red; f = 0.291"
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-236",
+    "misconception_id": "MC-MATH-236",
+    "skill_id": "M-PROB-12",
+    "mistake": {
+     "ar": "يحسب d²_obs خطأ: يأخذ حدا واحدا، ينسى التربيع، أو يستعمل التكرارات بدل التواترات",
+     "en": "computes d²_obs wrongly: keeps one term only, forgets the square, or uses the counts instead of the frequencies"
+    },
+    "fix": {
+     "ar": "d²_obs = Σ(fᵢ − pᵢ)² على كل النتائج، مع fᵢ = nᵢ/n.",
+     "en": "d²_obs = Σ(fᵢ − pᵢ)² over all the outcomes, with fᵢ = nᵢ/n."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-237",
+    "misconception_id": "MC-MATH-237",
+    "skill_id": "M-PROB-12",
+    "mistake": {
+     "ar": "يعكس قاعدة القرار (يرفض إذا d²_obs ≤ D₉)، أو يظن أن القرار أكيد أو أن المجازفة 90 %",
+     "en": "reverses the decision rule (rejects when d²_obs ≤ D₉), or thinks the decision is certain or the risk is 90 %"
+    },
+    "fix": {
+     "ar": "d²_obs ≤ D₉: نقبل النموذج؛ d²_obs > D₉: نرفضه بمجازفة بالخطأ 10 %.",
+     "en": "d²_obs ≤ D₉: accept the model; d²_obs > D₉: reject it with a 10 % risk of error."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-T006",
+    "misconception_id": "MC-MATH-T006",
+    "skill_id": "M-PROB-12",
+    "mistake": {
+     "ar": "يظن أن المحاكاة تعطي الاحتمال بالضبط: ينتظر أن يساوي تواتر عينة الاحتمال (500 وجه بالضبط في 1000 رمية)، أو أن تعطي عينتان نفس التواترات، أو أن التواتر لا يقترب من الاحتمال كلما كبرت العينة",
+     "en": "thinks a simulation gives the probability exactly: expects a sample's frequency to equal the probability (exactly 500 heads in 1000 tosses), two samples to give the same frequencies, or the frequency not to get closer to the probability as the sample grows"
+    },
+    "fix": {
+     "ar": "تواتر عينة يتذبذب حول الاحتمال ويقترب منه كلما زاد عدد التجارب، لكنه لا يساويه بالضرورة.",
+     "en": "A sample's frequency fluctuates around the probability and gets closer to it as the number of trials grows, but it is not necessarily equal to it."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-T007",
+    "misconception_id": "MC-MATH-T007",
+    "skill_id": "M-PROB-12",
+    "mistake": {
+     "ar": "ينمذج التجربة بأرقام عشوائية خطأ: نسبة الأرقام المختارة لا تساوي الاحتمال (4 أرقام من 10 لاحتمال 0,3 ، أو 00-25 لاحتمال 0,25)، أو يُبقي أرقاما لا توافق أي مخرج (0 ، 7 ، 8 ، 9 لحجر النرد)",
+     "en": "models an experiment wrongly with random digits: the share of digits chosen is not the probability (4 digits out of 10 for 0.3, or 00-25 for 0.25), or keeps digits that match no outcome (0, 7, 8, 9 for a die)"
+    },
+    "fix": {
+     "ar": "خذ k رقما من 10 لاحتمال k/10 (أو k ثنائية من 100 لاحتمال k/100)، وأهمل الأرقام التي لا توافق أي مخرج.",
+     "en": "Take k digits out of 10 for a probability k/10 (or k pairs out of 100 for k/100), and ignore the digits that match no outcome."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "tm/brain/math/bac_steps.json#3015/count/M-PROB-12",
+   "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 1 scored questions use skill M-PROB-12, in 1 different years (2020-2020).",
+   "count": 1,
+   "total_scored_questions": 494,
+   "years_with_skill": 1,
+   "first_year": 2020,
+   "last_year": 2020
+  },
+  "real_bac_item": [],
+  "figures": [
+   {
+    "figure_id": "tm/out/3015/chapter_09/svg/fig_02_arrangements_tree.svg",
+    "title_en": "fig_02_arrangements_tree"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_09/svg/fig_03_pascal.svg",
+    "title_en": "fig_03_pascal"
+   }
+  ]
+ }
+}

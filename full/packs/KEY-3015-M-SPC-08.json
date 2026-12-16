@@ -1,0 +1,159 @@
+{
+ "job": {
+  "id": "KEY-3015-M-SPC-08",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch12",
+  "module": "3015",
+  "chapter": "chapter_12",
+  "also_modules": [],
+  "skill": "M-SPC-08",
+  "bac_count": 1,
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "math_motion"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3015/chapter_12/source.json#chapter.title",
+   "ar": "الهندسة في الفضاء",
+   "en": "Geometry in space"
+  },
+  "skill": {
+   "source_id": "tm/brain/tm_ch12.json#skill_cards/M-SPC-08",
+   "skill_id": "M-SPC-08",
+   "short_title": {
+    "ar": "مستو وسيطي ومرجح",
+    "en": "Parametric plane, barycentre"
+   },
+   "key_idea": {
+    "ar": "المستوي الذي يشمل A ويوجهه u⃗ و v⃗ غير مرتبطين: M = A + tu⃗ + t′v⃗. إذا كان u⃗ و v⃗ مرتبطين فالمجموعة مستقيم. مرجح (A;α),(B;β),(C;γ): x_G = (αx_A + βx_B + γx_C)/(α + β + γ).",
+    "en": "Plane through A directed by non-collinear u⃗, v⃗: M = A + tu⃗ + t′v⃗. If u⃗, v⃗ are collinear the set is a line. Barycentre of (A;α),(B;β),(C;γ): x_G = (αx_A + βx_B + γx_C)/(α + β + γ)."
+   },
+   "hint": {
+    "ar": "قسّم دائما على مجموع المعاملات.",
+    "en": "Always divide by the sum of the weights."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "عيّن معادلة ديكارتية للمستوي x = 1 + t ، y = t + t′ ، z = t′.",
+     "en": "Find a Cartesian equation of the plane x = 1 + t, y = t + t′, z = t′."
+    },
+    "steps": [
+     {
+      "ar": "t = x − 1 , t′ = z.",
+      "en": "t = x − 1 , t′ = z."
+     },
+     {
+      "ar": "y = (x − 1) + z ⇒ x − y + z − 1 = 0.",
+      "en": "y = (x − 1) + z ⇒ x − y + z − 1 = 0."
+     }
+    ],
+    "answer": {
+     "ar": "x − y + z − 1 = 0",
+     "en": "x − y + z − 1 = 0"
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-309",
+    "misconception_id": "MC-MATH-309",
+    "skill_id": "M-SPC-08",
+    "mistake": {
+     "ar": "يظن أن وسيطين يعطيان دائما مستويا (حتى مع شعاعين مرتبطين خطيا)، أو أن معادلة واحدة في x و y و z مستقيم",
+     "en": "thinks two parameters always give a plane (even with collinear vectors), or that one equation in x, y, z is a line"
+    },
+    "fix": {
+     "ar": "A + tu⃗ + t′v⃗ مستو ⇔ u⃗ و v⃗ غير مرتبطين خطيا؛ وإلا فهو مستقيم.",
+     "en": "A + tu⃗ + t′v⃗ is a plane ⇔ u⃗, v⃗ not collinear; otherwise it is a line."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-310",
+    "misconception_id": "MC-MATH-310",
+    "skill_id": "M-SPC-08",
+    "mistake": {
+     "ar": "يخطئ في المرجح: معاملات خاطئة (ينسى نقطة أو معامل A)، أو يخلطه بنقطة أخرى (المنتصف، مركز الدائرة المحيطة)",
+     "en": "gets a barycentre wrong: wrong weights (forgets a point or the weight of A), or mixes it up with another point (midpoint, circumcentre)"
+    },
+    "fix": {
+     "ar": "G مرجح (A;α),(B;β),(C;γ) ⇔ αGA⃗ + βGB⃗ + γGC⃗ = 0⃗؛ بمعاملات متساوية: مركز الثقل.",
+     "en": "G barycentre of (A;α),(B;β),(C;γ) ⇔ αGA⃗ + βGB⃗ + γGC⃗ = 0⃗; equal weights: the centroid."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-311",
+    "misconception_id": "MC-MATH-311",
+    "skill_id": "M-SPC-08",
+    "mistake": {
+     "ar": "يدخل في مجال وسيط قيما طرفية لا تبلغ أبدا (مثلا 1/(1 + e^λ) يساوي 0 أو 1)، أو يخطئ في المجال",
+     "en": "includes end values that are never reached in a parameter range (e.g. 1/(1 + e^λ) equal to 0 or 1), or gets the range wrong"
+    },
+    "fix": {
+     "ar": "e^λ > 0 إذن 0 < 1/(1 + e^λ) < 1: الطرفان مستثنيان.",
+     "en": "e^λ > 0, so 0 < 1/(1 + e^λ) < 1: the ends are excluded."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "tm/brain/math/bac_steps.json#3015/count/M-SPC-08",
+   "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 1 scored questions use skill M-SPC-08, in 1 different years (2018-2018).",
+   "count": 1,
+   "total_scored_questions": 494,
+   "years_with_skill": 1,
+   "first_year": 2018,
+   "last_year": 2018
+  },
+  "real_bac_item": [],
+  "figures": [
+   {
+    "figure_id": "tm/out/3015/chapter_12/svg/fig_01_cube_vectors.svg",
+    "title_en": "fig_01_cube_vectors"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_12/svg/fig_02_point_frame.svg",
+    "title_en": "fig_02_point_frame"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_12/svg/fig_03_normal_vector.svg",
+    "title_en": "fig_03_normal_vector"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_12/svg/fig_04_mediator_plane.svg",
+    "title_en": "fig_04_mediator_plane"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_12/svg/fig_05_projection_plane.svg",
+    "title_en": "fig_05_projection_plane"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_12/svg/fig_06_distance_line.svg",
+    "title_en": "fig_06_distance_line"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_12/svg/fig_07_line_param.svg",
+    "title_en": "fig_07_line_param"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_12/svg/fig_08_two_planes.svg",
+    "title_en": "fig_08_two_planes"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_12/svg/fig_09_skew_lines.svg",
+    "title_en": "fig_09_skew_lines"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_12/svg/fig_13_sphere_plane.svg",
+    "title_en": "fig_13_sphere_plane"
+   }
+  ]
+ }
+}

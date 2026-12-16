@@ -1,0 +1,205 @@
+{
+ "job": {
+  "id": "MIST-3016-MC-TECH-0027",
+  "kind": "mistake",
+  "subject": "tech",
+  "batch": "tm/civ_ch04",
+  "module": "3016",
+  "chapter": "chapter_04",
+  "also_modules": [],
+  "misconception": "MC-TECH-0027",
+  "quiz_options_using_it": 9,
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "kinetic"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3016/chapter_04/source.json#chapter.title",
+   "ar": "الانحناء البسيط المستوي",
+   "en": "Simple plane bending"
+  },
+  "misconception": {
+   "source_id": "tm/brain/misconceptions/tech.json#MC-TECH-0027",
+   "misconception_id": "MC-TECH-0027",
+   "skill_id": "T-CIV-04-06",
+   "mistake": {
+    "ar": "يأخذ τmax = T/S (المتوسط) أو معاملا خاطئا",
+    "en": "Takes τmax = T/S (the mean) or a wrong factor"
+   },
+   "fix": {
+    "ar": "في المستطيل: τmax = 3T/(2bh) = 1.5 T/S",
+    "en": "Rectangle: τmax = 3T/(2bh) = 1.5 T/S"
+   }
+  },
+  "skill": {
+   "source_id": "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-06",
+   "skill_id": "T-CIV-04-06",
+   "short_title": {
+    "ar": "الإجهاد المماسي τmax",
+    "en": "Shear stress τmax"
+   },
+   "key_idea": {
+    "ar": "الجهد القاطع T يولد τ. في مقطع مستطيل b × h: τmax = 3T/(2bh) = 1.5 × T/S على الليف المحايد، ومعدوم في الليفين الطرفيين. الشرط: τmax ≤ τ̄.",
+    "en": "The shear force T creates τ. Rectangle b × h: τmax = 3T/(2bh) = 1.5 × T/S on the neutral fibre, zero at the extreme fibres. Condition: τmax ≤ τ̄."
+   },
+   "hint": {
+    "ar": "حوّل T إلى daN (×100) والأبعاد إلى cm.",
+    "en": "Convert T to daN (×100) and sizes to cm."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "T = 30 kN، b = 20 cm، h = 30 cm. احسب τmax.",
+     "en": "T = 30 kN, b = 20 cm, h = 30 cm. Find τmax."
+    },
+    "steps": [
+     {
+      "ar": "T = 3000 daN، S = 600 cm²",
+      "en": "T = 3000 daN, S = 600 cm²"
+     },
+     {
+      "ar": "τmax = 3×3000 / (2×600)",
+      "en": "τmax = 3×3000 / (2×600)"
+     }
+    ],
+    "answer": {
+     "ar": "τmax = 7.5 daN/cm²",
+     "en": "τmax = 7.5 daN/cm²"
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "tm/out/3016/chapter_04/extras.json#q_t55",
+    "real_bac": false,
+    "prompt": {
+     "ar": "ما عبارة الإجهاد المماسي الأعظمي τmax في مقطع مستطيل b × h يخضع لجهد قاطع T؟",
+     "en": "What is the maximum shear stress τmax in a rectangular section b × h carrying a shear force T?"
+    },
+    "options": {
+     "ar": [
+      "τmax = T / (b·h)",
+      "τmax = 3T / (4·b·h)",
+      "τmax = 3T / (2·b·h)"
+     ],
+     "en": [
+      "τmax = T / (b·h)",
+      "τmax = 3T / (4·b·h)",
+      "τmax = 3T / (2·b·h)"
+     ]
+    },
+    "correct_index": 2,
+    "wrong_index_with_this_mistake": [
+     0,
+     1
+    ],
+    "explanation": {
+     "ar": "τmax = 1.5 مرة الإجهاد المتوسط T/S.",
+     "en": "τmax = 1.5 times the mean stress T/S."
+    }
+   },
+   {
+    "source_id": "tm/out/3016/chapter_04/extras.json#q_t56",
+    "real_bac": false,
+    "prompt": {
+     "ar": "أين يكون الإجهاد المماسي أعظميا في مقطع مستطيل؟",
+     "en": "Where is the shear stress maximum in a rectangular section?"
+    },
+    "options": {
+     "ar": [
+      "في الليفين العلوي والسفلي",
+      "على الليف المحايد",
+      "هو نفسه في كل نقاط المقطع"
+     ],
+     "en": [
+      "At the top and bottom fibres",
+      "On the neutral fibre",
+      "It is the same at every point of the section"
+     ]
+    },
+    "correct_index": 1,
+    "wrong_index_with_this_mistake": [
+     2
+    ],
+    "explanation": {
+     "ar": "τ معدوم في الأطراف وأعظمي في الوسط (الليف المحايد).",
+     "en": "τ is zero at the edges and maximum at the middle (neutral fibre)."
+    }
+   }
+  ],
+  "bac_fact": null,
+  "figures": [
+   {
+    "figure_id": "tm/out/3016/chapter_04/svg/civ_2022_s1_a1_fig1.svg",
+    "title_en": "civ_2022_s1_a1_fig1"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_04/svg/civ_2022_s1_a1_tmf.svg",
+    "title_en": "civ_2022_s1_a1_tmf"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_04/svg/civ_2023_s1_a2_fig3.svg",
+    "title_en": "civ_2023_s1_a2_fig3"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_04/svg/civ_2023_s1_a2_tmf.svg",
+    "title_en": "civ_2023_s1_a2_tmf"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_04/svg/civ_2026_s1_a2_fig2.svg",
+    "title_en": "civ_2026_s1_a2_fig2"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_04/svg/civ_2026_s1_a2_tmf.svg",
+    "title_en": "civ_2026_s1_a2_tmf"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_04/svg/civ_ch04_bs1_beam.svg",
+    "title_en": "civ_ch04_bs1_beam"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_04/svg/civ_ch04_bs1_tmf.svg",
+    "title_en": "civ_ch04_bs1_tmf"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_04/svg/civ_ch04_bs2_beam.svg",
+    "title_en": "civ_ch04_bs2_beam"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_04/svg/civ_ch04_cut.svg",
+    "title_en": "civ_ch04_cut"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_04/svg/civ_ch04_ipe.svg",
+    "title_en": "civ_ch04_ipe"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_04/svg/civ_ch04_l1_tmf.svg",
+    "title_en": "civ_ch04_l1_tmf"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_04/svg/civ_ch04_l2_tmf.svg",
+    "title_en": "civ_ch04_l2_tmf"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_04/svg/civ_ch04_rect.svg",
+    "title_en": "civ_ch04_rect"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_04/svg/civ_ch04_stress.svg",
+    "title_en": "civ_ch04_stress"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_04/svg/civ_ch04_supports.svg",
+    "title_en": "civ_ch04_supports"
+   }
+  ]
+ }
+}

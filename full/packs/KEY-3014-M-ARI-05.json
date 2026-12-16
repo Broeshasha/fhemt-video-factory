@@ -1,0 +1,211 @@
+{
+ "job": {
+  "id": "KEY-3014-M-ARI-05",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ari1",
+  "module": "3014",
+  "chapter": "chapter_07",
+  "also_modules": [],
+  "skill": "M-ARI-05",
+  "bac_count": 31,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3014/chapter_07/source.json#chapter.title",
+   "ar": "القسمة في ℤ والموافقات ونظم التعداد",
+   "en": "Arithmetic I: divisibility in ℤ, Euclidean division, congruences, numeration"
+  },
+  "skill": {
+   "source_id": "v2/brain/math_ari1.json#skill_cards/M-ARI-05",
+   "skill_id": "M-ARI-05",
+   "short_title": {
+    "ar": "بواقي aⁿ الدورية",
+    "en": "Remainders of aⁿ"
+   },
+   "key_idea": {
+    "ar": "نحسب aⁿ بترديد m حتى نصل إلى 1: إذا كان aᵖ ≡ 1 [m] (p أصغر عدد) فالبواقي دورية ودورها p. من أجل n = pk + r: aⁿ ≡ aʳ [m]. نختزل الأس بترديد p وليس بترديد m.",
+    "en": "Compute aⁿ modulo m until you reach 1: if aᵖ ≡ 1 [m] (p smallest) the remainders are periodic with period p. For n = pk + r: aⁿ ≡ aʳ [m]. Reduce the exponent modulo p, not modulo m."
+   },
+   "hint": {
+    "ar": "اكتب الأس على الشكل pk + r.",
+    "en": "Write the exponent as pk + r."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "عيّن باقي القسمة الإقليدية للعدد 3^{2026} على 7.",
+     "en": "Find the remainder of the Euclidean division of 3^{2026} by 7."
+    },
+    "steps": [
+     {
+      "ar": "3ⁿ بترديد 7: 1 ، 3 ، 2 ، 6 ، 4 ، 5 ، ثم 3⁶ ≡ 1: الدور 6.",
+      "en": "3ⁿ modulo 7: 1, 3, 2, 6, 4, 5, then 3⁶ ≡ 1: period 6."
+     },
+     {
+      "ar": "2026 = 6 × 337 + 4 ⇒ 3^{2026} ≡ 3⁴ = 81 ≡ 4 [7].",
+      "en": "2026 = 6 × 337 + 4 ⇒ 3^{2026} ≡ 3⁴ = 81 ≡ 4 [7]."
+     }
+    ],
+    "answer": {
+     "ar": "الباقي 4",
+     "en": "The remainder is 4"
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-335",
+    "misconception_id": "MC-MATH-335",
+    "skill_id": "M-ARI-05",
+    "mistake": {
+     "ar": "يختزل الأس بترديد المقياس m بدل الدور p",
+     "en": "reduces the exponent modulo the modulus m instead of the period p"
+    },
+    "fix": {
+     "ar": "aᵖ ≡ 1 [m] ⇒ نختزل الأس بترديد p: 2^{1954} مع p = 3 ، وليس 7.",
+     "en": "aᵖ ≡ 1 [m] ⇒ reduce the exponent modulo p: 2^{1954} with p = 3, not 7."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-336",
+    "misconception_id": "MC-MATH-336",
+    "skill_id": "M-ARI-05",
+    "mistake": {
+     "ar": "يأخذ المقياس m (أو m − 1 دائما، أو أول باق) دورا لبواقي aⁿ بدل أصغر p مع aᵖ ≡ 1",
+     "en": "takes the modulus m (or always m − 1, or a remainder) as the period of aⁿ instead of the smallest p with aᵖ ≡ 1"
+    },
+    "fix": {
+     "ar": "الدور = أصغر عدد طبيعي غير معدوم p حيث aᵖ ≡ 1 [m]: احسب القوى حتى تصل إلى 1.",
+     "en": "Period = the smallest p ≥ 1 with aᵖ ≡ 1 [m]: compute the powers until you reach 1."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-337",
+    "misconception_id": "MC-MATH-337",
+    "skill_id": "M-ARI-05",
+    "mistake": {
+     "ar": "يخطئ في موقع الدورة: n = pk + r يعطيه a^{r ± 1}، أو يخلط بين باقي الأس والباقي النهائي",
+     "en": "lands on the wrong place of the cycle: n = pk + r gives a^{r ± 1}, or mixes up the remainder of the exponent and the final remainder"
+    },
+    "fix": {
+     "ar": "n = pk + r ⇒ aⁿ = (aᵖ)ᵏ × aʳ ≡ aʳ [m] ، ثم احسب aʳ بترديد m.",
+     "en": "n = pk + r ⇒ aⁿ = (aᵖ)ᵏ × aʳ ≡ aʳ [m], then compute aʳ modulo m."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-338",
+    "misconception_id": "MC-MATH-338",
+    "skill_id": "M-ARI-05",
+    "mistake": {
+     "ar": "يعطي قيمة واحدة لـ n بدل كل n ≡ r [p]، أو يخلط بين الأس والباقي (n ≡ s بدل n ≡ r)",
+     "en": "gives one value of n instead of all n ≡ r [p], or mixes up the exponent and the remainder (n ≡ s instead of n ≡ r)"
+    },
+    "fix": {
+     "ar": "aⁿ ≡ s [m] ⇔ n ≡ r [p] حيث aʳ ≡ s و p الدور: n = pk + r ، k ∈ ℕ.",
+     "en": "aⁿ ≡ s [m] ⇔ n ≡ r [p] where aʳ ≡ s and p is the period: n = pk + r, k ∈ ℕ."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/math/bac_steps.json#3014/count/M-ARI-05",
+   "fact_en": "In our index of real bac papers for module 3014 (Maths-stream Maths, 2008-2026, 1174 scored questions in total), 31 scored questions use skill M-ARI-05, in 17 different years (2008-2026).",
+   "count": 31,
+   "total_scored_questions": 1174,
+   "years_with_skill": 17,
+   "first_year": 2008,
+   "last_year": 2026
+  },
+  "real_bac_item": [
+   {
+    "source_id": "v2/out/3014/chapter_07/practice.json#p_07",
+    "bac_id": null,
+    "source": {
+     "type": "bac",
+     "year": 2016,
+     "session": "june",
+     "stream": "M",
+     "subject_no": 1,
+     "exercise": 2,
+     "question": "6",
+     "points": 0.5
+    },
+    "source_line": {},
+    "title": {
+     "ar": "📜 بكالوريا 2016 - رياضيات - الموضوع الأول - التمرين 2 - السؤال 6 - (0,5 ن)",
+     "en": "📜 Bac 2016 (June) - Mathematics stream - Subject 1 - Exercise 2 - Question 6 - (0.5 pts)"
+    },
+    "statement": {
+     "ar": "ادرس تبعا لقيم العدد الطبيعي n باقي القسمة الإقليدية للعدد 2ⁿ على 7 .\nالسؤال: بيّن أنّه من أجل كل عدد طبيعي n ، العدد (1437^{9n+1} − 3×4^{12n+1} + 52) يقبل القسمة على 7 .",
+     "en": "Study according to the values of the natural number n the remainder of the Euclidean division of the number 2ⁿ by 7.\nQuestion: Show that for every natural number n, the number (1437^{9n+1} − 3×4^{12n+1} + 52) is divisible by 7."
+    },
+    "parts": [
+     {
+      "points": 0.5,
+      "solution_steps": [
+       {
+        "ar": "1437 ≡ 2 [7] و 2³ ≡ 1 ، إذن 1437^{9n+1} ≡ 2^{9n+1} = 2 × (2³)^{3n} ≡ 2 [7].",
+        "en": "1437 ≡ 2 [7] and 2³ ≡ 1, so 1437^{9n+1} ≡ 2^{9n+1} = 2 × (2³)^{3n} ≡ 2 [7]."
+       },
+       {
+        "ar": "4³ = 64 ≡ 1 [7] ، إذن 4^{12n+1} = 4 × (4³)^{4n} ≡ 4 و 3 × 4^{12n+1} ≡ 12 ≡ 5 [7] ؛ و 52 = 7 × 7 + 3 ≡ 3 [7].",
+        "en": "4³ = 64 ≡ 1 [7], so 4^{12n+1} = 4 × (4³)^{4n} ≡ 4 and 3 × 4^{12n+1} ≡ 12 ≡ 5 [7]; and 52 = 7 × 7 + 3 ≡ 3 [7]."
+       },
+       {
+        "ar": "المجموع ≡ 2 − 5 + 3 = 0 [7].",
+        "en": "The total ≡ 2 − 5 + 3 = 0 [7]."
+       },
+       {
+        "ar": "📋 الإجابة النموذجية (النص الرسمي): 1437^{9n+1} − 3×4^{12n+1} + 52 ≡ 0[7] .",
+        "en": "📋 Official model answer (translated): 1437^{9n+1} − 3×4^{12n+1} + 52 ≡ 0[7]."
+       },
+       {
+        "ar": "الخطوات أعلاه حل مقترح من Fhemt (نص الإجابة النموذجية يعيد صياغة السؤال فقط).",
+        "en": "The steps above are Fhemt's suggestion (the model-answer text only restates the question)."
+       }
+      ],
+      "final_answer": {
+       "ar": "≡ 0 [7]",
+       "en": "≡ 0 [7]"
+      }
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "figure_id": "v2/out/3014/chapter_07/svg/fig_01_multiples.svg",
+    "title_en": "fig_01_multiples"
+   },
+   {
+    "figure_id": "v2/out/3014/chapter_07/svg/fig_02_euclid_2014.svg",
+    "title_en": "fig_02_euclid_2014"
+   },
+   {
+    "figure_id": "v2/out/3014/chapter_07/svg/fig_03_clock7.svg",
+    "title_en": "fig_03_clock7"
+   },
+   {
+    "figure_id": "v2/out/3014/chapter_07/svg/fig_04_cycle_2008.svg",
+    "title_en": "fig_04_cycle_2008"
+   },
+   {
+    "figure_id": "v2/out/3014/chapter_07/svg/fig_05_system_2022.svg",
+    "title_en": "fig_05_system_2022"
+   },
+   {
+    "figure_id": "v2/out/3014/chapter_07/svg/fig_06_place_value_2013.svg",
+    "title_en": "fig_06_place_value_2013"
+   }
+  ]
+ }
+}

@@ -1,0 +1,161 @@
+{
+ "job": {
+  "id": "KEY-3015-M-INT-05",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch06",
+  "module": "3015",
+  "chapter": "chapter_06",
+  "also_modules": [],
+  "skill": "M-INT-05",
+  "bac_count": 4,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3015/chapter_06/source.json#chapter.title",
+   "ar": "الدوال الأصلية والحساب التكاملي والمعادلات التفاضلية",
+   "en": "Primitives, integral calculus and differential equations"
+  },
+  "skill": {
+   "source_id": "tm/brain/tm_ch06.json#skill_cards/M-INT-05",
+   "skill_id": "M-INT-05",
+   "short_title": {
+    "ar": "حصر تكامل",
+    "en": "Bounding an integral"
+   },
+   "key_idea": {
+    "ar": "مع a ≤ b: f ≥ 0 ⇒ ∫ₐᵇ f ≥ 0؛ f ≤ g ⇒ ∫ₐᵇ f ≤ ∫ₐᵇ g؛ m ≤ f ≤ M ⇒ m(b − a) ≤ ∫ₐᵇ f ≤ M(b − a). تكامل دالة سالبة سالب.",
+    "en": "With a ≤ b: f ≥ 0 ⇒ ∫ₐᵇ f ≥ 0; f ≤ g ⇒ ∫ₐᵇ f ≤ ∫ₐᵇ g; m ≤ f ≤ M ⇒ m(b − a) ≤ ∫ₐᵇ f ≤ M(b − a). The integral of a negative function is negative."
+   },
+   "hint": {
+    "ar": "احصر f أولا، ثم اضرب في طول المجال.",
+    "en": "Bound f first, then multiply by the length."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "بيّن أن 1/2 ≤ ∫₀¹ dx/(1 + x) ≤ 1.",
+     "en": "Show that 1/2 ≤ ∫₀¹ dx/(1 + x) ≤ 1."
+    },
+    "steps": [
+     {
+      "ar": "على [0;1]: 1 ≤ 1 + x ≤ 2 إذن 1/2 ≤ 1/(1 + x) ≤ 1.",
+      "en": "On [0;1]: 1 ≤ 1 + x ≤ 2, so 1/2 ≤ 1/(1 + x) ≤ 1."
+     },
+     {
+      "ar": "الطول 1 − 0 = 1: (1/2) × 1 ≤ I ≤ 1 × 1.",
+      "en": "Length 1 − 0 = 1: (1/2) × 1 ≤ I ≤ 1 × 1."
+     }
+    ],
+    "answer": {
+     "ar": "1/2 ≤ I ≤ 1 (وفعلا I = ln 2).",
+     "en": "1/2 ≤ I ≤ 1 (in fact I = ln 2)."
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-192",
+    "misconception_id": "MC-MATH-192",
+    "skill_id": "M-INT-05",
+    "mistake": {
+     "ar": "يستعمل الحصر m ≤ f ≤ M خطأ في حصر التكامل: ينسى الضرب في الطول b − a، يقسم عليه، أو يضرب في b",
+     "en": "uses m ≤ f ≤ M wrongly to bound the integral: forgets to multiply by the length b − a, divides by it, or multiplies by b"
+    },
+    "fix": {
+     "ar": "a < b و m ≤ f ≤ M ⇒ m(b − a) ≤ ∫ₐᵇ f ≤ M(b − a).",
+     "en": "a < b and m ≤ f ≤ M ⇒ m(b − a) ≤ ∫ₐᵇ f ≤ M(b − a)."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-193",
+    "misconception_id": "MC-MATH-193",
+    "skill_id": "M-INT-05",
+    "mistake": {
+     "ar": "يسيء استعمال الإيجابية والمقارنة: يظن أن التكامل لا يكون سالبا، يقلب f ≤ g ⇒ ∫f ≤ ∫g، أو ينسى أن الحدين يجب أن يكونا مرتبين",
+     "en": "misuses positivity and comparison: thinks an integral is never negative, reverses f ≤ g ⇒ ∫f ≤ ∫g, or forgets that the bounds must be in order"
+    },
+    "fix": {
+     "ar": "مع a ≤ b: f ≥ 0 ⇒ ∫ₐᵇ f ≥ 0، و f ≤ g ⇒ ∫ₐᵇ f ≤ ∫ₐᵇ g. تكامل دالة سالبة سالب.",
+     "en": "With a ≤ b: f ≥ 0 ⇒ ∫ₐᵇ f ≥ 0, and f ≤ g ⇒ ∫ₐᵇ f ≤ ∫ₐᵇ g. The integral of a negative function is negative."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "tm/brain/math/bac_steps.json#3015/count/M-INT-05",
+   "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 4 scored questions use skill M-INT-05, in 3 different years (2018-2022).",
+   "count": 4,
+   "total_scored_questions": 494,
+   "years_with_skill": 3,
+   "first_year": 2018,
+   "last_year": 2022
+  },
+  "real_bac_item": [
+   {
+    "source_id": "tm/out/3015/chapter_06/practice.json#tp_08",
+    "bac_id": null,
+    "source": {
+     "type": "bac",
+     "year": 2022,
+     "session": "june",
+     "stream": "TM",
+     "subject_no": 2,
+     "exercise": 4,
+     "question": "II5أ",
+     "points": 0.25
+    },
+    "source_line": {},
+    "title": {
+     "ar": "📜 بكالوريا 2022 - تقني رياضي - الموضوع الثاني - التمرين 4 - السؤال II5أ - (0,25 ن)",
+     "en": "📜 Bac 2022 (June) - Technical Maths stream - Subject 2 - Exercise 4 - Question II.5.a - (0.25 pts)"
+    },
+    "statement": {
+     "ar": "f الدالة العددية المعرّفة على ℝ بـ : f(x) = e^{−x} − (x + 1)/(x² + 1) ، (C_f) تمثيلها البياني في معلم متعامد متجانس.\nعلما أنّه من أجل كلّ عدد حقيقي x من المجال [−1;0] : (1/2)x + 1 ≤ 1/(x² + 1) ≤ 5/(4(1 − x))\nالسؤال: عيّن حصرا للعدد I حيث : I = ∫_{−1}^{0} dx/(x² + 1)",
+     "en": "f is the numerical function defined on ℝ by: f(x) = e^{−x} − (x + 1)/(x² + 1), and (C_f) is its graph in an orthonormal frame.\nGiven that, for every real number x in the interval [−1;0]: (1/2)x + 1 ≤ 1/(x² + 1) ≤ 5/(4(1 − x))\nQuestion: Find a bound for the number I where: I = ∫_{−1}^{0} dx/(x² + 1)"
+    },
+    "parts": [
+     {
+      "points": 0.25,
+      "solution_steps": [
+       {
+        "ar": "−1 < 0 : ∫_{−1}^{0} ((1/2)x + 1)dx ≤ I ≤ ∫_{−1}^{0} 5/(4(1 − x))dx.",
+        "en": "−1 < 0: ∫_{−1}^{0} ((1/2)x + 1)dx ≤ I ≤ ∫_{−1}^{0} 5/(4(1 − x))dx."
+       },
+       {
+        "ar": "[x²/4 + x]_{−1}^{0} = 3/4 و (5/4)[−ln(1 − x)]_{−1}^{0} = (5/4)ln 2 ، إذن 3/4 ≤ I ≤ (5/4)ln 2. (0,25 ن)",
+        "en": "[x²/4 + x]_{−1}^{0} = 3/4 and (5/4)[−ln(1 − x)]_{−1}^{0} = (5/4)ln 2, so 3/4 ≤ I ≤ (5/4)ln 2. (0.25 pt)"
+       },
+       {
+        "ar": "📋 الإجابة النموذجية (النص الرسمي): حصرا العدد I : ∫_{−1}^{0}((1/2)x + 1)dx ≤ ∫_{−1}^{0}(1/(x² + 1))dx ≤ ∫_{−1}^{0}(5/(4(1 − x)))dx ، 3/4 ≤ I ≤ (5/4)ln 2",
+        "en": "📋 Official model answer (translated): Bounding the number I: ∫_{−1}^{0}((1/2)x + 1)dx ≤ ∫_{−1}^{0}(1/(x² + 1))dx ≤ ∫_{−1}^{0}(5/(4(1 − x)))dx, 3/4 ≤ I ≤ (5/4)ln 2"
+       }
+      ],
+      "final_answer": {
+       "ar": "3/4 ≤ I ≤ (5/4)ln 2",
+       "en": "3/4 ≤ I ≤ (5/4)ln 2"
+      }
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "figure_id": "tm/out/3015/chapter_06/svg/fig_06_mean.svg",
+    "title_en": "fig_06_mean"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_06/svg/fig_09_revolution.svg",
+    "title_en": "fig_09_revolution"
+   }
+  ]
+ }
+}

@@ -1,0 +1,202 @@
+{
+ "job": {
+  "id": "KEY-3015-M-LIM-01",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch03",
+  "module": "3015",
+  "chapter": "chapter_03",
+  "also_modules": [],
+  "skill": "M-LIM-01",
+  "bac_count": 6,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3015/chapter_03/source.json#chapter.title",
+   "ar": "الدوال العددية (النهايات)",
+   "en": "Numerical functions: limits"
+  },
+  "skill": {
+   "source_id": "tm/brain/tm_ch03.json#skill_cards/M-LIM-01",
+   "skill_id": "M-LIM-01",
+   "short_title": {
+    "ar": "المقارب العمودي",
+    "en": "Vertical asymptote"
+   },
+   "key_idea": {
+    "ar": "عند عدد a: ندرس النهاية من اليمين (x > a) ومن اليسار (x < a). ℓ/0⁺ و ℓ/0⁻ تعطيان ±∞ حسب قاعدة الإشارات. إذا كانت النهاية ±∞ فإن x = a مستقيم مقارب عمودي.",
+    "en": "At a number a: study the limit on the right (x > a) and on the left (x < a). ℓ/0⁺ and ℓ/0⁻ give ±∞ by the sign rule. If the limit is ±∞, x = a is a vertical asymptote."
+   },
+   "hint": {
+    "ar": "ابحث عن إشارة البسط وإشارة المقام قرب a.",
+    "en": "Find the sign of the numerator and of the denominator near a."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "f(x) = (x + 3)/(x − 1). احسب lim_{x→1, x>1} f(x) و lim_{x→1, x<1} f(x) ثم فسّر.",
+     "en": "f(x) = (x + 3)/(x − 1). Compute lim_{x→1, x>1} f(x) and lim_{x→1, x<1} f(x), then interpret."
+    },
+    "steps": [
+     {
+      "ar": "البسط x + 3 → 4 > 0.",
+      "en": "The numerator x + 3 → 4 > 0."
+     },
+     {
+      "ar": "x − 1 → 0⁺ لما x > 1 و x − 1 → 0⁻ لما x < 1.",
+      "en": "x − 1 → 0⁺ for x > 1 and x − 1 → 0⁻ for x < 1."
+     },
+     {
+      "ar": "4/0⁺ = +∞ و 4/0⁻ = −∞.",
+      "en": "4/0⁺ = +∞ and 4/0⁻ = −∞."
+     }
+    ],
+    "answer": {
+     "ar": "+∞ و −∞؛ المستقيم x = 1 مقارب عمودي لـ (C_f).",
+     "en": "+∞ and −∞; the line x = 1 is a vertical asymptote to (C_f)."
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-101",
+    "misconception_id": "MC-MATH-101",
+    "skill_id": "M-LIM-01",
+    "mistake": {
+     "ar": "يخطئ في إشارة ℓ/0⁺ أو ℓ/0⁻ (يهمل جهة الاقتراب أو إشارة البسط)",
+     "en": "gets the sign of ℓ/0⁺ or ℓ/0⁻ wrong (ignores the side or the sign of the numerator)"
+    },
+    "fix": {
+     "ar": "حدّد إشارة البسط، وهل المقام يؤول إلى 0⁺ أو 0⁻، ثم طبّق قاعدة الإشارات.",
+     "en": "Find the sign of the numerator and whether the denominator tends to 0⁺ or 0⁻, then apply the sign rule."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-102",
+    "misconception_id": "MC-MATH-102",
+    "skill_id": "M-LIM-01",
+    "mistake": {
+     "ar": "يظن أن ℓ/0 = 0 أو يعوّض القيمة الممنوعة بدل حساب النهاية",
+     "en": "thinks ℓ/0 = 0, or plugs in the forbidden value instead of taking the limit"
+    },
+    "fix": {
+     "ar": "ℓ/0 مع ℓ ≠ 0 تعطي نهاية غير منتهية (+∞ أو −∞) وليس 0.",
+     "en": "ℓ/0 with ℓ ≠ 0 gives an infinite limit (+∞ or −∞), not 0."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-103",
+    "misconception_id": "MC-MATH-103",
+    "skill_id": "M-LIM-01",
+    "mistake": {
+     "ar": "يخلط بين المقارب العمودي والأفقي (يكتب y = a لنهاية عند a، أو x = b لنهاية b عند ∞)",
+     "en": "swaps vertical and horizontal asymptotes (writes y = a for a limit at a, or x = b for a limit b at ∞)"
+    },
+    "fix": {
+     "ar": "نهاية غير منتهية عند العدد a ← x = a؛ نهاية منتهية b عند ±∞ ← y = b.",
+     "en": "Infinite limit at a number a → x = a; finite limit b at ±∞ → y = b."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "tm/brain/math/bac_steps.json#3015/count/M-LIM-01",
+   "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 6 scored questions use skill M-LIM-01, in 5 different years (2018-2026).",
+   "count": 6,
+   "total_scored_questions": 494,
+   "years_with_skill": 5,
+   "first_year": 2018,
+   "last_year": 2026
+  },
+  "real_bac_item": [
+   {
+    "source_id": "tm/out/3015/chapter_03/practice.json#tp_01",
+    "bac_id": null,
+    "source": {
+     "type": "bac",
+     "year": 2018,
+     "session": "june",
+     "stream": "TM",
+     "subject_no": 1,
+     "exercise": 4,
+     "question": "1",
+     "points": 1.25
+    },
+    "source_line": {},
+    "title": {
+     "ar": "📜 بكالوريا 2018 - تقني رياضي - الموضوع الأول - التمرين 4 - السؤال 1 - (1,25 ن)",
+     "en": "📜 Bac 2018 (June) - Technical Maths stream - Subject 1 - Exercise 4 - Question 1 - (1.25 pts)"
+    },
+    "statement": {
+     "ar": "f الدالة العددية المعرفة على المجال ]−∞;1[ بـ: f(x) = (x/(x − 1))e^{−x} . و (C_f) تمثيلها البياني في المعلم المتعامد المتجانس (O; i⃗, j⃗).\nالسؤال: احسب lim_{x→1, x<1} f(x) ثم فسر النتيجة بيانيا و احسب lim_{x→−∞} f(x) .",
+     "en": "f is the numerical function defined on the interval ]−∞;1[ by: f(x) = (x/(x − 1))e^{−x}, and (C_f) is its graph in the orthonormal frame (O; i⃗, j⃗).\nQuestion: Compute lim_{x→1, x<1} f(x) and interpret the result graphically, and compute lim_{x→−∞} f(x)."
+    },
+    "parts": [
+     {
+      "points": 1.25,
+      "solution_steps": [
+       {
+        "ar": "عند 1⁻: x → 1 و x − 1 → 0⁻ فـ x/(x − 1) → −∞ ، و e^{−x} → e^{−1} > 0 ، إذن lim_{x→1, x<1} f(x) = −∞. (0,5 ن)",
+        "en": "At 1⁻: x → 1 and x − 1 → 0⁻ so x/(x − 1) → −∞, and e^{−x} → e^{−1} > 0, so lim_{x→1, x<1} f(x) = −∞. (0.5 pt)"
+       },
+       {
+        "ar": "التفسير: المستقيم (d): x = 1 مقارب عمودي لـ (C_f). (0,25 ن)",
+        "en": "Interpretation: the line (d): x = 1 is a vertical asymptote to (C_f). (0.25 pt)"
+       },
+       {
+        "ar": "عند −∞: x/(x − 1) → 1 و e^{−x} → +∞ ، إذن lim_{x→−∞} f(x) = +∞. (0,5 ن)",
+        "en": "At −∞: x/(x − 1) → 1 and e^{−x} → +∞, so lim_{x→−∞} f(x) = +∞. (0.5 pt)"
+       },
+       {
+        "ar": "📋 الإجابة النموذجية (النص الرسمي): نهايات : lim_{x→−∞} f(x) = +∞ و lim_{x→1, x<1} f(x) = −∞ (d): x = 1 معادلة مقارب عمودي",
+        "en": "📋 Official model answer (translated): Limits: lim_{x→−∞} f(x) = +∞ and lim_{x→1, x<1} f(x) = −∞; (d): x = 1 is the equation of a vertical asymptote"
+       },
+       {
+        "ar": "ملاحظة: ورقة الموضوع تطبع 7 نقاط لهذا التمرين، بينما سلّم التنقيط الرسمي يحسبه على 6 نقاط؛ العلامات المعروضة هنا تتبع سلّم التنقيط.",
+        "en": "Note: the exam paper prints 7 points for this exercise, while the official marking scale counts it out of 6 points; the marks shown here follow the scale."
+       }
+      ],
+      "final_answer": {
+       "ar": "lim_{x→1, x<1} f(x) = −∞ (x = 1 مقارب عمودي) ؛ lim_{x→−∞} f(x) = +∞",
+       "en": "lim_{x→1, x<1} f(x) = −∞ (x = 1 vertical asymptote); lim_{x→−∞} f(x) = +∞"
+      }
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "figure_id": "tm/out/3015/chapter_03/svg/fig_01_asymptote_y1.svg",
+    "title_en": "fig_01_asymptote_y1"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_03/svg/fig_02_one_sided_2026.svg",
+    "title_en": "fig_02_one_sided_2026"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_03/svg/fig_03_squeeze.svg",
+    "title_en": "fig_03_squeeze"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_03/svg/fig_04_two_oblique_2025.svg",
+    "title_en": "fig_04_two_oblique_2025"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_03/svg/fig_05_position_2018.svg",
+    "title_en": "fig_05_position_2018"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_03/svg/fig_06_position_own.svg",
+    "title_en": "fig_06_position_own"
+   }
+  ]
+ }
+}

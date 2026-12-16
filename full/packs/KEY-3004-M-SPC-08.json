@@ -1,0 +1,220 @@
+{
+ "job": {
+  "id": "KEY-3004-M-SPC-08",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_space",
+  "module": "3004",
+  "chapter": "chapter_10",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-SPC-08",
+  "bac_count": 7,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3004/chapter_10/source.json#chapter.title",
+   "ar": "الهندسة في الفضاء",
+   "en": "Geometry in space"
+  },
+  "skill": {
+   "source_id": "v2/brain/math_space.json#skill_cards/M-SPC-08",
+   "skill_id": "M-SPC-08",
+   "short_title": {
+    "ar": "مستو وسيطي ومرجح",
+    "en": "Parametric plane, barycentre"
+   },
+   "key_idea": {
+    "ar": "المستوي الذي يشمل A ويوجهه u⃗ و v⃗ غير مرتبطين: M = A + tu⃗ + t′v⃗. إذا كان u⃗ و v⃗ مرتبطين فالمجموعة مستقيم. مرجح (A;α),(B;β),(C;γ): x_G = (αx_A + βx_B + γx_C)/(α + β + γ).",
+    "en": "Plane through A directed by non-collinear u⃗, v⃗: M = A + tu⃗ + t′v⃗. If u⃗, v⃗ are collinear the set is a line. Barycentre of (A;α),(B;β),(C;γ): x_G = (αx_A + βx_B + γx_C)/(α + β + γ)."
+   },
+   "hint": {
+    "ar": "قسّم دائما على مجموع المعاملات.",
+    "en": "Always divide by the sum of the weights."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "عيّن معادلة ديكارتية للمستوي x = 1 + t ، y = t + t′ ، z = t′.",
+     "en": "Find a Cartesian equation of the plane x = 1 + t, y = t + t′, z = t′."
+    },
+    "steps": [
+     {
+      "ar": "t = x − 1 , t′ = z.",
+      "en": "t = x − 1 , t′ = z."
+     },
+     {
+      "ar": "y = (x − 1) + z ⇒ x − y + z − 1 = 0.",
+      "en": "y = (x − 1) + z ⇒ x − y + z − 1 = 0."
+     }
+    ],
+    "answer": {
+     "ar": "x − y + z − 1 = 0",
+     "en": "x − y + z − 1 = 0"
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-309",
+    "misconception_id": "MC-MATH-309",
+    "skill_id": "M-SPC-08",
+    "mistake": {
+     "ar": "يظن أن وسيطين يعطيان دائما مستويا (حتى مع شعاعين مرتبطين خطيا)، أو أن معادلة واحدة في x و y و z مستقيم",
+     "en": "thinks two parameters always give a plane (even with collinear vectors), or that one equation in x, y, z is a line"
+    },
+    "fix": {
+     "ar": "A + tu⃗ + t′v⃗ مستو ⇔ u⃗ و v⃗ غير مرتبطين خطيا؛ وإلا فهو مستقيم.",
+     "en": "A + tu⃗ + t′v⃗ is a plane ⇔ u⃗, v⃗ not collinear; otherwise it is a line."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-310",
+    "misconception_id": "MC-MATH-310",
+    "skill_id": "M-SPC-08",
+    "mistake": {
+     "ar": "يخطئ في المرجح: معاملات خاطئة (ينسى نقطة أو معامل A)، أو يخلطه بنقطة أخرى (المنتصف، مركز الدائرة المحيطة)",
+     "en": "gets a barycentre wrong: wrong weights (forgets a point or the weight of A), or mixes it up with another point (midpoint, circumcentre)"
+    },
+    "fix": {
+     "ar": "G مرجح (A;α),(B;β),(C;γ) ⇔ αGA⃗ + βGB⃗ + γGC⃗ = 0⃗؛ بمعاملات متساوية: مركز الثقل.",
+     "en": "G barycentre of (A;α),(B;β),(C;γ) ⇔ αGA⃗ + βGB⃗ + γGC⃗ = 0⃗; equal weights: the centroid."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-311",
+    "misconception_id": "MC-MATH-311",
+    "skill_id": "M-SPC-08",
+    "mistake": {
+     "ar": "يدخل في مجال وسيط قيما طرفية لا تبلغ أبدا (مثلا 1/(1 + e^λ) يساوي 0 أو 1)، أو يخطئ في المجال",
+     "en": "includes end values that are never reached in a parameter range (e.g. 1/(1 + e^λ) equal to 0 or 1), or gets the range wrong"
+    },
+    "fix": {
+     "ar": "e^λ > 0 إذن 0 < 1/(1 + e^λ) < 1: الطرفان مستثنيان.",
+     "en": "e^λ > 0, so 0 < 1/(1 + e^λ) < 1: the ends are excluded."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/math/bac_steps.json#3004/count/M-SPC-08",
+   "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 7 scored questions use skill M-SPC-08, in 5 different years (2008-2017).",
+   "count": 7,
+   "total_scored_questions": 1140,
+   "years_with_skill": 5,
+   "first_year": 2008,
+   "last_year": 2017
+  },
+  "real_bac_item": [
+   {
+    "source_id": "v2/out/3014/chapter_12/practice.json#p_07",
+    "bac_id": null,
+    "source": {
+     "type": "bac",
+     "year": 2009,
+     "session": "june",
+     "stream": "M",
+     "subject_no": 2,
+     "exercise": 3,
+     "question": "3",
+     "points": 0.25
+    },
+    "source_line": {},
+    "title": {
+     "ar": "📜 بكالوريا 2009 - رياضيات - الموضوع الثاني - التمرين 3 - السؤال 3 - (0,25 ن)",
+     "en": "📜 Bac 2009 (June) - Mathematics stream - Subject 2 - Exercise 3 - Question 3 - (0.25 pts)"
+    },
+    "statement": {
+     "ar": "نعتبر في الفضاء المنسوب إلى المعلم المتعامد والمتجانس (O; i⃗, j⃗, k⃗) ، المستويين (P₁) و (P₂) حيث x + 2y − z − 2 = 0 معادلة للمستوي (P₁) و x = 1 + 2α + β ، y = 1 + α ، z = 5 + α + β ; (α , β) ∈ ℝ² تمثيل وسيطي للمستوي (P₂).\nعيّن شعاعاً ناظميا n⃗₁ للمستوي (P₁) وشعاعاً ناظميا n⃗₂ للمستوي (P₂).\nالسؤال: بيّن أنّ المستويين (P₁) و (P₂) متعامدان.",
+     "en": "In space referred to the orthonormal frame (O; i⃗, j⃗, k⃗), consider the planes (P₁) and (P₂) where x + 2y − z − 2 = 0 is an equation of the plane (P₁) and x = 1 + 2α + β, y = 1 + α, z = 5 + α + β; (α , β) ∈ ℝ² is a parametric representation of the plane (P₂).\nFind a normal vector n⃗₁ of the plane (P₁) and a normal vector n⃗₂ of the plane (P₂).\nQuestion: Show that the planes (P₁) and (P₂) are perpendicular."
+    },
+    "parts": [
+     {
+      "points": 0.25,
+      "solution_steps": [
+       {
+        "ar": "n⃗₁(1;2;−1) و n⃗₂(1;−1;−1).",
+        "en": "n⃗₁(1;2;−1) and n⃗₂(1;−1;−1)."
+       },
+       {
+        "ar": "n⃗₁·n⃗₂ = 1 − 2 + 1 = 0 ⇒ (P₁) ⊥ (P₂).",
+        "en": "n⃗₁·n⃗₂ = 1 − 2 + 1 = 0 ⇒ (P₁) ⊥ (P₂)."
+       },
+       {
+        "ar": "📋 الإجابة النموذجية (النص الرسمي): 3) (P₂) ⊥ (P₁)",
+        "en": "📋 Official model answer (translated): 3) (P₂) ⊥ (P₁)"
+       }
+      ],
+      "final_answer": {
+       "ar": "n⃗₁·n⃗₂ = 0 ⇒ المستويان متعامدان",
+       "en": "n⃗₁·n⃗₂ = 0 ⇒ the planes are perpendicular"
+      }
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "figure_id": "v2/out/3004/chapter_10/svg/fig_01_cube_vectors.svg",
+    "title_en": "fig_01_cube_vectors"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_10/svg/fig_02_point_frame.svg",
+    "title_en": "fig_02_point_frame"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_10/svg/fig_03_normal_vector.svg",
+    "title_en": "fig_03_normal_vector"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_10/svg/fig_04_plane_2017.svg",
+    "title_en": "fig_04_plane_2017"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_10/svg/fig_05_projection.svg",
+    "title_en": "fig_05_projection"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_10/svg/fig_06_tetra_2018.svg",
+    "title_en": "fig_06_tetra_2018"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_10/svg/fig_07_line_param.svg",
+    "title_en": "fig_07_line_param"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_10/svg/fig_08_two_planes.svg",
+    "title_en": "fig_08_two_planes"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_10/svg/fig_09_skew_lines.svg",
+    "title_en": "fig_09_skew_lines"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_10/svg/fig_10_three_planes.svg",
+    "title_en": "fig_10_three_planes"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_10/svg/fig_11_sphere.svg",
+    "title_en": "fig_11_sphere"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_10/svg/fig_12_bisector_planes.svg",
+    "title_en": "fig_12_bisector_planes"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_10/svg/fig_13_mediator_plane.svg",
+    "title_en": "fig_13_mediator_plane"
+   }
+  ]
+ }
+}

@@ -1,0 +1,195 @@
+{
+ "job": {
+  "id": "KEY-3015-M-PROB-03",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch09",
+  "module": "3015",
+  "chapter": "chapter_09",
+  "also_modules": [],
+  "skill": "M-PROB-03",
+  "bac_count": 8,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3015/chapter_09/source.json#chapter.title",
+   "ar": "الاحتمالات",
+   "en": "Probability"
+  },
+  "skill": {
+   "source_id": "tm/brain/tm_ch09.json#skill_cards/M-PROB-03",
+   "skill_id": "M-PROB-03",
+   "short_title": {
+    "ar": "الأمل والتباين",
+    "en": "Expectation and variance"
+   },
+   "key_idea": {
+    "ar": "E(X) = Σxᵢpᵢ. V(X) = Σxᵢ²pᵢ − E(X)² و σ = √V. E(aX + b) = aE(X) + b و V(aX + b) = a²V(X). لعبة في صالح اللاعب إذا E > 0.",
+    "en": "E(X) = Σxᵢpᵢ. V(X) = Σxᵢ²pᵢ − E(X)² and σ = √V. E(aX + b) = aE(X) + b and V(aX + b) = a²V(X). A game favours the player if E > 0."
+   },
+   "hint": {
+    "ar": "اضرب كل قيمة في احتمالها ثم اجمع.",
+    "en": "Multiply each value by its probability, then add."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "X يأخذ 0 ، 1 ، 2 باحتمالات 1/4 ، 1/2 ، 1/4. احسب E(X) و V(X) ثم V(3X − 1).",
+     "en": "X takes 0, 1, 2 with probabilities 1/4, 1/2, 1/4. Compute E(X), V(X), then V(3X − 1)."
+    },
+    "steps": [
+     {
+      "ar": "E(X) = 0 + 1/2 + 2/4 = 1.",
+      "en": "E(X) = 0 + 1/2 + 2/4 = 1."
+     },
+     {
+      "ar": "Σxᵢ²pᵢ = 1/2 + 4/4 = 3/2 ، إذن V(X) = 3/2 − 1 = 1/2.",
+      "en": "Σxᵢ²pᵢ = 1/2 + 4/4 = 3/2, so V(X) = 3/2 − 1 = 1/2."
+     },
+     {
+      "ar": "V(3X − 1) = 9 × 1/2.",
+      "en": "V(3X − 1) = 9 × 1/2."
+     }
+    ],
+    "answer": {
+     "ar": "E(X) = 1, V(X) = 1/2, V(3X − 1) = 9/2",
+     "en": "E(X) = 1, V(X) = 1/2, V(3X − 1) = 9/2"
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-213",
+    "misconception_id": "MC-MATH-213",
+    "skill_id": "M-PROB-03",
+    "mistake": {
+     "ar": "يحسب E(X) كمتوسط القيم دون الاحتمالات، أو يجمع القيم أو الاحتمالات، أو ينسى حدا من Σxᵢpᵢ",
+     "en": "computes E(X) as the mean of the values without the probabilities, adds the values or the probabilities, or forgets a term of Σxᵢpᵢ"
+    },
+    "fix": {
+     "ar": "E(X) = x₁p₁ + x₂p₂ + ... + xₙpₙ: كل قيمة مضروبة في احتمالها.",
+     "en": "E(X) = x₁p₁ + x₂p₂ + ... + xₙpₙ: each value times its probability."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-214",
+    "misconception_id": "MC-MATH-214",
+    "skill_id": "M-PROB-03",
+    "mistake": {
+     "ar": "يخلط بين E(X) و E(X²)، أو بين V(X) و σ(X) (ينسى المربع أو الجذر)",
+     "en": "confuses E(X) with E(X²), or V(X) with σ(X) (forgets the square or the square root)"
+    },
+    "fix": {
+     "ar": "V(X) = Σxᵢ²pᵢ − [E(X)]² و σ(X) = √V(X).",
+     "en": "V(X) = Σxᵢ²pᵢ − [E(X)]² and σ(X) = √V(X)."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-215",
+    "misconception_id": "MC-MATH-215",
+    "skill_id": "M-PROB-03",
+    "mistake": {
+     "ar": "يحوّل E أو V أو σ لـ aX + b خطأ: V(aX + b) = aV(X) + b أو aV(X)، σ(aX + b) = aσ + b، أو ينسى b في E",
+     "en": "transforms E, V or σ of aX + b wrongly: V(aX + b) = aV(X) + b or aV(X), σ(aX + b) = aσ + b, or forgets b in E"
+    },
+    "fix": {
+     "ar": "E(aX + b) = aE(X) + b، V(aX + b) = a²V(X)، σ(aX + b) = |a|σ(X).",
+     "en": "E(aX + b) = aE(X) + b, V(aX + b) = a²V(X), σ(aX + b) = |a|σ(X)."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-216",
+    "misconception_id": "MC-MATH-216",
+    "skill_id": "M-PROB-03",
+    "mistake": {
+     "ar": "يحكم على اللعبة من احتمال الخسارة وحده أو من أكبر ربح، بدل إشارة E(X)",
+     "en": "judges the game from the probability of losing alone or from the biggest gain, instead of the sign of E(X)"
+    },
+    "fix": {
+     "ar": "اللعبة في صالح اللاعب إذا E(X) > 0، عادلة إذا E(X) = 0، وضده إذا E(X) < 0.",
+     "en": "The game favours the player if E(X) > 0, is fair if E(X) = 0, and is against him if E(X) < 0."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "tm/brain/math/bac_steps.json#3015/count/M-PROB-03",
+   "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 8 scored questions use skill M-PROB-03, in 6 different years (2018-2025).",
+   "count": 8,
+   "total_scored_questions": 494,
+   "years_with_skill": 6,
+   "first_year": 2018,
+   "last_year": 2025
+  },
+  "real_bac_item": [
+   {
+    "source_id": "tm/out/3015/chapter_09/practice.json#tp_03",
+    "bac_id": null,
+    "source": {
+     "type": "bac",
+     "year": 2019,
+     "session": "june",
+     "stream": "TM",
+     "subject_no": 1,
+     "exercise": 2,
+     "question": "2",
+     "points": 1.5
+    },
+    "source_line": {},
+    "title": {
+     "ar": "📜 بكالوريا 2019 - تقني رياضي - الموضوع الأول - التمرين 2 - السؤال 2 - (1,5 ن)",
+     "en": "📜 Bac 2019 (June) - Technical Maths stream - Subject 1 - Exercise 2 - Question 2 - (1.5 pts)"
+    },
+    "statement": {
+     "ar": "توجد إجابة صحيحة واحدة من بين الأجوبة المقترحة في كل حالة من الحالات التالية. اختر الإجابة الصحيحة مبرّرا اختيارك. يحتوي كيس على ثلاث كريّات بيضاء تحمل الأرقام 1 , 2 , 3 وكريّتين سوداوين تحملان الرقمين 1 , 2 . (الكريّات لا نفرّق بينها عند اللمس) نسحب من الكيس 3 كريّات عشوائيا وفي آن واحد . X المتغير العشوائي الذي يرفق بكل سحب عدد الكريّات السوداء المسحوبة.\nالسؤال: الأمل الرياضياتي E(X) لـ X هو: أ) E(X) = 4/5 ، ب) E(X) = 6/5 ، جـ ) E(X) = 11/10 .",
+     "en": "In each of the following cases exactly one of the proposed answers is correct. Choose the correct answer and justify your choice. A bag contains three white balls bearing the numbers 1, 2, 3 and two black balls bearing the numbers 1, 2 (the balls cannot be told apart by touch). We draw 3 balls from the bag at random and at once. X is the random variable that associates with each draw the number of black balls drawn.\nQuestion: The mathematical expectation E(X) of X is: a) E(X) = 4/5, b) E(X) = 6/5, c) E(X) = 11/10."
+    },
+    "parts": [
+     {
+      "points": 1.5,
+      "solution_steps": [
+       {
+        "ar": "عدد الحالات الممكنة: C₅³ = 10. (0,5 ن)",
+        "en": "Number of possible cases: C₅³ = 10. (0.5 pt)"
+       },
+       {
+        "ar": "P(X = 0) = C₃³/10 = 1/10 ، P(X = 1) = C₂¹ × C₃²/10 = 6/10 ، P(X = 2) = C₂² × C₃¹/10 = 3/10 (المجموع 1). (0,75 ن)",
+        "en": "P(X = 0) = C₃³/10 = 1/10, P(X = 1) = C₂¹ × C₃²/10 = 6/10, P(X = 2) = C₂² × C₃¹/10 = 3/10 (sum 1). (0.75 pt)"
+       },
+       {
+        "ar": "E(X) = 0 × 1/10 + 1 × 6/10 + 2 × 3/10 = 12/10 = 6/5 : الجواب ب). (0,25 ن)",
+        "en": "E(X) = 0 × 1/10 + 1 × 6/10 + 2 × 3/10 = 12/10 = 6/5: answer b). (0.25 pt)"
+       },
+       {
+        "ar": "📋 الإجابة النموذجية (النص الرسمي): مجموعة الامكانيات الأمل الرياضياتي E(x) لـ X هو : E(x) = 6/5",
+        "en": "📋 Official model answer (translated): The sample space ... the mathematical expectation E(x) of X is: E(x) = 6/5"
+       }
+      ],
+      "final_answer": {
+       "ar": "ب) E(X) = 6/5",
+       "en": "b) E(X) = 6/5"
+      }
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "figure_id": "tm/out/3015/chapter_09/svg/fig_02_arrangements_tree.svg",
+    "title_en": "fig_02_arrangements_tree"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_09/svg/fig_03_pascal.svg",
+    "title_en": "fig_03_pascal"
+   }
+  ]
+ }
+}

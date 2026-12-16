@@ -1,0 +1,208 @@
+{
+ "job": {
+  "id": "MIST-3002-MC-PHY-014",
+  "kind": "mistake",
+  "subject": "phy",
+  "batch": "v2/phy_ch01",
+  "module": "3002",
+  "chapter": "chapter_01",
+  "also_modules": [
+   "3012"
+  ],
+  "misconception": "MC-PHY-014",
+  "quiz_options_using_it": 9,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3002/chapter_01/source.json#chapter.title",
+   "ar": "دراسة تحولات نووية",
+   "en": "Nuclear transformations"
+  },
+  "misconception": {
+   "source_id": "v2/brain/misconceptions/phy.json#MC-PHY-014",
+   "misconception_id": "MC-PHY-014",
+   "skill_id": "P-NUC-05",
+   "mistake": {
+    "ar": "يخلط ثابت الزمن τ = 1/λ مع زمن نصف العمر t½ = ln2/λ",
+    "en": "confuses the time constant τ = 1/λ with the half-life t½ = ln2/λ"
+   },
+   "fix": {
+    "ar": "t½ = ln2/λ = 0,693 τ؛ عند τ يبقى 37 %، وعند t½ يبقى 50 %.",
+    "en": "t½ = ln2/λ = 0.693 τ; at τ 37 % remains, at t½ 50 % remains."
+   }
+  },
+  "skill": {
+   "source_id": "v2/brain/phy_ch01.json#skill_cards/P-NUC-05",
+   "skill_id": "P-NUC-05",
+   "short_title": {
+    "ar": "زمن نصف العمر",
+    "en": "Half-life"
+   },
+   "key_idea": {
+    "ar": "t½ هو الزمن الذي يتفكك خلاله نصف الأنوية: t½ = ln2/λ = 0,693 τ. بعد n نصف عمر يبقى N₀/2ⁿ. حوّل λ إلى s⁻¹ عند الحاجة.",
+    "en": "t½ is the time for half of the nuclei to decay: t½ = ln2/λ = 0.693 τ. After n half-lives N₀/2ⁿ remains. Convert λ to s⁻¹ when needed."
+   },
+   "hint": {
+    "ar": "ln2 في البسط: t½ = ln2/λ، و t½ أصغر من τ.",
+    "en": "ln2 on top: t½ = ln2/λ, and t½ is smaller than τ."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "λ = 0,0693 لكل يوم. احسب t½، ثم ما يبقى من 800 نواة بعد 30 يوما.",
+     "en": "λ = 0.0693 per day. Find t½, then what is left of 800 nuclei after 30 days."
+    },
+    "steps": [
+     {
+      "ar": "t½ = 0,693/0,0693 = 10 أيام.",
+      "en": "t½ = 0.693/0.0693 = 10 days."
+     },
+     {
+      "ar": "30 يوما = 3 t½: يبقى 800/2³ = 100.",
+      "en": "30 days = 3 t½: 800/2³ = 100 remain."
+     }
+    ],
+    "answer": {
+     "ar": "t½ = 10 أيام، يبقى 100 نواة",
+     "en": "t½ = 10 days, 100 nuclei remain"
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "v2/out/3002/chapter_01/extras.json#q_009",
+    "real_bac": false,
+    "prompt": {
+     "ar": "نواة مشعة ثابت تفككها \\(\\lambda = 0{,}0693\\) لكل يوم. زمن نصف عمرها هو:",
+     "en": "A radioactive nuclide has λ = 0.0693 per day. Its half-life is:"
+    },
+    "options": {
+     "ar": [
+      "10 أيام",
+      "0,1 يوم",
+      "14,4 يوما"
+     ],
+     "en": [
+      "10 days",
+      "0.1 day",
+      "14.4 days"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     2
+    ],
+    "explanation": {
+     "ar": "\\(t_{1/2} = \\ln 2/\\lambda = 0{,}693/0{,}0693 = 10\\). القيمة 14,4 هي \\(\\tau = 1/\\lambda\\).",
+     "en": "t1/2 = ln2/λ = 10 days. 14.4 days is τ = 1/λ."
+    }
+   },
+   {
+    "source_id": "v2/out/3002/chapter_01/extras.json#q_011",
+    "real_bac": false,
+    "prompt": {
+     "ar": "على منحنى \\(N(t)\\)، المماس عند \\(t = 0\\) يقطع محور الزمن عند \\(t_{1/2}\\).",
+     "en": "On N(t), the tangent at t = 0 cuts the time axis at t1/2."
+    },
+    "options": {
+     "ar": [
+      "صحيح",
+      "خطأ"
+     ],
+     "en": [
+      "True",
+      "False"
+     ]
+    },
+    "correct_index": 1,
+    "wrong_index_with_this_mistake": [
+     0
+    ],
+    "explanation": {
+     "ar": "يقطعه عند \\(\\tau\\)، و \\(t_{1/2} = 0{,}693\\,\\tau\\).",
+     "en": "It cuts it at τ, and t1/2 = 0.693 τ."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/phy/bac_steps.json#3002/count/P-NUC-05",
+   "fact_en": "In our index of real bac papers for module 3002 (SE Physics, 2008-2026, 1327 scored questions in total), 34 scored questions use skill P-NUC-05, in 16 different years (2008-2026).",
+   "count": 34,
+   "total_scored_questions": 1327,
+   "years_with_skill": 16,
+   "first_year": 2008,
+   "last_year": 2026
+  },
+  "figures": [
+   {
+    "figure_id": "v2/out/3002/chapter_01/svg/ch01_aston.svg",
+    "title_en": "ch01_aston"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_01/svg/ch01_bac2014_aston.svg",
+    "title_en": "ch01_bac2014_aston"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_01/svg/ch01_bac2015_aston.svg",
+    "title_en": "ch01_bac2015_aston"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_01/svg/ch01_bac2016_ratio.svg",
+    "title_en": "ch01_bac2016_ratio"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_01/svg/ch01_bac2020_table.svg",
+    "title_en": "ch01_bac2020_table"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_01/svg/ch01_bac2023_table.svg",
+    "title_en": "ch01_bac2023_table"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_01/svg/ch01_balance.svg",
+    "title_en": "ch01_balance"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_01/svg/ch01_chain.svg",
+    "title_en": "ch01_chain"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_01/svg/ch01_dating.svg",
+    "title_en": "ch01_dating"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_01/svg/ch01_decay.svg",
+    "title_en": "ch01_decay"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_01/svg/ch01_ladder.svg",
+    "title_en": "ch01_ladder"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_01/svg/ch01_lnA.svg",
+    "title_en": "ch01_lnA"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_01/svg/ch01_moves.svg",
+    "title_en": "ch01_moves"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_01/svg/ch01_nucleus.svg",
+    "title_en": "ch01_nucleus"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_01/svg/ch01_segre.svg",
+    "title_en": "ch01_segre"
+   }
+  ]
+ }
+}

@@ -1,0 +1,221 @@
+{
+ "job": {
+  "id": "KEY-3004-M-INT-04",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch06",
+  "module": "3004",
+  "chapter": "chapter_06",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-INT-04",
+  "bac_count": 1,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3004/chapter_06/source.json#chapter.title",
+   "ar": "الدوال الأصلية والحساب التكاملي",
+   "en": "Primitives and integral calculus"
+  },
+  "skill": {
+   "source_id": "v2/brain/math_ch06.json#skill_cards/M-INT-04",
+   "skill_id": "M-INT-04",
+   "short_title": {
+    "ar": "حساب تكامل",
+    "en": "Computing an integral"
+   },
+   "key_idea": {
+    "ar": "∫ₐᵇ f(x)dx = [F(x)]ₐᵇ = F(b) − F(a) مع F أي أصلية: عدد حقيقي. ∫ₐᵃ f = 0، ∫ᵇₐ f = −∫ₐᵇ f، علاقة شال ∫ₐᶜ = ∫ₐᵇ + ∫ᵇᶜ، والخطية.",
+    "en": "∫ₐᵇ f(x)dx = [F(x)]ₐᵇ = F(b) − F(a) with F any primitive: a real number. ∫ₐᵃ f = 0, ∫ᵇₐ f = −∫ₐᵇ f, Chasles ∫ₐᶜ = ∫ₐᵇ + ∫ᵇᶜ, and linearity."
+   },
+   "hint": {
+    "ar": "أصلية أولا، ثم العلوي ناقص السفلي.",
+    "en": "A primitive first, then upper minus lower."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "احسب ∫₀¹ (2x + eˣ)dx.",
+     "en": "Compute ∫₀¹ (2x + eˣ)dx."
+    },
+    "steps": [
+     {
+      "ar": "أصلية: F(x) = x² + eˣ.",
+      "en": "Primitive: F(x) = x² + eˣ."
+     },
+     {
+      "ar": "F(1) − F(0) = (1 + e) − (0 + 1) = e.",
+      "en": "F(1) − F(0) = (1 + e) − (0 + 1) = e."
+     }
+    ],
+    "answer": {
+     "ar": "∫₀¹ (2x + eˣ)dx = e",
+     "en": "∫₀¹ (2x + eˣ)dx = e"
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-188",
+    "misconception_id": "MC-MATH-188",
+    "skill_id": "M-INT-04",
+    "mistake": {
+     "ar": "يخطئ في F(b) − F(a): يحسب F(b) فقط، يعوّض الحدين في f بدل F، أو يستعمل أصلية خاطئة",
+     "en": "gets F(b) − F(a) wrong: computes F(b) only, puts the bounds into f instead of F, or uses a wrong primitive"
+    },
+    "fix": {
+     "ar": "∫ₐᵇ f(x)dx = F(b) − F(a) حيث F أصلية لـ f: عوّض الحدين في F واطرح.",
+     "en": "∫ₐᵇ f(x)dx = F(b) − F(a) with F a primitive of f: put the bounds into F and subtract."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-189",
+    "misconception_id": "MC-MATH-189",
+    "skill_id": "M-INT-04",
+    "mistake": {
+     "ar": "يحسب F(a) − F(b) بدل F(b) − F(a)، أو يقلب الحدين دون تغيير الإشارة",
+     "en": "computes F(a) − F(b) instead of F(b) − F(a), or swaps the bounds without changing the sign"
+    },
+    "fix": {
+     "ar": "∫ₐᵇ f = F(b) − F(a) (العلوي ناقص السفلي)، و ∫ᵇₐ f = −∫ₐᵇ f.",
+     "en": "∫ₐᵇ f = F(b) − F(a) (upper minus lower), and ∫ᵇₐ f = −∫ₐᵇ f."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-190",
+    "misconception_id": "MC-MATH-190",
+    "skill_id": "M-INT-04",
+    "mistake": {
+     "ar": "يسيء استعمال علاقة شال أو الخطية (يطرح بدل أن يجمع، أو يضرب التكاملين)",
+     "en": "misuses the Chasles relation or linearity (subtracts instead of adding, or multiplies the integrals)"
+    },
+    "fix": {
+     "ar": "∫ₐᶜ f = ∫ₐᵇ f + ∫ᵇᶜ f، و ∫(αf + βg) = α∫f + β∫g؛ لا توجد قاعدة للجداء.",
+     "en": "∫ₐᶜ f = ∫ₐᵇ f + ∫ᵇᶜ f, and ∫(αf + βg) = α∫f + β∫g; there is no rule for a product."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-191",
+    "misconception_id": "MC-MATH-191",
+    "skill_id": "M-INT-04",
+    "mistake": {
+     "ar": "يخلط بين التكامل ∫ₐᵇ f (عدد) والأصلية (دالة أو عائلة دوال)",
+     "en": "confuses the integral ∫ₐᵇ f (a number) with a primitive (a function or a family of functions)"
+    },
+    "fix": {
+     "ar": "∫ₐᵇ f(x)dx = F(b) − F(a) عدد حقيقي؛ x متغير صامت.",
+     "en": "∫ₐᵇ f(x)dx = F(b) − F(a) is a real number; x is a dummy variable."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/math/bac_steps.json#3004/count/M-INT-04",
+   "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 1 scored questions use skill M-INT-04, in 1 different years (2022-2022).",
+   "count": 1,
+   "total_scored_questions": 1140,
+   "years_with_skill": 1,
+   "first_year": 2022,
+   "last_year": 2022
+  },
+  "real_bac_item": [
+   {
+    "source_id": "v2/out/3004/chapter_06/practice.json#p_05",
+    "bac_id": null,
+    "source": {
+     "type": "bac",
+     "year": 2016,
+     "session": "june_b",
+     "stream": "SE",
+     "subject_no": 1,
+     "exercise": 4,
+     "question": "II2ب",
+     "points": 0.5
+    },
+    "source_line": {},
+    "title": {
+     "ar": "📜 بكالوريا 2016 - علوم تجريبية - الموضوع الأول - التمرين 4 - السؤال II2ب - (0,5 ن)",
+     "en": "📜 Bac 2016 (June (paper B)) - Experimental Sciences - Subject 1 - Exercise 4 - Question II2b - (0.5 pts)"
+    },
+    "statement": {
+     "ar": "لتكن الدالة f المعرّفة على ]−1;+∞[ بـ: f(x) = e/(x + 1) + ln(x + 1)/(x + 1)² . (C_f) تمثيلها البياني في المعلم المتعامد والمتجانس (O; i⃗, j⃗) .\nبيّن أنّ الدالة: x ↦ −(1/(x + 1))[1 + ln(x + 1)] هي دالة أصلية للدالة x ↦ ln(x + 1)/(x + 1)² على المجال ]−1;+∞[ .\nالسؤال: احسب مساحة الحيّز المستوي المحدّد بالمنحنى (C_f) وحامل محور الفواصل والمستقيمين اللّذين معادلتاهما على التوالي: x = 0 و x = 1 .",
+     "en": "Same f.\nQuestion: Compute the area of the plane region bounded by (C_f), the x-axis and the lines x = 0 and x = 1."
+    },
+    "parts": [
+     {
+      "points": 0.5,
+      "solution_steps": [
+       {
+        "ar": "S = [e ln(x + 1) − (1 + ln(x + 1))/(x + 1)]₀¹ = e ln2 − (1 + ln2)/2 + 1.",
+        "en": "S = [e ln(x + 1) − (1 + ln(x + 1))/(x + 1)]₀¹ = e ln2 − (1 + ln2)/2 + 1."
+       },
+       {
+        "ar": "S = (1 + (2e − 1)ln2)/2 ua ≈ 2,04 ua.",
+        "en": "S = (1 + (2e − 1)ln2)/2 au ≈ 2.04 au."
+       },
+       {
+        "ar": "📋 الإجابة النموذجية (النص الرسمي): حساب المساحة : S = ∫₀¹ f(x)dx = ∫₀¹ (e/(x + 1) + ln(x + 1)/(x + 1)²)dx ومنه : S = [e ln(x + 1) − (1/(x + 1))(1 + ln(x + 1))]₀¹ = (1 + (2e − 1)ln2)/2 u.a",
+        "en": "📋 Official model answer (translated): S = ∫₀¹ f(x)dx = ∫₀¹ (e/(x + 1) + ln(x + 1)/(x + 1)²)dx, hence S = [e ln(x + 1) − (1/(x + 1))(1 + ln(x + 1))]₀¹ = (1 + (2e − 1)ln2)/2 area units"
+       }
+      ],
+      "final_answer": {
+       "ar": "(1 + (2e − 1)ln2)/2 ua",
+       "en": "(1 + (2e − 1)ln2)/2 au"
+      }
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "figure_id": "v2/out/3004/chapter_06/svg/fig_01_family.svg",
+    "title_en": "fig_01_family"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_06/svg/fig_02_area_def.svg",
+    "title_en": "fig_02_area_def"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_06/svg/fig_03_signed.svg",
+    "title_en": "fig_03_signed"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_06/svg/fig_04_2024s1.svg",
+    "title_en": "fig_04_2024s1"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_06/svg/fig_05_2011s2.svg",
+    "title_en": "fig_05_2011s2"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_06/svg/fig_06_2016s1.svg",
+    "title_en": "fig_06_2016s1"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_06/svg/fig_07_mean.svg",
+    "title_en": "fig_07_mean"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_06/svg/fig_08_revolution.svg",
+    "title_en": "fig_08_revolution"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_06/svg/fig_09_2026s2.svg",
+    "title_en": "fig_09_2026s2"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_06/svg/fig_10_2016s2.svg",
+    "title_en": "fig_10_2016s2"
+   }
+  ]
+ }
+}

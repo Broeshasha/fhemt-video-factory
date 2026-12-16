@@ -1,0 +1,135 @@
+{
+ "job": {
+  "id": "KEY-3015-M-SEQ-05",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch05",
+  "module": "3015",
+  "chapter": "chapter_05",
+  "also_modules": [],
+  "skill": "M-SEQ-05",
+  "bac_count": 7,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "notebook"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3015/chapter_05/source.json#chapter.title",
+   "ar": "المتتاليات العددية",
+   "en": "Numerical sequences"
+  },
+  "skill": {
+   "source_id": "tm/brain/tm_ch05.json#skill_cards/M-SEQ-05",
+   "skill_id": "M-SEQ-05",
+   "short_title": {
+    "ar": "محدودة ومتقاربة",
+    "en": "Bounded and convergent"
+   },
+   "key_idea": {
+    "ar": "متزايدة ومحدودة من الأعلى (أو متناقصة ومحدودة من الأسفل) ⇒ متقاربة، دون معرفة النهاية. لما uₙ₊₁ = f(uₙ) و f مستمرة، النهاية ℓ تحقق f(ℓ) = ℓ: نحل ونحتفظ بالجذر الموافق لحصر uₙ.",
+    "en": "Increasing and bounded above (or decreasing and bounded below) ⇒ convergent, without knowing the limit. If uₙ₊₁ = f(uₙ) with f continuous, the limit solves f(ℓ) = ℓ: solve and keep the root that fits the bounds."
+   },
+   "hint": {
+    "ar": "اذكر الاتجاه والحاد معا، ثم حل f(ℓ) = ℓ.",
+    "en": "State the direction and the bound together, then solve f(ℓ) = ℓ."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "(uₙ) متزايدة، 2 ≤ uₙ < 5 و uₙ₊₁ = (2uₙ² + 5)/(2uₙ + 1). بيّن أنها متقاربة وعيّن نهايتها.",
+     "en": "(uₙ) is increasing, 2 ≤ uₙ < 5 and uₙ₊₁ = (2uₙ² + 5)/(2uₙ + 1). Show it converges and find its limit."
+    },
+    "steps": [
+     {
+      "ar": "متزايدة ومحدودة من الأعلى بـ 5: متقاربة.",
+      "en": "Increasing and bounded above by 5: convergent."
+     },
+     {
+      "ar": "ℓ = (2ℓ² + 5)/(2ℓ + 1) ⇔ 2ℓ² + ℓ = 2ℓ² + 5 ⇔ ℓ = 5.",
+      "en": "ℓ = (2ℓ² + 5)/(2ℓ + 1) ⇔ 2ℓ² + ℓ = 2ℓ² + 5 ⇔ ℓ = 5."
+     }
+    ],
+    "answer": {
+     "ar": "(uₙ) متقاربة ونهايتها 5.",
+     "en": "(uₙ) converges to 5."
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-166",
+    "misconception_id": "MC-MATH-166",
+    "skill_id": "M-SEQ-05",
+    "mistake": {
+     "ar": "يسيء استعمال مبرهنة التقارب الرتيب: رتيبة ⇒ متقاربة، أو الحاد هو النهاية حتما",
+     "en": "misuses the monotone convergence theorem: monotonic ⇒ convergent, or the bound is necessarily the limit"
+    },
+    "fix": {
+     "ar": "متزايدة ومحدودة من الأعلى ⇒ متقاربة ونهايتها ≤ الحاد؛ المبرهنة لا تعطي قيمة النهاية.",
+     "en": "Increasing and bounded above ⇒ convergent, with limit ≤ the bound; the theorem does not give the value."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-167",
+    "misconception_id": "MC-MATH-167",
+    "skill_id": "M-SEQ-05",
+    "mistake": {
+     "ar": "يخلط بين محدودة من الأعلى ومن الأسفل، أو بين محدودة ومتقاربة",
+     "en": "mixes up bounded above and bounded below, or bounded and convergent"
+    },
+    "fix": {
+     "ar": "uₙ ≥ m: محدودة من الأسفل؛ uₙ ≤ M: من الأعلى؛ المحدودة ليست بالضرورة متقاربة ((−1)ⁿ).",
+     "en": "uₙ ≥ m: bounded below; uₙ ≤ M: bounded above; bounded does not mean convergent ((−1)ⁿ)."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-168",
+    "misconception_id": "MC-MATH-168",
+    "skill_id": "M-SEQ-05",
+    "mistake": {
+     "ar": "يحل ℓ = f(ℓ) خطأ أو يحتفظ بجذر لا يوافق حصر uₙ",
+     "en": "solves ℓ = f(ℓ) wrongly or keeps a root that does not fit the bounds of uₙ"
+    },
+    "fix": {
+     "ar": "حل f(ℓ) = ℓ ثم احتفظ بالجذر الذي يحترم حصر uₙ (مثلا uₙ > 0 ⇒ ℓ ≥ 0).",
+     "en": "Solve f(ℓ) = ℓ, then keep the root that respects the bounds of uₙ (e.g. uₙ > 0 ⇒ ℓ ≥ 0)."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "tm/brain/math/bac_steps.json#3015/count/M-SEQ-05",
+   "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 7 scored questions use skill M-SEQ-05, in 4 different years (2018-2022).",
+   "count": 7,
+   "total_scored_questions": 494,
+   "years_with_skill": 4,
+   "first_year": 2018,
+   "last_year": 2022
+  },
+  "real_bac_item": [],
+  "figures": [
+   {
+    "figure_id": "tm/out/3015/chapter_05/svg/fig_01_cobweb_2023.svg",
+    "title_en": "fig_01_cobweb_2023"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_05/svg/fig_04_arith_geom.svg",
+    "title_en": "fig_04_arith_geom"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_05/svg/fig_05_dominoes.svg",
+    "title_en": "fig_05_dominoes"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_05/svg/fig_07_qn.svg",
+    "title_en": "fig_07_qn"
+   }
+  ]
+ }
+}

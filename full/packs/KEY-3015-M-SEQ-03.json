@@ -1,0 +1,177 @@
+{
+ "job": {
+  "id": "KEY-3015-M-SEQ-03",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch05",
+  "module": "3015",
+  "chapter": "chapter_05",
+  "also_modules": [],
+  "skill": "M-SEQ-03",
+  "bac_count": 13,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3015/chapter_05/source.json#chapter.title",
+   "ar": "المتتاليات العددية",
+   "en": "Numerical sequences"
+  },
+  "skill": {
+   "source_id": "tm/brain/tm_ch05.json#skill_cards/M-SEQ-03",
+   "skill_id": "M-SEQ-03",
+   "short_title": {
+    "ar": "البرهان بالتراجع",
+    "en": "Proof by induction"
+   },
+   "key_idea": {
+    "ar": "خطوتان: التحقق من p(n₀)، ثم الوراثة: نفرض p(n) من أجل n كيفي ونبرهن p(n + 1). لحصر uₙ₊₁ = f(uₙ) مع f متزايدة: a < uₙ ≤ b ⇒ f(a) < uₙ₊₁ ≤ f(b)، ثم نقارن f(a) و f(b) بـ a و b.",
+    "en": "Two steps: check p(n₀), then heredity: assume p(n) for one arbitrary n and prove p(n + 1). To bound uₙ₊₁ = f(uₙ) with f increasing: a < uₙ ≤ b ⇒ f(a) < uₙ₊₁ ≤ f(b), then compare with a and b."
+   },
+   "hint": {
+    "ar": "ابدأ بالتحقق، ثم طبّق نفس العمليات على كل أطراف المتباينة.",
+    "en": "Start with the initial step, then apply the same operations to every side of the inequality."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "u₀ = 1 و uₙ₊₁ = √(uₙ + 6). برهن بالتراجع أن 0 < uₙ < 3 لكل n.",
+     "en": "u₀ = 1 and uₙ₊₁ = √(uₙ + 6). Prove by induction that 0 < uₙ < 3 for every n."
+    },
+    "steps": [
+     {
+      "ar": "التحقق: 0 < 1 < 3.",
+      "en": "Initial step: 0 < 1 < 3."
+     },
+     {
+      "ar": "الوراثة: 0 < uₙ < 3 ⇒ 6 < uₙ + 6 < 9 ⇒ √6 < uₙ₊₁ < 3.",
+      "en": "Heredity: 0 < uₙ < 3 ⇒ 6 < uₙ + 6 < 9 ⇒ √6 < uₙ₊₁ < 3."
+     },
+     {
+      "ar": "و √6 > 0، إذن 0 < uₙ₊₁ < 3.",
+      "en": "And √6 > 0, so 0 < uₙ₊₁ < 3."
+     }
+    ],
+    "answer": {
+     "ar": "0 < uₙ < 3 من أجل كل عدد طبيعي n.",
+     "en": "0 < uₙ < 3 for every natural number n."
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-161",
+    "misconception_id": "MC-MATH-161",
+    "skill_id": "M-SEQ-03",
+    "mistake": {
+     "ar": "يخطئ في بنية البرهان بالتراجع: يفرض p(n) لكل n، يهمل التحقق، أو يظن أن التحقق من بعض الحدود يكفي",
+     "en": "gets the structure of induction wrong: assumes p(n) for every n, skips the initial step, or thinks checking a few terms is enough"
+    },
+    "fix": {
+     "ar": "نتحقق من p(n₀)، ثم نفرض p(n) من أجل n واحد كيفي ونبرهن p(n + 1).",
+     "en": "Check p(n₀), then assume p(n) for ONE arbitrary n and prove p(n + 1)."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-162",
+    "misconception_id": "MC-MATH-162",
+    "skill_id": "M-SEQ-03",
+    "mistake": {
+     "ar": "يحوّل متباينة خطأ: ينسى عملية (الجذر، إضافة عدد) أو لا يقلب الترتيب عند تربيع أعداد سالبة أو الضرب في سالب",
+     "en": "transforms an inequality wrongly: forgets an operation (square root, adding a number) or does not reverse the order when squaring negatives or multiplying by a negative"
+    },
+    "fix": {
+     "ar": "طبّق كل عملية على كل الأطراف: الجمع و √ والضرب في موجب تحفظ الترتيب؛ الضرب في سالب وتربيع السوالب يقلبانه.",
+     "en": "Apply each operation to every side: adding, √ and multiplying by a positive keep the order; multiplying by a negative and squaring negatives reverse it."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "tm/brain/math/bac_steps.json#3015/count/M-SEQ-03",
+   "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 13 scored questions use skill M-SEQ-03, in 8 different years (2018-2026).",
+   "count": 13,
+   "total_scored_questions": 494,
+   "years_with_skill": 8,
+   "first_year": 2018,
+   "last_year": 2026
+  },
+  "real_bac_item": [
+   {
+    "source_id": "tm/out/3015/chapter_05/practice.json#tp_01",
+    "bac_id": null,
+    "source": {
+     "type": "bac",
+     "year": 2025,
+     "session": "june",
+     "stream": "TM",
+     "subject_no": 1,
+     "exercise": 2,
+     "question": "1ب",
+     "points": 0.75
+    },
+    "source_line": {},
+    "title": {
+     "ar": "📜 بكالوريا 2025 - تقني رياضي - الموضوع الأول - التمرين 2 - السؤال 1ب - (0,75 ن)",
+     "en": "📜 Bac 2025 (June) - Technical Maths stream - Subject 1 - Exercise 2 - Question 1.b - (0.75 pts)"
+    },
+    "statement": {
+     "ar": "(uₙ) المتتالية العددية المعرّفة بـ: u₀ = e² ومن أجل كلّ عدد طبيعي n ، uₙ₊₁ = 2√uₙ\nالسؤال: برهن بالتّراجع أنّه: من أجل كلّ عدد طبيعي n ، 4 < uₙ ≤ e²",
+     "en": "(uₙ) is the numerical sequence defined by: u₀ = e² and, for every natural number n, uₙ₊₁ = 2√uₙ.\nQuestion: Prove by induction that, for every natural number n, 4 < uₙ ≤ e²"
+    },
+    "parts": [
+     {
+      "points": 0.75,
+      "solution_steps": [
+       {
+        "ar": "n = 0 : u₀ = e² ≃ 7,39 ، إذن 4 < u₀ ≤ e².",
+        "en": "n = 0: u₀ = e² ≈ 7.39, so 4 < u₀ ≤ e²."
+       },
+       {
+        "ar": "نفرض 4 < uₙ ≤ e² : 2 < √uₙ ≤ e ، ومنه 4 < 2√uₙ ≤ 2e ≤ e² ، أي 4 < uₙ₊₁ ≤ e².",
+        "en": "Assume 4 < uₙ ≤ e²: 2 < √uₙ ≤ e, so 4 < 2√uₙ ≤ 2e ≤ e², i.e. 4 < uₙ₊₁ ≤ e²."
+       },
+       {
+        "ar": "حسب مبدأ الاستدلال بالتراجع: من أجل كل n ، 4 < uₙ ≤ e². (0,75 ن)",
+        "en": "By the principle of induction: for every n, 4 < uₙ ≤ e². (0.75 pt)"
+       },
+       {
+        "ar": "📋 الإجابة النموذجية (النص الرسمي): البرهان بالتراجع.",
+        "en": "📋 Official model answer (translated): Proof by induction."
+       }
+      ],
+      "final_answer": {
+       "ar": "من أجل كل عدد طبيعي n : 4 < uₙ ≤ e²",
+       "en": "For every natural number n: 4 < uₙ ≤ e²"
+      }
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "figure_id": "tm/out/3015/chapter_05/svg/fig_01_cobweb_2023.svg",
+    "title_en": "fig_01_cobweb_2023"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_05/svg/fig_04_arith_geom.svg",
+    "title_en": "fig_04_arith_geom"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_05/svg/fig_05_dominoes.svg",
+    "title_en": "fig_05_dominoes"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_05/svg/fig_07_qn.svg",
+    "title_en": "fig_07_qn"
+   }
+  ]
+ }
+}

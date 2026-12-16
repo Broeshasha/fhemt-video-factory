@@ -1,0 +1,201 @@
+{
+ "job": {
+  "id": "MIST-3004-MC-MATH-169",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "v2/math_ch05",
+  "module": "3004",
+  "chapter": "chapter_05",
+  "also_modules": [
+   "3014"
+  ],
+  "misconception": "MC-MATH-169",
+  "quiz_options_using_it": 34,
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3004/chapter_05/source.json#chapter.title",
+   "ar": "المتتاليات العددية",
+   "en": "Numerical sequences"
+  },
+  "misconception": {
+   "source_id": "v2/brain/misconceptions/math.json#MC-MATH-169",
+   "misconception_id": "MC-MATH-169",
+   "skill_id": "M-SEQ-06",
+   "mistake": {
+    "ar": "يخطئ في نهاية qⁿ: يظن qⁿ → q أو 1 أو +∞ لما |q| < 1، أو أن (−1)ⁿ أو (−2)ⁿ لها نهاية",
+    "en": "gets lim qⁿ wrong: thinks qⁿ → q, 1 or +∞ for |q| < 1, or that (−1)ⁿ or (−2)ⁿ has a limit"
+   },
+   "fix": {
+    "ar": "|q| < 1: qⁿ → 0؛ q > 1: +∞؛ q ≤ −1: لا نهاية؛ q = 1: 1.",
+    "en": "|q| < 1: qⁿ → 0; q > 1: +∞; q ≤ −1: no limit; q = 1: 1."
+   }
+  },
+  "skill": {
+   "source_id": "v2/brain/math_ch05.json#skill_cards/M-SEQ-06",
+   "skill_id": "M-SEQ-06",
+   "short_title": {
+    "ar": "نهاية qⁿ",
+    "en": "Limit of qⁿ"
+   },
+   "key_idea": {
+    "ar": "−1 < q < 1: qⁿ → 0؛ q > 1: qⁿ → +∞؛ q ≤ −1: لا نهاية؛ q = 1: 1. المتتالية aqⁿ مع q > 1 تأخذ إشارة a. لمتتالية صريحة نستعمل العمليات على النهايات.",
+    "en": "−1 < q < 1: qⁿ → 0; q > 1: qⁿ → +∞; q ≤ −1: no limit; q = 1: 1. With q > 1, aqⁿ takes the sign of a. For an explicit sequence use the operations on limits."
+   },
+   "hint": {
+    "ar": "حدد موضع q بالنسبة إلى −1 و 1 أولا.",
+    "en": "Place q with respect to −1 and 1 first."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "uₙ = 4 − 3(2/5)ⁿ. احسب lim_{n→+∞} uₙ.",
+     "en": "uₙ = 4 − 3(2/5)ⁿ. Compute lim_{n→+∞} uₙ."
+    },
+    "steps": [
+     {
+      "ar": "−1 < 2/5 < 1 إذن (2/5)ⁿ → 0.",
+      "en": "−1 < 2/5 < 1, so (2/5)ⁿ → 0."
+     },
+     {
+      "ar": "uₙ → 4 − 3 × 0 = 4.",
+      "en": "uₙ → 4 − 3 × 0 = 4."
+     }
+    ],
+    "answer": {
+     "ar": "lim uₙ = 4.",
+     "en": "lim uₙ = 4."
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "v2/out/3004/chapter_05/extras.json#q_013",
+    "real_bac": false,
+    "prompt": {
+     "ar": "lim (−1/3)ⁿ = ?",
+     "en": "lim (−1/3)ⁿ = ?"
+    },
+    "options": {
+     "ar": [
+      "0",
+      "+∞",
+      "غير موجودة",
+      "−∞"
+     ],
+     "en": [
+      "0",
+      "+∞",
+      "does not exist",
+      "−∞"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     1,
+     2,
+     3
+    ],
+    "explanation": {
+     "ar": "−1 < −1/3 < 1.",
+     "en": "−1 < −1/3 < 1."
+    }
+   },
+   {
+    "source_id": "v2/out/3004/chapter_05/extras.json#q_015",
+    "real_bac": false,
+    "prompt": {
+     "ar": "uₙ = −3 × 2ⁿ. lim_{n→+∞} uₙ = ؟",
+     "en": "uₙ = −3 × 2ⁿ. lim_{n→+∞} uₙ = ?"
+    },
+    "options": {
+     "ar": [
+      "−∞",
+      "+∞",
+      "0",
+      "−3"
+     ],
+     "en": [
+      "−∞",
+      "+∞",
+      "0",
+      "−3"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     2,
+     3
+    ],
+    "explanation": {
+     "ar": "2ⁿ → +∞ لأن 2 > 1، و −3 < 0، إذن uₙ → −∞.",
+     "en": "2ⁿ → +∞ because 2 > 1, and −3 < 0, so uₙ → −∞."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/math/bac_steps.json#3004/count/M-SEQ-06",
+   "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 33 scored questions use skill M-SEQ-06, in 17 different years (2008-2026).",
+   "count": 33,
+   "total_scored_questions": 1140,
+   "years_with_skill": 17,
+   "first_year": 2008,
+   "last_year": 2026
+  },
+  "figures": [
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/doc_2022_s1_e3_lines.svg",
+    "title_en": "doc_2022_s1_e3_lines"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/doc_2025_s1_e2_curve.svg",
+    "title_en": "doc_2025_s1_e2_curve"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/doc_2026_s2_e3_curve.svg",
+    "title_en": "doc_2026_s2_e3_curve"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/fig_01_cobweb_2026s1.svg",
+    "title_en": "fig_01_cobweb_2026s1"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/fig_02_cobweb_2008.svg",
+    "title_en": "fig_02_cobweb_2008"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/fig_03_cobweb_2022.svg",
+    "title_en": "fig_03_cobweb_2022"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/fig_05_arith_geom.svg",
+    "title_en": "fig_05_arith_geom"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/fig_06_dominoes.svg",
+    "title_en": "fig_06_dominoes"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/fig_07_qn.svg",
+    "title_en": "fig_07_qn"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/fig_08_adjacent.svg",
+    "title_en": "fig_08_adjacent"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/fig_11_cobweb_2025.svg",
+    "title_en": "fig_11_cobweb_2025"
+   }
+  ]
+ }
+}

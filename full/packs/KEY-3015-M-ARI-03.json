@@ -1,0 +1,199 @@
+{
+ "job": {
+  "id": "KEY-3015-M-ARI-03",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch07",
+  "module": "3015",
+  "chapter": "chapter_07",
+  "also_modules": [],
+  "skill": "M-ARI-03",
+  "bac_count": 14,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3015/chapter_07/source.json#chapter.title",
+   "ar": "القسمة في ℤ والموافقات ونظم التعداد",
+   "en": "Arithmetic I: divisibility in ℤ, Euclidean division, congruences, numeration"
+  },
+  "skill": {
+   "source_id": "tm/brain/tm_ch07.json#skill_cards/M-ARI-03",
+   "skill_id": "M-ARI-03",
+   "short_title": {
+    "ar": "القاسم المشترك الأكبر",
+    "en": "PGCD and Euclid"
+   },
+   "key_idea": {
+    "ar": "إذا كان a = bq + r فإن PGCD(a ; b) = PGCD(b ; r). خوارزمية إقليدس: PGCD هو آخر باق غير معدوم. a و b أوليان فيما بينهما ⇔ PGCD = 1 ، ومساواة au + bv = 1 تثبت ذلك.",
+    "en": "If a = bq + r then PGCD(a ; b) = PGCD(b ; r). Euclid: the PGCD is the last non-zero remainder. a and b coprime ⇔ PGCD = 1; an equality au + bv = 1 proves it."
+   },
+   "hint": {
+    "ar": "قسّم ثم استبدل (a ; b) بـ (b ; r).",
+    "en": "Divide, then replace (a ; b) by (b ; r)."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "احسب PGCD(462 ; 210) بخوارزمية إقليدس.",
+     "en": "Compute PGCD(462 ; 210) with Euclid's algorithm."
+    },
+    "steps": [
+     {
+      "ar": "462 = 210 × 2 + 42.",
+      "en": "462 = 210 × 2 + 42."
+     },
+     {
+      "ar": "210 = 42 × 5 + 0.",
+      "en": "210 = 42 × 5 + 0."
+     }
+    ],
+    "answer": {
+     "ar": "PGCD(462 ; 210) = 42",
+     "en": "PGCD(462 ; 210) = 42"
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-325",
+    "misconception_id": "MC-MATH-325",
+    "skill_id": "M-ARI-03",
+    "mistake": {
+     "ar": "يعطي قاسما مشتركا ليس الأكبر (أو 1) بدل PGCD",
+     "en": "gives a common divisor that is not the greatest (or 1) instead of the PGCD"
+    },
+    "fix": {
+     "ar": "PGCD هو أكبر قاسم مشترك: آخر باق غير معدوم في خوارزمية إقليدس.",
+     "en": "The PGCD is the greatest common divisor: the last non-zero remainder of Euclid's algorithm."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-326",
+    "misconception_id": "MC-MATH-326",
+    "skill_id": "M-ARI-03",
+    "mistake": {
+     "ar": "يتوقف في خوارزمية إقليدس عند أول باق، أو يأخذ باقيا غير الأخير غير المعدوم",
+     "en": "stops Euclid's algorithm at the first remainder, or takes a remainder other than the last non-zero one"
+    },
+    "fix": {
+     "ar": "نواصل القسمات حتى باق معدوم؛ PGCD هو الباقي الذي قبله.",
+     "en": "Keep dividing until a zero remainder; the PGCD is the remainder just before it."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-327",
+    "misconception_id": "MC-MATH-327",
+    "skill_id": "M-ARI-03",
+    "mistake": {
+     "ar": "يخلط بين القاسم المشترك الأكبر PGCD والمضاعف المشترك الأصغر PPCM",
+     "en": "mixes up the PGCD (greatest common divisor) and the PPCM (least common multiple)"
+    },
+    "fix": {
+     "ar": "PGCD يقسم العددين ؛ PPCM مضاعف لهما ؛ PGCD × PPCM = ab (a ، b طبيعيان).",
+     "en": "The PGCD divides both numbers; the PPCM is a multiple of both; PGCD × PPCM = ab."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-328",
+    "misconception_id": "MC-MATH-328",
+    "skill_id": "M-ARI-03",
+    "mistake": {
+     "ar": "يخلط بين \"أوليان فيما بينهما\" و\"عددان أوليان\": يظن أن عددين غير أوليين لا يمكن أن يكونا أوليين فيما بينهما",
+     "en": "mixes up \"coprime\" and \"prime numbers\": thinks two non-prime numbers cannot be coprime"
+    },
+    "fix": {
+     "ar": "a و b أوليان فيما بينهما ⇔ PGCD(a ; b) = 1 (مثلا 8 و 15).",
+     "en": "a and b are coprime ⇔ PGCD(a ; b) = 1 (e.g. 8 and 15)."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "tm/brain/math/bac_steps.json#3015/count/M-ARI-03",
+   "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 14 scored questions use skill M-ARI-03, in 8 different years (2019-2026).",
+   "count": 14,
+   "total_scored_questions": 494,
+   "years_with_skill": 8,
+   "first_year": 2019,
+   "last_year": 2026
+  },
+  "real_bac_item": [
+   {
+    "source_id": "tm/out/3015/chapter_07/practice.json#tp_05",
+    "bac_id": null,
+    "source": {
+     "type": "bac",
+     "year": 2023,
+     "session": "june",
+     "stream": "TM",
+     "subject_no": 2,
+     "exercise": 2,
+     "question": "4",
+     "points": 1.0
+    },
+    "source_line": {},
+    "title": {
+     "ar": "📜 بكالوريا 2023 - تقني رياضي - الموضوع الثاني - التمرين 2 - السؤال 4 - (1 ن)",
+     "en": "📜 Bac 2023 (June) - Technical Maths stream - Subject 2 - Exercise 2 - Question 4 - (1 pts)"
+    },
+    "statement": {
+     "ar": "عيّن الاقتراح الصحيح الوحيد من بين الاقتراحات الثلاثة في كل حالة من الحالات الآتية مع التبرير.\nالسؤال: من أجل كلّ عدد طبيعي n أكبر تماما من 1 ، PGCD(2n² + n ; 3n² + n) يساوي: أ) 1 ب) n جـ) 2n",
+     "en": "Find the only correct proposal among the three proposals in each of the following cases, with a justification.\nQuestion: For every natural number n strictly greater than 1, PGCD(2n² + n ; 3n² + n) is equal to: a) 1 b) n c) 2n"
+    },
+    "parts": [
+     {
+      "points": 1.0,
+      "solution_steps": [
+       {
+        "ar": "2n² + n = n(2n + 1) و 3n² + n = n(3n + 1) ، إذن PGCD = n × PGCD(2n + 1 ; 3n + 1). (0,5 ن)",
+        "en": "2n² + n = n(2n + 1) and 3n² + n = n(3n + 1), so PGCD = n × PGCD(2n + 1 ; 3n + 1). (0.5 pt)"
+       },
+       {
+        "ar": "3(2n + 1) − 2(3n + 1) = 1 : 2n + 1 و 3n + 1 أوليان فيما بينهما، إذن PGCD = n ؛ الاقتراح ب). (0,5 ن)",
+        "en": "3(2n + 1) − 2(3n + 1) = 1: 2n + 1 and 3n + 1 are coprime, so PGCD = n; proposal b). (0.5 pt)"
+       },
+       {
+        "ar": "📋 الإجابة النموذجية (النص الرسمي): الاقتراح الصحيح هو ب) لأنّ 2n + 1 و 3n + 1 أوليّان فيما بينهما و PGCD(2n² + n ; 3n² + n) = n × PGCD(2n + 1 ; 3n + 1)",
+        "en": "📋 Official model answer (translated): The correct proposal is b) because 2n + 1 and 3n + 1 are coprime and PGCD(2n² + n ; 3n² + n) = n × PGCD(2n + 1 ; 3n + 1)"
+       }
+      ],
+      "final_answer": {
+       "ar": "ب) n",
+       "en": "b) n"
+      }
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "figure_id": "tm/out/3015/chapter_07/svg/fig_01_multiples.svg",
+    "title_en": "fig_01_multiples"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_07/svg/fig_03_clock7.svg",
+    "title_en": "fig_03_clock7"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_07/svg/fig_04_cycle_2008.svg",
+    "title_en": "fig_04_cycle_2008"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_07/svg/fig_05_system_2022.svg",
+    "title_en": "fig_05_system_2022"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_07/svg/fig_06_place_value_2013.svg",
+    "title_en": "fig_06_place_value_2013"
+   }
+  ]
+ }
+}

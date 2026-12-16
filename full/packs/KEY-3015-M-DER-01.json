@@ -1,0 +1,171 @@
+{
+ "job": {
+  "id": "KEY-3015-M-DER-01",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch01",
+  "module": "3015",
+  "chapter": "chapter_01",
+  "also_modules": [],
+  "skill": "M-DER-01",
+  "bac_count": 0,
+  "styles": [
+   "wrong_right",
+   "kinetic",
+   "math_motion"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3015/chapter_01/source.json#chapter.title",
+   "ar": "الدوال العددية: الاشتقاقية والاستمرارية",
+   "en": "Numerical functions: differentiability and continuity"
+  },
+  "skill": {
+   "source_id": "tm/brain/tm_ch01.json#skill_cards/M-DER-01",
+   "skill_id": "M-DER-01",
+   "short_title": {
+    "ar": "العدد المشتق",
+    "en": "Derivative number"
+   },
+   "key_idea": {
+    "ar": "f تقبل الاشتقاق عند a إذا كانت نهاية (f(a + h) − f(a))/h عددا حقيقيا f′(a). نهايتان مختلفتان يمينا ويسارا: نقطة زاوية. نهاية لانهائية: نصف مماس عمودي. الاشتقاق ⇒ الاستمرار، والعكس خطأ.",
+    "en": "f is differentiable at a if (f(a + h) − f(a))/h has a real limit f′(a). Two different side limits: corner point. Infinite limit: vertical half-tangent. Differentiable ⇒ continuous, not the converse."
+   },
+   "hint": {
+    "ar": "احسب نهاية المعدل من كل جهة ثم فسّر النتيجة بيانيا.",
+    "en": "Compute the limit of the rate on each side, then interpret it graphically."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "f(x) = |x| + 4/(x + 1). هل f تقبل الاشتقاق عند 0؟",
+     "en": "f(x) = |x| + 4/(x + 1). Is f differentiable at 0?"
+    },
+    "steps": [
+     {
+      "ar": "(f(h) − f(0))/h = |h|/h − 4/(h + 1).",
+      "en": "(f(h) − f(0))/h = |h|/h − 4/(h + 1)."
+     },
+     {
+      "ar": "لما h → 0⁺: 1 − 4 = −3؛ لما h → 0⁻: −1 − 4 = −5.",
+      "en": "As h → 0⁺: 1 − 4 = −3; as h → 0⁻: −1 − 4 = −5."
+     }
+    ],
+    "answer": {
+     "ar": "لا: −3 ≠ −5، النقطة (0;4) نقطة زاوية (و f مستمرة عند 0).",
+     "en": "No: −3 ≠ −5, the point (0;4) is a corner point (f is continuous at 0)."
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-074",
+    "misconception_id": "MC-MATH-074",
+    "skill_id": "M-DER-01",
+    "mistake": {
+     "ar": "يأخذ متوسط المعدلين يمينا ويسارا، أو يظن أن الاستمرار يستلزم قابلية الاشتقاق",
+     "en": "averages the left and right rates, or thinks continuous ⇒ differentiable"
+    },
+    "fix": {
+     "ar": "نهايتان مختلفتان للمعدل ⇒ غير قابلة للاشتقاق (نقطة زاوية)؛ الاستمرار وحده لا يكفي.",
+     "en": "Different side limits of the rate ⇒ not differentiable (corner point); continuity alone is not enough."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-075",
+    "misconception_id": "MC-MATH-075",
+    "skill_id": "M-DER-01",
+    "mistake": {
+     "ar": "يخلط العلاقة بين الاستمرار والاشتقاق (يظن أن عدم الاشتقاق يعني عدم الاستمرار، أو أن دالة قابلة للاشتقاق قد لا تكون مستمرة)",
+     "en": "mixes up the link between continuity and differentiability (not differentiable ⇒ not continuous, or differentiable but not continuous)"
+    },
+    "fix": {
+     "ar": "قابلة للاشتقاق ⇒ مستمرة؛ العكس خطأ (|x| عند 0).",
+     "en": "Differentiable ⇒ continuous; the converse is false (|x| at 0)."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-076",
+    "misconception_id": "MC-MATH-076",
+    "skill_id": "M-DER-01",
+    "mistake": {
+     "ar": "يخلط التفسيرات البيانية: نهاية المعدل 0 ← مماس أفقي، ∞ ← مماس عمودي، نهايتان مختلفتان ← نقطة زاوية",
+     "en": "mixes up the graphical meanings: rate → 0 horizontal tangent, → ∞ vertical tangent, two different limits corner point"
+    },
+    "fix": {
+     "ar": "النهاية 0: (نصف) مماس أفقي؛ لانهائية: عمودي؛ نهايتان مختلفتان: نقطة زاوية.",
+     "en": "Limit 0: horizontal (half-)tangent; infinite: vertical; two different limits: corner point."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "tm/brain/math/bac_steps.json#3015/count/M-DER-01",
+   "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 0 scored questions use skill M-DER-01.",
+   "count": 0,
+   "total_scored_questions": 494,
+   "years_with_skill": 0,
+   "first_year": null,
+   "last_year": null
+  },
+  "real_bac_item": [],
+  "figures": [
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/card_01_tangent_x2.svg",
+    "title_en": "card_01_tangent_x2"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/card_02_x3.svg",
+    "title_en": "card_02_x3"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_01_continuity.svg",
+    "title_en": "fig_01_continuity"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_02_one_sided.svg",
+    "title_en": "fig_02_one_sided"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_03_extension.svg",
+    "title_en": "fig_03_extension"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_04_vertical_half_tangent.svg",
+    "title_en": "fig_04_vertical_half_tangent"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_05_ivt.svg",
+    "title_en": "fig_05_ivt"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_06_two_roots.svg",
+    "title_en": "fig_06_two_roots"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_07_two_tangents.svg",
+    "title_en": "fig_07_two_tangents"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_08_corner_point.svg",
+    "title_en": "fig_08_corner_point"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_09_half_tangent_h.svg",
+    "title_en": "fig_09_half_tangent_h"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_11_extrema.svg",
+    "title_en": "fig_11_extrema"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_01/svg/fig_13_inflection.svg",
+    "title_en": "fig_13_inflection"
+   }
+  ]
+ }
+}

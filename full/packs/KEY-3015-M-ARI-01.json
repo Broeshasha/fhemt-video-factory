@@ -1,0 +1,152 @@
+{
+ "job": {
+  "id": "KEY-3015-M-ARI-01",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch07",
+  "module": "3015",
+  "chapter": "chapter_07",
+  "also_modules": [],
+  "skill": "M-ARI-01",
+  "bac_count": 9,
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "math_motion"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3015/chapter_07/source.json#chapter.title",
+   "ar": "القسمة في ℤ والموافقات ونظم التعداد",
+   "en": "Arithmetic I: divisibility in ℤ, Euclidean division, congruences, numeration"
+  },
+  "skill": {
+   "source_id": "tm/brain/tm_ch07.json#skill_cards/M-ARI-01",
+   "skill_id": "M-ARI-01",
+   "short_title": {
+    "ar": "قابلية القسمة",
+    "en": "Divisibility"
+   },
+   "key_idea": {
+    "ar": "a | b ⇔ b = ka مع k ∈ ℤ. إذا قسم d العددين a و b فإنه يقسم au + bv. لإيجاد n حيث (n + a) | (n + b) نكتب (n + b) − (n + a) = b − a ، ثم نأخذ كل القواسم (الموجبة والسالبة).",
+    "en": "a | b ⇔ b = ka with k ∈ ℤ. If d divides a and b, it divides au + bv. For (n + a) | (n + b): (n + b) − (n + a) = b − a, then take all the divisors (positive and negative)."
+   },
+   "hint": {
+    "ar": "ابحث عن تركيبة تحذف n.",
+    "en": "Look for a combination that removes n."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "عيّن الأعداد الصحيحة n حيث n + 1 يقسم n + 7.",
+     "en": "Find the integers n such that n + 1 divides n + 7."
+    },
+    "steps": [
+     {
+      "ar": "(n + 7) − (n + 1) = 6 إذن n + 1 يقسم 6.",
+      "en": "(n + 7) − (n + 1) = 6, so n + 1 divides 6."
+     },
+     {
+      "ar": "n + 1 ∈ {±1 ; ±2 ; ±3 ; ±6}.",
+      "en": "n + 1 ∈ {±1 ; ±2 ; ±3 ; ±6}."
+     }
+    ],
+    "answer": {
+     "ar": "n ∈ {−7 ; −4 ; −3 ; −2 ; 0 ; 1 ; 2 ; 5}",
+     "en": "n ∈ {−7 ; −4 ; −3 ; −2 ; 0 ; 1 ; 2 ; 5}"
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-317",
+    "misconception_id": "MC-MATH-317",
+    "skill_id": "M-ARI-01",
+    "mistake": {
+     "ar": "يقرأ a | b بالعكس: يخلط بين القاسم والمضاعف (12 | 3 بدل 3 | 12)، أو يظن أن 0 لا يقبل القسمة على أي عدد",
+     "en": "reads a | b the wrong way: mixes up divisor and multiple (12 | 3 instead of 3 | 12), or thinks 0 is divisible by no number"
+    },
+    "fix": {
+     "ar": "a | b ⇔ b = ka مع k ∈ ℤ: القاسم أولا ثم المضاعف؛ و a | 0 دائما.",
+     "en": "a | b ⇔ b = ka with k ∈ ℤ: divisor first, then multiple; a | 0 always."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-318",
+    "misconception_id": "MC-MATH-318",
+    "skill_id": "M-ARI-01",
+    "mistake": {
+     "ar": "يختار تركيبة خاطئة لحذف n: يجمع العددين، أو يطرح دون معامل، أو يقول إن d يقسم أحد الحدود الثابتة",
+     "en": "uses a wrong combination to remove n: adds the numbers, subtracts without the coefficient, or says d divides one of the constants"
+    },
+    "fix": {
+     "ar": "d | a و d | b ⇒ d | au + bv: اختر u و v بحيث يختفي n (مثلا (2n + 17) − 2(n + 3) = 11).",
+     "en": "d | a and d | b ⇒ d | au + bv: choose u, v so that n disappears (e.g. (2n + 17) − 2(n + 3) = 11)."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-319",
+    "misconception_id": "MC-MATH-319",
+    "skill_id": "M-ARI-01",
+    "mistake": {
+     "ar": "ينسى القواسم السالبة عند كتابة قواسم عدد، أو ينسى الاحتفاظ فقط بالقيم المسموحة (n طبيعي)",
+     "en": "forgets the negative divisors when listing divisors, or forgets to keep only the allowed values (n natural)"
+    },
+    "fix": {
+     "ar": "قواسم 3 في ℤ: ±1 و ±3؛ ثم نحتفظ بقيم n المسموحة فقط.",
+     "en": "Divisors of 3 in ℤ: ±1 and ±3; then keep only the allowed values of n."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-320",
+    "misconception_id": "MC-MATH-320",
+    "skill_id": "M-ARI-01",
+    "mistake": {
+     "ar": "لجعل (pn + q)/(n + c) عددا طبيعيا لا يكتبه p + k/(n + c)، أو يختار n + c لا يقسم k أو لا يحقق الشرط على n",
+     "en": "to make (pn + q)/(n + c) an integer, does not write it p + k/(n + c), or picks n + c that does not divide k or breaks the condition on n"
+    },
+    "fix": {
+     "ar": "2n/(n + 8) = 2 − 16/(n + 8): يجب أن يقسم n + 8 العدد 16 مع n + 8 ≥ 10.",
+     "en": "2n/(n + 8) = 2 − 16/(n + 8): n + 8 must divide 16 with n + 8 ≥ 10."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "tm/brain/math/bac_steps.json#3015/count/M-ARI-01",
+   "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 9 scored questions use skill M-ARI-01, in 4 different years (2019-2026).",
+   "count": 9,
+   "total_scored_questions": 494,
+   "years_with_skill": 4,
+   "first_year": 2019,
+   "last_year": 2026
+  },
+  "real_bac_item": [],
+  "figures": [
+   {
+    "figure_id": "tm/out/3015/chapter_07/svg/fig_01_multiples.svg",
+    "title_en": "fig_01_multiples"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_07/svg/fig_03_clock7.svg",
+    "title_en": "fig_03_clock7"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_07/svg/fig_04_cycle_2008.svg",
+    "title_en": "fig_04_cycle_2008"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_07/svg/fig_05_system_2022.svg",
+    "title_en": "fig_05_system_2022"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_07/svg/fig_06_place_value_2013.svg",
+    "title_en": "fig_06_place_value_2013"
+   }
+  ]
+ }
+}

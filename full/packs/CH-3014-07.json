@@ -1,0 +1,319 @@
+{
+ "job": {
+  "id": "CH-3014-07",
+  "kind": "chapter",
+  "subject": "math",
+  "batch": "v2/math_ari1",
+  "module": "3014",
+  "chapter": "chapter_07",
+  "also_modules": [],
+  "example_skill": "M-ARI-03",
+  "styles": [
+   "math_motion",
+   "big_numbers",
+   "whiteboard"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   120
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3014/chapter_07/source.json#chapter.title",
+   "ar": "القسمة في ℤ والموافقات ونظم التعداد",
+   "en": "Arithmetic I: divisibility in ℤ, Euclidean division, congruences, numeration"
+  },
+  "chapter_short_title": {
+   "ar": "الحساب 1: القسمة والموافقات",
+   "en": "Arithmetic 1: congruences"
+  },
+  "skills_in_programme_order": [
+   {
+    "source_id": "v2/brain/math_ari1.json#skill_cards/M-ARI-01",
+    "skill_id": "M-ARI-01",
+    "short_title": {
+     "ar": "قابلية القسمة",
+     "en": "Divisibility"
+    },
+    "key_idea": {
+     "ar": "a | b ⇔ b = ka مع k ∈ ℤ. إذا قسم d العددين a و b فإنه يقسم au + bv. لإيجاد n حيث (n + a) | (n + b) نكتب (n + b) − (n + a) = b − a ، ثم نأخذ كل القواسم (الموجبة والسالبة).",
+     "en": "a | b ⇔ b = ka with k ∈ ℤ. If d divides a and b, it divides au + bv. For (n + a) | (n + b): (n + b) − (n + a) = b − a, then take all the divisors (positive and negative)."
+    }
+   },
+   {
+    "source_id": "v2/brain/math_ari1.json#skill_cards/M-ARI-02",
+    "skill_id": "M-ARI-02",
+    "short_title": {
+     "ar": "القسمة الإقليدية",
+     "en": "Euclidean division"
+    },
+    "key_idea": {
+     "ar": "من أجل a ∈ ℤ و b ∈ ℕ*: a = bq + r مع 0 ≤ r < b ، و q و r وحيدان. الباقي لا يكون سالبا ولا أكبر من أو يساوي b ، حتى لو كان a سالبا.",
+     "en": "For a ∈ ℤ and b ∈ ℕ*: a = bq + r with 0 ≤ r < b, q and r unique. The remainder is never negative nor ≥ b, even when a < 0."
+    }
+   },
+   {
+    "source_id": "v2/brain/math_ari1.json#skill_cards/M-ARI-03",
+    "skill_id": "M-ARI-03",
+    "short_title": {
+     "ar": "القاسم المشترك الأكبر",
+     "en": "PGCD and Euclid"
+    },
+    "key_idea": {
+     "ar": "إذا كان a = bq + r فإن PGCD(a ; b) = PGCD(b ; r). خوارزمية إقليدس: PGCD هو آخر باق غير معدوم. a و b أوليان فيما بينهما ⇔ PGCD = 1 ، ومساواة au + bv = 1 تثبت ذلك.",
+     "en": "If a = bq + r then PGCD(a ; b) = PGCD(b ; r). Euclid: the PGCD is the last non-zero remainder. a and b coprime ⇔ PGCD = 1; an equality au + bv = 1 proves it."
+    }
+   },
+   {
+    "source_id": "v2/brain/math_ari1.json#skill_cards/M-ARI-04",
+    "skill_id": "M-ARI-04",
+    "short_title": {
+     "ar": "الموافقات",
+     "en": "Congruences"
+    },
+    "key_idea": {
+     "ar": "a ≡ b [n] ⇔ n | a − b ⇔ لهما نفس الباقي. نجمع ونضرب ونرفع إلى قوة طرفي الموافقة ، لكن لا نقسم. نستعمل ممثلا سالبا مثل 9 ≡ −1 [5] لتبسيط القوى.",
+     "en": "a ≡ b [n] ⇔ n | a − b ⇔ the same remainder. Add, multiply and raise both sides to a power, but never divide. A negative representative (9 ≡ −1 [5]) simplifies powers."
+    }
+   },
+   {
+    "source_id": "v2/brain/math_ari1.json#skill_cards/M-ARI-05",
+    "skill_id": "M-ARI-05",
+    "short_title": {
+     "ar": "بواقي aⁿ الدورية",
+     "en": "Remainders of aⁿ"
+    },
+    "key_idea": {
+     "ar": "نحسب aⁿ بترديد m حتى نصل إلى 1: إذا كان aᵖ ≡ 1 [m] (p أصغر عدد) فالبواقي دورية ودورها p. من أجل n = pk + r: aⁿ ≡ aʳ [m]. نختزل الأس بترديد p وليس بترديد m.",
+     "en": "Compute aⁿ modulo m until you reach 1: if aᵖ ≡ 1 [m] (p smallest) the remainders are periodic with period p. For n = pk + r: aⁿ ≡ aʳ [m]. Reduce the exponent modulo p, not modulo m."
+    }
+   },
+   {
+    "source_id": "v2/brain/math_ari1.json#skill_cards/M-ARI-06",
+    "skill_id": "M-ARI-06",
+    "short_title": {
+     "ar": "معادلات وجمل الموافقات",
+     "en": "Congruence equations"
+    },
+    "key_idea": {
+     "ar": "ax ≡ b [n]: جرّب البواقي أو اضرب في مقلوب a. جملة {x ≡ r [m] ؛ x ≡ s [p]}: x = mk + r ، نعوّض في الثانية ونحل في k ، فنجد x ≡ t [mp]. نتحقق من الموافقتين.",
+     "en": "ax ≡ b [n]: try the remainders or multiply by an inverse of a. System {x ≡ r [m] ; x ≡ s [p]}: x = mk + r, substitute, solve for k: x ≡ t [mp]. Check both congruences."
+    }
+   },
+   {
+    "source_id": "v2/brain/math_ari1.json#skill_cards/M-ARI-07",
+    "skill_id": "M-ARI-07",
+    "short_title": {
+     "ar": "أنظمة التعداد",
+     "en": "Numeral systems"
+    },
+    "key_idea": {
+     "ar": "(aₖ…a₁a₀)_b = aₖbᵏ + … + a₁b + a₀ مع 0 ≤ aᵢ < b. من العشري إلى الأساس b: قسمات متتابعة على b ونقرأ البواقي من الأخير. في الأساس 12: α = 10 و β = 11.",
+     "en": "(aₖ…a₁a₀)_b = aₖbᵏ + … + a₁b + a₀ with 0 ≤ aᵢ < b. Decimal to base b: successive divisions by b, read the remainders from the last. In base 12: α = 10, β = 11."
+    }
+   },
+   {
+    "source_id": "v2/brain/math_ari1.json#skill_cards/M-ARI-08",
+    "skill_id": "M-ARI-08",
+    "short_title": {
+     "ar": "معايير قابلية القسمة",
+     "en": "Divisibility criteria"
+    },
+    "key_idea": {
+     "ar": "10 ≡ 1 [9] و [3]: العدد يوافق مجموع أرقامه. 10 ≡ −1 [11]: العدد يوافق a₀ − a₁ + a₂ − … . رقم الآحاد للقسمة على 2 و 5 و 10 ، وآخر رقمين للقسمة على 4.",
+     "en": "10 ≡ 1 [9] and [3]: a number is congruent to its digit sum. 10 ≡ −1 [11]: it is congruent to a₀ − a₁ + a₂ − … . Last digit for 2, 5, 10; last two digits for 4."
+    }
+   }
+  ],
+  "bac_facts": [
+   {
+    "source_id": "v2/brain/math/bac_steps.json#3014/count/M-ARI-01",
+    "fact_en": "In our index of real bac papers for module 3014 (Maths-stream Maths, 2008-2026, 1174 scored questions in total), 19 scored questions use skill M-ARI-01, in 11 different years (2009-2026).",
+    "count": 19,
+    "total_scored_questions": 1174,
+    "years_with_skill": 11,
+    "first_year": 2009,
+    "last_year": 2026
+   },
+   {
+    "source_id": "v2/brain/math/bac_steps.json#3014/count/M-ARI-02",
+    "fact_en": "In our index of real bac papers for module 3014 (Maths-stream Maths, 2008-2026, 1174 scored questions in total), 34 scored questions use skill M-ARI-02, in 17 different years (2008-2026).",
+    "count": 34,
+    "total_scored_questions": 1174,
+    "years_with_skill": 17,
+    "first_year": 2008,
+    "last_year": 2026
+   },
+   {
+    "source_id": "v2/brain/math/bac_steps.json#3014/count/M-ARI-03",
+    "fact_en": "In our index of real bac papers for module 3014 (Maths-stream Maths, 2008-2026, 1174 scored questions in total), 37 scored questions use skill M-ARI-03, in 15 different years (2008-2026).",
+    "count": 37,
+    "total_scored_questions": 1174,
+    "years_with_skill": 15,
+    "first_year": 2008,
+    "last_year": 2026
+   },
+   {
+    "source_id": "v2/brain/math/bac_steps.json#3014/count/M-ARI-04",
+    "fact_en": "In our index of real bac papers for module 3014 (Maths-stream Maths, 2008-2026, 1174 scored questions in total), 33 scored questions use skill M-ARI-04, in 14 different years (2008-2026).",
+    "count": 33,
+    "total_scored_questions": 1174,
+    "years_with_skill": 14,
+    "first_year": 2008,
+    "last_year": 2026
+   },
+   {
+    "source_id": "v2/brain/math/bac_steps.json#3014/count/M-ARI-05",
+    "fact_en": "In our index of real bac papers for module 3014 (Maths-stream Maths, 2008-2026, 1174 scored questions in total), 31 scored questions use skill M-ARI-05, in 17 different years (2008-2026).",
+    "count": 31,
+    "total_scored_questions": 1174,
+    "years_with_skill": 17,
+    "first_year": 2008,
+    "last_year": 2026
+   },
+   {
+    "source_id": "v2/brain/math/bac_steps.json#3014/count/M-ARI-06",
+    "fact_en": "In our index of real bac papers for module 3014 (Maths-stream Maths, 2008-2026, 1174 scored questions in total), 5 scored questions use skill M-ARI-06, in 5 different years (2011-2024).",
+    "count": 5,
+    "total_scored_questions": 1174,
+    "years_with_skill": 5,
+    "first_year": 2011,
+    "last_year": 2024
+   },
+   {
+    "source_id": "v2/brain/math/bac_steps.json#3014/count/M-ARI-07",
+    "fact_en": "In our index of real bac papers for module 3014 (Maths-stream Maths, 2008-2026, 1174 scored questions in total), 19 scored questions use skill M-ARI-07, in 11 different years (2009-2025).",
+    "count": 19,
+    "total_scored_questions": 1174,
+    "years_with_skill": 11,
+    "first_year": 2009,
+    "last_year": 2025
+   },
+   {
+    "source_id": "v2/brain/math/bac_steps.json#3014/count/M-ARI-08",
+    "fact_en": "In our index of real bac papers for module 3014 (Maths-stream Maths, 2008-2026, 1174 scored questions in total), 1 scored questions use skill M-ARI-08, in 1 different years (2015-2015).",
+    "count": 1,
+    "total_scored_questions": 1174,
+    "years_with_skill": 1,
+    "first_year": 2015,
+    "last_year": 2015
+   }
+  ],
+  "one_worked_example": {
+   "source_id": "v2/brain/math_ari1.json#skill_cards/M-ARI-03",
+   "skill_id": "M-ARI-03",
+   "short_title": {
+    "ar": "القاسم المشترك الأكبر",
+    "en": "PGCD and Euclid"
+   },
+   "key_idea": {
+    "ar": "إذا كان a = bq + r فإن PGCD(a ; b) = PGCD(b ; r). خوارزمية إقليدس: PGCD هو آخر باق غير معدوم. a و b أوليان فيما بينهما ⇔ PGCD = 1 ، ومساواة au + bv = 1 تثبت ذلك.",
+    "en": "If a = bq + r then PGCD(a ; b) = PGCD(b ; r). Euclid: the PGCD is the last non-zero remainder. a and b coprime ⇔ PGCD = 1; an equality au + bv = 1 proves it."
+   },
+   "hint": {
+    "ar": "قسّم ثم استبدل (a ; b) بـ (b ; r).",
+    "en": "Divide, then replace (a ; b) by (b ; r)."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "احسب PGCD(462 ; 210) بخوارزمية إقليدس.",
+     "en": "Compute PGCD(462 ; 210) with Euclid's algorithm."
+    },
+    "steps": [
+     {
+      "ar": "462 = 210 × 2 + 42.",
+      "en": "462 = 210 × 2 + 42."
+     },
+     {
+      "ar": "210 = 42 × 5 + 0.",
+      "en": "210 = 42 × 5 + 0."
+     }
+    ],
+    "answer": {
+     "ar": "PGCD(462 ; 210) = 42",
+     "en": "PGCD(462 ; 210) = 42"
+    }
+   }
+  },
+  "real_bac_item": [
+   {
+    "source_id": "v2/out/3014/chapter_07/practice.json#p_03",
+    "bac_id": null,
+    "source": {
+     "type": "bac",
+     "year": 2022,
+     "session": "june",
+     "stream": "M",
+     "subject_no": 2,
+     "exercise": 1,
+     "question": "1أ",
+     "points": 0.5
+    },
+    "source_line": {},
+    "title": {
+     "ar": "📜 بكالوريا 2022 - رياضيات - الموضوع الثاني - التمرين 1 - السؤال 1أ - (0,5 ن)",
+     "en": "📜 Bac 2022 (June) - Mathematics stream - Subject 2 - Exercise 1 - Question 1.a - (0.5 pts)"
+    },
+    "statement": {
+     "ar": "n عدد طبيعي. نضع: Aₙ = n³ + 5n² + 7n + 9 و Bₙ = n + 2\nالسؤال: بيّن أنّ pgcd(Aₙ ; Bₙ) = pgcd(Bₙ ;7)",
+     "en": "n is a natural number. We set: Aₙ = n³ + 5n² + 7n + 9 and Bₙ = n + 2\nQuestion: Show that pgcd(Aₙ ; Bₙ) = pgcd(Bₙ ;7)"
+    },
+    "parts": [
+     {
+      "points": 0.5,
+      "solution_steps": [
+       {
+        "ar": "(n² + 3n + 1)(n + 2) = n³ + 5n² + 7n + 2 ، إذن Aₙ = (n² + 3n + 1)Bₙ + 7.",
+        "en": "(n² + 3n + 1)(n + 2) = n³ + 5n² + 7n + 2, so Aₙ = (n² + 3n + 1)Bₙ + 7."
+       },
+       {
+        "ar": "كل قاسم مشترك لـ Aₙ و Bₙ يقسم Aₙ − (n² + 3n + 1)Bₙ = 7 ، وكل قاسم مشترك لـ Bₙ و 7 يقسم Aₙ.",
+        "en": "Every common divisor of Aₙ and Bₙ divides Aₙ − (n² + 3n + 1)Bₙ = 7, and every common divisor of Bₙ and 7 divides Aₙ."
+       },
+       {
+        "ar": "نفس القواسم المشتركة، إذن pgcd(Aₙ ; Bₙ) = pgcd(Bₙ ; 7).",
+        "en": "The same common divisors, so pgcd(Aₙ ; Bₙ) = pgcd(Bₙ ; 7)."
+       },
+       {
+        "ar": "📋 الإجابة النموذجية (النص الرسمي): لدينا. Aₙ = (n² + 3n + 1)Bₙ + 7 ومنه pgcd(Aₙ ; Bₙ) = pgcd(Bₙ ;7)",
+        "en": "📋 Official model answer (translated): We have Aₙ = (n² + 3n + 1)Bₙ + 7, hence pgcd(Aₙ ; Bₙ) = pgcd(Bₙ ;7)"
+       }
+      ],
+      "final_answer": {
+       "ar": "Aₙ = (n² + 3n + 1)Bₙ + 7",
+       "en": "Aₙ = (n² + 3n + 1)Bₙ + 7"
+      }
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "figure_id": "v2/out/3014/chapter_07/svg/fig_01_multiples.svg",
+    "title_en": "fig_01_multiples"
+   },
+   {
+    "figure_id": "v2/out/3014/chapter_07/svg/fig_02_euclid_2014.svg",
+    "title_en": "fig_02_euclid_2014"
+   },
+   {
+    "figure_id": "v2/out/3014/chapter_07/svg/fig_03_clock7.svg",
+    "title_en": "fig_03_clock7"
+   },
+   {
+    "figure_id": "v2/out/3014/chapter_07/svg/fig_04_cycle_2008.svg",
+    "title_en": "fig_04_cycle_2008"
+   },
+   {
+    "figure_id": "v2/out/3014/chapter_07/svg/fig_05_system_2022.svg",
+    "title_en": "fig_05_system_2022"
+   },
+   {
+    "figure_id": "v2/out/3014/chapter_07/svg/fig_06_place_value_2013.svg",
+    "title_en": "fig_06_place_value_2013"
+   }
+  ]
+ }
+}

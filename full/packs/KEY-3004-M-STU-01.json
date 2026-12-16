@@ -1,0 +1,218 @@
+{
+ "job": {
+  "id": "KEY-3004-M-STU-01",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch04",
+  "module": "3004",
+  "chapter": "chapter_04",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-STU-01",
+  "bac_count": 0,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "kinetic"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3004/chapter_04/source.json#chapter.title",
+   "ar": "التزايد المقارن ودراسة الدوال",
+   "en": "Comparative growth and function study"
+  },
+  "skill": {
+   "source_id": "v2/brain/math_ch04.json#skill_cards/M-STU-01",
+   "skill_id": "M-STU-01",
+   "short_title": {
+    "ar": "الدوال القوى",
+    "en": "Power functions"
+   },
+   "key_idea": {
+    "ar": "من أجل a > 0: a^b = e^{b ln a} و ⁿ√a = a^{1/n}. الدالة x ↦ x^α على ]0;+∞[ مشتقتها αx^{α−1}: متزايدة لما α > 0 ومتناقصة لما α < 0. الشرط a > 0 ضروري.",
+    "en": "For a > 0: a^b = e^{b ln a} and ⁿ√a = a^{1/n}. The function x ↦ x^α on ]0;+∞[ has derivative αx^{α−1}: increasing if α > 0, decreasing if α < 0. The condition a > 0 is required."
+   },
+   "hint": {
+    "ar": "a^{p/q}: الجذر أولا ثم القوة.",
+    "en": "a^{p/q}: the root first, then the power."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "احسب 8^{2/3} ثم f′(8) حيث f(x) = x^{1/3}.",
+     "en": "Compute 8^{2/3}, then f′(8) where f(x) = x^{1/3}."
+    },
+    "steps": [
+     {
+      "ar": "8^{2/3} = (∛8)² = 2² = 4.",
+      "en": "8^{2/3} = (∛8)² = 2² = 4."
+     },
+     {
+      "ar": "f′(x) = (1/3)x^{−2/3}.",
+      "en": "f′(x) = (1/3)x^{−2/3}."
+     },
+     {
+      "ar": "f′(8) = (1/3) × 8^{−2/3} = (1/3) × (1/4).",
+      "en": "f′(8) = (1/3) × 8^{−2/3} = (1/3) × (1/4)."
+     }
+    ],
+    "answer": {
+     "ar": "8^{2/3} = 4 و f′(8) = 1/12.",
+     "en": "8^{2/3} = 4 and f′(8) = 1/12."
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-125",
+    "misconception_id": "MC-MATH-125",
+    "skill_id": "M-STU-01",
+    "mistake": {
+     "ar": "يضرب الأساس في الأس: a^{p/q} = a × p/q",
+     "en": "multiplies the base by the exponent: a^{p/q} = a × p/q"
+    },
+    "fix": {
+     "ar": "a^{p/q} = (ᵠ√a)^p: نأخذ الجذر ثم القوة، مثلا 8^{2/3} = 2² = 4.",
+     "en": "a^{p/q} = (q-th root of a)^p: root first, then power, e.g. 8^{2/3} = 2² = 4."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-126",
+    "misconception_id": "MC-MATH-126",
+    "skill_id": "M-STU-01",
+    "mistake": {
+     "ar": "يهمل الجذر أو يقلب النتيجة في a^{p/q} (يحسب a^p أو 1/a^{p/q})",
+     "en": "ignores the root or inverts the result in a^{p/q} (computes a^p, or 1/a^{p/q})"
+    },
+    "fix": {
+     "ar": "الأس 1/n يعني جذرا نونيا وليس مقلوبا: a^{1/n} = ⁿ√a؛ المقلوب يأتي من أس سالب.",
+     "en": "The exponent 1/n is an n-th root, not an inverse: a^{1/n} = ⁿ√a; an inverse comes from a negative exponent."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-127",
+    "misconception_id": "MC-MATH-127",
+    "skill_id": "M-STU-01",
+    "mistake": {
+     "ar": "يكتب a^b بدلالة exp و ln بشكل خاطئ (يبدّل a و b، أو يكتب (ln a)^b أو b·e^{ln a})",
+     "en": "writes a^b with exp and ln wrongly (swaps a and b, or writes (ln a)^b or b·e^{ln a})"
+    },
+    "fix": {
+     "ar": "a^b = e^{b ln a} من أجل a > 0: الأس b يضرب ln a داخل الأسية.",
+     "en": "a^b = e^{b ln a} for a > 0: the exponent b multiplies ln a inside the exponential."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-128",
+    "misconception_id": "MC-MATH-128",
+    "skill_id": "M-STU-01",
+    "mistake": {
+     "ar": "يستعمل a^b = e^{b ln a} مع a ≤ 0",
+     "en": "uses a^b = e^{b ln a} with a ≤ 0"
+    },
+    "fix": {
+     "ar": "التعريف a^b = e^{b ln a} يشترط a > 0 لأن ln a غير معرّف لما a ≤ 0.",
+     "en": "The definition a^b = e^{b ln a} needs a > 0, because ln a does not exist for a ≤ 0."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/math/bac_steps.json#3004/count/M-STU-01",
+   "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 0 scored questions use skill M-STU-01.",
+   "count": 0,
+   "total_scored_questions": 1140,
+   "years_with_skill": 0,
+   "first_year": null,
+   "last_year": null
+  },
+  "real_bac_item": [],
+  "figures": [
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/doc_2008_s2_e4_curve_g.svg",
+    "title_en": "doc_2008_s2_e4_curve_g"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/doc_2013_s1_e4_table.svg",
+    "title_en": "doc_2013_s1_e4_table"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/doc_2025_s2_e4_curve_g.svg",
+    "title_en": "doc_2025_s2_e4_curve_g"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_01_powers.svg",
+    "title_en": "fig_01_powers"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_02_growth.svg",
+    "title_en": "fig_02_growth"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_03_table_g_2026.svg",
+    "title_en": "fig_03_table_g_2026"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_04_sign_g_2026.svg",
+    "title_en": "fig_04_sign_g_2026"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_05_table_f_2026s2.svg",
+    "title_en": "fig_05_table_f_2026s2"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_06_position_2025.svg",
+    "title_en": "fig_06_position_2025"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_07_centre_2026.svg",
+    "title_en": "fig_07_centre_2026"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_08_translation_2010.svg",
+    "title_en": "fig_08_translation_2010"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_09_h_2023.svg",
+    "title_en": "fig_09_h_2023"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_10_curve_2026s1.svg",
+    "title_en": "fig_10_curve_2026s1"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_11_param_2026s1.svg",
+    "title_en": "fig_11_param_2026s1"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_12_curve_2025s2.svg",
+    "title_en": "fig_12_curve_2025s2"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_13_corner_2009.svg",
+    "title_en": "fig_13_corner_2009"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_14_param_2010s2.svg",
+    "title_en": "fig_14_param_2010s2"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_15_param_2025s1.svg",
+    "title_en": "fig_15_param_2025s1"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_16_absf_2013.svg",
+    "title_en": "fig_16_absf_2013"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_17_rectangle.svg",
+    "title_en": "fig_17_rectangle"
+   }
+  ]
+ }
+}

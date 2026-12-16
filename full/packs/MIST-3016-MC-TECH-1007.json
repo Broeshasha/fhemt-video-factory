@@ -1,0 +1,174 @@
+{
+ "job": {
+  "id": "MIST-3016-MC-TECH-1007",
+  "kind": "mistake",
+  "subject": "tech",
+  "batch": "tm/civ_ch05",
+  "module": "3016",
+  "chapter": "chapter_05",
+  "also_modules": [],
+  "misconception": "MC-TECH-1007",
+  "quiz_options_using_it": 9,
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "kinetic"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3016/chapter_05/source.json#chapter.title",
+   "ar": "الخرسانة المسلحة: الشدّاد والعمود",
+   "en": "Reinforced concrete (BAEL): ties and columns"
+  },
+  "misconception": {
+   "source_id": "tm/brain/misconceptions/tech.json#MC-TECH-1007",
+   "misconception_id": "MC-TECH-1007",
+   "skill_id": "T-CIV-05-02",
+   "mistake": {
+    "ar": "يأخذ A = min(Au ; Aser) أو يجمعهما بدل A = max",
+    "en": "Takes A = min(Au ; Aser) or adds them instead of the max"
+   },
+   "fix": {
+    "ar": "A = max(Au ; Aser): يحقق الحالتين",
+    "en": "A = max(Au ; Aser): it satisfies both states"
+   }
+  },
+  "skill": {
+   "source_id": "tm/brain/civ_ch05.json#skill_cards/T-CIV-05-02",
+   "skill_id": "T-CIV-05-02",
+   "short_title": {
+    "ar": "تسليح الشدّاد",
+    "en": "Steel of a tie"
+   },
+   "key_idea": {
+    "ar": "الخرسانة المشدودة مهملة. Au = Nu/fsu و Aser = Nser/σ̄st ثم A = max(Au ; Aser). نختار من الجدول As ≥ A، ثم نتحقق من عدم الهشاشة As·fe ≥ B·ft28 بالمقطع الحقيقي.",
+    "en": "Tensioned concrete is ignored. Au = Nu/fsu and Aser = Nser/σ̄st, then A = max(Au ; Aser). Choose As ≥ A from the table, then check non-fragility As·fe ≥ B·ft28 with the real section."
+   },
+   "hint": {
+    "ar": "max وليس min، و As الحقيقي في عدم الهشاشة.",
+    "en": "max, not min, and the real As in the non-fragility check."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "Au = 12.08 و Aser = 17.01 cm². أوجد A واختر القضبان.",
+     "en": "Au = 12.08 and Aser = 17.01 cm². Find A and choose the bars."
+    },
+    "steps": [
+     {
+      "ar": "A = max(12.08 ; 17.01) = 17.01 cm²",
+      "en": "A = max(12.08 ; 17.01) = 17.01 cm²"
+     },
+     {
+      "ar": "من الجدول: 6HA20 = 18.85 ≥ 17.01",
+      "en": "Table: 6HA20 = 18.85 ≥ 17.01"
+     }
+    ],
+    "answer": {
+     "ar": "A = 17.01 cm² ⇒ 6HA20 (18.85 cm²)",
+     "en": "A = 17.01 cm² ⇒ 6HA20 (18.85 cm²)"
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "tm/out/3016/chapter_05/extras.json#q_b01",
+    "real_bac": false,
+    "prompt": {
+     "ar": "كيف نحصل على مقطع التسليح النظري A لشدّاد من Au و Aser؟",
+     "en": "How is the theoretical steel section A of a tie found from Au and Aser?"
+    },
+    "options": {
+     "ar": [
+      "A = min(Au ; Aser)",
+      "A = max(Au ; Aser)",
+      "A = Au + Aser"
+     ],
+     "en": [
+      "A = min(Au ; Aser)",
+      "A = max(Au ; Aser)",
+      "A = Au + Aser"
+     ]
+    },
+    "correct_index": 1,
+    "wrong_index_with_this_mistake": [
+     0,
+     2
+    ],
+    "explanation": {
+     "ar": "يجب أن يحقق التسليح الحالتين معا: نأخذ الأكبر.",
+     "en": "The steel must satisfy both states: take the larger."
+    }
+   },
+   {
+    "source_id": "tm/out/3016/chapter_05/extras.json#q_b03",
+    "real_bac": false,
+    "prompt": {
+     "ar": "شدّاد: Au = 12.08 cm² و Aser = 17.01 cm². ما المقطع النظري A؟",
+     "en": "A tie: Au = 12.08 cm² and Aser = 17.01 cm². What is the theoretical section A?"
+    },
+    "options": {
+     "ar": [
+      "12.08 cm²",
+      "29.09 cm²",
+      "17.01 cm²"
+     ],
+     "en": [
+      "12.08 cm²",
+      "29.09 cm²",
+      "17.01 cm²"
+     ]
+    },
+    "correct_index": 2,
+    "wrong_index_with_this_mistake": [
+     0,
+     1
+    ],
+    "explanation": {
+     "ar": "A = max(12.08 ; 17.01) = 17.01 cm².",
+     "en": "A = max(12.08 ; 17.01) = 17.01 cm²."
+    }
+   }
+  ],
+  "bac_fact": null,
+  "figures": [
+   {
+    "figure_id": "tm/out/3016/chapter_05/svg/civ_2019_s1_a2_key.svg",
+    "title_en": "civ_2019_s1_a2_key"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_05/svg/civ_2023_s2_a2_key.svg",
+    "title_en": "civ_2023_s2_a2_key"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_05/svg/civ_2025_s1_a2_key.svg",
+    "title_en": "civ_2025_s1_a2_key"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_05/svg/civ_2026_s2_a2_key.svg",
+    "title_en": "civ_2026_s2_a2_key"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_05/svg/civ_ch05_column.svg",
+    "title_en": "civ_ch05_column"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_05/svg/civ_ch05_layouts.svg",
+    "title_en": "civ_ch05_layouts"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_05/svg/civ_ch05_section.svg",
+    "title_en": "civ_ch05_section"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_05/svg/civ_ch05_tie.svg",
+    "title_en": "civ_ch05_tie"
+   }
+  ]
+ }
+}

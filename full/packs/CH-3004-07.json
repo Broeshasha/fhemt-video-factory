@@ -1,0 +1,453 @@
+{
+ "job": {
+  "id": "CH-3004-07",
+  "kind": "chapter",
+  "subject": "math",
+  "batch": "v2/math_prob",
+  "module": "3004",
+  "chapter": "chapter_07",
+  "also_modules": [
+   "3014"
+  ],
+  "example_skill": "M-PROB-02",
+  "styles": [
+   "math_motion",
+   "big_numbers",
+   "kinetic"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   120
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3004/chapter_07/source.json#chapter.title",
+   "ar": "الاحتمالات",
+   "en": "Probability"
+  },
+  "chapter_short_title": {
+   "ar": "الاحتمالات",
+   "en": "Probability"
+  },
+  "skills_in_programme_order": [
+   {
+    "source_id": "v2/brain/math_prob.json#skill_cards/M-PROB-01",
+    "skill_id": "M-PROB-01",
+    "short_title": {
+     "ar": "تساوي الاحتمال والحوادث",
+     "en": "Equiprobability and events"
+    },
+    "key_idea": {
+     "ar": "في حالة تساوي الاحتمال: P(A) = الحالات الملائمة ÷ الحالات الممكنة. P(Ā) = 1 − P(A)، و«على الأقل واحد» = 1 − P(ولا واحد). P(A ∪ B) = P(A) + P(B) − P(A ∩ B).",
+     "en": "Under equiprobability: P(A) = favourable cases ÷ possible cases. P(Ā) = 1 − P(A), and 'at least one' = 1 − P(none). P(A ∪ B) = P(A) + P(B) − P(A ∩ B)."
+    }
+   },
+   {
+    "source_id": "v2/brain/math_prob.json#skill_cards/M-PROB-02",
+    "skill_id": "M-PROB-02",
+    "short_title": {
+     "ar": "قانون الاحتمال",
+     "en": "Probability law"
+    },
+    "key_idea": {
+     "ar": "X يرفق عددا بكل نتيجة. نكتب X(Ω) ونبرر كل قيمة، ثم نحسب P(X = xᵢ) لكل قيمة. تحقق: كل pᵢ ≥ 0 و Σpᵢ = 1.",
+     "en": "X gives a number to each outcome. Write X(Ω) and justify each value, then compute P(X = xᵢ). Check: every pᵢ ≥ 0 and Σpᵢ = 1."
+    }
+   },
+   {
+    "source_id": "v2/brain/math_prob.json#skill_cards/M-PROB-03",
+    "skill_id": "M-PROB-03",
+    "short_title": {
+     "ar": "الأمل والتباين",
+     "en": "Expectation and variance"
+    },
+    "key_idea": {
+     "ar": "E(X) = Σxᵢpᵢ. V(X) = Σxᵢ²pᵢ − E(X)² و σ = √V. E(aX + b) = aE(X) + b و V(aX + b) = a²V(X). لعبة في صالح اللاعب إذا E > 0.",
+     "en": "E(X) = Σxᵢpᵢ. V(X) = Σxᵢ²pᵢ − E(X)² and σ = √V. E(aX + b) = aE(X) + b and V(aX + b) = a²V(X). A game favours the player if E > 0."
+    }
+   },
+   {
+    "source_id": "v2/brain/math_prob.json#skill_cards/M-PROB-04",
+    "skill_id": "M-PROB-04",
+    "short_title": {
+     "ar": "القوائم والترتيبات",
+     "en": "Lists and arrangements"
+    },
+    "key_idea": {
+     "ar": "على التوالي مع الإرجاع: nᵖ قائمة. على التوالي دون إرجاع: Aₙᵖ = n(n − 1)...(n − p + 1) = n!/(n − p)!. ترتيب كل العناصر: n! ، و 0! = 1.",
+     "en": "Successively with replacement: nᵖ lists. Successively without replacement: Aₙᵖ = n(n − 1)...(n − p + 1) = n!/(n − p)!. All elements in order: n!, and 0! = 1."
+    }
+   },
+   {
+    "source_id": "v2/brain/math_prob.json#skill_cards/M-PROB-05",
+    "skill_id": "M-PROB-05",
+    "short_title": {
+     "ar": "التوفيقات",
+     "en": "Combinations"
+    },
+    "key_idea": {
+     "ar": "Cₙᵖ = n!/(p!(n − p)!) يعدّ الأجزاء ذات p عنصرا (سحب في آن واحد، الترتيب لا يهم). Cₙᵖ = Cₙⁿ⁻ᵖ. احتمال سحب في آن واحد = جداء توفيقات كل لون ÷ Cₙᵖ.",
+     "en": "Cₙᵖ = n!/(p!(n − p)!) counts the subsets of p elements (draw at once, order does not matter). Cₙᵖ = Cₙⁿ⁻ᵖ. A draw at once: product of the combinations of each colour ÷ Cₙᵖ."
+    }
+   },
+   {
+    "source_id": "v2/brain/math_prob.json#skill_cards/M-PROB-06",
+    "skill_id": "M-PROB-06",
+    "short_title": {
+     "ar": "دستور ثنائي الحد",
+     "en": "Binomial formula"
+    },
+    "key_idea": {
+     "ar": "(a + b)ⁿ = Σ Cₙᵏ aⁿ⁻ᵏ bᵏ. معامل حد = Cₙᵏ مضروبا في قوى الثوابت بإشاراتها. المثلث العددي: Cₙᵖ = Cₙ₋₁ᵖ⁻¹ + Cₙ₋₁ᵖ.",
+     "en": "(a + b)ⁿ = Σ Cₙᵏ aⁿ⁻ᵏ bᵏ. The coefficient of a term = Cₙᵏ times the powers of the constants with their signs. Pascal: Cₙᵖ = Cₙ₋₁ᵖ⁻¹ + Cₙ₋₁ᵖ."
+    }
+   },
+   {
+    "source_id": "v2/brain/math_prob.json#skill_cards/M-PROB-07",
+    "skill_id": "M-PROB-07",
+    "short_title": {
+     "ar": "الاحتمال الشرطي والشجرة",
+     "en": "Conditional probability"
+    },
+    "key_idea": {
+     "ar": "P_A(B) = P(A ∩ B)/P(A). على الشجرة: فروع العقدة مجموعها 1، احتمال مسار = جداء فروعه، وفروع المستوى الثاني شرطية (أعد عدّ الكيس).",
+     "en": "P_A(B) = P(A ∩ B)/P(A). On a tree: the branches of a node add up to 1, a path = the product of its branches, second-level branches are conditional (recount the bag)."
+    }
+   },
+   {
+    "source_id": "v2/brain/math_prob.json#skill_cards/M-PROB-08",
+    "skill_id": "M-PROB-08",
+    "short_title": {
+     "ar": "الحوادث المستقلة",
+     "en": "Independent events"
+    },
+    "key_idea": {
+     "ar": "A و B مستقلتان ⇔ P(A ∩ B) = P(A) × P(B) (⇔ P_A(B) = P(B)). عندها A و B̄ مستقلتان أيضا. غير متلائمتين (P(A ∩ B) = 0) لا تعني مستقلتين.",
+     "en": "A and B independent ⇔ P(A ∩ B) = P(A) × P(B) (⇔ P_A(B) = P(B)). Then A and B̄ are independent too. Incompatible (P(A ∩ B) = 0) does not mean independent."
+    }
+   },
+   {
+    "source_id": "v2/brain/math_prob.json#skill_cards/M-PROB-09",
+    "skill_id": "M-PROB-09",
+    "short_title": {
+     "ar": "الاحتمالات الكلية",
+     "en": "Total probability"
+    },
+    "key_idea": {
+     "ar": "إذا كانت (A₁ ، ... ، Aₙ) تجزئة: P(B) = Σ P(Aᵢ) × P_Aᵢ(B)، أي مجموع المسارات التي تنتهي بـ B. للاتجاه المعاكس: P_B(Aᵢ) = P(Aᵢ ∩ B)/P(B).",
+     "en": "If (A₁, ..., Aₙ) is a partition: P(B) = Σ P(Aᵢ) × P_Aᵢ(B), the sum of the paths ending in B. Reverse direction: P_B(Aᵢ) = P(Aᵢ ∩ B)/P(B)."
+    }
+   },
+   {
+    "source_id": "v2/brain/math_prob.json#skill_cards/M-PROB-10",
+    "skill_id": "M-PROB-10",
+    "short_title": {
+     "ar": "قانون ثنائي الحد",
+     "en": "Binomial law"
+    },
+    "key_idea": {
+     "ar": "نكرر n مرة نفس تجربة برنولي (نجاح p) بصفة مستقلة: X عدد النجاحات ↝ B(n;p). P(X = k) = Cₙᵏpᵏ(1 − p)ⁿ⁻ᵏ ، E = np ، V = np(1 − p). نجاح على الأقل: 1 − (1 − p)ⁿ.",
+     "en": "Repeat the same Bernoulli trial (success p) n times independently: X = the number of successes ↝ B(n;p). P(X = k) = Cₙᵏpᵏ(1 − p)ⁿ⁻ᵏ, E = np, V = np(1 − p). At least one success: 1 − (1 − p)ⁿ."
+    }
+   },
+   {
+    "source_id": "v2/brain/math_prob.json#skill_cards/M-PROB-11",
+    "skill_id": "M-PROB-11",
+    "short_title": {
+     "ar": "القوانين المستمرة",
+     "en": "Continuous laws"
+    },
+    "key_idea": {
+     "ar": "دالة الكثافة f على [α;β]: مستمرة، موجبة، و ∫f = 1. P(c ≤ X ≤ d) = ∫ᶜᵈ f و P(X = c) = 0. المنتظم على [a;b]: f = 1/(b − a). الأسي: P(X ≤ t) = 1 − e^(−λt) و P(X > t) = e^(−λt).",
+     "en": "Density f on [α;β]: continuous, positive, ∫f = 1. P(c ≤ X ≤ d) = ∫ᶜᵈ f and P(X = c) = 0. Uniform on [a;b]: f = 1/(b − a). Exponential: P(X ≤ t) = 1 − e^(−λt), P(X > t) = e^(−λt)."
+    }
+   },
+   {
+    "source_id": "v2/brain/math_prob.json#skill_cards/M-PROB-12",
+    "skill_id": "M-PROB-12",
+    "short_title": {
+     "ar": "المحاكاة واختبار d²",
+     "en": "Simulation and the d² test"
+    },
+    "key_idea": {
+     "ar": "d²_obs = Σ(fᵢ − pᵢ)² مع التواترات fᵢ = nᵢ/n. نقارن بالعشير التاسع D₉ لقيم d² المحاكاة: d²_obs ≤ D₉ نقبل النموذج، وإلا نرفضه بمجازفة بالخطأ 10 %.",
+     "en": "d²_obs = Σ(fᵢ − pᵢ)² with the frequencies fᵢ = nᵢ/n. Compare with the 9th decile D₉ of the simulated d²: d²_obs ≤ D₉ accept the model, otherwise reject it with a 10 % risk of error."
+    }
+   }
+  ],
+  "bac_facts": [
+   {
+    "source_id": "v2/brain/math/bac_steps.json#3004/count/M-PROB-01",
+    "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 11 scored questions use skill M-PROB-01, in 6 different years (2018-2025).",
+    "count": 11,
+    "total_scored_questions": 1140,
+    "years_with_skill": 6,
+    "first_year": 2018,
+    "last_year": 2025
+   },
+   {
+    "source_id": "v2/brain/math/bac_steps.json#3004/count/M-PROB-02",
+    "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 21 scored questions use skill M-PROB-02, in 8 different years (2018-2026).",
+    "count": 21,
+    "total_scored_questions": 1140,
+    "years_with_skill": 8,
+    "first_year": 2018,
+    "last_year": 2026
+   },
+   {
+    "source_id": "v2/brain/math/bac_steps.json#3004/count/M-PROB-03",
+    "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 10 scored questions use skill M-PROB-03, in 6 different years (2020-2026).",
+    "count": 10,
+    "total_scored_questions": 1140,
+    "years_with_skill": 6,
+    "first_year": 2020,
+    "last_year": 2026
+   },
+   {
+    "source_id": "v2/brain/math/bac_steps.json#3004/count/M-PROB-04",
+    "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 3 scored questions use skill M-PROB-04, in 3 different years (2019-2026).",
+    "count": 3,
+    "total_scored_questions": 1140,
+    "years_with_skill": 3,
+    "first_year": 2019,
+    "last_year": 2026
+   },
+   {
+    "source_id": "v2/brain/math/bac_steps.json#3004/count/M-PROB-05",
+    "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 13 scored questions use skill M-PROB-05, in 8 different years (2018-2026).",
+    "count": 13,
+    "total_scored_questions": 1140,
+    "years_with_skill": 8,
+    "first_year": 2018,
+    "last_year": 2026
+   },
+   {
+    "source_id": "v2/brain/math/bac_steps.json#3004/count/M-PROB-06",
+    "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 0 scored questions use skill M-PROB-06.",
+    "count": 0,
+    "total_scored_questions": 1140,
+    "years_with_skill": 0,
+    "first_year": null,
+    "last_year": null
+   },
+   {
+    "source_id": "v2/brain/math/bac_steps.json#3004/count/M-PROB-07",
+    "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 18 scored questions use skill M-PROB-07, in 7 different years (2018-2026).",
+    "count": 18,
+    "total_scored_questions": 1140,
+    "years_with_skill": 7,
+    "first_year": 2018,
+    "last_year": 2026
+   },
+   {
+    "source_id": "v2/brain/math/bac_steps.json#3004/count/M-PROB-08",
+    "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 2 scored questions use skill M-PROB-08, in 2 different years (2023-2024).",
+    "count": 2,
+    "total_scored_questions": 1140,
+    "years_with_skill": 2,
+    "first_year": 2023,
+    "last_year": 2024
+   },
+   {
+    "source_id": "v2/brain/math/bac_steps.json#3004/count/M-PROB-09",
+    "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 4 scored questions use skill M-PROB-09, in 3 different years (2020-2025).",
+    "count": 4,
+    "total_scored_questions": 1140,
+    "years_with_skill": 3,
+    "first_year": 2020,
+    "last_year": 2025
+   },
+   {
+    "source_id": "v2/brain/math/bac_steps.json#3004/count/M-PROB-10",
+    "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 0 scored questions use skill M-PROB-10.",
+    "count": 0,
+    "total_scored_questions": 1140,
+    "years_with_skill": 0,
+    "first_year": null,
+    "last_year": null
+   },
+   {
+    "source_id": "v2/brain/math/bac_steps.json#3004/count/M-PROB-11",
+    "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 0 scored questions use skill M-PROB-11.",
+    "count": 0,
+    "total_scored_questions": 1140,
+    "years_with_skill": 0,
+    "first_year": null,
+    "last_year": null
+   },
+   {
+    "source_id": "v2/brain/math/bac_steps.json#3004/count/M-PROB-12",
+    "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 0 scored questions use skill M-PROB-12.",
+    "count": 0,
+    "total_scored_questions": 1140,
+    "years_with_skill": 0,
+    "first_year": null,
+    "last_year": null
+   }
+  ],
+  "one_worked_example": {
+   "source_id": "v2/brain/math_prob.json#skill_cards/M-PROB-02",
+   "skill_id": "M-PROB-02",
+   "short_title": {
+    "ar": "قانون الاحتمال",
+    "en": "Probability law"
+   },
+   "key_idea": {
+    "ar": "X يرفق عددا بكل نتيجة. نكتب X(Ω) ونبرر كل قيمة، ثم نحسب P(X = xᵢ) لكل قيمة. تحقق: كل pᵢ ≥ 0 و Σpᵢ = 1.",
+    "en": "X gives a number to each outcome. Write X(Ω) and justify each value, then compute P(X = xᵢ). Check: every pᵢ ≥ 0 and Σpᵢ = 1."
+   },
+   "hint": {
+    "ar": "قبل الحساب: ما أصغر قيمة لـ X وما أكبرها؟",
+    "en": "Before computing: what are the smallest and the largest values of X?"
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "نسحب كريتين في آن واحد من كيس فيه 3 حمراء و 2 خضراء. X عدد الكريات الحمراء. عيّن قانون X.",
+     "en": "We draw 2 balls at once from a bag with 3 red and 2 green balls. X = the number of red balls. Find the law of X."
+    },
+    "steps": [
+     {
+      "ar": "X(Ω) = {0 ; 1 ; 2} و C₅² = 10 حالات.",
+      "en": "X(Ω) = {0 ; 1 ; 2} and C₅² = 10 cases."
+     },
+     {
+      "ar": "P(X = 0) = C₂²/10 = 1/10 ، P(X = 1) = 3 × 2/10 = 6/10 ، P(X = 2) = C₃²/10 = 3/10.",
+      "en": "P(X = 0) = C₂²/10 = 1/10, P(X = 1) = 3 × 2/10 = 6/10, P(X = 2) = C₃²/10 = 3/10."
+     },
+     {
+      "ar": "تحقق: 1/10 + 6/10 + 3/10 = 1.",
+      "en": "Check: 1/10 + 6/10 + 3/10 = 1."
+     }
+    ],
+    "answer": {
+     "ar": "P(X = 0; 1; 2) = 1/10; 3/5; 3/10",
+     "en": "P(X = 0; 1; 2) = 1/10; 3/5; 3/10"
+    }
+   }
+  },
+  "real_bac_item": [
+   {
+    "source_id": "v2/out/3004/chapter_07/practice.json#p_03",
+    "bac_id": null,
+    "source": {
+     "type": "bac",
+     "year": 2026,
+     "session": "june",
+     "stream": "SE",
+     "subject_no": 2,
+     "exercise": 1,
+     "question": "II2",
+     "points": 1.0
+    },
+    "source_line": {},
+    "title": {
+     "ar": "📜 بكالوريا 2026 - علوم تجريبية - الموضوع الثاني - التمرين 1 - السؤال II2 - (1 ن)",
+     "en": "📜 Bac 2026 (June) - Experimental Sciences - Subject 2 - Exercise 1 - Question II2 - (1 pts)"
+    },
+    "statement": {
+     "ar": "نفرض أنّ الكيس يحتوي على كريّة واحدة خضراء ، 3 كريّات حمراء و 6 كريّات بيضاء. نسحب عشوائيا وفي آن واحد ثلاث كريّات من هذا الكيس ونعتبر الحوادث: A : « الحصول على كريّة حمراء واحدة فقط » ، B : « الحصول على كريّتين بالضبط من نفس اللّون » C : « الحصول على ثلاث كريّات ليست كلّها من نفس اللّون »\nالسؤال: X المتغيّر العشوائي الذي يرفق بكلّ عملية سحب لثلاث كريّات، عدد الألوان التي تحملها الكريّات المسحوبة. - بيّن أنّ: P(X = 2) = 27/40 وعيّن قانون احتمال المتغيّر العشوائي X ثمّ احسب أمله الرياضياتي E(X)",
+     "en": "Assume the bag contains one green ball, 3 red balls and 6 white balls. We draw three balls at random and at once. Events A: 'exactly one red ball', B: 'exactly two balls of the same colour', C: 'three balls not all of the same colour'.\nQuestion: X is the random variable giving, for each draw of three balls, the number of colours of the balls drawn. Show that P(X = 2) = 27/40, determine the probability law of X, then compute its expectation E(X)."
+    },
+    "parts": [
+     {
+      "points": 1.0,
+      "solution_steps": [
+       {
+        "ar": "X(Ω) = {1;2;3}. P(X = 2) = P(B) = 27/40.",
+        "en": "X(Ω) = {1;2;3}. P(X = 2) = P(B) = 27/40."
+       },
+       {
+        "ar": "P(X = 1) = (C₆³ + C₃³)/120 = 21/120 = 7/40 ؛ P(X = 3) = C₁¹C₃¹C₆¹/120 = 18/120 = 6/40 (المجموع 1).",
+        "en": "P(X = 1) = (C₆³ + C₃³)/120 = 21/120 = 7/40; P(X = 3) = C₁¹C₃¹C₆¹/120 = 18/120 = 6/40 (sum 1)."
+       },
+       {
+        "ar": "E(X) = (7 + 54 + 18)/40 = 79/40.",
+        "en": "E(X) = (7 + 54 + 18)/40 = 79/40."
+       },
+       {
+        "ar": "📋 الإجابة النموذجية (النص الرسمي): P(X = 2) = P(B) = 27/40 ؛ xᵢ : 1 ، 2 ، 3 ؛ P(X = xᵢ) : 7/40 ، 27/40 ، 6/40 ، E(X) = 79/40",
+        "en": "📋 Official model answer (translated): P(X = 2) = P(B) = 27/40; xᵢ: 1, 2, 3; P(X = xᵢ): 7/40, 27/40, 6/40, E(X) = 79/40"
+       }
+      ],
+      "final_answer": {
+       "ar": "7/40 ، 27/40 ، 6/40 ؛ E(X) = 79/40",
+       "en": "7/40, 27/40, 6/40; E(X) = 79/40"
+      }
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/ans_2020_s1_e2_tree.svg",
+    "title_en": "ans_2020_s1_e2_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/ans_2020_s2_e2_tree.svg",
+    "title_en": "ans_2020_s2_e2_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/ans_2023_s1_e1_tree.svg",
+    "title_en": "ans_2023_s1_e1_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/ans_2024_s2_e1_tree.svg",
+    "title_en": "ans_2024_s2_e1_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/ans_2025_s1_e1_tree.svg",
+    "title_en": "ans_2025_s1_e1_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/ans_2025_s2_e2_tree.svg",
+    "title_en": "ans_2025_s2_e2_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/doc_2020_s1_e1_table.svg",
+    "title_en": "doc_2020_s1_e1_table"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/doc_2020_s1_e2_tree.svg",
+    "title_en": "doc_2020_s1_e2_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/doc_2020_s2_e2_tree.svg",
+    "title_en": "doc_2020_s2_e2_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/doc_2025_s1_e1_tree.svg",
+    "title_en": "doc_2025_s1_e1_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/doc_2025_s2_e2_tree.svg",
+    "title_en": "doc_2025_s2_e2_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/doc_2026_s2_e1_table.svg",
+    "title_en": "doc_2026_s2_e1_table"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/fig_01_law_table.svg",
+    "title_en": "fig_01_law_table"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/fig_02_arrangements_tree.svg",
+    "title_en": "fig_02_arrangements_tree"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/fig_03_pascal.svg",
+    "title_en": "fig_03_pascal"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/fig_04_total_prob.svg",
+    "title_en": "fig_04_total_prob"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_07/svg/fig_05_d2_hist.svg",
+    "title_en": "fig_05_d2_hist"
+   }
+  ]
+ }
+}

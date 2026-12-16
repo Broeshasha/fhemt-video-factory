@@ -1,0 +1,252 @@
+{
+ "job": {
+  "id": "KEY-3004-M-STU-03",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch04",
+  "module": "3004",
+  "chapter": "chapter_04",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-STU-03",
+  "bac_count": 47,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3004/chapter_04/source.json#chapter.title",
+   "ar": "التزايد المقارن ودراسة الدوال",
+   "en": "Comparative growth and function study"
+  },
+  "skill": {
+   "source_id": "v2/brain/math_ch04.json#skill_cards/M-STU-03",
+   "skill_id": "M-STU-03",
+   "short_title": {
+    "ar": "الدالة المساعدة g",
+    "en": "Auxiliary function g"
+   },
+   "key_idea": {
+    "ar": "ندرس g (المشتقة، الجدول، النهايات)، نثبت وجود α ووحدانيته بمبرهنة القيم المتوسطة والرتابة التامة، ثم نستنتج إشارة g(x). إذا كانت الصغرى موجبة فإن g > 0 دائما.",
+    "en": "Study g (derivative, table, limits), prove α exists and is unique with the IVT and strict monotony, then deduce the sign of g(x). If the minimum is positive, g > 0 everywhere."
+   },
+   "hint": {
+    "ar": "الإشارة تُقرأ من الجدول: قبل وبعد كل صفر.",
+    "en": "Read the sign from the table: before and after each zero."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "g(x) = x − 2 − ln x على ]0;+∞[. ادرس إشارة g(x).",
+     "en": "g(x) = x − 2 − ln x on ]0;+∞[. Study the sign of g(x)."
+    },
+    "steps": [
+     {
+      "ar": "g′(x) = 1 − 1/x: g متناقصة على ]0;1] ومتزايدة على [1;+∞[، و g(1) = −1 < 0.",
+      "en": "g′(x) = 1 − 1/x: g decreases on ]0;1], increases on [1;+∞[, and g(1) = −1 < 0."
+     },
+     {
+      "ar": "g → +∞ عند 0⁺ وعند +∞: على كل جزء رتيب يوجد صفر وحيد، β ∈ ]0,1;0,2[ و α ∈ ]3,1;3,2[.",
+      "en": "g → +∞ at 0⁺ and at +∞: one zero on each monotonic part, β ∈ ]0.1;0.2[ and α ∈ ]3.1;3.2[."
+     }
+    ],
+    "answer": {
+     "ar": "g(x) > 0 على ]0;β[ ∪ ]α;+∞[ و g(x) < 0 على ]β;α[.",
+     "en": "g(x) > 0 on ]0;β[ ∪ ]α;+∞[ and g(x) < 0 on ]β;α[."
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-132",
+    "misconception_id": "MC-MATH-132",
+    "skill_id": "M-STU-03",
+    "mistake": {
+     "ar": "يقرأ إشارة g خطأ من اتجاه تغيرها وصفرها (المتزايدة سالبة قبل صفرها)",
+     "en": "reads the sign of g wrongly from its monotony and its zero (an increasing g is negative before its zero)"
+    },
+    "fix": {
+     "ar": "g متزايدة و g(α) = 0: g < 0 قبل α و g > 0 بعده؛ متناقصة: العكس.",
+     "en": "g increasing and g(α) = 0: g < 0 before α and g > 0 after; decreasing: the other way round."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-133",
+    "misconception_id": "MC-MATH-133",
+    "skill_id": "M-STU-03",
+    "mistake": {
+     "ar": "يظن أن g تنعدم عند قيمتها الصغرى، أو يهمل أن صغرى موجبة تعطي g > 0 دائما",
+     "en": "thinks g vanishes at its minimum, or ignores that a positive minimum gives g > 0 everywhere"
+    },
+    "fix": {
+     "ar": "g(x) ≥ g(α): إذا كانت الصغرى g(α) > 0 فإن g(x) > 0 لكل x ولا تنعدم.",
+     "en": "g(x) ≥ g(α): if the minimum g(α) > 0, then g(x) > 0 for every x and g never vanishes."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-134",
+    "misconception_id": "MC-MATH-134",
+    "skill_id": "M-STU-03",
+    "mistake": {
+     "ar": "لا يرى أن الدالة المساعدة g تُدرس من أجل إشارتها (إشارة f′ أو إشارة فرق)",
+     "en": "does not see that the auxiliary function g is studied for its sign (the sign of f′ or of a difference)"
+    },
+    "fix": {
+     "ar": "الهدف من g هو إشارتها: غالبا f′(x) = g(x)/(موجب).",
+     "en": "The aim of g is its sign: often f′(x) = g(x)/(positive)."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/math/bac_steps.json#3004/count/M-STU-03",
+   "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 47 scored questions use skill M-STU-03, in 17 different years (2008-2026).",
+   "count": 47,
+   "total_scored_questions": 1140,
+   "years_with_skill": 17,
+   "first_year": 2008,
+   "last_year": 2026
+  },
+  "real_bac_item": [
+   {
+    "source_id": "v2/out/3004/chapter_04/practice.json#p_01",
+    "bac_id": null,
+    "source": {
+     "type": "bac",
+     "year": 2026,
+     "session": "june",
+     "stream": "SE",
+     "subject_no": 1,
+     "exercise": 4,
+     "question": "I1",
+     "points": 1.0
+    },
+    "source_line": {},
+    "title": {
+     "ar": "📜 بكالوريا 2026 - علوم تجريبية - الموضوع الأول - التمرين 4 - السؤال I1 - (1 ن)",
+     "en": "📜 Bac 2026 (June) - Experimental Sciences - Subject 1 - Exercise 4 - Question I1 - (1 pts)"
+    },
+    "statement": {
+     "ar": "g الدّالة المعرّفة على ]0;+∞[ بـ: g(x) = 2x − 2 − 4ln x\nالسؤال: ادرس اتّجاه تغيّر الدّالة g وشكّل جدول تغيّراتها.",
+     "en": "g is the function defined on ]0;+∞[ by g(x) = 2x − 2 − 4ln x.\nQuestion: Study the direction of variation of the function g and draw its table of variations."
+    },
+    "parts": [
+     {
+      "points": 1.0,
+      "solution_steps": [
+       {
+        "ar": "g′(x) = (2x − 4)/x وإشارته من إشارة 2x − 4 (لأن x > 0).",
+        "en": "g′(x) = (2x − 4)/x, sign of 2x − 4 (since x > 0)."
+       },
+       {
+        "ar": "g متناقصة تماما على ]0;2] ومتزايدة تماما على [2;+∞[.",
+        "en": "g is strictly decreasing on ]0;2] and strictly increasing on [2;+∞[."
+       },
+       {
+        "ar": "lim_{x→0⁺} g(x) = +∞ ؛ g(x) = x(2 − 2/x − 4(ln x)/x) → +∞ عند +∞ ؛ g(2) = 2 − 4ln2.",
+        "en": "lim_{x→0⁺} g(x) = +∞; g(x) = x(2 − 2/x − 4(ln x)/x) → +∞ at +∞; g(2) = 2 − 4ln2."
+       },
+       {
+        "ar": "📋 الإجابة النموذجية (النص الرسمي): من أجل كلّ x من ]0;+∞[ ، g′(x) = (2x − 4)/x ؛ g متناقصة تماما على ]0;2] ومتزايدة تماما على [2;+∞[ ؛ جدول التغيّرات: x : 0 2 +∞ ؛ g′(x) : − 0 + ؛ g(x) : +∞ ↘ 2 − 4ln2 ↗ +∞",
+        "en": "📋 Official model answer (translated): For every x of ]0;+∞[, g′(x) = (2x − 4)/x; g is strictly decreasing on ]0;2] and strictly increasing on [2;+∞[; table: x : 0 2 +∞ ; g′(x) : − 0 + ; g(x) : +∞ ↘ 2 − 4ln2 ↗ +∞"
+       }
+      ],
+      "final_answer": {
+       "ar": "+∞ ↘ 2 − 4ln2 ↗ +∞",
+       "en": "+∞ ↘ 2 − 4ln2 ↗ +∞"
+      }
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/doc_2008_s2_e4_curve_g.svg",
+    "title_en": "doc_2008_s2_e4_curve_g"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/doc_2013_s1_e4_table.svg",
+    "title_en": "doc_2013_s1_e4_table"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/doc_2025_s2_e4_curve_g.svg",
+    "title_en": "doc_2025_s2_e4_curve_g"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_01_powers.svg",
+    "title_en": "fig_01_powers"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_02_growth.svg",
+    "title_en": "fig_02_growth"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_03_table_g_2026.svg",
+    "title_en": "fig_03_table_g_2026"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_04_sign_g_2026.svg",
+    "title_en": "fig_04_sign_g_2026"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_05_table_f_2026s2.svg",
+    "title_en": "fig_05_table_f_2026s2"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_06_position_2025.svg",
+    "title_en": "fig_06_position_2025"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_07_centre_2026.svg",
+    "title_en": "fig_07_centre_2026"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_08_translation_2010.svg",
+    "title_en": "fig_08_translation_2010"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_09_h_2023.svg",
+    "title_en": "fig_09_h_2023"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_10_curve_2026s1.svg",
+    "title_en": "fig_10_curve_2026s1"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_11_param_2026s1.svg",
+    "title_en": "fig_11_param_2026s1"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_12_curve_2025s2.svg",
+    "title_en": "fig_12_curve_2025s2"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_13_corner_2009.svg",
+    "title_en": "fig_13_corner_2009"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_14_param_2010s2.svg",
+    "title_en": "fig_14_param_2010s2"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_15_param_2025s1.svg",
+    "title_en": "fig_15_param_2025s1"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_16_absf_2013.svg",
+    "title_en": "fig_16_absf_2013"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_17_rectangle.svg",
+    "title_en": "fig_17_rectangle"
+   }
+  ]
+ }
+}

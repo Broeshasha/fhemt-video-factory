@@ -1,0 +1,187 @@
+{
+ "job": {
+  "id": "KEY-3015-M-ARI-11",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch08",
+  "module": "3015",
+  "chapter": "chapter_08",
+  "also_modules": [],
+  "skill": "M-ARI-11",
+  "bac_count": 4,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3015/chapter_08/source.json#chapter.title",
+   "ar": "الأعداد الأولية، المضاعف المشترك الأصغر، مبرهنتا بيزو وغوص",
+   "en": "Arithmetic II: primes, PPCM, Bézout, Gauss, equations ax + by = c"
+  },
+  "skill": {
+   "source_id": "tm/brain/tm_ch08.json#skill_cards/M-ARI-11",
+   "skill_id": "M-ARI-11",
+   "short_title": {
+    "ar": "مبرهنة غوص",
+    "en": "Gauss's theorem"
+   },
+   "key_idea": {
+    "ar": "إذا كان a يقسم bc و PGCD(a ; b) = 1 فإن a يقسم c. لا نطبقها دون شرط الأولية فيما بينهما (6 | 4 × 3 و 6 ∤ 3). إذا قسم a و b العدد n وكانا أوليين فيما بينهما فإن ab يقسم n.",
+    "en": "If a divides bc and PGCD(a ; b) = 1 then a divides c. Never without that condition (6 | 4 × 3 but 6 ∤ 3). If a and b divide n and are coprime, ab divides n."
+   },
+   "hint": {
+    "ar": "تحقق أولا من PGCD = 1.",
+    "en": "Check PGCD = 1 first."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "x و y عددان صحيحان حيث 4x = 9y. عيّن كل الثنائيات (x ; y).",
+     "en": "x and y are integers with 4x = 9y. Find all the pairs (x ; y)."
+    },
+    "steps": [
+     {
+      "ar": "9 يقسم 4x و PGCD(9 ; 4) = 1 ، إذن 9 يقسم x: x = 9k.",
+      "en": "9 divides 4x and PGCD(9 ; 4) = 1, so 9 divides x: x = 9k."
+     },
+     {
+      "ar": "4 × 9k = 9y ⇒ y = 4k.",
+      "en": "4 × 9k = 9y ⇒ y = 4k."
+     }
+    ],
+    "answer": {
+     "ar": "(x ; y) = (9k ; 4k), k ∈ ℤ",
+     "en": "(x ; y) = (9k ; 4k), k ∈ ℤ"
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-356",
+    "misconception_id": "MC-MATH-356",
+    "skill_id": "M-ARI-11",
+    "mistake": {
+     "ar": "يطبق غوص دون التحقق من PGCD(a ; b) = 1 (6 | 4c ⇒ 6 | c) ، أو يرفض استنتاجا صحيحا مع عددين أوليين فيما بينهما",
+     "en": "applies Gauss without checking PGCD(a ; b) = 1 (6 | 4c ⇒ 6 | c), or rejects a correct deduction with coprime numbers"
+    },
+    "fix": {
+     "ar": "غوص: a | bc و PGCD(a ; b) = 1 ⇒ a | c. مثال مضاد: 6 | 4 × 3 و 6 ∤ 3.",
+     "en": "Gauss: a | bc and PGCD(a ; b) = 1 ⇒ a | c. Counterexample: 6 | 4 × 3 but 6 ∤ 3."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-357",
+    "misconception_id": "MC-MATH-357",
+    "skill_id": "M-ARI-11",
+    "mistake": {
+     "ar": "بعد ax = by يستنتج القاسم الخطأ: يقول إن a (معامل x نفسه) يقسم x بدل b ، أو يأخذ c أو جزءا منه",
+     "en": "after ax = by deduces the wrong divisor: says a (the coefficient of x itself) divides x instead of b, or uses c or part of it"
+    },
+    "fix": {
+     "ar": "ax = by مع PGCD(a ; b) = 1: b يقسم ax ، إذن b يقسم x (و a يقسم y).",
+     "en": "ax = by with PGCD(a ; b) = 1: b divides ax, so b divides x (and a divides y)."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-358",
+    "misconception_id": "MC-MATH-358",
+    "skill_id": "M-ARI-11",
+    "mistake": {
+     "ar": "ينسى أن غوص يعطي شرطا لازما فقط: يحتفظ بقيم دون التحقق منها في الشرط الأصلي",
+     "en": "forgets that Gauss gives only a necessary condition: keeps values without checking them in the original condition"
+    },
+    "fix": {
+     "ar": "بعد إيجاد القيم الممكنة نعوّض كل قيمة في الشرط الأصلي ونرفض ما لا يحققه.",
+     "en": "After finding the possible values, put each one back in the original condition and reject those that fail."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-359",
+    "misconception_id": "MC-MATH-359",
+    "skill_id": "M-ARI-11",
+    "mistake": {
+     "ar": "من a | n و b | n (أوليان فيما بينهما) يستنتج a + b | n أو a² | n بدل ab | n",
+     "en": "from a | n and b | n (coprime) deduces a + b | n or a² | n instead of ab | n"
+    },
+    "fix": {
+     "ar": "a | n و b | n و PGCD(a ; b) = 1 ⇒ ab | n (7 و 11 ⇒ 77).",
+     "en": "a | n, b | n and PGCD(a ; b) = 1 ⇒ ab | n (7 and 11 ⇒ 77)."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "tm/brain/math/bac_steps.json#3015/count/M-ARI-11",
+   "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 4 scored questions use skill M-ARI-11, in 4 different years (2021-2025).",
+   "count": 4,
+   "total_scored_questions": 494,
+   "years_with_skill": 4,
+   "first_year": 2021,
+   "last_year": 2025
+  },
+  "real_bac_item": [
+   {
+    "source_id": "tm/out/3015/chapter_08/practice.json#tp_04",
+    "bac_id": null,
+    "source": {
+     "type": "bac",
+     "year": 2021,
+     "session": "june",
+     "stream": "TM",
+     "subject_no": 2,
+     "exercise": 1,
+     "question": "1ب",
+     "points": 0.75
+    },
+    "source_line": {},
+    "title": {
+     "ar": "📜 بكالوريا 2021 - تقني رياضي - الموضوع الثاني - التمرين 1 - السؤال 1ب - (0,75 ن)",
+     "en": "📜 Bac 2021 (June) - Technical Maths stream - Subject 2 - Exercise 1 - Question 1.b - (0.75 pts)"
+    },
+    "statement": {
+     "ar": "نعتبر المعادلة: 13x − 9y = 1 ··· (E) ، ذات المجهول (x;y) حيث x و y عددان صحيحان.\nمعطى: السؤال 1أ: إذا كانت (x;y) حلا لـ (E) فإن x ≡ 7 [9].\nالسؤال: استنتج حلول المعادلة (E)",
+     "en": "We consider the equation: 13x − 9y = 1 ··· (E), with unknown (x;y), where x and y are integers.\nGiven: question 1.a: if (x;y) is a solution of (E) then x ≡ 7 [9].\nQuestion: Deduce the solutions of the equation (E)"
+    },
+    "parts": [
+     {
+      "points": 0.75,
+      "solution_steps": [
+       {
+        "ar": "x = 9k + 7 : 9y = 13(9k + 7) − 1 = 117k + 90 ، أي y = 13k + 10.",
+        "en": "x = 9k + 7: 9y = 13(9k + 7) − 1 = 117k + 90, i.e. y = 13k + 10."
+       },
+       {
+        "ar": "وبالعكس 13(9k + 7) − 9(13k + 10) = 91 − 90 = 1 : (x;y) = (9k + 7 ; 13k + 10) ، k ∈ ℤ. (0,75 ن)",
+        "en": "Conversely 13(9k + 7) − 9(13k + 10) = 91 − 90 = 1: (x;y) = (9k + 7 ; 13k + 10), k ∈ ℤ. (0.75 pt)"
+       },
+       {
+        "ar": "📋 الإجابة النموذجية (النص الرسمي): الحلول هي الثنائيات (x;y) حيث: (x;y) = (9k + 7;13k + 10) ، k ∈ ℤ",
+        "en": "📋 Official model answer (translated): The solutions are the pairs (x;y) where: (x;y) = (9k + 7;13k + 10), k ∈ ℤ"
+       }
+      ],
+      "final_answer": {
+       "ar": "(x;y) = (9k + 7 ; 13k + 10) ، k ∈ ℤ",
+       "en": "(x;y) = (9k + 7 ; 13k + 10), k ∈ ℤ"
+      }
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "figure_id": "tm/out/3015/chapter_08/svg/fig_01_factor_tree_7832.svg",
+    "title_en": "fig_01_factor_tree_7832"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_08/svg/fig_03_pgcd_ppcm_1000_480.svg",
+    "title_en": "fig_03_pgcd_ppcm_1000_480"
+   }
+  ]
+ }
+}

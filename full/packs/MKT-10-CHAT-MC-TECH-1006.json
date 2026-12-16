@@ -1,0 +1,138 @@
+{
+ "job": {
+  "id": "MKT-10-CHAT-MC-TECH-1006",
+  "kind": "mkt_chat",
+  "subject": "tech",
+  "batch": "tm/civ_ch05",
+  "module": "3016",
+  "chapter": "chapter_05",
+  "misconception": "MC-TECH-1006",
+  "styles": [
+   "chat",
+   "kinetic",
+   "whiteboard"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   15,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3016/chapter_05/source.json#chapter.title",
+   "ar": "الخرسانة المسلحة: الشدّاد والعمود",
+   "en": "Reinforced concrete (BAEL): ties and columns"
+  },
+  "misconception": {
+   "source_id": "tm/brain/misconceptions/tech.json#MC-TECH-1006",
+   "misconception_id": "MC-TECH-1006",
+   "skill_id": "T-CIV-05-05",
+   "mistake": {
+    "ar": "ينسى ×10⁴ (من m² إلى cm²) أو يخطئ في قوة العشرة عند A = N/σ",
+    "en": "Forgets ×10⁴ (m² to cm²) or uses a wrong power of ten in A = N/σ"
+   },
+   "fix": {
+    "ar": "MN/MPa = m² ؛ 1 m² = 10⁴ cm² ؛ 1 MPa = 10 daN/cm²",
+    "en": "MN/MPa = m²; 1 m² = 10⁴ cm²; 1 MPa = 10 daN/cm²"
+   }
+  },
+  "skill": {
+   "source_id": "tm/brain/civ_ch05.json#skill_cards/T-CIV-05-05",
+   "skill_id": "T-CIV-05-05",
+   "short_title": {
+    "ar": "الوحدات في التسليح",
+    "en": "Units for steel sections"
+   },
+   "key_idea": {
+    "ar": "A = N/σ: بالـ MN و MPa تخرج A بالـ m² فنضرب في 10⁴ لنحصل على cm². أو بالـ daN و daN/cm² مباشرة (1 MPa = 10 daN/cm²، 1 kN = 100 daN). في عدم الهشاشة نفس الوحدات في الطرفين.",
+    "en": "A = N/σ: in MN and MPa, A comes out in m², so multiply by 10⁴ for cm². Or in daN and daN/cm² directly (1 MPa = 10 daN/cm², 1 kN = 100 daN). In non-fragility use the same units on both sides."
+   },
+   "hint": {
+    "ar": "MN/MPa = m² و 1 m² = 10⁴ cm².",
+    "en": "MN/MPa = m² and 1 m² = 10⁴ cm²."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "Nu = 0.42 MN و fsu = 347.83 MPa. أوجد Au بالـ cm².",
+     "en": "Nu = 0.42 MN and fsu = 347.83 MPa. Find Au in cm²."
+    },
+    "steps": [
+     {
+      "ar": "Au = 0.42/347.83 m²",
+      "en": "Au = 0.42/347.83 m²"
+     },
+     {
+      "ar": "× 10⁴ ⇒ 0.42×10⁴/347.83",
+      "en": "× 10⁴ ⇒ 0.42×10⁴/347.83"
+     }
+    ],
+    "answer": {
+     "ar": "Au = 12.08 cm²",
+     "en": "Au = 12.08 cm²"
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "tm/out/3016/chapter_05/extras.json#q_e01",
+    "real_bac": false,
+    "prompt": {
+     "ar": "بأي وحدة يساوي 1 MPa بالضبط؟",
+     "en": "Which unit equals exactly 1 MPa?"
+    },
+    "options": {
+     "ar": [
+      "1 MN/m²",
+      "1 kN/m²",
+      "1 MN/cm²"
+     ],
+     "en": [
+      "1 MN/m²",
+      "1 kN/m²",
+      "1 MN/cm²"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     2,
+     1
+    ],
+    "explanation": {
+     "ar": "1 MPa = 10⁶ N/m² = 1 MN/m² = 1 N/mm².",
+     "en": "1 MPa = 10⁶ N/m² = 1 MN/m² = 1 N/mm²."
+    }
+   },
+   {
+    "source_id": "tm/out/3016/chapter_05/extras.json#q_e03",
+    "real_bac": false,
+    "prompt": {
+     "ar": "Nu = 0.42 MN و fsu = 347.83 MPa. ما Au بالـ cm²؟",
+     "en": "Nu = 0.42 MN and fsu = 347.83 MPa. What is Au in cm²?"
+    },
+    "options": {
+     "ar": [
+      "120.75 cm²",
+      "0.0012 cm²",
+      "12.08 cm²"
+     ],
+     "en": [
+      "120.75 cm²",
+      "0.0012 cm²",
+      "12.08 cm²"
+     ]
+    },
+    "correct_index": 2,
+    "wrong_index_with_this_mistake": [
+     1,
+     0
+    ],
+    "explanation": {
+     "ar": "Au = 0.42×10⁴/347.83 = 12.08 cm² (MN/MPa يعطي m²).",
+     "en": "Au = 0.42×10⁴/347.83 = 12.08 cm² (MN/MPa gives m²)."
+    }
+   }
+  ],
+  "bac_fact": null
+ }
+}

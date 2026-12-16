@@ -1,0 +1,225 @@
+{
+ "job": {
+  "id": "KEY-3004-M-SEQ-09",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch05",
+  "module": "3004",
+  "chapter": "chapter_05",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-SEQ-09",
+  "bac_count": 43,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3004/chapter_05/source.json#chapter.title",
+   "ar": "المتتاليات العددية",
+   "en": "Numerical sequences"
+  },
+  "skill": {
+   "source_id": "v2/brain/math_ch05.json#skill_cards/M-SEQ-09",
+   "skill_id": "M-SEQ-09",
+   "short_title": {
+    "ar": "المجاميع والجداءات",
+    "en": "Sums and products"
+   },
+   "key_idea": {
+    "ar": "عدد الحدود = الأخير − الأول + 1. مجموع حسابي = (عدد الحدود/2)(الأول + الأخير). مجموع هندسي = الأول × (1 − q^{عدد الحدود})/(1 − q). مجموع ln = ln الجداء؛ جداء أسيات = أسية المجموع.",
+    "en": "Number of terms = last − first + 1. Arithmetic sum = (number/2)(first + last). Geometric sum = first × (1 − q^{number})/(1 − q). A sum of ln = ln of the product; a product of exponentials = exponential of the sum."
+   },
+   "hint": {
+    "ar": "عدّ الحدود أولا.",
+    "en": "Count the terms first."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "احسب S = 2 + 6 + 18 + ⋯ + 2 × 3⁵.",
+     "en": "Compute S = 2 + 6 + 18 + ⋯ + 2 × 3⁵."
+    },
+    "steps": [
+     {
+      "ar": "هندسية أساسها 3 وحدها الأول 2، من 2 × 3⁰ إلى 2 × 3⁵: 6 حدود.",
+      "en": "Geometric with ratio 3 and first term 2, from 2 × 3⁰ to 2 × 3⁵: 6 terms."
+     },
+     {
+      "ar": "S = 2 × (1 − 3⁶)/(1 − 3) = 3⁶ − 1.",
+      "en": "S = 2 × (1 − 3⁶)/(1 − 3) = 3⁶ − 1."
+     }
+    ],
+    "answer": {
+     "ar": "S = 728.",
+     "en": "S = 728."
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-175",
+    "misconception_id": "MC-MATH-175",
+    "skill_id": "M-SEQ-09",
+    "mistake": {
+     "ar": "يخطئ في عدد حدود مجموع (الأخير − الأول دون + 1)",
+     "en": "miscounts the terms of a sum (last − first, without + 1)"
+    },
+    "fix": {
+     "ar": "عدد الحدود = دليل الأخير − دليل الأول + 1؛ u₀ + ⋯ + uₙ فيه n + 1 حدا.",
+     "en": "Number of terms = last index − first index + 1; u₀ + ⋯ + uₙ has n + 1 terms."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-176",
+    "misconception_id": "MC-MATH-176",
+    "skill_id": "M-SEQ-09",
+    "mistake": {
+     "ar": "يستعمل صيغة خاطئة لمجموع حسابي (ينسى القسمة على 2 أو يخطئ في الأول والأخير)",
+     "en": "uses a wrong arithmetic-sum formula (forgets to divide by 2 or uses the wrong first / last term)"
+    },
+    "fix": {
+     "ar": "المجموع = (عدد الحدود/2)(الأول + الأخير)، مثلا 1 + ⋯ + n = n(n + 1)/2.",
+     "en": "Sum = (number of terms/2)(first + last), e.g. 1 + ⋯ + n = n(n + 1)/2."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-177",
+    "misconception_id": "MC-MATH-177",
+    "skill_id": "M-SEQ-09",
+    "mistake": {
+     "ar": "يحوّل مجموع لوغاريتمات خطأ (ln المجموع، أو يحتفظ بحد واحد)",
+     "en": "turns a sum of logarithms into the wrong thing (ln of the sum, or keeps one term only)"
+    },
+    "fix": {
+     "ar": "ln a + ln b = ln(ab): مجموع اللوغاريتمات هو ln الجداء.",
+     "en": "ln a + ln b = ln(ab): a sum of ln is the ln of the product."
+    }
+   },
+   {
+    "source_id": "v2/brain/misconceptions/math.json#MC-MATH-178",
+    "misconception_id": "MC-MATH-178",
+    "skill_id": "M-SEQ-09",
+    "mistake": {
+     "ar": "يحسب جداء عوامل متساوية أو قوى خطأ (يضرب الأسس بدل جمعها، أو يخطئ في عدد العوامل)",
+     "en": "computes a product of equal factors or of powers wrongly (multiplies the exponents instead of adding them, or miscounts the factors)"
+    },
+    "fix": {
+     "ar": "a × a × ⋯ (k عاملا) = aᵏ؛ و 2⁰ × 2¹ × ⋯ × 2ⁿ = 2^{0 + 1 + ⋯ + n}.",
+     "en": "a × a × ⋯ (k factors) = aᵏ; 2⁰ × 2¹ × ⋯ × 2ⁿ = 2^{0 + 1 + ⋯ + n}."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/math/bac_steps.json#3004/count/M-SEQ-09",
+   "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 43 scored questions use skill M-SEQ-09, in 17 different years (2009-2026).",
+   "count": 43,
+   "total_scored_questions": 1140,
+   "years_with_skill": 17,
+   "first_year": 2009,
+   "last_year": 2026
+  },
+  "real_bac_item": [
+   {
+    "source_id": "v2/out/3004/chapter_05/practice.json#p_08",
+    "bac_id": null,
+    "source": {
+     "type": "bac",
+     "year": 2021,
+     "session": "june",
+     "stream": "SE",
+     "subject_no": 1,
+     "exercise": 3,
+     "question": "2ب",
+     "points": 1
+    },
+    "source_line": {},
+    "title": {
+     "ar": "📜 بكالوريا 2021 - علوم تجريبية - الموضوع الأول - التمرين 3 - السؤال 2ب - (1 ن)",
+     "en": "📜 Bac 2021 (June) - Experimental Sciences - Subject 1 - Exercise 3 - Question 2b - (1 pts)"
+    },
+    "statement": {
+     "ar": "المتتالية العددية (uₙ) معرّفة على ℕ بـ: uₙ = −4n + 3\nمن أجل كلّ عدد طبيعي n نضع: Sₙ = u₀ + u₁ + ⋯ + uₙ\nبيّن أنّه من أجل كلّ عدد طبيعي n : Sₙ = −2n² + n + 3\nالسؤال: عيّن قيمة العدد الطبيعي n حيث: Sₙ = −30132",
+     "en": "uₙ = −4n + 3 and Sₙ = u₀ + u₁ + ⋯ + uₙ = −2n² + n + 3.\nQuestion: Find the natural number n such that Sₙ = −30132."
+    },
+    "parts": [
+     {
+      "points": 1,
+      "solution_steps": [
+       {
+        "ar": "−2n² + n + 3 = −30132 ⇔ 2n² − n − 30135 = 0.",
+        "en": "−2n² + n + 3 = −30132 ⇔ 2n² − n − 30135 = 0."
+       },
+       {
+        "ar": "Δ = 1 + 8 × 30135 = 241081 = 491² ؛ n = (1 + 491)/4 = 123 (الحل الآخر سالب مرفوض).",
+        "en": "Δ = 1 + 8 × 30135 = 241081 = 491²; n = (1 + 491)/4 = 123 (the other root is negative, rejected)."
+       },
+       {
+        "ar": "📋 الإجابة النموذجية (النص الرسمي): تعيين قيمة العدد الطبيعي n حيث: Sₙ = −30132 : n = 123",
+        "en": "📋 Official model answer (translated): Finding the natural number n with Sₙ = −30132: n = 123"
+       }
+      ],
+      "final_answer": {
+       "ar": "n = 123",
+       "en": "n = 123"
+      }
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/doc_2022_s1_e3_lines.svg",
+    "title_en": "doc_2022_s1_e3_lines"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/doc_2025_s1_e2_curve.svg",
+    "title_en": "doc_2025_s1_e2_curve"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/doc_2026_s2_e3_curve.svg",
+    "title_en": "doc_2026_s2_e3_curve"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/fig_01_cobweb_2026s1.svg",
+    "title_en": "fig_01_cobweb_2026s1"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/fig_02_cobweb_2008.svg",
+    "title_en": "fig_02_cobweb_2008"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/fig_03_cobweb_2022.svg",
+    "title_en": "fig_03_cobweb_2022"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/fig_05_arith_geom.svg",
+    "title_en": "fig_05_arith_geom"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/fig_06_dominoes.svg",
+    "title_en": "fig_06_dominoes"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/fig_07_qn.svg",
+    "title_en": "fig_07_qn"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/fig_08_adjacent.svg",
+    "title_en": "fig_08_adjacent"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_05/svg/fig_11_cobweb_2025.svg",
+    "title_en": "fig_11_cobweb_2025"
+   }
+  ]
+ }
+}

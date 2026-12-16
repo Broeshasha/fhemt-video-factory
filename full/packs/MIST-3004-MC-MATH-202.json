@@ -1,0 +1,198 @@
+{
+ "job": {
+  "id": "MIST-3004-MC-MATH-202",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "v2/math_ch06",
+  "module": "3004",
+  "chapter": "chapter_06",
+  "also_modules": [
+   "3014"
+  ],
+  "misconception": "MC-MATH-202",
+  "quiz_options_using_it": 14,
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3004/chapter_06/source.json#chapter.title",
+   "ar": "الدوال الأصلية والحساب التكاملي",
+   "en": "Primitives and integral calculus"
+  },
+  "misconception": {
+   "source_id": "v2/brain/misconceptions/math.json#MC-MATH-202",
+   "misconception_id": "MC-MATH-202",
+   "skill_id": "M-INT-10",
+   "mistake": {
+    "ar": "ينسى π أو المربع في V = ∫ₐᵇ π[f(x)]²dx، أو يستعمل 2π∫f",
+    "en": "forgets π or the square in V = ∫ₐᵇ π[f(x)]²dx, or uses 2π∫f"
+   },
+   "fix": {
+    "ar": "كل مقطع قرص نصف قطره f(x) ومساحته π[f(x)]²: V = ∫ₐᵇ π[f(x)]²dx.",
+    "en": "Each cross-section is a disc of radius f(x) and area π[f(x)]²: V = ∫ₐᵇ π[f(x)]²dx."
+   }
+  },
+  "skill": {
+   "source_id": "v2/brain/math_ch06.json#skill_cards/M-INT-10",
+   "skill_id": "M-INT-10",
+   "short_title": {
+    "ar": "الحجم الدوراني",
+    "en": "Volume of revolution"
+   },
+   "key_idea": {
+    "ar": "دوران الحيز تحت y = f(x) على [a;b] حول محور الفواصل يعطي مجسما حجمه V = ∫ₐᵇ π[f(x)]²dx (وحدة حجوم). المسافة المقطوعة بسرعة v > 0 هي ∫ v(t)dt.",
+    "en": "Turning the region under y = f(x) on [a;b] around the x-axis gives a solid of volume V = ∫ₐᵇ π[f(x)]²dx (volume units). The distance travelled at speed v > 0 is ∫ v(t)dt."
+   },
+   "hint": {
+    "ar": "ربّع f قبل أن تكامل، ولا تنس π.",
+    "en": "Square f before integrating, and do not forget π."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "الحيز تحت y = eˣ على [0;1] يدور حول محور الفواصل. احسب الحجم.",
+     "en": "The region under y = eˣ on [0;1] turns around the x-axis. Compute the volume."
+    },
+    "steps": [
+     {
+      "ar": "V = ∫₀¹ π(eˣ)²dx = π∫₀¹ e^{2x}dx.",
+      "en": "V = ∫₀¹ π(eˣ)²dx = π∫₀¹ e^{2x}dx."
+     },
+     {
+      "ar": "= π[(1/2)e^{2x}]₀¹ = (π/2)(e² − 1).",
+      "en": "= π[(1/2)e^{2x}]₀¹ = (π/2)(e² − 1)."
+     }
+    ],
+    "answer": {
+     "ar": "V = π(e² − 1)/2 وحدة حجوم.",
+     "en": "V = π(e² − 1)/2 volume units."
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "v2/out/3004/chapter_06/extras.json#q_022",
+    "real_bac": false,
+    "prompt": {
+     "ar": "الحيز تحت المستقيم y = (2/3)x على [0;3] يدور حول محور الفواصل. حجم المجسم الناتج:",
+     "en": "The region under the line y = (2/3)x on [0;3] turns around the x-axis. The volume of the solid:"
+    },
+    "options": {
+     "ar": [
+      "4π",
+      "2π",
+      "6π",
+      "π"
+     ],
+     "en": [
+      "4π",
+      "2π",
+      "6π",
+      "π"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     1,
+     2,
+     3
+    ],
+    "explanation": {
+     "ar": "∫₀³ π(4x²/9)dx = 4π (مخروط r = 2 ، h = 3).",
+     "en": "∫₀³ π(4x²/9)dx = 4π (cone r = 2, h = 3)."
+    }
+   },
+   {
+    "source_id": "v2/out/3004/chapter_06/extras.json#q_e13",
+    "real_bac": false,
+    "prompt": {
+     "ar": "الحيز تحت y = 1 على [0;2] يدور حول محور الفواصل. حجم المجسم (وحدة حجوم):",
+     "en": "The region under y = 1 on [0;2] turns around the x-axis. The volume (volume units):"
+    },
+    "options": {
+     "ar": [
+      "4π",
+      "2",
+      "2π",
+      "π"
+     ],
+     "en": [
+      "4π",
+      "2",
+      "2π",
+      "π"
+     ]
+    },
+    "correct_index": 2,
+    "wrong_index_with_this_mistake": [
+     3,
+     0,
+     1
+    ],
+    "explanation": {
+     "ar": "V = ∫₀² π × 1² dx = 2π (أسطوانة).",
+     "en": "V = ∫₀² π × 1² dx = 2π (a cylinder)."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/math/bac_steps.json#3004/count/M-INT-10",
+   "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 0 scored questions use skill M-INT-10.",
+   "count": 0,
+   "total_scored_questions": 1140,
+   "years_with_skill": 0,
+   "first_year": null,
+   "last_year": null
+  },
+  "figures": [
+   {
+    "figure_id": "v2/out/3004/chapter_06/svg/fig_01_family.svg",
+    "title_en": "fig_01_family"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_06/svg/fig_02_area_def.svg",
+    "title_en": "fig_02_area_def"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_06/svg/fig_03_signed.svg",
+    "title_en": "fig_03_signed"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_06/svg/fig_04_2024s1.svg",
+    "title_en": "fig_04_2024s1"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_06/svg/fig_05_2011s2.svg",
+    "title_en": "fig_05_2011s2"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_06/svg/fig_06_2016s1.svg",
+    "title_en": "fig_06_2016s1"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_06/svg/fig_07_mean.svg",
+    "title_en": "fig_07_mean"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_06/svg/fig_08_revolution.svg",
+    "title_en": "fig_08_revolution"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_06/svg/fig_09_2026s2.svg",
+    "title_en": "fig_09_2026s2"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_06/svg/fig_10_2016s2.svg",
+    "title_en": "fig_10_2016s2"
+   }
+  ]
+ }
+}

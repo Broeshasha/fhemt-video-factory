@@ -1,0 +1,242 @@
+{
+ "job": {
+  "id": "MIST-3016-MC-TECH-0100",
+  "kind": "mistake",
+  "subject": "tech",
+  "batch": "tm/civ_ch03",
+  "module": "3016",
+  "chapter": "chapter_03",
+  "also_modules": [],
+  "misconception": "MC-TECH-0100",
+  "quiz_options_using_it": 7,
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "kinetic"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3016/chapter_03/source.json#chapter.title",
+   "ar": "الأنظمة المثلثة",
+   "en": "Triangulated systems (trusses)"
+  },
+  "misconception": {
+   "source_id": "tm/brain/misconceptions/tech.json#MC-TECH-0100",
+   "misconception_id": "MC-TECH-0100",
+   "skill_id": "T-CIV-03-01",
+   "mistake": {
+    "ar": "يظن أن قضبان النظام المثلثي تنحني أو أن الحمولات تطبق بين العقد",
+    "en": "Thinks truss bars bend or that the loads act between the nodes"
+   },
+   "fix": {
+    "ar": "عقد مفصلية وحمولات في العقد: كل قضيب مشدود أو مضغوط فقط",
+    "en": "Pinned nodes, loads at the nodes: each bar is only in tension or compression"
+   }
+  },
+  "skill": {
+   "source_id": "tm/brain/civ_ch03.json#skill_cards/T-CIV-03-01",
+   "skill_id": "T-CIV-03-01",
+   "short_title": {
+    "ar": "النظام المثلثي و b = 2n − 3",
+    "en": "Trusses and b = 2n − 3"
+   },
+   "key_idea": {
+    "ar": "قضبان مستقيمة وعقد مفصلية وحمولات في العقد: كل قضيب مشدود أو مضغوط فقط. على مسند مزدوج ومسند بسيط يكون النظام محددا سكونيا إذا كان b = 2n − 3؛ أكثر: فوق سكوني، أقل: غير مستقر.",
+    "en": "Straight bars, pinned nodes, loads at the nodes: each bar is only in tension or compression. On a pin and a roller the truss is statically determinate when b = 2n − 3; more bars: indeterminate, fewer: unstable."
+   },
+   "hint": {
+    "ar": "عد كل العقد بما فيها عقد المساند.",
+    "en": "Count all the nodes, support nodes included."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "نظام بـ 9 عقد و 15 قضيبا. هل هو محدد سكونيا؟",
+     "en": "A truss with 9 nodes and 15 bars. Is it statically determinate?"
+    },
+    "steps": [
+     {
+      "ar": "2n − 3 = 2×9 − 3 = 15",
+      "en": "2n − 3 = 2×9 − 3 = 15"
+     },
+     {
+      "ar": "b = 15 = 2n − 3",
+      "en": "b = 15 = 2n − 3"
+     }
+    ],
+    "answer": {
+     "ar": "نعم، محدد سكونيا",
+     "en": "Yes, statically determinate"
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "tm/out/3016/chapter_03/extras.json#q_a01",
+    "real_bac": false,
+    "prompt": {
+     "ar": "ما النظام المثلثي في الهندسة المدنية؟",
+     "en": "What is a triangulated system (truss) in civil engineering?"
+    },
+    "options": {
+     "ar": [
+      "رافدة واحدة على مسندين تعمل بالانحناء",
+      "قضبان مستقيمة تلتقي في عقد وتشكل مثلثات غير قابلة للتشوه",
+      "هيكل بعقد ملحومة صلبة تنقل العزوم"
+     ],
+     "en": [
+      "A single beam on two supports working in bending",
+      "Straight bars meeting at nodes and forming triangles that cannot change shape",
+      "A frame with rigid welded joints that transmit moments"
+     ]
+    },
+    "correct_index": 1,
+    "wrong_index_with_this_mistake": [
+     0,
+     2
+    ],
+    "explanation": {
+     "ar": "النظام المثلثي: قضبان وعقد مفصلية تشكل مثلثات.",
+     "en": "A truss: bars and pinned nodes forming triangles."
+    }
+   },
+   {
+    "source_id": "tm/out/3016/chapter_03/extras.json#q_a02",
+    "real_bac": false,
+    "prompt": {
+     "ar": "حسب فرضيات حساب النظام المثلثي، أين تطبق الحمولات؟",
+     "en": "According to the truss hypotheses, where do the loads act?"
+    },
+    "options": {
+     "ar": [
+      "موزعة على طول القضبان",
+      "في العقد فقط",
+      "في منتصف القضبان"
+     ],
+     "en": [
+      "Spread along the bars",
+      "At the nodes only",
+      "At the middle of the bars"
+     ]
+    },
+    "correct_index": 1,
+    "wrong_index_with_this_mistake": [
+     2,
+     0
+    ],
+    "explanation": {
+     "ar": "الحمولات في العقد ووزن القضبان مهمل، فلا ينحني أي قضيب.",
+     "en": "Loads at the nodes and the bars' weight neglected, so no bar bends."
+    }
+   }
+  ],
+  "bac_fact": null,
+  "figures": [
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2018_s2_a2_fig2.svg",
+    "title_en": "civ_2018_s2_a2_fig2"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2018_s2_a2_tab.svg",
+    "title_en": "civ_2018_s2_a2_tab"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2019_s2_a2_fig2.svg",
+    "title_en": "civ_2019_s2_a2_fig2"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2019_s2_a2_tab.svg",
+    "title_en": "civ_2019_s2_a2_tab"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2020_s2_a1_fig1.svg",
+    "title_en": "civ_2020_s2_a1_fig1"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2020_s2_a1_tab.svg",
+    "title_en": "civ_2020_s2_a1_tab"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2021_s1_a1_fig1.svg",
+    "title_en": "civ_2021_s1_a1_fig1"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2021_s1_a1_tab.svg",
+    "title_en": "civ_2021_s1_a1_tab"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2022_s2_a1_fig1.svg",
+    "title_en": "civ_2022_s2_a1_fig1"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2022_s2_a1_tab.svg",
+    "title_en": "civ_2022_s2_a1_tab"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2023_s1_a1_fig2.svg",
+    "title_en": "civ_2023_s1_a1_fig2"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2023_s1_a1_tab.svg",
+    "title_en": "civ_2023_s1_a1_tab"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2024_s1_a2_fig3.svg",
+    "title_en": "civ_2024_s1_a2_fig3"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2024_s1_a2_tab.svg",
+    "title_en": "civ_2024_s1_a2_tab"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2025_s2_a1_fig1.svg",
+    "title_en": "civ_2025_s2_a1_fig1"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2025_s2_a1_tab.svg",
+    "title_en": "civ_2025_s2_a1_tab"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2026_s2_a1_fig1.svg",
+    "title_en": "civ_2026_s2_a1_fig1"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_2026_s2_a1_tab.svg",
+    "title_en": "civ_2026_s2_a1_tab"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_ch03_bolt.svg",
+    "title_en": "civ_ch03_bolt"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_ch03_geom.svg",
+    "title_en": "civ_ch03_geom"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_ch03_joint.svg",
+    "title_en": "civ_ch03_joint"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_ch03_parts.svg",
+    "title_en": "civ_ch03_parts"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_ch03_ps1.svg",
+    "title_en": "civ_ch03_ps1"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_ch03_reac.svg",
+    "title_en": "civ_ch03_reac"
+   },
+   {
+    "figure_id": "tm/out/3016/chapter_03/svg/civ_ch03_zero.svg",
+    "title_en": "civ_ch03_zero"
+   }
+  ]
+ }
+}

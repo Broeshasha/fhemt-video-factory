@@ -1,0 +1,211 @@
+{
+ "job": {
+  "id": "MIST-3002-MC-PHY-016",
+  "kind": "mistake",
+  "subject": "phy",
+  "batch": "v2/phy_ch01",
+  "module": "3002",
+  "chapter": "chapter_01",
+  "also_modules": [
+   "3012"
+  ],
+  "misconception": "MC-PHY-016",
+  "quiz_options_using_it": 11,
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "kinetic"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3002/chapter_01/source.json#chapter.title",
+   "ar": "دراسة تحولات نووية",
+   "en": "Nuclear transformations"
+  },
+  "misconception": {
+   "source_id": "v2/brain/misconceptions/phy.json#MC-PHY-016",
+   "misconception_id": "MC-PHY-016",
+   "skill_id": "P-NUC-05",
+   "mistake": {
+    "ar": "يعامل التناقص كأنه خطي (متناسب مع الزمن) لا أسي",
+    "en": "treats the decay as linear, not exponential"
+   },
+   "fix": {
+    "ar": "كل t½ يُقسم العدد على 2: بعد n نصف عمر يبقى N₀/2ⁿ.",
+    "en": "Each t½ divides by 2: after n half-lives N₀/2ⁿ remains."
+   }
+  },
+  "skill": {
+   "source_id": "v2/brain/phy_ch01.json#skill_cards/P-NUC-05",
+   "skill_id": "P-NUC-05",
+   "short_title": {
+    "ar": "زمن نصف العمر",
+    "en": "Half-life"
+   },
+   "key_idea": {
+    "ar": "t½ هو الزمن الذي يتفكك خلاله نصف الأنوية: t½ = ln2/λ = 0,693 τ. بعد n نصف عمر يبقى N₀/2ⁿ. حوّل λ إلى s⁻¹ عند الحاجة.",
+    "en": "t½ is the time for half of the nuclei to decay: t½ = ln2/λ = 0.693 τ. After n half-lives N₀/2ⁿ remains. Convert λ to s⁻¹ when needed."
+   },
+   "hint": {
+    "ar": "ln2 في البسط: t½ = ln2/λ، و t½ أصغر من τ.",
+    "en": "ln2 on top: t½ = ln2/λ, and t½ is smaller than τ."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "λ = 0,0693 لكل يوم. احسب t½، ثم ما يبقى من 800 نواة بعد 30 يوما.",
+     "en": "λ = 0.0693 per day. Find t½, then what is left of 800 nuclei after 30 days."
+    },
+    "steps": [
+     {
+      "ar": "t½ = 0,693/0,0693 = 10 أيام.",
+      "en": "t½ = 0.693/0.0693 = 10 days."
+     },
+     {
+      "ar": "30 يوما = 3 t½: يبقى 800/2³ = 100.",
+      "en": "30 days = 3 t½: 800/2³ = 100 remain."
+     }
+    ],
+    "answer": {
+     "ar": "t½ = 10 أيام، يبقى 100 نواة",
+     "en": "t½ = 10 days, 100 nuclei remain"
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "v2/out/3002/chapter_01/extras.json#q_013",
+    "real_bac": false,
+    "prompt": {
+     "ar": "تفكك 99 % من الأنوية الابتدائية لعينة مشعة. المدة الزمنية اللازمة لذلك هي:",
+     "en": "99 % of the initial nuclei of a radioactive sample have decayed. The time needed is:"
+    },
+    "options": {
+     "ar": [
+      "\\(6{,}64\\,t_{1/2}\\)",
+      "\\(0{,}01\\,t_{1/2}\\)",
+      "\\(99\\,t_{1/2}\\)"
+     ],
+     "en": [
+      "6.64 t1/2",
+      "0.01 t1/2",
+      "99 t1/2"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     1,
+     2
+    ],
+    "explanation": {
+     "ar": "يبقى 1 %: \\(t = t_{1/2}\\ln 100/\\ln 2 = 6{,}64\\,t_{1/2}\\) (بكالوريا 2019).",
+     "en": "1 % remains: t = t1/2 ln100/ln2 = 6.64 t1/2 (bac 2019)."
+    }
+   },
+   {
+    "source_id": "v2/out/3002/chapter_01/extras.json#q_014",
+    "real_bac": false,
+    "prompt": {
+     "ar": "زمن نصف عمر الكربون 14 هو \\(t_{1/2} = 5730\\) سنة، وبقي في عينة 25 % من الكربون 14 الابتدائي. عمر العينة:",
+     "en": "Carbon 14 has a half-life t1/2 = 5730 years, and 25 % of the initial carbon 14 of a sample remains. The age of the sample is:"
+    },
+    "options": {
+     "ar": [
+      "11 460 سنة",
+      "1 432,5 سنة",
+      "4 297,5 سنة"
+     ],
+     "en": [
+      "11 460 years",
+      "1 432.5 years",
+      "4 297.5 years"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     1
+    ],
+    "explanation": {
+     "ar": "25 % = ربع = \\(2\\,t_{1/2}\\). القيمة 1432,5 ضربت في 0,25 بدل استعمال اللوغاريتم.",
+     "en": "25 % = a quarter = 2 t1/2. 1432.5 multiplies by 0.25 instead of using the log."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/phy/bac_steps.json#3002/count/P-NUC-05",
+   "fact_en": "In our index of real bac papers for module 3002 (SE Physics, 2008-2026, 1327 scored questions in total), 34 scored questions use skill P-NUC-05, in 16 different years (2008-2026).",
+   "count": 34,
+   "total_scored_questions": 1327,
+   "years_with_skill": 16,
+   "first_year": 2008,
+   "last_year": 2026
+  },
+  "figures": [
+   {
+    "figure_id": "v2/out/3002/chapter_01/svg/ch01_aston.svg",
+    "title_en": "ch01_aston"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_01/svg/ch01_bac2014_aston.svg",
+    "title_en": "ch01_bac2014_aston"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_01/svg/ch01_bac2015_aston.svg",
+    "title_en": "ch01_bac2015_aston"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_01/svg/ch01_bac2016_ratio.svg",
+    "title_en": "ch01_bac2016_ratio"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_01/svg/ch01_bac2020_table.svg",
+    "title_en": "ch01_bac2020_table"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_01/svg/ch01_bac2023_table.svg",
+    "title_en": "ch01_bac2023_table"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_01/svg/ch01_balance.svg",
+    "title_en": "ch01_balance"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_01/svg/ch01_chain.svg",
+    "title_en": "ch01_chain"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_01/svg/ch01_dating.svg",
+    "title_en": "ch01_dating"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_01/svg/ch01_decay.svg",
+    "title_en": "ch01_decay"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_01/svg/ch01_ladder.svg",
+    "title_en": "ch01_ladder"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_01/svg/ch01_lnA.svg",
+    "title_en": "ch01_lnA"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_01/svg/ch01_moves.svg",
+    "title_en": "ch01_moves"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_01/svg/ch01_nucleus.svg",
+    "title_en": "ch01_nucleus"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_01/svg/ch01_segre.svg",
+    "title_en": "ch01_segre"
+   }
+  ]
+ }
+}

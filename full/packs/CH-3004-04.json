@@ -1,0 +1,465 @@
+{
+ "job": {
+  "id": "CH-3004-04",
+  "kind": "chapter",
+  "subject": "math",
+  "batch": "v2/math_ch04",
+  "module": "3004",
+  "chapter": "chapter_04",
+  "also_modules": [
+   "3014"
+  ],
+  "example_skill": "M-STU-05",
+  "styles": [
+   "big_numbers",
+   "kinetic",
+   "math_motion"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   120
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3004/chapter_04/source.json#chapter.title",
+   "ar": "التزايد المقارن ودراسة الدوال",
+   "en": "Comparative growth and function study"
+  },
+  "chapter_short_title": {
+   "ar": "التزايد المقارن ودراسة دالة",
+   "en": "Growth & function study"
+  },
+  "skills_in_programme_order": [
+   {
+    "source_id": "v2/brain/math_ch04.json#skill_cards/M-STU-01",
+    "skill_id": "M-STU-01",
+    "short_title": {
+     "ar": "الدوال القوى",
+     "en": "Power functions"
+    },
+    "key_idea": {
+     "ar": "من أجل a > 0: a^b = e^{b ln a} و ⁿ√a = a^{1/n}. الدالة x ↦ x^α على ]0;+∞[ مشتقتها αx^{α−1}: متزايدة لما α > 0 ومتناقصة لما α < 0. الشرط a > 0 ضروري.",
+     "en": "For a > 0: a^b = e^{b ln a} and ⁿ√a = a^{1/n}. The function x ↦ x^α on ]0;+∞[ has derivative αx^{α−1}: increasing if α > 0, decreasing if α < 0. The condition a > 0 is required."
+    }
+   },
+   {
+    "source_id": "v2/brain/math_ch04.json#skill_cards/M-STU-02",
+    "skill_id": "M-STU-02",
+    "short_title": {
+     "ar": "التزايد المقارن",
+     "en": "Comparative growth"
+    },
+    "key_idea": {
+     "ar": "الأسية تغلب كل قوة: eˣ/xⁿ → +∞ و xⁿe^{−x} → 0 عند +∞، xⁿeˣ → 0 عند −∞. القوة تغلب ln: (ln x)/xⁿ → 0 عند +∞ و xⁿ ln x → 0 عند 0⁺. في ∞ − ∞ نُخرج الحد الغالب عاملا.",
+     "en": "exp beats every power: eˣ/xⁿ → +∞ and xⁿe^{−x} → 0 at +∞, xⁿeˣ → 0 at −∞. A power beats ln: (ln x)/xⁿ → 0 at +∞, xⁿ ln x → 0 at 0⁺. For ∞ − ∞, factor out the dominant term."
+    }
+   },
+   {
+    "source_id": "v2/brain/math_ch04.json#skill_cards/M-STU-03",
+    "skill_id": "M-STU-03",
+    "short_title": {
+     "ar": "الدالة المساعدة g",
+     "en": "Auxiliary function g"
+    },
+    "key_idea": {
+     "ar": "ندرس g (المشتقة، الجدول، النهايات)، نثبت وجود α ووحدانيته بمبرهنة القيم المتوسطة والرتابة التامة، ثم نستنتج إشارة g(x). إذا كانت الصغرى موجبة فإن g > 0 دائما.",
+     "en": "Study g (derivative, table, limits), prove α exists and is unique with the IVT and strict monotony, then deduce the sign of g(x). If the minimum is positive, g > 0 everywhere."
+    }
+   },
+   {
+    "source_id": "v2/brain/math_ch04.json#skill_cards/M-STU-04",
+    "skill_id": "M-STU-04",
+    "short_title": {
+     "ar": "حساب f(α) وحصره",
+     "en": "Computing and bounding f(α)"
+    },
+    "key_idea": {
+     "ar": "من g(α) = 0 نستخرج e^α أو ln α ونعوّضه في f(α) لنحصل على عبارة بسيطة (كثير حدود في α غالبا). ثم نحصر f(α) انطلاقا من حصر α، مع مراعاة اتجاه تغير العبارة.",
+     "en": "From g(α) = 0 extract e^α or ln α and substitute it in f(α) to get a simple expression (often a polynomial in α). Then bound f(α) from the bounds of α, taking the monotony into account."
+    }
+   },
+   {
+    "source_id": "v2/brain/math_ch04.json#skill_cards/M-STU-05",
+    "skill_id": "M-STU-05",
+    "short_title": {
+     "ar": "جدول التغيرات",
+     "en": "Table of variations"
+    },
+    "key_idea": {
+     "ar": "نكتب f′(x) على شكل جداء أو حاصل قسمة، نحذف العوامل الموجبة تماما (مربع، أسية) وندرس إشارة الباقي. الجدول الكامل: إشارة f′، الأسهم، النهايات، القيم الحدية، و ‖ عند كل قيمة مستثناة.",
+     "en": "Write f′(x) as a product or quotient, drop the strictly positive factors (a square, an exponential) and study the sign of the rest. Full table: sign of f′, arrows, limits, extreme values, and ‖ at each excluded value."
+    }
+   },
+   {
+    "source_id": "v2/brain/math_ch04.json#skill_cards/M-STU-06",
+    "skill_id": "M-STU-06",
+    "short_title": {
+     "ar": "الوضع النسبي",
+     "en": "Relative position"
+    },
+    "key_idea": {
+     "ar": "لمقارنة (C_f) و (C_g) (أو مستقيم) ندرس إشارة f(x) − g(x) على كل مجموعة التعريف: موجبة ← (C_f) فوق، سالبة ← تحت، معدومة ← نقطة تقاطع (فاصلتها في مجموعة التعريف).",
+     "en": "To compare (C_f) and (C_g) (or a line), study the sign of f(x) − g(x) on the whole domain: positive → (C_f) above, negative → below, zero → crossing point (in the domain)."
+    }
+   },
+   {
+    "source_id": "v2/brain/math_ch04.json#skill_cards/M-STU-07",
+    "skill_id": "M-STU-07",
+    "short_title": {
+     "ar": "التناظر والشفعية",
+     "en": "Symmetry & parity"
+    },
+    "key_idea": {
+     "ar": "ω(a;b) مركز تناظر لـ (C_f) إذا كان 2a − x ∈ D لما x ∈ D و f(2a − x) + f(x) = 2b. المستقيم x = a محور تناظر إذا كان f(2a − x) = f(x). زوجية: محور (y′y)؛ فردية: مركز O.",
+     "en": "ω(a;b) is a centre of symmetry of (C_f) if 2a − x ∈ D when x ∈ D and f(2a − x) + f(x) = 2b. The line x = a is an axis of symmetry if f(2a − x) = f(x). Even: axis (y′y); odd: centre O."
+    }
+   },
+   {
+    "source_id": "v2/brain/math_ch04.json#skill_cards/M-STU-08",
+    "skill_id": "M-STU-08",
+    "short_title": {
+     "ar": "المنحنيات المستنتجة",
+     "en": "Derived curves"
+    },
+    "key_idea": {
+     "ar": "y = f(x − a) + b: انسحاب شعاعه u⃗(a;b). y = −f(x): نظير بالنسبة إلى (x′x). y = f(−x): نظير بالنسبة إلى (y′y). |f|: نناظر ما تحت (x′x). f(|x|): نحتفظ بـ x ≥ 0 ونناظره بالنسبة إلى (y′y).",
+     "en": "y = f(x − a) + b: translation by u⃗(a;b). y = −f(x): reflection in (x′x). y = f(−x): reflection in (y′y). |f|: reflect the part below (x′x). f(|x|): keep x ≥ 0 and reflect it in (y′y)."
+    }
+   },
+   {
+    "source_id": "v2/brain/math_ch04.json#skill_cards/M-STU-09",
+    "skill_id": "M-STU-09",
+    "short_title": {
+     "ar": "إنشاء المنحنى",
+     "en": "Drawing the curve"
+    },
+    "key_idea": {
+     "ar": "الترتيب: المقاربات، ثم المماسات (عند نقط خاصة وأفقية عند القيم الحدية)، ثم نقط التقاطع مع المحورين ونقط الانعطاف والنقط الزاوية، ثم المنحنى وفق جدول التغيرات.",
+     "en": "Order: asymptotes, then tangents (at special points, horizontal at extrema), then crossings with the axes, inflection and corner points, then the curve following the table."
+    }
+   },
+   {
+    "source_id": "v2/brain/math_ch04.json#skill_cards/M-STU-10",
+    "skill_id": "M-STU-10",
+    "short_title": {
+     "ar": "المناقشة البيانية",
+     "en": "Graphical discussion"
+    },
+    "key_idea": {
+     "ar": "نكتب المعادلة على الشكل f(x) = m (مستقيم أفقي y = m) أو f(x) = ax + m (مستقيمات موازية) أو f(x) = mx (مستقيمات تمر من O)، ثم نعدّ نقط التقاطع حسب قيم m. الحدود: القيم الحدية والمقاربات.",
+     "en": "Write the equation as f(x) = m (horizontal line y = m), f(x) = ax + m (parallel lines) or f(x) = mx (lines through O), then count the crossings according to m. Bounds: extreme values and asymptotes."
+    }
+   },
+   {
+    "source_id": "v2/brain/math_ch04.json#skill_cards/M-STU-11",
+    "skill_id": "M-STU-11",
+    "short_title": {
+     "ar": "عائلات الدوال",
+     "en": "Families of functions"
+    },
+    "key_idea": {
+     "ar": "f_m تتعلق بوسيط m. نقطة ثابتة (مشتركة بين كل (C_m)): نكتب f_m(x) = A(x) + mB(x) ونحل B(x) = 0. وضع (C_m) و (C_m′): إشارة f_m − f_m′. محل نقطة: نحذف m بين x و y.",
+     "en": "f_m depends on a parameter m. Fixed point (common to all (C_m)): write f_m(x) = A(x) + mB(x) and solve B(x) = 0. Position of (C_m) and (C_m′): sign of f_m − f_m′. Locus of a point: eliminate m between x and y."
+    }
+   },
+   {
+    "source_id": "v2/brain/math_ch04.json#skill_cards/M-STU-12",
+    "skill_id": "M-STU-12",
+    "short_title": {
+     "ar": "الأمثلية",
+     "en": "Optimisation"
+    },
+    "key_idea": {
+     "ar": "نعبّر عن المقدار (مساحة، حجم، مسافة) بدالة A(x) على مجالها، ندرس تغيراتها، ونقرأ القيمة العظمى أو الصغرى في الجدول: الجواب هو القيمة A(x₀) والموضع x₀.",
+     "en": "Write the quantity (area, volume, distance) as a function A(x) on its interval, study its variations and read the maximum or minimum in the table: the answer is the value A(x₀) and the place x₀."
+    }
+   }
+  ],
+  "bac_facts": [
+   {
+    "source_id": "v2/brain/math/bac_steps.json#3004/count/M-STU-01",
+    "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 0 scored questions use skill M-STU-01.",
+    "count": 0,
+    "total_scored_questions": 1140,
+    "years_with_skill": 0,
+    "first_year": null,
+    "last_year": null
+   },
+   {
+    "source_id": "v2/brain/math/bac_steps.json#3004/count/M-STU-02",
+    "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 2 scored questions use skill M-STU-02, in 2 different years (2009-2010).",
+    "count": 2,
+    "total_scored_questions": 1140,
+    "years_with_skill": 2,
+    "first_year": 2009,
+    "last_year": 2010
+   },
+   {
+    "source_id": "v2/brain/math/bac_steps.json#3004/count/M-STU-03",
+    "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 47 scored questions use skill M-STU-03, in 17 different years (2008-2026).",
+    "count": 47,
+    "total_scored_questions": 1140,
+    "years_with_skill": 17,
+    "first_year": 2008,
+    "last_year": 2026
+   },
+   {
+    "source_id": "v2/brain/math/bac_steps.json#3004/count/M-STU-04",
+    "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 14 scored questions use skill M-STU-04, in 11 different years (2008-2026).",
+    "count": 14,
+    "total_scored_questions": 1140,
+    "years_with_skill": 11,
+    "first_year": 2008,
+    "last_year": 2026
+   },
+   {
+    "source_id": "v2/brain/math/bac_steps.json#3004/count/M-STU-05",
+    "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 71 scored questions use skill M-STU-05, in 19 different years (2008-2026).",
+    "count": 71,
+    "total_scored_questions": 1140,
+    "years_with_skill": 19,
+    "first_year": 2008,
+    "last_year": 2026
+   },
+   {
+    "source_id": "v2/brain/math/bac_steps.json#3004/count/M-STU-06",
+    "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 26 scored questions use skill M-STU-06, in 16 different years (2009-2025).",
+    "count": 26,
+    "total_scored_questions": 1140,
+    "years_with_skill": 16,
+    "first_year": 2009,
+    "last_year": 2025
+   },
+   {
+    "source_id": "v2/brain/math/bac_steps.json#3004/count/M-STU-07",
+    "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 12 scored questions use skill M-STU-07, in 9 different years (2010-2026).",
+    "count": 12,
+    "total_scored_questions": 1140,
+    "years_with_skill": 9,
+    "first_year": 2010,
+    "last_year": 2026
+   },
+   {
+    "source_id": "v2/brain/math/bac_steps.json#3004/count/M-STU-08",
+    "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 10 scored questions use skill M-STU-08, in 9 different years (2010-2023).",
+    "count": 10,
+    "total_scored_questions": 1140,
+    "years_with_skill": 9,
+    "first_year": 2010,
+    "last_year": 2023
+   },
+   {
+    "source_id": "v2/brain/math/bac_steps.json#3004/count/M-STU-09",
+    "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 57 scored questions use skill M-STU-09, in 19 different years (2008-2026).",
+    "count": 57,
+    "total_scored_questions": 1140,
+    "years_with_skill": 19,
+    "first_year": 2008,
+    "last_year": 2026
+   },
+   {
+    "source_id": "v2/brain/math/bac_steps.json#3004/count/M-STU-10",
+    "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 18 scored questions use skill M-STU-10, in 11 different years (2010-2026).",
+    "count": 18,
+    "total_scored_questions": 1140,
+    "years_with_skill": 11,
+    "first_year": 2010,
+    "last_year": 2026
+   },
+   {
+    "source_id": "v2/brain/math/bac_steps.json#3004/count/M-STU-11",
+    "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 0 scored questions use skill M-STU-11.",
+    "count": 0,
+    "total_scored_questions": 1140,
+    "years_with_skill": 0,
+    "first_year": null,
+    "last_year": null
+   },
+   {
+    "source_id": "v2/brain/math/bac_steps.json#3004/count/M-STU-12",
+    "fact_en": "In our index of real bac papers for module 3004 (SE Maths, 2008-2026, 1140 scored questions in total), 1 scored questions use skill M-STU-12, in 1 different years (2011-2011).",
+    "count": 1,
+    "total_scored_questions": 1140,
+    "years_with_skill": 1,
+    "first_year": 2011,
+    "last_year": 2011
+   }
+  ],
+  "one_worked_example": {
+   "source_id": "v2/brain/math_ch04.json#skill_cards/M-STU-05",
+   "skill_id": "M-STU-05",
+   "short_title": {
+    "ar": "جدول التغيرات",
+    "en": "Table of variations"
+   },
+   "key_idea": {
+    "ar": "نكتب f′(x) على شكل جداء أو حاصل قسمة، نحذف العوامل الموجبة تماما (مربع، أسية) وندرس إشارة الباقي. الجدول الكامل: إشارة f′، الأسهم، النهايات، القيم الحدية، و ‖ عند كل قيمة مستثناة.",
+    "en": "Write f′(x) as a product or quotient, drop the strictly positive factors (a square, an exponential) and study the sign of the rest. Full table: sign of f′, arrows, limits, extreme values, and ‖ at each excluded value."
+   },
+   "hint": {
+    "ar": "اكتب الجملة: «إشارة f′(x) من إشارة …».",
+    "en": "Write the sentence: 'the sign of f′(x) is the sign of …'."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "f(x) = (x² + 3)/(x − 1) على ℝ − {1}. احسب f′(x) وعيّن القيم الحدية.",
+     "en": "f(x) = (x² + 3)/(x − 1) on ℝ − {1}. Compute f′(x) and find the extreme values."
+    },
+    "steps": [
+     {
+      "ar": "f′(x) = (2x(x − 1) − (x² + 3))/(x − 1)² = (x² − 2x − 3)/(x − 1)² = (x − 3)(x + 1)/(x − 1)².",
+      "en": "f′(x) = (2x(x − 1) − (x² + 3))/(x − 1)² = (x² − 2x − 3)/(x − 1)² = (x − 3)(x + 1)/(x − 1)²."
+     },
+     {
+      "ar": "إشارة f′ من إشارة (x − 3)(x + 1): + ثم − (مع ‖ عند 1) ثم +.",
+      "en": "The sign of f′ is that of (x − 3)(x + 1): + then − (with ‖ at 1) then +."
+     },
+     {
+      "ar": "f(−1) = 4/(−2) = −2 و f(3) = 12/2 = 6.",
+      "en": "f(−1) = 4/(−2) = −2 and f(3) = 12/2 = 6."
+     }
+    ],
+    "answer": {
+     "ar": "قيمة كبرى محلية −2 عند −1 وصغرى محلية 6 عند 3.",
+     "en": "Local maximum −2 at −1 and local minimum 6 at 3."
+    }
+   }
+  },
+  "real_bac_item": [
+   {
+    "source_id": "v2/out/3004/chapter_04/practice.json#p_02",
+    "bac_id": null,
+    "source": {
+     "type": "bac",
+     "year": 2026,
+     "session": "june",
+     "stream": "SE",
+     "subject_no": 1,
+     "exercise": 4,
+     "question": "II2",
+     "points": 1.0
+    },
+    "source_line": {},
+    "title": {
+     "ar": "📜 بكالوريا 2026 - علوم تجريبية - الموضوع الأول - التمرين 4 - السؤال II2 - (1 ن)",
+     "en": "📜 Bac 2026 (June) - Experimental Sciences - Subject 1 - Exercise 4 - Question II2 - (1 pts)"
+    },
+    "statement": {
+     "ar": "g الدّالة المعرّفة على ]0;+∞[ بـ: g(x) = 2x − 2 − 4ln x\nf الدّالة المعرّفة على [0;+∞[ بـ: f(0) = 0 ومن أجل كلّ x > 0 ، f(x) = x² + 2x − 4xln x (c_f) تمثيلها البياني في المستوي المنسوب إلى المعلم المتعامد والمتجانس (O; i⃗, j⃗)\nالسؤال: بيّن أنّه: من أجل كلّ x > 0 ، f′(x) = g(x) ثمّ استنتج اتّجاه تغيّر الدّالة f وشكّل جدول تغيّراتها.",
+     "en": "g is defined on ]0;+∞[ by g(x) = 2x − 2 − 4ln x (sign: + 0 − 0 + with zeros 1 and α).\nf is defined on [0;+∞[ by f(0) = 0 and f(x) = x² + 2x − 4xln x for x > 0.\nQuestion: Show that for every x > 0, f′(x) = g(x), then deduce the direction of variation of f and draw its table of variations."
+    },
+    "parts": [
+     {
+      "points": 1.0,
+      "solution_steps": [
+       {
+        "ar": "f′(x) = 2x + 2 − 4ln x − 4 = 2x − 2 − 4ln x = g(x).",
+        "en": "f′(x) = 2x + 2 − 4ln x − 4 = 2x − 2 − 4ln x = g(x)."
+       },
+       {
+        "ar": "f متزايدة تماما على [0;1] و [α;+∞[ ومتناقصة تماما على [1;α].",
+        "en": "f is strictly increasing on [0;1] and [α;+∞[ and strictly decreasing on [1;α]."
+       },
+       {
+        "ar": "f(0) = 0 ، f(1) = 3 ، lim_{x→+∞} f(x) = +∞.",
+        "en": "f(0) = 0, f(1) = 3, lim_{x→+∞} f(x) = +∞."
+       },
+       {
+        "ar": "📋 الإجابة النموذجية (النص الرسمي): من أجل كلّ x من ]0;+∞[ ، f′(x) = g(x) ؛ f متزايدة تماما على كل من [0;1] و [α;+∞[ ومتناقصة تماما على [1;α] ؛ جدول التغيّرات: x : 0 1 α +∞ ؛ f′(x) : + 0 − 0 + ؛ f(x) : 0 ↗ 3 ↘ f(α) ↗ +∞",
+        "en": "📋 Official model answer (translated): For every x of ]0;+∞[, f′(x) = g(x); f is strictly increasing on each of [0;1] and [α;+∞[ and strictly decreasing on [1;α]; table: x : 0 1 α +∞ ; f′(x) : + 0 − 0 + ; f(x) : 0 ↗ 3 ↘ f(α) ↗ +∞"
+       }
+      ],
+      "final_answer": {
+       "ar": "0 ↗ 3 ↘ f(α) ↗ +∞",
+       "en": "0 ↗ 3 ↘ f(α) ↗ +∞"
+      }
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/doc_2008_s2_e4_curve_g.svg",
+    "title_en": "doc_2008_s2_e4_curve_g"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/doc_2013_s1_e4_table.svg",
+    "title_en": "doc_2013_s1_e4_table"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/doc_2025_s2_e4_curve_g.svg",
+    "title_en": "doc_2025_s2_e4_curve_g"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_01_powers.svg",
+    "title_en": "fig_01_powers"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_02_growth.svg",
+    "title_en": "fig_02_growth"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_03_table_g_2026.svg",
+    "title_en": "fig_03_table_g_2026"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_04_sign_g_2026.svg",
+    "title_en": "fig_04_sign_g_2026"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_05_table_f_2026s2.svg",
+    "title_en": "fig_05_table_f_2026s2"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_06_position_2025.svg",
+    "title_en": "fig_06_position_2025"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_07_centre_2026.svg",
+    "title_en": "fig_07_centre_2026"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_08_translation_2010.svg",
+    "title_en": "fig_08_translation_2010"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_09_h_2023.svg",
+    "title_en": "fig_09_h_2023"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_10_curve_2026s1.svg",
+    "title_en": "fig_10_curve_2026s1"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_11_param_2026s1.svg",
+    "title_en": "fig_11_param_2026s1"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_12_curve_2025s2.svg",
+    "title_en": "fig_12_curve_2025s2"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_13_corner_2009.svg",
+    "title_en": "fig_13_corner_2009"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_14_param_2010s2.svg",
+    "title_en": "fig_14_param_2010s2"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_15_param_2025s1.svg",
+    "title_en": "fig_15_param_2025s1"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_16_absf_2013.svg",
+    "title_en": "fig_16_absf_2013"
+   },
+   {
+    "figure_id": "v2/out/3004/chapter_04/svg/fig_17_rectangle.svg",
+    "title_en": "fig_17_rectangle"
+   }
+  ]
+ }
+}

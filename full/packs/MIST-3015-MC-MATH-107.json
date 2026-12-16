@@ -1,0 +1,183 @@
+{
+ "job": {
+  "id": "MIST-3015-MC-MATH-107",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "tm/tm_ch03",
+  "module": "3015",
+  "chapter": "chapter_03",
+  "also_modules": [],
+  "misconception": "MC-MATH-107",
+  "quiz_options_using_it": 14,
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3015/chapter_03/source.json#chapter.title",
+   "ar": "الدوال العددية (النهايات)",
+   "en": "Numerical functions: limits"
+  },
+  "misconception": {
+   "source_id": "tm/brain/misconceptions/math.json#MC-MATH-107",
+   "misconception_id": "MC-MATH-107",
+   "skill_id": "M-LIM-03",
+   "mistake": {
+    "ar": "يعطي نتيجة لحالة عدم تعيين (∞ − ∞ = 0، 0 × ∞ = 0) أو يعتبر حالة معيّنة حالة عدم تعيين",
+    "en": "gives a result to an indeterminate form (∞ − ∞ = 0, 0 × ∞ = 0) or takes a determined form for an indeterminate one"
+   },
+   "fix": {
+    "ar": "حالات عدم التعيين: ∞ − ∞ ، 0 × ∞ ، ∞/∞ ، 0/0 فقط؛ نحوّل العبارة. ∞ + ∞ و ℓ × ∞ (ℓ ≠ 0) معيّنة.",
+    "en": "Indeterminate forms: only ∞ − ∞, 0 × ∞, ∞/∞, 0/0; transform them. ∞ + ∞ and ℓ × ∞ (ℓ ≠ 0) are determined."
+   }
+  },
+  "skill": {
+   "source_id": "tm/brain/tm_ch03.json#skill_cards/M-LIM-03",
+   "skill_id": "M-LIM-03",
+   "short_title": {
+    "ar": "العمليات على النهايات",
+    "en": "Operations on limits"
+   },
+   "key_idea": {
+    "ar": "نطبق قواعد المجموع والجداء وحاصل القسمة مع قاعدة الإشارات. أربع حالات فقط غير معيّنة: ∞ − ∞ ، 0 × ∞ ، ∞/∞ ، 0/0؛ فيها نحوّل العبارة. ∞ + ∞ و ℓ × ∞ (ℓ ≠ 0) معيّنة.",
+    "en": "Apply the sum, product and quotient rules with the sign rule. Only four forms are indeterminate: ∞ − ∞, 0 × ∞, ∞/∞, 0/0; then transform the expression. ∞ + ∞ and ℓ × ∞ (ℓ ≠ 0) are determined."
+   },
+   "hint": {
+    "ar": "احسب نهاية كل جزء أولا، ثم انظر: هل هي حالة عدم تعيين؟",
+    "en": "First find the limit of each part, then ask: is it an indeterminate form?"
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "احسب lim_{x→+∞} (x² + 1)(1/x − 2).",
+     "en": "Compute lim_{x→+∞} (x² + 1)(1/x − 2)."
+    },
+    "steps": [
+     {
+      "ar": "x² + 1 → +∞.",
+      "en": "x² + 1 → +∞."
+     },
+     {
+      "ar": "1/x − 2 → −2 (لأن 1/x → 0).",
+      "en": "1/x − 2 → −2 (because 1/x → 0)."
+     },
+     {
+      "ar": "(+∞) × (−2) = −∞: ليست حالة عدم تعيين.",
+      "en": "(+∞) × (−2) = −∞: not an indeterminate form."
+     }
+    ],
+    "answer": {
+     "ar": "−∞",
+     "en": "−∞"
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "tm/out/3015/chapter_03/extras.json#q_008",
+    "real_bac": false,
+    "prompt": {
+     "ar": "أي حالة ليست حالة عدم تعيين؟",
+     "en": "Which one is NOT an indeterminate form?"
+    },
+    "options": {
+     "ar": [
+      "0 × (+∞)",
+      "(+∞) + (+∞)",
+      "(+∞) − (+∞)",
+      "∞/∞"
+     ],
+     "en": [
+      "0 × (+∞)",
+      "(+∞) + (+∞)",
+      "(+∞) − (+∞)",
+      "∞/∞"
+     ]
+    },
+    "correct_index": 1,
+    "wrong_index_with_this_mistake": [
+     0,
+     2,
+     3
+    ],
+    "explanation": {
+     "ar": "مجموع لانهايتين موجبتين = +∞.",
+     "en": "A sum of two positive infinities = +∞."
+    }
+   },
+   {
+    "source_id": "tm/out/3015/chapter_03/extras.json#q_012",
+    "real_bac": false,
+    "prompt": {
+     "ar": "lim_{x→+∞} (x − 3ln x) =",
+     "en": "lim_{x→+∞} (x − 3ln x) ="
+    },
+    "options": {
+     "ar": [
+      "+∞",
+      "0",
+      "−∞",
+      "حالة عدم تعيين لا تُرفع"
+     ],
+     "en": [
+      "+∞",
+      "0",
+      "−∞",
+      "an indeterminate form that cannot be removed"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     1,
+     3
+    ],
+    "explanation": {
+     "ar": "x(1 − 3(ln x)/x) و (ln x)/x → 0.",
+     "en": "x(1 − 3(ln x)/x) and (ln x)/x → 0."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "tm/brain/math/bac_steps.json#3015/count/M-LIM-03",
+   "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 0 scored questions use skill M-LIM-03.",
+   "count": 0,
+   "total_scored_questions": 494,
+   "years_with_skill": 0,
+   "first_year": null,
+   "last_year": null
+  },
+  "figures": [
+   {
+    "figure_id": "tm/out/3015/chapter_03/svg/fig_01_asymptote_y1.svg",
+    "title_en": "fig_01_asymptote_y1"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_03/svg/fig_02_one_sided_2026.svg",
+    "title_en": "fig_02_one_sided_2026"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_03/svg/fig_03_squeeze.svg",
+    "title_en": "fig_03_squeeze"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_03/svg/fig_04_two_oblique_2025.svg",
+    "title_en": "fig_04_two_oblique_2025"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_03/svg/fig_05_position_2018.svg",
+    "title_en": "fig_05_position_2018"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_03/svg/fig_06_position_own.svg",
+    "title_en": "fig_06_position_own"
+   }
+  ]
+ }
+}

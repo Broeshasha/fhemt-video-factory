@@ -1,0 +1,238 @@
+{
+ "job": {
+  "id": "MIST-3003-MC-CHEM-006",
+  "kind": "mistake",
+  "subject": "chem",
+  "batch": "v2/chem_ch01",
+  "module": "3003",
+  "chapter": "chapter_01",
+  "also_modules": [
+   "3013"
+  ],
+  "misconception": "MC-CHEM-006",
+  "quiz_options_using_it": 13,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3003/chapter_01/source.json#chapter.title",
+   "ar": "المتابعة الزمنية لتحول كيميائي في وسط مائي",
+   "en": "Monitoring a chemical transformation in aqueous medium over time"
+  },
+  "misconception": {
+   "source_id": "v2/brain/misconceptions/chem.json#MC-CHEM-006",
+   "misconception_id": "MC-CHEM-006",
+   "skill_id": "C-KIN-03",
+   "mistake": {
+    "ar": "ينسى المعاملات الستوكيومترية (يقارن \\(n_0\\) بدل \\(n_0/a\\) أو يأخذ \\(x = n\\))",
+    "en": "forgets the stoichiometric coefficients (compares n0 instead of n0/a, or takes x = n)"
+   },
+   "fix": {
+    "ar": "\\(x_{max}\\) = أصغر قيمة لـ \\(n_0/a\\)، و \\(n(X) = n_0 - a\\,x\\).",
+    "en": "x_max = the smallest n0/a, and n(X) = n0 − a·x."
+   }
+  },
+  "skill": {
+   "source_id": "v2/brain/chem_ch01.json#skill_cards/C-KIN-03",
+   "skill_id": "C-KIN-03",
+   "short_title": {
+    "ar": "جدول التقدم",
+    "en": "Advancement table"
+   },
+   "key_idea": {
+    "ar": "نحسب الكميات الابتدائية \\(n = C\\cdot V\\) أو \\(n = m/M\\). في الجدول \\(n(X) = n_0 - a\\,x\\) لمتفاعل. \\(x_{max}\\) = أصغر قيمة لـ \\(n_0/a\\)، والمتفاعل الموافق محد. إذا تساوت النسب فالمزيج ستوكيومتري. تام: \\(x_f = x_{max}\\).",
+    "en": "Initial amounts n = C·V or n = m/M. In the table n(X) = n0 − a·x for a reactant. x_max = the smallest n0/a: that reactant is limiting. Equal ratios: stoichiometric mixture. Complete: x_f = x_max."
+   },
+   "hint": {
+    "ar": "اقسم كل كمية ابتدائية على معاملها قبل المقارنة.",
+    "en": "Divide each initial amount by its coefficient before comparing."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "\\(\\mathrm{H_2O_2} + 2\\mathrm{I^-}\\): \\(n_0(\\mathrm{H_2O_2}) = 4{,}5\\,\\mathrm{mmol}\\) و \\(n_0(\\mathrm{I^-}) = 6{,}0\\,\\mathrm{mmol}\\). أوجد \\(x_{max}\\) والمتفاعل المحد.",
+     "en": "H2O2 + 2I⁻: n0(H2O2) = 4.5 mmol and n0(I⁻) = 6.0 mmol. Find x_max and the limiting reactant."
+    },
+    "steps": [
+     {
+      "ar": "4,5/1 = 4,5 و 6,0/2 = 3,0 mmol.",
+      "en": "4.5/1 = 4.5 and 6.0/2 = 3.0 mmol."
+     },
+     {
+      "ar": "الأصغر 3,0 mmol: \\(\\mathrm{I^-}\\) محد، ويبقى 1,5 mmol من H2O2.",
+      "en": "The smallest is 3.0 mmol: I⁻ is limiting; 1.5 mmol of H2O2 remains."
+     }
+    ],
+    "answer": {
+     "ar": "\\(x_{max} = 3{,}0\\,\\mathrm{mmol}\\)، I⁻ محد",
+     "en": "x_max = 3.0 mmol, I⁻ limiting"
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "v2/out/3003/chapter_01/extras.json#q_004",
+    "real_bac": false,
+    "prompt": {
+     "ar": "للتفاعل \\(2A+3B \\rightarrow\\) نواتج: \\(n_0(A)=50\\,\\mathrm{mmol}\\) و \\(n_0(\\mathrm{B})=60\\,\\mathrm{mmol}\\). التقدم الأعظمي \\(x_{\\text{max}}\\) يساوي:",
+     "en": "For the reaction \\(2A+3B \\rightarrow\\) products: \\(n_0(A)=50\\,\\mathrm{mmol}\\) and \\(n_0(\\mathrm{B})=60\\,\\mathrm{mmol}\\). The maximum progress \\(x_{\\text{max}}\\) is:"
+    },
+    "options": {
+     "ar": [
+      "\\(20\\,\\mathrm{mmol}\\)",
+      "\\(25\\,\\mathrm{mmol}\\)",
+      "\\(50\\,\\mathrm{mmol}\\)"
+     ],
+     "en": [
+      "\\(20\\,\\mathrm{mmol}\\)",
+      "\\(25\\,\\mathrm{mmol}\\)",
+      "\\(50\\,\\mathrm{mmol}\\)"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     2
+    ],
+    "explanation": {
+     "ar": "50/2 = 25 و 60/3 = 20: نأخذ الأصغر. 25 هو خطأ اختيار القيمة الكبرى.",
+     "en": "50/2 = 25 and 60/3 = 20: take the smaller. 25 is the mistake of taking the larger value."
+    }
+   },
+   {
+    "source_id": "v2/out/3003/chapter_01/extras.json#q_006",
+    "real_bac": false,
+    "prompt": {
+     "ar": "التفاعل \\(\\mathrm{Mg}+2\\mathrm{H_3O^+} \\rightarrow \\mathrm{Mg}^{2+}+\\mathrm{H_2}+2\\mathrm{H_2O}\\): \\(n_0(\\mathrm{Mg})=8{,}33\\times 10^{-2}\\,\\mathrm{mol}\\) و \\(n_0(\\mathrm{H_3O^+})=5\\times 10^{-4}\\,\\mathrm{mol}\\). التقدم الأعظمي \\(x_{\\text{max}}\\):",
+     "en": "The reaction \\(\\mathrm{Mg}+2\\mathrm{H_3O^+} \\rightarrow \\mathrm{Mg}^{2+}+\\mathrm{H_2}+2\\mathrm{H_2O}\\): \\(n_0(\\mathrm{Mg})=8.33\\times 10^{-2}\\,\\mathrm{mol}\\), \\(n_0(\\mathrm{H_3O^+})=5\\times 10^{-4}\\,\\mathrm{mol}\\). The maximum progress \\(x_{\\text{max}}\\) is:"
+    },
+    "options": {
+     "ar": [
+      "\\(2{,}5\\times 10^{-4}\\,\\mathrm{mol}\\)",
+      "\\(5\\times 10^{-4}\\,\\mathrm{mol}\\)",
+      "\\(8{,}33\\times 10^{-2}\\,\\mathrm{mol}\\)"
+     ],
+     "en": [
+      "\\(2.5\\times 10^{-4}\\,\\mathrm{mol}\\)",
+      "\\(5\\times 10^{-4}\\,\\mathrm{mol}\\)",
+      "\\(8.33\\times 10^{-2}\\,\\mathrm{mol}\\)"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     1
+    ],
+    "explanation": {
+     "ar": "\\(5\\times 10^{-4}/2=2{,}5\\times 10^{-4}\\) أصغر من \\(8{,}33\\times 10^{-2}\\). نسيان القسمة على 2 يعطي \\(5\\times 10^{-4}\\).",
+     "en": "\\(5\\times 10^{-4}/2=2.5\\times 10^{-4}\\) is smaller than \\(8.33\\times 10^{-2}\\). Forgetting to divide by 2 gives \\(5\\times 10^{-4}\\)."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/chem/bac_steps.json#3003/count/C-KIN-03",
+   "fact_en": "In our index of real bac papers for module 3003 (SE Chemistry, 2008-2026, 531 scored questions in total), 119 scored questions use skill C-KIN-03, in 18 different years (2008-2026).",
+   "count": 119,
+   "total_scored_questions": 531,
+   "years_with_skill": 18,
+   "first_year": 2008,
+   "last_year": 2026
+  },
+  "figures": [
+   {
+    "figure_id": "v2/out/3003/chapter_01/svg/bac_2011_s2e1_fig1.svg",
+    "title_en": "bac_2011_s2e1_fig1"
+   },
+   {
+    "figure_id": "v2/out/3003/chapter_01/svg/bac_2017j_s2e2_curves.svg",
+    "title_en": "bac_2017j_s2e2_curves"
+   },
+   {
+    "figure_id": "v2/out/3003/chapter_01/svg/bac_2017s_s1e2_curve.svg",
+    "title_en": "bac_2017s_s1e2_curve"
+   },
+   {
+    "figure_id": "v2/out/3003/chapter_01/svg/bac_2021_s1e3_fig4.svg",
+    "title_en": "bac_2021_s1e3_fig4"
+   },
+   {
+    "figure_id": "v2/out/3003/chapter_01/svg/bac_2023_s1e2_fig3.svg",
+    "title_en": "bac_2023_s1e2_fig3"
+   },
+   {
+    "figure_id": "v2/out/3003/chapter_01/svg/bac_2023_s2e3_fig3.svg",
+    "title_en": "bac_2023_s2e3_fig3"
+   },
+   {
+    "figure_id": "v2/out/3003/chapter_01/svg/bac_2024_s1e3_fig4.svg",
+    "title_en": "bac_2024_s1e3_fig4"
+   },
+   {
+    "figure_id": "v2/out/3003/chapter_01/svg/bac_2024_s1e3_table.svg",
+    "title_en": "bac_2024_s1e3_table"
+   },
+   {
+    "figure_id": "v2/out/3003/chapter_01/svg/card_factors.svg",
+    "title_en": "card_factors"
+   },
+   {
+    "figure_id": "v2/out/3003/chapter_01/svg/card_half.svg",
+    "title_en": "card_half"
+   },
+   {
+    "figure_id": "v2/out/3003/chapter_01/svg/card_tangent.svg",
+    "title_en": "card_tangent"
+   },
+   {
+    "figure_id": "v2/out/3003/chapter_01/svg/fig_bars.svg",
+    "title_en": "fig_bars"
+   },
+   {
+    "figure_id": "v2/out/3003/chapter_01/svg/fig_factors.svg",
+    "title_en": "fig_factors"
+   },
+   {
+    "figure_id": "v2/out/3003/chapter_01/svg/fig_gas.svg",
+    "title_en": "fig_gas"
+   },
+   {
+    "figure_id": "v2/out/3003/chapter_01/svg/fig_half.svg",
+    "title_en": "fig_half"
+   },
+   {
+    "figure_id": "v2/out/3003/chapter_01/svg/fig_quench.svg",
+    "title_en": "fig_quench"
+   },
+   {
+    "figure_id": "v2/out/3003/chapter_01/svg/fig_redox.svg",
+    "title_en": "fig_redox"
+   },
+   {
+    "figure_id": "v2/out/3003/chapter_01/svg/fig_tangent.svg",
+    "title_en": "fig_tangent"
+   },
+   {
+    "figure_id": "v2/out/3003/chapter_01/svg/fig_tangent2.svg",
+    "title_en": "fig_tangent2"
+   },
+   {
+    "figure_id": "v2/out/3003/chapter_01/svg/practice_2014_s1e1_fig1_plus.svg",
+    "title_en": "practice_2014_s1e1_fig1_plus"
+   },
+   {
+    "figure_id": "v2/out/3003/chapter_01/svg/practice_2017j_s2e2_table_plus.svg",
+    "title_en": "practice_2017j_s2e2_table_plus"
+   },
+   {
+    "figure_id": "v2/out/3003/chapter_01/svg/practice_2024_s1e3_fig4_plus.svg",
+    "title_en": "practice_2024_s1e3_fig4_plus"
+   }
+  ]
+ }
+}

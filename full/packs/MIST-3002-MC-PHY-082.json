@@ -1,0 +1,220 @@
+{
+ "job": {
+  "id": "MIST-3002-MC-PHY-082",
+  "kind": "mistake",
+  "subject": "phy",
+  "batch": "v2/phy_ch03",
+  "module": "3002",
+  "chapter": "chapter_03",
+  "also_modules": [
+   "3012"
+  ],
+  "misconception": "MC-PHY-082",
+  "quiz_options_using_it": 6,
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "kinetic"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "v2/out/3002/chapter_03/source.json#chapter.title",
+   "ar": "تطور جملة ميكانيكية",
+   "en": "Evolution of a mechanical system"
+  },
+  "misconception": {
+   "source_id": "v2/brain/misconceptions/phy.json#MC-PHY-082",
+   "misconception_id": "MC-PHY-082",
+   "skill_id": "P-MEC-03",
+   "mistake": {
+    "ar": "يكتب ΣF = m v (السرعة بدل التسارع) أو ينسى شرط المرجع الغاليلي",
+    "en": "writes ΣF = m v (velocity instead of acceleration) or forgets the Galilean frame"
+   },
+   "fix": {
+    "ar": "ΣF_ext = m a_G في مرجع غاليلي.",
+    "en": "ΣF_ext = m a_G, in a Galilean frame."
+   }
+  },
+  "skill": {
+   "source_id": "v2/brain/phy_ch03.json#skill_cards/P-MEC-03",
+   "skill_id": "P-MEC-03",
+   "short_title": {
+    "ar": "القانونان الثاني والثالث",
+    "en": "Newton's 2nd and 3rd laws"
+   },
+   "key_idea": {
+    "ar": "في مرجع غاليلي: ΣF_ext = m a_G (N = kg·m/s²). الفعل ورد الفعل متساويان شدة ومتعاكسان، لكنهما يؤثران على جسمين مختلفين فلا يلغي أحدهما الآخر.",
+    "en": "In a Galilean frame: ΣF_ext = m a_G (N = kg·m/s²). Action and reaction are equal and opposite but act on two different bodies, so they never cancel."
+   },
+   "hint": {
+    "ar": "حدد الجملة ثم كل القوى الخارجية عليها.",
+    "en": "Choose the system, then list every external force on it."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "جسم كتلته 2 kg تؤثر عليه قوة محصلة 6 N. احسب تسارعه.",
+     "en": "A 2 kg body undergoes a resultant force of 6 N. Find its acceleration."
+    },
+    "steps": [
+     {
+      "ar": "a = ΣF/m.",
+      "en": "a = ΣF/m."
+     },
+     {
+      "ar": "a = 6/2 = 3 m/s² في جهة المحصلة.",
+      "en": "a = 6/2 = 3 m/s² along the resultant."
+     }
+    ],
+    "answer": {
+     "ar": "a = 3 m/s²",
+     "en": "a = 3 m/s²"
+    }
+   }
+  },
+  "quiz_items_where_students_can_make_it": [
+   {
+    "source_id": "v2/out/3002/chapter_03/extras.json#q_003",
+    "real_bac": false,
+    "prompt": {
+     "ar": "في مرجع غاليلي، القانون الثاني لنيوتن المطبق على جملة كتلتها \\(m\\) يكتب:",
+     "en": "In a Galilean frame, Newton's second law for a system of mass m is written:"
+    },
+    "options": {
+     "ar": [
+      "\\(\\sum\\vec{F}_{ext} = m\\,\\vec{v}_G\\)",
+      "\\(\\sum\\vec{F}_{ext} = m\\,\\vec{a}_G\\)",
+      "\\(\\sum\\vec{F}_{ext} = \\vec{0}\\)"
+     ],
+     "en": [
+      "ΣF_ext = m v_G",
+      "ΣF_ext = m a_G",
+      "ΣF_ext = 0"
+     ]
+    },
+    "correct_index": 1,
+    "wrong_index_with_this_mistake": [
+     0,
+     2
+    ],
+    "explanation": {
+     "ar": "المحصلة = الكتلة × التسارع. الثالثة هي حالة القانون الأول.",
+     "en": "Resultant = mass × acceleration. The third is the first-law case."
+    }
+   },
+   {
+    "source_id": "v2/out/3012/chapter_03/extras.json#q_003",
+    "real_bac": false,
+    "prompt": {
+     "ar": "في مرجع غاليلي، القانون الثاني لنيوتن المطبق على جملة كتلتها \\(m\\) يكتب:",
+     "en": "In a Galilean frame, Newton's second law for a system of mass m is written:"
+    },
+    "options": {
+     "ar": [
+      "\\(\\sum\\vec{F}_{ext} = m\\,\\vec{a}_G\\)",
+      "\\(\\sum\\vec{F}_{ext} = m\\,\\vec{v}_G\\)",
+      "\\(\\sum\\vec{F}_{ext} = \\vec{0}\\)"
+     ],
+     "en": [
+      "ΣF_ext = m a_G",
+      "ΣF_ext = m v_G",
+      "ΣF_ext = 0"
+     ]
+    },
+    "correct_index": 0,
+    "wrong_index_with_this_mistake": [
+     1,
+     2
+    ],
+    "explanation": {
+     "ar": "المحصلة تساوي جداء الكتلة في التسارع. الثالثة هي حالة القانون الأول.",
+     "en": "Resultant = mass × acceleration. The third is the first-law case."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "v2/brain/phy/bac_steps.json#3002/count/P-MEC-03",
+   "fact_en": "In our index of real bac papers for module 3002 (SE Physics, 2008-2026, 1327 scored questions in total), 65 scored questions use skill P-MEC-03, in 18 different years (2008-2026).",
+   "count": 65,
+   "total_scored_questions": 1327,
+   "years_with_skill": 18,
+   "first_year": 2008,
+   "last_year": 2026
+  },
+  "figures": [
+   {
+    "figure_id": "v2/out/3002/chapter_03/svg/ch03_bac2009_av.svg",
+    "title_en": "ch03_bac2009_av"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_03/svg/ch03_bac2012_v.svg",
+    "title_en": "ch03_bac2012_v"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_03/svg/ch03_bac2013_v.svg",
+    "title_en": "ch03_bac2013_v"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_03/svg/ch03_bac2015_T2.svg",
+    "title_en": "ch03_bac2015_T2"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_03/svg/ch03_bac2018_graphs.svg",
+    "title_en": "ch03_bac2018_graphs"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_03/svg/ch03_bac2021_v.svg",
+    "title_en": "ch03_bac2021_v"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_03/svg/ch03_bac2022_a.svg",
+    "title_en": "ch03_bac2022_a"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_03/svg/ch03_bac2026_record.svg",
+    "title_en": "ch03_bac2026_record"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_03/svg/ch03_ellipse.svg",
+    "title_en": "ch03_ellipse"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_03/svg/ch03_fluid_forces.svg",
+    "title_en": "ch03_fluid_forces"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_03/svg/ch03_frenet.svg",
+    "title_en": "ch03_frenet"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_03/svg/ch03_incline.svg",
+    "title_en": "ch03_incline"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_03/svg/ch03_orbit.svg",
+    "title_en": "ch03_orbit"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_03/svg/ch03_projectile.svg",
+    "title_en": "ch03_projectile"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_03/svg/ch03_record_method.svg",
+    "title_en": "ch03_record_method"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_03/svg/ch03_vlim.svg",
+    "title_en": "ch03_vlim"
+   },
+   {
+    "figure_id": "v2/out/3002/chapter_03/svg/ch03_vt_area.svg",
+    "title_en": "ch03_vt_area"
+   }
+  ]
+ }
+}

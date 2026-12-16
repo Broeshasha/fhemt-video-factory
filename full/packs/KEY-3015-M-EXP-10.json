@@ -1,0 +1,215 @@
+{
+ "job": {
+  "id": "KEY-3015-M-EXP-10",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch02",
+  "module": "3015",
+  "chapter": "chapter_02",
+  "also_modules": [],
+  "skill": "M-EXP-10",
+  "bac_count": 5,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "sources": {
+  "chapter_title": {
+   "source_id": "tm/out/3015/chapter_02/source.json#chapter.title",
+   "ar": "الدالتان الأسية واللوغاريتمية",
+   "en": "Exponential and logarithm functions"
+  },
+  "skill": {
+   "source_id": "tm/brain/tm_ch02.json#skill_cards/M-EXP-10",
+   "skill_id": "M-EXP-10",
+   "short_title": {
+    "ar": "معادلات لوغاريتمية وإشارة ln",
+    "en": "ln equations and sign"
+   },
+   "key_idea": {
+    "ar": "ln x < 0 على ]0;1[ و ln x > 0 على ]1;+∞[. للحل مع ln: 1) نكتب شرط الوجود (ما داخل كل ln موجب)، 2) نحل بـ ln A = ln B ⇔ A = B، 3) نبقي الحلول التي تحقق الشرط فقط.",
+    "en": "ln x < 0 on ]0;1[ and ln x > 0 on ]1;+∞[. To solve with ln: 1) write the existence condition (inside each ln > 0), 2) use ln A = ln B ⇔ A = B, 3) keep only the roots that satisfy the condition."
+   },
+   "hint": {
+    "ar": "الشرط أولا، الحل ثانيا، التحقق أخيرا.",
+    "en": "Condition first, solve second, check last."
+   },
+   "worked_example": {
+    "problem": {
+     "ar": "حل: ln x + ln(x − 2) = ln 3.",
+     "en": "Solve: ln x + ln(x − 2) = ln 3."
+    },
+    "steps": [
+     {
+      "ar": "الشرط: x > 0 و x − 2 > 0، أي x > 2.",
+      "en": "Condition: x > 0 and x − 2 > 0, so x > 2."
+     },
+     {
+      "ar": "ln(x(x − 2)) = ln 3 ⇔ x² − 2x − 3 = 0 ⇔ x = 3 أو x = −1.",
+      "en": "ln(x(x − 2)) = ln 3 ⇔ x² − 2x − 3 = 0 ⇔ x = 3 or x = −1."
+     },
+     {
+      "ar": "−1 لا يحقق x > 2: نرفضه.",
+      "en": "−1 does not satisfy x > 2: reject it."
+     }
+    ],
+    "answer": {
+     "ar": "S = {3}",
+     "en": "S = {3}"
+    }
+   }
+  },
+  "misconceptions_of_this_skill": [
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-042",
+    "misconception_id": "MC-MATH-042",
+    "skill_id": "M-EXP-10",
+    "mistake": {
+     "ar": "يخطئ في شرط الوجود: يقبل حلا خارج مجموعة التعريف أو يرفض حلا مقبولا",
+     "en": "mishandles the existence condition: keeps a root outside the domain or rejects a valid one"
+    },
+    "fix": {
+     "ar": "اكتب الشرط (كل ما داخل ln موجب تماما) أولا، ثم تحقق من كل حل.",
+     "en": "Write the condition first (everything inside ln > 0), then check every root."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-043",
+    "misconception_id": "MC-MATH-043",
+    "skill_id": "M-EXP-10",
+    "mistake": {
+     "ar": "يحل ln u = c بـ u = c أو u = 0 بدل u = eᶜ",
+     "en": "solves ln u = c with u = c or u = 0 instead of u = eᶜ"
+    },
+    "fix": {
+     "ar": "ln u = c ⇔ u = eᶜ؛ خاصة ln u = 0 ⇔ u = 1 و ln u = 1 ⇔ u = e.",
+     "en": "ln u = c ⇔ u = eᶜ; so ln u = 0 ⇔ u = 1 and ln u = 1 ⇔ u = e."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-044",
+    "misconception_id": "MC-MATH-044",
+    "skill_id": "M-EXP-10",
+    "mistake": {
+     "ar": "يظن أن ln x ≥ 0 على ]0;1[",
+     "en": "thinks ln x ≥ 0 on ]0;1["
+    },
+    "fix": {
+     "ar": "ln x < 0 على ]0;1[، ln 1 = 0، و ln x > 0 على ]1;+∞[.",
+     "en": "ln x < 0 on ]0;1[, ln 1 = 0, ln x > 0 on ]1;+∞[."
+    }
+   },
+   {
+    "source_id": "tm/brain/misconceptions/math.json#MC-MATH-045",
+    "misconception_id": "MC-MATH-045",
+    "skill_id": "M-EXP-10",
+    "mistake": {
+     "ar": "لا يدرس الإشارة عاملا عاملا (يخمن أو يستسلم)",
+     "en": "does not study the sign factor by factor (guesses or gives up)"
+    },
+    "fix": {
+     "ar": "حدد إشارة كل حد (مثل ln x على ]0;1[) ثم اجمع الإشارات.",
+     "en": "Find the sign of each term (like ln x on ]0;1[), then conclude."
+    }
+   }
+  ],
+  "bac_fact": {
+   "source_id": "tm/brain/math/bac_steps.json#3015/count/M-EXP-10",
+   "fact_en": "In our index of real bac papers for module 3015 (TM Maths, 2018-2026, 494 scored questions in total), 5 scored questions use skill M-EXP-10, in 3 different years (2018-2024).",
+   "count": 5,
+   "total_scored_questions": 494,
+   "years_with_skill": 3,
+   "first_year": 2018,
+   "last_year": 2024
+  },
+  "real_bac_item": [
+   {
+    "source_id": "tm/out/3015/chapter_02/practice.json#tp_01",
+    "bac_id": null,
+    "source": {
+     "type": "bac",
+     "year": 2022,
+     "session": "june",
+     "stream": "TM",
+     "subject_no": 1,
+     "exercise": 4,
+     "question": "1أ",
+     "points": 0.75
+    },
+    "source_line": {},
+    "title": {
+     "ar": "📜 بكالوريا 2022 - تقني رياضي - الموضوع الأول - التمرين 4 - السؤال 1أ - (0,75 ن)",
+     "en": "📜 Bac 2022 (June) - Technical Maths stream - Subject 1 - Exercise 4 - Question 1.a - (0.75 pts)"
+    },
+    "statement": {
+     "ar": "f الدّالة العددية المعرّفة على المجال ]0;+∞[ بـ : f(x) = 1 + (x − 1)ln x (C_f) تمثيلها البياني في المستوي المنسوب إلى المعلم المتعامد المتجانس (O, i⃗; j⃗) حيث ‖i⃗‖ = 2cm\nالسؤال: أُدرس حسب قيم العدد الحقيقي x الموجب تماما إشارة كلٍّ من (x − 1)/x و ln x",
+     "en": "f is the numerical function defined on the interval ]0;+∞[ by: f(x) = 1 + (x − 1)ln x. (C_f) is its graph in the plane with an orthonormal frame (O, i⃗; j⃗) where ‖i⃗‖ = 2 cm.\nQuestion: Study, according to the values of the strictly positive real number x, the sign of each of (x − 1)/x and ln x"
+    },
+    "parts": [
+     {
+      "points": 0.75,
+      "solution_steps": [
+       {
+        "ar": "x > 0 ، إذن (x − 1)/x سالبة على ]0;1[ ، تنعدم عند 1 ، موجبة على ]1;+∞[. (0,5 ن)",
+        "en": "x > 0, so (x − 1)/x is negative on ]0;1[, zero at 1, positive on ]1;+∞[. (0.5 pt)"
+       },
+       {
+        "ar": "ln x < 0 على ]0;1[ ، ln 1 = 0 ، ln x > 0 على ]1;+∞[. (0,25 ن)",
+        "en": "ln x < 0 on ]0;1[, ln 1 = 0, ln x > 0 on ]1;+∞[. (0.25 pt)"
+       },
+       {
+        "ar": "📋 الإجابة النموذجية (النص الرسمي): إشارة كل من (x − 1)/x و ln x : x : 0 ... 1 ... +∞ ؛ (x − 1)/x : − 0 + ؛ Ln x : − 0 +",
+        "en": "📋 Official model answer (translated): Sign of (x − 1)/x and of ln x: x: 0 ... 1 ... +∞; (x − 1)/x: − 0 +; ln x: − 0 +"
+       }
+      ],
+      "final_answer": {
+       "ar": "كلاهما سالب على ]0;1[ ، ينعدم عند 1 ، موجب على ]1;+∞[",
+       "en": "both are negative on ]0;1[, zero at 1, positive on ]1;+∞["
+      }
+     }
+    ]
+   }
+  ],
+  "figures": [
+   {
+    "figure_id": "tm/out/3015/chapter_02/svg/card_02_ln_curve.svg",
+    "title_en": "card_02_ln_curve"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_02/svg/fig_01_exp_curve.svg",
+    "title_en": "fig_01_exp_curve"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_02/svg/fig_02_ekx.svg",
+    "title_en": "fig_02_ekx"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_02/svg/fig_03_exp_ln_symmetry.svg",
+    "title_en": "fig_03_exp_ln_symmetry"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_02/svg/fig_04_ln_sign.svg",
+    "title_en": "fig_04_ln_sign"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_02/svg/fig_05_ln_translation.svg",
+    "title_en": "fig_05_ln_translation"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_02/svg/fig_06_abs_ln.svg",
+    "title_en": "fig_06_abs_ln"
+   },
+   {
+    "figure_id": "tm/out/3015/chapter_02/svg/fig_07_diffeq_family.svg",
+    "title_en": "fig_07_diffeq_family"
+   }
+  ]
+ }
+}
