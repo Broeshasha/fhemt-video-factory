@@ -1,0 +1,391 @@
+{
+ "id": "KEY-3014-M-ARI-10",
+ "job": {
+  "id": "KEY-3014-M-ARI-10",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ari2",
+  "module": "3014",
+  "chapter": "chapter_08",
+  "also_modules": [],
+  "skill": "M-ARI-10",
+  "bac_count": 3,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "مبرهنة بيزو",
+   "en": "Bézout's theorem"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "3(2n + 3) + 2(3n + 4)"
+    },
+    {
+     "name": "right",
+     "value": "3(2n + 3) − 2(3n + 4)"
+    },
+    {
+     "name": "cross_out",
+     "value": "+ 2(3n + 4)"
+    },
+    {
+     "name": "fix",
+     "value": "− 2(3n + 4)"
+    }
+   ],
+   "voice_ar": "إِشَارَةٌ وَاحِدَةٌ خَاطِئَةٌ، وَيَبْقَى إِنْ فِي التَّرْكِيبَةِ! أَيْنَ الخَطَأُ؟",
+   "voice_en": "One wrong sign, and n stays in the combination! Where is the mistake?",
+   "caption_ar": "أين الخطأ في الإشارة؟",
+   "caption_en": "Where is the sign mistake?",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-353"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "a و b أوليان فيما بينهما ⇔ αa + βb = 1 مع α و β صحيحان"
+     },
+     {
+      "name": "circle",
+      "value": "αa + βb = 1"
+     }
+    ],
+    "voice_ar": "مُبَرْهَنَةُ بِيزُو: العَدَدَانِ أَوَّلِيَّانِ فِيمَا بَيْنَهُمَا إِذَا وَفَقَطْ إِذَا وُجِدَتْ تَرْكِيبَةٌ بِمُعَامِلَاتٍ صَحِيحَةٍ تُسَاوِي وَاحِدًا.",
+    "voice_en": "Bézout's theorem: two numbers are coprime if and only if there is a combination with integer coefficients equal to one.",
+    "caption_ar": "بيزو: تركيبة تساوي واحدًا",
+    "caption_en": "Bézout: a combination equal to one",
+    "source_ids": [
+     "v2/brain/math_ari2.json#skill_cards/M-ARI-10"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "(2n+3),\\ (3n+4)"
+     },
+     {
+      "name": "to",
+      "value": "3(2n+3)-2(3n+4)"
+     },
+     {
+      "name": "accent",
+      "value": "-2(3n+4)"
+     }
+    ],
+    "voice_ar": "العِبَارَتَانِ: اثْنَانِ إِنْ زَائِدَ ثَلَاثَةٍ، وَثَلَاثَةُ إِنْ زَائِدَ أَرْبَعَةٍ. نَضْرِبُ كُلَّ عِبَارَةٍ فِي مُعَامِلِ إِنْ فِي الأُخْرَى، ثُمَّ نَطْرَحُ.",
+    "voice_en": "The two expressions: 2n + 3 and 3n + 4. We multiply each expression by the other's coefficient of n, then subtract.",
+    "caption_ar": "نضرب في معامل n ثم نطرح",
+    "caption_en": "Multiply by the coefficient of n, then subtract",
+    "source_ids": [
+     "v2/brain/math_ari2.json#skill_cards/M-ARI-10"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "3(2n+3)-2(3n+4)=6n+9-6n-8"
+     },
+     {
+      "name": "cancel",
+      "value": "6n || -6n"
+     },
+     {
+      "name": "result",
+      "value": "1"
+     }
+    ],
+    "voice_ar": "السِّتَّةُ إِنْ تُحْذَفُ، وَالنَّاتِجُ وَاحِدٌ لِكُلِّ إِنْ. إِذَنْ كُلُّ قَاسِمٍ مُشْتَرَكٍ يَقْسِمُ وَاحِدًا، وَالعَدَدَانِ أَوَّلِيَّانِ.",
+    "voice_en": "The 6n cancels, and the result is one for every n. So every common divisor divides one, and the numbers are coprime.",
+    "caption_ar": "كل قاسم مشترك يقسم 1",
+    "caption_en": "Every common divisor divides 1",
+    "source_ids": [
+     "v2/brain/math_ari2.json#skill_cards/M-ARI-10"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "التركيبة = k ⇒ القاسم المشترك = k"
+     },
+     {
+      "name": "right",
+      "value": "التركيبة = k ⇒ القاسم المشترك يقسم k"
+     },
+     {
+      "name": "cross_out",
+      "value": "القاسم المشترك = k"
+     },
+     {
+      "name": "fix",
+      "value": "القاسم المشترك يقسم k"
+     }
+    ],
+    "voice_ar": "إِذَا سَاوَتِ التَّرْكِيبَةُ كَا، وَكَا لَيْسَ وَاحِدًا، فَلَا يَثْبُتُ أَنَّهُمَا أَوَّلِيَّانِ. القَاسِمُ المُشْتَرَكُ الأَكْبَرُ يَقْسِمُ كَا فَقَطْ.",
+    "voice_en": "If the combination equals k and k is not one, it does not prove they are coprime. The greatest common divisor only divides k.",
+    "caption_ar": "فخ كلاسيكي: k ≠ 1",
+    "caption_en": "A classic trap: k ≠ 1",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-352"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "بكالوريا 2015 (جوان) - رياضيات - الموضوع الأول - التمرين 3"
+     },
+     {
+      "name": "question",
+      "value": "السؤال 4ب: a و b أوليان فيما بينهما. باستعمال الاستدلال بالتراجع، أثبت أنه من أجل كل عدد طبيعي غير معدوم n : a أولي مع bⁿ"
+     }
+    ],
+    "voice_ar": "هَذَا سُؤَالٌ حَقِيقِيٌّ مِنْ بَكَالُورْيَا أَلْفَيْنِ وَخَمْسَةَ عَشَرَ، دَوْرَةِ جُوَان. بِالتَّرَاجُعِ نُثْبِتُ أَنَّ أَ أَوَّلِيٌّ مَعَ بِي أُسْ إِنْ.",
+    "voice_en": "This is a real question from the 2015 Bac, June session. By induction we prove that a is coprime with b to the power n.",
+    "caption_ar": "سؤال حقيقي من بكالوريا 2015",
+    "caption_en": "A real question from the 2015 Bac",
+    "source_ids": [
+     "v2/out/3014/chapter_08/practice.json#p_01"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "a أولي مع b ومع bⁿ ⇒ a أولي مع b × bⁿ = bⁿ⁺¹"
+     },
+     {
+      "name": "circle",
+      "value": "bⁿ⁺¹"
+     }
+    ],
+    "voice_ar": "نَفْرِضُ أَنَّ أَ أَوَّلِيٌّ مَعَ بِي أُسْ إِنْ. وَهُوَ أَوَّلِيٌّ مَعَ بِي، فَهُوَ أَوَّلِيٌّ مَعَ بِي أُسْ إِنْ زَائِدَ وَاحِدٍ.",
+    "voice_en": "Assume a is coprime with b to the n. It is also coprime with b, so it is coprime with b to the n plus one.",
+    "caption_ar": "خطوة التراجع",
+    "caption_en": "The induction step",
+    "source_ids": [
+     "v2/out/3014/chapter_08/practice.json#p_01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال 4ب"
+     },
+     {
+      "name": "points",
+      "value": "0.5"
+     }
+    ],
+    "voice_ar": "نِصْفُ نُقْطَةٍ. وَفِي فِهْرِسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ لِشُعْبَةِ الرِّيَاضِيَّاتِ، ثَلَاثَةُ أَسْئِلَةٍ مُنَقَّطَةٍ تَسْتَعْمِلُ هَذِهِ المَهَارَةَ، فِي ثَلَاثِ سَنَوَاتٍ مُخْتَلِفَةٍ.",
+    "voice_en": "Half a point. In our index of real bac papers for the Maths stream, three scored questions use this skill, in three different years.",
+    "caption_ar": "نصف نقطة",
+    "caption_en": "Half a point",
+    "source_ids": [
+     "v2/out/3014/chapter_08/practice.json#p_01",
+     "v2/brain/math/bac_steps.json#3014/count/M-ARI-10"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/brain/math_ari2.json#skill_cards/M-ARI-10",
+   "v2/brain/misconceptions/math.json#MC-MATH-352",
+   "v2/brain/misconceptions/math.json#MC-MATH-353",
+   "v2/out/3014/chapter_08/practice.json#p_01",
+   "v2/brain/math/bac_steps.json#3014/count/M-ARI-10"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "3(2n+3) - 2(3n+4) = 1 for every n",
+    "lhs": "3*(2*n+3)-2*(3*n+4)",
+    "rhs": "1",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "6n+9-6n-8 = 1",
+    "lhs": "6*n+9-6*n-8",
+    "rhs": "1",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong combination 3(2n+3) + 2(3n+4) is NOT equal to 1 (n does not cancel)",
+    "lhs": "3*(2*n+3)+2*(3*n+4)",
+    "rhs": "1",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "b times b^n = b^(n+1)",
+    "lhs": "b*b**n",
+    "rhs": "b**(n+1)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The 2015 question statement is shortened on the exam sheet: the pack gives the earlier part (a coprime with b and c) and question 4b together; we show only 4b with a coprime with b.",
+   "The induction steps are Fhemt's suggested solution (the pack says the official model answer only restates the question)."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 5 bac_paper.exam_sheet.header 58 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 140,
+  "est_seconds": 61,
+  "declared_seconds": 67,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "3(2n+3) - 2(3n+4) = 1 for every n",
+    "lhs": "3*(2*n+3)-2*(3*n+4)",
+    "rhs": "1",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "6n+9-6n-8 = 1",
+    "lhs": "6*n+9-6*n-8",
+    "rhs": "1",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "The wrong combination 3(2n+3) + 2(3n+4) is NOT equal to 1 (n does not cancel)",
+    "lhs": "3*(2*n+3)+2*(3*n+4)",
+    "rhs": "1",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "12*n + 17",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "b times b^n = b^(n+1)",
+    "lhs": "b*b**n",
+    "rhs": "b**(n+1)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "b*b**n",
+     "rhs": "b**(n + 1)"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4174,
+  "output_tokens": 16680,
+  "output_tokens_details": {
+   "thinking_tokens": 12712
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.088226,
+ "batch_price": true,
+ "fails": []
+}

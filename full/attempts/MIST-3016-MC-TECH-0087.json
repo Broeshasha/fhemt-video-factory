@@ -1,0 +1,345 @@
+{
+ "id": "MIST-3016-MC-TECH-0087",
+ "job": {
+  "id": "MIST-3016-MC-TECH-0087",
+  "kind": "mistake",
+  "subject": "tech",
+  "batch": "tm/civ_ch02",
+  "module": "3016",
+  "chapter": "chapter_02",
+  "also_modules": [],
+  "misconception": "MC-TECH-0087",
+  "quiz_options_using_it": 9,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: مساحة المقطع",
+   "en": "Common mistake: the section area"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "S = \\pi D^2"
+    },
+    {
+     "name": "to",
+     "value": "S = \\frac{\\pi D^2}{4}"
+    },
+    {
+     "name": "accent",
+     "value": "4"
+    }
+   ],
+   "voice_ar": "هَلْ مِسَاحَةُ الدَّائِرَةِ هِيَ بِي دِي تَرْبِيع؟",
+   "voice_en": "Is the area of a circle π D squared?",
+   "caption_ar": "هل المساحة π·D²؟",
+   "caption_en": "Is the area π·D²?",
+   "source_ids": [
+    "tm/brain/misconceptions/tech.json#MC-TECH-0087"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "σ = N/S || أولا: المساحة S"
+     },
+     {
+      "name": "accent",
+      "value": "أولا: المساحة S"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "لِحِسَابِ سِيغْمَا، نَحْتَاجُ أَوَّلًا إِلَى مِسَاحَةِ المَقْطَعِ إِسْ.",
+    "voice_en": "To compute σ, we first need the section area S.",
+    "caption_ar": "أولا: مساحة المقطع",
+    "caption_en": "First: the section area",
+    "source_ids": [
+     "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "S = π·D²"
+     },
+     {
+      "name": "right",
+      "value": "S = π·D²/4"
+     },
+     {
+      "name": "cross_out",
+      "value": "π·D²"
+     },
+     {
+      "name": "fix",
+      "value": "π·D²/4"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: أَنْ نَكْتُبَ بِي دِي تَرْبِيع فَقَطْ. الصَّحِيحُ: بِي دِي تَرْبِيع عَلَى أَرْبَعَةٍ.",
+    "voice_en": "A classic trap: writing just π D squared. The right one: π D squared over four.",
+    "caption_ar": "الدائرة: π·D²/4",
+    "caption_en": "Circle: π·D²/4",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0087"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "S = \\frac{\\pi D^2}{4}"
+     },
+     {
+      "name": "to",
+      "value": "S = \\frac{\\pi (D^2 - d^2)}{4}"
+     },
+     {
+      "name": "accent",
+      "value": "d^2"
+     }
+    ],
+    "voice_ar": "وَفِي الأُنْبُوبِ نَطْرَحُ المُرَبَّعَيْنِ: دِي تَرْبِيع نَاقِص دِي الصَّغِيرَةِ تَرْبِيع، ثُمَّ بِي عَلَى أَرْبَعَةٍ.",
+    "voice_en": "For a tube we subtract the two squares: D squared minus small d squared, then π over four.",
+    "caption_ar": "الأنبوب: نطرح المربعين",
+    "caption_en": "Tube: subtract the two squares",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0087"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "D = 20 mm || N = 31.4 kN || S = 314 mm² || σ = 100 MPa"
+     },
+     {
+      "name": "accent",
+      "value": "σ = 100 MPa"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "القُطْرُ عِشْرُونَ مِيلِيمِتْر، وَالمِسَاحَةُ ثَلَاثُمِائَةٍ وَأَرْبَعَةَ عَشَرَ مِيلِيمِتْر مُرَبَّع. إِذَنْ سِيغْمَا مِائَةُ مِيجَا بَاسْكَال.",
+    "voice_en": "The diameter is 20 mm and the area is 314 mm². So σ is 100 MPa.",
+    "caption_ar": "المساحة 314 mm² إذن σ = 100 MPa",
+    "caption_en": "Area 314 mm², so σ = 100 MPa",
+    "source_ids": [
+     "tm/out/3016/chapter_02/extras.json#q_a10"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِلمَزِيدِ مِنَ الأَخْطَاءِ الشَّائِعَةِ.",
+   "voice_en": "Follow Fhemt for more common mistakes.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/misconceptions/tech.json#MC-TECH-0087",
+   "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-02",
+   "tm/out/3016/chapter_02/extras.json#q_a10"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Wrong version pi*D^2 is not the circle area pi*D^2/4",
+    "lhs": "pi*D**2",
+    "rhs": "pi*D**2/4",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Tube area pi(D^2-d^2)/4 equals circle area D minus circle area d",
+    "lhs": "pi*(D**2-d**2)/4",
+    "rhs": "pi*D**2/4-pi*d**2/4",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong tube area with (D-d)^2 differs from pi(D^2-d^2)/4",
+    "lhs": "pi*(D-d)**2/4",
+    "rhs": "pi*(D**2-d**2)/4",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "S = 3.14*20^2/4 = 314 mm2",
+    "lhs": "Float(3.14)*20**2/4",
+    "rhs": "314",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.001
+   },
+   {
+    "claim_en": "sigma = 31400/314 = 100 MPa",
+    "lhs": "Rational(31400,314)",
+    "rhs": "100",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The square area a² is in the pack fix but not shown in this video",
+   "Reading of σ as «سِيغْمَا» and of d (small) follow the usual class reading, not stated in the pack"
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 63,
+  "est_seconds": 27,
+  "declared_seconds": 37,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Wrong version pi*D^2 is not the circle area pi*D^2/4",
+    "lhs": "pi*D**2",
+    "rhs": "pi*D**2/4",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "pi*D**2",
+     "rhs": "pi*D**2/4"
+    }
+   },
+   {
+    "claim_en": "Tube area pi(D^2-d^2)/4 equals circle area D minus circle area d",
+    "lhs": "pi*(D**2-d**2)/4",
+    "rhs": "pi*D**2/4-pi*d**2/4",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "pi*(D**2 - d**2)/4",
+     "rhs": "pi*D**2/4 - pi*d**2/4"
+    }
+   },
+   {
+    "claim_en": "Wrong tube area with (D-d)^2 differs from pi(D^2-d^2)/4",
+    "lhs": "pi*(D-d)**2/4",
+    "rhs": "pi*(D**2-d**2)/4",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "pi*(D - d)**2/4",
+     "rhs": "pi*(D**2 - d**2)/4"
+    }
+   },
+   {
+    "claim_en": "S = 3.14*20^2/4 = 314 mm2",
+    "lhs": "Float(3.14)*20**2/4",
+    "rhs": "314",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.001,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.001 (|diff| = 0)",
+     "lhs": "314.000000000000",
+     "rhs": "314"
+    }
+   },
+   {
+    "claim_en": "sigma = 31400/314 = 100 MPa",
+    "lhs": "Rational(31400,314)",
+    "rhs": "100",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "100",
+     "rhs": "100"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3212,
+  "output_tokens": 7326,
+  "output_tokens_details": {
+   "thinking_tokens": 4904
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.040494,
+ "batch_price": true,
+ "fails": []
+}

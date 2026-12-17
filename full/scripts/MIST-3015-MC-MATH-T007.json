@@ -1,0 +1,328 @@
+{
+ "id": "MIST-3015-MC-MATH-T007",
+ "job": {
+  "id": "MIST-3015-MC-MATH-T007",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "tm/tm_ch09",
+  "module": "3015",
+  "chapter": "chapter_09",
+  "also_modules": [],
+  "misconception": "MC-MATH-T007",
+  "quiz_options_using_it": 14,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع في المحاكاة بالأرقام العشوائية",
+   "en": "A common mistake in simulation with random digits"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\frac{4}{10}"
+    },
+    {
+     "name": "to",
+     "value": "\\frac{3}{10}"
+    },
+    {
+     "name": "accent",
+     "value": "\\frac{3}{10}"
+    }
+   ],
+   "voice_ar": "هَلْ أَرْبَعَةُ أَرْقَامٍ مِنْ عَشَرَةٍ تُعْطِي احْتِمَالَ صِفْرٍ فَاصِلْ ثَلَاثَةٍ؟",
+   "voice_en": "Do four digits out of ten give a probability of zero point three?",
+   "caption_ar": "4 أرقام من 10 ← 0,3 ؟",
+   "caption_en": "4 digits out of 10 → 0.3?",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-T007"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "عدد الأرقام المختارة || ÷ 10 || = الاحتمال"
+     },
+     {
+      "name": "accent",
+      "value": "= الاحتمال"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "فِي الْمُحَاكَاةِ، عَدَدُ الْأَرْقَامِ الْمُخْتَارَةِ مَقْسُومًا عَلَى عَشَرَةٍ يَجِبُ أَنْ يُسَاوِيَ الِاحْتِمَالَ.",
+    "voice_en": "In simulation, the number of digits chosen divided by ten must equal the probability.",
+    "caption_ar": "عدد الأرقام ÷ 10 = الاحتمال",
+    "caption_en": "number of digits ÷ 10 = probability",
+    "source_ids": [
+     "tm/brain/tm_ch09.json#skill_cards/M-PROB-12"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "4 أرقام من 10 لاحتمال 0,3"
+     },
+     {
+      "name": "right",
+      "value": "3 أرقام من 10 لاحتمال 0,3"
+     },
+     {
+      "name": "cross_out",
+      "value": "4 أرقام"
+     },
+     {
+      "name": "fix",
+      "value": "3 أرقام"
+     }
+    ],
+    "voice_ar": "الْخَطَأُ: أَخْذُ أَرْبَعَةِ أَرْقَامٍ لِاحْتِمَالِ ثَلَاثَةٍ مِنْ عَشَرَةٍ. الصَّوَابُ: ثَلَاثَةُ أَرْقَامٍ.",
+    "voice_en": "The mistake: taking four digits for a probability of three out of ten. The right way: three digits.",
+    "caption_ar": "الخطأ والصواب",
+    "caption_en": "The mistake and the fix",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-T007"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\frac{3}{10}"
+     },
+     {
+      "name": "to",
+      "value": "0{,}3"
+     },
+     {
+      "name": "accent",
+      "value": "0{,}3"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: ثَلَاثُ كُرَاتٍ حَمْرَاءَ وَسَبْعٌ سَوْدَاءُ. الِاحْتِمَالُ ثَلَاثَةٌ مِنْ عَشَرَةٍ.",
+    "voice_en": "Example: three red balls and seven black. The probability is three out of ten.",
+    "caption_ar": "3 حمراء و 7 سوداء",
+    "caption_en": "3 red and 7 black",
+    "source_ids": [
+     "tm/brain/tm_ch09.json#skill_cards/M-PROB-12"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "0 ، 1 ، 2 ← حمراء || 3 إلى 9 ← سوداء"
+     },
+     {
+      "name": "accent",
+      "value": "0 ، 1 ، 2 ← حمراء"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "الْأَرْقَامُ صِفْرٌ وَوَاحِدٌ وَاثْنَانِ: أَحْمَرُ. مِنْ ثَلَاثَةٍ إِلَى تِسْعَةٍ: أَسْوَدُ.",
+    "voice_en": "The digits zero, one and two: red. From three to nine: black.",
+    "caption_ar": "0 ، 1 ، 2 ← حمراء",
+    "caption_en": "0, 1, 2 → red",
+    "source_ids": [
+     "tm/brain/tm_ch09.json#skill_cards/M-PROB-12"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نبقي 0 و 7 و 8 و 9 لحجر النرد"
+     },
+     {
+      "name": "right",
+      "value": "نهمل 0 و 7 و 8 و 9 لحجر النرد"
+     },
+     {
+      "name": "cross_out",
+      "value": "نبقي"
+     },
+     {
+      "name": "fix",
+      "value": "نهمل"
+     }
+    ],
+    "voice_ar": "وَفِي حَجَرِ النَّرْدِ، نُهْمِلُ الْأَرْقَامَ صِفْرًا وَسَبْعَةً وَثَمَانِيَةً وَتِسْعَةً، لِأَنَّهَا لَا تُوَافِقُ أَيَّ وَجْهٍ.",
+    "voice_en": "And for a die, we ignore the digits zero, seven, eight and nine, because they match no face.",
+    "caption_ar": "أهملوا الأرقام بلا مخرج",
+    "caption_en": "Ignore digits with no outcome",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-T007"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت لأخطاء شائعة أخرى"
+    }
+   ],
+   "voice_ar": "تَذَكَّرُوا: عَدَدُ الْأَرْقَامِ عَلَى عَشَرَةٍ هُوَ الِاحْتِمَالُ. تَابِعُوا فْهِمْتْ لِلْمَزِيدِ.",
+   "voice_en": "Remember: the number of digits over ten is the probability. Follow Fhemt for more.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": [
+    "tm/brain/tm_ch09.json#skill_cards/M-PROB-12"
+   ]
+  },
+  "source_ids": [
+   "tm/brain/misconceptions/math.json#MC-MATH-T007",
+   "tm/brain/tm_ch09.json#skill_cards/M-PROB-12",
+   "tm/out/3015/chapter_09/source.json#chapter.title"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "4 digits out of 10 gives 4/10, which is NOT 3/10 (the wrong move)",
+    "lhs": "Rational(4,10)",
+    "rhs": "Rational(3,10)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "3/10 equals 0.3",
+    "lhs": "Rational(3,10)",
+    "rhs": "Float(0.3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "3 red balls out of 3+7 balls gives probability 3/10",
+    "lhs": "Rational(3,3+7)",
+    "rhs": "Rational(3,10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 77,
+  "est_seconds": 33,
+  "declared_seconds": 36,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "4 digits out of 10 gives 4/10, which is NOT 3/10 (the wrong move)",
+    "lhs": "Rational(4,10)",
+    "rhs": "Rational(3,10)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0.1)",
+     "lhs": "2/5",
+     "rhs": "3/10"
+    }
+   },
+   {
+    "claim_en": "3/10 equals 0.3",
+    "lhs": "Rational(3,10)",
+    "rhs": "Float(0.3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3/10",
+     "rhs": "0.300000000000000"
+    }
+   },
+   {
+    "claim_en": "3 red balls out of 3+7 balls gives probability 3/10",
+    "lhs": "Rational(3,3+7)",
+    "rhs": "Rational(3,10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3/10",
+     "rhs": "3/10"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2934,
+  "output_tokens": 7558,
+  "output_tokens_details": {
+   "thinking_tokens": 4836
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.041376,
+ "batch_price": true
+}

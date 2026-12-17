@@ -1,0 +1,413 @@
+{
+ "id": "MIST-3018-MC-TECH-0214",
+ "job": {
+  "id": "MIST-3018-MC-TECH-0214",
+  "kind": "mistake",
+  "subject": "tech",
+  "batch": "tm/mec_ch04",
+  "module": "3018",
+  "chapter": "chapter_04",
+  "also_modules": [],
+  "misconception": "MC-TECH-0214",
+  "quiz_options_using_it": 7,
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "kinetic"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: التباعد المحوري في المسنن",
+   "en": "Common mistake: the centre distance of a gear"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "a = d1 + d2"
+    },
+    {
+     "name": "right",
+     "value": "a = (d1 + d2)/2"
+    },
+    {
+     "name": "cross_out",
+     "value": "d1 + d2"
+    },
+    {
+     "name": "fix",
+     "value": "(d1 + d2)/2"
+    }
+   ],
+   "voice_ar": "خَطَأٌ شَائِعٌ: نِسْيَانُ القِسْمَةِ عَلَى اثْنَيْنِ فِي التَّبَاعُدِ المِحْوَرِيِّ.",
+   "voice_en": "A common mistake: forgetting the division by two in the centre distance.",
+   "caption_ar": "نسيان القسمة على 2",
+   "caption_en": "Forgetting the division by 2",
+   "source_ids": [
+    "tm/brain/misconceptions/tech.json#MC-TECH-0214"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 4,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "بدون القسمة على 2 || ضعف القيمة الصحيحة"
+     },
+     {
+      "name": "accent",
+      "value": "ضعف القيمة الصحيحة"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "بِدُونِ القِسْمَةِ نَحْصُلُ عَلَى ضِعْفِ القِيمَةِ الصَّحِيحَةِ.",
+    "voice_en": "Without the division we get double the correct value.",
+    "caption_ar": "ضعف القيمة الصحيحة",
+    "caption_en": "Double the correct value",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0214",
+     "tm/out/3018/chapter_04/extras.json#q_204"
+    ]
+   },
+   {
+    "seconds": 4,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3018/chapter_04/svg/mec_ch04_spur.svg"
+     },
+     {
+      "name": "caption",
+      "value": "عجلتان مسننتان"
+     }
+    ],
+    "voice_ar": "لِنَتَذَكَّرْ: التَّبَاعُدُ المِحْوَرِيُّ هُوَ نِصْفُ مَجْمُوعِ القُطْرَيْنِ.",
+    "voice_en": "Let's remember: the centre distance is half the sum of the two diameters.",
+    "caption_ar": "a = (d1 + d2)/2",
+    "caption_en": "a = (d1 + d2)/2",
+    "source_ids": [
+     "tm/brain/mec_ch04.json#skill_cards/T-MEC-04-02"
+    ]
+   },
+   {
+    "seconds": 4.5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "d2 = 2a − d1"
+     },
+     {
+      "name": "highlight",
+      "value": "2a"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "وَمِنْهُ: القُطْرُ الثَّانِي يُسَاوِي ضِعْفَ التَّبَاعُدِ نَاقِصَ القُطْرِ الأَوَّلِ.",
+    "voice_en": "So: the second diameter equals twice the centre distance minus the first diameter.",
+    "caption_ar": "d2 = 2a − d1",
+    "caption_en": "d2 = 2a − d1",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0214"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "m = 1.25 mm || Z1 = 16 || a = 70 mm || d1 = 1.25 × 16 = 20 mm"
+     },
+     {
+      "name": "accent",
+      "value": "d1 = 1.25 × 16 = 20 mm"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: القُطْرُ الأَوَّلُ وَاحِدٌ فَاصِلْ خَمْسَةٌ وَعِشْرُونَ ضَرْبَ سِتَّةَ عَشَرَ، يُسَاوِي عِشْرِينَ مِلِّيمِتْرًا.",
+    "voice_en": "Example: the first diameter is 1.25 times 16, which equals 20 millimetres.",
+    "caption_ar": "d1 = 20 mm",
+    "caption_en": "d1 = 20 mm",
+    "source_ids": [
+     "tm/brain/mec_ch04.json#skill_cards/T-MEC-04-02"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "d2 = 2 × 70 − 20 = 120 mm"
+     },
+     {
+      "name": "highlight",
+      "value": "120 mm"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "وَالقُطْرُ الثَّانِي: اثْنَانِ ضَرْبُ سَبْعِينَ نَاقِصَ عِشْرِينَ، يُسَاوِي مِائَةً وَعِشْرِينَ. إِذَنْ عَدَدُ أَسْنَانِهَا سِتَّةٌ وَتِسْعُونَ.",
+    "voice_en": "The second diameter: two times seventy minus twenty equals one hundred twenty. So its number of teeth is ninety-six.",
+    "caption_ar": "Z2 = 96",
+    "caption_en": "Z2 = 96",
+    "source_ids": [
+     "tm/brain/mec_ch04.json#skill_cards/T-MEC-04-02"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "قِسْمَةٌ وَاحِدَةٌ تُغَيِّرُ النَّتِيجَةَ. تَابِعُوا فْهِمْتْ لِمَزِيدٍ مِنَ الأَخْطَاءِ الشَّائِعَةِ.",
+   "voice_en": "One division changes the result. Follow Fhemt for more common mistakes.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": [
+    "tm/brain/misconceptions/tech.json#MC-TECH-0214"
+   ]
+  },
+  "source_ids": [
+   "tm/out/3018/chapter_04/source.json#chapter.title",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0214",
+   "tm/brain/mec_ch04.json#skill_cards/T-MEC-04-02",
+   "tm/out/3018/chapter_04/extras.json#q_204"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Centre distance a = (d1+d2)/2 with d1=20, d2=120 gives 70",
+    "lhs": "(20+120)/2",
+    "rhs": "70",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "d1 = 1.25 × 16 = 20",
+    "lhs": "Rational(5,4)*16",
+    "rhs": "20",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "d2 = 2 × 70 − 20 = 120",
+    "lhs": "2*70-20",
+    "rhs": "120",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Z2 = d2/m = 120/1.25 = 96",
+    "lhs": "120/Rational(5,4)",
+    "rhs": "96",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "From a = (d1+d2)/2 we get d2 = 2a − d1",
+    "lhs": "2*((d1+d2)/2)-d1",
+    "rhs": "d2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Forgetting the division gives the wrong value: 20+120 is not 70",
+    "lhs": "20+120",
+    "rhs": "70",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Without the division the result is double the correct value",
+    "lhs": "d1+d2",
+    "rhs": "2*((d1+d2)/2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "No data on how many students make this mistake; it is presented only as a classic trap."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 70,
+  "est_seconds": 30,
+  "declared_seconds": 33,
+  "styles_used": [
+   "kinetic",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Centre distance a = (d1+d2)/2 with d1=20, d2=120 gives 70",
+    "lhs": "(20+120)/2",
+    "rhs": "70",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "70",
+     "rhs": "70"
+    }
+   },
+   {
+    "claim_en": "d1 = 1.25 × 16 = 20",
+    "lhs": "Rational(5,4)*16",
+    "rhs": "20",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "20",
+     "rhs": "20"
+    }
+   },
+   {
+    "claim_en": "d2 = 2 × 70 − 20 = 120",
+    "lhs": "2*70-20",
+    "rhs": "120",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "120",
+     "rhs": "120"
+    }
+   },
+   {
+    "claim_en": "Z2 = d2/m = 120/1.25 = 96",
+    "lhs": "120/Rational(5,4)",
+    "rhs": "96",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "96",
+     "rhs": "96"
+    }
+   },
+   {
+    "claim_en": "From a = (d1+d2)/2 we get d2 = 2a − d1",
+    "lhs": "2*((d1+d2)/2)-d1",
+    "rhs": "d2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "d2",
+     "rhs": "d2"
+    }
+   },
+   {
+    "claim_en": "Forgetting the division gives the wrong value: 20+120 is not 70",
+    "lhs": "20+120",
+    "rhs": "70",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 70)",
+     "lhs": "140",
+     "rhs": "70"
+    }
+   },
+   {
+    "claim_en": "Without the division the result is double the correct value",
+    "lhs": "d1+d2",
+    "rhs": "2*((d1+d2)/2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "d1 + d2",
+     "rhs": "d1 + d2"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2542,
+  "output_tokens": 9607,
+  "output_tokens_details": {
+   "thinking_tokens": 6699
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.051229,
+ "batch_price": true,
+ "fails": []
+}

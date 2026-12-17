@@ -1,0 +1,251 @@
+{
+ "id": "MIST-3016-MC-TECH-0100",
+ "job": {
+  "id": "MIST-3016-MC-TECH-0100",
+  "kind": "mistake",
+  "subject": "tech",
+  "batch": "tm/civ_ch03",
+  "module": "3016",
+  "chapter": "chapter_03",
+  "also_modules": [],
+  "misconception": "MC-TECH-0100",
+  "quiz_options_using_it": 7,
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "kinetic"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: هل تنحني قضبان النظام المثلثي؟",
+   "en": "Common mistake: do truss bars bend?"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "القضبان تنحني"
+    },
+    {
+     "name": "right",
+     "value": "كل قضيب مشدود أو مضغوط فقط"
+    },
+    {
+     "name": "cross_out",
+     "value": "تنحني"
+    },
+    {
+     "name": "fix",
+     "value": "مشدود أو مضغوط فقط"
+    }
+   ],
+   "voice_ar": "هَلْ تَنْحَنِي قُضْبَانُ النِّظَامِ المُثَلَّثِ؟",
+   "voice_en": "Do the bars of a truss bend?",
+   "caption_ar": "هل تنحني القضبان؟",
+   "caption_en": "Do the bars bend?",
+   "source_ids": [
+    "tm/brain/misconceptions/tech.json#MC-TECH-0100"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6.5,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3016/chapter_03/svg/civ_ch03_joint.svg"
+     },
+     {
+      "name": "caption",
+      "value": "عقدة مفصلية"
+     }
+    ],
+    "voice_ar": "هَذَا خَطَأٌ كَلَاسِيكِيٌّ: ظَنُّ أَنَّ القُضْبَانَ تَنْحَنِي، أَوْ أَنَّ الحُمُولَاتِ تُطَبَّقُ بَيْنَ العُقَدِ.",
+    "voice_en": "This is a classic mistake: thinking the bars bend, or that the loads act between the nodes.",
+    "caption_ar": "خطأ كلاسيكي",
+    "caption_en": "A classic mistake",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0100"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "عقد مفصلية || حمولات في العقد || مشدود أو مضغوط"
+     },
+     {
+      "name": "accent",
+      "value": "حمولات في العقد"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "الصَّوَابُ: عُقَدٌ مِفْصَلِيَّةٌ، وَحُمُولَاتٌ فِي العُقَدِ فَقَطْ. لِذَلِكَ كُلُّ قَضِيبٍ مَشْدُودٌ أَوْ مَضْغُوطٌ فَقَطْ.",
+    "voice_en": "The right idea: pinned nodes, and loads at the nodes only. So each bar is only in tension or compression.",
+    "caption_ar": "الحمولات في العقد فقط",
+    "caption_en": "Loads at the nodes only",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0100",
+     "tm/out/3016/chapter_03/extras.json#q_a02"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "9 عقد و 15 قضيبا: 2n − 3 = 15"
+     },
+     {
+      "name": "highlight",
+      "value": "2n − 3 = 15"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: نِظَامٌ بِتِسْعِ عُقَدٍ وَخَمْسَةَ عَشَرَ قَضِيبًا. اِثْنَانِ ضَرْبَ تِسْعَةٍ، نَاقِصَ ثَلَاثَةٍ، يُسَاوِي خَمْسَةَ عَشَرَ. إِذَنْ هُوَ مُحَدَّدٌ سُكُونِيًّا.",
+    "voice_en": "Example: a truss with nine nodes and fifteen bars. Two times nine, minus three, equals fifteen. So it is statically determinate.",
+    "caption_ar": "النظام محدد سكونيا",
+    "caption_en": "Statically determinate",
+    "source_ids": [
+     "tm/brain/civ_ch03.json#skill_cards/T-CIV-03-01"
+    ]
+   },
+   {
+    "seconds": 4.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "قضبان مستقيمة || عقد مفصلية || حمولات في العقد"
+     },
+     {
+      "name": "accent",
+      "value": "حمولات في العقد"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: قُضْبَانٌ مُسْتَقِيمَةٌ، عُقَدٌ مِفْصَلِيَّةٌ، وَحُمُولَاتٌ فِي العُقَدِ.",
+    "voice_en": "Remember: straight bars, pinned nodes, and loads at the nodes.",
+    "caption_ar": "تذكروا الفرضيات",
+    "caption_en": "Remember the hypotheses",
+    "source_ids": [
+     "tm/brain/civ_ch03.json#skill_cards/T-CIV-03-01"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 3.5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِمَزِيدٍ مِنَ الأَخْطَاءِ الشَّائِعَةِ.",
+   "voice_en": "Follow Fhemt for more common mistakes.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/misconceptions/tech.json#MC-TECH-0100",
+   "tm/brain/civ_ch03.json#skill_cards/T-CIV-03-01",
+   "tm/out/3016/chapter_03/extras.json#q_a02"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "For 9 nodes, 2n - 3 equals 15",
+    "lhs": "2*9-3",
+    "rhs": "15",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 65,
+  "est_seconds": 28,
+  "declared_seconds": 34,
+  "styles_used": [
+   "kinetic",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "For 9 nodes, 2n - 3 equals 15",
+    "lhs": "2*9-3",
+    "rhs": "15",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "15",
+     "rhs": "15"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3803,
+  "output_tokens": 5194,
+  "output_tokens_details": {
+   "thinking_tokens": 3057
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.030425,
+ "batch_price": true,
+ "fails": []
+}

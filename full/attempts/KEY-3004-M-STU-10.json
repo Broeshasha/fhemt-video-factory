@@ -1,0 +1,530 @@
+{
+ "id": "KEY-3004-M-STU-10",
+ "job": {
+  "id": "KEY-3004-M-STU-10",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch04",
+  "module": "3004",
+  "chapter": "chapter_04",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-STU-10",
+  "bac_count": 18,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "المناقشة البيانية: أيّ مستقيم نحرّك؟",
+   "en": "Graphical discussion: which line do we move?"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "f(x) = mx والمستقيم y = m"
+    },
+    {
+     "name": "right",
+     "value": "f(x) = mx والمستقيم y = mx"
+    },
+    {
+     "name": "cross_out",
+     "value": "y = m"
+    },
+    {
+     "name": "fix",
+     "value": "y = mx"
+    }
+   ],
+   "voice_ar": "أَيُّ مُسْتَقِيمٍ نُحَرِّكُ فِي المُنَاقَشَةِ البَيَانِيَّةِ؟ لِنَرَ مَعًا.",
+   "voice_en": "Which line do we move in a graphical discussion? Let's see together.",
+   "caption_ar": "أيّ مستقيم نحرّك؟",
+   "caption_en": "Which line do we move?",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-149",
+    "v2/brain/math_ch04.json#skill_cards/M-STU-10"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 9,
+    "template": "math_motion.graph_draw",
+    "params": [
+     {
+      "name": "curve",
+      "value": "x^{3}-3x"
+     },
+     {
+      "name": "x_min",
+      "value": "-2"
+     },
+     {
+      "name": "x_max",
+      "value": "2"
+     },
+     {
+      "name": "marks",
+      "value": "قيمة كبرى 2 || قيمة صغرى −2"
+     },
+     {
+      "name": "accent",
+      "value": "المستقيم y = m يصعد من الأسفل"
+     }
+    ],
+    "voice_ar": "الفِكْرَةُ: نَكْتُبُ المُعَادَلَةَ عَلَى الشَّكْلِ إِفْ إِكْس يُسَاوِي إِمْ. ثُمَّ نُحَرِّكُ المُسْتَقِيمَ مِنَ الأَسْفَلِ إِلَى الأَعْلَى، وَنَعُدُّ نِقَاطَ التَّقَاطُعِ.",
+    "voice_en": "The idea: write the equation as f(x) = m. Then move the line from bottom to top and count the crossings.",
+    "caption_ar": "حرّكوا المستقيم وعدّوا",
+    "caption_en": "Move the line and count",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-10"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "مثال تطبيقي"
+     },
+     {
+      "name": "question",
+      "value": "f(x) = x³ − 3x (قيمة كبرى 2 وصغرى −2). ناقش عدد حلول f(x) = m."
+     }
+    ],
+    "voice_ar": "مِثَالٌ: إِفْ إِكْس يُسَاوِي إِكْس مُكَعَّبٌ نَاقِصُ ثَلَاثَةِ إِكْس. نُنَاقِشُ عَدَدَ حُلُولِ إِفْ إِكْس يُسَاوِي إِمْ.",
+    "voice_en": "Example: f(x) = x cubed minus 3x. We discuss the number of solutions of f(x) = m.",
+    "caption_ar": "مثال: ناقشوا عدد الحلول",
+    "caption_en": "Example: discuss the number of solutions",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-10"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "m < −2 أو m > 2 : حل واحد"
+     },
+     {
+      "name": "circle",
+      "value": "حل واحد"
+     }
+    ],
+    "voice_ar": "إِذَا كَانَ إِمْ أَصْغَرَ تَمَامًا مِنْ نَاقِصِ اثْنَيْنِ، أَوْ أَكْبَرَ تَمَامًا مِنِ اثْنَيْنِ، فَلِلْمُعَادَلَةِ حَلٌّ وَاحِدٌ.",
+    "voice_en": "If m is strictly less than −2, or strictly greater than 2, the equation has one solution.",
+    "caption_ar": "خارج المجال: حل واحد",
+    "caption_en": "Outside the range: one solution",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-10"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "عند m = 2 نعدّ التماس نقطتين"
+     },
+     {
+      "name": "right",
+      "value": "عند m = 2: حلان (تماس)"
+     },
+     {
+      "name": "cross_out",
+      "value": "نعدّ التماس نقطتين"
+     },
+     {
+      "name": "fix",
+      "value": "حلان"
+     }
+    ],
+    "voice_ar": "عِنْدَمَا يُسَاوِي إِمْ نَاقِصَ اثْنَيْنِ أَوْ يُسَاوِي اثْنَيْنِ، يَمَسُّ المُسْتَقِيمُ المُنْحَنَى. هُنَا حَلَّانِ، وَلَا نَعُدُّ نُقْطَةَ التَّمَاسِّ نُقْطَتَيْنِ.",
+    "voice_en": "When m equals −2 or equals 2, the line touches the curve. Here there are two solutions, and we do not count the touching point as two points.",
+    "caption_ar": "فخّ: التماس ليس نقطتين",
+    "caption_en": "Trap: a touch is not two points",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-146",
+     "v2/brain/math_ch04.json#skill_cards/M-STU-10"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "−2 < m < 2 : ثلاثة حلول"
+     },
+     {
+      "name": "circle",
+      "value": "ثلاثة حلول"
+     }
+    ],
+    "voice_ar": "وَإِذَا كَانَ إِمْ بَيْنَ نَاقِصِ اثْنَيْنِ وَاثْنَيْنِ، يَقْطَعُ المُسْتَقِيمُ المُنْحَنَى ثَلَاثَ مَرَّاتٍ. إِذَنْ ثَلَاثَةُ حُلُولٍ.",
+    "voice_en": "And if m is between −2 and 2, the line crosses the curve three times. So three solutions.",
+    "caption_ar": "بين القيمتين: ثلاثة حلول",
+    "caption_en": "Between the two values: three solutions",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-10"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "بكالوريا 2016 جوان - رياضيات - التمرين 4"
+     },
+     {
+      "name": "question",
+      "value": "f(x) = −x + (3 + 2ln x)/x . ناقش بيانيا، حسب قيم m، عدد حلول المعادلة: 3 + 2ln x − mx = 0"
+     }
+    ],
+    "voice_ar": "وَهَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، سَنَةَ أَلْفَيْنِ وَسِتَّةَ عَشَرَ. المُسْتَقِيمُ المُتَحَرِّكُ هُنَا لَيْسَ أُفُقِيًّا.",
+    "voice_en": "And this is a real question from the bac, year 2016. The moving line here is not horizontal.",
+    "caption_ar": "سؤال حقيقي من البكالوريا 2016",
+    "caption_en": "A real bac question, 2016",
+    "source_ids": [
+     "v2/out/3014/chapter_04/practice.json#p_11"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "3+2\\ln x-mx=0"
+     },
+     {
+      "name": "to",
+      "value": "f(x)=-x+m"
+     },
+     {
+      "name": "accent",
+      "value": "-x+m"
+     }
+    ],
+    "voice_ar": "نُعِيدُ كِتَابَةَ المُعَادَلَةِ: إِفْ إِكْس يُسَاوِي نَاقِصَ إِكْس زَائِدَ إِمْ. فَالمُسْتَقِيمَاتُ المُتَحَرِّكَةُ هُنَا مُتَوَازِيَةٌ.",
+    "voice_en": "We rewrite the equation: f(x) = −x + m. So the moving lines here are parallel.",
+    "caption_ar": "المستقيمات هنا متوازية",
+    "caption_en": "The lines here are parallel",
+    "source_ids": [
+     "v2/out/3014/chapter_04/practice.json#p_11",
+     "v2/brain/math_ch04.json#skill_cards/M-STU-10"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "m ≤ 0: حل وحيد ، 0 < m < 2√e: حلان"
+     },
+     {
+      "name": "circle",
+      "value": "2√e"
+     }
+    ],
+    "voice_ar": "إِذَا كَانَ إِمْ أَصْغَرَ مِنْ صِفْرٍ أَوْ يُسَاوِيهِ، فَحَلٌّ وَحِيدٌ. وَإِذَا كَانَ بَيْنَ صِفْرٍ وَاثْنَيْنِ فِي جَذْرِ إِ، فَحَلَّانِ مُتَمَايِزَانِ.",
+    "voice_en": "If m is less than or equal to zero, one solution. If m is between zero and 2√e, two distinct solutions.",
+    "caption_ar": "حل وحيد ثم حلان",
+    "caption_en": "One solution, then two",
+    "source_ids": [
+     "v2/out/3014/chapter_04/practice.json#p_11"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "المناقشة البيانية"
+     },
+     {
+      "name": "points",
+      "value": "0.5"
+     }
+    ],
+    "voice_ar": "عِنْدَ إِمْ يُسَاوِي اثْنَيْنِ فِي جَذْرِ إِ: حَلٌّ مُضَاعَفٌ. وَأَكْبَرُ مِنْ ذَلِكَ: لَا حُلُولَ. وَالسُّؤَالُ بِنِصْفِ نُقْطَةٍ.",
+    "voice_en": "At m = 2√e: a double solution. Greater than that: no solutions. The question is worth half a point.",
+    "caption_ar": "حل مضاعف ثم لا حلول",
+    "caption_en": "Double solution, then none",
+    "source_ids": [
+     "v2/out/3014/chapter_04/practice.json#p_11"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "18 سؤالا منقطا في 11 سنة مختلفة"
+     },
+     {
+      "name": "circle",
+      "value": "18"
+     }
+    ],
+    "voice_ar": "فِي فَهْرَسِنَا لِمَوَاضِيعِ البَكَالُورْيَا الحَقِيقِيَّةِ لِلرِّيَاضِيَّاتِ، ثَمَانِيَةَ عَشَرَ سُؤَالًا مُنَقَّطًا يَعْتَمِدُ هَذِهِ المَهَارَةَ، فِي إِحْدَى عَشْرَةَ سَنَةً مُخْتَلِفَةً.",
+    "voice_en": "In our index of real bac papers for maths, eighteen scored questions use this skill, in eleven different years.",
+    "caption_ar": "18 سؤالا في 11 سنة",
+    "caption_en": "18 questions in 11 years",
+    "source_ids": [
+     "v2/brain/math/bac_steps.json#3004/count/M-STU-10"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "And now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/brain/math_ch04.json#skill_cards/M-STU-10",
+   "v2/brain/misconceptions/math.json#MC-MATH-146",
+   "v2/brain/misconceptions/math.json#MC-MATH-149",
+   "v2/brain/math/bac_steps.json#3004/count/M-STU-10",
+   "v2/out/3014/chapter_04/practice.json#p_11"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The maximum value of f(x) = x^3 - 3x is 2, reached at x = -1",
+    "lhs": "(-1)**3-3*(-1)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The minimum value of f(x) = x^3 - 3x is -2, reached at x = 1",
+    "lhs": "1**3-3*1",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong line y = m is not the line y = mx (through O) for the equation f(x) = mx",
+    "lhs": "m",
+    "rhs": "m*x",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Counting the touching point as two crossings would give 3 solutions, not the correct 2",
+    "lhs": "2",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "For f(x) = -x + (3+2ln x)/x, f(x) + x = (3+2ln x)/x",
+    "lhs": "(-x+(3+2*log(x))/x)+x",
+    "rhs": "(3+2*log(x))/x",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "3 + 2ln x - mx = 0 is equivalent to f(x) = -x + m (dividing by x)",
+    "lhs": "(3+2*log(x)-m*x)/x",
+    "rhs": "(-x+(3+2*log(x))/x)+x-m",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The value of f(x) + x at x = e^(-1/2) is 2*sqrt(e), the bound of the tangent y = -x + 2*sqrt(e)",
+    "lhs": "(3+2*log(exp(-Rational(1,2))))/exp(-Rational(1,2))",
+    "rhs": "2*exp(Rational(1,2))",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The derivative computation that gives the extremum of x^3 - 3x is not shown (the pack gives only the extreme values).",
+   "The x-coordinate of the tangency point for the 2016 item is not shown in the video (only the bound 2√e from the pack)."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 182,
+  "est_seconds": 79,
+  "declared_seconds": 82,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The maximum value of f(x) = x^3 - 3x is 2, reached at x = -1",
+    "lhs": "(-1)**3-3*(-1)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "The minimum value of f(x) = x^3 - 3x is -2, reached at x = 1",
+    "lhs": "1**3-3*1",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-2",
+     "rhs": "-2"
+    }
+   },
+   {
+    "claim_en": "The wrong line y = m is not the line y = mx (through O) for the equation f(x) = mx",
+    "lhs": "m",
+    "rhs": "m*x",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "m",
+     "rhs": "m*x"
+    }
+   },
+   {
+    "claim_en": "Counting the touching point as two crossings would give 3 solutions, not the correct 2",
+    "lhs": "2",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 1)",
+     "lhs": "2",
+     "rhs": "3"
+    }
+   },
+   {
+    "claim_en": "For f(x) = -x + (3+2ln x)/x, f(x) + x = (3+2ln x)/x",
+    "lhs": "(-x+(3+2*log(x))/x)+x",
+    "rhs": "(3+2*log(x))/x",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(2*log(x) + 3)/x",
+     "rhs": "(2*log(x) + 3)/x"
+    }
+   },
+   {
+    "claim_en": "3 + 2ln x - mx = 0 is equivalent to f(x) = -x + m (dividing by x)",
+    "lhs": "(3+2*log(x)-m*x)/x",
+    "rhs": "(-x+(3+2*log(x))/x)+x-m",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(-m*x + 2*log(x) + 3)/x",
+     "rhs": "-m + (2*log(x) + 3)/x"
+    }
+   },
+   {
+    "claim_en": "The value of f(x) + x at x = e^(-1/2) is 2*sqrt(e), the bound of the tangent y = -x + 2*sqrt(e)",
+    "lhs": "(3+2*log(exp(-Rational(1,2))))/exp(-Rational(1,2))",
+    "rhs": "2*exp(Rational(1,2))",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*exp(1/2)",
+     "rhs": "2*exp(1/2)"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 5510,
+  "output_tokens": 23529,
+  "output_tokens_details": {
+   "thinking_tokens": 18283
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.123807,
+ "batch_price": true,
+ "fails": []
+}

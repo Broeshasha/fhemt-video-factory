@@ -1,0 +1,578 @@
+{
+ "id": "KEY-3016-T-CIV-02-05",
+ "job": {
+  "id": "KEY-3016-T-CIV-02-05",
+  "kind": "key_idea",
+  "subject": "tech",
+  "batch": "tm/civ_ch02",
+  "module": "3016",
+  "chapter": "chapter_02",
+  "also_modules": [],
+  "skill": "T-CIV-02-05",
+  "bac_count": 0,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "kinetic"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "شرط المقاومة وتحديد الأبعاد",
+   "en": "Strength condition and sizing"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\frac{|N|}{S} \\le \\bar{\\sigma}"
+    },
+    {
+     "name": "to",
+     "value": "d \\ge \\sqrt{\\frac{4|N|}{\\pi\\bar{\\sigma}}}"
+    },
+    {
+     "name": "accent",
+     "value": "d"
+    }
+   ],
+   "voice_ar": "هَلْ تَعْرِفُونَ كَيْفَ نَحْسُبُ قُطْرَ قَضِيبٍ يَتَحَمَّلُ الحِمْلَ؟",
+   "voice_en": "Do you know how to compute the diameter of a bar that carries the load?",
+   "caption_ar": "كيف نحسب القطر؟",
+   "caption_en": "How do we compute the diameter?",
+   "source_ids": [
+    "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-05"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "شرط المقاومة || |N| / S ≤ σ̄"
+     },
+     {
+      "name": "accent",
+      "value": "|N| / S ≤ σ̄"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "شَرْطُ المُقَاوَمَةِ بَسِيطٌ: القِيمَةُ المُطْلَقَةُ لِإِنْ عَلَى إِسْ أَصْغَرُ مِنْ سِيغْمَا بَارْ أَوْ تُسَاوِيهَا.",
+    "voice_en": "The strength condition is simple: the absolute value of N over S is less than or equal to sigma bar.",
+    "caption_ar": "شرط المقاومة",
+    "caption_en": "The strength condition",
+    "source_ids": [
+     "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نستعمل σe بدل σ̄"
+     },
+     {
+      "name": "right",
+      "value": "σ̄ = σe / s مع s > 1"
+     },
+     {
+      "name": "cross_out",
+      "value": "σe"
+     },
+     {
+      "name": "fix",
+      "value": "σe / s"
+     }
+    ],
+    "voice_ar": "خَطَأٌ شَائِعٌ: اِسْتِعْمَالُ سِيغْمَا إِي مَكَانَ سِيغْمَا بَارْ. الصَّحِيحُ: القِسْمَةُ عَلَى مُعَامِلِ الأَمَانِ إِسْ، وَهُوَ أَكْبَرُ مِنْ وَاحِدٍ.",
+    "voice_en": "A common mistake: using sigma e instead of sigma bar. Correct: divide by the safety factor s, which is greater than one.",
+    "caption_ar": "σ̄ = σe / s",
+    "caption_en": "sigma bar = sigma e / s",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0095"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\frac{|N|}{S} \\le \\bar{\\sigma}"
+     },
+     {
+      "name": "term",
+      "value": "S"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "S \\ge \\frac{|N|}{\\bar{\\sigma}}"
+     }
+    ],
+    "voice_ar": "لِنَحْسِبَ المِسَاحَةَ، نَنْقُلُ إِسْ إِلَى الطَّرَفِ الآخَرِ. فَنَجِدُ: إِسْ أَكْبَرُ أَوْ يُسَاوِي إِنْ عَلَى سِيغْمَا بَارْ.",
+    "voice_en": "To find the area, we move S to the other side. We get: S is greater than or equal to N over sigma bar.",
+    "caption_ar": "نحسب المساحة",
+    "caption_en": "We compute the area",
+    "source_ids": [
+     "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-05"
+    ]
+   },
+   {
+    "seconds": 5.5,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3016/chapter_02/svg/civ_ch02_ex_bar.svg"
+     },
+     {
+      "name": "labels",
+      "value": "المساحة S || القطر d"
+     },
+     {
+      "name": "accent_label",
+      "value": "القطر d"
+     }
+    ],
+    "voice_ar": "المِسَاحَةُ إِسْ هِيَ مَقْطَعُ القَضِيبِ الدَّائِرِيِّ، وَقُطْرُهُ دِي.",
+    "voice_en": "The area S is the circular cross-section of the bar, and its diameter is d.",
+    "caption_ar": "المساحة والقطر",
+    "caption_en": "Area and diameter",
+    "source_ids": [
+     "tm/out/3016/chapter_02/svg/civ_ch02_ex_bar.svg",
+     "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-05"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "S \\ge \\frac{|N|}{\\bar{\\sigma}}"
+     },
+     {
+      "name": "to",
+      "value": "d \\ge \\sqrt{\\frac{4|N|}{\\pi\\bar{\\sigma}}}"
+     },
+     {
+      "name": "accent",
+      "value": "\\sqrt{\\frac{4|N|}{\\pi\\bar{\\sigma}}}"
+     }
+    ],
+    "voice_ar": "وَمِنْهَا نَحْسُبُ القُطْرَ: دِي أَكْبَرُ أَوْ يُسَاوِي جَذْرَ أَرْبَعَةِ إِنْ عَلَى بِي سِيغْمَا بَارْ.",
+    "voice_en": "From it we compute the diameter: d is greater than or equal to the square root of 4N over pi sigma bar.",
+    "caption_ar": "نحسب القطر",
+    "caption_en": "We compute the diameter",
+    "source_ids": [
+     "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-05"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "N = 50 kN || σ̄ = 1600 daN/cm² || d = ?"
+     },
+     {
+      "name": "accent",
+      "value": "d = ?"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "لِنُطَبِّقْ: إِنْ يُسَاوِي خَمْسِينَ كِيلُو نِيُوتِنْ، وَسِيغْمَا بَارْ يُسَاوِي أَلْفًا وَسِتَّمِائَةِ دَانِيُوتِنْ عَلَى سَنْتِيمِتْرٍ مُرَبَّعٍ. أَوْجِدُوا دِي.",
+    "voice_en": "Let's apply it: N is 50 kN, and sigma bar is 1600 daN per cm squared. Find d.",
+    "caption_ar": "مثال تطبيقي",
+    "caption_en": "A worked example",
+    "source_ids": [
+     "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "S \\ge \\frac{5000}{1600}"
+     },
+     {
+      "name": "term",
+      "value": "5000"
+     },
+     {
+      "name": "direction",
+      "value": "down"
+     },
+     {
+      "name": "result",
+      "value": "S \\ge 3.125"
+     }
+    ],
+    "voice_ar": "خَمْسُونَ كِيلُو نِيُوتِنْ تُسَاوِي خَمْسَةَ آلَافِ دَانِيُوتِنْ. إِذَنْ إِسْ أَكْبَرُ أَوْ يُسَاوِي ثَلَاثَةٌ فَاصِلٌ مِائَةٌ وَخَمْسَةٌ وَعِشْرُونَ سَنْتِيمِتْرًا مُرَبَّعًا.",
+    "voice_en": "50 kN equals 5000 daN. So S is greater than or equal to 3.125 cm squared.",
+    "caption_ar": "S ≥ 3.125 cm²",
+    "caption_en": "S ≥ 3.125 cm²",
+    "source_ids": [
+     "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-05"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "d \\ge \\sqrt{\\frac{4 \\times 3.125}{\\pi}}"
+     },
+     {
+      "name": "to",
+      "value": "d \\ge 1.995"
+     },
+     {
+      "name": "accent",
+      "value": "1.995"
+     }
+    ],
+    "voice_ar": "نَحْسُبُ الجَذْرَ: دِي أَكْبَرُ أَوْ يُسَاوِي وَاحِدٌ فَاصِلٌ تِسْعُمِائَةٍ وَخَمْسَةٌ وَتِسْعُونَ سَنْتِيمِتْرًا.",
+    "voice_en": "We compute the root: d is greater than or equal to 1.995 cm.",
+    "caption_ar": "d ≥ 1.995 cm",
+    "caption_en": "d ≥ 1.995 cm",
+    "source_ids": [
+     "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-05"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نأخذ قيمة أصغر من 1.995 cm"
+     },
+     {
+      "name": "right",
+      "value": "نأخذ القيمة التجارية الأكبر: d = 20 mm"
+     },
+     {
+      "name": "cross_out",
+      "value": "أصغر"
+     },
+     {
+      "name": "fix",
+      "value": "d = 20 mm"
+     }
+    ],
+    "voice_ar": "تَنْبِيهٌ: لَا نُدَوِّرُ أَبَدًا نَحْوَ الأَصْغَرِ. نَخْتَارُ أَصْغَرَ قِيمَةٍ تِجَارِيَّةٍ أَكْبَرَ مِنَ المَحْسُوبَةِ.",
+    "voice_en": "Careful: never round down. We choose the smallest standard value above the computed one.",
+    "caption_ar": "لا تدور نحو الأصغر",
+    "caption_en": "Never round down",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0096",
+     "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-05"
+    ]
+   },
+   {
+    "seconds": 3.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "الجواب || d = 20 mm"
+     },
+     {
+      "name": "accent",
+      "value": "d = 20 mm"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "إِذَنِ الجَوَابُ: دِي يُسَاوِي عِشْرِينَ مِلِيمِتْرًا.",
+    "voice_en": "So the answer: d equals 20 mm.",
+    "caption_ar": "d = 20 mm",
+    "caption_en": "d = 20 mm",
+    "source_ids": [
+     "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-05"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\frac{|N|}{S} \\le \\bar{\\sigma}"
+     },
+     {
+      "name": "to",
+      "value": "|N|_{max} = \\bar{\\sigma} \\cdot S"
+     },
+     {
+      "name": "accent",
+      "value": "\\bar{\\sigma} \\cdot S"
+     }
+    ],
+    "voice_ar": "وَلِحِمْلٍ أَقْصَى: القِيمَةُ المُطْلَقَةُ لِإِنْ الأَعْظَمِيَّةُ تُسَاوِي سِيغْمَا بَارْ ضَرْبِ إِسْ.",
+    "voice_en": "For the largest load: the maximum absolute value of N equals sigma bar times S.",
+    "caption_ar": "الحمولة القصوى",
+    "caption_en": "The largest load",
+    "source_ids": [
+     "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-05"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-05",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0095",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0096",
+   "tm/out/3016/chapter_02/svg/civ_ch02_ex_bar.svg"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "50 kN equals 5000 daN",
+    "lhs": "Integer(50)*1000/10",
+    "rhs": "Integer(5000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "5000/1600 = 3.125",
+    "lhs": "Rational(5000,1600)",
+    "rhs": "Float(3.125)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "sqrt(4*3.125/pi) is about 1.995",
+    "lhs": "sqrt(4*Rational(3125,1000)/pi)",
+    "rhs": "Float(1.995)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005
+   },
+   {
+    "claim_en": "From S = pi d^2/4, d = sqrt(4S/pi)",
+    "lhs": "sqrt(4*(pi*d**2/4)/pi)",
+    "rhs": "d",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Substituting S = N/sigma_bar gives d = sqrt(4N/(pi sigma_bar))",
+    "lhs": "sqrt(4*(N/sb)/pi)",
+    "rhs": "sqrt(4*N/(pi*sb))",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong version: sigma_e/s is NOT the same as sigma_e (s > 1)",
+    "lhs": "se/s",
+    "rhs": "se",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Largest load: sigma_bar times S where S = N/sigma_bar gives N",
+    "lhs": "sb*(N/sb)",
+    "rhs": "N",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The pack does not name sigma bar or s in Arabic words (only the formula and 'safety factor' in the misconception), so the voice reads the letters",
+   "The circular cross-section S = pi d^2/4 is implied by the pack's d formula but not stated; the figure content civ_ch02_ex_bar is assumed to show a bar with area and diameter"
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 163,
+  "est_seconds": 71,
+  "declared_seconds": 80,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "50 kN equals 5000 daN",
+    "lhs": "Integer(50)*1000/10",
+    "rhs": "Integer(5000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5000",
+     "rhs": "5000"
+    }
+   },
+   {
+    "claim_en": "5000/1600 = 3.125",
+    "lhs": "Rational(5000,1600)",
+    "rhs": "Float(3.125)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "25/8",
+     "rhs": "3.12500000000000"
+    }
+   },
+   {
+    "claim_en": "sqrt(4*3.125/pi) is about 1.995",
+    "lhs": "sqrt(4*Rational(3125,1000)/pi)",
+    "rhs": "Float(1.995)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.005 (|diff| = 0.000289)",
+     "lhs": "5*sqrt(2)/(2*sqrt(pi))",
+     "rhs": "1.99500000000000"
+    }
+   },
+   {
+    "claim_en": "From S = pi d^2/4, d = sqrt(4S/pi)",
+    "lhs": "sqrt(4*(pi*d**2/4)/pi)",
+    "rhs": "d",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "d",
+     "rhs": "d"
+    }
+   },
+   {
+    "claim_en": "Substituting S = N/sigma_bar gives d = sqrt(4N/(pi sigma_bar))",
+    "lhs": "sqrt(4*(N/sb)/pi)",
+    "rhs": "sqrt(4*N/(pi*sb))",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*sqrt(N)/(sqrt(pi)*sqrt(sb))",
+     "rhs": "2*sqrt(N)/(sqrt(pi)*sqrt(sb))"
+    }
+   },
+   {
+    "claim_en": "The wrong version: sigma_e/s is NOT the same as sigma_e (s > 1)",
+    "lhs": "se/s",
+    "rhs": "se",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "se/s",
+     "rhs": "se"
+    }
+   },
+   {
+    "claim_en": "Largest load: sigma_bar times S where S = N/sigma_bar gives N",
+    "lhs": "sb*(N/sb)",
+    "rhs": "N",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "N",
+     "rhs": "N"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2589,
+  "output_tokens": 20648,
+  "output_tokens_details": {
+   "thinking_tokens": 15306
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.106481,
+ "batch_price": true
+}

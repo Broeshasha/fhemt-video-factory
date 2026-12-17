@@ -1,0 +1,240 @@
+{
+ "id": "MIST-3013-MC-CHEM-091",
+ "job": {
+  "id": "MIST-3013-MC-CHEM-091",
+  "kind": "mistake",
+  "subject": "chem",
+  "batch": "v2/chem_ch04",
+  "module": "3013",
+  "chapter": "chapter_04",
+  "also_modules": [],
+  "misconception": "MC-CHEM-091",
+  "quiz_options_using_it": 4,
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: الرمز الاصطلاحي للعمود",
+   "en": "Common mistake: the conventional notation of a cell"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "\\((+)\\ \\mathrm{Fe}|\\mathrm{Fe}^{2+}||\\mathrm{Cd}^{2+}|\\mathrm{Cd}\\ (-)\\)"
+    },
+    {
+     "name": "right",
+     "value": "\\((-)\\ \\mathrm{Fe}|\\mathrm{Fe}^{2+}||\\mathrm{Cd}^{2+}|\\mathrm{Cd}\\ (+)\\)"
+    },
+    {
+     "name": "cross_out",
+     "value": "(+)"
+    },
+    {
+     "name": "fix",
+     "value": "(-)"
+    }
+   ],
+   "voice_ar": "أَيْنَ يُكْتَبُ القُطْبُ السَّالِبُ فِي الرَّمْزِ الِاصْطِلَاحِيِّ؟",
+   "voice_en": "Where is the negative pole written in the conventional notation?",
+   "caption_ar": "أين يُكتب القطب السالب؟",
+   "caption_en": "Where is the negative pole written?",
+   "source_ids": [
+    "v2/brain/misconceptions/chem.json#MC-CHEM-091"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "الموجب يسارا؟ || لا!"
+     },
+     {
+      "name": "accent",
+      "value": "لا!"
+     },
+     {
+      "name": "rhythm",
+      "value": "fast"
+     }
+    ],
+    "voice_ar": "خَطَأٌ شَائِعٌ: كِتَابَةُ القُطْبِ المُوجَبِ عَلَى اليَسَارِ، أَوْ قَلْبُ الإِشَارَتَيْنِ.",
+    "voice_en": "A common mistake: writing the positive pole on the left, or swapping the two signs.",
+    "caption_ar": "خطأ شائع في الإشارتين",
+    "caption_en": "A common mistake with the signs",
+    "source_ids": [
+     "v2/brain/misconceptions/chem.json#MC-CHEM-091"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "(+)\\ \\mathrm{Fe}|\\mathrm{Fe}^{2+}||\\mathrm{Cd}^{2+}|\\mathrm{Cd}\\ (-)"
+     },
+     {
+      "name": "to",
+      "value": "(-)\\ \\mathrm{Fe}|\\mathrm{Fe}^{2+}||\\mathrm{Cd}^{2+}|\\mathrm{Cd}\\ (+)"
+     },
+     {
+      "name": "accent",
+      "value": "(-)"
+     }
+    ],
+    "voice_ar": "فِي مِثَالِنَا، الحَدِيدُ يَتَأَكْسَدُ وَشَوَارِدُ الكَادْمِيُومِ تُرْجَعُ. إِذَنِ الحَدِيدُ هُوَ القُطْبُ السَّالِبُ، عَلَى اليَسَارِ.",
+    "voice_en": "In our example, iron is oxidised and cadmium ions are reduced. So iron is the negative pole, on the left.",
+    "caption_ar": "الحديد يتأكسد: سالب يسارا",
+    "caption_en": "Iron is oxidised: negative, on the left",
+    "source_ids": [
+     "v2/brain/chem_ch04.json#skill_cards/C-CELL-05",
+     "v2/out/3013/chapter_04/extras.json#q_011"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "\\(\\mathrm{Fe}^{2+}|\\mathrm{Fe}\\)"
+     },
+     {
+      "name": "right",
+      "value": "\\(\\mathrm{Fe}|\\mathrm{Fe}^{2+}\\)"
+     },
+     {
+      "name": "cross_out",
+      "value": "\\(\\mathrm{Fe}^{2+}|\\mathrm{Fe}\\)"
+     },
+     {
+      "name": "fix",
+      "value": "\\(\\mathrm{Fe}|\\mathrm{Fe}^{2+}\\)"
+     }
+    ],
+    "voice_ar": "وَالمَعْدِنُ يُكْتَبُ قَبْلَ شَارِدَتِهِ، وَالخَطُّ المُفْرَدُ يَفْصِلُ المَعْدِنَ عَنْ مَحْلُولِهِ.",
+    "voice_en": "The metal is written before its ion, and the single bar separates the metal from its solution.",
+    "caption_ar": "المعدن قبل شاردته",
+    "caption_en": "The metal comes before its ion",
+    "source_ids": [
+     "v2/brain/misconceptions/chem.json#MC-CHEM-091",
+     "v2/brain/chem_ch04.json#skill_cards/C-CELL-05"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "السالب || يسارا || دائما"
+     },
+     {
+      "name": "accent",
+      "value": "يسارا"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "وَالخَطَّانِ المُزْدَوَجَانِ يُمَثِّلَانِ الجِسْرَ المِلْحِيَّ. وَالقَاعِدَةُ: السَّالِبُ يَسَارًا دَائِمًا.",
+    "voice_en": "The double bar stands for the salt bridge. The rule: negative always on the left.",
+    "caption_ar": "السالب يسارا دائما",
+    "caption_en": "Negative always on the left",
+    "source_ids": [
+     "v2/brain/chem_ch04.json#skill_cards/C-CELL-05",
+     "v2/out/3013/chapter_04/extras.json#q_e05"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "السالب يسارا دائما"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِلْمَزِيدِ مِنَ الأَفْكَارِ المُبَسَّطَةِ.",
+   "voice_en": "Follow Fhemt for more simplified ideas.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": [
+    "v2/brain/chem_ch04.json#skill_cards/C-CELL-05"
+   ]
+  },
+  "source_ids": [
+   "v2/brain/misconceptions/chem.json#MC-CHEM-091",
+   "v2/brain/chem_ch04.json#skill_cards/C-CELL-05",
+   "v2/out/3013/chapter_04/extras.json#q_011",
+   "v2/out/3013/chapter_04/extras.json#q_e05"
+  ],
+  "math_checks": [],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 56,
+  "est_seconds": 24,
+  "declared_seconds": 32,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": []
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4014,
+  "output_tokens": 6626,
+  "output_tokens_details": {
+   "thinking_tokens": 4247
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.037796,
+ "batch_price": true,
+ "fails": []
+}

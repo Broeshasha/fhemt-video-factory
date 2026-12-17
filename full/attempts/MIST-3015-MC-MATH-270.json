@@ -1,0 +1,398 @@
+{
+ "id": "MIST-3015-MC-MATH-270",
+ "job": {
+  "id": "MIST-3015-MC-MATH-270",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "tm/tm_ch10",
+  "module": "3015",
+  "chapter": "chapter_10",
+  "also_modules": [],
+  "misconception": "MC-MATH-270",
+  "quiz_options_using_it": 13,
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: المرجح في الأعداد المركبة",
+   "en": "Common mistake: the barycentre in complex numbers"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "ننسى القسمة: $z_G = 1$"
+    },
+    {
+     "name": "right",
+     "value": "نقسم على 4: $z_G = 1/4$"
+    },
+    {
+     "name": "cross_out",
+     "value": "$z_G = 1$"
+    },
+    {
+     "name": "fix",
+     "value": "$z_G = 1/4$"
+    }
+   ],
+   "voice_ar": "نِسْيَانُ القِسْمَةِ فِي المُرَجَّحِ فَخٌّ كَلَاسِيكِيٌّ. لِنَرَ كَيْفَ نَتَجَنَّبُهُ.",
+   "voice_en": "Forgetting the division in the barycentre is a classic trap. Let's see how to avoid it.",
+   "caption_ar": "فخ كلاسيكي في المرجح",
+   "caption_en": "A classic trap in the barycentre",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-270",
+    "tm/brain/tm_ch10.json#skill_cards/M-CPLX-10"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 4.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "نقسم على || مجموع المعاملات || لا على عدد النقط"
+     },
+     {
+      "name": "accent",
+      "value": "مجموع المعاملات"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "قَاعِدَةٌ وَاحِدَةٌ: نَقْسِمُ عَلَى مَجْمُوعِ المُعَامِلَاتِ، لَا عَلَى عَدَدِ النِّقَاطِ.",
+    "voice_en": "One rule: we divide by the sum of the coefficients, not by the number of points.",
+    "caption_ar": "اقسموا على مجموع المعاملات",
+    "caption_en": "Divide by the sum of the coefficients",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-270",
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-10"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "z_G = \\frac{\\alpha z_A + \\beta z_B + \\gamma z_C}{\\alpha + \\beta + \\gamma}"
+     },
+     {
+      "name": "to",
+      "value": "z_G = \\frac{2i + 3 + 2(-1 - i)}{1 + 1 + 2}"
+     },
+     {
+      "name": "accent",
+      "value": "1 + 1 + 2"
+     }
+    ],
+    "voice_ar": "لِنَرَ مِثَالًا: النُّقَطُ أَ وَبِي وَسِي، وَالمُعَامِلَاتُ وَاحِدٌ وَوَاحِدٌ وَاثْنَانِ، وَمَجْمُوعُهَا أَرْبَعَةٌ، غَيْرُ مَعْدُومٍ.",
+    "voice_en": "Let's see an example: the points A, B and C, the coefficients are 1, 1 and 2, and their sum is 4, not zero.",
+    "caption_ar": "المعاملات 1 و1 و2، مجموعها 4",
+    "caption_en": "Coefficients 1, 1, 2; sum 4",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-10"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "2i + 3 - 2 - 2i"
+     },
+     {
+      "name": "cancel",
+      "value": "2i || - 2i"
+     },
+     {
+      "name": "result",
+      "value": "1"
+     }
+    ],
+    "voice_ar": "فِي البَسْطِ، يَنْعَدِمُ الجُزْءُ التَّخَيُّلِيُّ، وَيَبْقَى ثَلَاثَةٌ نَاقِصُ اثْنَيْنِ، أَيْ وَاحِدٌ.",
+    "voice_en": "In the numerator, the imaginary part vanishes, and 3 minus 2 remains, that is 1.",
+    "caption_ar": "البسط يساوي 1",
+    "caption_en": "The numerator equals 1",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-10"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نقسم على عدد النقط: $z_G = 1/3$"
+     },
+     {
+      "name": "right",
+      "value": "نقسم على المجموع: $z_G = 1/4$"
+     },
+     {
+      "name": "cross_out",
+      "value": "$z_G = 1/3$"
+     },
+     {
+      "name": "fix",
+      "value": "$z_G = 1/4$"
+     }
+    ],
+    "voice_ar": "إِذَنْ نَقْسِمُ وَاحِدًا عَلَى أَرْبَعَةٍ: الجَوَابُ رُبْعٌ، وَلَيْسَ ثُلُثًا، لِأَنَّ المَجْمُوعَ أَرْبَعَةٌ لَا ثَلَاثَةٌ.",
+    "voice_en": "So we divide 1 by 4: the answer is one quarter, not one third, because the sum is 4, not 3.",
+    "caption_ar": "الجواب ربع وليس ثلثا",
+    "caption_en": "The answer is one quarter, not one third",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-270",
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-10"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 6.5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت للمزيد"
+    }
+   ],
+   "voice_ar": "تَذَكَّرُوا: اقْسِمُوا عَلَى مَجْمُوعِ المُعَامِلَاتِ بَعْدَ التَّحَقُّقِ أَنَّهُ غَيْرُ مَعْدُومٍ. وَتَابِعُوا فْهِمْتْ لِمَزِيدٍ مِنَ الدُّرُوسِ.",
+   "voice_en": "Remember: divide by the sum of the coefficients after checking it is not zero. And follow Fhemt for more lessons.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": [
+    "tm/brain/tm_ch10.json#skill_cards/M-CPLX-10"
+   ]
+  },
+  "source_ids": [
+   "tm/brain/misconceptions/math.json#MC-MATH-270",
+   "tm/brain/tm_ch10.json#skill_cards/M-CPLX-10",
+   "tm/out/3015/chapter_10/source.json#chapter.title"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Sum of the coefficients 1 + 1 + 2 equals 4",
+    "lhs": "1 + 1 + 2",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Numerator 2i + 3 + 2(-1 - i) equals 1 (i treated as a symbol)",
+    "lhs": "2*i + 3 + 2*(-1 - i)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Real part of the numerator: 0 + 3 + 2(-1) equals 1",
+    "lhs": "0 + 3 + 2*(-1)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Imaginary part of the numerator: 2 + 0 + 2(-1) equals 0",
+    "lhs": "2 + 0 + 2*(-1)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "z_G = (2i + 3 + 2(-1 - i))/4 equals 1/4",
+    "lhs": "(2*i + 3 + 2*(-1 - i))/4",
+    "rhs": "Rational(1,4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong: stopping at the numerator (1) is not the answer 1/4",
+    "lhs": "1",
+    "rhs": "Rational(1,4)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong: dividing by the number of points (1/3) is not the answer 1/4",
+    "lhs": "Rational(1,3)",
+    "rhs": "Rational(1,4)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The wrong values z_G = 1 (no division) and z_G = 1/3 (division by the number of points) are our own illustration of the two mistakes named in the registry, computed from the worked example; they are not quoted from the pack as student answers.",
+   "No statement about how many students make this mistake (the pack has no data)."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 73,
+  "est_seconds": 32,
+  "declared_seconds": 32,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Sum of the coefficients 1 + 1 + 2 equals 4",
+    "lhs": "1 + 1 + 2",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4",
+     "rhs": "4"
+    }
+   },
+   {
+    "claim_en": "Numerator 2i + 3 + 2(-1 - i) equals 1 (i treated as a symbol)",
+    "lhs": "2*i + 3 + 2*(-1 - i)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "Real part of the numerator: 0 + 3 + 2(-1) equals 1",
+    "lhs": "0 + 3 + 2*(-1)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "Imaginary part of the numerator: 2 + 0 + 2(-1) equals 0",
+    "lhs": "2 + 0 + 2*(-1)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "z_G = (2i + 3 + 2(-1 - i))/4 equals 1/4",
+    "lhs": "(2*i + 3 + 2*(-1 - i))/4",
+    "rhs": "Rational(1,4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/4",
+     "rhs": "1/4"
+    }
+   },
+   {
+    "claim_en": "Wrong: stopping at the numerator (1) is not the answer 1/4",
+    "lhs": "1",
+    "rhs": "Rational(1,4)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0.75)",
+     "lhs": "1",
+     "rhs": "1/4"
+    }
+   },
+   {
+    "claim_en": "Wrong: dividing by the number of points (1/3) is not the answer 1/4",
+    "lhs": "Rational(1,3)",
+    "rhs": "Rational(1,4)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0.0833)",
+     "lhs": "1/3",
+     "rhs": "1/4"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2799,
+  "output_tokens": 10538,
+  "output_tokens_details": {
+   "thinking_tokens": 7410
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.056141,
+ "batch_price": true,
+ "fails": []
+}

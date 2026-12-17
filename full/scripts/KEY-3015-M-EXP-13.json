@@ -1,0 +1,496 @@
+{
+ "id": "KEY-3015-M-EXP-13",
+ "job": {
+  "id": "KEY-3015-M-EXP-13",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch02",
+  "module": "3015",
+  "chapter": "chapter_02",
+  "also_modules": [],
+  "skill": "M-EXP-13",
+  "bac_count": 4,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "الإشارة من القيمة الحدية الصغرى",
+   "en": "Sign from the minimum value"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "e^{x} \\ge x + 1"
+    },
+    {
+     "name": "to",
+     "value": "e^{x} - x - 1 \\ge 0"
+    },
+    {
+     "name": "accent",
+     "value": "e^{x} - x - 1"
+    }
+   ],
+   "voice_ar": "كَيْفَ نُثْبِتُ أَنَّ أُسِّيَّةَ إِكْس أَكْبَرُ مِنْ أَوْ تُسَاوِي إِكْس زَائِدَ وَاحِدٍ؟",
+   "voice_en": "How do we prove that e to the x is greater than or equal to x plus one?",
+   "caption_ar": "كيف نثبت هذه المتراجحة؟",
+   "caption_en": "How do we prove this inequality?",
+   "source_ids": [
+    "tm/brain/tm_ch02.json#skill_cards/M-EXP-13"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7.5,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "f(x) \\ge h(x)"
+     },
+     {
+      "name": "term",
+      "value": "h(x)"
+     },
+     {
+      "name": "direction",
+      "value": "left"
+     },
+     {
+      "name": "result",
+      "value": "f(x) - h(x) \\ge 0"
+     }
+    ],
+    "voice_ar": "لِإِثْبَاتِ مُتَرَاجِحَةٍ، نَنْقُلُ كُلَّ شَيْءٍ إِلَى طَرَفٍ وَاحِدٍ. نَدْرُسُ الفَرْقَ جِي، ثُمَّ نَبْحَثُ عَنْ أَصْغَرِ قِيمَةٍ لَهُ.",
+    "voice_en": "To prove an inequality, we move everything to one side. We study the difference g, then look for its smallest value.",
+    "caption_ar": "ندرس الفرق g = f − h",
+    "caption_en": "Study the difference g = f − h",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-13"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "g(x) = e^{x} - x - 1"
+     },
+     {
+      "name": "to",
+      "value": "g'(x) = e^{x} - 1"
+     },
+     {
+      "name": "accent",
+      "value": "e^{x} - 1"
+     }
+    ],
+    "voice_ar": "مِثَالُنَا: نَضَعُ جِي إِكْس يُسَاوِي أُسِّيَّةَ إِكْس نَاقِص إِكْس نَاقِص وَاحِد. إِذَنْ المُشْتَقَّةُ أُسِّيَّةُ إِكْس نَاقِص وَاحِد.",
+    "voice_en": "Our example: let g of x equal e to the x minus x minus one. So the derivative is e to the x minus one.",
+    "caption_ar": "نحسب المشتقة g′",
+    "caption_en": "Compute the derivative g′",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-13"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.graph_draw",
+    "params": [
+     {
+      "name": "curve",
+      "value": "e^{x} - x - 1"
+     },
+     {
+      "name": "x_min",
+      "value": "-3"
+     },
+     {
+      "name": "x_max",
+      "value": "2"
+     },
+     {
+      "name": "marks",
+      "value": "g'(x) < 0 إذا x < 0 || g'(x) > 0 إذا x > 0"
+     },
+     {
+      "name": "accent",
+      "value": "قيمة صغرى عند x = 0"
+     }
+    ],
+    "voice_ar": "المُشْتَقَّةُ سَالِبَةٌ قَبْلَ الصِّفْرِ، وَمُوجِبَةٌ بَعْدَهُ. إِذَنْ لِلدَّالَّةِ جِي قِيمَةٌ صُغْرَى عِنْدَ إِكْس يُسَاوِي صِفْرًا.",
+    "voice_en": "The derivative is negative before zero and positive after it. So g has a minimum at x equals zero.",
+    "caption_ar": "قيمة حدية صغرى عند x = 0",
+    "caption_en": "Minimum at x = 0",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-13"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "g(0) = 1 - 0 - 1"
+     },
+     {
+      "name": "cancel",
+      "value": "1 || 1"
+     },
+     {
+      "name": "result",
+      "value": "g(0) = 0"
+     }
+    ],
+    "voice_ar": "نَحْسُبُ القِيمَةَ الصُّغْرَى: جِي صِفْر يُسَاوِي وَاحِدًا نَاقِص صِفْرٍ نَاقِص وَاحِدٍ، أَيْ صِفْرًا.",
+    "voice_en": "We compute the minimum value: g of zero equals one minus zero minus one, that is zero.",
+    "caption_ar": "نحسب القيمة: g(0) = 0",
+    "caption_en": "Compute the value: g(0) = 0",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-13"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "g(x) \\ge 0"
+     },
+     {
+      "name": "to",
+      "value": "e^{x} \\ge x + 1"
+     },
+     {
+      "name": "accent",
+      "value": "x + 1"
+     }
+    ],
+    "voice_ar": "إِذَنْ جِي إِكْس أَكْبَرُ مِنْ أَوْ يُسَاوِي صِفْرٍ، أَيْ أُسِّيَّةُ إِكْس أَكْبَرُ مِنْ أَوْ تُسَاوِي إِكْس زَائِد وَاحِد.",
+    "voice_en": "So g of x is greater than or equal to zero, that is, e to the x is greater than or equal to x plus one.",
+    "caption_ar": "فنحصل على المتراجحة المطلوبة",
+    "caption_en": "We get the required inequality",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-13"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2025 - جوان - تقني رياضي - الموضوع 2 - التمرين 4"
+     },
+     {
+      "name": "question",
+      "value": "g الدالة المعرّفة على ]−1 ; +∞[ بـ: g(x) = x² + 2x + 2 − 2ln(x + 1). معطى: g متناقصة على ]−1;0] ومتزايدة على [0;+∞[ ، و g(0) = 2. استنتج إشارة g(x)"
+     }
+    ],
+    "voice_ar": "سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا أَلْفَيْنِ وَخَمْسَةٍ وَعِشْرِينَ. جِي مُتَنَاقِصَةٌ ثُمَّ مُتَزَايِدَةٌ، وَجِي صِفْر يُسَاوِي اثْنَيْنِ. المَطْلُوبُ: إِشَارَةُ جِي إِكْس.",
+    "voice_en": "A real question from the bac 2025. g decreases then increases, and g of zero equals two. Required: the sign of g of x.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "tm/out/3015/chapter_02/practice.json#tp_07"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "g(0) = 2 قيمة حدية صغرى، إذن g(x) ≥ 2 > 0"
+     },
+     {
+      "name": "circle",
+      "value": "g(x) ≥ 2 > 0"
+     }
+    ],
+    "voice_ar": "جِي صِفْر يُسَاوِي اثْنَيْنِ هِيَ القِيمَةُ الحَدِّيَّةُ الصُّغْرَى. إِذَنْ جِي إِكْس أَكْبَرُ مِنْ أَوْ يُسَاوِي اثْنَيْنِ، وَهَذَا أَكْبَرُ مِنْ صِفْرٍ.",
+    "voice_en": "g of zero equals two is the minimum value. So g of x is greater than or equal to two, which is greater than zero.",
+    "caption_ar": "g(x) ≥ 2 > 0",
+    "caption_en": "g(x) ≥ 2 > 0",
+    "source_ids": [
+     "tm/out/3015/chapter_02/practice.json#tp_07"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "القيمة الصغرى لـ g هي 0"
+     },
+     {
+      "name": "right",
+      "value": "القيمة الصغرى لـ g هي g(0) = 2"
+     },
+     {
+      "name": "cross_out",
+      "value": "هي 0"
+     },
+     {
+      "name": "fix",
+      "value": "g(0) = 2"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: أَنْ نَذْكُرَ مَكَانَ القِيمَةِ الصُّغْرَى بَدَلَ قِيمَتِهَا. الحَلُّ: نَحْسُبُ جِي عِنْدَ تِلْكَ النُّقْطَةِ.",
+    "voice_en": "A classic trap: giving where the minimum is instead of its value. The fix: compute g at that point.",
+    "caption_ar": "لا تكتفوا بمكان القيمة الصغرى",
+    "caption_en": "Don't stop at where the minimum is",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-053",
+     "tm/out/3015/chapter_02/practice.json#tp_07"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال I2"
+     },
+     {
+      "name": "points",
+      "value": "0.25"
+     }
+    ],
+    "voice_ar": "رُبْعُ نُقْطَةٍ. وَفِي فِهْرِسِنَا لِأَسْئِلَةِ البَكَالُورْيَا الحَقِيقِيَّةِ، أَرْبَعَةُ أَسْئِلَةٍ مُنَقَّطَةٍ تَسْتَعْمِلُ هَذِهِ المَهَارَةَ، فِي ثَلَاثِ سَنَوَاتٍ مُخْتَلِفَةٍ.",
+    "voice_en": "A quarter of a point. In our index of real bac papers, four scored questions use this skill, in three different years.",
+    "caption_ar": "ربع نقطة في البكالوريا",
+    "caption_en": "A quarter point in the bac",
+    "source_ids": [
+     "tm/out/3015/chapter_02/practice.json#tp_07",
+     "tm/brain/math/bac_steps.json#3015/count/M-EXP-13"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/tm_ch02.json#skill_cards/M-EXP-13",
+   "tm/brain/misconceptions/math.json#MC-MATH-053",
+   "tm/out/3015/chapter_02/practice.json#tp_07",
+   "tm/brain/math/bac_steps.json#3015/count/M-EXP-13"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Derivative of g(x) = e^x - x - 1 is e^x - 1",
+    "lhs": "diff(exp(x) - x - 1, x)",
+    "rhs": "exp(x) - 1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "g(0) = e^0 - 0 - 1 = 0",
+    "lhs": "exp(0) - 0 - 1",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "g'(0) = e^0 - 1 = 0, so the minimum is at x = 0",
+    "lhs": "exp(0) - 1",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "e^x - (x + 1) equals g(x) = e^x - x - 1",
+    "lhs": "exp(x) - (x + 1)",
+    "rhs": "exp(x) - x - 1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2025: g(0) = 0^2 + 2*0 + 2 - 2 ln(1) = 2",
+    "lhs": "0**2 + 2*0 + 2 - 2*log(0 + 1)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version: the minimum value of g in the bac item is NOT 0 (it is 2)",
+    "lhs": "0**2 + 2*0 + 2 - 2*log(0 + 1)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The reason why e^x - 1 changes sign at x = 0 is not explained in the pack (only the sign result is stated).",
+   "The years range 2018-2025 of the bac count is not spoken, only 'three different years'."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 6 bac_paper.exam_sheet.header 59 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 170,
+  "est_seconds": 74,
+  "declared_seconds": 76,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Derivative of g(x) = e^x - x - 1 is e^x - 1",
+    "lhs": "diff(exp(x) - x - 1, x)",
+    "rhs": "exp(x) - 1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "exp(x) - 1",
+     "rhs": "exp(x) - 1"
+    }
+   },
+   {
+    "claim_en": "g(0) = e^0 - 0 - 1 = 0",
+    "lhs": "exp(0) - 0 - 1",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "g'(0) = e^0 - 1 = 0, so the minimum is at x = 0",
+    "lhs": "exp(0) - 1",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "e^x - (x + 1) equals g(x) = e^x - x - 1",
+    "lhs": "exp(x) - (x + 1)",
+    "rhs": "exp(x) - x - 1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-x + exp(x) - 1",
+     "rhs": "-x + exp(x) - 1"
+    }
+   },
+   {
+    "claim_en": "Bac 2025: g(0) = 0^2 + 2*0 + 2 - 2 ln(1) = 2",
+    "lhs": "0**2 + 2*0 + 2 - 2*log(0 + 1)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "Wrong version: the minimum value of g in the bac item is NOT 0 (it is 2)",
+    "lhs": "0**2 + 2*0 + 2 - 2*log(0 + 1)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 2)",
+     "lhs": "2",
+     "rhs": "0"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3584,
+  "output_tokens": 17727,
+  "output_tokens_details": {
+   "thinking_tokens": 12914
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.092871,
+ "batch_price": true
+}

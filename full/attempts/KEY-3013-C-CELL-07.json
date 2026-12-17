@@ -1,0 +1,526 @@
+{
+ "id": "KEY-3013-C-CELL-07",
+ "job": {
+  "id": "KEY-3013-C-CELL-07",
+  "kind": "key_idea",
+  "subject": "chem",
+  "batch": "v2/chem_ch04",
+  "module": "3013",
+  "chapter": "chapter_04",
+  "also_modules": [],
+  "skill": "C-CELL-07",
+  "bac_count": 1,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "whiteboard"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "السعة ومدة اشتغال العمود",
+   "en": "Capacity and operating lifetime of a cell"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "whiteboard"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\Delta t_{max} = \\frac{\\mathrm{Q}_{max}}{\\mathrm{I}}"
+    },
+    {
+     "name": "to",
+     "value": "\\Delta t_{max} = \\frac{1930}{0{,}05}"
+    },
+    {
+     "name": "accent",
+     "value": "1930"
+    }
+   ],
+   "voice_ar": "كَمْ سَاعَةً يَعْمَلُ العَمُودُ؟ لِنَحْسِبْ ذَلِكَ.",
+   "voice_en": "How many hours does the cell work? Let's calculate it.",
+   "caption_ar": "كم ساعة يعمل العمود؟",
+   "caption_en": "How many hours does the cell work?",
+   "source_ids": [
+    "v2/brain/chem_ch04.json#skill_cards/C-CELL-07"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "\\(x_{max}\\) من المتفاعل المحد"
+     },
+     {
+      "name": "highlight",
+      "value": "المتفاعل المحد"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "أَوَّلًا، نُحَدِّدُ المُتَفَاعِلَ المُحِدَّ. مِنْهُ نَأْخُذُ إِكْس مَاكْس.",
+    "voice_en": "First, we identify the limiting reactant. From it we take x_max.",
+    "caption_ar": "المتفاعل المحد يعطي x_max",
+    "caption_en": "The limiting reactant gives x_max",
+    "source_ids": [
+     "v2/brain/chem_ch04.json#skill_cards/C-CELL-07"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\mathrm{Q}_{max} = x_{max}\\,\\mathrm{F}"
+     },
+     {
+      "name": "to",
+      "value": "\\mathrm{Q}_{max} = z\\,x_{max}\\,\\mathrm{F}"
+     },
+     {
+      "name": "accent",
+      "value": "z"
+     }
+    ],
+    "voice_ar": "ثَانِيًا، السَّعَةُ العُظْمَى تُسَاوِي زِدْ ضَرْبَ إِكْس مَاكْس ضَرْبَ إِفْ.",
+    "voice_en": "Second, the maximal capacity equals z times x_max times F.",
+    "caption_ar": "السعة العظمى تحتوي z",
+    "caption_en": "The maximal capacity includes z",
+    "source_ids": [
+     "v2/brain/chem_ch04.json#skill_cards/C-CELL-07"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نهمل z: \\(\\mathrm{Q}_{max} = x_{max}\\,\\mathrm{F}\\)"
+     },
+     {
+      "name": "right",
+      "value": "نضرب في z: \\(\\mathrm{Q}_{max} = z\\,x_{max}\\,\\mathrm{F}\\)"
+     },
+     {
+      "name": "cross_out",
+      "value": "\\(\\mathrm{Q}_{max} = x_{max}\\,\\mathrm{F}\\)"
+     },
+     {
+      "name": "fix",
+      "value": "\\(\\mathrm{Q}_{max} = z\\,x_{max}\\,\\mathrm{F}\\)"
+     }
+    ],
+    "voice_ar": "خَطَأٌ شَائِعٌ: نِسْيَانُ زِدْ. لِنَضْرِبْ دَائِمًا فِي زِدْ.",
+    "voice_en": "A common mistake: forgetting z. Let's always multiply by z.",
+    "caption_ar": "فخ شائع: نسيان z",
+    "caption_en": "A classic trap: forgetting z",
+    "source_ids": [
+     "v2/brain/misconceptions/chem.json#MC-CHEM-097"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "\\(x_{max} = 0{,}01\\ \\mathrm{mol}\\)، \\(z = 2\\)، \\(\\mathrm{I} = 0{,}05\\ \\mathrm{A}\\)"
+     },
+     {
+      "name": "highlight",
+      "value": "\\(\\mathrm{I} = 0{,}05\\ \\mathrm{A}\\)"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "المُعْطَيَاتُ: إِكْس مَاكْس صِفْر فَاصِل صِفْر وَاحِد مُول، وَزِدْ اِثْنَانِ، وَالتَّيَّارُ صِفْر فَاصِل صِفْر خَمْسَة أَمْبِير.",
+    "voice_en": "The data: x_max is 0.01 mol, z is 2, and the current is 0.05 A.",
+    "caption_ar": "مثال من العمود",
+    "caption_en": "Worked example",
+    "source_ids": [
+     "v2/brain/chem_ch04.json#skill_cards/C-CELL-07"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\mathrm{Q}_{max} = 2\\times 0{,}01\\times 96500"
+     },
+     {
+      "name": "to",
+      "value": "\\mathrm{Q}_{max} = 1930\\ \\mathrm{C}"
+     },
+     {
+      "name": "accent",
+      "value": "1930\\ \\mathrm{C}"
+     }
+    ],
+    "voice_ar": "نَحْسُبُ السَّعَةَ: اِثْنَانِ ضَرْبَ صِفْر فَاصِل صِفْر وَاحِد ضَرْبَ سِتَّةٍ وَتِسْعِينَ أَلْفًا وَخَمْسِمِائَةٍ، يُسَاوِي أَلْفًا وَتِسْعَمِائَةٍ وَثَلَاثِينَ كُولُوم.",
+    "voice_en": "We calculate the capacity: 2 times 0.01 times 96500 equals 1930 coulombs.",
+    "caption_ar": "السعة العظمى: 1930 C",
+    "caption_en": "Maximal capacity: 1930 C",
+    "source_ids": [
+     "v2/brain/chem_ch04.json#skill_cards/C-CELL-07"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\Delta t_{max} = \\frac{1930}{0{,}05}"
+     },
+     {
+      "name": "term",
+      "value": "0{,}05"
+     },
+     {
+      "name": "direction",
+      "value": "down"
+     },
+     {
+      "name": "result",
+      "value": "\\Delta t_{max} = 38600\\ \\mathrm{s}"
+     }
+    ],
+    "voice_ar": "المُدَّةُ العُظْمَى: أَلْفٌ وَتِسْعُمِائَةٍ وَثَلَاثُونَ عَلَى صِفْر فَاصِل صِفْر خَمْسَة، تُسَاوِي ثَمَانِيَةً وَثَلَاثِينَ أَلْفًا وَسِتَّمِائَةِ ثَانِيَةٍ.",
+    "voice_en": "The maximal time: 1930 over 0.05 equals 38600 seconds.",
+    "caption_ar": "المدة العظمى بالثانية",
+    "caption_en": "Maximal time in seconds",
+    "source_ids": [
+     "v2/brain/chem_ch04.json#skill_cards/C-CELL-07"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نقسم على 60 أو 1000"
+     },
+     {
+      "name": "right",
+      "value": "نقسم على 3600"
+     },
+     {
+      "name": "cross_out",
+      "value": "60 أو 1000"
+     },
+     {
+      "name": "fix",
+      "value": "3600"
+     }
+    ],
+    "voice_ar": "اِنْتَبِهُوا: السَّاعَةُ ثَلَاثَةُ آلَافٍ وَسِتُّمِائَةِ ثَانِيَةٍ. لَا نَقْسِمُ عَلَى سِتِّينَ أَوْ أَلْفٍ.",
+    "voice_en": "Watch out: one hour is 3600 seconds. We do not divide by 60 or 1000.",
+    "caption_ar": "الساعة = 3600 ثانية",
+    "caption_en": "1 hour = 3600 seconds",
+    "source_ids": [
+     "v2/brain/misconceptions/chem.json#MC-CHEM-098",
+     "v2/brain/chem_ch04.json#skill_cards/C-CELL-07"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\Delta t_{max} = \\frac{38600}{3600}"
+     },
+     {
+      "name": "to",
+      "value": "\\Delta t_{max} \\approx 10{,}7\\ \\mathrm{h}"
+     },
+     {
+      "name": "accent",
+      "value": "10{,}7\\ \\mathrm{h}"
+     }
+    ],
+    "voice_ar": "ثَمَانِيَةٌ وَثَلَاثُونَ أَلْفًا وَسِتُّمِائَةٍ عَلَى ثَلَاثَةِ آلَافٍ وَسِتِّمِائَةٍ، تُسَاوِي تَقْرِيبًا عَشْرَة فَاصِل سَبْعَة سَاعَاتٍ.",
+    "voice_en": "38600 over 3600 equals about 10.7 hours.",
+    "caption_ar": "الجواب: حوالي 10,7 ساعة",
+    "caption_en": "Answer: about 10.7 hours",
+    "source_ids": [
+     "v2/brain/chem_ch04.json#skill_cards/C-CELL-07"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "\\(\\mathrm{Q}_{max}\\) ثم \\(\\Delta t_{max}\\) ثم \\(\\div 3600\\)"
+     },
+     {
+      "name": "highlight",
+      "value": "\\(\\div 3600\\)"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "نَتَذَكَّرُ: السَّعَةُ أَوَّلًا، ثُمَّ المُدَّةُ بِالثَّانِيَةِ، ثُمَّ القِسْمَةُ عَلَى ثَلَاثَةِ آلَافٍ وَسِتِّمِائَةٍ.",
+    "voice_en": "Let's remember: capacity first, then the time in seconds, then divide by 3600.",
+    "caption_ar": "السعة ثم المدة ثم القسمة",
+    "caption_en": "Capacity, then time, then divide",
+    "source_ids": [
+     "v2/brain/chem_ch04.json#skill_cards/C-CELL-07"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "v2/brain/chem_ch04.json#skill_cards/C-CELL-07"
+   ]
+  },
+  "source_ids": [
+   "v2/brain/chem_ch04.json#skill_cards/C-CELL-07",
+   "v2/brain/misconceptions/chem.json#MC-CHEM-097",
+   "v2/brain/misconceptions/chem.json#MC-CHEM-098"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Qmax = 2 x 0.01 x 96500 = 1930 C",
+    "lhs": "2*Rational(1,100)*96500",
+    "rhs": "1930",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version forgetting z: x_max*F is not 1930",
+    "lhs": "Rational(1,100)*96500",
+    "rhs": "1930",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Delta t_max = 1930/0.05 = 38600 s",
+    "lhs": "1930/Rational(5,100)",
+    "rhs": "38600",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "38600 s / 3600 is about 10.7 h",
+    "lhs": "Rational(38600,3600)",
+    "rhs": "Float(10.7)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.05
+   },
+   {
+    "claim_en": "Wrong: dividing 38600 by 60 does not give 10.7 h",
+    "lhs": "Rational(38600,60)",
+    "rhs": "Float(10.7)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0.05
+   },
+   {
+    "claim_en": "Wrong: dividing 38600 by 1000 does not give 10.7 h",
+    "lhs": "Rational(38600,1000)",
+    "rhs": "Float(10.7)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0.05
+   },
+   {
+    "claim_en": "1 h = 3600 s",
+    "lhs": "60*60",
+    "rhs": "3600",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The word 'coulomb' (unit name for C) is spoken but is not written in the pack, which only shows the symbol C.",
+   "The pack gives no name for F; the voice reads it only as the letter 'eff'.",
+   "The bac index count (1 scored question, 2018) was not used, to keep the video focused."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 127,
+  "est_seconds": 55,
+  "declared_seconds": 68,
+  "styles_used": [
+   "math_motion",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Qmax = 2 x 0.01 x 96500 = 1930 C",
+    "lhs": "2*Rational(1,100)*96500",
+    "rhs": "1930",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1930",
+     "rhs": "1930"
+    }
+   },
+   {
+    "claim_en": "Wrong version forgetting z: x_max*F is not 1930",
+    "lhs": "Rational(1,100)*96500",
+    "rhs": "1930",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 965)",
+     "lhs": "965",
+     "rhs": "1930"
+    }
+   },
+   {
+    "claim_en": "Delta t_max = 1930/0.05 = 38600 s",
+    "lhs": "1930/Rational(5,100)",
+    "rhs": "38600",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "38600",
+     "rhs": "38600"
+    }
+   },
+   {
+    "claim_en": "38600 s / 3600 is about 10.7 h",
+    "lhs": "Rational(38600,3600)",
+    "rhs": "Float(10.7)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.05,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.05 (|diff| = 0.0222)",
+     "lhs": "193/18",
+     "rhs": "10.7000000000000"
+    }
+   },
+   {
+    "claim_en": "Wrong: dividing 38600 by 60 does not give 10.7 h",
+    "lhs": "Rational(38600,60)",
+    "rhs": "Float(10.7)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0.05,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.05 (|diff| = 633)",
+     "lhs": "1930/3",
+     "rhs": "10.7000000000000"
+    }
+   },
+   {
+    "claim_en": "Wrong: dividing 38600 by 1000 does not give 10.7 h",
+    "lhs": "Rational(38600,1000)",
+    "rhs": "Float(10.7)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0.05,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.05 (|diff| = 27.9)",
+     "lhs": "193/5",
+     "rhs": "10.7000000000000"
+    }
+   },
+   {
+    "claim_en": "1 h = 3600 s",
+    "lhs": "60*60",
+    "rhs": "3600",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3600",
+     "rhs": "3600"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3133,
+  "output_tokens": 11882,
+  "output_tokens_details": {
+   "thinking_tokens": 7114
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.063195,
+ "batch_price": true,
+ "fails": []
+}

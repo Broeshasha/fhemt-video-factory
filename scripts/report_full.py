@@ -94,6 +94,8 @@ def write_all(state, plan):
                 "Scripts here: " + ", ".join(f"{k}: {v}" for k, v in c.items()), "", "---", ""]
         (DEST / g / "REVIEW.md").write_text("\n".join(head) + "\n---\n\n".join(render(r) for r in rs), encoding="utf-8")
     fdir = DEST / "_failed"
+    if fdir.exists():
+        shutil.rmtree(fdir)
     failed = {j: s for j, s in state["jobs"].items() if s["status"] == "failed"}
     if failed:
         fdir.mkdir(exist_ok=True)
@@ -143,6 +145,7 @@ def write_morning(state, plan, recs):
     cache_r = sum(r["usage"].get("cache_read_input_tokens", 0) or 0 for r in recs.values())
     cache_w = sum(r["usage"].get("cache_creation_input_tokens", 0) or 0 for r in recs.values())
     retried_ok = sum(1 for r in recs.values() if r.get("attempt", 1) > 1)
+    manual = sum(1 for r in recs.values() if str(r.get("model", "")).startswith("claude-code"))
     warn_count = sum(len(r["checks"]["warnings"]) for r in recs.values())
     lines = [f"# MORNING REPORT — video script batch ({time.strftime('%Y-%m-%d %H:%M')})", "",
              f"**Done: {len(recs)} of {len(plan)} scripts passed every check.** "
@@ -160,6 +163,7 @@ def write_morning(state, plan, recs):
               "Every saved script passed: menu templates only (right styles, all params), sympy on every formula, "
               "100 % tashkeel on the voice, Arabic-only voice, no number outside our content, source ids that exist, "
               "no French words on screen, «البكالوريا» spelled one way.",
+              f"- Written in the Claude Code session (no API cost) when the credit ran out, same checks: {manual}",
               f"- Passed on the 2nd try (re-queued once with the checker's notes): {retried_ok}",
               f"- Small notes on saved scripts (long text, length off target, repeated template): {warn_count} "
               "(listed under each script in REVIEW.md)", ""]

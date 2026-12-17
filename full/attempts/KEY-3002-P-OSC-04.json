@@ -1,0 +1,426 @@
+{
+ "id": "KEY-3002-P-OSC-04",
+ "job": {
+  "id": "KEY-3002-P-OSC-04",
+  "kind": "key_idea",
+  "subject": "phy",
+  "batch": "v2/phy_ch04",
+  "module": "3002",
+  "chapter": "chapter_04",
+  "also_modules": [
+   "3012"
+  ],
+  "skill": "P-OSC-04",
+  "bac_count": 5,
+  "styles": [
+   "whiteboard",
+   "wrong_right",
+   "math_motion"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "النواس البسيط: ما الذي يحدد الدور؟",
+   "en": "The simple pendulum: what sets the period?"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "whiteboard",
+   "wrong_right",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "whiteboard.diagram_draw",
+   "params": [
+    {
+     "name": "figure",
+     "value": "v2/out/3002/chapter_04/svg/ch04_simple_pendulum.svg"
+    },
+    {
+     "name": "caption",
+     "value": "النواس البسيط"
+    }
+   ],
+   "voice_ar": "هَلْ يَتَغَيَّرُ دَوْرُ النَّوَاسِ إِذَا غَيَّرْنَا كُتْلَتَهُ؟",
+   "voice_en": "Does the period of a pendulum change if we change its mass?",
+   "caption_ar": "هل تؤثر الكتلة في الدور؟",
+   "caption_en": "Does the mass affect the period?",
+   "source_ids": [
+    "v2/brain/phy_ch04.json#skill_cards/P-OSC-04",
+    "v2/brain/misconceptions/phy.json#MC-PHY-133"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 9,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "للاهتزازات الصغيرة: \\(T_0 = 2\\pi\\sqrt{\\ell/g}\\)"
+     },
+     {
+      "name": "highlight",
+      "value": "\\(T_0 = 2\\pi\\sqrt{\\ell/g}\\)"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "لِلِاهْتِزَازَاتِ الصَّغِيرَةِ، دَوْرُ النَّوَاسِ البَسِيطِ تُعْطِيهِ هَذِهِ العَلَاقَةُ: تِي صِفْر يُسَاوِي اثْنَيْنِ بِي ضَرْبَ جَذْرِ الطُّولِ عَلَى جِي.",
+    "voice_en": "For small oscillations, the period of a simple pendulum is given by this relation: T0 equals 2 pi times the root of length over g.",
+    "caption_ar": "علاقة الدور",
+    "caption_en": "The period relation",
+    "source_ids": [
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "الدور يتعلق بالكتلة \\(m\\)"
+     },
+     {
+      "name": "right",
+      "value": "\\(T_0\\) لا تحتوي \\(m\\)"
+     },
+     {
+      "name": "cross_out",
+      "value": "يتعلق بالكتلة"
+     },
+     {
+      "name": "fix",
+      "value": "لا تحتوي \\(m\\)"
+     }
+    ],
+    "voice_ar": "الكُتْلَةُ لَا تَظْهَرُ فِي هَذِهِ العَلَاقَةِ. إِذَنْ دَوْرُ النَّوَاسِ لَا يَتَعَلَّقُ بِالكُتْلَةِ.",
+    "voice_en": "The mass does not appear in this relation. So the period of the pendulum does not depend on the mass.",
+    "caption_ar": "الكتلة لا تظهر في الدور",
+    "caption_en": "The mass does not appear in the period",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-133",
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "للسعات الصغيرة: الدور لا يتعلق بالسعة"
+     },
+     {
+      "name": "highlight",
+      "value": "لا يتعلق بالسعة"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "وَكَذَلِكَ السَّعَةُ: لِلسَّعَاتِ الصَّغِيرَةِ، الدَّوْرُ لَا يَتَعَلَّقُ بِهَا. هَذَا هُوَ التَّوَاقُتُ.",
+    "voice_en": "The same goes for the amplitude: for small amplitudes the period does not depend on it. This is isochronism.",
+    "caption_ar": "التواقت",
+    "caption_en": "Isochronism",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-135",
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-04"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "T_0 = 2\\pi\\sqrt{\\ell/g}"
+     },
+     {
+      "name": "to",
+      "value": "\\ell = \\frac{g T_0^2}{4\\pi^2}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{g T_0^2}{4\\pi^2}"
+     }
+    ],
+    "voice_ar": "وَلِإِيجَادِ الطُّولِ، نُعِيدُ كِتَابَةَ العَلَاقَةِ: الطُّولُ يُسَاوِي جِي ضَرْبَ تِي صِفْر تَرْبِيع، عَلَى أَرْبَعَةِ بِي تَرْبِيع.",
+    "voice_en": "To find the length, we rewrite the relation: the length equals g times T0 squared, over 4 pi squared.",
+    "caption_ar": "إيجاد الطول",
+    "caption_en": "Finding the length",
+    "source_ids": [
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-04"
+    ]
+   },
+   {
+    "seconds": 10,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "T_0 = 2 s ، g = 9,8 m/s² ⇒ ℓ ≈ 0,99 m"
+     },
+     {
+      "name": "highlight",
+      "value": "ℓ ≈ 0,99 m"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "نَوَاسٌ دَوْرُهُ ثَانِيَتَانِ، وَجِي يُسَاوِي تِسْعَةً فَاصِل ثَمَانِيَةً. الطُّولُ تَقْرِيبًا صِفْر فَاصِل تِسْعَةٌ وَتِسْعُونَ مِتْرًا.",
+    "voice_en": "A pendulum with a period of two seconds, and g equals 9.8. The length is about 0.99 metres.",
+    "caption_ar": "مثال: الطول ≈ 0,99 m",
+    "caption_en": "Example: length ≈ 0.99 m",
+    "source_ids": [
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-04"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "\\(T_0 = 2\\pi\\sqrt{g/\\ell}\\)"
+     },
+     {
+      "name": "right",
+      "value": "\\(T_0 = 2\\pi\\sqrt{\\ell/g}\\)"
+     },
+     {
+      "name": "cross_out",
+      "value": "\\(T_0 = 2\\pi\\sqrt{g/\\ell}\\)"
+     },
+     {
+      "name": "fix",
+      "value": "\\(T_0 = 2\\pi\\sqrt{\\ell/g}\\)"
+     }
+    ],
+    "voice_ar": "وَاحْذَرُوا مِنْ قَلْبِ العَلَاقَةِ. الطُّولُ فِي البَسْطِ دَاخِلَ الجَذْرِ، وَجِي فِي المَقَامِ.",
+    "voice_en": "Beware of inverting the relation. The length is in the numerator inside the root, and g is in the denominator.",
+    "caption_ar": "فخ: قلب العلاقة",
+    "caption_en": "Trap: inverting the relation",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-134"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "طول × 4 ⇒ دور × 2"
+     },
+     {
+      "name": "highlight",
+      "value": "دور × 2"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "وَتَذَكَّرُوا: إِذَا ضَرَبْنَا الطُّولَ فِي أَرْبَعَةٍ، يُضْرَبُ الدَّوْرُ فِي اثْنَيْنِ.",
+    "voice_en": "And remember: if we multiply the length by 4, the period is multiplied by 2.",
+    "caption_ar": "طول × 4 ⇒ دور × 2",
+    "caption_en": "Length × 4 ⇒ period × 2",
+    "source_ids": [
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-04"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا الأسئلة الآن"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا الأسئلة الآن",
+   "caption_en": "Try the questions now",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3002/chapter_04/source.json#chapter.title",
+   "v2/brain/phy_ch04.json#skill_cards/P-OSC-04",
+   "v2/brain/misconceptions/phy.json#MC-PHY-133",
+   "v2/brain/misconceptions/phy.json#MC-PHY-134",
+   "v2/brain/misconceptions/phy.json#MC-PHY-135"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Solving T0 = 2*pi*sqrt(l/g) for l gives l = g*T0^2/(4*pi^2)",
+    "lhs": "(2*pi*sqrt(l/g))**2*g/(4*pi**2)",
+    "rhs": "l",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Worked example: l = 9.8*4/(4*pi^2) is about 0.993 m",
+    "lhs": "9.8*4/(4*pi**2)",
+    "rhs": "0.993",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.001
+   },
+   {
+    "claim_en": "Worked example answer rounds to about 0.99 m",
+    "lhs": "9.8*4/(4*pi**2)",
+    "rhs": "0.99",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005
+   },
+   {
+    "claim_en": "Length times 4 gives period times 2",
+    "lhs": "sqrt(4*l/g)/sqrt(l/g)",
+    "rhs": "2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The inverted formula sqrt(g/l) is NOT equal to sqrt(l/g)",
+    "lhs": "sqrt(g/l)",
+    "rhs": "sqrt(l/g)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "length: about 47 s of voice, target 60-90 s"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 108,
+  "est_seconds": 47,
+  "declared_seconds": 69,
+  "styles_used": [
+   "math_motion",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Solving T0 = 2*pi*sqrt(l/g) for l gives l = g*T0^2/(4*pi^2)",
+    "lhs": "(2*pi*sqrt(l/g))**2*g/(4*pi**2)",
+    "rhs": "l",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "l",
+     "rhs": "l"
+    }
+   },
+   {
+    "claim_en": "Worked example: l = 9.8*4/(4*pi^2) is about 0.993 m",
+    "lhs": "9.8*4/(4*pi**2)",
+    "rhs": "0.993",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.001,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.001 (|diff| = 5.24e-05)",
+     "lhs": "9.8/pi**2",
+     "rhs": "0.993000000000000"
+    }
+   },
+   {
+    "claim_en": "Worked example answer rounds to about 0.99 m",
+    "lhs": "9.8*4/(4*pi**2)",
+    "rhs": "0.99",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.005 (|diff| = 0.00295)",
+     "lhs": "9.8/pi**2",
+     "rhs": "0.990000000000000"
+    }
+   },
+   {
+    "claim_en": "Length times 4 gives period times 2",
+    "lhs": "sqrt(4*l/g)/sqrt(l/g)",
+    "rhs": "2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "The inverted formula sqrt(g/l) is NOT equal to sqrt(l/g)",
+    "lhs": "sqrt(g/l)",
+    "rhs": "sqrt(l/g)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "sqrt(g)/sqrt(l)",
+     "rhs": "sqrt(l)/sqrt(g)"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2939,
+  "output_tokens": 9903,
+  "output_tokens_details": {
+   "thinking_tokens": 6083
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.053106,
+ "batch_price": true,
+ "fails": []
+}

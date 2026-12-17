@@ -1,0 +1,492 @@
+{
+ "id": "KEY-3016-T-CIV-03-01",
+ "job": {
+  "id": "KEY-3016-T-CIV-03-01",
+  "kind": "key_idea",
+  "subject": "tech",
+  "batch": "tm/civ_ch03",
+  "module": "3016",
+  "chapter": "chapter_03",
+  "also_modules": [],
+  "skill": "T-CIV-03-01",
+  "bac_count": 0,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "النظام المثلثي: علاقة التحديد السكوني",
+   "en": "The truss: the determinacy relation"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "b = 2n - 3"
+    },
+    {
+     "name": "to",
+     "value": "2n - b = 3"
+    },
+    {
+     "name": "accent",
+     "value": "2n - b"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَعْرِفُ أَنَّ النِّظَامَ المُثَلَّثِيَّ مُحَدَّدٌ سُكُونِيًّا؟ عَلَاقَةٌ وَاحِدَةٌ تَكْفِي.",
+   "voice_en": "How do we know that a truss is statically determinate? One relation is enough.",
+   "caption_ar": "كيف نعرف أن النظام محدد سكونيا؟",
+   "caption_en": "How do we know a truss is statically determinate?",
+   "source_ids": [
+    "tm/brain/civ_ch03.json#skill_cards/T-CIV-03-01",
+    "tm/out/3016/chapter_03/practice.json#p_r01"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7.5,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3016/chapter_03/svg/civ_ch03_joint.svg"
+     },
+     {
+      "name": "labels",
+      "value": "قضيب مستقيم || عقدة مفصلية || حمولة في العقدة"
+     },
+     {
+      "name": "accent_label",
+      "value": "عقدة مفصلية"
+     }
+    ],
+    "voice_ar": "فِي النِّظَامِ المُثَلَّثِيِّ قُضْبَانٌ مُسْتَقِيمَةٌ، وَعُقَدٌ مِفْصَلِيَّةٌ، وَالحُمُولَاتُ فِي العُقَدِ. لِذَلِكَ كُلُّ قَضِيبٍ مَشْدُودٌ أَوْ مَضْغُوطٌ فَقَطْ.",
+    "voice_en": "In a truss there are straight bars and pinned nodes, and the loads are at the nodes. So each bar is only in tension or compression.",
+    "caption_ar": "كل قضيب مشدود أو مضغوط فقط",
+    "caption_en": "Each bar is only in tension or compression",
+    "source_ids": [
+     "tm/brain/civ_ch03.json#skill_cards/T-CIV-03-01"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "b = 2n - 3"
+     },
+     {
+      "name": "term",
+      "value": "-3"
+     },
+     {
+      "name": "direction",
+      "value": "left"
+     },
+     {
+      "name": "result",
+      "value": "b + 3 = 2n"
+     }
+    ],
+    "voice_ar": "عَلَى مَسْنَدٍ مُزْدَوَجٍ وَمَسْنَدٍ بَسِيطٍ: بِي يُسَاوِي اِثْنَيْنِ إِنْ نَاقِصَ ثَلَاثَةٍ يَعْنِي مُحَدَّدٌ سُكُونِيًّا. أَكْثَرُ: فَوْقَ سُكُونِيٍّ. أَقَلُّ: غَيْرُ مُسْتَقِرٍّ.",
+    "voice_en": "On a pin and a roller: b equals 2n minus 3 means statically determinate. More bars: indeterminate. Fewer: unstable.",
+    "caption_ar": "b = 2n − 3 يعني محدد سكونيا",
+    "caption_en": "b = 2n − 3 means statically determinate",
+    "source_ids": [
+     "tm/brain/civ_ch03.json#skill_cards/T-CIV-03-01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "الخطأ: b = 2n"
+     },
+     {
+      "name": "right",
+      "value": "الصواب: b = 2n − 3"
+     },
+     {
+      "name": "cross_out",
+      "value": "b = 2n"
+     },
+     {
+      "name": "fix",
+      "value": "2n − 3"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: كِتَابَةُ بِي يُسَاوِي اِثْنَيْنِ إِنْ، بِلَا نَاقِصِ ثَلَاثَةٍ. الصَّحِيحُ: بِي عَدَدُ القُضْبَانِ، وَإِنْ عَدَدُ كُلِّ العُقَدِ.",
+    "voice_en": "A classic trap: writing b equals 2n, without minus 3. The right way: b is the number of bars and n is the number of all nodes.",
+    "caption_ar": "فخ كلاسيكي في العلاقة",
+    "caption_en": "A classic trap in the relation",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0099"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "نظام بـ 9 عقد و 15 قضيبا. هل هو محدد سكونيا؟"
+     },
+     {
+      "name": "circle",
+      "value": "9 عقد"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: نِظَامٌ بِتِسْعِ عُقَدٍ وَخَمْسَةَ عَشَرَ قَضِيبًا. هَلْ هُوَ مُحَدَّدٌ سُكُونِيًّا؟ عُدُّوا كُلَّ العُقَدِ، حَتَّى عُقَدَ المَسَانِدِ.",
+    "voice_en": "Example: a truss with nine nodes and fifteen bars. Is it statically determinate? Count all the nodes, support nodes too.",
+    "caption_ar": "9 عقد و 15 قضيبا",
+    "caption_en": "9 nodes and 15 bars",
+    "source_ids": [
+     "tm/brain/civ_ch03.json#skill_cards/T-CIV-03-01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "2n - 3"
+     },
+     {
+      "name": "to",
+      "value": "2 \\times 9 - 3 = 15"
+     },
+     {
+      "name": "accent",
+      "value": "15"
+     }
+    ],
+    "voice_ar": "نَحْسُبُ: اِثْنَانِ فِي تِسْعَةٍ نَاقِصَ ثَلَاثَةٍ يُسَاوِي خَمْسَةَ عَشَرَ. وَعَدَدُ القُضْبَانِ خَمْسَةَ عَشَرَ أَيْضًا. إِذَنْ: نَعَمْ، مُحَدَّدٌ سُكُونِيًّا.",
+    "voice_en": "We compute: two times nine minus three equals fifteen. The number of bars is also fifteen. So: yes, statically determinate.",
+    "caption_ar": "15 = 15، إذن محدد سكونيا",
+    "caption_en": "15 = 15, so statically determinate",
+    "source_ids": [
+     "tm/brain/civ_ch03.json#skill_cards/T-CIV-03-01"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "القضيب ينحني والحمولة بين العقد"
+     },
+     {
+      "name": "right",
+      "value": "حمولات في العقد: مشدود أو مضغوط فقط"
+     },
+     {
+      "name": "cross_out",
+      "value": "القضيب ينحني"
+     },
+     {
+      "name": "fix",
+      "value": "مشدود أو مضغوط فقط"
+     }
+    ],
+    "voice_ar": "وَهُنَاكَ خَطَأٌ كَلَاسِيكِيٌّ آخَرُ: القَضِيبُ لَا يَنْحَنِي، وَالحُمُولَاتُ لَا تُطَبَّقُ بَيْنَ العُقَدِ. الحُمُولَاتُ فِي العُقَدِ، وَكُلُّ قَضِيبٍ مَشْدُودٌ أَوْ مَضْغُوطٌ.",
+    "voice_en": "Another classic mistake: the bar does not bend, and loads are not applied between the nodes. Loads are at the nodes, and each bar is in tension or compression.",
+    "caption_ar": "الحمولات في العقد فقط",
+    "caption_en": "Loads act at the nodes only",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0100"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "بكالوريا 2018 · جوان · تقني رياضي (هندسة مدنية)"
+     },
+     {
+      "name": "question",
+      "value": "ليكن النظام المثلثي في الشكل 02، حيث (A) مسند بسيط و (B) مسند مضاعف. 1) تأكد أن النظام محدد سكونيا."
+     }
+    ],
+    "voice_ar": "وَالآنَ سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، سَنَةَ أَلْفَيْنِ وَثَمَانِيَةَ عَشَرَ، دَوْرَةِ جُوَانَ: تَأَكَّدُوا أَنَّ النِّظَامَ مُحَدَّدٌ سُكُونِيًّا.",
+    "voice_en": "Now a real bac question, 2018, June session: check that the truss is statically determinate.",
+    "caption_ar": "سؤال حقيقي من بكالوريا 2018",
+    "caption_en": "A real question from Bac 2018",
+    "source_ids": [
+     "tm/out/3016/chapter_03/practice.json#p_r01"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "b = 2n - 3"
+     },
+     {
+      "name": "to",
+      "value": "7 = 2 \\times 5 - 3"
+     },
+     {
+      "name": "accent",
+      "value": "7"
+     }
+    ],
+    "voice_ar": "فِي الشَّكْلِ خَمْسُ عُقَدٍ وَسَبْعَةُ قُضْبَانٍ. اِثْنَانِ فِي خَمْسَةٍ نَاقِصَ ثَلَاثَةٍ يُسَاوِي سَبْعَةً. إِذَنِ النِّظَامُ مُحَدَّدٌ سُكُونِيًّا.",
+    "voice_en": "The figure has five nodes and seven bars. Two times five minus three equals seven. So the truss is statically determinate.",
+    "caption_ar": "n = 5 و b = 7: محدد سكونيا",
+    "caption_en": "n = 5 and b = 7: statically determinate",
+    "source_ids": [
+     "tm/out/3016/chapter_03/practice.json#p_r01"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "التأكد من التحديد السكوني"
+     },
+     {
+      "name": "points",
+      "value": "0.25"
+     }
+    ],
+    "voice_ar": "فِي التَّصْحِيحِ الرَّسْمِيِّ، هَذَا الجُزْءُ بِرُبْعِ نُقْطَةٍ. وَهُوَ أَوَّلُ مَطْلَبٍ فِي النَّشَاطِ الثَّانِي.",
+    "voice_en": "In the official key, this part is worth a quarter of a point. It is the first requirement of activity 2.",
+    "caption_ar": "0.25 نقطة في التصحيح الرسمي",
+    "caption_en": "0.25 point in the official key",
+    "source_ids": [
+     "tm/out/3016/chapter_03/practice.json#p_r01"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/civ_ch03.json#skill_cards/T-CIV-03-01",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0099",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0100",
+   "tm/out/3016/chapter_03/practice.json#p_r01"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "With n = 9, 2n - 3 equals 15",
+    "lhs": "2*9-3",
+    "rhs": "15",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "With n = 5 and b = 7, 2n - b equals 3",
+    "lhs": "2*5-7",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "With n = 5, 2n - 3 equals 7 (the number of bars)",
+    "lhs": "7",
+    "rhs": "2*5-3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "If b = 2n - 3 then 2n - b = 3",
+    "lhs": "2*n-(2*n-3)",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "If b = 2n - 3 then b + 3 = 2n",
+    "lhs": "(2*n-3)+3",
+    "rhs": "2*n",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong relation b = 2n is not the same as b = 2n - 3",
+    "lhs": "2*n",
+    "rhs": "2*n-3",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The voice reads b as «بِي» and n as «إِنْ» following the pronunciation file, not the pack.",
+   "Whether the figure civ_ch03_joint exactly shows bar, pinned node and load for the labels is not stated in the pack; to be checked visually.",
+   "The ordering of 'more bars: indeterminate, fewer: unstable' comes from the key idea, shown only in the voice of the rule scene."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 7 bac_paper.exam_sheet.header 47 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 173,
+  "est_seconds": 75,
+  "declared_seconds": 78,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "With n = 9, 2n - 3 equals 15",
+    "lhs": "2*9-3",
+    "rhs": "15",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "15",
+     "rhs": "15"
+    }
+   },
+   {
+    "claim_en": "With n = 5 and b = 7, 2n - b equals 3",
+    "lhs": "2*5-7",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3",
+     "rhs": "3"
+    }
+   },
+   {
+    "claim_en": "With n = 5, 2n - 3 equals 7 (the number of bars)",
+    "lhs": "7",
+    "rhs": "2*5-3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "7",
+     "rhs": "7"
+    }
+   },
+   {
+    "claim_en": "If b = 2n - 3 then 2n - b = 3",
+    "lhs": "2*n-(2*n-3)",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3",
+     "rhs": "3"
+    }
+   },
+   {
+    "claim_en": "If b = 2n - 3 then b + 3 = 2n",
+    "lhs": "(2*n-3)+3",
+    "rhs": "2*n",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*n",
+     "rhs": "2*n"
+    }
+   },
+   {
+    "claim_en": "The wrong relation b = 2n is not the same as b = 2n - 3",
+    "lhs": "2*n",
+    "rhs": "2*n-3",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 3)",
+     "lhs": "2*n",
+     "rhs": "2*n - 3"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 7663,
+  "output_tokens": 19076,
+  "output_tokens_details": {
+   "thinking_tokens": 14178
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.103695,
+ "batch_price": true
+}

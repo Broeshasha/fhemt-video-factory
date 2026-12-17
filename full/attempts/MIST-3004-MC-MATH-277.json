@@ -1,0 +1,370 @@
+{
+ "id": "MIST-3004-MC-MATH-277",
+ "job": {
+  "id": "MIST-3004-MC-MATH-277",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "v2/math_trans",
+  "module": "3004",
+  "chapter": "chapter_09",
+  "also_modules": [
+   "3014"
+  ],
+  "misconception": "MC-MATH-277",
+  "quiz_options_using_it": 28,
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: النسبة والزاوية",
+   "en": "Common mistake: ratio vs angle"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "النسبة $\\pi/4$ والزاوية $\\sqrt{2}$"
+    },
+    {
+     "name": "right",
+     "value": "النسبة $\\sqrt{2}$ والزاوية $\\pi/4$"
+    },
+    {
+     "name": "cross_out",
+     "value": "النسبة $\\pi/4$ والزاوية $\\sqrt{2}$"
+    },
+    {
+     "name": "fix",
+     "value": "النسبة $\\sqrt{2}$ والزاوية $\\pi/4$"
+    }
+   ],
+   "voice_ar": "هَلْ تَعْرِفُونَ الفَرْقَ بَيْنَ النِّسْبَةِ وَالزَّاوِيَةِ؟",
+   "voice_en": "Do you know the difference between the ratio and the angle?",
+   "caption_ar": "النسبة أم الزاوية؟",
+   "caption_en": "Ratio or angle?",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-277"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "النسبة $k=\\lvert a\\rvert$ || هي طول || الزاوية $\\theta=\\arg(a)$"
+     },
+     {
+      "name": "accent",
+      "value": "الزاوية $\\theta=\\arg(a)$"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "نَكْتُبُ أَ يُسَاوِي كَا إِ أُسْ إِي تِيتَا. النِّسْبَةُ هِيَ طُولُ أَ، وَالزَّاوِيَةُ هِيَ عُمْدَةُ أَ.",
+    "voice_en": "We write a = k e^{iθ}. The ratio is the length of a, and the angle is the argument of a.",
+    "caption_ar": "النسبة طول، والزاوية عمدة",
+    "caption_en": "Ratio is a length, angle is the argument",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-277"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "a = 1 + i"
+     },
+     {
+      "name": "to",
+      "value": "a = \\sqrt{2}e^{i\\pi/4}"
+     },
+     {
+      "name": "accent",
+      "value": "\\sqrt{2}e^{i\\pi/4}"
+     }
+    ],
+    "voice_ar": "مَثَلًا: أَ يُسَاوِي وَاحِد زَائِد إِي. نَكْتُبُهُ جَذْرَ اثْنَيْنِ إِ أُسْ إِي بِي عَلَى أَرْبَعَةٍ.",
+    "voice_en": "For example: a = 1 + i. We write it as square root of 2 times e^{iπ/4}.",
+    "caption_ar": "نكتب a بالشكل الأسي",
+    "caption_en": "Write a in exponential form",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-04"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\omega = \\frac{-i}{1-(1+i)} = \\frac{-i}{-i}"
+     },
+     {
+      "name": "cancel",
+      "value": "-i || -i"
+     },
+     {
+      "name": "result",
+      "value": "\\omega = 1"
+     }
+    ],
+    "voice_ar": "المَرْكَزُ: أُومِيغَا يُسَاوِي سَالِب إِي عَلَى سَالِب إِي، أَيْ وَاحِد.",
+    "voice_en": "The centre: ω = −i/(−i), which is 1.",
+    "caption_ar": "المركز Ω(1)",
+    "caption_en": "Centre Ω(1)",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "النسبة $\\sqrt{2}$ || الزاوية $\\pi/4$ || الاثنان معا"
+     },
+     {
+      "name": "accent",
+      "value": "الاثنان معا"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "النَّتِيجَةُ: تَشَابُهٌ مُبَاشِرٌ، نِسْبَتُهُ جَذْرُ اثْنَيْنِ، وَزَاوِيَتُهُ بِي عَلَى أَرْبَعَةٍ. نَسْتَعْمِلُ الِاثْنَيْنِ مَعًا.",
+    "voice_en": "The result: a direct similarity, ratio square root of 2, angle π/4. We use both together.",
+    "caption_ar": "نستعمل النسبة والزاوية معا",
+    "caption_en": "Use ratio and angle together",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-04",
+     "v2/brain/misconceptions/math.json#MC-MATH-277"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تعلموا خطوة بعد خطوة"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ، وَتَعَلَّمُوا خُطْوَةً بَعْدَ خُطْوَةٍ.",
+   "voice_en": "Follow Fhemt, and learn step by step.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_09/source.json#chapter.title",
+   "v2/brain/misconceptions/math.json#MC-MATH-277",
+   "v2/brain/math_trans.json#skill_cards/M-TRF-04"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The modulus of 1+i is sqrt(1^2+1^2) = sqrt(2), the ratio",
+    "lhs": "sqrt(1**2+1**2)",
+    "rhs": "sqrt(2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version: the ratio sqrt(2) is not equal to the angle pi/4",
+    "lhs": "sqrt(2)",
+    "rhs": "pi/4",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Real part of sqrt(2)e^{i pi/4} is 1",
+    "lhs": "sqrt(2)*cos(pi/4)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Imaginary part of sqrt(2)e^{i pi/4} is 1",
+    "lhs": "sqrt(2)*sin(pi/4)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Angle pi/4 has tan 1, matching real part = imaginary part",
+    "lhs": "sin(pi/4)/cos(pi/4)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Centre: (-1)/(-1) = 1, the same quotient as -i/(-i)",
+    "lhs": "Rational(-1,1)/Rational(-1,1)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The wrong version shown on screen (ratio pi/4, angle sqrt(2)) is an illustration of the registry's mixing up ratio and angle using the example's numbers; the pack does not say students make this exact swap.",
+   "The Arabic term for argument (عمدة) and the spoken readings of theta (تِيتَا) and i (إِي) are not in the pack or pronunciation file and need native check."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 66,
+  "est_seconds": 29,
+  "declared_seconds": 34,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The modulus of 1+i is sqrt(1^2+1^2) = sqrt(2), the ratio",
+    "lhs": "sqrt(1**2+1**2)",
+    "rhs": "sqrt(2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "sqrt(2)",
+     "rhs": "sqrt(2)"
+    }
+   },
+   {
+    "claim_en": "Wrong version: the ratio sqrt(2) is not equal to the angle pi/4",
+    "lhs": "sqrt(2)",
+    "rhs": "pi/4",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0.629)",
+     "lhs": "sqrt(2)",
+     "rhs": "pi/4"
+    }
+   },
+   {
+    "claim_en": "Real part of sqrt(2)e^{i pi/4} is 1",
+    "lhs": "sqrt(2)*cos(pi/4)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "Imaginary part of sqrt(2)e^{i pi/4} is 1",
+    "lhs": "sqrt(2)*sin(pi/4)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "Angle pi/4 has tan 1, matching real part = imaginary part",
+    "lhs": "sin(pi/4)/cos(pi/4)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "Centre: (-1)/(-1) = 1, the same quotient as -i/(-i)",
+    "lhs": "Rational(-1,1)/Rational(-1,1)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3398,
+  "output_tokens": 7678,
+  "output_tokens_details": {
+   "thinking_tokens": 4919
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.04244,
+ "batch_price": true,
+ "fails": []
+}

@@ -1,0 +1,472 @@
+{
+ "id": "KEY-3015-M-CONT-02",
+ "job": {
+  "id": "KEY-3015-M-CONT-02",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch01",
+  "module": "3015",
+  "chapter": "chapter_01",
+  "also_modules": [],
+  "skill": "M-CONT-02",
+  "bac_count": 15,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "مبرهنة القيم المتوسطة: الوجود والوحدانية",
+   "en": "Intermediate value theorem: existence and uniqueness"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "المبرهنة وحدها تعطي حلا وحيدا"
+    },
+    {
+     "name": "right",
+     "value": "المبرهنة تعطي حلا على الأقل"
+    },
+    {
+     "name": "cross_out",
+     "value": "حلا وحيدا"
+    },
+    {
+     "name": "fix",
+     "value": "على الأقل"
+    }
+   ],
+   "voice_ar": "هَلْ تُعْطِينَا المُبَرْهَنَةُ وَحْدَهَا حَلًّا وَحِيدًا؟ لِنَرَ.",
+   "voice_en": "Does the theorem alone give us a unique solution? Let's see.",
+   "caption_ar": "هل تكفي المبرهنة وحدها؟",
+   "caption_en": "Is the theorem enough on its own?",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-069"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2021 · تقني رياضي · التمرين 4"
+     },
+     {
+      "name": "question",
+      "value": "g(x) = 2ln x − 1 − 1/x² على ]0;+∞[. بيّن أنّ g(x) = 0 تقبل حلا وحيدا α حيث 1,89 < α < 1,90"
+     }
+    ],
+    "voice_ar": "هَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا لِسَنَةِ أَلْفَيْنِ وَوَاحِدٍ وَعِشْرِينَ: بَيِّنُوا أَنَّ المُعَادَلَةَ تَقْبَلُ حَلًّا وَحِيدًا.",
+    "voice_en": "This is a real question from the 2021 Bac: show that the equation has a unique solution.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real Bac question",
+    "source_ids": [
+     "tm/out/3015/chapter_01/practice.json#tp_01"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "تقبل حلا وحيدا α حيث 1,89 < α < 1,90"
+     },
+     {
+      "name": "circle",
+      "value": "حلا وحيدا"
+     }
+    ],
+    "voice_ar": "عِبَارَةُ حَلٍّ وَحِيدٍ تَعْنِي شَيْئَيْنِ: الوُجُودَ، ثُمَّ الوَحْدَانِيَّةَ. لِنَفْصِلْ بَيْنَهُمَا.",
+    "voice_en": "The phrase 'a unique solution' means two things: existence, then uniqueness. Let's separate them.",
+    "caption_ar": "وجود ثم وحدانية",
+    "caption_en": "Existence, then uniqueness",
+    "source_ids": [
+     "tm/out/3015/chapter_01/practice.json#tp_01",
+     "tm/brain/misconceptions/math.json#MC-MATH-069"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "مستمرة فقط ⇒ حل وحيد"
+     },
+     {
+      "name": "right",
+      "value": "مستمرة + رتيبة تماما ⇒ حل وحيد"
+     },
+     {
+      "name": "cross_out",
+      "value": "حل وحيد"
+     },
+     {
+      "name": "fix",
+      "value": "رتيبة تماما"
+     }
+    ],
+    "voice_ar": "المُبَرْهَنَةُ تُعْطِي حَلًّا وَاحِدًا عَلَى الأَقَلِّ. أَمَّا الوَحْدَانِيَّةُ فَتَحْتَاجُ الرَّتَابَةَ التَّامَّةَ.",
+    "voice_en": "The theorem gives at least one solution. Uniqueness needs strict monotony.",
+    "caption_ar": "الوحدانية تحتاج الرتابة التامة",
+    "caption_en": "Uniqueness needs strict monotony",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-069",
+     "tm/brain/misconceptions/math.json#MC-MATH-067"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.graph_draw",
+    "params": [
+     {
+      "name": "curve",
+      "value": "x^{3} + x - 1"
+     },
+     {
+      "name": "x_min",
+      "value": "-1"
+     },
+     {
+      "name": "x_max",
+      "value": "2"
+     },
+     {
+      "name": "marks",
+      "value": "m(0,6) = −0,184 || m(0,7) = 0,043"
+     },
+     {
+      "name": "accent",
+      "value": "α بين 0,6 و 0,7"
+     }
+    ],
+    "voice_ar": "لِنَأْخُذْ مِثَالًا: إِكْس مُكَعَّبٌ زَائِدُ إِكْس نَاقِصُ وَاحِدٍ يُسَاوِي صِفْرًا.",
+    "voice_en": "Let's take an example: x cubed plus x minus one equals zero.",
+    "caption_ar": "مثال: x³ + x − 1 = 0",
+    "caption_en": "Example: x³ + x − 1 = 0",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-CONT-02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "m'(x) = 3x^{2} + 1"
+     },
+     {
+      "name": "to",
+      "value": "m'(x) > 0"
+     },
+     {
+      "name": "accent",
+      "value": "3x^{2} + 1 > 0"
+     }
+    ],
+    "voice_ar": "الدَّالَّةُ مُسْتَمِرَّةٌ لِأَنَّهَا كَثِيرَةُ حُدُودٍ. مُشْتَقَّتُهَا ثَلَاثَةُ إِكْس تَرْبِيعٍ زَائِدُ وَاحِدٍ مُوجَبَةٌ، إِذَنْ مُتَزَايِدَةٌ تَمَامًا.",
+    "voice_en": "The function is continuous because it is a polynomial. Its derivative 3x² + 1 is positive, so it is strictly increasing.",
+    "caption_ar": "مستمرة ومتزايدة تماما",
+    "caption_en": "Continuous and strictly increasing",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-CONT-02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "m(0,6) = −0,184 < 0 و m(0,7) = 0,043 > 0"
+     },
+     {
+      "name": "circle",
+      "value": "−0,184 < 0"
+     }
+    ],
+    "voice_ar": "ثُمَّ نَحْسُبُ: إِمْ عِنْدَ صِفْرٍ فَاصِل سِتَّةٍ سَالِبَةٌ، وَعِنْدَ صِفْرٍ فَاصِل سَبْعَةٍ مُوجَبَةٌ. فَالحَلُّ بَيْنَهُمَا.",
+    "voice_en": "Then we compute: m at 0.6 is negative, and at 0.7 it is positive. So the solution is between them.",
+    "caption_ar": "تغيّرت الإشارة، إذن الحل بينهما",
+    "caption_en": "The sign changed, so the solution is between",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-CONT-02",
+     "tm/brain/misconceptions/math.json#MC-MATH-070"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "f(a) × f(b) > 0 ⇒ لا حل"
+     },
+     {
+      "name": "right",
+      "value": "نفس الإشارة لا تثبت شيئا"
+     },
+     {
+      "name": "cross_out",
+      "value": "لا حل"
+     },
+     {
+      "name": "fix",
+      "value": "لا تثبت شيئا"
+     }
+    ],
+    "voice_ar": "انْتَبِهُوا: إِذَا كَانَتْ لِلْقِيمَتَيْنِ الإِشَارَةُ نَفْسُهَا، فَهَذَا لَا يُثْبِتُ شَيْئًا.",
+    "voice_en": "Careful: if the two values have the same sign, this proves nothing.",
+    "caption_ar": "نفس الإشارة لا تثبت شيئا",
+    "caption_en": "The same sign proves nothing",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-068"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "الجواب: حل وحيد α"
+     },
+     {
+      "name": "points",
+      "value": "0.5"
+     }
+    ],
+    "voice_ar": "فِي سُؤَالِ البَكَالُورْيَا الجَوَابُ: حَلٌّ وَحِيدٌ بَيْنَ وَاحِدٍ فَاصِل تِسْعَةٍ وَثَمَانِينَ وَوَاحِدٍ فَاصِل تِسْعِينَ. وَهَذَا الجُزْءُ بِنِصْفِ نُقْطَةٍ.",
+    "voice_en": "In the Bac question the answer is: a unique solution between 1.89 and 1.90. This part was worth half a point.",
+    "caption_ar": "هذا الجزء بنصف نقطة",
+    "caption_en": "This part was worth half a point",
+    "source_ids": [
+     "tm/out/3015/chapter_01/practice.json#tp_01"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 6,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/tm_ch01.json#skill_cards/M-CONT-02",
+   "tm/brain/misconceptions/math.json#MC-MATH-067",
+   "tm/brain/misconceptions/math.json#MC-MATH-068",
+   "tm/brain/misconceptions/math.json#MC-MATH-069",
+   "tm/brain/misconceptions/math.json#MC-MATH-070",
+   "tm/out/3015/chapter_01/practice.json#tp_01"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Derivative of m(x) = x^3 + x - 1 is 3x^2 + 1",
+    "lhs": "diff(x**3 + x - 1, x)",
+    "rhs": "3*x**2 + 1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "m(0.6) = -0.184",
+    "lhs": "Rational(6,10)**3 + Rational(6,10) - 1",
+    "rhs": "Rational(-184,1000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "m(0.7) = 0.043",
+    "lhs": "Rational(7,10)**3 + Rational(7,10) - 1",
+    "rhs": "Rational(43,1000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Derivative of g(x) = 2 ln x - 1 - 1/x^2 is 2/x + 2/x^3",
+    "lhs": "diff(2*log(x) - 1 - 1/x**2, x)",
+    "rhs": "2/x + 2/x**3",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "g(1.89) is approximately -0.0068",
+    "lhs": "2*log(Rational(189,100)) - 1 - 1/Rational(189,100)**2",
+    "rhs": "Float(-0.0068)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.0001
+   },
+   {
+    "claim_en": "g(1.90) is approximately 0.0067",
+    "lhs": "2*log(Rational(190,100)) - 1 - 1/Rational(190,100)**2",
+    "rhs": "Float(0.0067)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.0001
+   }
+  ],
+  "not_sourced": [
+   "The claim that the curve crosses the axis exactly once is shown only on the graph; the spoken proof follows the pack's worked example.",
+   "The pack's bac count (15 questions, 8 years) was not used in this script."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 118,
+  "est_seconds": 51,
+  "declared_seconds": 66,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Derivative of m(x) = x^3 + x - 1 is 3x^2 + 1",
+    "lhs": "diff(x**3 + x - 1, x)",
+    "rhs": "3*x**2 + 1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3*x**2 + 1",
+     "rhs": "3*x**2 + 1"
+    }
+   },
+   {
+    "claim_en": "m(0.6) = -0.184",
+    "lhs": "Rational(6,10)**3 + Rational(6,10) - 1",
+    "rhs": "Rational(-184,1000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-23/125",
+     "rhs": "-23/125"
+    }
+   },
+   {
+    "claim_en": "m(0.7) = 0.043",
+    "lhs": "Rational(7,10)**3 + Rational(7,10) - 1",
+    "rhs": "Rational(43,1000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "43/1000",
+     "rhs": "43/1000"
+    }
+   },
+   {
+    "claim_en": "Derivative of g(x) = 2 ln x - 1 - 1/x^2 is 2/x + 2/x^3",
+    "lhs": "diff(2*log(x) - 1 - 1/x**2, x)",
+    "rhs": "2/x + 2/x**3",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2/x + 2/x**3",
+     "rhs": "2/x + 2/x**3"
+    }
+   },
+   {
+    "claim_en": "g(1.89) is approximately -0.0068",
+    "lhs": "2*log(Rational(189,100)) - 1 - 1/Rational(189,100)**2",
+    "rhs": "Float(-0.0068)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.0001,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.0001 (|diff| = 6.29e-06)",
+     "lhs": "-45721/35721 + 2*log(189/100)",
+     "rhs": "-0.00680000000000000"
+    }
+   },
+   {
+    "claim_en": "g(1.90) is approximately 0.0067",
+    "lhs": "2*log(Rational(190,100)) - 1 - 1/Rational(190,100)**2",
+    "rhs": "Float(0.0067)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.0001,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.0001 (|diff| = 5.38e-07)",
+     "lhs": "-461/361 + 2*log(19/10)",
+     "rhs": "0.00670000000000000"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4541,
+  "output_tokens": 11149,
+  "output_tokens_details": {
+   "thinking_tokens": 6780
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.060938,
+ "batch_price": true
+}

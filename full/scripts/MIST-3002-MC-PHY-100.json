@@ -1,0 +1,305 @@
+{
+ "id": "MIST-3002-MC-PHY-100",
+ "job": {
+  "id": "MIST-3002-MC-PHY-100",
+  "kind": "mistake",
+  "subject": "phy",
+  "batch": "v2/phy_ch03",
+  "module": "3002",
+  "chapter": "chapter_03",
+  "also_modules": [
+   "3012"
+  ],
+  "misconception": "MC-PHY-100",
+  "quiz_options_using_it": 8,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: السرعة الحدية",
+   "en": "Common mistake: terminal velocity"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\frac{dv}{dt} + \\frac{k}{m}v = g"
+    },
+    {
+     "name": "to",
+     "value": "\\frac{k}{m}v = g"
+    },
+    {
+     "name": "accent",
+     "value": "\\frac{k}{m}v = g"
+    }
+   ],
+   "voice_ar": "لِمَاذَا تَتَوَقَّفُ سُرْعَةُ الجِسْمِ السَّاقِطِ عَنِ الِازْدِيَادِ؟",
+   "voice_en": "Why does the speed of a falling body stop increasing?",
+   "caption_ar": "لماذا تثبت السرعة؟",
+   "caption_en": "Why does the speed stay constant?",
+   "source_ids": [
+    "v2/brain/phy_ch03.json#skill_cards/P-MEC-07"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "السرعة تثبت لأن الجاذبية ضعفت أو الكتلة نقصت"
+     },
+     {
+      "name": "right",
+      "value": "الاحتكاك يكبر مع v حتى يعادل الثقل"
+     },
+     {
+      "name": "cross_out",
+      "value": "الجاذبية ضعفت أو الكتلة نقصت"
+     },
+     {
+      "name": "fix",
+      "value": "يعادل الثقل"
+     }
+    ],
+    "voice_ar": "خَطَأٌ شَائِعٌ: تَفْسِيرُ ذَلِكَ بِضَعْفِ الجَاذِبِيَّةِ أَوْ بِنُقْصَانِ الكُتْلَةِ. الصَّحِيحُ أَنَّ الِاحْتِكَاكَ يُعَادِلُ الثِّقْلَ.",
+    "voice_en": "A common mistake: explaining it by weaker gravity or a loss of mass. The truth is that friction balances the weight.",
+    "caption_ar": "خطأ شائع وتصحيحه",
+    "caption_en": "A common mistake and its fix",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-100"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "الاحتكاك يكبر مع v || حتى يعادل الثقل || a = 0"
+     },
+     {
+      "name": "accent",
+      "value": "a = 0"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "الِاحْتِكَاكُ يَكْبُرُ مَعَ السُّرْعَةِ، حَتَّى يُعَادِلَ الثِّقْلَ. عِنْدَهَا يُصْبِحُ التَّسَارُعُ مُنْعَدِمًا.",
+    "voice_en": "Friction grows with speed until it balances the weight. Then the acceleration becomes zero.",
+    "caption_ar": "الاحتكاك يعادل الثقل",
+    "caption_en": "Friction balances the weight",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-100"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "mg - kv = 0"
+     },
+     {
+      "name": "term",
+      "value": "kv"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "mg = kv"
+     }
+    ],
+    "voice_ar": "فِي النِّظَامِ الدَّائِمِ نَضَعُ التَّسَارُعَ يُسَاوِي صِفْرًا. فَيُسَاوِي الِاحْتِكَاكُ الثِّقْلَ.",
+    "voice_en": "In the steady state we set the acceleration equal to zero. So friction equals the weight.",
+    "caption_ar": "في النظام الدائم a = 0",
+    "caption_en": "In steady state a = 0",
+    "source_ids": [
+     "v2/brain/phy_ch03.json#skill_cards/P-MEC-07"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "v_{lim} = \\frac{mg}{k}"
+     },
+     {
+      "name": "to",
+      "value": "v_{lim} = \\frac{1}{0,05} = 20 \\text{ m/s}"
+     },
+     {
+      "name": "accent",
+      "value": "20"
+     }
+    ],
+    "voice_ar": "لِنَحْسُبِ السُّرْعَةَ الحَدِّيَّةَ فِي المِثَالِ: وَاحِدٌ عَلَى صِفْرٍ فَاصِل صِفْرٍ خَمْسَةٍ، يُسَاوِي عِشْرِينَ مِتْرًا فِي الثَّانِيَةِ.",
+    "voice_en": "Let's compute the terminal velocity in the example: one over zero point zero five equals twenty metres per second.",
+    "caption_ar": "المثال: السرعة الحدية",
+    "caption_en": "Example: terminal velocity",
+    "source_ids": [
+     "v2/brain/phy_ch03.json#skill_cards/P-MEC-07"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "الاحتكاك يوازن الثقل"
+    }
+   ],
+   "voice_ar": "تَذَكَّرُوا: الِاحْتِكَاكُ يُوَازِنُ الثِّقْلَ. تَابِعُوا فْهِمْتْ لِلمَزِيدِ.",
+   "voice_en": "Remember: friction balances the weight. Follow Fhemt for more.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": [
+    "v2/brain/misconceptions/phy.json#MC-PHY-100"
+   ]
+  },
+  "source_ids": [
+   "v2/out/3002/chapter_03/source.json#chapter.title",
+   "v2/brain/misconceptions/phy.json#MC-PHY-100",
+   "v2/brain/phy_ch03.json#skill_cards/P-MEC-07"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Setting dv/dt = 0 gives (k/m)v = g when v = mg/k",
+    "lhs": "(k/m)*(m*g/k)",
+    "rhs": "g",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "mg = 0.1 x 10 = 1",
+    "lhs": "Rational(1,10)*10",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "v_lim = 1 / 0.05 = 20",
+    "lhs": "Integer(1)/Rational(5,100)",
+    "rhs": "20",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 65,
+  "est_seconds": 28,
+  "declared_seconds": 39,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Setting dv/dt = 0 gives (k/m)v = g when v = mg/k",
+    "lhs": "(k/m)*(m*g/k)",
+    "rhs": "g",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "g",
+     "rhs": "g"
+    }
+   },
+   {
+    "claim_en": "mg = 0.1 x 10 = 1",
+    "lhs": "Rational(1,10)*10",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "v_lim = 1 / 0.05 = 20",
+    "lhs": "Integer(1)/Rational(5,100)",
+    "rhs": "20",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "20",
+     "rhs": "20"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3399,
+  "output_tokens": 5742,
+  "output_tokens_details": {
+   "thinking_tokens": 3370
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.032761,
+ "batch_price": true
+}

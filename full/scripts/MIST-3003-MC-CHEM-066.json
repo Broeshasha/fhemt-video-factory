@@ -1,0 +1,266 @@
+{
+ "id": "MIST-3003-MC-CHEM-066",
+ "job": {
+  "id": "MIST-3003-MC-CHEM-066",
+  "kind": "mistake",
+  "subject": "chem",
+  "batch": "v2/chem_ch03",
+  "module": "3003",
+  "chapter": "chapter_03",
+  "also_modules": [
+   "3013"
+  ],
+  "misconception": "MC-CHEM-066",
+  "quiz_options_using_it": 15,
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "kinetic"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: تسمية الأسترات",
+   "en": "Common mistake: naming esters"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "\\(\\mathrm{CH_3-COO-CH_2-CH_3}\\) = ميثانوات البروبيل"
+    },
+    {
+     "name": "right",
+     "value": "\\(\\mathrm{CH_3-COO-CH_2-CH_3}\\) = إيثانوات الإيثيل"
+    },
+    {
+     "name": "cross_out",
+     "value": "ميثانوات البروبيل"
+    },
+    {
+     "name": "fix",
+     "value": "إيثانوات الإيثيل"
+    }
+   ],
+   "voice_ar": "هَلْ تَبْدَؤُونَ اسْمَ الأَسْتَرِ مِنَ الجِهَةِ الخَاطِئَةِ؟",
+   "voice_en": "Do you start the ester's name from the wrong side?",
+   "caption_ar": "من أين نبدأ اسم الأستر؟",
+   "caption_en": "Where do we start the ester's name?",
+   "source_ids": [
+    "v2/out/3003/chapter_03/extras.json#q_001",
+    "v2/brain/misconceptions/chem.json#MC-CHEM-066"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "الحمض أولا || ثم الكحول"
+     },
+     {
+      "name": "accent",
+      "value": "الحمض أولا"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "فِي تَسْمِيَةِ الأَسْتَرَاتِ فَخٌّ مَعْرُوفٌ: عَكْسُ جُزْأَيِ الِاسْمِ، أَيِ البَدْءُ بِالكَحُولِ.",
+    "voice_en": "There is a classic trap in naming esters: swapping the two parts of the name, i.e. starting with the alcohol.",
+    "caption_ar": "فخ معروف: عكس جزأي الاسم",
+    "caption_en": "A classic trap: swapping the two parts",
+    "source_ids": [
+     "v2/brain/misconceptions/chem.json#MC-CHEM-066"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "نقطع الأستر عند \\(-\\mathrm{COO}-\\)"
+     },
+     {
+      "name": "highlight",
+      "value": "\\(-\\mathrm{COO}-\\)"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "الحَلُّ: نَقْطَعُ الأَسْتَرَ عِنْدَ سِي أُو أُو. جُزْءُ الحَمْضِ أَوَّلًا، ثُمَّ جُزْءُ الكَحُولِ.",
+    "voice_en": "The fix: we cut the ester at C O O. The acid part first, then the alcohol part.",
+    "caption_ar": "نقطع عند COO",
+    "caption_en": "Cut at COO",
+    "source_ids": [
+     "v2/brain/misconceptions/chem.json#MC-CHEM-066",
+     "v2/brain/chem_ch03.json#skill_cards/C-EST-03"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "كربون \\(\\mathrm{C=O}\\) في جزء الكحول"
+     },
+     {
+      "name": "right",
+      "value": "كربون \\(\\mathrm{C=O}\\) مع جزء الحمض"
+     },
+     {
+      "name": "cross_out",
+      "value": "في جزء الكحول"
+     },
+     {
+      "name": "fix",
+      "value": "مع جزء الحمض"
+     }
+    ],
+    "voice_ar": "وَكَرْبُونُ سِي أُو يُحْسَبُ مَعَ جُزْءِ الحَمْضِ، لَا مَعَ جُزْءِ الكَحُولِ.",
+    "voice_en": "And the C=O carbon counts with the acid part, not with the alcohol part.",
+    "caption_ar": "كربون C=O مع الحمض",
+    "caption_en": "The C=O carbon goes with the acid",
+    "source_ids": [
+     "v2/brain/misconceptions/chem.json#MC-CHEM-066",
+     "v2/brain/chem_ch03.json#skill_cards/C-EST-03"
+    ]
+   },
+   {
+    "seconds": 4.5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "جزء الحمض \\(\\mathrm{CH_3-CH_2-CO}\\): 3 ذرات كربون"
+     },
+     {
+      "name": "highlight",
+      "value": "3 ذرات كربون"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "فِي المِثَالِ، جُزْءُ الحَمْضِ فِيهِ ثَلَاثُ ذَرَّاتِ كَرْبُونٍ، فَهُوَ بْرُوبَانُوَات.",
+    "voice_en": "In the example, the acid part has three carbon atoms, so it is propanoate.",
+    "caption_ar": "3 كربون: بروبانوات",
+    "caption_en": "3 carbons: propanoate",
+    "source_ids": [
+     "v2/brain/chem_ch03.json#skill_cards/C-EST-03"
+    ]
+   },
+   {
+    "seconds": 4,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "بروبانوات || الميثيل"
+     },
+     {
+      "name": "accent",
+      "value": "بروبانوات"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "أَمَّا جُزْءُ الكَحُولِ فَهُوَ المِيثِيلُ. إِذَنِ الِاسْمُ: بْرُوبَانُوَاتُ المِيثِيلِ.",
+    "voice_en": "As for the alcohol part, it is methyl. So the name is: methyl propanoate.",
+    "caption_ar": "بروبانوات الميثيل",
+    "caption_en": "Methyl propanoate",
+    "source_ids": [
+     "v2/brain/chem_ch03.json#skill_cards/C-EST-03"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "الحمض أولا ثم الكحول"
+    }
+   ],
+   "voice_ar": "تَذَكَّرُوا: الحَمْضُ أَوَّلًا ثُمَّ الكَحُولُ. تَابِعُوا فْهِمْتْ لِمَزِيدٍ مِنَ الأَخْطَاءِ الشَّائِعَةِ.",
+   "voice_en": "Remember: acid first, then alcohol. Follow Fhemt for more common mistakes.",
+   "caption_ar": "الحمض أولا ثم الكحول",
+   "caption_en": "Acid first, then alcohol",
+   "source_ids": [
+    "v2/brain/chem_ch03.json#skill_cards/C-EST-03"
+   ]
+  },
+  "source_ids": [
+   "v2/out/3003/chapter_03/source.json#chapter.title",
+   "v2/brain/misconceptions/chem.json#MC-CHEM-066",
+   "v2/brain/chem_ch03.json#skill_cards/C-EST-03",
+   "v2/out/3003/chapter_03/extras.json#q_001"
+  ],
+  "math_checks": [],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 72,
+  "est_seconds": 31,
+  "declared_seconds": 34,
+  "styles_used": [
+   "kinetic",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": []
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3722,
+  "output_tokens": 9285,
+  "output_tokens_details": {
+   "thinking_tokens": 6773
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.050799,
+ "batch_price": true
+}

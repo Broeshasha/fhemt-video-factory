@@ -1,0 +1,576 @@
+{
+ "id": "CH-3004-07",
+ "job": {
+  "id": "CH-3004-07",
+  "kind": "chapter",
+  "subject": "math",
+  "batch": "v2/math_prob",
+  "module": "3004",
+  "chapter": "chapter_07",
+  "also_modules": [
+   "3014"
+  ],
+  "example_skill": "M-PROB-02",
+  "styles": [
+   "math_motion",
+   "big_numbers",
+   "kinetic"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   120
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "الاحتمالات: الفصل في دقيقتين",
+   "en": "Probability: the chapter in 2 minutes"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "math_motion",
+   "big_numbers",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\frac{1}{10}+\\frac{6}{10}+\\frac{3}{10}"
+    },
+    {
+     "name": "to",
+     "value": "\\frac{1}{10}+\\frac{6}{10}+\\frac{3}{10}=1"
+    },
+    {
+     "name": "accent",
+     "value": "=1"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَتَأَكَّدُ أَنَّ قَانُونَ الاِحْتِمَالِ صَحِيحٌ؟ لِنَرَ ذَلِكَ.",
+   "voice_en": "How do we make sure a probability law is correct? Let's see.",
+   "caption_ar": "كيف نتأكد من قانون الاحتمال؟",
+   "caption_en": "How do we check a probability law?",
+   "source_ids": [
+    "v2/brain/math_prob.json#skill_cards/M-PROB-02"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 2.5,
+    "template": "universal.intro_sting",
+    "params": [
+     {
+      "name": "subject",
+      "value": "math"
+     },
+     {
+      "name": "title",
+      "value": "الاحتمالات"
+     }
+    ],
+    "voice_ar": "الاِحْتِمَالَاتُ: أَهَمُّ الأَفْكَارِ.",
+    "voice_en": "Probability: the key ideas.",
+    "caption_ar": "الاحتمالات",
+    "caption_en": "Probability",
+    "source_ids": [
+     "v2/out/3004/chapter_07/source.json#chapter.title"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "الحالات الملائمة || على || الحالات الممكنة"
+     },
+     {
+      "name": "accent",
+      "value": "الحالات الملائمة"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "فِي حَالَةِ تَسَاوِي الاِحْتِمَالِ: الاِحْتِمَالُ هُوَ الحَالَاتُ المُلَائِمَةُ مَقْسُومَةٌ عَلَى الحَالَاتِ المُمْكِنَةِ.",
+    "voice_en": "Under equiprobability: the probability is the favourable cases divided by the possible cases.",
+    "caption_ar": "ملائمة ÷ ممكنة",
+    "caption_en": "favourable ÷ possible",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "P(A)+P(\\bar{A})=1"
+     },
+     {
+      "name": "term",
+      "value": "P(A)"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "P(\\bar{A})=1-P(A)"
+     }
+    ],
+    "voice_ar": "وَاحْتِمَالُ الحَادِثَةِ المُعَاكِسَةِ يُسَاوِي وَاحِدًا نَاقِصَ احْتِمَالِ الحَادِثَةِ.",
+    "voice_en": "And the probability of the opposite event equals one minus the probability of the event.",
+    "caption_ar": "الحادثة المعاكسة",
+    "caption_en": "The opposite event",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "نكتب قيم X || نحسب كل احتمال || المجموع = 1"
+     },
+     {
+      "name": "accent",
+      "value": "المجموع = 1"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "قَانُونُ الاِحْتِمَالِ: نَكْتُبُ قِيَمَ إِكْس، وَنَحْسُبُ احْتِمَالَ كُلِّ قِيمَةٍ، وَالمَجْمُوعُ وَاحِدٌ.",
+    "voice_en": "Probability law: we write the values of X, compute the probability of each value, and the sum is one.",
+    "caption_ar": "قانون الاحتمال",
+    "caption_en": "Probability law",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-02"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "big_numbers.growing_bars",
+    "params": [
+     {
+      "name": "bars",
+      "value": "صفر حمراء=1 || حمراء واحدة=6 || حمراءان=3"
+     }
+    ],
+    "voice_ar": "نَسْحَبُ كُرَتَيْنِ مِنْ كِيسٍ فِيهِ ثَلَاثُ كُرَاتٍ حَمْرَاءَ وَكُرَتَانِ خَضْرَاوَانِ. هُنَاكَ عَشْرُ حَالَاتٍ تَتَوَزَّعُ هَكَذَا.",
+    "voice_en": "We draw two balls from a bag with three red balls and two green balls. There are ten cases, spread like this.",
+    "caption_ar": "مثال: عشر حالات",
+    "caption_en": "Example: ten cases",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "P(X=1)=\\frac{3 \\times 2}{10}"
+     },
+     {
+      "name": "term",
+      "value": "3 \\times 2"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "\\frac{6}{10}"
+     }
+    ],
+    "voice_ar": "إِكْس هُوَ عَدَدُ الكُرَاتِ الحَمْرَاءِ. لِحَمْرَاءَ وَاحِدَةٍ: ثَلَاثَةٌ ضَرْبَ اثْنَيْنِ، عَلَى عَشَرَةٍ، أَيْ سِتَّةٌ عَلَى عَشَرَةٍ.",
+    "voice_en": "X is the number of red balls. For one red ball: three times two, over ten, that is six over ten.",
+    "caption_ar": "حمراء واحدة: 6 على 10",
+    "caption_en": "One red ball: 6 over 10",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\frac{1}{10}+\\frac{6}{10}+\\frac{3}{10}"
+     },
+     {
+      "name": "to",
+      "value": "\\frac{1}{10}+\\frac{6}{10}+\\frac{3}{10}=1"
+     },
+     {
+      "name": "accent",
+      "value": "=1"
+     }
+    ],
+    "voice_ar": "وَنَتَحَقَّقُ: وَاحِدٌ عَلَى عَشَرَةٍ زَائِدٌ سِتَّةٌ عَلَى عَشَرَةٍ زَائِدٌ ثَلَاثَةٌ عَلَى عَشَرَةٍ يُسَاوِي وَاحِدًا.",
+    "voice_en": "And we check: one over ten plus six over ten plus three over ten equals one.",
+    "caption_ar": "تحقق: المجموع 1",
+    "caption_en": "Check: the sum is 1",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "الأمل الرياضياتي || E(X) = Σ xᵢpᵢ || E > 0: في صالح اللاعب"
+     },
+     {
+      "name": "accent",
+      "value": "E(X) = Σ xᵢpᵢ"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "الأَمَلُ هُوَ مَجْمُوعُ كُلِّ قِيمَةٍ ضَرْبَ احْتِمَالِهَا. وَاللُّعْبَةُ فِي صَالِحِ اللَّاعِبِ إِذَا كَانَ الأَمَلُ أَكْبَرَ مِنْ صِفْرٍ.",
+    "voice_en": "The expectation is the sum of each value times its probability. A game favours the player if the expectation is greater than zero.",
+    "caption_ar": "الأمل الرياضياتي",
+    "caption_en": "Expectation",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-03"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "C_n^p"
+     },
+     {
+      "name": "to",
+      "value": "\\frac{n!}{p!(n-p)!}"
+     },
+     {
+      "name": "accent",
+      "value": "p!(n-p)!"
+     }
+    ],
+    "voice_ar": "لِعَدِّ القَوَائِمِ نَسْتَعْمِلُ الأُسَّ وَالتَّرْتِيبَاتِ. وَلِلسَّحْبِ فِي آنٍ وَاحِدٍ نَسْتَعْمِلُ التَّوْفِيقَاتِ، وَفِي دُسْتُورِ ثُنَائِيِّ الحَدِّ تَظْهَرُ التَّوْفِيقَاتُ أَيْضًا.",
+    "voice_en": "To count lists we use powers and arrangements. For a draw at once we use combinations, and combinations also appear in the binomial formula.",
+    "caption_ar": "التوفيقات: سحب في آن واحد",
+    "caption_en": "Combinations: a draw at once",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-04",
+     "v2/brain/math_prob.json#skill_cards/M-PROB-05",
+     "v2/brain/math_prob.json#skill_cards/M-PROB-06"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "الاحتمال الشرطي || مجموع فروع العقدة = 1 || المسار = جداء فروعه"
+     },
+     {
+      "name": "accent",
+      "value": "المسار = جداء فروعه"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "فِي الشَّجَرَةِ: مَجْمُوعُ فُرُوعِ كُلِّ عُقْدَةٍ وَاحِدٌ، وَاحْتِمَالُ المَسَارِ هُوَ جُدَاءُ فُرُوعِهِ.",
+    "voice_en": "On a tree: the branches of each node add up to one, and the probability of a path is the product of its branches.",
+    "caption_ar": "الشجرة والاحتمال الشرطي",
+    "caption_en": "The tree and conditional probability",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-07"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "P(A \\cap B)"
+     },
+     {
+      "name": "to",
+      "value": "P(A) \\times P(B)"
+     },
+     {
+      "name": "accent",
+      "value": "P(A) \\times P(B)"
+     }
+    ],
+    "voice_ar": "وَالحَادِثَتَانِ المُسْتَقِلَّتَانِ: احْتِمَالُ تَقَاطُعِهِمَا يُسَاوِي جُدَاءَ احْتِمَالَيْهِمَا. وَفِي الاِحْتِمَالَاتِ الكُلِّيَّةِ نَجْمَعُ المَسَارَاتِ الَّتِي تَنْتَهِي بِالحَادِثَةِ المَطْلُوبَةِ.",
+    "voice_en": "For independent events: the probability of their intersection equals the product of their probabilities. In total probability we add the paths that end in the required event.",
+    "caption_ar": "المستقلتان: تقاطع = جداء",
+    "caption_en": "Independent: intersection = product",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-08",
+     "v2/brain/math_prob.json#skill_cards/M-PROB-09"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "قانون ثنائي الحد || القوانين المستمرة || المحاكاة"
+     },
+     {
+      "name": "accent",
+      "value": "قانون ثنائي الحد"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "وَفِي قَانُونِ ثُنَائِيِّ الحَدِّ نُكَرِّرُ نَفْسَ التَّجْرِبَةِ بِصِفَةٍ مُسْتَقِلَّةٍ، ثُمَّ القَوَانِينُ المُسْتَمِرَّةُ وَالمُحَاكَاةُ.",
+    "voice_en": "In the binomial law we repeat the same trial independently, then come the continuous laws and simulation.",
+    "caption_ar": "قوانين ومحاكاة",
+    "caption_en": "Laws and simulation",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-10",
+     "v2/brain/math_prob.json#skill_cards/M-PROB-11",
+     "v2/brain/math_prob.json#skill_cards/M-PROB-12"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "big_numbers.count_up",
+    "params": [
+     {
+      "name": "value",
+      "value": "21"
+     },
+     {
+      "name": "label",
+      "value": "سؤال منقط عن قانون الاحتمال 2018-2026"
+     }
+    ],
+    "voice_ar": "فِي فِهْرِسِنَا لِمَوَاضِيعِ البَكَالُورْيَا الحَقِيقِيَّةِ: وَاحِدٌ وَعِشْرُونَ سُؤَالًا مُنَقَّطًا عَنْ قَانُونِ الاِحْتِمَالِ، بَيْنَ أَلْفَيْنِ وَثَمَانِيَةَ عَشَرَ وَأَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ.",
+    "voice_en": "In our index of real bac papers: twenty-one scored questions on the probability law, between 2018 and 2026.",
+    "caption_ar": "21 سؤالا في فهرس البكالوريا",
+    "caption_en": "21 questions in our bac index",
+    "source_ids": [
+     "v2/brain/math/bac_steps.json#3004/count/M-PROB-02"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت لمراجعة فصول أخرى"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِمُرَاجَعَةِ فُصُولٍ أُخْرَى.",
+   "voice_en": "Follow Fhemt to review more chapters.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_07/source.json#chapter.title",
+   "v2/brain/math_prob.json#skill_cards/M-PROB-01",
+   "v2/brain/math_prob.json#skill_cards/M-PROB-02",
+   "v2/brain/math_prob.json#skill_cards/M-PROB-03",
+   "v2/brain/math_prob.json#skill_cards/M-PROB-04",
+   "v2/brain/math_prob.json#skill_cards/M-PROB-05",
+   "v2/brain/math_prob.json#skill_cards/M-PROB-06",
+   "v2/brain/math_prob.json#skill_cards/M-PROB-07",
+   "v2/brain/math_prob.json#skill_cards/M-PROB-08",
+   "v2/brain/math_prob.json#skill_cards/M-PROB-09",
+   "v2/brain/math_prob.json#skill_cards/M-PROB-10",
+   "v2/brain/math_prob.json#skill_cards/M-PROB-11",
+   "v2/brain/math_prob.json#skill_cards/M-PROB-12",
+   "v2/brain/math/bac_steps.json#3004/count/M-PROB-02"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "P(A) + P(not A) = 1 when P(not A) = 1 - P(A)",
+    "lhs": "a + (1 - a)",
+    "rhs": "1",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Worked example: 3 x 2 / 10 = 6/10",
+    "lhs": "Rational(3*2, 10)",
+    "rhs": "Rational(6, 10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Worked example check: 1/10 + 6/10 + 3/10 = 1",
+    "lhs": "Rational(1,10) + Rational(6,10) + Rational(3,10)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Favourable cases 1 + 6 + 3 = 10 possible cases",
+    "lhs": "1 + 6 + 3",
+    "rhs": "10",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "C(5,2) = 5!/(2!3!) = 120/(2*6) = 10",
+    "lhs": "Rational(120, 2*6)",
+    "rhs": "10",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "Skills M-PROB-06, M-PROB-10, M-PROB-11 and M-PROB-12 have 0 scored questions in the index; their counts are deliberately not mentioned.",
+   "The real bac item (2026, Subject 2, Exercise 1, II2) is not used in this video.",
+   "No claim is made about how many students find this chapter hard."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 187,
+  "est_seconds": 81,
+  "declared_seconds": 98,
+  "styles_used": [
+   "big_numbers",
+   "kinetic",
+   "math_motion"
+  ],
+  "sympy": [
+   {
+    "claim_en": "P(A) + P(not A) = 1 when P(not A) = 1 - P(A)",
+    "lhs": "a + (1 - a)",
+    "rhs": "1",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "Worked example: 3 x 2 / 10 = 6/10",
+    "lhs": "Rational(3*2, 10)",
+    "rhs": "Rational(6, 10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3/5",
+     "rhs": "3/5"
+    }
+   },
+   {
+    "claim_en": "Worked example check: 1/10 + 6/10 + 3/10 = 1",
+    "lhs": "Rational(1,10) + Rational(6,10) + Rational(3,10)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "Favourable cases 1 + 6 + 3 = 10 possible cases",
+    "lhs": "1 + 6 + 3",
+    "rhs": "10",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "10",
+     "rhs": "10"
+    }
+   },
+   {
+    "claim_en": "C(5,2) = 5!/(2!3!) = 120/(2*6) = 10",
+    "lhs": "Rational(120, 2*6)",
+    "rhs": "10",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "10",
+     "rhs": "10"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 10044,
+  "output_tokens": 23513,
+  "output_tokens_details": {
+   "thinking_tokens": 17402
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.128261,
+ "batch_price": true,
+ "fails": []
+}

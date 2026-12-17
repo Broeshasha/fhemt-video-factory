@@ -1,0 +1,239 @@
+{
+ "id": "MIST-3013-MC-CHEM-084",
+ "job": {
+  "id": "MIST-3013-MC-CHEM-084",
+  "kind": "mistake",
+  "subject": "chem",
+  "batch": "v2/chem_ch04",
+  "module": "3013",
+  "chapter": "chapter_04",
+  "also_modules": [],
+  "misconception": "MC-CHEM-084",
+  "quiz_options_using_it": 5,
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "أين تتحرك الإلكترونات في العمود؟",
+   "en": "Where do electrons move in a galvanic cell?"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "الإلكترونات تعبر الجسر الملحي"
+    },
+    {
+     "name": "right",
+     "value": "الإلكترونات في السلك فقط"
+    },
+    {
+     "name": "cross_out",
+     "value": "تعبر الجسر الملحي"
+    },
+    {
+     "name": "fix",
+     "value": "في السلك فقط"
+    }
+   ],
+   "voice_ar": "هَلْ تَعْبُرُ الإِلِكْتْرُونَاتُ الجِسْرَ المِلْحِيَّ؟ لَا، هَذَا فَخٌّ مَعْرُوفٌ.",
+   "voice_en": "Do electrons cross the salt bridge? No, this is a classic trap.",
+   "caption_ar": "هل تعبر الإلكترونات الجسر؟",
+   "caption_en": "Do electrons cross the bridge?",
+   "source_ids": [
+    "v2/brain/misconceptions/chem.json#MC-CHEM-084"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "الإلكترونات || في السلك || فقط"
+     },
+     {
+      "name": "accent",
+      "value": "في السلك"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: الإِلِكْتْرُونَاتُ تَتَحَرَّكُ فِي السِّلْكِ فَقَطْ. إِنَّهَا لَا تَسْبَحُ فِي المَاءِ.",
+    "voice_en": "Remember: electrons move in the wire only. They do not swim in water.",
+    "caption_ar": "الإلكترونات في السلك فقط",
+    "caption_en": "Electrons in the wire only",
+    "source_ids": [
+     "v2/brain/chem_ch04.json#skill_cards/C-CELL-03",
+     "v2/brain/misconceptions/chem.json#MC-CHEM-084"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3013/chapter_04/svg/fig_daniell.svg"
+     },
+     {
+      "name": "labels",
+      "value": "زنك || نحاس || السلك: إلكترونات || الجسر الملحي: شوارد"
+     },
+     {
+      "name": "accent_label",
+      "value": "السلك: إلكترونات"
+     }
+    ],
+    "voice_ar": "لِنَرَ عَمُودَ دَانْيَالَ، زِنْكٌ وَنُحَاسٌ. فِي السِّلْكِ، تَنْتَقِلُ الإِلِكْتْرُونَاتُ مِنَ الزِّنْكِ إِلَى النُّحَاسِ.",
+    "voice_en": "Let's look at the Daniell cell, zinc and copper. In the wire, electrons go from zinc to copper.",
+    "caption_ar": "في السلك: من الزنك إلى النحاس",
+    "caption_en": "In the wire: from zinc to copper",
+    "source_ids": [
+     "v2/brain/chem_ch04.json#skill_cards/C-CELL-03",
+     "v2/out/3013/chapter_04/svg/fig_daniell.svg"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "الجسر الملحي يسرّع التفاعل"
+     },
+     {
+      "name": "right",
+      "value": "الجسر يغلق الدارة ويحفظ الاعتدال"
+     },
+     {
+      "name": "cross_out",
+      "value": "يسرّع التفاعل"
+     },
+     {
+      "name": "fix",
+      "value": "يغلق الدارة ويحفظ الاعتدال"
+     }
+    ],
+    "voice_ar": "وَفِي الجِسْرِ المِلْحِيِّ تَتَحَرَّكُ الشَّوَارِدُ. هِيَ تُغْلِقُ الدَّارَةَ وَتَحْفَظُ الِاعْتِدَالَ الكَهْرَبَائِيَّ. الجِسْرُ لَا يُسَرِّعُ التَّفَاعُلَ.",
+    "voice_en": "In the salt bridge, ions move. They close the circuit and keep electrical neutrality. The bridge does not speed up the reaction.",
+    "caption_ar": "الجسر: شوارد لا إلكترونات",
+    "caption_en": "Bridge: ions, not electrons",
+    "source_ids": [
+     "v2/brain/misconceptions/chem.json#MC-CHEM-084",
+     "v2/out/3013/chapter_04/extras.json#q_008"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "إلكترونات في السلك || شوارد في الجسر"
+     },
+     {
+      "name": "accent",
+      "value": "شوارد في الجسر"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "الخُلَاصَةُ: إِلِكْتْرُونَاتٌ فِي السِّلْكِ، وَشَوَارِدُ فِي الجِسْرِ.",
+    "voice_en": "In short: electrons in the wire, ions in the bridge.",
+    "caption_ar": "إلكترونات في السلك، شوارد في الجسر",
+    "caption_en": "Electrons in the wire, ions in the bridge",
+    "source_ids": [
+     "v2/brain/chem_ch04.json#skill_cards/C-CELL-03"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "أخطاء شائعة في الكيمياء"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِمَعْرِفَةِ المَزِيدِ مِنَ الأَخْطَاءِ الشَّائِعَةِ.",
+   "voice_en": "Follow Fhemt to learn about more common mistakes.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/brain/misconceptions/chem.json#MC-CHEM-084",
+   "v2/brain/chem_ch04.json#skill_cards/C-CELL-03",
+   "v2/out/3013/chapter_04/extras.json#q_008",
+   "v2/out/3013/chapter_04/svg/fig_daniell.svg"
+  ],
+  "math_checks": [],
+  "not_sourced": [
+   "No maths template used: the pack gives no formula or equation to animate, so math_motion was left out and the video uses wrong_right and kinetic only.",
+   "The bac-index count was not used (not needed for a 30-45 s mistake video)."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 62,
+  "est_seconds": 27,
+  "declared_seconds": 35,
+  "styles_used": [
+   "kinetic",
+   "wrong_right"
+  ],
+  "sympy": []
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3371,
+  "output_tokens": 5209,
+  "output_tokens_details": {
+   "thinking_tokens": 2902
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.030068,
+ "batch_price": true
+}

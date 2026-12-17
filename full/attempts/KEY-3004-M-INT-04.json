@@ -1,0 +1,557 @@
+{
+ "id": "KEY-3004-M-INT-04",
+ "job": {
+  "id": "KEY-3004-M-INT-04",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch06",
+  "module": "3004",
+  "chapter": "chapter_06",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-INT-04",
+  "bac_count": 1,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "حساب تكامل: العلوي ناقص السفلي",
+   "en": "Computing an integral: upper minus lower"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "F(a) − F(b)"
+    },
+    {
+     "name": "right",
+     "value": "F(b) − F(a)"
+    },
+    {
+     "name": "cross_out",
+     "value": "F(a) − F(b)"
+    },
+    {
+     "name": "fix",
+     "value": "F(b) − F(a)"
+    }
+   ],
+   "voice_ar": "هَلْ تَعْرِفُونَ أَيَّ الحَدَّيْنِ يَأْتِي أَوَّلًا فِي الطَّرْحِ؟",
+   "voice_en": "Do you know which bound comes first in the subtraction?",
+   "caption_ar": "أي الحدين يأتي أولًا؟",
+   "caption_en": "Which bound comes first?",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-189"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\int_a^b f(x)\\,dx"
+     },
+     {
+      "name": "to",
+      "value": "F(b)-F(a)"
+     },
+     {
+      "name": "accent",
+      "value": "F(b)-F(a)"
+     }
+    ],
+    "voice_ar": "لِحِسَابِ تَكَامُلٍ، نَبْحَثُ أَوَّلًا عَنْ أَصْلِيَّةٍ لِلدَّالَّةِ. ثُمَّ نَأْخُذُ العُلْوِيَّ نَاقِصَ السُّفْلِيِّ. النَّتِيجَةُ عَدَدٌ حَقِيقِيٌّ.",
+    "voice_en": "To compute an integral, we first look for a primitive of the function. Then we take upper minus lower. The result is a real number.",
+    "caption_ar": "أصلية أولًا ثم العلوي ناقص السفلي",
+    "caption_en": "Primitive first, then upper minus lower",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-04"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "مثال من الدرس"
+     },
+     {
+      "name": "question",
+      "value": "احسب $\\int_0^1 (2x+e^x)\\,dx$."
+     }
+    ],
+    "voice_ar": "لِنَحْسُبْ مَعًا هَذَا المِثَالَ: التَّكَامُلُ مِنْ صِفْرٍ إِلَى وَاحِدٍ لِلدَّالَّةِ اثْنَيْنِ إِكْس زَائِدٍ إِ أُسْ إِكْس.",
+    "voice_en": "Let's compute this example together: the integral from zero to one of 2x plus e to the x.",
+    "caption_ar": "مثال: احسب التكامل",
+    "caption_en": "Example: compute the integral",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-04"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\int_0^1 (2x+e^x)\\,dx"
+     },
+     {
+      "name": "to",
+      "value": "\\left[x^2+e^x\\right]_0^1"
+     },
+     {
+      "name": "accent",
+      "value": "x^2+e^x"
+     }
+    ],
+    "voice_ar": "أَوَّلًا الأَصْلِيَّةُ: إِفْ إِكْس تُسَاوِي إِكْس تَرْبِيع زَائِدَ إِ أُسْ إِكْس.",
+    "voice_en": "First the primitive: F(x) equals x squared plus e to the x.",
+    "caption_ar": "الأصلية أولًا",
+    "caption_en": "The primitive first",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-04"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "1+e-1"
+     },
+     {
+      "name": "cancel",
+      "value": "1 || -1"
+     },
+     {
+      "name": "result",
+      "value": "e"
+     }
+    ],
+    "voice_ar": "نُعَوِّضُ العُلْوِيَّ: وَاحِدٌ زَائِدَ إِ. ثُمَّ نَطْرَحُ السُّفْلِيَّ: صِفْرٌ زَائِدَ وَاحِدٍ. الوَاحِدَانِ يَتَلَاشَيَانِ، وَالنَّتِيجَةُ إِ.",
+    "voice_en": "We put in the upper bound: one plus e. Then subtract the lower: zero plus one. The ones cancel, and the result is e.",
+    "caption_ar": "F(1) − F(0) = e",
+    "caption_en": "F(1) − F(0) = e",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-04"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "التعويض في f: f(1) − f(0)"
+     },
+     {
+      "name": "right",
+      "value": "التعويض في F: F(1) − F(0)"
+     },
+     {
+      "name": "cross_out",
+      "value": "f(1) − f(0)"
+     },
+     {
+      "name": "fix",
+      "value": "F(1) − F(0)"
+     }
+    ],
+    "voice_ar": "هَذَا فَخٌّ كَلَاسِيكِيٌّ: لَا نُعَوِّضُ الحَدَّيْنِ فِي الدَّالَّةِ نَفْسِهَا. نُعَوِّضُهُمَا فِي الأَصْلِيَّةِ ثُمَّ نَطْرَحُ.",
+    "voice_en": "This is a classic trap: we do not put the bounds into the function itself. We put them into the primitive, then subtract.",
+    "caption_ar": "عوّضوا في الأصلية لا في f",
+    "caption_en": "Put the bounds into the primitive, not f",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-188"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "بكالوريا 2016 - علوم تجريبية - التمرين 4"
+     },
+     {
+      "name": "question",
+      "value": "$f(x)=\\frac{e}{x+1}+\\frac{\\ln(x+1)}{(x+1)^2}$ على $]-1;+\\infty[$. احسب مساحة الحيّز المحدّد بالمنحنى $(C_f)$ ومحور الفواصل والمستقيمين $x=0$ و $x=1$."
+     }
+    ],
+    "voice_ar": "هَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا: مَسَاحَةُ الحَيِّزِ المَحْدُودِ بِالمُنْحَنَى وَالمُسْتَقِيمَيْنِ. الحَدَّانِ هُنَا صِفْرٌ وَوَاحِدٌ.",
+    "voice_en": "This is a real bac question: the area of the region bounded by the curve and the two lines. The bounds here are zero and one.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "v2/out/3004/chapter_06/practice.json#p_05"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "S=\\int_0^1 f(x)\\,dx"
+     },
+     {
+      "name": "to",
+      "value": "S=\\left[e\\ln(x+1)-\\frac{1+\\ln(x+1)}{x+1}\\right]_0^1"
+     },
+     {
+      "name": "accent",
+      "value": "\\left[e\\ln(x+1)-\\frac{1+\\ln(x+1)}{x+1}\\right]_0^1"
+     }
+    ],
+    "voice_ar": "المَسَاحَةُ هِيَ التَّكَامُلُ مِنْ صِفْرٍ إِلَى وَاحِدٍ. نَجِدُ أَصْلِيَّةً، ثُمَّ نَطْرَحُ السُّفْلِيَّ مِنَ العُلْوِيِّ.",
+    "voice_en": "The area is the integral from zero to one. We find a primitive, then subtract the lower from the upper.",
+    "caption_ar": "المساحة = التكامل من 0 إلى 1",
+    "caption_en": "Area = integral from 0 to 1",
+    "source_ids": [
+     "v2/out/3004/chapter_06/practice.json#p_05"
+    ]
+   },
+   {
+    "seconds": 4,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "الجزء الثاني - السؤال 2ب"
+     },
+     {
+      "name": "points",
+      "value": "0.5"
+     }
+    ],
+    "voice_ar": "قِيمَةُ هَذَا الجُزْءِ نِصْفُ نُقْطَةٍ، فَلْنُتْقِنْ هَذِهِ القَاعِدَةَ.",
+    "voice_en": "This part is worth half a point, so let's master this rule.",
+    "caption_ar": "نصف نقطة",
+    "caption_en": "Half a point",
+    "source_ids": [
+     "v2/out/3004/chapter_06/practice.json#p_05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "$\\int_b^a f=\\int_a^b f$"
+     },
+     {
+      "name": "right",
+      "value": "$\\int_b^a f=-\\int_a^b f$"
+     },
+     {
+      "name": "cross_out",
+      "value": "=\\int_a^b f"
+     },
+     {
+      "name": "fix",
+      "value": "-\\int_a^b f"
+     }
+    ],
+    "voice_ar": "وَإِذَا قَلَبْنَا الحَدَّيْنِ، تَتَغَيَّرُ الإِشَارَةُ: التَّكَامُلُ مِنْ بِي إِلَى أَ يُسَاوِي سَالِبَ التَّكَامُلِ مِنْ أَ إِلَى بِي.",
+    "voice_en": "And if we swap the bounds, the sign changes: the integral from b to a equals minus the integral from a to b.",
+    "caption_ar": "قلب الحدين يغيّر الإشارة",
+    "caption_en": "Swapping the bounds changes the sign",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-189"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا الآن ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_06/source.json#chapter.title",
+   "v2/brain/math_ch06.json#skill_cards/M-INT-04",
+   "v2/brain/misconceptions/math.json#MC-MATH-188",
+   "v2/brain/misconceptions/math.json#MC-MATH-189",
+   "v2/out/3004/chapter_06/practice.json#p_05"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Wrong order F(a) - F(b) is not the same as F(b) - F(a)",
+    "lhs": "u(b) - u(a)",
+    "rhs": "u(a) - u(b)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "F(x) = x^2 + e^x is a primitive of 2x + e^x",
+    "lhs": "diff(x**2 + exp(x), x)",
+    "rhs": "2*x + exp(x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "F(1) - F(0) = e for F(x) = x^2 + e^x",
+    "lhs": "(1**2 + exp(1)) - (0**2 + exp(0))",
+    "rhs": "E",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "1 + e - 1 simplifies to e",
+    "lhs": "1 + E - 1",
+    "rhs": "E",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Putting the bounds into f instead of F (f(1) - f(0)) does not give e",
+    "lhs": "(2*1 + exp(1)) - (2*0 + exp(0))",
+    "rhs": "E",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Swapping the bounds: F(a) - F(b) = -(F(b) - F(a))",
+    "lhs": "u(a) - u(b)",
+    "rhs": "-(u(b) - u(a))",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "x -> -(1/(x+1))(1+ln(x+1)) is a primitive of ln(x+1)/(x+1)^2",
+    "lhs": "diff(-(1/(x+1))*(1 + log(x+1)), x)",
+    "rhs": "log(x+1)/(x+1)**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "e ln(x+1) - (1+ln(x+1))/(x+1) is a primitive of f(x) = e/(x+1) + ln(x+1)/(x+1)^2",
+    "lhs": "diff(E*log(x+1) - (1 + log(x+1))/(x+1), x)",
+    "rhs": "E/(x+1) + log(x+1)/(x+1)**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The bracket evaluated from 0 to 1 gives (1+(2e-1)ln2)/2",
+    "lhs": "(E*log(2) - (1 + log(2))/2) - (E*log(1) - (1 + log(1))/1)",
+    "rhs": "(1 + (2*E - 1)*log(2))/2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count for this skill (1 scored question, 2022) was not used in this video."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 139,
+  "est_seconds": 60,
+  "declared_seconds": 69,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Wrong order F(a) - F(b) is not the same as F(b) - F(a)",
+    "lhs": "u(b) - u(a)",
+    "rhs": "u(a) - u(b)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "-a**2 - 3*a + b**2 + 3*b",
+     "rhs": "a**2 + 3*a - b**2 - 3*b"
+    }
+   },
+   {
+    "claim_en": "F(x) = x^2 + e^x is a primitive of 2x + e^x",
+    "lhs": "diff(x**2 + exp(x), x)",
+    "rhs": "2*x + exp(x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*x + exp(x)",
+     "rhs": "2*x + exp(x)"
+    }
+   },
+   {
+    "claim_en": "F(1) - F(0) = e for F(x) = x^2 + e^x",
+    "lhs": "(1**2 + exp(1)) - (0**2 + exp(0))",
+    "rhs": "E",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "E",
+     "rhs": "E"
+    }
+   },
+   {
+    "claim_en": "1 + e - 1 simplifies to e",
+    "lhs": "1 + E - 1",
+    "rhs": "E",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "E",
+     "rhs": "E"
+    }
+   },
+   {
+    "claim_en": "Putting the bounds into f instead of F (f(1) - f(0)) does not give e",
+    "lhs": "(2*1 + exp(1)) - (2*0 + exp(0))",
+    "rhs": "E",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 1)",
+     "lhs": "1 + E",
+     "rhs": "E"
+    }
+   },
+   {
+    "claim_en": "Swapping the bounds: F(a) - F(b) = -(F(b) - F(a))",
+    "lhs": "u(a) - u(b)",
+    "rhs": "-(u(b) - u(a))",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "a**2 + 3*a - b**2 - 3*b",
+     "rhs": "a**2 + 3*a - b**2 - 3*b"
+    }
+   },
+   {
+    "claim_en": "x -> -(1/(x+1))(1+ln(x+1)) is a primitive of ln(x+1)/(x+1)^2",
+    "lhs": "diff(-(1/(x+1))*(1 + log(x+1)), x)",
+    "rhs": "log(x+1)/(x+1)**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(log(x + 1) + 1)/(x + 1)**2 - 1/(x + 1)**2",
+     "rhs": "log(x + 1)/(x + 1)**2"
+    }
+   },
+   {
+    "claim_en": "e ln(x+1) - (1+ln(x+1))/(x+1) is a primitive of f(x) = e/(x+1) + ln(x+1)/(x+1)^2",
+    "lhs": "diff(E*log(x+1) - (1 + log(x+1))/(x+1), x)",
+    "rhs": "E/(x+1) + log(x+1)/(x+1)**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "E/(x + 1) + (log(x + 1) + 1)/(x + 1)**2 - 1/(x + 1)**2",
+     "rhs": "E/(x + 1) + log(x + 1)/(x + 1)**2"
+    }
+   },
+   {
+    "claim_en": "The bracket evaluated from 0 to 1 gives (1+(2e-1)ln2)/2",
+    "lhs": "(E*log(2) - (1 + log(2))/2) - (E*log(1) - (1 + log(1))/1)",
+    "rhs": "(1 + (2*E - 1)*log(2))/2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-log(2)/2 + 1/2 + E*log(2)",
+     "rhs": "1/2 + (-1 + 2*E)*log(2)/2"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4443,
+  "output_tokens": 16110,
+  "output_tokens_details": {
+   "thinking_tokens": 11197
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.085645,
+ "batch_price": true,
+ "fails": []
+}

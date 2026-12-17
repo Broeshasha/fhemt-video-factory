@@ -1,0 +1,493 @@
+{
+ "id": "KEY-3004-M-LIM-03",
+ "job": {
+  "id": "KEY-3004-M-LIM-03",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch03",
+  "module": "3004",
+  "chapter": "chapter_03",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-LIM-03",
+  "bac_count": 3,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "kinetic"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "العمليات على النهايات: متى نحوّل العبارة؟",
+   "en": "Operations on limits: when do we transform the expression?"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\infty + \\infty"
+    },
+    {
+     "name": "to",
+     "value": "+\\infty"
+    },
+    {
+     "name": "accent",
+     "value": "+\\infty"
+    }
+   ],
+   "voice_ar": "مَا لَا نِهَايَةَ زَائِدَ مَا لَا نِهَايَةَ: هَلْ هَذِهِ حَالَةٌ صَعْبَةٌ؟ لِنَرَ.",
+   "voice_en": "Infinity plus infinity: is this a hard case? Let's see.",
+   "caption_ar": "هل هذه حالة صعبة؟",
+   "caption_en": "Is this a hard case?",
+   "source_ids": [
+    "v2/brain/math_ch03.json#skill_cards/M-LIM-03"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 9,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "∞ − ∞ || 0 × ∞ || ∞/∞ || 0/0"
+     },
+     {
+      "name": "accent",
+      "value": "∞ − ∞"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "أَرْبَعُ حَالَاتٍ فَقَطْ غَيْرُ مُعَيَّنَةٍ. فِيهَا نُحَوِّلُ العِبَارَةَ. أَمَّا مَا لَا نِهَايَةَ زَائِدَ مَا لَا نِهَايَةَ فَمُعَيَّنَةٌ.",
+    "voice_en": "Only four forms are indeterminate. In them we transform the expression. But infinity plus infinity is determined.",
+    "caption_ar": "أربع حالات فقط غير معيّنة",
+    "caption_en": "Only four forms are indeterminate",
+    "source_ids": [
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-03"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\lim_{x \\to +\\infty} (x^2+1)\\left(\\frac{1}{x}-2\\right)"
+     },
+     {
+      "name": "to",
+      "value": "x^2+1 \\to +\\infty \\;,\\; \\frac{1}{x}-2 \\to \\;?"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{1}{x}-2"
+     }
+    ],
+    "voice_ar": "لِنَحْسُبْ نِهَايَةَ هَذَا الجُدَاءِ عِنْدَ زَائِدِ مَا لَا نِهَايَةَ. نَبْدَأُ بِنِهَايَةِ كُلِّ جُزْءٍ.",
+    "voice_en": "Let's compute the limit of this product as x tends to plus infinity. We start with the limit of each part.",
+    "caption_ar": "نحسب نهاية كل جزء أولا",
+    "caption_en": "First, the limit of each part",
+    "source_ids": [
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-03"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "x² + 1 || → +∞"
+     },
+     {
+      "name": "accent",
+      "value": "→ +∞"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "الجُزْءُ الأَوَّلُ: إِكْس تَرْبِيع زَائِدَ وَاحِدٍ يَؤُولُ إِلَى زَائِدِ مَا لَا نِهَايَةَ.",
+    "voice_en": "The first part: x squared plus one tends to plus infinity.",
+    "caption_ar": "الجزء الأول يؤول إلى +∞",
+    "caption_en": "The first part tends to +∞",
+    "source_ids": [
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-03"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\frac{1}{x}-2"
+     },
+     {
+      "name": "cancel",
+      "value": "\\frac{1}{x}"
+     },
+     {
+      "name": "result",
+      "value": "-2"
+     }
+    ],
+    "voice_ar": "الجُزْءُ الثَّانِي: وَاحِدٌ عَلَى إِكْس يَؤُولُ إِلَى صِفْرٍ. إِذَنِ النِّهَايَةُ سَالِبُ اثْنَيْنِ.",
+    "voice_en": "The second part: one over x tends to zero. So the limit is minus two.",
+    "caption_ar": "1/x يؤول إلى 0، إذن −2",
+    "caption_en": "1/x tends to 0, so −2",
+    "source_ids": [
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-03"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "(+\\infty)\\times(-2)"
+     },
+     {
+      "name": "to",
+      "value": "-\\infty"
+     },
+     {
+      "name": "accent",
+      "value": "-\\infty"
+     }
+    ],
+    "voice_ar": "زَائِدُ مَا لَا نِهَايَةَ ضَرْبُ سَالِبِ اثْنَيْنِ يُسَاوِي سَالِبَ مَا لَا نِهَايَةَ. لَيْسَتْ حَالَةَ عَدَمِ تَعْيِينٍ.",
+    "voice_en": "Plus infinity times minus two equals minus infinity. It is not an indeterminate form.",
+    "caption_ar": "ليست حالة عدم تعيين",
+    "caption_en": "Not an indeterminate form",
+    "source_ids": [
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-03"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "∞ − ∞ = 0"
+     },
+     {
+      "name": "right",
+      "value": "∞ − ∞ : نحوّل العبارة"
+     },
+     {
+      "name": "cross_out",
+      "value": "= 0"
+     },
+     {
+      "name": "fix",
+      "value": "نحوّل العبارة"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: نَتِيجَةٌ لِحَالَةِ عَدَمِ تَعْيِينٍ، مِثْلَ مَا لَا نِهَايَةَ نَاقِصَ مَا لَا نِهَايَةَ يُسَاوِي صِفْرًا. الصَّوَابُ: نُحَوِّلُ العِبَارَةَ.",
+    "voice_en": "A classic trap: giving a result to an indeterminate form, like infinity minus infinity equals zero. The right move: transform the expression.",
+    "caption_ar": "لا نعطي نتيجة، بل نحوّل",
+    "caption_en": "Don't give a result, transform",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-107"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "(-\\infty)(-\\infty) = -\\infty"
+     },
+     {
+      "name": "to",
+      "value": "(-\\infty)(-\\infty) = +\\infty"
+     },
+     {
+      "name": "accent",
+      "value": "+\\infty"
+     }
+    ],
+    "voice_ar": "وَانْتَبِهُوا لِلْإِشَارَةِ: سَالِبٌ فِي سَالِبٍ يُعْطِي مُوجَبًا، فَيَكُونُ النَّاتِجُ زَائِدَ مَا لَا نِهَايَةَ.",
+    "voice_en": "And watch the sign: minus times minus gives plus, so the result is plus infinity.",
+    "caption_ar": "(−)(−) = +",
+    "caption_en": "(−)(−) = +",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-108"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "3 أسئلة منقطة || في 3 سنوات مختلفة || 2008-2016"
+     },
+     {
+      "name": "accent",
+      "value": "3 أسئلة منقطة"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "فِي فَهْرَسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ، ثَلَاثَةُ أَسْئِلَةٍ مُنَقَّطَةٍ تَخُصُّ هَذِهِ المَهَارَةَ، بَيْنَ أَلْفَيْنِ وَثَمَانِيَةٍ وَأَلْفَيْنِ وَسِتَّةَ عَشَرَ.",
+    "voice_en": "In our index of real bac papers, 3 scored questions use this skill, between 2008 and 2016.",
+    "caption_ar": "3 أسئلة منقطة، 2008-2016",
+    "caption_en": "3 scored questions, 2008-2016",
+    "source_ids": [
+     "v2/brain/math/bac_steps.json#3004/count/M-LIM-03"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 6,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_03/source.json#chapter.title",
+   "v2/brain/math_ch03.json#skill_cards/M-LIM-03",
+   "v2/brain/misconceptions/math.json#MC-MATH-107",
+   "v2/brain/misconceptions/math.json#MC-MATH-108",
+   "v2/brain/math/bac_steps.json#3004/count/M-LIM-03"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "1/x tends to 0 as x tends to +infinity",
+    "lhs": "limit(1/x, x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "1/x - 2 tends to -2 as x tends to +infinity",
+    "lhs": "limit(1/x - 2, x, oo)",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "x^2+1 tends to +infinity (its reciprocal tends to 0)",
+    "lhs": "limit(1/(x**2+1), x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "the product (x^2+1)(1/x-2) behaves like -2 x^2, so it tends to -infinity (ratio to x^2 tends to -2)",
+    "lhs": "limit((x**2+1)*(1/x-2)/x**2, x, oo)",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "sign of (+infinity) times (-2): positive times negative is negative",
+    "lhs": "Integer(1)*Integer(-2)",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "sign rule: minus times minus is plus",
+    "lhs": "Integer(-1)*Integer(-1)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(-infinity)(-infinity) is not -infinity: model (-x)(-x)/x^2 tends to 1, not -1",
+    "lhs": "limit((-x)*(-x)/x**2, x, oo)",
+    "rhs": "-1",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "No claim about how many students make these mistakes (the pack has no data).",
+   "The four indeterminate forms are only named, not given extra examples, because the pack has none."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 138,
+  "est_seconds": 60,
+  "declared_seconds": 76,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "1/x tends to 0 as x tends to +infinity",
+    "lhs": "limit(1/x, x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "1/x - 2 tends to -2 as x tends to +infinity",
+    "lhs": "limit(1/x - 2, x, oo)",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-2",
+     "rhs": "-2"
+    }
+   },
+   {
+    "claim_en": "x^2+1 tends to +infinity (its reciprocal tends to 0)",
+    "lhs": "limit(1/(x**2+1), x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "the product (x^2+1)(1/x-2) behaves like -2 x^2, so it tends to -infinity (ratio to x^2 tends to -2)",
+    "lhs": "limit((x**2+1)*(1/x-2)/x**2, x, oo)",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-2",
+     "rhs": "-2"
+    }
+   },
+   {
+    "claim_en": "sign of (+infinity) times (-2): positive times negative is negative",
+    "lhs": "Integer(1)*Integer(-2)",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-2",
+     "rhs": "-2"
+    }
+   },
+   {
+    "claim_en": "sign rule: minus times minus is plus",
+    "lhs": "Integer(-1)*Integer(-1)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "(-infinity)(-infinity) is not -infinity: model (-x)(-x)/x^2 tends to 1, not -1",
+    "lhs": "limit((-x)*(-x)/x**2, x, oo)",
+    "rhs": "-1",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 2)",
+     "lhs": "1",
+     "rhs": "-1"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2835,
+  "output_tokens": 13525,
+  "output_tokens_details": {
+   "thinking_tokens": 9320
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.071112,
+ "batch_price": true,
+ "fails": []
+}

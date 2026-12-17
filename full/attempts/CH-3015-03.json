@@ -1,0 +1,467 @@
+{
+ "id": "CH-3015-03",
+ "job": {
+  "id": "CH-3015-03",
+  "kind": "chapter",
+  "subject": "math",
+  "batch": "tm/tm_ch03",
+  "module": "3015",
+  "chapter": "chapter_03",
+  "also_modules": [],
+  "example_skill": "M-LIM-09",
+  "styles": [
+   "math_motion",
+   "big_numbers",
+   "notebook"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   120
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "النهايات والمقاربات في دقيقتين",
+   "en": "Limits & asymptotes in 2 minutes"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "big_numbers",
+   "notebook"
+  ],
+  "hook": {
+   "seconds": 4.5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "f(x) - (ax + b)"
+    },
+    {
+     "name": "to",
+     "value": "\\lim_{x \\to +\\infty} \\left[ f(x) - (ax + b) \\right] = 0"
+    },
+    {
+     "name": "accent",
+     "value": "0"
+    }
+   ],
+   "voice_ar": "كَيْفَ نُبَيِّنُ أَنَّ مُسْتَقِيمًا مَا هُوَ مُقَارِبٌ مَائِلٌ؟",
+   "voice_en": "How do we show that a line is an oblique asymptote?",
+   "caption_ar": "كيف نبيّن المقارب المائل؟",
+   "caption_en": "How do we show an oblique asymptote?",
+   "source_ids": [
+    "tm/brain/tm_ch03.json#skill_cards/M-LIM-09"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "x = a : مقارب عمودي || y = b : مقارب أفقي || اكتبوا الجملة مع الجهة"
+     }
+    ],
+    "voice_ar": "نِهَايَةٌ لَانِهَائِيَّةٌ عِنْدَ عَدَدٍ تَعْنِي مُقَارِبًا عَمُودِيًّا. وَنِهَايَةٌ عَدَدِيَّةٌ عِنْدَ مَا لَا نِهَايَةَ تَعْنِي مُقَارِبًا أُفُقِيًّا.",
+    "voice_en": "An infinite limit at a number means a vertical asymptote. A numerical limit at infinity means a horizontal asymptote.",
+    "caption_ar": "المقارب العمودي والأفقي",
+    "caption_en": "Vertical and horizontal asymptotes",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-01",
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-02"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "أربع حالات غير معيّنة فقط: ∞ − ∞ ، 0 × ∞ ، ∞/∞ ، 0/0"
+     },
+     {
+      "name": "color",
+      "value": "soft"
+     }
+    ],
+    "voice_ar": "فِي العَمَلِيَّاتِ عَلَى النِّهَايَاتِ، أَرْبَعُ حَالَاتٍ فَقَطْ غَيْرُ مُعَيَّنَةٍ. فِيهَا نُحَوِّلُ العِبَارَةَ.",
+    "voice_en": "In operations on limits, only four forms are indeterminate. In them we transform the expression.",
+    "caption_ar": "أربع حالات غير معيّنة",
+    "caption_en": "Four indeterminate forms",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-03"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\frac{(x - a) \\cdot u(x)}{x - a}"
+     },
+     {
+      "name": "cancel",
+      "value": "x - a || x - a"
+     },
+     {
+      "name": "result",
+      "value": "u(x)"
+     }
+    ],
+    "voice_ar": "عِنْدَ مَا لَا نِهَايَةَ نَأْخُذُ الحَدَّ الأَعْلَى دَرَجَةً. وَفِي صِفْرٍ عَلَى صِفْرٍ نُخْرِجُ عَامِلًا وَنَخْتَزِلُ.",
+    "voice_en": "At infinity we take the leading term. For zero over zero we factor out and simplify.",
+    "caption_ar": "نُخرج العامل ثم نختزل",
+    "caption_en": "Factor out, then simplify",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-04"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "notebook.highlighter",
+    "params": [
+     {
+      "name": "text",
+      "value": "عند +∞ الأسية تغلب القوى"
+     },
+     {
+      "name": "highlight",
+      "value": "تغلب القوى"
+     }
+    ],
+    "voice_ar": "وَعِنْدَ مَا لَا نِهَايَةَ، الدَّالَّةُ الأُسِّيَّةُ تَغْلِبُ القُوَى. وَلِرَفْعِ عَدَمِ التَّعْيِينِ نُخْرِجُ الحَدَّ الغَالِبَ عَامِلًا.",
+    "voice_en": "At infinity, the exponential beats the powers. To remove an indeterminate form, factor out the dominant term.",
+    "caption_ar": "الأسية تغلب القوى",
+    "caption_en": "The exponential beats powers",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-05"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\ln a - \\ln b"
+     },
+     {
+      "name": "to",
+      "value": "\\ln \\frac{a}{b}"
+     },
+     {
+      "name": "accent",
+      "value": "\\ln \\frac{a}{b}"
+     }
+    ],
+    "voice_ar": "وَفِي اللُّوغَارِيتْمِ: فَرْقُ لُوغَارِيتْمَيْنِ نَكْتُبُهُ لُوغَارِيتْمًا وَاحِدًا. لُوغَارِيتْم أَ نَاقِص لُوغَارِيتْم بِي يُسَاوِي لُوغَارِيتْم أَ عَلَى بِي.",
+    "voice_en": "With logarithms: a difference of two logs is written as one log. ln a minus ln b equals ln of a over b.",
+    "caption_ar": "فرق لوغاريتمين = لوغاريتم واحد",
+    "caption_en": "A difference of logs = one log",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-06"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "g ≤ f ≤ h || lim g = lim h = ℓ ⟹ lim f = ℓ || المركبة: نهاية الداخل أولا"
+     }
+    ],
+    "voice_ar": "فِي الحَصْرِ: دَالَّةٌ بَيْنَ دَالَّتَيْنِ لَهُمَا نِهَايَةٌ وَاحِدَةٌ تَأْخُذُ نِهَايَتَهُمَا. وَفِي المُرَكَّبَةِ نَحْسِبُ نِهَايَةَ الدَّاخِلِ أَوَّلًا.",
+    "voice_en": "Squeeze: a function between two functions with the same limit takes that limit. For a composite, compute the limit of the inside first.",
+    "caption_ar": "الحصر والدالة المركبة",
+    "caption_en": "Squeeze and composite",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-07",
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-08"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "notebook.highlighter",
+    "params": [
+     {
+      "name": "text",
+      "value": "f(x) = 2x + 1 + 3/(x − 1)"
+     },
+     {
+      "name": "highlight",
+      "value": "2x + 1"
+     }
+    ],
+    "voice_ar": "المِثَالُ: إِفْ إِكْس يُسَاوِي اِثْنَيْنِ إِكْس زَائِد وَاحِدٍ زَائِد ثَلَاثَةٍ عَلَى إِكْس نَاقِص وَاحِدٍ. نُرِيدُ مُقَارِبًا مَائِلًا.",
+    "voice_en": "The example: f(x) = 2x + 1 + 3/(x − 1). We want an oblique asymptote.",
+    "caption_ar": "مثال: y = 2x + 1 مقارب مائل؟",
+    "caption_en": "Example: is y = 2x + 1 an oblique asymptote?",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-09"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "f(x) - (2x + 1) = 2x + 1 + \\frac{3}{x - 1} - (2x + 1)"
+     },
+     {
+      "name": "cancel",
+      "value": "2x + 1 || - (2x + 1)"
+     },
+     {
+      "name": "result",
+      "value": "\\frac{3}{x - 1}"
+     }
+    ],
+    "voice_ar": "نَطْرَحُ اِثْنَيْنِ إِكْس زَائِد وَاحِدٍ، فَيَبْقَى ثَلَاثَةٌ عَلَى إِكْس نَاقِص وَاحِدٍ.",
+    "voice_en": "We subtract 2x + 1, and 3/(x − 1) remains.",
+    "caption_ar": "نحسب الفرق ونبسّطه",
+    "caption_en": "Compute the difference and simplify",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-09"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\lim_{x \\to +\\infty} \\frac{3}{x - 1}"
+     },
+     {
+      "name": "to",
+      "value": "\\lim_{x \\to +\\infty} \\frac{3}{x - 1} = 0"
+     },
+     {
+      "name": "accent",
+      "value": "0"
+     }
+    ],
+    "voice_ar": "هَذَا الكَسْرُ يَؤُولُ إِلَى صِفْرٍ عِنْدَ زَائِد مَا لَا نِهَايَةَ. إِذَنِ المُسْتَقِيمُ مُقَارِبٌ مَائِلٌ.",
+    "voice_en": "This fraction tends to zero at +∞. So the line is an oblique asymptote.",
+    "caption_ar": "النهاية صفر ← مقارب مائل",
+    "caption_en": "Limit is zero, so oblique asymptote",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-09"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "المنحنى يمكن أن يقطع مقاربه"
+     },
+     {
+      "name": "color",
+      "value": "amber"
+     }
+    ],
+    "voice_ar": "وَلِمَعْرِفَةِ الوَضْعِ النِّسْبِيِّ، نَدْرُسُ إِشَارَةَ الفَرْقِ. وَالمَنْحَنَى يُمْكِنُ أَنْ يَقْطَعَ مُقَارِبَهُ.",
+    "voice_en": "For the relative position, we study the sign of the difference. A curve can cross its asymptote.",
+    "caption_ar": "الوضع النسبي: إشارة الفرق",
+    "caption_en": "Relative position: sign of the difference",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-10"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "big_numbers.count_up",
+    "params": [
+     {
+      "name": "value",
+      "value": "15"
+     },
+     {
+      "name": "label",
+      "value": "سؤال منقط عن المقارب المائل"
+     }
+    ],
+    "voice_ar": "فِي فَهْرَسِنَا لِأَسْئِلَةِ البَكَالُورْيَا الحَقِيقِيَّةِ، خَمْسَةَ عَشَرَ سُؤَالًا مُنَقَّطًا يَخُصُّ المُقَارِبَ المَائِلَ، بَيْنَ أَلْفَيْنِ وَتِسْعَةَ عَشَرَ وَأَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ.",
+    "voice_en": "In our index of real bac papers, 15 scored questions use the oblique asymptote, between 2019 and 2026.",
+    "caption_ar": "فهرس البكالوريا ٢٠١٩-٢٠٢٦",
+    "caption_en": "Bac index 2019-2026",
+    "source_ids": [
+     "tm/brain/math/bac_steps.json#3015/count/M-LIM-09"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعونا لدروس قصيرة أخرى"
+    }
+   ],
+   "voice_ar": "تِلْكَ كَانَتْ أَهَمُّ أَفْكَارِ الفَصْلِ. تَابِعُوا فْهِمْتْ لِلْمَزِيدِ مِنَ الدُّرُوسِ القَصِيرَةِ.",
+   "voice_en": "Those were the key ideas of the chapter. Follow Fhemt for more short lessons.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3015/chapter_03/source.json#chapter.title",
+   "tm/brain/tm_ch03.json#skill_cards/M-LIM-01",
+   "tm/brain/tm_ch03.json#skill_cards/M-LIM-02",
+   "tm/brain/tm_ch03.json#skill_cards/M-LIM-03",
+   "tm/brain/tm_ch03.json#skill_cards/M-LIM-04",
+   "tm/brain/tm_ch03.json#skill_cards/M-LIM-05",
+   "tm/brain/tm_ch03.json#skill_cards/M-LIM-06",
+   "tm/brain/tm_ch03.json#skill_cards/M-LIM-07",
+   "tm/brain/tm_ch03.json#skill_cards/M-LIM-08",
+   "tm/brain/tm_ch03.json#skill_cards/M-LIM-09",
+   "tm/brain/tm_ch03.json#skill_cards/M-LIM-10",
+   "tm/brain/math/bac_steps.json#3015/count/M-LIM-09"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "ln a - ln b = ln(a/b) for a, b > 0",
+    "lhs": "log(a) - log(b)",
+    "rhs": "log(a/b)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Factoring (x - a) out of numerator and denominator and simplifying leaves u(x)",
+    "lhs": "(x-a)*u(x)/(x-a)",
+    "rhs": "u(x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "f(x) - (2x+1) = 3/(x-1) for f(x) = 2x + 1 + 3/(x-1)",
+    "lhs": "(2*x+1+3/(x-1))-(2*x+1)",
+    "rhs": "3/(x-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The limit of 3/(x-1) as x tends to +infinity is 0",
+    "lhs": "limit(3/(x-1), x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "No bac count is given for the other skills to keep the video short; only the count for the oblique asymptote (M-LIM-09) is quoted."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 182,
+  "est_seconds": 79,
+  "declared_seconds": 84,
+  "styles_used": [
+   "big_numbers",
+   "math_motion",
+   "notebook"
+  ],
+  "sympy": [
+   {
+    "claim_en": "ln a - ln b = ln(a/b) for a, b > 0",
+    "lhs": "log(a) - log(b)",
+    "rhs": "log(a/b)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "log(a) - log(b)",
+     "rhs": "log(a/b)"
+    }
+   },
+   {
+    "claim_en": "Factoring (x - a) out of numerator and denominator and simplifying leaves u(x)",
+    "lhs": "(x-a)*u(x)/(x-a)",
+    "rhs": "u(x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "x**2 + 3*x + 1",
+     "rhs": "x**2 + 3*x + 1"
+    }
+   },
+   {
+    "claim_en": "f(x) - (2x+1) = 3/(x-1) for f(x) = 2x + 1 + 3/(x-1)",
+    "lhs": "(2*x+1+3/(x-1))-(2*x+1)",
+    "rhs": "3/(x-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3/(x - 1)",
+     "rhs": "3/(x - 1)"
+    }
+   },
+   {
+    "claim_en": "The limit of 3/(x-1) as x tends to +infinity is 0",
+    "lhs": "limit(3/(x-1), x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 7841,
+  "output_tokens": 23417,
+  "output_tokens_details": {
+   "thinking_tokens": 18101
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.125578,
+ "batch_price": true,
+ "fails": []
+}

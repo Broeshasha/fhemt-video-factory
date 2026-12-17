@@ -1,0 +1,487 @@
+{
+ "id": "KEY-3004-M-TRF-02",
+ "job": {
+  "id": "KEY-3004-M-TRF-02",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_trans",
+  "module": "3004",
+  "chapter": "chapter_09",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-TRF-02",
+  "bac_count": 9,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "الدوران في التحويلات النقطية",
+   "en": "Rotation in point transformations"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "المركز Ω(2 − i) والزاوية π/2 : z′ = iz"
+    },
+    {
+     "name": "right",
+     "value": "z′ = iz + 1 − 3i"
+    },
+    {
+     "name": "cross_out",
+     "value": "z′ = iz"
+    },
+    {
+     "name": "fix",
+     "value": "1 − 3i"
+    }
+   ],
+   "voice_ar": "هَلْ يَكْفِي زِدْ شَرْطَةٌ يُسَاوِي إِي زِدْ؟",
+   "voice_en": "Is z′ = iz enough?",
+   "caption_ar": "هل يكفي هذا؟",
+   "caption_en": "Is this enough?",
+   "source_ids": [
+    "v2/brain/math_trans.json#skill_cards/M-TRF-02"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 9,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "z' - \\omega = e^{i\\theta}(z - \\omega)"
+     },
+     {
+      "name": "term",
+      "value": "-\\omega"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "z' = e^{i\\theta}(z - \\omega) + \\omega"
+     }
+    ],
+    "voice_ar": "دَوَرَانٌ مَرْكَزُهُ أُومِيغَا وَزَاوِيَتُهُ تِيتَا: زِدْ شَرْطَةٌ نَاقِصُ أُومِيغَا يُسَاوِي إِ أُسْ إِي تِيتَا ضَرْبُ زِدْ نَاقِصِ أُومِيغَا.",
+    "voice_en": "A rotation of centre Ω and angle θ: z′ − ω = e^{iθ}(z − ω).",
+    "caption_ar": "قانون الدوران",
+    "caption_en": "The rotation formula",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-02"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "لأن |e^{iθ}| = 1 فإن ΩM′ = ΩM"
+     },
+     {
+      "name": "circle",
+      "value": "ΩM′ = ΩM"
+     }
+    ],
+    "voice_ar": "وَلِأَنَّ طُولَ إِ أُسْ إِي تِيتَا يُسَاوِي وَاحِدًا، فَإِنَّ أُومِيغَا إِمْ شَرْطَةٌ تُسَاوِي أُومِيغَا إِمْ.",
+    "voice_en": "And since |e^{iθ}| = 1, ΩM′ = ΩM.",
+    "caption_ar": "المسافة عن المركز لا تتغير",
+    "caption_en": "Distance from the centre does not change",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-02"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "z' - (2 - i) = e^{i\\pi/2}(z - (2 - i))"
+     },
+     {
+      "name": "to",
+      "value": "z' - (2 - i) = i(z - (2 - i))"
+     },
+     {
+      "name": "accent",
+      "value": "e^{i\\pi/2} = i"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: المَرْكَزُ لَاحِقَتُهُ اثْنَانِ نَاقِصُ إِي، وَالزَّاوِيَةُ بِي عَلَى اثْنَيْنِ. وَإِ أُسْ إِي بِي عَلَى اثْنَيْنِ يُسَاوِي إِي.",
+    "voice_en": "Example: the centre has affix 2 − i and the angle is π/2. And e^{iπ/2} = i.",
+    "caption_ar": "مثال: المركز 2 − i والزاوية π/2",
+    "caption_en": "Example: centre 2 − i, angle π/2",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-02"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "z′ = iz − 2i + i² + 2 − i = iz + 1 − 3i"
+     },
+     {
+      "name": "circle",
+      "value": "iz + 1 − 3i"
+     }
+    ],
+    "voice_ar": "بَعْدَ النَّشْرِ: زِدْ شَرْطَةٌ يُسَاوِي إِي زِدْ زَائِدِ وَاحِدٍ نَاقِصِ ثَلَاثَةِ إِي.",
+    "voice_en": "After expanding: z′ = iz + 1 − 3i.",
+    "caption_ar": "الكتابة المركبة للدوران",
+    "caption_en": "The complex form of the rotation",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-02"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "z' = iz + 1 - 3i"
+     },
+     {
+      "name": "to",
+      "value": "z_{O'} = i \\times 0 + 1 - 3i"
+     },
+     {
+      "name": "accent",
+      "value": "1 - 3i"
+     }
+    ],
+    "voice_ar": "وَصُورَةُ النُّقْطَةِ أُو: نُعَوِّضُ زِدْ بِصِفْرٍ، فَتَكُونُ لَاحِقَتُهَا وَاحِدًا نَاقِصَ ثَلَاثَةِ إِي.",
+    "voice_en": "The image of O: replace z by 0, so its affix is 1 − 3i.",
+    "caption_ar": "صورة O لاحقتها 1 − 3i",
+    "caption_en": "The image of O has affix 1 − 3i",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2011 - جوان - علوم تجريبية - التمرين 3 - 2ب"
+     },
+     {
+      "name": "question",
+      "value": "نعتبر التحويل T : z′ = iz − 1 − i . لاحقة النقطة B هي z_B = 2 + 3i . ما هي صورة النقطة B بالتحويل T ؟"
+     }
+    ],
+    "voice_ar": "وَهَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا أَلْفَيْنِ وَأَحَدَ عَشَرَ، دُورَةِ جُوَانَ: مَا صُورَةُ النُّقْطَةِ بِي بِالتَّحْوِيلِ تِي؟",
+    "voice_en": "This is a real question from the 2011 bac, June session: what is the image of the point B by the transformation T?",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "v2/out/3004/chapter_09/practice.json#p_01"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "z' = i(2 + 3i) - 1 - i"
+     },
+     {
+      "name": "to",
+      "value": "z' = -4 + i"
+     },
+     {
+      "name": "accent",
+      "value": "T(B) = C"
+     }
+    ],
+    "voice_ar": "نُعَوِّضُ فِي الصِّيغَةِ فَنَجِدُ سَالِبَ أَرْبَعَةٍ زَائِدِ إِي، وَهِيَ لَاحِقَةُ النُّقْطَةِ سِي. إِذَنْ تِي بِي يُسَاوِي سِي.",
+    "voice_en": "Substituting in the formula we get −4 + i, which is the affix of C. So T(B) = C.",
+    "caption_ar": "T(B) = C",
+    "caption_en": "T(B) = C",
+    "source_ids": [
+     "v2/out/3004/chapter_09/practice.json#p_01"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "9 أسئلة منقطة في فهرسنا للبكالوريات، في 7 سنوات (2010-2019)"
+     },
+     {
+      "name": "circle",
+      "value": "9 أسئلة منقطة"
+     }
+    ],
+    "voice_ar": "فِي فِهْرِسِنَا لِبَكَالُورْيَاتٍ حَقِيقِيَّةٍ تِسْعَةُ أَسْئِلَةٍ مُنَقَّطَةٍ عَنِ الدَّوَرَانِ، فِي سَبْعِ سَنَوَاتٍ، مِنْ أَلْفَيْنِ وَعَشَرَةٍ إِلَى أَلْفَيْنِ وَتِسْعَةَ عَشَرَ.",
+    "voice_en": "In our index of real bac papers there are nine scored questions on rotation, in seven years, from 2010 to 2019.",
+    "caption_ar": "9 أسئلة منقطة في 7 سنوات",
+    "caption_en": "9 scored questions in 7 years",
+    "source_ids": [
+     "v2/brain/math/bac_steps.json#3004/count/M-TRF-02"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة عن الدوران"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "v2/brain/math_trans.json#skill_cards/M-TRF-02"
+   ]
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_09/source.json#chapter.title",
+   "v2/brain/math_trans.json#skill_cards/M-TRF-02",
+   "v2/out/3004/chapter_09/practice.json#p_01",
+   "v2/brain/math/bac_steps.json#3004/count/M-TRF-02"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "e^{i*pi/2} equals i",
+    "lhs": "exp(sqrt(-1)*pi/2)",
+    "rhs": "sqrt(-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The modulus of e^{i*theta} is 1",
+    "lhs": "Abs(exp(sqrt(-1)*t))",
+    "rhs": "1",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Moving -omega to the other side: e^{i th}(z-w)+w-w equals e^{i th}(z-w)",
+    "lhs": "exp(sqrt(-1)*th)*(z-w)+w-w",
+    "rhs": "exp(sqrt(-1)*th)*(z-w)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "For the centre 2-i and angle pi/2: i(z-(2-i))+(2-i) equals iz+1-3i",
+    "lhs": "sqrt(-1)*(z-(2-sqrt(-1)))+(2-sqrt(-1))",
+    "rhs": "sqrt(-1)*z+1-3*sqrt(-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong version z'=iz is NOT the rotation of centre 2-i (it differs from iz+1-3i)",
+    "lhs": "sqrt(-1)*z",
+    "rhs": "sqrt(-1)*z+1-3*sqrt(-1)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Image of O (z=0) is 1-3i",
+    "lhs": "sqrt(-1)*0+1-3*sqrt(-1)",
+    "rhs": "1-3*sqrt(-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2011: i(2+3i)-1-i equals -4+i",
+    "lhs": "sqrt(-1)*(2+3*sqrt(-1))-1-sqrt(-1)",
+    "rhs": "-4+sqrt(-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The pack has no entry in misconceptions_of_this_skill, so there is no registry trap scene; the hook only contrasts z′ = iz (centre at the origin) with the worked example's result, and does not claim students make this mistake.",
+   "The pack lists figures (e.g. fig_04_rotation) but gives no description of their content, so no figure is used and no labels are invented.",
+   "The step z′ = e^{iθ}(z − ω) + ω (moving −ω to the other side) is plain algebra on the pack's formula, not a line of the pack itself; it is covered by a math check."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 6 bac_paper.exam_sheet.header 54 chars (max 40)",
+   "numbers: scene 5 math_motion.equation_morph.to 0 is not in the pack but a passing sympy check verifies it",
+   "numbers: scene 5 voice_en 0 is not in the pack but a passing sympy check verifies it"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 141,
+  "est_seconds": 61,
+  "declared_seconds": 71,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "e^{i*pi/2} equals i",
+    "lhs": "exp(sqrt(-1)*pi/2)",
+    "rhs": "sqrt(-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "I",
+     "rhs": "I"
+    }
+   },
+   {
+    "claim_en": "The modulus of e^{i*theta} is 1",
+    "lhs": "Abs(exp(sqrt(-1)*t))",
+    "rhs": "1",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "Moving -omega to the other side: e^{i th}(z-w)+w-w equals e^{i th}(z-w)",
+    "lhs": "exp(sqrt(-1)*th)*(z-w)+w-w",
+    "rhs": "exp(sqrt(-1)*th)*(z-w)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(-w + z)*exp(I*th)",
+     "rhs": "(-w + z)*exp(I*th)"
+    }
+   },
+   {
+    "claim_en": "For the centre 2-i and angle pi/2: i(z-(2-i))+(2-i) equals iz+1-3i",
+    "lhs": "sqrt(-1)*(z-(2-sqrt(-1)))+(2-sqrt(-1))",
+    "rhs": "sqrt(-1)*z+1-3*sqrt(-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "I*(z - 2 + I) + 2 - I",
+     "rhs": "I*z + 1 - 3*I"
+    }
+   },
+   {
+    "claim_en": "The wrong version z'=iz is NOT the rotation of centre 2-i (it differs from iz+1-3i)",
+    "lhs": "sqrt(-1)*z",
+    "rhs": "sqrt(-1)*z+1-3*sqrt(-1)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 3.16)",
+     "lhs": "I*z",
+     "rhs": "I*z + 1 - 3*I"
+    }
+   },
+   {
+    "claim_en": "Image of O (z=0) is 1-3i",
+    "lhs": "sqrt(-1)*0+1-3*sqrt(-1)",
+    "rhs": "1-3*sqrt(-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1 - 3*I",
+     "rhs": "1 - 3*I"
+    }
+   },
+   {
+    "claim_en": "Bac 2011: i(2+3i)-1-i equals -4+i",
+    "lhs": "sqrt(-1)*(2+3*sqrt(-1))-1-sqrt(-1)",
+    "rhs": "-4+sqrt(-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-1 - I + I*(2 + 3*I)",
+     "rhs": "-4 + I"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3265,
+  "output_tokens": 20375,
+  "output_tokens_details": {
+   "thinking_tokens": 15849
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.105792,
+ "batch_price": true,
+ "fails": []
+}

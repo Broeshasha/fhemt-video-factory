@@ -1,0 +1,542 @@
+{
+ "id": "CH-3004-09",
+ "job": {
+  "id": "CH-3004-09",
+  "kind": "chapter",
+  "subject": "math",
+  "batch": "v2/math_trans",
+  "module": "3004",
+  "chapter": "chapter_09",
+  "also_modules": [
+   "3014"
+  ],
+  "example_skill": "M-TRF-03",
+  "styles": [
+   "math_motion",
+   "big_numbers",
+   "notebook"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   120
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "التحويلات النقطية في دقيقتين",
+   "en": "Point transformations in 2 minutes"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "math_motion",
+   "big_numbers",
+   "notebook"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "z' = z + b"
+    },
+    {
+     "name": "to",
+     "value": "z' = az + b"
+    },
+    {
+     "name": "accent",
+     "value": "a"
+    }
+   ],
+   "voice_ar": "هَلْ تَعْرِفُونَ كِتَابَةً وَاحِدَةً تَجْمَعُ الِانْسِحَابَ وَالتَّحَاكِيَ وَالدَّوَرَانَ؟ لِنَرَ ذَلِكَ.",
+   "voice_en": "Do you know one single form that gathers translation, homothety and rotation? Let's see it.",
+   "caption_ar": "كتابة واحدة لكل التحويلات؟",
+   "caption_en": "One form for all the transformations?",
+   "source_ids": [
+    "v2/brain/math_trans.json#skill_cards/M-TRF-03",
+    "v2/brain/math_trans.json#skill_cards/M-TRF-04"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7.5,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "الانسحاب: z′ = z + b || التحاكي: z′ − ω = k(z − ω) || النسبة k قد تكون سالبة"
+     }
+    ],
+    "voice_ar": "فِي الِانْسِحَابِ: اللَّاحِقَةُ الجَدِيدَةُ تُسَاوِي القَدِيمَةَ زَائِدَ بِي. وَالتَّحَاكِي لَهُ مَرْكَزٌ وَنِسْبَةٌ كَا، وَقَدْ تَكُونُ سَالِبَةً.",
+    "voice_en": "In a translation: the new affix equals the old one plus b. A homothety has a centre and a ratio k, which may be negative.",
+    "caption_ar": "الانسحاب والتحاكي",
+    "caption_en": "Translation and homothety",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "z' - \\omega = e^{i\\theta}(z - \\omega)"
+     },
+     {
+      "name": "term",
+      "value": "-\\omega"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "z' = e^{i\\theta}(z - \\omega) + \\omega"
+     }
+    ],
+    "voice_ar": "الدَّوَرَانُ مَرْكَزُهُ أُومِيغَا وَزَاوِيَتُهُ تِيتَا. وَلِأَنَّ طُولَ العَامِلِ يُسَاوِي وَاحِدًا، تَبْقَى المَسَافَةُ إِلَى المَرْكَزِ ثَابِتَةً.",
+    "voice_en": "A rotation has centre omega and angle theta. Since the factor has modulus one, the distance to the centre stays the same.",
+    "caption_ar": "الدوران: ΩM′ = ΩM",
+    "caption_en": "Rotation: ΩM′ = ΩM",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-02"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "z' - \\omega = ke^{i\\theta}(z - \\omega)"
+     },
+     {
+      "name": "to",
+      "value": "z' = az + b"
+     },
+     {
+      "name": "accent",
+      "value": "a = ke^{i\\theta}"
+     }
+    ],
+    "voice_ar": "التَّشَابُهُ المُبَاشِرُ يَحْفَظُ نِسَبَ الأَطْوَالِ وَالزَّوَايَا. وَالِانْسِحَابُ وَالتَّحَاكِي وَالدَّوَرَانُ تَشَابُهَاتٌ: كُلُّهَا تُكْتَبُ هَكَذَا.",
+    "voice_en": "A direct similarity keeps ratios of lengths and angles. Translations, homotheties and rotations are similarities: all are written this way.",
+    "caption_ar": "التشابه المباشر: z′ = az + b",
+    "caption_en": "Direct similarity: z′ = az + b",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-03"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "a = 1: انسحاب || a حقيقي ≠ 1: تحاك || |a| = 1 و a ≠ 1: دوران || غير ذلك: تشابه"
+     }
+    ],
+    "voice_ar": "أَ يُسَاوِي وَاحِدًا: انْسِحَابٌ. أَ حَقِيقِيٌّ يُخَالِفُ وَاحِدًا: تَحَاكٍ. طُولُ أَ وَاحِدٌ وَأَ يُخَالِفُ وَاحِدًا: دَوَرَانٌ. غَيْرُ ذَلِكَ: تَشَابُهٌ.",
+    "voice_en": "a equals one: translation. a real, different from one: homothety. Modulus of a is one and a differs from one: rotation. Otherwise: similarity.",
+    "caption_ar": "أي تحويل هو z′ = az + b؟",
+    "caption_en": "Which transformation is z′ = az + b?",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-04"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "z' = az + b"
+     },
+     {
+      "name": "to",
+      "value": "\\omega = \\frac{b}{1 - a}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{b}{1 - a}"
+     }
+    ],
+    "voice_ar": "وَلِحِسَابِ المَرْكَزِ: أُومِيغَا يُسَاوِي بِي عَلَى وَاحِدٍ نَاقِصِ أَ.",
+    "voice_en": "And to find the centre: omega equals b over one minus a.",
+    "caption_ar": "المركز",
+    "caption_en": "The centre",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-04"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "big_numbers.count_up",
+    "params": [
+     {
+      "name": "value",
+      "value": "20"
+     },
+     {
+      "name": "label",
+      "value": "سؤال منقط عن طبيعة التحويل (2008-2019)"
+     }
+    ],
+    "voice_ar": "فِي فِهْرِسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ، عِشْرُونَ سُؤَالًا مُنَقَّطًا يَسْتَعْمِلُ طَبِيعَةَ التَّحْوِيلِ، مِنْ أَلْفَيْنِ وَثَمَانِيَةٍ إِلَى أَلْفَيْنِ وَتِسْعَةَ عَشَرَ.",
+    "voice_en": "In our index of real bac papers, 20 scored questions use the nature of the transformation, from 2008 to 2019.",
+    "caption_ar": "20 سؤالا منقطا في فهرسنا",
+    "caption_en": "20 scored questions in our index",
+    "source_ids": [
+     "v2/brain/math/bac_steps.json#3004/count/M-TRF-04"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "q = \\frac{z_C - z_A}{z_B - z_A}"
+     },
+     {
+      "name": "to",
+      "value": "|q| = \\frac{AC}{AB}"
+     },
+     {
+      "name": "accent",
+      "value": "\\arg(q) = (\\overrightarrow{AB} ; \\overrightarrow{AC})"
+     }
+    ],
+    "voice_ar": "لِنَنْتَقِلْ مِنْ نُقْطَةٍ إِلَى صُورَتِهَا: نَحْسُبُ كِيُو. طُولُهُ هُوَ النِّسْبَةُ، وَزَاوِيَتُهُ هِيَ زَاوِيَةُ التَّشَابُهِ.",
+    "voice_en": "From a point to its image: we compute q. Its modulus is the ratio, its argument is the angle of the similarity.",
+    "caption_ar": "من نقطة إلى صورتها",
+    "caption_en": "From a point to its image",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "S₂ ∘ S₁: k₁k₂ و θ₁ + θ₂ || المساحات × k² || Sⁿ: kⁿ و nθ"
+     }
+    ],
+    "voice_ar": "عِنْدَ التَّرْكِيبِ تُضْرَبُ النِّسَبُ وَتُجْمَعُ الزَّوَايَا. وَالمِسَاحَاتُ تُضْرَبُ فِي كَا تَرْبِيع. وَالتَّكْرَارُ يَرْفَعُ النِّسْبَةَ إِلَى القُوَّةِ إِنْ.",
+    "voice_en": "When composing, ratios multiply and angles add. Areas are multiplied by k squared. Repeating raises the ratio to the power n.",
+    "caption_ar": "التركيب والمساحات والتكرار",
+    "caption_en": "Composition, areas, iteration",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-06",
+     "v2/brain/math_trans.json#skill_cards/M-TRF-07",
+     "v2/brain/math_trans.json#skill_cards/M-TRF-08"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "a = 2e^{i\\pi/2}"
+     },
+     {
+      "name": "to",
+      "value": "a = 2i"
+     },
+     {
+      "name": "accent",
+      "value": "2i"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: تَشَابُهٌ مَرْكَزُهُ ذُو اللَّاحِقَةِ أَيْ، نِسْبَتُهُ اثْنَانِ، زَاوِيَتُهُ بِي عَلَى اثْنَيْنِ. نَحْسُبُ أَ أَوَّلًا.",
+    "voice_en": "Example: a similarity with centre of affix i, ratio two, angle pi over two. We compute a first.",
+    "caption_ar": "مثال: المركز i والنسبة 2",
+    "caption_en": "Example: centre i, ratio 2",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-03"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "z′ − i = 2i(z − i) || z′ = 2iz + 2 + i"
+     }
+    ],
+    "voice_ar": "نَنْشُرُ الطَّرَفَ الأَيْمَنَ فَنَجِدُ: اثْنَانِ أَيْ فِي اللَّاحِقَةِ زَائِدَ اثْنَيْنِ زَائِدَ أَيْ.",
+    "voice_en": "We expand the right side and find: two i times the affix, plus two, plus i.",
+    "caption_ar": "الكتابة المركبة",
+    "caption_en": "The complex form",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-03"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "2i \\cdot 1 + 2 + i"
+     },
+     {
+      "name": "to",
+      "value": "2 + 3i"
+     },
+     {
+      "name": "accent",
+      "value": "2 + 3i"
+     }
+    ],
+    "voice_ar": "وَصُورَةُ النُّقْطَةِ أَ ذَاتِ اللَّاحِقَةِ وَاحِدٍ هِيَ اثْنَانِ زَائِدَ ثَلَاثَةِ أَيْ.",
+    "voice_en": "And the image of the point A of affix one is two plus three i.",
+    "caption_ar": "صورة A هي A′(2 + 3i)",
+    "caption_en": "The image of A is A′(2 + 3i)",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-03"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 6,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "هَكَذَا اخْتَصَرْنَا فَصْلَ التَّحْوِيلَاتِ النُّقْطِيَّةِ. تَابِعُوا فْهِمْتْ لِنُرَاجِعَ مَعًا، خُطْوَةً خُطْوَةً.",
+   "voice_en": "That is how we summarised the chapter on point transformations. Follow Fhemt and let's review together, step by step.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": [
+    "v2/out/3004/chapter_09/source.json#chapter.title"
+   ]
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_09/source.json#chapter.title",
+   "v2/brain/math_trans.json#skill_cards/M-TRF-01",
+   "v2/brain/math_trans.json#skill_cards/M-TRF-02",
+   "v2/brain/math_trans.json#skill_cards/M-TRF-03",
+   "v2/brain/math_trans.json#skill_cards/M-TRF-04",
+   "v2/brain/math_trans.json#skill_cards/M-TRF-05",
+   "v2/brain/math_trans.json#skill_cards/M-TRF-06",
+   "v2/brain/math_trans.json#skill_cards/M-TRF-07",
+   "v2/brain/math_trans.json#skill_cards/M-TRF-08",
+   "v2/brain/math/bac_steps.json#3004/count/M-TRF-04"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The centre of z' = az + b is the fixed point b/(1 - a)",
+    "lhs": "a*(b/(1-a))+b",
+    "rhs": "b/(1-a)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "z' - w = a(z - w) gives z' = az + b with b = w - aw",
+    "lhs": "a*(z-w)+w",
+    "rhs": "a*z+(w-a*w)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Rotation: z' - w = e^{it}(z - w) (moving -w across the equals sign)",
+    "lhs": "(exp(sqrt(-1)*t)*(z-w)+w)-w",
+    "rhs": "exp(sqrt(-1)*t)*(z-w)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The factor e^{it} has modulus 1 for real t",
+    "lhs": "Abs(exp(sqrt(-1)*t))",
+    "rhs": "1",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "a = 2e^{i pi/2} = 2i",
+    "lhs": "2*exp(sqrt(-1)*pi/2)",
+    "rhs": "2*sqrt(-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2i(z - i) + i = 2iz + 2 + i",
+    "lhs": "2*sqrt(-1)*(z-sqrt(-1))+sqrt(-1)",
+    "rhs": "2*sqrt(-1)*z+2+sqrt(-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Image of A(1): 2i*1 + 2 + i = 2 + 3i",
+    "lhs": "2*sqrt(-1)*1+2+sqrt(-1)",
+    "rhs": "2+3*sqrt(-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The pronunciation file has no reading for z′, ω-prime or the imaginary unit i: voice reads them as «اللَّاحِقَةُ الجَدِيدَةُ» and «أَيْ» (needs native check).",
+   "Real bac item (2011, question 2b) from the pack was not used, to keep the video short.",
+   "Reading of Ω as «أُومِيغَا» in the voice follows the Greek-letter table, needs native check."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 180,
+  "est_seconds": 78,
+  "declared_seconds": 84,
+  "styles_used": [
+   "big_numbers",
+   "math_motion",
+   "notebook"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The centre of z' = az + b is the fixed point b/(1 - a)",
+    "lhs": "a*(b/(1-a))+b",
+    "rhs": "b/(1-a)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "a*b/(1 - a) + b",
+     "rhs": "b/(1 - a)"
+    }
+   },
+   {
+    "claim_en": "z' - w = a(z - w) gives z' = az + b with b = w - aw",
+    "lhs": "a*(z-w)+w",
+    "rhs": "a*z+(w-a*w)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "a*(-w + z) + w",
+     "rhs": "-a*w + a*z + w"
+    }
+   },
+   {
+    "claim_en": "Rotation: z' - w = e^{it}(z - w) (moving -w across the equals sign)",
+    "lhs": "(exp(sqrt(-1)*t)*(z-w)+w)-w",
+    "rhs": "exp(sqrt(-1)*t)*(z-w)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(-w + z)*exp(I*t)",
+     "rhs": "(-w + z)*exp(I*t)"
+    }
+   },
+   {
+    "claim_en": "The factor e^{it} has modulus 1 for real t",
+    "lhs": "Abs(exp(sqrt(-1)*t))",
+    "rhs": "1",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "a = 2e^{i pi/2} = 2i",
+    "lhs": "2*exp(sqrt(-1)*pi/2)",
+    "rhs": "2*sqrt(-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*I",
+     "rhs": "2*I"
+    }
+   },
+   {
+    "claim_en": "2i(z - i) + i = 2iz + 2 + i",
+    "lhs": "2*sqrt(-1)*(z-sqrt(-1))+sqrt(-1)",
+    "rhs": "2*sqrt(-1)*z+2+sqrt(-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*I*(z - I) + I",
+     "rhs": "2*I*z + 2 + I"
+    }
+   },
+   {
+    "claim_en": "Image of A(1): 2i*1 + 2 + i = 2 + 3i",
+    "lhs": "2*sqrt(-1)*1+2+sqrt(-1)",
+    "rhs": "2+3*sqrt(-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2 + 3*I",
+     "rhs": "2 + 3*I"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 7362,
+  "output_tokens": 27280,
+  "output_tokens_details": {
+   "thinking_tokens": 21567
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.144414,
+ "batch_price": true,
+ "fails": []
+}

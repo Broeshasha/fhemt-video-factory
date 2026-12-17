@@ -1,0 +1,288 @@
+{
+ "id": "MIST-3003-MC-CHEM-033",
+ "job": {
+  "id": "MIST-3003-MC-CHEM-033",
+  "kind": "mistake",
+  "subject": "chem",
+  "batch": "v2/chem_ch02",
+  "module": "3003",
+  "chapter": "chapter_02",
+  "also_modules": [
+   "3013"
+  ],
+  "misconception": "MC-CHEM-033",
+  "quiz_options_using_it": 8,
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "kinetic"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: الفرد المرافق في الثنائية",
+   "en": "Common mistake: the conjugate form in a couple"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "الأساس المرافق لـ CH₃COOH هو CH₃COOH₂⁺"
+    },
+    {
+     "name": "right",
+     "value": "الأساس المرافق لـ CH₃COOH هو CH₃COO⁻"
+    },
+    {
+     "name": "cross_out",
+     "value": "CH₃COOH₂⁺"
+    },
+    {
+     "name": "fix",
+     "value": "CH₃COO⁻"
+    }
+   ],
+   "voice_ar": "هَلْ تَعْرِفُونَ هَذَا الفَخَّ الكَلَاسِيكِيَّ فِي الثُّنَائِيَّاتِ؟",
+   "voice_en": "Do you know this classic trap in acid/base couples?",
+   "caption_ar": "فخ كلاسيكي في الثنائيات",
+   "caption_en": "A classic trap in couples",
+   "source_ids": [
+    "v2/brain/misconceptions/chem.json#MC-CHEM-033",
+    "v2/out/3003/chapter_02/extras.json#q_001"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 4.5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "المرافق يختلف ببروتون واحد فقط"
+     },
+     {
+      "name": "highlight",
+      "value": "ببروتون واحد"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "الفَرْدُ المُرَافِقُ يَخْتَلِفُ عَنِ الأَصْلِ بِبُرُوتُونٍ وَاحِدٍ فَقَطْ.",
+    "voice_en": "The conjugate form differs from the original by exactly one proton.",
+    "caption_ar": "يختلف ببروتون واحد",
+    "caption_en": "It differs by one proton",
+    "source_ids": [
+     "v2/brain/misconceptions/chem.json#MC-CHEM-033"
+    ]
+   },
+   {
+    "seconds": 4.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "الثنائية || حمض || أساس"
+     },
+     {
+      "name": "accent",
+      "value": "حمض"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "وَالثُّنَائِيَّةُ تُكْتَبُ دَائِمًا هَكَذَا: الحَمْضُ أَوَّلًا، ثُمَّ الأَسَاسُ.",
+    "voice_en": "And a couple is always written like this: the acid first, then the base.",
+    "caption_ar": "الثنائية: حمض ثم أساس",
+    "caption_en": "Couple: acid, then base",
+    "source_ids": [
+     "v2/brain/misconceptions/chem.json#MC-CHEM-033",
+     "v2/brain/chem_ch02.json#skill_cards/C-EQ-02"
+    ]
+   },
+   {
+    "seconds": 4.5,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3003/chapter_02/svg/fig_proton.svg"
+     },
+     {
+      "name": "caption",
+      "value": "الحمض يفقد بروتونا"
+     }
+    ],
+    "voice_ar": "الحَمْضُ فَرْدٌ يَفْقِدُ بُرُوتُونًا، وَالأَسَاسُ فَرْدٌ يَكْتَسِبُهُ.",
+    "voice_en": "An acid is a form that loses a proton, and a base is a form that gains it.",
+    "caption_ar": "الحمض يفقد والأساس يكتسب",
+    "caption_en": "Acid loses, base gains",
+    "source_ids": [
+     "v2/brain/chem_ch02.json#skill_cards/C-EQ-02"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "ننزع H⁺ من CH₃COOH فنجد CH₃COO⁻"
+     },
+     {
+      "name": "highlight",
+      "value": "CH₃COO⁻"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "نَنْزِعُ بُرُوتُونًا وَاحِدًا مِنَ الحَمْضِ، فَنَجِدُ أَسَاسَهُ المُرَافِقَ.",
+    "voice_en": "We remove one proton from the acid, and we find its conjugate base.",
+    "caption_ar": "ننزع بروتونا من الحمض",
+    "caption_en": "Remove a proton from the acid",
+    "source_ids": [
+     "v2/out/3003/chapter_02/extras.json#q_001"
+    ]
+   },
+   {
+    "seconds": 5.5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "الحمض المرافق لـ NH₃ هو NH₂⁻"
+     },
+     {
+      "name": "right",
+      "value": "الحمض المرافق لـ NH₃ هو NH₄⁺"
+     },
+     {
+      "name": "cross_out",
+      "value": "NH₂⁻"
+     },
+     {
+      "name": "fix",
+      "value": "NH₄⁺"
+     }
+    ],
+    "voice_ar": "وَالأَسَاسُ يَكْتَسِبُ بُرُوتُونًا، فَحَمْضُهُ المُرَافِقُ يَزِيدُ عَلَيْهِ بُرُوتُونًا وَاحِدًا.",
+    "voice_en": "And a base gains a proton, so its conjugate acid has one more proton.",
+    "caption_ar": "الأساس يكتسب بروتونا",
+    "caption_en": "The base gains a proton",
+    "source_ids": [
+     "v2/out/3003/chapter_02/extras.json#q_e03"
+    ]
+   },
+   {
+    "seconds": 4.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "انزع أو أضف || بروتونا واحدا || فقط"
+     },
+     {
+      "name": "accent",
+      "value": "بروتونا واحدا"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا القَاعِدَةَ: انْزِعُوا أَوْ أَضِيفُوا بُرُوتُونًا وَاحِدًا فَقَطْ.",
+    "voice_en": "Remember the rule: remove or add exactly one proton.",
+    "caption_ar": "بروتون واحد فقط",
+    "caption_en": "Exactly one proton",
+    "source_ids": [
+     "v2/brain/chem_ch02.json#skill_cards/C-EQ-02"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تعلموا بهدوء ووضوح"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِمَزِيدٍ مِنْ دُرُوسِ البَكَالُورْيَا القَصِيرَةِ وَالوَاضِحَةِ.",
+   "voice_en": "Follow Fhemt for more short and clear bac lessons.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": [
+    "v2/brain/misconceptions/chem.json#MC-CHEM-033"
+   ]
+  },
+  "source_ids": [
+   "v2/brain/misconceptions/chem.json#MC-CHEM-033",
+   "v2/brain/chem_ch02.json#skill_cards/C-EQ-02",
+   "v2/out/3003/chapter_02/extras.json#q_001",
+   "v2/out/3003/chapter_02/extras.json#q_e03"
+  ],
+  "math_checks": [],
+  "not_sourced": [
+   "The bac-index count (11 scored questions) was left out to keep the video short and focused on the trap."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 63,
+  "est_seconds": 27,
+  "declared_seconds": 36,
+  "styles_used": [
+   "kinetic",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": []
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4089,
+  "output_tokens": 7480,
+  "output_tokens_details": {
+   "thinking_tokens": 4866
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.042141,
+ "batch_price": true
+}

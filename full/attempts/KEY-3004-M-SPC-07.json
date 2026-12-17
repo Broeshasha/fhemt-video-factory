@@ -1,0 +1,534 @@
+{
+ "id": "KEY-3004-M-SPC-07",
+ "job": {
+  "id": "KEY-3004-M-SPC-07",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_space",
+  "module": "3004",
+  "chapter": "chapter_10",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-SPC-07",
+  "bac_count": 20,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "تمثيل وسيطي لمستقيم",
+   "en": "Parametric line"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "x = 1 + 2t"
+    },
+    {
+     "name": "to",
+     "value": "3 = 1 + 2t"
+    },
+    {
+     "name": "accent",
+     "value": "t"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَعْرِفُ أَنَّ نُقْطَةً تَنْتَمِي إِلَى مُسْتَقِيمٍ فِي الفَضَاءِ؟",
+   "voice_en": "How do we know that a point belongs to a line in space?",
+   "caption_ar": "هل النقطة من المستقيم؟",
+   "caption_en": "Is the point on the line?",
+   "source_ids": [
+    "v2/brain/math_space.json#skill_cards/M-SPC-07"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3004/chapter_10/svg/fig_07_line_param.svg"
+     },
+     {
+      "name": "labels",
+      "value": "النقطة A || شعاع التوجيه || المستقيم"
+     },
+     {
+      "name": "accent_label",
+      "value": "شعاع التوجيه"
+     }
+    ],
+    "voice_ar": "المُسْتَقِيمُ فِي الفَضَاءِ تُحَدِّدُهُ نُقْطَةٌ مِنْهُ وَشُعَاعُ تَوْجِيهٍ، وَنَكْتُبُهُ بِتَمْثِيلٍ وَسِيطِيٍّ.",
+    "voice_en": "A line in space is determined by a point on it and a direction vector, and we write it with a parametric representation.",
+    "caption_ar": "نقطة وشعاع توجيه",
+    "caption_en": "A point and a direction vector",
+    "source_ids": [
+     "v2/brain/math_space.json#skill_cards/M-SPC-07"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "x = x_A + at"
+     },
+     {
+      "name": "to",
+      "value": "x = 1 + 2t"
+     },
+     {
+      "name": "accent",
+      "value": "2t"
+     }
+    ],
+    "voice_ar": "الحُدُودُ الثَّابِتَةُ تُعْطِينَا النُّقْطَةَ، وَمُعَامِلَاتُ تِي تُعْطِينَا شُعَاعَ التَّوْجِيهِ. فِي مِثَالِنَا: إِكْس يُسَاوِي وَاحِدًا زَائِدَ اثْنَيْنِ تِي.",
+    "voice_en": "The constant terms give the point, and the coefficients of t give the direction vector. In our example: x equals 1 plus 2t.",
+    "caption_ar": "الثوابت نقطة، ومعاملات t شعاع",
+    "caption_en": "Constants are the point, coefficients of t are the vector",
+    "source_ids": [
+     "v2/brain/math_space.json#skill_cards/M-SPC-07",
+     "v2/brain/misconceptions/math.json#MC-MATH-307"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "1 + 2t = 3"
+     },
+     {
+      "name": "term",
+      "value": "1"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "t = 1"
+     }
+    ],
+    "voice_ar": "لِنَسْأَلْ: هَلِ النُّقْطَةُ سِي مِنَ المُسْتَقِيمِ دِي؟ مِنْ مُعَادَلَةِ إِكْس نَجِدُ تِي يُسَاوِي وَاحِدًا.",
+    "voice_en": "Let's ask: is the point C on the line D? From the x equation we find t equals 1.",
+    "caption_ar": "هل C(3 ; 0 ; 1) من (D)؟",
+    "caption_en": "Is C(3 ; 0 ; 1) on (D)?",
+    "source_ids": [
+     "v2/brain/math_space.json#skill_cards/M-SPC-07"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "y = -2 + t"
+     },
+     {
+      "name": "to",
+      "value": "-2 + 1 = -1 \\neq 0"
+     },
+     {
+      "name": "accent",
+      "value": "-1 \\neq 0"
+     }
+    ],
+    "voice_ar": "فِي مُعَادَلَةِ إِيغْرِيك: نُعَوِّضُ تِي بِوَاحِدٍ، فَنَجِدُ سَالِبَ وَاحِدٍ، وَهُوَ لَا يُسَاوِي صِفْرًا. إِذَنِ النُّقْطَةُ سِي لَا تَنْتَمِي إِلَى المُسْتَقِيمِ.",
+    "voice_en": "In the y equation: we replace t by 1 and find minus 1, which is not equal to zero. So the point C is not on the line.",
+    "caption_ar": "C لا تنتمي إلى (D)",
+    "caption_en": "C is not on (D)",
+    "source_ids": [
+     "v2/brain/math_space.json#skill_cards/M-SPC-07"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نتحقق من معادلة أو اثنتين فقط"
+     },
+     {
+      "name": "right",
+      "value": "نفس t يحقق المعادلات الثلاث"
+     },
+     {
+      "name": "cross_out",
+      "value": "معادلة أو اثنتين فقط"
+     },
+     {
+      "name": "fix",
+      "value": "نفس t"
+     }
+    ],
+    "voice_ar": "خَطَأٌ شَائِعٌ: أَنْ نَكْتَفِيَ بِمُعَادَلَةٍ أَوِ اثْنَتَيْنِ. الصَّوَابُ: نَفْسُ قِيمَةِ تِي يَجِبُ أَنْ تُحَقِّقَ المُعَادَلَاتِ الثَّلَاثَ.",
+    "voice_en": "A common mistake: being satisfied with one or two equations. The right way: the same value of t must satisfy all three equations.",
+    "caption_ar": "نفس t في المعادلات الثلاث",
+    "caption_en": "The same t in all three equations",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-308"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2016 - علوم تجريبية - الموضوع الأول - التمرين 2"
+     },
+     {
+      "name": "question",
+      "value": "استنتج قيمة t التي تكون من أجلها المسافة AN أصغر ما يمكن، ثم قارن بين القيمة الصغرى للدالة h والمسافة AB."
+     }
+    ],
+    "voice_ar": "هَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا أَلْفَيْنِ وَسِتَّةَ عَشَرَ، عُلُومٌ تَجْرِيبِيَّةٌ، التَّمْرِينُ الثَّانِي.",
+    "voice_en": "This is a real question from the 2016 bac, Experimental Sciences, exercise 2.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "v2/out/3004/chapter_10/practice.json#p_07"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال 3ب"
+     },
+     {
+      "name": "points",
+      "value": "0.75"
+     }
+    ],
+    "voice_ar": "عَلَامَةُ هَذَا السُّؤَالِ صِفْرٌ فَاصِل خَمْسَةٌ وَسَبْعُونَ. المَطْلُوبُ: قِيمَةُ تِي الَّتِي تَجْعَلُ المَسَافَةَ أَصْغَرَ مَا يُمْكِنُ.",
+    "voice_en": "This question is worth 0.75 points. Required: the value of t that makes the distance as small as possible.",
+    "caption_ar": "0.75 نقطة",
+    "caption_en": "0.75 points",
+    "source_ids": [
+     "v2/out/3004/chapter_10/practice.json#p_07"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "h'(t) = 6t - 6 = 0"
+     },
+     {
+      "name": "to",
+      "value": "t = 1"
+     },
+     {
+      "name": "accent",
+      "value": "t = 1"
+     }
+    ],
+    "voice_ar": "المُشْتَقَّةُ سِتَّةُ تِي نَاقِصَ سِتَّةٍ، وَتَنْعَدِمُ عِنْدَ تِي يُسَاوِي وَاحِدًا. فَتَكُونُ القِيمَةُ الصُّغْرَى لِلدَّالَّةِ أَرْبَعَةَ عَشَرَ.",
+    "voice_en": "The derivative is 6t minus 6, and it vanishes at t equals 1. So the minimum value of the function is 14.",
+    "caption_ar": "t = 1 ، القيمة الصغرى 14",
+    "caption_en": "t = 1, minimum value 14",
+    "source_ids": [
+     "v2/out/3004/chapter_10/practice.json#p_07"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "عند t = 1: AB = √14"
+     },
+     {
+      "name": "circle",
+      "value": "AB = √14"
+     }
+    ],
+    "voice_ar": "وَعِنْدَ تِي يُسَاوِي وَاحِدًا تَقَعُ النُّقْطَةُ إِنْ عَلَى بِي، وَالمَسَافَةُ أَ بِي تُسَاوِي جَذْرَ أَرْبَعَةَ عَشَرَ.",
+    "voice_en": "At t equals 1 the point N lands on B, and the distance AB equals the square root of 14.",
+    "caption_ar": "AB = √14",
+    "caption_en": "AB = √14",
+    "source_ids": [
+     "v2/out/3004/chapter_10/practice.json#p_07"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/brain/math_space.json#skill_cards/M-SPC-07",
+   "v2/brain/misconceptions/math.json#MC-MATH-307",
+   "v2/brain/misconceptions/math.json#MC-MATH-308",
+   "v2/out/3004/chapter_10/practice.json#p_07"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "With t = 1, 1 + 2t equals 3 (x equation of the worked example)",
+    "lhs": "1 + 2*1",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "With t = 1, y = -2 + 1 = -1 which is NOT equal to 0",
+    "lhs": "-2 + 1",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "y value at t = 1 equals -1",
+    "lhs": "-2 + 1",
+    "rhs": "-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "h(t) = AN^2 with A(1;0;2) and N(-2+t; 2+t; t) has derivative 6t - 6",
+    "lhs": "diff((t-3)**2 + (t+2)**2 + (t-2)**2, t)",
+    "rhs": "6*t - 6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "h'(t) = 0 when t = 1",
+    "lhs": "6*1 - 6",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "h(1) = 14",
+    "lhs": "(1-3)**2 + (1+2)**2 + (1-2)**2",
+    "rhs": "14",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "N(1) has first coordinate -1 like B",
+    "lhs": "-2 + 1",
+    "rhs": "-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "AB = sqrt(14) with A(1;0;2), B(-1;3;1)",
+    "lhs": "sqrt((-1-1)**2 + (3-0)**2 + (1-2)**2)",
+    "rhs": "sqrt(14)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count (20 scored questions in 9 different years) was left out to keep the video short.",
+   "The exact contents of figure fig_07_line_param are not described in the pack; the labels assume it shows a line, a point and a direction vector."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 6 bac_paper.exam_sheet.header 58 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 154,
+  "est_seconds": 67,
+  "declared_seconds": 71,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "With t = 1, 1 + 2t equals 3 (x equation of the worked example)",
+    "lhs": "1 + 2*1",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3",
+     "rhs": "3"
+    }
+   },
+   {
+    "claim_en": "With t = 1, y = -2 + 1 = -1 which is NOT equal to 0",
+    "lhs": "-2 + 1",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 1)",
+     "lhs": "-1",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "y value at t = 1 equals -1",
+    "lhs": "-2 + 1",
+    "rhs": "-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-1",
+     "rhs": "-1"
+    }
+   },
+   {
+    "claim_en": "h(t) = AN^2 with A(1;0;2) and N(-2+t; 2+t; t) has derivative 6t - 6",
+    "lhs": "diff((t-3)**2 + (t+2)**2 + (t-2)**2, t)",
+    "rhs": "6*t - 6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "6*t - 6",
+     "rhs": "6*t - 6"
+    }
+   },
+   {
+    "claim_en": "h'(t) = 0 when t = 1",
+    "lhs": "6*1 - 6",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "h(1) = 14",
+    "lhs": "(1-3)**2 + (1+2)**2 + (1-2)**2",
+    "rhs": "14",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "14",
+     "rhs": "14"
+    }
+   },
+   {
+    "claim_en": "N(1) has first coordinate -1 like B",
+    "lhs": "-2 + 1",
+    "rhs": "-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-1",
+     "rhs": "-1"
+    }
+   },
+   {
+    "claim_en": "AB = sqrt(14) with A(1;0;2), B(-1;3;1)",
+    "lhs": "sqrt((-1-1)**2 + (3-0)**2 + (1-2)**2)",
+    "rhs": "sqrt(14)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "sqrt(14)",
+     "rhs": "sqrt(14)"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4383,
+  "output_tokens": 17153,
+  "output_tokens_details": {
+   "thinking_tokens": 12572
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.0908,
+ "batch_price": true,
+ "fails": []
+}

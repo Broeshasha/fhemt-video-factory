@@ -1,0 +1,298 @@
+{
+ "id": "MIST-3016-MC-TECH-0013",
+ "job": {
+  "id": "MIST-3016-MC-TECH-0013",
+  "kind": "mistake",
+  "subject": "tech",
+  "batch": "tm/civ_ch04",
+  "module": "3016",
+  "chapter": "chapter_04",
+  "also_modules": [],
+  "misconception": "MC-TECH-0013",
+  "quiz_options_using_it": 6,
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "kinetic"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: قفزة T تحت قوة مركزة",
+   "en": "Common mistake: the jump of T under a point load"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "T مستمر تحت القوة F"
+    },
+    {
+     "name": "right",
+     "value": "T يقفز بمقدار F"
+    },
+    {
+     "name": "cross_out",
+     "value": "مستمر"
+    },
+    {
+     "name": "fix",
+     "value": "يقفز بمقدار F"
+    }
+   ],
+   "voice_ar": "هَلْ يَبْقَى مُنْحَنَى تِي مُتَّصِلًا تَحْتَ قُوَّةٍ مُرَكَّزَةٍ؟",
+   "voice_en": "Does the T diagram stay continuous under a point load?",
+   "caption_ar": "هل يبقى T متصلا؟",
+   "caption_en": "Does T stay continuous?",
+   "source_ids": [
+    "tm/brain/misconceptions/tech.json#MC-TECH-0013"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "T يقفز || الزاوية في Mf"
+     },
+     {
+      "name": "accent",
+      "value": "T يقفز"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "لَا، هَذَا خَطَأٌ شَائِعٌ. الزَّاوِيَةُ مِنْ نَصِيبِ إِمْ إِفْ، أَمَّا تِي فَيَقْفِزُ.",
+    "voice_en": "No, this is a common mistake. The corner belongs to Mf, while T jumps.",
+    "caption_ar": "الزاوية في Mf والقفزة في T",
+    "caption_en": "Corner in Mf, jump in T",
+    "source_ids": [
+     "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-03",
+     "tm/out/3016/chapter_04/extras.json#q_t30"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "يقفز T بمقدار F بالضبط"
+     },
+     {
+      "name": "highlight",
+      "value": "بمقدار F بالضبط"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "تَحْتَ قُوَّةٍ مُرَكَّزَةٍ إِفْ، يَقْفِزُ تِي بِمِقْدَارِ إِفْ بِالضَّبْطِ. لَا أَكْثَرَ وَلَا أَقَلَّ.",
+    "voice_en": "Under a point load F, T jumps by exactly F. No more and no less.",
+    "caption_ar": "القفزة تساوي F بالضبط",
+    "caption_en": "The jump equals exactly F",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0013"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "8 kN || قفزة 12 || −4 kN"
+     },
+     {
+      "name": "accent",
+      "value": "قفزة 12"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "لِنَرَ مِثَالًا. تِي ثَمَانِيَةُ كِيلُو نِيُوتِن، ثُمَّ قَفْزَةٌ بِاثْنَيْ عَشَرَ.",
+    "voice_en": "Let's see an example. T is 8 kN, then a jump of 12.",
+    "caption_ar": "مثال: قوة 12 kN",
+    "caption_en": "Example: a 12 kN load",
+    "source_ids": [
+     "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-03"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "T = 8 − 12 = −4 kN ، وقمة Mf = 16 kN.m"
+     },
+     {
+      "name": "highlight",
+      "value": "−4 kN"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "ثَمَانِيَةٌ نَاقِصَ اثْنَيْ عَشَرَ يُسَاوِي سَالِبَ أَرْبَعَةٍ. وَقِمَّةُ إِمْ إِفْ سِتَّةَ عَشَرَ كِيلُو نِيُوتِن مِتْر.",
+    "voice_en": "Eight minus twelve equals minus four. And the peak of Mf is 16 kN.m.",
+    "caption_ar": "T: من 8 إلى −4",
+    "caption_en": "T: from 8 to −4",
+    "source_ids": [
+     "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-03"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعونا لمزيد من الأخطاء الشائعة"
+    }
+   ],
+   "voice_ar": "تَابِعُونَا لِمَزِيدٍ مِنَ الأَخْطَاءِ الشَّائِعَةِ مَعَ فْهِمْتْ.",
+   "voice_en": "Follow us for more common mistakes with Fhemt.",
+   "caption_ar": "تابعونا",
+   "caption_en": "Follow us",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/misconceptions/tech.json#MC-TECH-0013",
+   "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-03",
+   "tm/out/3016/chapter_04/extras.json#q_t30"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "T after the jump: 8 minus 12 equals -4",
+    "lhs": "8 - 12",
+    "rhs": "-4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version: T stays 8 after the point load (it does not)",
+    "lhs": "8",
+    "rhs": "8 - 12",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Mf at x = 2 equals VA times 2 = 16",
+    "lhs": "8 * 2",
+    "rhs": "16",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 65,
+  "est_seconds": 28,
+  "declared_seconds": 34,
+  "styles_used": [
+   "kinetic",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "T after the jump: 8 minus 12 equals -4",
+    "lhs": "8 - 12",
+    "rhs": "-4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-4",
+     "rhs": "-4"
+    }
+   },
+   {
+    "claim_en": "Wrong version: T stays 8 after the point load (it does not)",
+    "lhs": "8",
+    "rhs": "8 - 12",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 12)",
+     "lhs": "8",
+     "rhs": "-4"
+    }
+   },
+   {
+    "claim_en": "Mf at x = 2 equals VA times 2 = 16",
+    "lhs": "8 * 2",
+    "rhs": "16",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "16",
+     "rhs": "16"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3266,
+  "output_tokens": 5684,
+  "output_tokens_details": {
+   "thinking_tokens": 3516
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.032338,
+ "batch_price": true
+}

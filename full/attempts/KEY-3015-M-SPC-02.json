@@ -1,0 +1,567 @@
+{
+ "id": "KEY-3015-M-SPC-02",
+ "job": {
+  "id": "KEY-3015-M-SPC-02",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch12",
+  "module": "3015",
+  "chapter": "chapter_12",
+  "also_modules": [],
+  "skill": "M-SPC-02",
+  "bac_count": 1,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "whiteboard"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "المسافة وسطح الكرة",
+   "en": "Distance and sphere"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "whiteboard"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "x^2-2ax"
+    },
+    {
+     "name": "to",
+     "value": "(x-a)^2-a^2"
+    },
+    {
+     "name": "accent",
+     "value": "-a^2"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَجِدُ مَرْكَزَ الكُرَةِ مِنْ مُعَادَلَتِهَا؟",
+   "voice_en": "How do we find the centre of a sphere from its equation?",
+   "caption_ar": "كيف نجد المركز؟",
+   "caption_en": "How do we find the centre?",
+   "source_ids": [
+    "tm/brain/tm_ch12.json#skill_cards/M-SPC-02"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "AB = √((x_B − x_A)² + (y_B − y_A)² + (z_B − z_A)²)"
+     },
+     {
+      "name": "highlight",
+      "value": "(x_B − x_A)² + (y_B − y_A)² + (z_B − z_A)²"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "المَسَافَةُ بَيْنَ نُقْطَتَيْنِ أَ وَ بِي: جَذْرُ مَجْمُوعِ مُرَبَّعَاتِ فُرُوقِ الإِحْدَاثِيَّاتِ. وَالمُنْتَصَفُ هُوَ مُتَوَسِّطُ الإِحْدَاثِيَّاتِ.",
+    "voice_en": "The distance between two points A and B: the square root of the sum of the squares of the coordinate differences. The midpoint is the average of the coordinates.",
+    "caption_ar": "المسافة والمنتصف",
+    "caption_en": "Distance and midpoint",
+    "source_ids": [
+     "tm/brain/tm_ch12.json#skill_cards/M-SPC-02"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "AB = (x_B − x_A) + (y_B − y_A) + (z_B − z_A)"
+     },
+     {
+      "name": "right",
+      "value": "AB = √((x_B − x_A)² + (y_B − y_A)² + (z_B − z_A)²)"
+     },
+     {
+      "name": "cross_out",
+      "value": "(x_B − x_A) + (y_B − y_A) + (z_B − z_A)"
+     },
+     {
+      "name": "fix",
+      "value": "√((x_B − x_A)² + (y_B − y_A)² + (z_B − z_A)²)"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: جَمْعُ الفُرُوقِ دُونَ تَرْبِيعٍ. لَا بُدَّ مِنَ التَّرْبِيعِ، ثُمَّ أَخْذِ الجَذْرِ.",
+    "voice_en": "A classic trap: adding the differences without squaring. We must square, then take the square root.",
+    "caption_ar": "لا تنسوا التربيع والجذر",
+    "caption_en": "Don't forget squaring and the root",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-289"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "سطح كرة: (x − a)² + (y − b)² + (z − c)² = r²"
+     },
+     {
+      "name": "highlight",
+      "value": "r²"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "هَذِهِ مُعَادَلَةُ سَطْحِ الكُرَةِ. المَرْكَزُ: أَ، بِي، سِي. وَالطَّرَفُ الثَّانِي هُوَ مُرَبَّعُ نِصْفِ القُطْرِ.",
+    "voice_en": "This is the equation of a sphere. The centre is a, b, c. The right side is the square of the radius.",
+    "caption_ar": "معادلة سطح الكرة",
+    "caption_en": "Equation of a sphere",
+    "source_ids": [
+     "tm/brain/tm_ch12.json#skill_cards/M-SPC-02"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "x^2+y^2+z^2-2x+4z-4=0"
+     },
+     {
+      "name": "to",
+      "value": "(x-1)^2-1+y^2+(z+2)^2-4-4=0"
+     },
+     {
+      "name": "accent",
+      "value": "(x-1)^2"
+     }
+    ],
+    "voice_ar": "لِنَأْخُذْ مِثَالًا: نُرِيدُ مَرْكَزَ الكُرَةِ وَنِصْفَ قُطْرِهَا. نُكْمِلُ المُرَبَّعَ فِي إِكْس، ثُمَّ فِي زِدْ.",
+    "voice_en": "Let's take an example: we want the centre and radius. We complete the square in x, then in z.",
+    "caption_ar": "نكمل المربعات",
+    "caption_en": "We complete the squares",
+    "source_ids": [
+     "tm/brain/tm_ch12.json#skill_cards/M-SPC-02"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "(x-1)^2+y^2+(z+2)^2-9=0"
+     },
+     {
+      "name": "term",
+      "value": "-9"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "(x-1)^2+y^2+(z+2)^2=9"
+     }
+    ],
+    "voice_ar": "نَجْمَعُ الثَّوَابِتَ: نَاقِص وَاحِدٍ، نَاقِص أَرْبَعَةٍ، نَاقِص أَرْبَعَةٍ، يُسَاوِي نَاقِص تِسْعَةٍ. نَنْقُلُهَا إِلَى الطَّرَفِ الثَّانِي.",
+    "voice_en": "We add the constants: minus one, minus four, minus four, equals minus nine. We move it to the other side.",
+    "caption_ar": "نجمع الثوابت وننقلها",
+    "caption_en": "We add the constants and move them",
+    "source_ids": [
+     "tm/brain/tm_ch12.json#skill_cards/M-SPC-02"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "(x − 1)² + y² + (z + 2)² = 9 = 3²"
+     },
+     {
+      "name": "highlight",
+      "value": "3²"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "التِّسْعَةُ هِيَ ثَلَاثَةٌ تَرْبِيع. إِذَنِ المَرْكَزُ: وَاحِد، صِفْر، نَاقِص اِثْنَيْنِ، وَنِصْفُ القُطْرِ ثَلَاثَةٌ. وَهَذَا هُوَ الجَوَابُ.",
+    "voice_en": "Nine is three squared. So the centre is one, zero, minus two, and the radius is three. That is the answer.",
+    "caption_ar": "المركز Ω(1 ; 0 ; −2) و r = 3",
+    "caption_en": "Centre Ω(1 ; 0 ; −2) and r = 3",
+    "source_ids": [
+     "tm/brain/tm_ch12.json#skill_cards/M-SPC-02"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "(z + 2)² ⟹ المركز (1 ; 0 ; 2)"
+     },
+     {
+      "name": "right",
+      "value": "(z + 2)² ⟹ المركز (1 ; 0 ; −2)"
+     },
+     {
+      "name": "cross_out",
+      "value": "(1 ; 0 ; 2)"
+     },
+     {
+      "name": "fix",
+      "value": "(1 ; 0 ; −2)"
+     }
+    ],
+    "voice_ar": "اِنْتَبِهُوا لِلْإِشَارَةِ! فِي القَوْسِ زِدْ زَائِد اِثْنَيْنِ، إِذَنْ إِحْدَاثِيَّةُ المَرْكَزِ نَاقِص اِثْنَيْنِ.",
+    "voice_en": "Watch the sign! In the bracket z plus two, so the centre's coordinate is minus two.",
+    "caption_ar": "إشارة المركز عكس القوس",
+    "caption_en": "The centre's sign is opposite to the bracket",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-290"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "r^2=9"
+     },
+     {
+      "name": "to",
+      "value": "r=3"
+     },
+     {
+      "name": "accent",
+      "value": "r=3"
+     }
+    ],
+    "voice_ar": "وَانْتَبِهُوا: تِسْعَةٌ هِيَ مُرَبَّعُ نِصْفِ القُطْرِ، لَا نِصْفُ القُطْرِ نَفْسُهُ. نِصْفُ القُطْرِ هُوَ الجَذْرُ: ثَلَاثَةٌ.",
+    "voice_en": "Careful: nine is the square of the radius, not the radius itself. The radius is the square root: three.",
+    "caption_ar": "التسعة هي r²، لا r",
+    "caption_en": "Nine is r², not r",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-290",
+     "tm/brain/tm_ch12.json#skill_cards/M-SPC-02"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3015/chapter_12/svg/fig_13_sphere_plane.svg"
+     },
+     {
+      "name": "caption",
+      "value": "الكرة: مركز ونصف قطر"
+     }
+    ],
+    "voice_ar": "هَكَذَا نَقْرَأُ الكُرَةَ: المَرْكَزُ مِنَ القَوْسَيْنِ، وَنِصْفُ القُطْرِ مِنَ الجَذْرِ.",
+    "voice_en": "This is how we read a sphere: the centre from the brackets, the radius from the root.",
+    "caption_ar": "المركز من الأقواس",
+    "caption_en": "The centre from the brackets",
+    "source_ids": [
+     "tm/brain/tm_ch12.json#skill_cards/M-SPC-02"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4.5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "And now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/tm_ch12.json#skill_cards/M-SPC-02",
+   "tm/brain/misconceptions/math.json#MC-MATH-289",
+   "tm/brain/misconceptions/math.json#MC-MATH-290"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "x^2 - 2ax = (x - a)^2 - a^2",
+    "lhs": "x**2 - 2*a*x",
+    "rhs": "(x - a)**2 - a**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Completing the squares of the worked example gives an expression equal to the original left side",
+    "lhs": "(x - 1)**2 - 1 + y**2 + (z + 2)**2 - 4 - 4",
+    "rhs": "x**2 + y**2 + z**2 - 2*x + 4*z - 4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The constants -1 - 4 - 4 add up to -9",
+    "lhs": "-1 - 4 - 4",
+    "rhs": "-9",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(x-1)^2 + y^2 + (z+2)^2 - 9 equals the original left side",
+    "lhs": "(x - 1)**2 + y**2 + (z + 2)**2 - 9",
+    "rhs": "x**2 + y**2 + z**2 - 2*x + 4*z - 4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "9 = 3^2",
+    "lhs": "9",
+    "rhs": "3**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The radius is the square root of 9, i.e. 3",
+    "lhs": "sqrt(9)",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "z + 2 = z - (-2), so the centre coordinate is -2",
+    "lhs": "z + 2",
+    "rhs": "z - (-2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong reading: z + 2 is NOT z - 2 (centre coordinate +2 is wrong)",
+    "lhs": "z + 2",
+    "rhs": "z - 2",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong distance: adding the differences without squaring is NOT the square root of the sum of squares",
+    "lhs": "a + b + c",
+    "rhs": "sqrt(a**2 + b**2 + c**2)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The wrong centre (1 ; 0 ; 2) is an illustration of the sign-reversal mistake of MC-MATH-290; the pack gives no numbers for that mistake.",
+   "The bac count for M-SPC-02 (1 scored question, 2018) was not used in this video.",
+   "No numeric example of the distance or midpoint formulas is in the pack, so none is shown.",
+   "The figure fig_13_sphere_plane is used as a generic sphere illustration; the pack gives only its file name."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 6 caption_ar 10 words"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 137,
+  "est_seconds": 60,
+  "declared_seconds": 67,
+  "styles_used": [
+   "math_motion",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "x^2 - 2ax = (x - a)^2 - a^2",
+    "lhs": "x**2 - 2*a*x",
+    "rhs": "(x - a)**2 - a**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-2*a*x + x**2",
+     "rhs": "-a**2 + (-a + x)**2"
+    }
+   },
+   {
+    "claim_en": "Completing the squares of the worked example gives an expression equal to the original left side",
+    "lhs": "(x - 1)**2 - 1 + y**2 + (z + 2)**2 - 4 - 4",
+    "rhs": "x**2 + y**2 + z**2 - 2*x + 4*z - 4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "y**2 + (x - 1)**2 + (z + 2)**2 - 9",
+     "rhs": "x**2 - 2*x + y**2 + z**2 + 4*z - 4"
+    }
+   },
+   {
+    "claim_en": "The constants -1 - 4 - 4 add up to -9",
+    "lhs": "-1 - 4 - 4",
+    "rhs": "-9",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-9",
+     "rhs": "-9"
+    }
+   },
+   {
+    "claim_en": "(x-1)^2 + y^2 + (z+2)^2 - 9 equals the original left side",
+    "lhs": "(x - 1)**2 + y**2 + (z + 2)**2 - 9",
+    "rhs": "x**2 + y**2 + z**2 - 2*x + 4*z - 4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "y**2 + (x - 1)**2 + (z + 2)**2 - 9",
+     "rhs": "x**2 - 2*x + y**2 + z**2 + 4*z - 4"
+    }
+   },
+   {
+    "claim_en": "9 = 3^2",
+    "lhs": "9",
+    "rhs": "3**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "9",
+     "rhs": "9"
+    }
+   },
+   {
+    "claim_en": "The radius is the square root of 9, i.e. 3",
+    "lhs": "sqrt(9)",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3",
+     "rhs": "3"
+    }
+   },
+   {
+    "claim_en": "z + 2 = z - (-2), so the centre coordinate is -2",
+    "lhs": "z + 2",
+    "rhs": "z - (-2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "z + 2",
+     "rhs": "z + 2"
+    }
+   },
+   {
+    "claim_en": "Wrong reading: z + 2 is NOT z - 2 (centre coordinate +2 is wrong)",
+    "lhs": "z + 2",
+    "rhs": "z - 2",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 4)",
+     "lhs": "z + 2",
+     "rhs": "z - 2"
+    }
+   },
+   {
+    "claim_en": "Wrong distance: adding the differences without squaring is NOT the square root of the sum of squares",
+    "lhs": "a + b + c",
+    "rhs": "sqrt(a**2 + b**2 + c**2)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "a + b + c",
+     "rhs": "sqrt(a**2 + b**2 + c**2)"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2908,
+  "output_tokens": 19135,
+  "output_tokens_details": {
+   "thinking_tokens": 14223
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.099235,
+ "batch_price": true,
+ "fails": []
+}

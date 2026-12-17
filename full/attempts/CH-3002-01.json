@@ -1,0 +1,513 @@
+{
+ "id": "CH-3002-01",
+ "job": {
+  "id": "CH-3002-01",
+  "kind": "chapter",
+  "subject": "phy",
+  "batch": "v2/phy_ch01",
+  "module": "3002",
+  "chapter": "chapter_01",
+  "also_modules": [
+   "3012"
+  ],
+  "example_skill": "P-NUC-04",
+  "styles": [
+   "whiteboard",
+   "big_numbers",
+   "kinetic"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   120
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "التحولات النووية في دقيقتين",
+   "en": "Nuclear changes in 2 minutes"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "whiteboard",
+   "big_numbers",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "whiteboard.marker_highlight",
+   "params": [
+    {
+     "name": "text",
+     "value": "كم يبقى من الأنوية عند t = τ؟"
+    },
+    {
+     "name": "highlight",
+     "value": "t = τ"
+    },
+    {
+     "name": "mark",
+     "value": "circle"
+    }
+   ],
+   "voice_ar": "كَمْ يَبْقَى مِنَ الأَنْوِيَةِ عِنْدَ الزَّمَنِ تُو؟",
+   "voice_en": "How much of the nuclei remains at the time tau?",
+   "caption_ar": "كم يبقى عند τ؟",
+   "caption_en": "How much is left at tau?",
+   "source_ids": [
+    "v2/brain/phy_ch01.json#skill_cards/P-NUC-04"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7.5,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3002/chapter_01/svg/ch01_nucleus.svg"
+     },
+     {
+      "name": "labels",
+      "value": "Z : البروتونات || A : النويات || N = A − Z : النيترونات"
+     },
+     {
+      "name": "accent_label",
+      "value": "N = A − Z : النيترونات"
+     }
+    ],
+    "voice_ar": "فِي رَمْزِ النَّوَاةِ، زِدْ عَدَدُ البُرُوتُونَاتِ، وَأَ عَدَدُ النُّوَيَّاتِ. أَمَّا النِّيتْرُونَاتُ فَعَدَدُهَا إِنْ يُسَاوِي أَ نَاقِصَ زِدْ.",
+    "voice_en": "In the nucleus symbol, Z is the number of protons and A the number of nucleons. The neutrons number N = A − Z.",
+    "caption_ar": "تركيب النواة",
+    "caption_en": "Inside the nucleus",
+    "source_ids": [
+     "v2/brain/phy_ch01.json#skill_cards/P-NUC-01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "α || β− || β+ || γ || A و Z محفوظان"
+     },
+     {
+      "name": "accent",
+      "value": "A و Z محفوظان"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "النَّوَاةُ غَيْرُ المُسْتَقِرَّةِ تَتَفَكَّكُ: أَلْفَا، أَوْ بِيتَا، أَوْ غَامَا. وَفِي كُلِّ مُعَادَلَةٍ يَنْحَفِظُ مَجْمُوعُ أَ وَمَجْمُوعُ زِدْ.",
+    "voice_en": "An unstable nucleus decays: alpha, beta or gamma. In every equation the sum of A and the sum of Z are conserved.",
+    "caption_ar": "التفككات وقانونا صودي",
+    "caption_en": "Decays and Soddy's laws",
+    "source_ids": [
+     "v2/brain/phy_ch01.json#skill_cards/P-NUC-02",
+     "v2/brain/phy_ch01.json#skill_cards/P-NUC-03"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3002/chapter_01/svg/ch01_decay.svg"
+     },
+     {
+      "name": "caption",
+      "value": "قانون التناقص N(t)"
+     }
+    ],
+    "voice_ar": "التَّفَكُّكُ تِلْقَائِيٌّ وَعَشْوَائِيٌّ، لَا تُؤَثِّرُ فِيهِ الحَرَارَةُ. القَانُونُ: إِنْ تِي يُسَاوِي إِنْ صِفْر إِ أُسْ سَالِبِ لَامْدَا تِي.",
+    "voice_en": "Decay is spontaneous and random; temperature does not affect it. The law: N(t) = N₀ e^(−λt).",
+    "caption_ar": "قانون التناقص",
+    "caption_en": "The decay law",
+    "source_ids": [
+     "v2/brain/phy_ch01.json#skill_cards/P-NUC-04"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "big_numbers.count_up",
+    "params": [
+     {
+      "name": "value",
+      "value": "500"
+     },
+     {
+      "name": "label",
+      "value": "ثانية، وهذه قيمة τ"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: لَامْدَا تُسَاوِي اثْنَيْنِ ضَرْبَ عَشَرَةٍ أُسْ سَالِبِ ثَلَاثَةٍ. إِذَنْ تُو يُسَاوِي وَاحِدًا عَلَى لَامْدَا، أَيْ خَمْسُمِائَةِ ثَانِيَةٍ.",
+    "voice_en": "Example: λ = 2 × 10⁻³. So τ = 1/λ, which is 500 seconds.",
+    "caption_ar": "τ = 500 s",
+    "caption_en": "tau = 500 s",
+    "source_ids": [
+     "v2/brain/phy_ch01.json#skill_cards/P-NUC-04"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "N(τ)/N₀ = e^{−1} ≈ 0,37"
+     },
+     {
+      "name": "highlight",
+      "value": "0,37"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "وَعِنْدَ تُو، النِّسْبَةُ المُتَبَقِّيَةُ تُسَاوِي إِ أُسْ سَالِبِ وَاحِدٍ، أَيْ نَحْوَ سَبْعَةٍ وَثَلَاثِينَ بِالمِائَةِ.",
+    "voice_en": "At tau, the remaining fraction is e^(−1), about 37 %.",
+    "caption_ar": "يبقى 37 %",
+    "caption_en": "37 % remains",
+    "source_ids": [
+     "v2/brain/phy_ch01.json#skill_cards/P-NUC-04"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "t½ = ln 2 / λ || A = λN || بالبكريل Bq"
+     },
+     {
+      "name": "accent",
+      "value": "A = λN"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "زَمَنُ نِصْفِ العُمُرِ هُوَ زَمَنُ تَفَكُّكِ نِصْفِ الأَنْوِيَةِ. وَالنَّشَاطُ أَ يُسَاوِي لَامْدَا ضَرْبَ إِنْ، بِالبِيكْرِيلِ.",
+    "voice_en": "Half-life is the time for half of the nuclei to decay. Activity A equals λ times N, in becquerel.",
+    "caption_ar": "نصف العمر والنشاط",
+    "caption_en": "Half-life and activity",
+    "source_ids": [
+     "v2/brain/phy_ch01.json#skill_cards/P-NUC-05",
+     "v2/brain/phy_ch01.json#skill_cards/P-NUC-06"
+    ]
+   },
+   {
+    "seconds": 5.5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "فقدت p % ← بقي (100 − p) %"
+     },
+     {
+      "name": "highlight",
+      "value": "(100 − p) %"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "فِي التَّأْرِيخِ، إِذَا فَقَدَتِ العَيِّنَةُ نِسْبَةً مِنْ أَنْوِيَتِهَا، فَالبَاقِي مِائَةٌ نَاقِصَ تِلْكَ النِّسْبَةِ.",
+    "voice_en": "In dating, if the sample lost a percentage of its nuclei, what remains is one hundred minus that percentage.",
+    "caption_ar": "التأريخ: انتبهوا لما بقي",
+    "caption_en": "Dating: watch what remains",
+    "source_ids": [
+     "v2/brain/phy_ch01.json#skill_cards/P-NUC-07"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3002/chapter_01/svg/ch01_aston.svg"
+     },
+     {
+      "name": "caption",
+      "value": "الأكثر استقرارا قرب الحديد"
+     }
+    ],
+    "voice_ar": "النَّوَاةُ أَخَفُّ مِنْ مَجْمُوعِ نُوَيَّاتِهَا، وَفَرْقُ الكُتْلَةِ يُكَافِئُ طَاقَةَ الرَّبْطِ. أَكْبَرُ طَاقَةِ رَبْطٍ لِكُلِّ نُوَيَّةٍ قُرْبَ الحَدِيدِ.",
+    "voice_en": "A nucleus is lighter than its separate nucleons, and the mass difference is equivalent to the binding energy. The largest binding energy per nucleon is near iron.",
+    "caption_ar": "طاقة الربط ومنحنى أستون",
+    "caption_en": "Binding energy and the Aston curve",
+    "source_ids": [
+     "v2/brain/phy_ch01.json#skill_cards/P-NUC-08",
+     "v2/brain/phy_ch01.json#skill_cards/P-NUC-09"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "انشطار: تنقسم نواة ثقيلة || اندماج: تتحد نواتان خفيفتان || لكل نوية: الاندماج أكثر تحريرا"
+     },
+     {
+      "name": "accent",
+      "value": "لكل نوية: الاندماج أكثر تحريرا"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "الِانْشِطَارُ يَقْسِمُ نَوَاةً ثَقِيلَةً، وَالِانْدِمَاجُ يَجْمَعُ نَوَاتَيْنِ خَفِيفَتَيْنِ، كَمَا فِي الشَّمْسِ. وَلِكُلِّ نُوَيَّةٍ، الِانْدِمَاجُ يُحَرِّرُ أَكْثَرَ.",
+    "voice_en": "Fission splits a heavy nucleus; fusion joins two light nuclei, as in the Sun. Per nucleon, fusion releases more.",
+    "caption_ar": "الانشطار والاندماج",
+    "caption_en": "Fission and fusion",
+    "source_ids": [
+     "v2/brain/phy_ch01.json#skill_cards/P-NUC-10",
+     "v2/brain/phy_ch01.json#skill_cards/P-NUC-11"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "big_numbers.count_up",
+    "params": [
+     {
+      "name": "value",
+      "value": "57"
+     },
+     {
+      "name": "label",
+      "value": "سؤال عن قانون التناقص (2008-2026)"
+     }
+    ],
+    "voice_ar": "فِي فَهْرَسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ، سَبْعَةٌ وَخَمْسُونَ سُؤَالًا مُنَقَّطًا عَنْ قَانُونِ التَّنَاقُصِ، مِنْ أَلْفَيْنِ وَثَمَانِيَةٍ إِلَى أَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ.",
+    "voice_en": "In our index of real bac papers, 57 scored questions on the decay law, from 2008 to 2026.",
+    "caption_ar": "57 سؤالا منقطا في فهرسنا",
+    "caption_en": "57 scored questions in our index",
+    "source_ids": [
+     "v2/brain/phy/bac_steps.json#3002/count/P-NUC-04"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 3.5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ، وَلْنَتَعَلَّمْ خُطْوَةً خُطْوَةً.",
+   "voice_en": "Follow Fhemt, and let's learn step by step.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/brain/phy_ch01.json#skill_cards/P-NUC-01",
+   "v2/brain/phy_ch01.json#skill_cards/P-NUC-02",
+   "v2/brain/phy_ch01.json#skill_cards/P-NUC-03",
+   "v2/brain/phy_ch01.json#skill_cards/P-NUC-04",
+   "v2/brain/phy_ch01.json#skill_cards/P-NUC-05",
+   "v2/brain/phy_ch01.json#skill_cards/P-NUC-06",
+   "v2/brain/phy_ch01.json#skill_cards/P-NUC-07",
+   "v2/brain/phy_ch01.json#skill_cards/P-NUC-08",
+   "v2/brain/phy_ch01.json#skill_cards/P-NUC-09",
+   "v2/brain/phy_ch01.json#skill_cards/P-NUC-10",
+   "v2/brain/phy_ch01.json#skill_cards/P-NUC-11",
+   "v2/brain/phy/bac_steps.json#3002/count/P-NUC-04"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "At t = tau = 1/lambda the remaining fraction N(tau)/N0 equals e^(-1)",
+    "lhs": "N0*exp(-lam*(1/lam))/N0",
+    "rhs": "exp(-1)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "tau = 1/(2 x 10^-3) = 500 s",
+    "lhs": "1/(2*Rational(1,1000))",
+    "rhs": "500",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "e^(-1) is about 0.37",
+    "lhs": "exp(-1)",
+    "rhs": "0.37",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005
+   },
+   {
+    "claim_en": "Activity A = -dN/dt = lambda N for N = N0 e^(-lambda t)",
+    "lhs": "-diff(N0*exp(-lam*t), t)",
+    "rhs": "lam*N0*exp(-lam*t)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "t_half = ln2/lambda equals ln2 times tau, with tau = 1/lambda",
+    "lhs": "log(2)/lam",
+    "rhs": "log(2)*(1/lam)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "ln 2 is about 0.693",
+    "lhs": "log(2)",
+    "rhs": "0.693",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.001
+   }
+  ],
+  "not_sourced": [
+   "The pack has no real bac item for this chapter, so no bac question is quoted.",
+   "Only one worked example (decay law) is in the pack; the other skills are given as key ideas only.",
+   "The dating formula t = (1/λ) ln(N₀/N) and the half-life count rule N₀/2ⁿ are not shown, to keep scenes short.",
+   "The pack gives temperature or pressure; the voice line mentions temperature only for brevity."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 176,
+  "est_seconds": 77,
+  "declared_seconds": 83,
+  "styles_used": [
+   "big_numbers",
+   "kinetic",
+   "whiteboard"
+  ],
+  "sympy": [
+   {
+    "claim_en": "At t = tau = 1/lambda the remaining fraction N(tau)/N0 equals e^(-1)",
+    "lhs": "N0*exp(-lam*(1/lam))/N0",
+    "rhs": "exp(-1)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "exp(-1)",
+     "rhs": "exp(-1)"
+    }
+   },
+   {
+    "claim_en": "tau = 1/(2 x 10^-3) = 500 s",
+    "lhs": "1/(2*Rational(1,1000))",
+    "rhs": "500",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "500",
+     "rhs": "500"
+    }
+   },
+   {
+    "claim_en": "e^(-1) is about 0.37",
+    "lhs": "exp(-1)",
+    "rhs": "0.37",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.005 (|diff| = 0.00212)",
+     "lhs": "exp(-1)",
+     "rhs": "0.370000000000000"
+    }
+   },
+   {
+    "claim_en": "Activity A = -dN/dt = lambda N for N = N0 e^(-lambda t)",
+    "lhs": "-diff(N0*exp(-lam*t), t)",
+    "rhs": "lam*N0*exp(-lam*t)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "N0*lam*exp(-lam*t)",
+     "rhs": "N0*lam*exp(-lam*t)"
+    }
+   },
+   {
+    "claim_en": "t_half = ln2/lambda equals ln2 times tau, with tau = 1/lambda",
+    "lhs": "log(2)/lam",
+    "rhs": "log(2)*(1/lam)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "log(2)/lam",
+     "rhs": "log(2)/lam"
+    }
+   },
+   {
+    "claim_en": "ln 2 is about 0.693",
+    "lhs": "log(2)",
+    "rhs": "0.693",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.001,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.001 (|diff| = 0.000147)",
+     "lhs": "log(2)",
+     "rhs": "0.693000000000000"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 7509,
+  "output_tokens": 17551,
+  "output_tokens_details": {
+   "thinking_tokens": 12215
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.095916,
+ "batch_price": true,
+ "fails": []
+}

@@ -1,0 +1,363 @@
+{
+ "id": "MIST-3015-MC-MATH-337",
+ "job": {
+  "id": "MIST-3015-MC-MATH-337",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "tm/tm_ch07",
+  "module": "3015",
+  "chapter": "chapter_07",
+  "also_modules": [],
+  "misconception": "MC-MATH-337",
+  "quiz_options_using_it": 14,
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: موقع الدورة في بواقي القوى",
+   "en": "Common mistake: the place in the cycle for remainders of powers"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "n = pk + r ⇒ aⁿ ≡ a^{r+1}"
+    },
+    {
+     "name": "right",
+     "value": "n = pk + r ⇒ aⁿ ≡ a^r"
+    },
+    {
+     "name": "cross_out",
+     "value": "a^{r+1}"
+    },
+    {
+     "name": "fix",
+     "value": "a^r"
+    }
+   ],
+   "voice_ar": "هَلْ تَعْرِفُونَ أَيْنَ يَقَعُ الخَطَأُ الكَلَاسِيكِيُّ فِي بَوَاقِي القُوَى؟",
+   "voice_en": "Do you know where the classic mistake is in remainders of powers?",
+   "caption_ar": "أين الخطأ الكلاسيكي؟",
+   "caption_en": "Where is the classic mistake?",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-337"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "نختزل الأس || بترديد p || لا بترديد m"
+     },
+     {
+      "name": "accent",
+      "value": "بترديد p"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "نَخْتَزِلُ الأُسَّ بِتَرْدِيدِ الدَّوْرِ، لَا بِتَرْدِيدِ المِقْيَاسِ.",
+    "voice_en": "We reduce the exponent modulo the period, not modulo the modulus.",
+    "caption_ar": "الأس بترديد الدور",
+    "caption_en": "Exponent modulo the period",
+    "source_ids": [
+     "tm/brain/tm_ch07.json#skill_cards/M-ARI-05"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "n = pk + r"
+     },
+     {
+      "name": "to",
+      "value": "a^{n} \\equiv a^{r} \\; [m]"
+     },
+     {
+      "name": "accent",
+      "value": "a^{r}"
+     }
+    ],
+    "voice_ar": "نَكْتُبُ الأُسَّ عَلَى شَكْلِ دَوْرَاتٍ كَامِلَةٍ زَائِدَ بَاقٍ. فَيَبْقَى البَاقِي وَحْدَهُ.",
+    "voice_en": "We write the exponent as complete cycles plus a remainder. Only the remainder stays.",
+    "caption_ar": "دورات كاملة زائد باق",
+    "caption_en": "Full cycles plus a remainder",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-337"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "3^{2026} = (3^{6})^{337} \\times 3^{4}"
+     },
+     {
+      "name": "cancel",
+      "value": "(3^{6})^{337}"
+     },
+     {
+      "name": "result",
+      "value": "3^{4} = 81 \\equiv 4 \\; [7]"
+     }
+    ],
+    "voice_ar": "فِي المِثَالِ، دَوْرُ القُوَى سِتَّةٌ، وَالقُوَّةُ السَّادِسَةُ تُوَافِقُ وَاحِدًا. فَتَبْقَى القُوَّةُ الرَّابِعَةُ، وَالبَاقِي أَرْبَعَةٌ.",
+    "voice_en": "In the example the period is six, and the sixth power is congruent to one. So the fourth power stays, and the remainder is four.",
+    "caption_ar": "الدور 6، فالباقي 4",
+    "caption_en": "Period 6, so the remainder is 4",
+    "source_ids": [
+     "tm/brain/tm_ch07.json#skill_cards/M-ARI-05"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "اكتبوا الأس || على الشكل pk + r || ثم احسبوا aʳ"
+     },
+     {
+      "name": "accent",
+      "value": "على الشكل pk + r"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: اكْتُبُوا الأُسَّ عَلَى شَكْلِ دَوْرَةٍ وَبَاقٍ، ثُمَّ احْسُبُوا القُوَّةَ الصَّغِيرَةَ.",
+    "voice_en": "Remember: write the exponent as a cycle and a remainder, then compute the small power.",
+    "caption_ar": "اكتبوا الأس pk + r",
+    "caption_en": "Write the exponent as pk + r",
+    "source_ids": [
+     "tm/brain/tm_ch07.json#skill_cards/M-ARI-05"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "المزيد من الأخطاء الشائعة"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِلمَزِيدِ مِنَ الأَخْطَاءِ الشَّائِعَةِ.",
+   "voice_en": "Follow Fhemt for more common mistakes.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/misconceptions/math.json#MC-MATH-337",
+   "tm/brain/tm_ch07.json#skill_cards/M-ARI-05"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "2026 = 6 x 337 + 4",
+    "lhs": "2026",
+    "rhs": "6*337+4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "3^2026 = (3^6)^337 x 3^4",
+    "lhs": "3**2026",
+    "rhs": "(3**6)**337*3**4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "3^4 = 81",
+    "lhs": "3**4",
+    "rhs": "81",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "81 is congruent to 4 mod 7, i.e. 81 - 4 = 7 x 11",
+    "lhs": "81-4",
+    "rhs": "7*11",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "3^6 is congruent to 1 mod 7, i.e. 3^6 - 1 = 7 x 104",
+    "lhs": "3**6-1",
+    "rhs": "7*104",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong move a^(r+1) is not equal to a^r",
+    "lhs": "a**(r+1)",
+    "rhs": "a**r",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 58,
+  "est_seconds": 25,
+  "declared_seconds": 35,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "2026 = 6 x 337 + 4",
+    "lhs": "2026",
+    "rhs": "6*337+4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2026",
+     "rhs": "2026"
+    }
+   },
+   {
+    "claim_en": "3^2026 = (3^6)^337 x 3^4",
+    "lhs": "3**2026",
+    "rhs": "(3**6)**337*3**4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4442854207072443901960636563380096259151981145392246616530184491744554981237737829360783025050283748945642801609343834663638145929655544908638428942771947985747360478325048730619338829015101825334195078846228381089652539162844595566140771073443222228683927389071911475543878408716631774847046201363925148606547544321314574173684699504153181607847918515172793283440955738266441936039820439807391305180131405947311149888961904648362619784185997343897262688463235105789999413673894209436766069398863808964142480067588575550360321436287215159263533063630261937198806702710756765856515922355303694837577398134926672172876785727206357707892873736599603918369786138838848071379182416550961769400632124154716182145772921038163661326124884059845560264305661801933242581795592107672831767010946336997478067246995762047576392314524997930905566045734206979766278094415450446934555222684626193026944580954232954390016433471426078662613799445694408030409561223159296845388520588329",
+     "rhs": "4442854207072443901960636563380096259151981145392246616530184491744554981237737829360783025050283748945642801609343834663638145929655544908638428942771947985747360478325048730619338829015101825334195078846228381089652539162844595566140771073443222228683927389071911475543878408716631774847046201363925148606547544321314574173684699504153181607847918515172793283440955738266441936039820439807391305180131405947311149888961904648362619784185997343897262688463235105789999413673894209436766069398863808964142480067588575550360321436287215159263533063630261937198806702710756765856515922355303694837577398134926672172876785727206357707892873736599603918369786138838848071379182416550961769400632124154716182145772921038163661326124884059845560264305661801933242581795592107672831767010946336997478067246995762047576392314524997930905566045734206979766278094415450446934555222684626193026944580954232954390016433471426078662613799445694408030409561223159296845388520588329"
+    }
+   },
+   {
+    "claim_en": "3^4 = 81",
+    "lhs": "3**4",
+    "rhs": "81",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "81",
+     "rhs": "81"
+    }
+   },
+   {
+    "claim_en": "81 is congruent to 4 mod 7, i.e. 81 - 4 = 7 x 11",
+    "lhs": "81-4",
+    "rhs": "7*11",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "77",
+     "rhs": "77"
+    }
+   },
+   {
+    "claim_en": "3^6 is congruent to 1 mod 7, i.e. 3^6 - 1 = 7 x 104",
+    "lhs": "3**6-1",
+    "rhs": "7*104",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "728",
+     "rhs": "728"
+    }
+   },
+   {
+    "claim_en": "The wrong move a^(r+1) is not equal to a^r",
+    "lhs": "a**(r+1)",
+    "rhs": "a**r",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "a**(r + 1)",
+     "rhs": "a**r"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2826,
+  "output_tokens": 6083,
+  "output_tokens_details": {
+   "thinking_tokens": 3667
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.033893,
+ "batch_price": true,
+ "fails": []
+}

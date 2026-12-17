@@ -1,0 +1,659 @@
+{
+ "id": "KEY-3004-M-CPLX-08",
+ "job": {
+  "id": "KEY-3004-M-CPLX-08",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_cplx",
+  "module": "3004",
+  "chapter": "chapter_08",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-CPLX-08",
+  "bac_count": 33,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "التفسير الهندسي للأعداد المركبة",
+   "en": "Geometric meaning of complex numbers"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "L = \\frac{z_C - z_A}{z_B - z_A}"
+    },
+    {
+     "name": "to",
+     "value": "|L| = \\frac{AC}{AB}"
+    },
+    {
+     "name": "accent",
+     "value": "\\frac{AC}{AB}"
+    }
+   ],
+   "voice_ar": "هَلْ يَكْفِي عَدَدٌ وَاحِدٌ لِمَعْرِفَةِ طَبِيعَةِ مُثَلَّثٍ؟",
+   "voice_en": "Is one number enough to know the nature of a triangle?",
+   "caption_ar": "عدد واحد يكشف المثلث",
+   "caption_en": "One number reveals the triangle",
+   "source_ids": [
+    "v2/brain/math_cplx.json#skill_cards/M-CPLX-08"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8.5,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "اقرأ الطويلة والعمدة كليهما"
+     },
+     {
+      "name": "circle",
+      "value": "الطويلة والعمدة"
+     }
+    ],
+    "voice_ar": "لِنَحْسُبِ النِّسْبَةَ إِلْ، ثُمَّ نَقْرَأِ الطُّولِيَّةَ وَالعُمْدَةَ كِلَيْهِمَا. الطُّولِيَّةُ تُعْطِي أَ سِي عَلَى أَ بِي، وَالعُمْدَةُ تُعْطِي الزَّاوِيَةَ.",
+    "voice_en": "Let's compute the ratio L, then read both the modulus and the argument. The modulus gives AC over AB, and the argument gives the angle.",
+    "caption_ar": "الطويلة والعمدة معا",
+    "caption_en": "Modulus and argument together",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-08"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3004/chapter_08/svg/fig_07_right_isosceles.svg"
+     },
+     {
+      "name": "labels",
+      "value": "زاوية قائمة في A || AC = AB || L = ±i"
+     },
+     {
+      "name": "accent_label",
+      "value": "L = ±i"
+     }
+    ],
+    "voice_ar": "وَإِذَا كَانَتْ إِلْ تَخَيُّلِيَّةً صِرْفَةً فَالمُثَلَّثُ قَائِمٌ فِي أَ. وَإِذَا كَانَتْ زَائِدَ أَوْ نَاقِصَ آيْ، فَهُوَ قَائِمٌ وَمُتَسَاوِي السَّاقَيْنِ.",
+    "voice_en": "If L is purely imaginary, the triangle has a right angle at A. If L is plus or minus i, it is right-angled and isosceles.",
+    "caption_ar": "±i: قائم ومتساوي الساقين",
+    "caption_en": "±i: right and isosceles",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-08"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "L = \\frac{-1-2i}{2+i}"
+     },
+     {
+      "name": "to",
+      "value": "L = \\frac{-4-3i}{5}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{-4-3i}{5}"
+     }
+    ],
+    "voice_ar": "الفَرْقَانِ: سَالِبُ وَاحِدٍ نَاقِصُ اثْنَيْنِ آيْ، وَاثْنَانِ زَائِدُ آيْ. فَتُسَاوِي إِلْ سَالِبَ أَرْبَعَةٍ نَاقِصَ ثَلَاثَةِ آيْ عَلَى خَمْسَةٍ.",
+    "voice_en": "The two differences: minus one minus two i, and two plus i. So L equals (minus four minus three i) over five.",
+    "caption_ar": "نحسب L في المثال",
+    "caption_en": "We compute L in the example",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-08"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "|L| = \\frac{\\sqrt{16+9}}{5} = \\frac{5}{5}"
+     },
+     {
+      "name": "cancel",
+      "value": "5 || 5"
+     },
+     {
+      "name": "result",
+      "value": "|L| = 1"
+     }
+    ],
+    "voice_ar": "نَحْسُبُ الطُّولِيَّةَ: جَذْرُ سِتَّةَ عَشَرَ زَائِدِ تِسْعَةٍ، عَلَى خَمْسَةٍ، يُسَاوِي وَاحِدًا. إِذَنْ أَ سِي تُسَاوِي أَ بِي.",
+    "voice_en": "We compute the modulus: square root of sixteen plus nine, over five, equals one. So AC equals AB.",
+    "caption_ar": "الطويلة 1 إذن AC = AB",
+    "caption_en": "Modulus 1, so AC = AB",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-08"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "العمدة π/2 ⇒ متساوي الساقين"
+     },
+     {
+      "name": "right",
+      "value": "الطويلة AC/AB والعمدة الزاوية"
+     },
+     {
+      "name": "cross_out",
+      "value": "متساوي الساقين"
+     },
+     {
+      "name": "fix",
+      "value": "الطويلة AC/AB"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: العُمْدَةُ بِي عَلَى اثْنَيْنِ لَا تَعْنِي مُتَسَاوِيَ السَّاقَيْنِ. الطُّولِيَّةُ تُعْطِي أَ سِي عَلَى أَ بِي.",
+    "voice_en": "A classic trap: argument pi over two does not mean isosceles. The modulus gives AC over AB.",
+    "caption_ar": "فخ: إهمال الطويلة",
+    "caption_en": "Trap: ignoring the modulus",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-263"
+    ]
+   },
+   {
+    "seconds": 5.5,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2018 - جوان - علوم تجريبية - التمرين 3"
+     },
+     {
+      "name": "question",
+      "value": "z_A = 1/2 + i√3/2 ، z_B = √3/2 + i(1/2). اكتب z_A و z_B على الشكل الأسي ثم عيّن قيم العدد الطبيعي n بحيث (z_A/z_B)ⁿ = (1 + i√3)/2"
+     }
+    ],
+    "voice_ar": "هَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، دَوْرَةِ جُوَانَ أَلْفَيْنِ وَثَمَانِيَةَ عَشَرَ، التَّمْرِينُ الثَّالِثُ.",
+    "voice_en": "This is a real bac question, June 2018 session, exercise 3.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "v2/out/3004/chapter_08/practice.json#p_07"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "e^{in\\pi/6} = e^{i\\pi/3}"
+     },
+     {
+      "name": "to",
+      "value": "n = 2 + 12k"
+     },
+     {
+      "name": "accent",
+      "value": "12k"
+     }
+    ],
+    "voice_ar": "بَعْدَ كِتَابَةِ الشَّكْلِ الأُسِّيِّ: النَّاتِجُ: إِنْ يُسَاوِي اثْنَيْنِ زَائِدَ اثْنَيْ عَشَرَ كَا، حَيْثُ كَا عَدَدٌ طَبِيعِيٌّ.",
+    "voice_en": "After writing the exponential form, the result: n equals two plus twelve k, where k is a natural number.",
+    "caption_ar": "n = 2 + 12k",
+    "caption_en": "n = 2 + 12k",
+    "source_ids": [
+     "v2/out/3004/chapter_08/practice.json#p_07"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "33 سؤالا منقطا في فهرس أوراق البكالوريا الحقيقية 2008-2026"
+     },
+     {
+      "name": "circle",
+      "value": "33 سؤالا منقطا"
+     }
+    ],
+    "voice_ar": "فِي فِهْرِسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ، ثَلَاثَةٌ وَثَلَاثُونَ سُؤَالًا مُنَقَّطًا تَسْتَعْمِلُ هَذِهِ المَهَارَةَ، مِنْ أَلْفَيْنِ وَثَمَانِيَةٍ إِلَى أَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ.",
+    "voice_en": "In our index of real bac papers, 33 scored questions use this skill, from 2008 to 2026.",
+    "caption_ar": "33 سؤالا منقطا 2008-2026",
+    "caption_en": "33 scored questions 2008-2026",
+    "source_ids": [
+     "v2/brain/math/bac_steps.json#3004/count/M-CPLX-08"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_08/source.json#chapter.title",
+   "v2/brain/math_cplx.json#skill_cards/M-CPLX-08",
+   "v2/brain/misconceptions/math.json#MC-MATH-263",
+   "v2/brain/math/bac_steps.json#3004/count/M-CPLX-08",
+   "v2/out/3004/chapter_08/practice.json#p_07"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Real part of z_C - z_A is -1",
+    "lhs": "0 - 1",
+    "rhs": "-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Imaginary part of z_C - z_A is -2",
+    "lhs": "-1 - 1",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Real part of z_B - z_A is 2",
+    "lhs": "3 - 1",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Imaginary part of z_B - z_A is 1",
+    "lhs": "2 - 1",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Real part of (-1-2i)(2-i) is -4",
+    "lhs": "(-1)*2 - (-2)*(-1)",
+    "rhs": "-4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Imaginary part of (-1-2i)(2-i) is -3",
+    "lhs": "(-1)*(-1) + (-2)*2",
+    "rhs": "-3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(2+i)(2-i) = 5",
+    "lhs": "2**2 + 1**2",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Modulus of (-4-3i)/5 equals 1",
+    "lhs": "sqrt(4**2 + 3**2)/5",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "sqrt(16+9)/5 = 1",
+    "lhs": "sqrt(16+9)/5",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "cos(pi/3) = 1/2",
+    "lhs": "cos(pi/3)",
+    "rhs": "Rational(1,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "sin(pi/3) = sqrt(3)/2",
+    "lhs": "sin(pi/3)",
+    "rhs": "sqrt(3)/2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "cos(pi/6) = sqrt(3)/2",
+    "lhs": "cos(pi/6)",
+    "rhs": "sqrt(3)/2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "sin(pi/6) = 1/2",
+    "lhs": "sin(pi/6)",
+    "rhs": "Rational(1,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Quotient of exponentials has argument pi/3 - pi/6 = pi/6",
+    "lhs": "pi/3 - pi/6",
+    "rhs": "pi/6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "n = 2 + 12k solves n*pi/6 = pi/3 + 2k*pi",
+    "lhs": "(2 + 12*k)*pi/6",
+    "rhs": "pi/3 + 2*k*pi",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The intermediate arithmetic sqrt(16+9)/5 = 5/5 is direct calculation, not a listed pack step.",
+   "The rules real ratio => collinear and the ki right-angled-only case were left out for length."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 6 bac_paper.exam_sheet.header 49 chars (max 40)",
+   "numbers: scene 4 math_motion.term_cancel.expr 16 is not in the pack but a passing sympy check verifies it"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 150,
+  "est_seconds": 65,
+  "declared_seconds": 68,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Real part of z_C - z_A is -1",
+    "lhs": "0 - 1",
+    "rhs": "-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-1",
+     "rhs": "-1"
+    }
+   },
+   {
+    "claim_en": "Imaginary part of z_C - z_A is -2",
+    "lhs": "-1 - 1",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-2",
+     "rhs": "-2"
+    }
+   },
+   {
+    "claim_en": "Real part of z_B - z_A is 2",
+    "lhs": "3 - 1",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "Imaginary part of z_B - z_A is 1",
+    "lhs": "2 - 1",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "Real part of (-1-2i)(2-i) is -4",
+    "lhs": "(-1)*2 - (-2)*(-1)",
+    "rhs": "-4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-4",
+     "rhs": "-4"
+    }
+   },
+   {
+    "claim_en": "Imaginary part of (-1-2i)(2-i) is -3",
+    "lhs": "(-1)*(-1) + (-2)*2",
+    "rhs": "-3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-3",
+     "rhs": "-3"
+    }
+   },
+   {
+    "claim_en": "(2+i)(2-i) = 5",
+    "lhs": "2**2 + 1**2",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5",
+     "rhs": "5"
+    }
+   },
+   {
+    "claim_en": "Modulus of (-4-3i)/5 equals 1",
+    "lhs": "sqrt(4**2 + 3**2)/5",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "sqrt(16+9)/5 = 1",
+    "lhs": "sqrt(16+9)/5",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "cos(pi/3) = 1/2",
+    "lhs": "cos(pi/3)",
+    "rhs": "Rational(1,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/2",
+     "rhs": "1/2"
+    }
+   },
+   {
+    "claim_en": "sin(pi/3) = sqrt(3)/2",
+    "lhs": "sin(pi/3)",
+    "rhs": "sqrt(3)/2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "sqrt(3)/2",
+     "rhs": "sqrt(3)/2"
+    }
+   },
+   {
+    "claim_en": "cos(pi/6) = sqrt(3)/2",
+    "lhs": "cos(pi/6)",
+    "rhs": "sqrt(3)/2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "sqrt(3)/2",
+     "rhs": "sqrt(3)/2"
+    }
+   },
+   {
+    "claim_en": "sin(pi/6) = 1/2",
+    "lhs": "sin(pi/6)",
+    "rhs": "Rational(1,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/2",
+     "rhs": "1/2"
+    }
+   },
+   {
+    "claim_en": "Quotient of exponentials has argument pi/3 - pi/6 = pi/6",
+    "lhs": "pi/3 - pi/6",
+    "rhs": "pi/6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "pi/6",
+     "rhs": "pi/6"
+    }
+   },
+   {
+    "claim_en": "n = 2 + 12k solves n*pi/6 = pi/3 + 2k*pi",
+    "lhs": "(2 + 12*k)*pi/6",
+    "rhs": "pi/3 + 2*k*pi",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "pi*(12*k + 2)/6",
+     "rhs": "2*pi*k + pi/3"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4650,
+  "output_tokens": 20051,
+  "output_tokens_details": {
+   "thinking_tokens": 15011
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.105557,
+ "batch_price": true
+}

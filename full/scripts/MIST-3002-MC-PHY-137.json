@@ -1,0 +1,278 @@
+{
+ "id": "MIST-3002-MC-PHY-137",
+ "job": {
+  "id": "MIST-3002-MC-PHY-137",
+  "kind": "mistake",
+  "subject": "phy",
+  "batch": "v2/phy_ch04",
+  "module": "3002",
+  "chapter": "chapter_04",
+  "also_modules": [
+   "3012"
+  ],
+  "misconception": "MC-PHY-137",
+  "quiz_options_using_it": 12,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: التخامد الضعيف ليس حركة دورية",
+   "en": "Common mistake: weak damping is not a periodic motion"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "T_0"
+    },
+    {
+     "name": "to",
+     "value": "T \\approx T_0"
+    },
+    {
+     "name": "accent",
+     "value": "T \\approx T_0"
+    }
+   ],
+   "voice_ar": "هَلْ تَخَامُدٌ ضَعِيفٌ يَعْنِي حَرَكَةً دَوْرِيَّةً؟ لِنَرَ مَعًا.",
+   "voice_en": "Does weak damping mean a periodic motion? Let's see together.",
+   "caption_ar": "تخامد ضعيف: دوري؟",
+   "caption_en": "Weak damping: periodic?",
+   "source_ids": [
+    "v2/brain/misconceptions/phy.json#MC-PHY-137"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "دوري || شبه دوري || لادوري"
+     },
+     {
+      "name": "accent",
+      "value": "شبه دوري"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "ثَلَاثَةُ أَنْظِمَةٍ: دَوْرِيٌّ، وَشِبْهُ دَوْرِيٍّ، وَلَادَوْرِيٌّ. وَخَلْطُهَا خَطَأٌ كَلَاسِيكِيٌّ.",
+    "voice_en": "Three regimes: periodic, pseudo-periodic and aperiodic. Mixing them up is a classic mistake.",
+    "caption_ar": "ثلاثة أنظمة",
+    "caption_en": "Three regimes",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-137"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "تخامد ضعيف يعني حركة دورية"
+     },
+     {
+      "name": "right",
+      "value": "تخامد ضعيف يعني حركة شبه دورية"
+     },
+     {
+      "name": "cross_out",
+      "value": "حركة دورية"
+     },
+     {
+      "name": "fix",
+      "value": "شبه دورية"
+     }
+    ],
+    "voice_ar": "الخَطَأُ: ظَنُّ التَّخَامُدِ الضَّعِيفِ حَرَكَةً دَوْرِيَّةً. الصَّوَابُ: الحَرَكَةُ شِبْهُ دَوْرِيَّةٍ، لِأَنَّ الِاحْتِكَاكَ يُنْقِصُ السَّعَةَ.",
+    "voice_en": "The mistake: thinking weak damping gives a periodic motion. The fix: the motion is pseudo-periodic, because friction decreases the amplitude.",
+    "caption_ar": "شبه دورية وليست دورية",
+    "caption_en": "Pseudo-periodic, not periodic",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-137",
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-06"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "T = \\frac{2,52}{5}"
+     },
+     {
+      "name": "to",
+      "value": "T = 0,504"
+     },
+     {
+      "name": "accent",
+      "value": "0,504"
+     }
+    ],
+    "voice_ar": "نَوَّاسٌ يُنْجِزُ خَمْسَ اهْتِزَازَاتٍ فِي اثْنَيْنِ فَاصِل اثْنَيْنِ وَخَمْسِينَ ثَانِيَةً. شِبْهُ الدَّوْرِ: صِفْر فَاصِل خَمْسُمِائَةٍ وَأَرْبَعَةٌ ثَانِيَةً.",
+    "voice_en": "A pendulum makes five oscillations in 2.52 seconds. The pseudo-period: 0.504 seconds.",
+    "caption_ar": "مثال: حساب شبه الدور",
+    "caption_en": "Example: computing the pseudo-period",
+    "source_ids": [
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-06"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "ضعيف: شبه دوري || كبير: لادوري || دون تخامد: دوري"
+     },
+     {
+      "name": "accent",
+      "value": "ضعيف: شبه دوري"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "هَذَا أَكْبَرُ قَلِيلًا مِنَ الدَّوْرِ الذَّاتِيِّ. تَخَامُدٌ ضَعِيفٌ: شِبْهُ دَوْرِيٍّ. كَبِيرٌ: لَادَوْرِيٌّ. بِلَا تَخَامُدٍ: دَوْرِيٌّ.",
+    "voice_en": "This is slightly larger than the natural period. Weak damping: pseudo-periodic. Strong: aperiodic. No damping: periodic.",
+    "caption_ar": "تذكروا القاعدة",
+    "caption_en": "Remember the rule",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-137",
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-06"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت للمزيد"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِلْمَزِيدِ مِنَ الأَخْطَاءِ الشَّائِعَةِ.",
+   "voice_en": "Follow Fhemt for more common mistakes.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/brain/misconceptions/phy.json#MC-PHY-137",
+   "v2/brain/phy_ch04.json#skill_cards/P-OSC-06"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Pseudo-period T = 2.52/5 = 0.504 s",
+    "lhs": "Rational(252,100)/5",
+    "rhs": "Rational(504,1000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "T = 0.504 s is slightly different from (larger than) T0 = 0.50 s, so it is not equal",
+    "lhs": "Rational(504,1000)",
+    "rhs": "Rational(1,2)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 69,
+  "est_seconds": 30,
+  "declared_seconds": 41,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Pseudo-period T = 2.52/5 = 0.504 s",
+    "lhs": "Rational(252,100)/5",
+    "rhs": "Rational(504,1000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "63/125",
+     "rhs": "63/125"
+    }
+   },
+   {
+    "claim_en": "T = 0.504 s is slightly different from (larger than) T0 = 0.50 s, so it is not equal",
+    "lhs": "Rational(504,1000)",
+    "rhs": "Rational(1,2)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0.004)",
+     "lhs": "63/125",
+     "rhs": "1/2"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3290,
+  "output_tokens": 6173,
+  "output_tokens_details": {
+   "thinking_tokens": 3815
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.034807,
+ "batch_price": true
+}

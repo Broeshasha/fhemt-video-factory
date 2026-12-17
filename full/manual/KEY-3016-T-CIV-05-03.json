@@ -1,0 +1,368 @@
+{
+ "title": {
+  "ar": "تسليح العمود: من lf إلى α",
+  "en": "Steel of a column: from lf to α"
+ },
+ "skin": "light_paper",
+ "styles": [
+  "math_motion",
+  "wrong_right",
+  "whiteboard"
+ ],
+ "hook": {
+  "seconds": 3,
+  "template": "math_motion.equation_morph",
+  "params": [
+   {
+    "name": "from",
+    "value": "\\lambda = \\frac{l_f}{a}"
+   },
+   {
+    "name": "to",
+    "value": "\\lambda = \\frac{2\\sqrt{3}\\,l_f}{a}"
+   },
+   {
+    "name": "accent",
+    "value": "2\\sqrt{3}"
+   }
+  ],
+  "voice_ar": "هَلْ تَعْرِفُونَ كَيْفَ نَحْسُبُ تَسْلِيحَ العَمُودِ؟ لِنَرَ ذَلِكَ خُطْوَةً خُطْوَةً.",
+  "voice_en": "Do you know how we compute the steel of a column? Let's see it step by step.",
+  "caption_ar": "كيف نحسب تسليح العمود؟",
+  "caption_en": "How do we compute a column's steel?",
+  "source_ids": [
+   "tm/brain/civ_ch05.json#skill_cards/T-CIV-05-03"
+  ]
+ },
+ "scenes": [
+  {
+   "seconds": 8,
+   "template": "whiteboard.diagram_draw",
+   "params": [
+    {
+     "name": "figure",
+     "value": "tm/out/3016/chapter_05/svg/civ_ch05_column.svg"
+    },
+    {
+     "name": "caption",
+     "value": "عمود من الخرسانة المسلحة"
+    }
+   ],
+   "voice_ar": "هَذَا عَمُودٌ مِنَ الخَرَسَانَةِ المُسَلَّحَةِ. سَنَحْسُبُ تَسْلِيحَهُ فِي خُطُوَاتٍ بَسِيطَةٍ، وَنَنْتَبِهُ لِلْفُخَاخِ الشَّائِعَةِ.",
+   "voice_en": "This is a reinforced concrete column. We will compute its steel in simple steps, and watch out for the classic traps.",
+   "caption_ar": "تسليح العمود في خطوات",
+   "caption_en": "Column steel in steps",
+   "source_ids": [
+    "tm/out/3016/chapter_05/source.json#chapter.title",
+    "tm/brain/civ_ch05.json#skill_cards/T-CIV-05-03"
+   ]
+  },
+  {
+   "seconds": 9,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "l_f = l_0"
+    },
+    {
+     "name": "to",
+     "value": "l_f = 0.7\\,l_0"
+    },
+    {
+     "name": "accent",
+     "value": "0.7"
+    }
+   ],
+   "voice_ar": "الخُطْوَةُ الأُولَى: طُولُ الانْبِعَاجِ. إِلْ إِفْ يُسَاوِي صِفْر فَاصِل سَبْعَةً ضَرْبَ إِلْ صِفْر. لَيْسَ إِلْ صِفْر وَحْدَهُ.",
+   "voice_en": "Step one: the buckling length. lf equals 0.7 times l0. Not l0 alone.",
+   "caption_ar": "طول الانبعاج: 0.7 من الطول",
+   "caption_en": "Buckling length: 0.7 of the length",
+   "source_ids": [
+    "tm/brain/civ_ch05.json#skill_cards/T-CIV-05-03",
+    "tm/brain/misconceptions/tech.json#MC-TECH-1015"
+   ]
+  },
+  {
+   "seconds": 10,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "$\\lambda = l_f / a$"
+    },
+    {
+     "name": "right",
+     "value": "$\\lambda = 2\\sqrt{3}\\,l_f / a$ (الضلع الأصغر)"
+    },
+    {
+     "name": "cross_out",
+     "value": "$\\lambda = l_f / a$"
+    },
+    {
+     "name": "fix",
+     "value": "2\\sqrt{3}\\,l_f / a"
+    }
+   ],
+   "voice_ar": "الفَخُّ الأَوَّلُ: لَامْدَا لَيْسَتْ إِلْ إِفْ عَلَى أَ. الصَّحِيحُ: اِثْنَانِ جَذْرُ ثَلَاثَةٍ ضَرْبَ إِلْ إِفْ، عَلَى الضِّلْعِ الأَصْغَرِ.",
+   "voice_en": "First trap: lambda is not lf over a. The correct form: 2 root 3 times lf, over the smaller side.",
+   "caption_ar": "فخ: لامدا والضلع الأصغر",
+   "caption_en": "Trap: lambda and the smaller side",
+   "source_ids": [
+    "tm/brain/misconceptions/tech.json#MC-TECH-1015"
+   ]
+  },
+  {
+   "seconds": 10,
+   "template": "math_motion.term_slide",
+   "params": [
+    {
+     "name": "expr",
+     "value": "\\lambda = \\frac{2\\sqrt{3} \\times 210}{30}"
+    },
+    {
+     "name": "term",
+     "value": "210"
+    },
+    {
+     "name": "direction",
+     "value": "up"
+    },
+    {
+     "name": "result",
+     "value": "\\lambda = 24.25"
+    }
+   ],
+   "voice_ar": "مِثَالٌ: عَمُودٌ ثَلَاثُونَ فِي ثَلَاثِينَ، وَإِلْ إِفْ يُسَاوِي مِتْرَيْنِ وَعَشَرَةَ سَنْتِيمِتْرَاتٍ. إِذَنْ لَامْدَا تُقَارِبُ أَرْبَعَةً وَعِشْرِينَ فَاصِل خَمْسَةً وَعِشْرِينَ.",
+   "voice_en": "Example: a 30 by 30 column, with lf equal to 2.10 m. So lambda is about 24.25.",
+   "caption_ar": "مثال: لامدا ≈ 24.25",
+   "caption_en": "Example: lambda ≈ 24.25",
+   "source_ids": [
+    "tm/brain/civ_ch05.json#skill_cards/T-CIV-05-03"
+   ]
+  },
+  {
+   "seconds": 9,
+   "template": "whiteboard.marker_highlight",
+   "params": [
+    {
+     "name": "text",
+     "value": "$\\alpha = 0.85 / \\beta$ مع $\\beta = 1 + 0.2(\\lambda/35)^2$"
+    },
+    {
+     "name": "highlight",
+     "value": "$\\alpha = 0.85 / \\beta$"
+    },
+    {
+     "name": "mark",
+     "value": "box"
+    }
+   ],
+   "voice_ar": "ثُمَّ نَحْسُبُ بِيتَا. أَلْفَا تُسَاوِي صِفْر فَاصِل خَمْسَةً وَثَمَانِينَ عَلَى بِيتَا، لَا ضَرْبَ بِيتَا.",
+   "voice_en": "Then we compute beta. Alpha equals 0.85 divided by beta, not times beta.",
+   "caption_ar": "ألفا = 0.85 على بيتا",
+   "caption_en": "Alpha = 0.85 over beta",
+   "source_ids": [
+    "tm/brain/misconceptions/tech.json#MC-TECH-1016",
+    "tm/brain/civ_ch05.json#skill_cards/T-CIV-05-03"
+   ]
+  },
+  {
+   "seconds": 9,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\beta = 1 + 0.2\\left(\\frac{24.25}{35}\\right)^2 = 1.096"
+    },
+    {
+     "name": "to",
+     "value": "\\alpha = \\frac{0.85}{1.096} = 0.776"
+    },
+    {
+     "name": "accent",
+     "value": "0.776"
+    }
+   ],
+   "voice_ar": "فِي المِثَالِ، بِيتَا تُسَاوِي وَاحِدًا فَاصِل صِفْر سِتَّةً وَتِسْعِينَ، فَأَلْفَا تُسَاوِي صِفْر فَاصِل سَبْعَمِائَةٍ وَسِتَّةً وَسَبْعِينَ.",
+   "voice_en": "In the example, beta is 1.096, so alpha is 0.776.",
+   "caption_ar": "النتيجة: ألفا = 0.776",
+   "caption_en": "Result: alpha = 0.776",
+   "source_ids": [
+    "tm/brain/civ_ch05.json#skill_cards/T-CIV-05-03"
+   ]
+  },
+  {
+   "seconds": 9,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "$B = a \\times b$"
+    },
+    {
+     "name": "right",
+     "value": "$B_r = (a-2)(b-2)$: نحذف 1 cm من كل وجه"
+    },
+    {
+     "name": "cross_out",
+     "value": "$B = a \\times b$"
+    },
+    {
+     "name": "fix",
+     "value": "$B_r = (a-2)(b-2)$"
+    }
+   ],
+   "voice_ar": "الفَخُّ الثَّانِي: لَا نَسْتَعْمِلُ أَ ضَرْبَ بِي. المَقْطَعُ المُصَغَّرُ: نَحْذِفُ سَنْتِيمِتْرًا وَاحِدًا مِنْ كُلِّ وَجْهٍ.",
+   "voice_en": "Second trap: do not use a times b. The reduced section: remove 1 cm from every face.",
+   "caption_ar": "المقطع المصغر لا المقطع الكامل",
+   "caption_en": "Reduced section, not the full one",
+   "source_ids": [
+    "tm/brain/misconceptions/tech.json#MC-TECH-1014"
+   ]
+  },
+  {
+   "seconds": 10,
+   "template": "whiteboard.marker_highlight",
+   "params": [
+    {
+     "name": "text",
+     "value": "الحد الأدنى: الأكبر بين $4u$ و $0.2\\%B$"
+    },
+    {
+     "name": "highlight",
+     "value": "$4u$"
+    },
+    {
+     "name": "mark",
+     "value": "circle"
+    }
+   ],
+   "voice_ar": "وَأَخِيرًا حُدُودُ التَّسْلِيحِ: الحَدُّ الأَدْنَى هُوَ الأَكْبَرُ بَيْنَ أَرْبَعَةِ يُو وَصِفْر فَاصِل اِثْنَيْنِ بِالمِائَةِ مِنْ بِي. وَيُو بِالمِتْرِ.",
+   "voice_en": "Finally the steel limits: the minimum is the larger of 4u and 0.2% of B. And u is in metres.",
+   "caption_ar": "الحد الأدنى للتسليح",
+   "caption_en": "The minimum steel",
+   "source_ids": [
+    "tm/brain/misconceptions/tech.json#MC-TECH-1017",
+    "tm/brain/civ_ch05.json#skill_cards/T-CIV-05-03"
+   ]
+  },
+  {
+   "seconds": 8,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "$u$ بالسنتيمتر"
+    },
+    {
+     "name": "right",
+     "value": "$u$ بالمتر، و $A \\le 5\\%B$"
+    },
+    {
+     "name": "cross_out",
+     "value": "بالسنتيمتر"
+    },
+    {
+     "name": "fix",
+     "value": "بالمتر"
+    }
+   ],
+   "voice_ar": "وَالحَدُّ الأَعْلَى خَمْسَةٌ بِالمِائَةِ مِنْ بِي. تَذَكَّرُوا: يُو يُكْتَبُ بِالمِتْرِ، لَا بِالسَّنْتِيمِتْرِ.",
+   "voice_en": "And the maximum is 5% of B. Remember: u is written in metres, not centimetres.",
+   "caption_ar": "u بالمتر والحد الأعلى 5%",
+   "caption_en": "u in metres, maximum 5%",
+   "source_ids": [
+    "tm/brain/misconceptions/tech.json#MC-TECH-1017",
+    "tm/brain/civ_ch05.json#skill_cards/T-CIV-05-03"
+   ]
+  }
+ ],
+ "end_card": {
+  "seconds": 5,
+  "template": "universal.end_card",
+  "params": [
+   {
+    "name": "cta",
+    "value": "try_3_questions"
+   },
+   {
+    "name": "line",
+    "value": "جرّبوا ثلاثة أسئلة"
+   }
+  ],
+  "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+  "voice_en": "Now try three questions in the Fhemt app.",
+  "caption_ar": "جرّبوا ثلاثة أسئلة",
+  "caption_en": "Try three questions",
+  "source_ids": []
+ },
+ "source_ids": [
+  "tm/out/3016/chapter_05/source.json#chapter.title",
+  "tm/brain/civ_ch05.json#skill_cards/T-CIV-05-03",
+  "tm/brain/misconceptions/tech.json#MC-TECH-1014",
+  "tm/brain/misconceptions/tech.json#MC-TECH-1015",
+  "tm/brain/misconceptions/tech.json#MC-TECH-1016",
+  "tm/brain/misconceptions/tech.json#MC-TECH-1017"
+ ],
+ "math_checks": [
+  {
+   "claim_en": "lf = 0.7 l0 (and lf = l0 is the wrong version)",
+   "lhs": "0.7*l0",
+   "rhs": "l0",
+   "assume_positive": true,
+   "expect": "not_equal",
+   "tolerance": 0
+  },
+  {
+   "claim_en": "Wrong lambda = lf/a differs from the correct 2*sqrt(3)*lf/a",
+   "lhs": "lf/a",
+   "rhs": "2*sqrt(3)*lf/a",
+   "assume_positive": true,
+   "expect": "not_equal",
+   "tolerance": 0
+  },
+  {
+   "claim_en": "Worked example: lambda = 2*sqrt(3)*210/30 = 24.25",
+   "lhs": "2*sqrt(3)*210/30",
+   "rhs": "Float(24.25)",
+   "assume_positive": false,
+   "expect": "equal",
+   "tolerance": 0.005
+  },
+  {
+   "claim_en": "Worked example: beta = 1 + 0.2(24.25/35)^2 = 1.096",
+   "lhs": "1 + Rational(1,5)*(Float(24.25)/35)**2",
+   "rhs": "Float(1.096)",
+   "assume_positive": false,
+   "expect": "equal",
+   "tolerance": 0.001
+  },
+  {
+   "claim_en": "Worked example: alpha = 0.85/1.096 = 0.776",
+   "lhs": "Float(0.85)/Float(1.096)",
+   "rhs": "Float(0.776)",
+   "assume_positive": false,
+   "expect": "equal",
+   "tolerance": 0.001
+  },
+  {
+   "claim_en": "Wrong alpha = 0.85*beta differs from the correct 0.85/beta",
+   "lhs": "Float(0.85)*beta",
+   "rhs": "Float(0.85)/beta",
+   "assume_positive": true,
+   "expect": "not_equal",
+   "tolerance": 0
+  },
+  {
+   "claim_en": "Reduced section Br = (a-2)(b-2) differs from the wrong B = a*b",
+   "lhs": "(a-2)*(b-2)",
+   "rhs": "a*b",
+   "assume_positive": true,
+   "expect": "not_equal",
+   "tolerance": 0
+  }
+ ],
+ "not_sourced": [],
+ "job_id": "KEY-3016-T-CIV-05-03"
+}

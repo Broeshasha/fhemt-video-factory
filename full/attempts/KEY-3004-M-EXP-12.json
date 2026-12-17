@@ -1,0 +1,526 @@
+{
+ "id": "KEY-3004-M-EXP-12",
+ "job": {
+  "id": "KEY-3004-M-EXP-12",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch02",
+  "module": "3004",
+  "chapter": "chapter_02",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-EXP-12",
+  "bac_count": 0,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "whiteboard"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "اللوغاريتم العشري",
+   "en": "Decimal logarithm"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "whiteboard"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\log(10^{n}) = \\,?"
+    },
+    {
+     "name": "to",
+     "value": "\\log(10^{n}) = n"
+    },
+    {
+     "name": "accent",
+     "value": "n"
+    }
+   ],
+   "voice_ar": "مَا اللُّوغَارِيتْمُ العَشْرِيُّ لِعَشْرَةٍ أُسْ إِنْ؟ الجَوَابُ هُوَ الأُسُّ!",
+   "voice_en": "What is the decimal logarithm of ten to the power n? The answer is the exponent!",
+   "caption_ar": "الجواب هو الأس",
+   "caption_en": "The answer is the exponent",
+   "source_ids": [
+    "v2/brain/math_ch02.json#skill_cards/M-EXP-12"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "اللوغاريتم العشري: log x = ln x / ln 10"
+     },
+     {
+      "name": "highlight",
+      "value": "ln x / ln 10"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "نَبْدَأُ بِالتَّعْرِيفِ: اللُّوغَارِيتْمُ العَشْرِيُّ لِإِكْس يُسَاوِي لُوغَارِيتْم إِكْس عَلَى لُوغَارِيتْم عَشْرَةٍ.",
+    "voice_en": "We start with the definition: the decimal logarithm of x equals ln x over ln 10.",
+    "caption_ar": "التعريف",
+    "caption_en": "The definition",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-12"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\log 10 = \\frac{\\ln 10}{\\ln 10}"
+     },
+     {
+      "name": "cancel",
+      "value": "\\ln 10 || \\ln 10"
+     },
+     {
+      "name": "result",
+      "value": "\\log 10 = 1"
+     }
+    ],
+    "voice_ar": "لَاحِظُوا: اللُّوغَارِيتْمُ العَشْرِيُّ لِعَشْرَةٍ يُسَاوِي وَاحِدًا، لِأَنَّ البَسْطَ وَالمَقَامَ مُتَسَاوِيَانِ.",
+    "voice_en": "Notice: the decimal logarithm of ten equals one, because the numerator and the denominator are equal.",
+    "caption_ar": "لوغاريتم 10 يساوي 1",
+    "caption_en": "log 10 equals 1",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-12"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\log(10^{n}) = \\frac{n \\ln 10}{\\ln 10}"
+     },
+     {
+      "name": "to",
+      "value": "\\log(10^{n}) = n"
+     },
+     {
+      "name": "accent",
+      "value": "n"
+     }
+    ],
+    "voice_ar": "وَبِالمِثْلِ، اللُّوغَارِيتْمُ العَشْرِيُّ لِعَشْرَةٍ أُسْ إِنْ يُسَاوِي إِنْ. لَا يَبْقَى إِلَّا الأُسُّ.",
+    "voice_en": "Likewise, the decimal logarithm of ten to the n equals n. Only the exponent remains.",
+    "caption_ar": "لوغاريتم 10ⁿ يساوي n",
+    "caption_en": "log of 10 to the n equals n",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-12",
+     "v2/brain/misconceptions/math.json#MC-MATH-050"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "log x = n ⇔ x = 10ⁿ"
+     },
+     {
+      "name": "highlight",
+      "value": "x = 10ⁿ"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "وَإِذَا كَانَ اللُّوغَارِيتْمُ العَشْرِيُّ لِإِكْس يُسَاوِي إِنْ، فَإِنَّ إِكْس يُسَاوِي عَشْرَةً أُسْ إِنْ. النَّاتِجُ هُوَ الأُسُّ.",
+    "voice_en": "And if the decimal logarithm of x equals n, then x equals ten to the n. The answer is the exponent.",
+    "caption_ar": "الناتج هو الأس",
+    "caption_en": "The answer is the exponent",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-12",
+     "v2/brain/misconceptions/math.json#MC-MATH-052"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\mathrm{pH} = -\\log[\\mathrm{H_3O^+}]"
+     },
+     {
+      "name": "to",
+      "value": "[\\mathrm{H_3O^+}] = 10^{-\\mathrm{pH}}"
+     },
+     {
+      "name": "accent",
+      "value": "10^{-\\mathrm{pH}}"
+     }
+    ],
+    "voice_ar": "فِي الكِيمِيَاءِ، بِي إِتْش يُسَاوِي سَالِبَ اللُّوغَارِيتْمِ العَشْرِيِّ لِتَرْكِيزِ شَارِدَةِ الهِيدْرُونِيُومِ. وَمِنْهُ التَّرْكِيزُ يُسَاوِي عَشْرَةً أُسْ سَالِبِ بِي إِتْش.",
+    "voice_en": "In chemistry, pH equals minus the decimal logarithm of the hydronium ion concentration. So the concentration equals ten to the minus pH.",
+    "caption_ar": "من الكيمياء إلى القوى",
+    "caption_en": "From chemistry to powers",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-12"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "محلول: [H₃O⁺] = 10⁻⁴ mol/L"
+     },
+     {
+      "name": "highlight",
+      "value": "10⁻⁴"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "مَحْلُولٌ فِيهِ تَرْكِيزُ شَارِدَةِ الهِيدْرُونِيُومِ عَشْرَةٌ أُسْ سَالِبُ أَرْبَعَةٍ مُولْ فِي اللِّتْرِ. لِنَحْسُبْ بِي إِتْش.",
+    "voice_en": "A solution has a hydronium ion concentration of ten to the minus four mol per litre. Let's compute the pH.",
+    "caption_ar": "مثال: نحسب pH",
+    "caption_en": "Example: compute the pH",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-12"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\mathrm{pH} = -\\log(10^{-4})"
+     },
+     {
+      "name": "term",
+      "value": "\\log(10^{-4})"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "\\mathrm{pH} = -(-4) = 4"
+     }
+    ],
+    "voice_ar": "اللُّوغَارِيتْمُ العَشْرِيُّ لِعَشْرَةٍ أُسْ سَالِبِ أَرْبَعَةٍ يُسَاوِي سَالِبَ أَرْبَعَةٍ. إِذَنْ بِي إِتْش يُسَاوِي أَرْبَعَةً.",
+    "voice_en": "The decimal logarithm of ten to the minus four equals minus four. So the pH equals four.",
+    "caption_ar": "الجواب: 4",
+    "caption_en": "Answer: 4",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-12"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "[H₃O⁺] = 10^{pH}"
+     },
+     {
+      "name": "right",
+      "value": "[H₃O⁺] = 10^{−pH}"
+     },
+     {
+      "name": "cross_out",
+      "value": "10^{pH}"
+     },
+     {
+      "name": "fix",
+      "value": "10^{−pH}"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: إِشَارَةُ الأُسِّ. لَا نَكْتُبُ تَرْكِيزَ الشَّارِدَةِ عَشْرَةً أُسْ بِي إِتْش، بَلْ عَشْرَةً أُسْ سَالِبِ بِي إِتْش.",
+    "voice_en": "A classic trap: the sign of the exponent. We do not write the ion concentration as ten to the pH, but as ten to the minus pH.",
+    "caption_ar": "انتبهوا لإشارة الأس",
+    "caption_en": "Watch the sign of the exponent",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-051"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "اكتب العدد قوة لـ 10: اللوغاريتم العشري هو الأس"
+     },
+     {
+      "name": "highlight",
+      "value": "اللوغاريتم العشري هو الأس"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "لِنَحْفَظْ هَذِهِ الفِكْرَةَ: تَذَكَّرُوا، اكْتُبُوا العَدَدَ قُوَّةً لِعَشْرَةٍ، فَاللُّوغَارِيتْمُ العَشْرِيُّ هُوَ الأُسُّ.",
+    "voice_en": "Let's keep this idea: remember, write the number as a power of ten, and the decimal logarithm is the exponent.",
+    "caption_ar": "اللوغاريتم العشري هو الأس",
+    "caption_en": "The decimal log is the exponent",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-12"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_02/source.json#chapter.title",
+   "v2/brain/math_ch02.json#skill_cards/M-EXP-12",
+   "v2/brain/misconceptions/math.json#MC-MATH-050",
+   "v2/brain/misconceptions/math.json#MC-MATH-051",
+   "v2/brain/misconceptions/math.json#MC-MATH-052"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "log 10 = ln 10 / ln 10 = 1",
+    "lhs": "log(10)/log(10)",
+    "rhs": "1",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "decimal log of 10^n equals n",
+    "lhs": "log(10**n)/log(10)",
+    "rhs": "n",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "ln(10^n) = n ln 10",
+    "lhs": "log(10**n)",
+    "rhs": "n*log(10)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "log(10^-4) = -4",
+    "lhs": "log(Rational(1,10000))/log(10)",
+    "rhs": "-4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 1e-06
+   },
+   {
+    "claim_en": "pH = -log(10^-4) = 4",
+    "lhs": "-log(Rational(1,10000))/log(10)",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 1e-06
+   },
+   {
+    "claim_en": "if pH = -log H then H = 10^(-pH)",
+    "lhs": "10**(log(H)/log(10))",
+    "rhs": "H",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 1e-06
+   },
+   {
+    "claim_en": "the wrong version H = 10^pH is false (10^pH equals 1/H)",
+    "lhs": "10**(-log(H)/log(10))",
+    "rhs": "H",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac count for this skill is 0 scored questions in the index, so no bac count is mentioned.",
+   "The step ln(10^n) = n ln 10 on screen is a standard identity, not written in the pack.",
+   "The Arabic name 'شاردة الهيدرونيوم' read aloud for H₃O⁺ is not written in the pack.",
+   "The trap MC-MATH-050 (mixing log and ln) is not shown as a split scene; only MC-MATH-051 is."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 143,
+  "est_seconds": 62,
+  "declared_seconds": 66,
+  "styles_used": [
+   "math_motion",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "log 10 = ln 10 / ln 10 = 1",
+    "lhs": "log(10)/log(10)",
+    "rhs": "1",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "decimal log of 10^n equals n",
+    "lhs": "log(10**n)/log(10)",
+    "rhs": "n",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "log(10**n)/log(10)",
+     "rhs": "n"
+    }
+   },
+   {
+    "claim_en": "ln(10^n) = n ln 10",
+    "lhs": "log(10**n)",
+    "rhs": "n*log(10)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "log(10**n)",
+     "rhs": "n*log(10)"
+    }
+   },
+   {
+    "claim_en": "log(10^-4) = -4",
+    "lhs": "log(Rational(1,10000))/log(10)",
+    "rhs": "-4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 1e-06,
+    "result": {
+     "ok": true,
+     "how": "tolerance 1e-06 (|diff| = 0)",
+     "lhs": "-log(10000)/log(10)",
+     "rhs": "-4"
+    }
+   },
+   {
+    "claim_en": "pH = -log(10^-4) = 4",
+    "lhs": "-log(Rational(1,10000))/log(10)",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 1e-06,
+    "result": {
+     "ok": true,
+     "how": "tolerance 1e-06 (|diff| = 0)",
+     "lhs": "log(10000)/log(10)",
+     "rhs": "4"
+    }
+   },
+   {
+    "claim_en": "if pH = -log H then H = 10^(-pH)",
+    "lhs": "10**(log(H)/log(10))",
+    "rhs": "H",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 1e-06,
+    "result": {
+     "ok": true,
+     "how": "tolerance 1e-06 (|diff| = 0)",
+     "lhs": "H",
+     "rhs": "H"
+    }
+   },
+   {
+    "claim_en": "the wrong version H = 10^pH is false (10^pH equals 1/H)",
+    "lhs": "10**(-log(H)/log(10))",
+    "rhs": "H",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "1/H",
+     "rhs": "H"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3133,
+  "output_tokens": 16463,
+  "output_tokens_details": {
+   "thinking_tokens": 11786
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.0861,
+ "batch_price": true,
+ "fails": []
+}

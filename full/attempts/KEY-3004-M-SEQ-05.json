@@ -1,0 +1,420 @@
+{
+ "id": "KEY-3004-M-SEQ-05",
+ "job": {
+  "id": "KEY-3004-M-SEQ-05",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch05",
+  "module": "3004",
+  "chapter": "chapter_05",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-SEQ-05",
+  "bac_count": 28,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "محدودة ومتقاربة: متى تكون المتتالية متقاربة؟",
+   "en": "Bounded and convergent: when does a sequence converge?"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "رتيبة ⇒ متقاربة"
+    },
+    {
+     "name": "right",
+     "value": "متزايدة ومحدودة من الأعلى ⇒ متقاربة"
+    },
+    {
+     "name": "cross_out",
+     "value": "رتيبة ⇒ متقاربة"
+    },
+    {
+     "name": "fix",
+     "value": "ومحدودة من الأعلى"
+    }
+   ],
+   "voice_ar": "هَلْ كُلُّ مُتَتَالِيَةٍ رَتِيبَةٍ تَكُونُ مُتَقَارِبَةً؟",
+   "voice_en": "Is every monotonic sequence convergent?",
+   "caption_ar": "هل الرتيبة متقاربة دائما؟",
+   "caption_en": "Is a monotonic sequence always convergent?",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-166",
+    "v2/brain/math_ch05.json#skill_cards/M-SEQ-05"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2021 · جوان · الموضوع الثاني · التمرين 1"
+     },
+     {
+      "name": "question",
+      "value": "0 < uₙ < 2 و uₙ₊₁ = √(2 + (1/2)uₙ²). بيّن أنّ (uₙ) متزايدة تماما ثمّ استنتج أنّها متقاربة."
+     }
+    ],
+    "voice_ar": "هَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا سَنَةَ أَلْفَيْنِ وَوَاحِدٍ وَعِشْرِينَ. المَطْلُوبُ: بَيَانُ أَنَّ المُتَتَالِيَةَ مُتَزَايِدَةٌ، ثُمَّ اسْتِنْتَاجُ أَنَّهَا مُتَقَارِبَةٌ.",
+    "voice_en": "This is a real question from the Baccalaureate of 2021. Required: show the sequence is increasing, then deduce that it is convergent.",
+    "caption_ar": "سؤال حقيقي من البكالوريا 2021",
+    "caption_en": "A real Bac 2021 question",
+    "source_ids": [
+     "v2/out/3014/chapter_05/practice.json#p_05"
+    ]
+   },
+   {
+    "seconds": 4,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال 1ب"
+     },
+     {
+      "name": "points",
+      "value": "0.75"
+     }
+    ],
+    "voice_ar": "نِقَاطُ هَذَا الجُزْءِ: صِفْرٌ فَاصِلٌ خَمْسَةٌ وَسَبْعُونَ.",
+    "voice_en": "Points of this part: 0.75.",
+    "caption_ar": "0.75 نقطة",
+    "caption_en": "0.75 points",
+    "source_ids": [
+     "v2/out/3014/chapter_05/practice.json#p_05"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "u_{n+1}^{2}-u_{n}^{2}"
+     },
+     {
+      "name": "to",
+      "value": "\\frac{4-u_{n}^{2}}{2}"
+     },
+     {
+      "name": "accent",
+      "value": "4-u_{n}^{2}"
+     }
+    ],
+    "voice_ar": "لِنَرَ الخُطْوَةَ الأُولَى. نُقَارِنُ المُرَبَّعَيْنِ: الفَرْقُ بَيْنَ مُرَبَّعِ الحَدِّ التَّالِي وَمُرَبَّعِ الحَدِّ يُسَاوِي أَرْبَعَةً نَاقِصَ مُرَبَّعِ الحَدِّ، عَلَى اثْنَيْنِ.",
+    "voice_en": "Let's see the first step. We compare the squares: the square of the next term minus the square of the term equals (4 minus the square of the term) over 2.",
+    "caption_ar": "نقارن المربعين",
+    "caption_en": "We compare the squares",
+    "source_ids": [
+     "v2/out/3014/chapter_05/practice.json#p_05"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "(uₙ) متزايدة تماما ومحدودة من الأعلى بـ 2 فهي متقاربة"
+     },
+     {
+      "name": "circle",
+      "value": "متزايدة تماما ومحدودة من الأعلى"
+     }
+    ],
+    "voice_ar": "الحَدُّ التَّالِي أَكْبَرُ مِنَ الحَدِّ، إِذَنِ المُتَتَالِيَةُ مُتَزَايِدَةٌ تَمَامًا. وَهِيَ مَحْدُودَةٌ مِنَ الأَعْلَى بِاثْنَيْنِ، فَهِيَ مُتَقَارِبَةٌ.",
+    "voice_en": "The next term is bigger than the term, so the sequence is strictly increasing. It is bounded above by 2, so it is convergent.",
+    "caption_ar": "الاتجاه والحاد معا",
+    "caption_en": "The direction and the bound together",
+    "source_ids": [
+     "v2/out/3014/chapter_05/practice.json#p_05",
+     "v2/brain/math_ch05.json#skill_cards/M-SEQ-05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "الحاد هو النهاية حتما"
+     },
+     {
+      "name": "right",
+      "value": "النهاية ≤ الحاد، ونحل f(ℓ) = ℓ"
+     },
+     {
+      "name": "cross_out",
+      "value": "الحاد هو النهاية حتما"
+     },
+     {
+      "name": "fix",
+      "value": "f(ℓ) = ℓ"
+     }
+    ],
+    "voice_ar": "تَنْبِيهٌ: المُبَرْهَنَةُ لَا تُعْطِي قِيمَةَ النِّهَايَةِ، وَالحَادُّ لَيْسَ هُوَ النِّهَايَةَ حَتْمًا. لِنَحُلَّ المُعَادَلَةَ: إِفْ مِنْ إِلْ يُسَاوِي إِلْ.",
+    "voice_en": "Note: the theorem does not give the value of the limit, and the bound is not necessarily the limit. Let's solve the equation f(ℓ) = ℓ.",
+    "caption_ar": "الحاد ليس النهاية حتما",
+    "caption_en": "The bound is not necessarily the limit",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-166",
+     "v2/brain/math_ch05.json#skill_cards/M-SEQ-05"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "مثال من الدرس"
+     },
+     {
+      "name": "question",
+      "value": "(uₙ) متزايدة، 2 ≤ uₙ < 5 و uₙ₊₁ = (2uₙ² + 5)/(2uₙ + 1). بيّن أنها متقاربة وعيّن نهايتها."
+     }
+    ],
+    "voice_ar": "مِثَالٌ: مُتَتَالِيَةٌ مُتَزَايِدَةٌ، كُلُّ حَدٍّ مِنْهَا أَكْبَرُ مِنْ أَوْ يُسَاوِي اثْنَيْنِ وَأَصْغَرُ تَمَامًا مِنْ خَمْسَةٍ. المَطْلُوبُ: نِهَايَتُهَا.",
+    "voice_en": "Example: an increasing sequence, every term is at least 2 and strictly less than 5. Required: its limit.",
+    "caption_ar": "مثال محلول",
+    "caption_en": "A worked example",
+    "source_ids": [
+     "v2/brain/math_ch05.json#skill_cards/M-SEQ-05"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "2\\ell^{2}+\\ell=2\\ell^{2}+5"
+     },
+     {
+      "name": "cancel",
+      "value": "2\\ell^{2}"
+     },
+     {
+      "name": "result",
+      "value": "\\ell=5"
+     }
+    ],
+    "voice_ar": "مُتَزَايِدَةٌ وَمَحْدُودَةٌ مِنَ الأَعْلَى بِخَمْسَةٍ، فَهِيَ مُتَقَارِبَةٌ. نَحُلُّ المُعَادَلَةَ، يُحْذَفُ اثْنَانِ إِلْ تَرْبِيع مِنَ الطَّرَفَيْنِ، فَيَبْقَى إِلْ يُسَاوِي خَمْسَةً.",
+    "voice_en": "Increasing and bounded above by 5, so convergent. We solve the equation, 2ℓ² is removed from both sides, and ℓ = 5 remains.",
+    "caption_ar": "النهاية تساوي 5",
+    "caption_en": "The limit equals 5",
+    "source_ids": [
+     "v2/brain/math_ch05.json#skill_cards/M-SEQ-05"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "اذكروا الاتجاه والحاد معا، ثم حلوا f(ℓ) = ℓ"
+     },
+     {
+      "name": "circle",
+      "value": "الاتجاه والحاد معا"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: اذْكُرُوا الِاتِّجَاهَ وَالحَادَّ مَعًا، ثُمَّ حُلُّوا المُعَادَلَةَ، وَاحْتَفِظُوا بِالجَذْرِ المُوَافِقِ لِلْحَصْرِ.",
+    "voice_en": "Remember: state the direction and the bound together, then solve the equation, and keep the root that fits the bounds.",
+    "caption_ar": "الاتجاه والحاد معا",
+    "caption_en": "Direction and bound together",
+    "source_ids": [
+     "v2/brain/math_ch05.json#skill_cards/M-SEQ-05",
+     "v2/brain/misconceptions/math.json#MC-MATH-168"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "v2/brain/math_ch05.json#skill_cards/M-SEQ-05"
+   ]
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_05/source.json#chapter.title",
+   "v2/brain/math_ch05.json#skill_cards/M-SEQ-05",
+   "v2/brain/misconceptions/math.json#MC-MATH-166",
+   "v2/brain/misconceptions/math.json#MC-MATH-168",
+   "v2/out/3014/chapter_05/practice.json#p_05"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "With x = u_n and u_{n+1}^2 = 2 + x^2/2, the difference u_{n+1}^2 - u_n^2 equals (4 - x^2)/2",
+    "lhs": "2 + x**2/2 - x**2",
+    "rhs": "(4 - x**2)/2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Multiplying l = (2l^2+5)/(2l+1) by the denominator gives 2l^2 + l on the left",
+    "lhs": "l*(2*l+1)",
+    "rhs": "2*l**2 + l",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Cancelling 2l^2 from both sides of 2l^2 + l = 2l^2 + 5 leaves l = 5",
+    "lhs": "(2*l**2 + l) - (2*l**2 + 5)",
+    "rhs": "l - 5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "l = 5 satisfies l = (2l^2+5)/(2l+1)",
+    "lhs": "(2*5**2 + 5)/(2*5 + 1)",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "Reading the letter ℓ aloud as «إِلْ» and f as «إِفْ» (not listed in the pronunciation file; needs native check)",
+   "The value of the limit of the 2021 bac sequence (the pack gives only: increasing and bounded above by 2, hence convergent)",
+   "The bac-index count (28 questions, 2008-2026) was not used because no template shows it honestly in this style set"
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 1 bac_paper.exam_sheet.header 51 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 139,
+  "est_seconds": 60,
+  "declared_seconds": 66,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "With x = u_n and u_{n+1}^2 = 2 + x^2/2, the difference u_{n+1}^2 - u_n^2 equals (4 - x^2)/2",
+    "lhs": "2 + x**2/2 - x**2",
+    "rhs": "(4 - x**2)/2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2 - x**2/2",
+     "rhs": "2 - x**2/2"
+    }
+   },
+   {
+    "claim_en": "Multiplying l = (2l^2+5)/(2l+1) by the denominator gives 2l^2 + l on the left",
+    "lhs": "l*(2*l+1)",
+    "rhs": "2*l**2 + l",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "l*(2*l + 1)",
+     "rhs": "2*l**2 + l"
+    }
+   },
+   {
+    "claim_en": "Cancelling 2l^2 from both sides of 2l^2 + l = 2l^2 + 5 leaves l = 5",
+    "lhs": "(2*l**2 + l) - (2*l**2 + 5)",
+    "rhs": "l - 5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "l - 5",
+     "rhs": "l - 5"
+    }
+   },
+   {
+    "claim_en": "l = 5 satisfies l = (2l^2+5)/(2l+1)",
+    "lhs": "(2*5**2 + 5)/(2*5 + 1)",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5",
+     "rhs": "5"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4403,
+  "output_tokens": 16413,
+  "output_tokens_details": {
+   "thinking_tokens": 11854
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.08712,
+ "batch_price": true,
+ "fails": []
+}

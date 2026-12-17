@@ -1,0 +1,533 @@
+{
+ "id": "KEY-3004-M-SPC-09",
+ "job": {
+  "id": "KEY-3004-M-SPC-09",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_space",
+  "module": "3004",
+  "chapter": "chapter_10",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-SPC-09",
+  "bac_count": 27,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "الأوضاع النسبية: مستقيم ومستو",
+   "en": "Relative positions: a line and a plane"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 6,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "الجداء = 0 ⇒ نقطة تقاطع"
+    },
+    {
+     "name": "right",
+     "value": "الجداء = 0 ⇒ يوازي المستوي"
+    },
+    {
+     "name": "cross_out",
+     "value": "نقطة تقاطع"
+    },
+    {
+     "name": "fix",
+     "value": "يوازي المستوي"
+    }
+   ],
+   "voice_ar": "مُسْتَقِيمٌ وَمُسْتَوٍ، وَالجُدَاءُ السُّلَّمِيُّ يُسَاوِي صِفْرًا. هَلْ يَتَقَاطَعَانِ فِي نُقْطَةٍ وَاحِدَةٍ؟ لَا، هَذَا فَخٌّ كَلَاسِيكِيٌّ.",
+   "voice_en": "A line and a plane, and the dot product equals zero. Do they meet at one point? No, this is a classic trap.",
+   "caption_ar": "الجداء = 0: ماذا يعني؟",
+   "caption_en": "Product = 0: what does it mean?",
+   "source_ids": [
+    "v2/brain/math_space.json#skill_cards/M-SPC-09",
+    "v2/brain/misconceptions/math.json#MC-MATH-312"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\vec{u}\\cdot\\vec{n}\\neq 0"
+     },
+     {
+      "name": "to",
+      "value": "\\vec{u}\\cdot\\vec{n}=0"
+     },
+     {
+      "name": "accent",
+      "value": "=0"
+     }
+    ],
+    "voice_ar": "لِنَتَذَكَّرِ القَاعِدَةَ. إِنْ لَمْ يُسَاوِ الجُدَاءُ السُّلَّمِيُّ صِفْرًا، فَهُنَاكَ نُقْطَةٌ وَاحِدَةٌ مُشْتَرَكَةٌ. وَإِنْ سَاوَى صِفْرًا، فَالمُسْتَقِيمُ يُوَازِي المُسْتَوِيَ.",
+    "voice_en": "Let's recall the rule. If the dot product is not zero, there is one common point. If it equals zero, the line is parallel to the plane.",
+    "caption_ar": "≠ 0: نقطة واحدة. = 0: توازٍ",
+    "caption_en": "≠ 0: one point. = 0: parallel",
+    "source_ids": [
+     "v2/brain/math_space.json#skill_cards/M-SPC-09"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "(1+t)+(2-t)+3t-6=0"
+     },
+     {
+      "name": "cancel",
+      "value": "t || -t"
+     },
+     {
+      "name": "result",
+      "value": "3t-3=0"
+     }
+    ],
+    "voice_ar": "فِي المِثَالِ مُسْتَقِيمٌ وَمُسْتَوٍ. نُعَوِّضُ التَّمْثِيلَ الوَسِيطِيَّ فِي مُعَادَلَةِ المُسْتَوِي، فَيَبْقَى: ثَلَاثَةُ تِي نَاقِصُ ثَلَاثَةٍ يُسَاوِي صِفْرًا.",
+    "voice_en": "In the example there is a line and a plane. We substitute the parametric form into the plane equation, and we are left with: 3t minus 3 equals zero.",
+    "caption_ar": "عوّضوا التمثيل الوسيطي",
+    "caption_en": "Substitute the parametric form",
+    "source_ids": [
+     "v2/brain/math_space.json#skill_cards/M-SPC-09"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "3t-3=0"
+     },
+     {
+      "name": "term",
+      "value": "-3"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "t=1"
+     }
+    ],
+    "voice_ar": "نَحُلُّ: تِي يُسَاوِي وَاحِدًا. نُعَوِّضُ فِي التَّمْثِيلِ، فَنَجِدُ النُّقْطَةَ: اِثْنَانِ، وَاحِدٌ، ثَلَاثَةٌ. إِذَنْ لِلْمُسْتَقِيمِ وَالمُسْتَوِي نُقْطَةُ تَقَاطُعٍ وَاحِدَةٍ.",
+    "voice_en": "We solve: t equals 1. We substitute into the parametric form and find the point (2 ; 1 ; 3). So the line and the plane have one intersection point.",
+    "caption_ar": "نقطة التقاطع (2 ; 1 ; 3)",
+    "caption_en": "Intersection point (2 ; 1 ; 3)",
+    "source_ids": [
+     "v2/brain/math_space.json#skill_cards/M-SPC-09"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "الجداء = 0 ⇒ متوازيان تماما دائما"
+     },
+     {
+      "name": "right",
+      "value": "اختبروا نقطة: داخل المستوي ⇒ محتوى"
+     },
+     {
+      "name": "cross_out",
+      "value": "دائما"
+     },
+     {
+      "name": "fix",
+      "value": "محتوى"
+     }
+    ],
+    "voice_ar": "اِنْتَبِهُوا: إِذَا كَانَ الجُدَاءُ صِفْرًا، نَخْتَبِرُ نُقْطَةً مِنَ المُسْتَقِيمِ. إِنْ كَانَتْ فِي المُسْتَوِي فَهُوَ مَحْتَوًى، وَإِلَّا فَهُوَ مُوَازٍ تَمَامًا.",
+    "voice_en": "Careful: if the product is zero, we test a point of the line. If it lies in the plane, the line is contained in it; otherwise it is strictly parallel.",
+    "caption_ar": "اختبروا نقطة من المستقيم",
+    "caption_en": "Test a point of the line",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-312"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "بكالوريا 2014 - علوم تجريبية - الموضوع الأول - التمرين 2 - السؤال 3"
+     },
+     {
+      "name": "question",
+      "value": "بيّن أنّ المستويين يتقاطعان وفق مستقيم (Δ) يُطلب تعيين تمثيل وسيطي له."
+     }
+    ],
+    "voice_ar": "سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، جُوَانُ أَلْفَيْنِ وَأَرْبَعَةَ عَشَرَ، العُلُومُ التَّجْرِيبِيَّةُ. مُسْتَوِيَانِ يَتَقَاطَعَانِ وَفْقَ مُسْتَقِيمٍ؟",
+    "voice_en": "A real bac question, June 2014, Experimental Sciences. Two planes meeting along a line?",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "v2/out/3004/chapter_10/practice.json#p_08"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "n⃗(1 ; 1 ; 1) و u⃗(6 ; −4 ; 2) غير مرتبطين خطيا"
+     },
+     {
+      "name": "circle",
+      "value": "غير مرتبطين خطيا"
+     }
+    ],
+    "voice_ar": "الشُّعَاعَانِ النَّاظِمِيَّانِ غَيْرُ مُرْتَبِطَيْنِ خَطِّيًّا. إِذَنِ المُسْتَوِيَانِ يَتَقَاطَعَانِ وَفْقَ مُسْتَقِيمٍ، وَنُعَيِّنُ بَعْدَهَا تَمْثِيلَهُ الوَسِيطِيَّ.",
+    "voice_en": "The two normal vectors are not linearly dependent. So the planes meet along a line, and then we find its parametric representation.",
+    "caption_ar": "غير مرتبطين خطيا ⇒ مستقيم",
+    "caption_en": "Not linearly dependent ⇒ a line",
+    "source_ids": [
+     "v2/out/3004/chapter_10/practice.json#p_08"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "هذا الجزء من السؤال"
+     },
+     {
+      "name": "points",
+      "value": "0.75"
+     }
+    ],
+    "voice_ar": "وَفِي فِهْرِسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ، بَيْنَ أَلْفَيْنِ وَثَمَانِيَةٍ وَأَلْفَيْنِ وَثَمَانِيَةَ عَشَرَ، سَبْعَةٌ وَعِشْرُونَ سُؤَالًا مُنَقَّطًا يَخُصُّ هَذِهِ المَهَارَةَ.",
+    "voice_en": "In our index of real bac papers, 2008-2018, 27 scored questions use this skill.",
+    "caption_ar": "0,75 نقطة لهذا الجزء",
+    "caption_en": "0.75 points for this part",
+    "source_ids": [
+     "v2/brain/math/bac_steps.json#3004/count/M-SPC-09",
+     "v2/out/3004/chapter_10/practice.json#p_08"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "And now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/brain/math_space.json#skill_cards/M-SPC-09",
+   "v2/brain/misconceptions/math.json#MC-MATH-312",
+   "v2/brain/math/bac_steps.json#3004/count/M-SPC-09",
+   "v2/out/3004/chapter_10/practice.json#p_08"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Substituting the line into the plane equation gives 3t - 3",
+    "lhs": "(1+t)+(2-t)+3*t-6",
+    "rhs": "3*t-3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "3t - 3 = 0 at t = 1",
+    "lhs": "3*1-3",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "x at t = 1 is 2",
+    "lhs": "1+1",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "y at t = 1 is 1",
+    "lhs": "2-1",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "z at t = 1 is 3",
+    "lhs": "3*1",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The point (2,1,3) lies in the plane x+y+z-6=0",
+    "lhs": "2+1+3-6",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2014: the normal vectors (1,1,1) and (6,-4,2) are not proportional (first ratio differs from second)",
+    "lhs": "Rational(6,1)",
+    "rhs": "Rational(-4,1)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2014: with z = -5t, x + y = 2 + 5t",
+    "lhs": "(3*t+Rational(1,2))+(2*t+Rational(3,2))",
+    "rhs": "2+5*t",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2014: 6x - 4y = -3 + 10t for the given x and y",
+    "lhs": "6*(3*t+Rational(1,2))-4*(2*t+Rational(3,2))",
+    "rhs": "-3+10*t",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2014: the line satisfies 6x - 4y + 2z + 3 = 0",
+    "lhs": "6*(3*t+Rational(1,2))-4*(2*t+Rational(3,2))+2*(-5*t)+3",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The names of the planes (ABC) and (Γ) were left off the exam sheet screen text to avoid Latin words, so the question is a shortened version of the real statement.",
+   "The phrase 'dot product' is read in Arabic words instead of letters; the pack itself only gives the symbols."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 5 bac_paper.exam_sheet.header 67 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 140,
+  "est_seconds": 61,
+  "declared_seconds": 66,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Substituting the line into the plane equation gives 3t - 3",
+    "lhs": "(1+t)+(2-t)+3*t-6",
+    "rhs": "3*t-3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3*t - 3",
+     "rhs": "3*t - 3"
+    }
+   },
+   {
+    "claim_en": "3t - 3 = 0 at t = 1",
+    "lhs": "3*1-3",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "x at t = 1 is 2",
+    "lhs": "1+1",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "y at t = 1 is 1",
+    "lhs": "2-1",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "z at t = 1 is 3",
+    "lhs": "3*1",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3",
+     "rhs": "3"
+    }
+   },
+   {
+    "claim_en": "The point (2,1,3) lies in the plane x+y+z-6=0",
+    "lhs": "2+1+3-6",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "Bac 2014: the normal vectors (1,1,1) and (6,-4,2) are not proportional (first ratio differs from second)",
+    "lhs": "Rational(6,1)",
+    "rhs": "Rational(-4,1)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 10)",
+     "lhs": "6",
+     "rhs": "-4"
+    }
+   },
+   {
+    "claim_en": "Bac 2014: with z = -5t, x + y = 2 + 5t",
+    "lhs": "(3*t+Rational(1,2))+(2*t+Rational(3,2))",
+    "rhs": "2+5*t",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5*t + 2",
+     "rhs": "5*t + 2"
+    }
+   },
+   {
+    "claim_en": "Bac 2014: 6x - 4y = -3 + 10t for the given x and y",
+    "lhs": "6*(3*t+Rational(1,2))-4*(2*t+Rational(3,2))",
+    "rhs": "-3+10*t",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "10*t - 3",
+     "rhs": "10*t - 3"
+    }
+   },
+   {
+    "claim_en": "Bac 2014: the line satisfies 6x - 4y + 2z + 3 = 0",
+    "lhs": "6*(3*t+Rational(1,2))-4*(2*t+Rational(3,2))+2*(-5*t)+3",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4935,
+  "output_tokens": 19493,
+  "output_tokens_details": {
+   "thinking_tokens": 14829
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.103052,
+ "batch_price": true,
+ "fails": []
+}

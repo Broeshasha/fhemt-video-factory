@@ -1,0 +1,483 @@
+{
+ "id": "KEY-3002-P-RL-02",
+ "job": {
+  "id": "KEY-3002-P-RL-02",
+  "kind": "key_idea",
+  "subject": "phy",
+  "batch": "v2/phy_ch02",
+  "module": "3002",
+  "chapter": "chapter_02",
+  "also_modules": [
+   "3012"
+  ],
+  "skill": "P-RL-02",
+  "bac_count": 36,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "notebook"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "الدارة RL: المعادلة والحل",
+   "en": "RL circuit: the equation and its solution"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "notebook"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "math_motion.graph_draw",
+   "params": [
+    {
+     "name": "curve",
+     "value": "I_0(1-e^{-t/\\tau})"
+    },
+    {
+     "name": "x_min",
+     "value": "0"
+    },
+    {
+     "name": "x_max",
+     "value": "5"
+    },
+    {
+     "name": "marks",
+     "value": "I0 = E/(R + r)"
+    },
+    {
+     "name": "accent",
+     "value": "النظام الدائم"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَجِدُ حَلَّ الدَّارَةِ إِرْ إِلْ؟",
+   "voice_en": "How do we find the solution of the RL circuit?",
+   "caption_ar": "كيف نحل الدارة؟",
+   "caption_en": "How do we solve the circuit?",
+   "source_ids": [
+    "v2/brain/phy_ch02.json#skill_cards/P-RL-02"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "L·di/dt + (R + r)·i = E"
+     }
+    ],
+    "voice_ar": "إِلْ ضَرْبُ دِي الشِّدَّةِ عَلَى دِي تِي، زَائِدٌ إِرْ زَائِدٌ إِرْ الصَّغِيرَةُ ضَرْبُ الشِّدَّةِ، يُسَاوِي إِي.",
+    "voice_en": "L times d(i) over d(t), plus (R plus r) times i, equals E.",
+    "caption_ar": "معادلة الدارة",
+    "caption_en": "The circuit equation",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RL-02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "L\\frac{di}{dt}+(R+r)\\,i=E"
+     },
+     {
+      "name": "to",
+      "value": "\\frac{di}{dt}+\\frac{R+r}{L}\\,i=\\frac{E}{L}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{R+r}{L}"
+     }
+    ],
+    "voice_ar": "نَقْسِمُ كُلَّ الحُدُودِ عَلَى إِلْ. فَيَظْهَرُ المُعَامِلُ: إِرْ زَائِدٌ إِرْ الصَّغِيرَةُ عَلَى إِلْ، وَالطَّرَفُ الأَيْمَنُ: إِي عَلَى إِلْ.",
+    "voice_en": "We divide every term by L. The coefficient appears: (R plus r) over L, and the right side: E over L.",
+    "caption_ar": "نقسم كل الحدود على L",
+    "caption_en": "Divide every term by L",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RL-02",
+     "v2/brain/misconceptions/phy.json#MC-PHY-067"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "notebook.highlighter",
+    "params": [
+     {
+      "name": "text",
+      "value": "الحل: i = I0(1 − e^{−t/τ})"
+     },
+     {
+      "name": "highlight",
+      "value": "I0(1 − e^{−t/τ})"
+     }
+    ],
+    "voice_ar": "وَالحَلُّ: الشِّدَّةُ تُسَاوِي إِي صِفْر ضَرْبُ، وَاحِدٌ نَاقِصٌ إِ أُسْ نَاقِصِ تِي عَلَى تُو.",
+    "voice_en": "And the solution: i equals I0 times (one minus e to the minus t over tau).",
+    "caption_ar": "شكل الحل",
+    "caption_en": "The form of the solution",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RL-02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "(R+r)\\,I_0=E"
+     },
+     {
+      "name": "term",
+      "value": "(R+r)"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "I_0=\\frac{E}{R+r}"
+     }
+    ],
+    "voice_ar": "فِي النِّظَامِ الدَّائِمِ: دِي الشِّدَّةِ عَلَى دِي تِي تُسَاوِي صِفْرًا. إِذَنْ مَجْمُوعُ المُقَاوَمَتَيْنِ ضَرْبُ إِي صِفْر يُسَاوِي إِي.",
+    "voice_en": "In the steady state: di/dt equals zero. So the sum of the two resistances times I0 equals E.",
+    "caption_ar": "في النظام الدائم: di/dt = 0",
+    "caption_en": "Steady state: di/dt = 0",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RL-02",
+     "v2/brain/misconceptions/phy.json#MC-PHY-066"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "E = 12 V || R = 5 Ω || r = 3 Ω || I0 = ؟"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: إِي اثْنَا عَشَرَ فُولْط، إِرْ خَمْسَةُ أُوم، وَإِرْ الصَّغِيرَةُ ثَلَاثَةُ أُوم. نَحْسُبُ إِي صِفْر.",
+    "voice_en": "Example: E is twelve volts, R is five ohms, and r is three ohms. We compute I0.",
+    "caption_ar": "مثال من الدرس",
+    "caption_en": "Worked example",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RL-02"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "I_0=\\frac{12}{5+3}"
+     },
+     {
+      "name": "to",
+      "value": "I_0=1{,}5\\ A"
+     },
+     {
+      "name": "accent",
+      "value": "1{,}5"
+     }
+    ],
+    "voice_ar": "إِي صِفْر يُسَاوِي اثْنَيْ عَشَرَ عَلَى خَمْسَةٍ زَائِدٍ ثَلَاثَةٍ، أَيْ وَاحِدٌ فَاصِلْ خَمْسَةٌ أَمْبِير.",
+    "voice_en": "I0 equals twelve over five plus three, that is one point five amperes.",
+    "caption_ar": "I0 = 1,5 A",
+    "caption_en": "I0 = 1.5 A",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RL-02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "I0 = E/R"
+     },
+     {
+      "name": "right",
+      "value": "I0 = E/(R + r)"
+     },
+     {
+      "name": "cross_out",
+      "value": "E/R"
+     },
+     {
+      "name": "fix",
+      "value": "E/(R + r)"
+     }
+    ],
+    "voice_ar": "فَخٌّ مَعْرُوفٌ: نِسْيَانُ إِرْ الصَّغِيرَةِ. لَا نَكْتُبُ إِي صِفْر يُسَاوِي إِي عَلَى إِرْ، بَلْ إِي عَلَى مَجْمُوعِ المُقَاوَمَتَيْنِ.",
+    "voice_en": "A known trap: forgetting little r. We do not write I0 equals E over R, but E over the sum of the two resistances.",
+    "caption_ar": "فخ: نسيان r",
+    "caption_en": "Trap: forgetting r",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-066"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "نقسم كل الحدود على L: (R + r)/L"
+     },
+     {
+      "name": "color",
+      "value": "amber"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: بَعْدَ القِسْمَةِ عَلَى إِلْ يَصِيرُ المُعَامِلُ إِرْ زَائِدٌ إِرْ الصَّغِيرَةُ عَلَى إِلْ، لَا إِلْ عَلَى المَجْمُوعِ.",
+    "voice_en": "Remember: after dividing by L the coefficient is (R plus r) over L, not L over the sum.",
+    "caption_ar": "المعامل: (R + r)/L",
+    "caption_en": "The coefficient: (R + r)/L",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-067"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "notebook.highlighter",
+    "params": [
+     {
+      "name": "text",
+      "value": "36 سؤالًا منقطًا في فهرسنا للبكالوريا 2008-2026"
+     },
+     {
+      "name": "highlight",
+      "value": "36 سؤالًا"
+     }
+    ],
+    "voice_ar": "فِي فِهْرِسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ، سِتَّةٌ وَثَلَاثُونَ سُؤَالًا مُنَقَّطًا تَخُصُّ هَذِهِ المَهَارَةَ، مِنْ أَلْفَيْنِ وَثَمَانِيَةٍ إِلَى أَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ.",
+    "voice_en": "In our index of real bac papers, thirty-six scored questions use this skill, from 2008 to 2026.",
+    "caption_ar": "36 سؤالًا في فهرسنا",
+    "caption_en": "36 questions in our index",
+    "source_ids": [
+     "v2/brain/phy/bac_steps.json#3002/count/P-RL-02"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة الآن"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3002/chapter_02/source.json#chapter.title",
+   "v2/brain/phy_ch02.json#skill_cards/P-RL-02",
+   "v2/brain/misconceptions/phy.json#MC-PHY-066",
+   "v2/brain/misconceptions/phy.json#MC-PHY-067",
+   "v2/brain/phy/bac_steps.json#3002/count/P-RL-02"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Dividing L di/dt + (R+r) i = E by L gives di/dt + ((R+r)/L) i = E/L (D stands for di/dt)",
+    "lhs": "(L*D + (R+r)*i)/L",
+    "rhs": "D + (R+r)/L*i",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "In the steady state (R+r)*I0 = E with I0 = E/(R+r)",
+    "lhs": "(R+r)*(E/(R+r))",
+    "rhs": "E",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "i = I0(1 - e^{-t/tau}) with I0 = E/(R+r) and tau = L/(R+r) satisfies L di/dt + (R+r) i = E",
+    "lhs": "L*diff(E/(R+r)*(1-exp(-t*(R+r)/L)),t) + (R+r)*(E/(R+r)*(1-exp(-t*(R+r)/L)))",
+    "rhs": "E",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Worked example: 12/(5+3) = 1.5",
+    "lhs": "Integer(12)/(5+3)",
+    "rhs": "Float(1.5)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version I0 = E/R is not equal to E/(R+r)",
+    "lhs": "E/R",
+    "rhs": "E/(R+r)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong coefficient L/(R+r) is not equal to (R+r)/L",
+    "lhs": "L/(R+r)",
+    "rhs": "(R+r)/L",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The value of tau (L/(R+r)) is not stated in the pack; it is used only in a math check and is not said or shown in the video.",
+   "The pack does not define i, E, r or L in words; the voice reads the letters and says 'the intensity' for i, and 'the sum of the two resistances' for R + r.",
+   "How to draw the full curve or the meaning of the time constant is not in the pack, so it is not explained."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 162,
+  "est_seconds": 70,
+  "declared_seconds": 74,
+  "styles_used": [
+   "math_motion",
+   "notebook",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Dividing L di/dt + (R+r) i = E by L gives di/dt + ((R+r)/L) i = E/L (D stands for di/dt)",
+    "lhs": "(L*D + (R+r)*i)/L",
+    "rhs": "D + (R+r)/L*i",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(D*L + i*(R + r))/L",
+     "rhs": "D + i*(R + r)/L"
+    }
+   },
+   {
+    "claim_en": "In the steady state (R+r)*I0 = E with I0 = E/(R+r)",
+    "lhs": "(R+r)*(E/(R+r))",
+    "rhs": "E",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "E",
+     "rhs": "E"
+    }
+   },
+   {
+    "claim_en": "i = I0(1 - e^{-t/tau}) with I0 = E/(R+r) and tau = L/(R+r) satisfies L di/dt + (R+r) i = E",
+    "lhs": "L*diff(E/(R+r)*(1-exp(-t*(R+r)/L)),t) + (R+r)*(E/(R+r)*(1-exp(-t*(R+r)/L)))",
+    "rhs": "E",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "E*(1 - exp(-t*(R + r)/L)) + E*exp(-t*(R + r)/L)",
+     "rhs": "E"
+    }
+   },
+   {
+    "claim_en": "Worked example: 12/(5+3) = 1.5",
+    "lhs": "Integer(12)/(5+3)",
+    "rhs": "Float(1.5)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3/2",
+     "rhs": "1.50000000000000"
+    }
+   },
+   {
+    "claim_en": "Wrong version I0 = E/R is not equal to E/(R+r)",
+    "lhs": "E/R",
+    "rhs": "E/(R+r)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "E/R",
+     "rhs": "E/(R + r)"
+    }
+   },
+   {
+    "claim_en": "Wrong coefficient L/(R+r) is not equal to (R+r)/L",
+    "lhs": "L/(R+r)",
+    "rhs": "(R+r)/L",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "L/(R + r)",
+     "rhs": "(R + r)/L"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2657,
+  "output_tokens": 16654,
+  "output_tokens_details": {
+   "thinking_tokens": 12121
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.086579,
+ "batch_price": true,
+ "fails": []
+}

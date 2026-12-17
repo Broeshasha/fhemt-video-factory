@@ -1,0 +1,311 @@
+{
+ "id": "MIST-3001-MC-SVT-136",
+ "job": {
+  "id": "MIST-3001-MC-SVT-136",
+  "kind": "mistake",
+  "subject": "svt",
+  "batch": "v2/svt_se05",
+  "module": "3001",
+  "chapter": "chapter_05",
+  "also_modules": [],
+  "misconception": "MC-SVT-136",
+  "quiz_options_using_it": 8,
+  "styles": [
+   "wrong_right",
+   "notebook",
+   "kinetic"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: جمع الكمونات بعد المشبكية",
+   "en": "Common mistake: adding postsynaptic potentials"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "wrong_right",
+   "notebook",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "تنبيه واحد يكفي دائما"
+    },
+    {
+     "name": "right",
+     "value": "نجمع ثم نقارن بالعتبة"
+    },
+    {
+     "name": "cross_out",
+     "value": "يكفي دائما"
+    },
+    {
+     "name": "fix",
+     "value": "نقارن بالعتبة"
+    }
+   ],
+   "voice_ar": "هَلْ يَكْفِي تَنْبِيهٌ وَاحِدٌ دَائِمًا؟",
+   "voice_en": "Is one stimulus always enough?",
+   "caption_ar": "هل يكفي تنبيه واحد؟",
+   "caption_en": "Is one stimulus enough?",
+   "source_ids": [
+    "v2/brain/misconceptions/svt.json#MC-SVT-136"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "فخ كلاسيكي || إهمال الكمون المثبط || أو: تنبيه واحد يكفي دائما"
+     }
+    ],
+    "voice_ar": "هَذَا فَخٌّ كَلَاسِيكِيٌّ: إِهْمَالُ الكُمُونِ المُثَبِّطِ، أَوِ الظَّنُّ أَنَّ تَنْبِيهًا وَاحِدًا يَكْفِي دَائِمًا.",
+    "voice_en": "This is a classic trap: ignoring the inhibitory potential, or thinking one stimulus is always enough.",
+    "caption_ar": "فخ كلاسيكي",
+    "caption_en": "A classic trap",
+    "source_ids": [
+     "v2/brain/misconceptions/svt.json#MC-SVT-136"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "اجمعوا جبريا || ثم قارنوا || بالعتبة"
+     },
+     {
+      "name": "accent",
+      "value": "بالعتبة"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "الحَلُّ: نَجْمَعُ جَبْرِيًّا. المُنَبِّهُ مَوْجَبٌ وَالمُثَبِّطُ سَالِبٌ. ثُمَّ نُقَارِنُ بِالعَتَبَةِ.",
+    "voice_en": "The fix: we add algebraically. The excitatory is positive and the inhibitory is negative. Then we compare with the threshold.",
+    "caption_ar": "اجمعوا ثم قارنوا",
+    "caption_en": "Add, then compare",
+    "source_ids": [
+     "v2/brain/misconceptions/svt.json#MC-SVT-136",
+     "v2/brain/svt_se05.json#skill_cards/S-NERV-06"
+    ]
+   },
+   {
+    "seconds": 10,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "العتبة: +15 mV || ثلاثة منبهة: 3 × 6 = +18 mV || مثبط: -5 mV"
+     }
+    ],
+    "voice_ar": "لِنَرَ مِثَالًا: العَتَبَةُ خَمْسَةَ عَشَرَ مِيلِي فُولْط. ثَلَاثَةُ كُمُونَاتٍ مُنَبِّهَةٍ، كُلٌّ مِنْهَا سِتَّةٌ، وَكُمُونٌ مُثَبِّطٌ سَالِبُ خَمْسَةٍ.",
+    "voice_en": "Let's see an example: the threshold is fifteen millivolts. Three excitatory potentials, each of six, and one inhibitory potential of minus five.",
+    "caption_ar": "مثال من الدرس",
+    "caption_en": "An example from the lesson",
+    "source_ids": [
+     "v2/brain/svt_se05.json#skill_cards/S-NERV-06"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نهمل المثبط: +18 mV"
+     },
+     {
+      "name": "right",
+      "value": "18 - 5 = +13 mV < 15 mV"
+     },
+     {
+      "name": "cross_out",
+      "value": "+18 mV"
+     },
+     {
+      "name": "fix",
+      "value": "+13 mV"
+     }
+    ],
+    "voice_ar": "المَجْمُوعُ ثَمَانِيَةَ عَشَرَ نَاقِصَ خَمْسَةٍ، أَيْ ثَلَاثَةَ عَشَرَ، وَهُوَ أَقَلُّ مِنَ العَتَبَةِ: لَا كُمُونَ عَمَلٍ.",
+    "voice_en": "The sum is eighteen minus five, that is thirteen, which is less than the threshold: no action potential.",
+    "caption_ar": "لا كمون عمل",
+    "caption_en": "No action potential",
+    "source_ids": [
+     "v2/brain/svt_se05.json#skill_cards/S-NERV-06"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِنَفْهَمَ مَعًا خُطْوَةً خُطْوَةً.",
+   "voice_en": "Follow Fhemt so we can understand together, step by step.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/brain/misconceptions/svt.json#MC-SVT-136",
+   "v2/brain/svt_se05.json#skill_cards/S-NERV-06"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Three PPSEs of 6 mV give 18 mV",
+    "lhs": "3*6",
+    "rhs": "18",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "18 - 5 = 13",
+    "lhs": "18-5",
+    "rhs": "13",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The sum 13 mV does not reach the 15 mV threshold (13 is not 15, and is less)",
+    "lhs": "13",
+    "rhs": "15",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Ignoring the PPSI (wrong sum 18) differs from the correct algebraic sum 13",
+    "lhs": "18",
+    "rhs": "18-5",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "Arabic names for the potentials (المنبه / المثبط) are our translation of PPSE / PPSI, since the pack gives only the abbreviations on screen",
+   "The pack's bac count for S-NERV-06 was not used in this short video"
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 66,
+  "est_seconds": 29,
+  "declared_seconds": 39,
+  "styles_used": [
+   "kinetic",
+   "notebook",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Three PPSEs of 6 mV give 18 mV",
+    "lhs": "3*6",
+    "rhs": "18",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "18",
+     "rhs": "18"
+    }
+   },
+   {
+    "claim_en": "18 - 5 = 13",
+    "lhs": "18-5",
+    "rhs": "13",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "13",
+     "rhs": "13"
+    }
+   },
+   {
+    "claim_en": "The sum 13 mV does not reach the 15 mV threshold (13 is not 15, and is less)",
+    "lhs": "13",
+    "rhs": "15",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 2)",
+     "lhs": "13",
+     "rhs": "15"
+    }
+   },
+   {
+    "claim_en": "Ignoring the PPSI (wrong sum 18) differs from the correct algebraic sum 13",
+    "lhs": "18",
+    "rhs": "18-5",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 5)",
+     "lhs": "18",
+     "rhs": "13"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3936,
+  "output_tokens": 5427,
+  "output_tokens_details": {
+   "thinking_tokens": 3047
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.031723,
+ "batch_price": true,
+ "fails": []
+}

@@ -1,0 +1,211 @@
+{
+ "title": {
+  "ar": "خطأ شائع: قسمة معادلة الشحن",
+  "en": "Common mistake: dividing the charging equation"
+ },
+ "skin": "light_paper",
+ "styles": [
+  "math_motion",
+  "kinetic",
+  "wrong_right"
+ ],
+ "hook": {
+  "seconds": 3.5,
+  "template": "math_motion.equation_morph",
+  "params": [
+   {
+    "name": "from",
+    "value": "RC\\,\\frac{d u_C}{dt} + u_C = E"
+   },
+   {
+    "name": "to",
+    "value": "\\frac{d u_C}{dt} + \\frac{u_C}{RC} = \\frac{E}{RC}"
+   },
+   {
+    "name": "accent",
+    "value": "\\frac{E}{RC}"
+   }
+  ],
+  "voice_ar": "هَلْ تَقْسِمُونَ كُلَّ الحُدُودِ عَلَى نَفْسِ العَدَدِ؟",
+  "voice_en": "Do you divide every term by the same number?",
+  "caption_ar": "اقسموا كل الحدود",
+  "caption_en": "Divide every term",
+  "source_ids": [
+   "v2/brain/misconceptions/phy.json#MC-PHY-050",
+   "v2/brain/phy_ch02.json#skill_cards/P-RC-02"
+  ]
+ },
+ "scenes": [
+  {
+   "seconds": 7,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "الطرف الثاني E/R"
+    },
+    {
+     "name": "right",
+     "value": "الطرف الثاني E/RC"
+    },
+    {
+     "name": "cross_out",
+     "value": "E/R"
+    },
+    {
+     "name": "fix",
+     "value": "E/RC"
+    }
+   ],
+   "voice_ar": "خَطَأٌ شَائِعٌ: كِتَابَةُ إِي عَلَى آرْ فَقَطْ. وَالصَّحِيحُ: إِي عَلَى آرْ سِي.",
+   "voice_en": "A common mistake: writing E over R only. The right one: E over RC.",
+   "caption_ar": "E/R خطأ، E/RC صحيح",
+   "caption_en": "E/R is wrong, E/RC is right",
+   "source_ids": [
+    "v2/brain/misconceptions/phy.json#MC-PHY-050"
+   ]
+  },
+  {
+   "seconds": 7,
+   "template": "kinetic.words",
+   "params": [
+    {
+     "name": "words",
+     "value": "ننطلق من المعادلة الأصلية || نقسم كل الحدود || على نفس العدد"
+    },
+    {
+     "name": "accent",
+     "value": "على نفس العدد"
+    },
+    {
+     "name": "rhythm",
+     "value": "medium"
+    }
+   ],
+   "voice_ar": "الحَلُّ: نَنْطَلِقُ مِنَ المُعَادَلَةِ الأَصْلِيَّةِ، ثُمَّ نَقْسِمُ كُلَّ الحُدُودِ عَلَى نَفْسِ العَدَدِ.",
+   "voice_en": "The fix: start from the original equation, then divide every term by the same number.",
+   "caption_ar": "كل الحدود، نفس العدد",
+   "caption_en": "Every term, same number",
+   "source_ids": [
+    "v2/brain/misconceptions/phy.json#MC-PHY-050"
+   ]
+  },
+  {
+   "seconds": 8,
+   "template": "math_motion.term_cancel",
+   "params": [
+    {
+     "name": "expr",
+     "value": "RC\\,\\frac{d u_C}{dt} + u_C = E"
+    },
+    {
+     "name": "cancel",
+     "value": "RC"
+    },
+    {
+     "name": "result",
+     "value": "\\frac{d u_C}{dt} + \\frac{u_C}{RC} = \\frac{E}{RC}"
+    }
+   ],
+   "voice_ar": "نَقْسِمُ عَلَى آرْ سِي: يَبْقَى الحَدُّ الأَوَّلُ، وَيُصْبِحُ الثَّانِي يُو سِي عَلَى آرْ سِي، وَالثَّالِثُ إِي عَلَى آرْ سِي.",
+   "voice_en": "We divide by RC: the first term stays, the second becomes u_C over RC, the third E over RC.",
+   "caption_ar": "القسمة على RC",
+   "caption_en": "Dividing by RC",
+   "source_ids": [
+    "v2/brain/phy_ch02.json#skill_cards/P-RC-02"
+   ]
+  },
+  {
+   "seconds": 8,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\alpha = \\frac{1}{RC} = \\frac{1}{0{,}1}"
+    },
+    {
+     "name": "to",
+     "value": "\\alpha = 10\\ s^{-1}"
+    },
+    {
+     "name": "accent",
+     "value": "10"
+    }
+   ],
+   "voice_ar": "فِي المِثَالِ: آرْ سِي يُسَاوِي صِفْر فَاصِل وَاحِد ثَانِيَة. إِذَنْ أَلْفَا يُسَاوِي عَشَرَةً، وَبِيتَا يُسَاوِي سِتِّينَ.",
+   "voice_en": "In the example: RC equals 0.1 second. So alpha equals 10, and beta equals 60.",
+   "caption_ar": "α = 10 ، β = 60",
+   "caption_en": "alpha = 10, beta = 60",
+   "source_ids": [
+    "v2/brain/phy_ch02.json#skill_cards/P-RC-02"
+   ]
+  }
+ ],
+ "end_card": {
+  "seconds": 4,
+  "template": "universal.end_card",
+  "params": [
+   {
+    "name": "cta",
+    "value": "follow"
+   },
+   {
+    "name": "line",
+    "value": "تابعوا فهمت لمزيد من الأفكار"
+   }
+  ],
+  "voice_ar": "تَابِعُوا فْهِمْتْ لِمَزِيدٍ مِنَ الأَفْكَارِ.",
+  "voice_en": "Follow Fhemt for more ideas.",
+  "caption_ar": "تابعوا فهمت",
+  "caption_en": "Follow Fhemt",
+  "source_ids": []
+ },
+ "source_ids": [
+  "v2/brain/misconceptions/phy.json#MC-PHY-050",
+  "v2/brain/phy_ch02.json#skill_cards/P-RC-02"
+ ],
+ "math_checks": [
+  {
+   "claim_en": "Dividing RC*w + u = E by RC gives w + u/(RC), where w stands for du_C/dt",
+   "lhs": "(R*C*w + uC)/(R*C)",
+   "rhs": "w + uC/(R*C)",
+   "assume_positive": true,
+   "expect": "equal",
+   "tolerance": 0
+  },
+  {
+   "claim_en": "The wrong right side E/R is not equal to the correct E/RC",
+   "lhs": "E/R",
+   "rhs": "E/(R*C)",
+   "assume_positive": true,
+   "expect": "not_equal",
+   "tolerance": 0
+  },
+  {
+   "claim_en": "RC = 10^3 x 10^-4 = 0.1 s",
+   "lhs": "1000*Rational(1,10000)",
+   "rhs": "Rational(1,10)",
+   "assume_positive": false,
+   "expect": "equal",
+   "tolerance": 0
+  },
+  {
+   "claim_en": "alpha = 1/RC = 10 s^-1",
+   "lhs": "1/Rational(1,10)",
+   "rhs": "10",
+   "assume_positive": false,
+   "expect": "equal",
+   "tolerance": 0
+  },
+  {
+   "claim_en": "beta = E/RC = 6/0.1 = 60 V/s",
+   "lhs": "6/Rational(1,10)",
+   "rhs": "60",
+   "assume_positive": false,
+   "expect": "equal",
+   "tolerance": 0
+  }
+ ],
+ "not_sourced": [],
+ "job_id": "MIST-3002-MC-PHY-050"
+}

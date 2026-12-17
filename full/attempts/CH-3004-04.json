@@ -1,0 +1,549 @@
+{
+ "id": "CH-3004-04",
+ "job": {
+  "id": "CH-3004-04",
+  "kind": "chapter",
+  "subject": "math",
+  "batch": "v2/math_ch04",
+  "module": "3004",
+  "chapter": "chapter_04",
+  "also_modules": [
+   "3014"
+  ],
+  "example_skill": "M-STU-05",
+  "styles": [
+   "big_numbers",
+   "kinetic",
+   "math_motion"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   120
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "التزايد المقارن ودراسة الدوال",
+   "en": "Comparative growth and function study"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "big_numbers",
+   "kinetic",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "big_numbers.count_up",
+   "params": [
+    {
+     "name": "value",
+     "value": "71"
+    },
+    {
+     "name": "label",
+     "value": "سؤالا منقطا عن جدول التغيرات"
+    }
+   ],
+   "voice_ar": "وَاحِدٌ وَسَبْعُونَ سُؤَالًا مُنَقَّطًا فِي فَهْرَسِنَا لِمَوَاضِيعِ البَكَالُورْيَا.",
+   "voice_en": "Seventy-one scored questions in our index of bac papers.",
+   "caption_ar": "في فهرسنا لمواضيع البكالوريا",
+   "caption_en": "In our index of bac papers",
+   "source_ids": [
+    "v2/brain/math/bac_steps.json#3004/count/M-STU-05"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "a^{b}"
+     },
+     {
+      "name": "to",
+      "value": "e^{b \\ln a}"
+     },
+     {
+      "name": "accent",
+      "value": "e^{b \\ln a}"
+     }
+    ],
+    "voice_ar": "أَوَّلًا الدَّوَالُّ القُوَى: مِنْ أَجْلِ أَ أَكْبَرَ مِنْ صِفْرٍ، أَ أُسْ بِي يُسَاوِي إِ أُسْ بِي لُوغَارِيتْم أَ.",
+    "voice_en": "First, power functions: for a greater than zero, a to the power b equals e to the power b ln a.",
+    "caption_ar": "الشرط a > 0 ضروري",
+    "caption_en": "The condition a > 0 is required",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-01"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "الأسية تغلب كل قوة || القوة تغلب ln"
+     },
+     {
+      "name": "accent",
+      "value": "الأسية تغلب كل قوة"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "ثُمَّ التَّزَايُدُ المُقَارَنُ: الأُسِّيَّةُ تَغْلِبُ كُلَّ قُوَّةٍ، وَالقُوَّةُ تَغْلِبُ اللُّوغَارِيتْمَ.",
+    "voice_en": "Then comparative growth: the exponential beats every power, and a power beats the logarithm.",
+    "caption_ar": "الأسية تغلب القوة",
+    "caption_en": "Exp beats power",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-02"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3004/chapter_04/svg/fig_04_sign_g_2026.svg"
+     },
+     {
+      "name": "labels",
+      "value": "دراسة g || وجود α || إشارة g"
+     },
+     {
+      "name": "accent_label",
+      "value": "وجود α"
+     }
+    ],
+    "voice_ar": "فِي الدَّالَّةِ المُسَاعِدَةِ جِي: نَدْرُسُ تَغَيُّرَاتِهَا، وَنُثْبِتُ وُجُودَ أَلْفَا، وَنَسْتَنْتِجُ إِشَارَةَ جِي.",
+    "voice_en": "In the auxiliary function g: we study its variations, prove that alpha exists, and deduce the sign of g.",
+    "caption_ar": "الدالة المساعدة g",
+    "caption_en": "The auxiliary function g",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-03"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "g(α) = 0 || نستخرج ln α || نعوّض في f(α)"
+     },
+     {
+      "name": "accent",
+      "value": "نعوّض في f(α)"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "مِنْ جِي أَلْفَا يُسَاوِي صِفْرًا نَسْتَخْرِجُ لُوغَارِيتْمَ أَلْفَا أَوْ أُسِّيَّةَ أَلْفَا، ثُمَّ نُعَوِّضُ فِي إِفْ أَلْفَا وَنَحْصُرُهَا.",
+    "voice_en": "From g(alpha) = 0 we extract ln alpha or e to the alpha, then substitute in f(alpha) and bound it.",
+    "caption_ar": "نعوّض ثم نحصر f(α)",
+    "caption_en": "Substitute, then bound f(α)",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-04"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3004/chapter_04/svg/fig_05_table_f_2026s2.svg"
+     },
+     {
+      "name": "labels",
+      "value": "إشارة f′ || الأسهم || النهايات || القيم الحدية"
+     },
+     {
+      "name": "accent_label",
+      "value": "إشارة f′"
+     }
+    ],
+    "voice_ar": "الآنَ جَدْوَلُ التَّغَيُّرَاتِ: نَكْتُبُ إِفْ بْرِيم جُدَاءً أَوْ خَارِجَ قِسْمَةٍ، وَنَحْذِفُ العَوَامِلَ المُوجَبَةَ تَمَامًا.",
+    "voice_en": "Now the table of variations: write f′ as a product or quotient, and drop the strictly positive factors.",
+    "caption_ar": "جدول التغيرات الكامل",
+    "caption_en": "The full table of variations",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-05"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f'(x)=\\frac{2x(x-1)-(x^{2}+3)}{(x-1)^{2}}"
+     },
+     {
+      "name": "to",
+      "value": "f'(x)=\\frac{(x-3)(x+1)}{(x-1)^{2}}"
+     },
+     {
+      "name": "accent",
+      "value": "(x-3)(x+1)"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: إِفْ إِكْس يُسَاوِي إِكْس تَرْبِيع زَائِدَ ثَلَاثَةٍ عَلَى إِكْس نَاقِصِ وَاحِدٍ. نَشْتَقُّ وَنُبَسِّطُ البَسْطَ.",
+    "voice_en": "Example: f(x) = (x² + 3)/(x − 1). We differentiate and simplify the numerator.",
+    "caption_ar": "f(x) = (x² + 3)/(x − 1)",
+    "caption_en": "f(x) = (x² + 3)/(x − 1)",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-05"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\frac{(x-3)(x+1)}{(x-1)^{2}}"
+     },
+     {
+      "name": "cancel",
+      "value": "(x-1)^{2}"
+     },
+     {
+      "name": "result",
+      "value": "(x-3)(x+1)"
+     }
+    ],
+    "voice_ar": "المُرَبَّعُ مُوجَبٌ تَمَامًا فَنَحْذِفُهُ: إِشَارَةُ إِفْ بْرِيم مِنْ إِشَارَةِ إِكْس نَاقِصِ ثَلَاثَةٍ فِي إِكْس زَائِدِ وَاحِدٍ.",
+    "voice_en": "The square is strictly positive so we drop it: the sign of f′ is the sign of (x − 3)(x + 1).",
+    "caption_ar": "نحذف المربع الموجب",
+    "caption_en": "Drop the positive square",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-05"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "كبرى محلية −2 عند −1 || صغرى محلية 6 عند 3"
+     },
+     {
+      "name": "accent",
+      "value": "كبرى محلية −2 عند −1"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "النَّتِيجَةُ: قِيمَةٌ كُبْرَى مَحَلِّيَّةٌ سَالِبُ اثْنَيْنِ عِنْدَ سَالِبِ وَاحِدٍ، وَصُغْرَى مَحَلِّيَّةٌ سِتَّةٌ عِنْدَ ثَلَاثَةٍ.",
+    "voice_en": "The result: a local maximum of −2 at −1, and a local minimum of 6 at 3.",
+    "caption_ar": "القيم الحدية للمثال",
+    "caption_en": "The extreme values of the example",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-05"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3004/chapter_04/svg/fig_06_position_2025.svg"
+     },
+     {
+      "name": "labels",
+      "value": "إشارة f(x) − g(x)"
+     },
+     {
+      "name": "accent_label",
+      "value": "إشارة f(x) − g(x)"
+     }
+    ],
+    "voice_ar": "لِلْوَضْعِ النِّسْبِيِّ نَدْرُسُ إِشَارَةَ إِفْ إِكْس نَاقِصِ جِي إِكْس: مُوجَبَةٌ فَالمُنْحَنَى فَوْقَ، وَسَالِبَةٌ فَتَحْتَ.",
+    "voice_en": "For relative position we study the sign of f(x) − g(x): positive means the curve is above, negative means below.",
+    "caption_ar": "الوضع النسبي للمنحنيين",
+    "caption_en": "Relative position of two curves",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-06"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "التناظر || المنحنيات المستنتجة || إنشاء المنحنى || المناقشة البيانية || عائلات الدوال || الأمثلية"
+     },
+     {
+      "name": "accent",
+      "value": "إنشاء المنحنى"
+     },
+     {
+      "name": "rhythm",
+      "value": "fast"
+     }
+    ],
+    "voice_ar": "وَبَعْدَهَا: التَّنَاظُرُ، وَالمُنْحَنَيَاتُ المُسْتَنْتَجَةُ، وَإِنْشَاءُ المُنْحَنَى، وَالمُنَاقَشَةُ البَيَانِيَّةُ، وَعَائِلَاتُ الدَّوَالِّ، وَالأَمْثَلِيَّةُ.",
+    "voice_en": "After that: symmetry, derived curves, drawing the curve, graphical discussion, families of functions, and optimisation.",
+    "caption_ar": "بقية مهارات الفصل",
+    "caption_en": "The rest of the chapter's skills",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-07",
+     "v2/brain/math_ch04.json#skill_cards/M-STU-08",
+     "v2/brain/math_ch04.json#skill_cards/M-STU-09",
+     "v2/brain/math_ch04.json#skill_cards/M-STU-10",
+     "v2/brain/math_ch04.json#skill_cards/M-STU-11",
+     "v2/brain/math_ch04.json#skill_cards/M-STU-12"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "big_numbers.growing_bars",
+    "params": [
+     {
+      "name": "bars",
+      "value": "جدول التغيرات=71 || إنشاء المنحنى=57 || الدالة المساعدة=47"
+     }
+    ],
+    "voice_ar": "وَالفَهْرَسُ مِنْ أَلْفَيْنِ وَثَمَانِيَةٍ إِلَى أَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ: سَبْعَةٌ وَخَمْسُونَ سُؤَالًا مُنَقَّطًا عَنْ إِنْشَاءِ المُنْحَنَى، وَسَبْعَةٌ وَأَرْبَعُونَ عَنِ الدَّالَّةِ المُسَاعِدَةِ.",
+    "voice_en": "The index covers 2008 to 2026: fifty-seven scored questions on drawing the curve, and forty-seven on the auxiliary function.",
+    "caption_ar": "أسئلة منقطة في فهرسنا، 2008 إلى 2026",
+    "caption_en": "Scored questions in our index, 2008 to 2026",
+    "source_ids": [
+     "v2/brain/math/bac_steps.json#3004/count/M-STU-05",
+     "v2/brain/math/bac_steps.json#3004/count/M-STU-09",
+     "v2/brain/math/bac_steps.json#3004/count/M-STU-03"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت لفصول أخرى"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِفُصُولٍ أُخْرَى فِي دَقِيقَتَيْنِ.",
+   "voice_en": "Follow Fhemt for more chapters in two minutes.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_04/source.json#chapter.title",
+   "v2/brain/math_ch04.json#skill_cards/M-STU-01",
+   "v2/brain/math_ch04.json#skill_cards/M-STU-02",
+   "v2/brain/math_ch04.json#skill_cards/M-STU-03",
+   "v2/brain/math_ch04.json#skill_cards/M-STU-04",
+   "v2/brain/math_ch04.json#skill_cards/M-STU-05",
+   "v2/brain/math_ch04.json#skill_cards/M-STU-06",
+   "v2/brain/math_ch04.json#skill_cards/M-STU-07",
+   "v2/brain/math_ch04.json#skill_cards/M-STU-08",
+   "v2/brain/math_ch04.json#skill_cards/M-STU-09",
+   "v2/brain/math_ch04.json#skill_cards/M-STU-10",
+   "v2/brain/math_ch04.json#skill_cards/M-STU-11",
+   "v2/brain/math_ch04.json#skill_cards/M-STU-12",
+   "v2/brain/math/bac_steps.json#3004/count/M-STU-03",
+   "v2/brain/math/bac_steps.json#3004/count/M-STU-05",
+   "v2/brain/math/bac_steps.json#3004/count/M-STU-09"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "For a > 0: a^b = e^{b ln a}",
+    "lhs": "a**b",
+    "rhs": "exp(b*log(a))",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Derivative of (x^2+3)/(x-1) by the quotient rule",
+    "lhs": "diff((x**2+3)/(x-1), x)",
+    "rhs": "(2*x*(x-1)-(x**2+3))/(x-1)**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "f'(x) simplifies to (x-3)(x+1)/(x-1)^2",
+    "lhs": "diff((x**2+3)/(x-1), x)",
+    "rhs": "(x-3)*(x+1)/(x-1)**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "x^2 - 2x - 3 = (x-3)(x+1)",
+    "lhs": "x**2-2*x-3",
+    "rhs": "(x-3)*(x+1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "f(-1) = 4/(-2) = -2",
+    "lhs": "((-1)**2+3)/((-1)-1)",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "f(3) = 12/2 = 6",
+    "lhs": "(3**2+3)/(3-1)",
+    "rhs": "6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The pack does not describe the contents of the figures; the diagram labels are generic and follow only the skill cards.",
+   "No worked example is in the pack for skills 01-04 and 06-12, so these scenes give only the key ideas.",
+   "Skills 11 and 12 (families, optimisation) are only named; their counts (0 and 1) are not mentioned in the voice.",
+   "The 2026 bac item (g and f) is not used as a scene; the pack's worked example (skill 05) is used instead."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 175,
+  "est_seconds": 76,
+  "declared_seconds": 80,
+  "styles_used": [
+   "big_numbers",
+   "kinetic",
+   "math_motion"
+  ],
+  "sympy": [
+   {
+    "claim_en": "For a > 0: a^b = e^{b ln a}",
+    "lhs": "a**b",
+    "rhs": "exp(b*log(a))",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "a**b",
+     "rhs": "exp(b*log(a))"
+    }
+   },
+   {
+    "claim_en": "Derivative of (x^2+3)/(x-1) by the quotient rule",
+    "lhs": "diff((x**2+3)/(x-1), x)",
+    "rhs": "(2*x*(x-1)-(x**2+3))/(x-1)**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*x/(x - 1) - (x**2 + 3)/(x - 1)**2",
+     "rhs": "(-x**2 + 2*x*(x - 1) - 3)/(x - 1)**2"
+    }
+   },
+   {
+    "claim_en": "f'(x) simplifies to (x-3)(x+1)/(x-1)^2",
+    "lhs": "diff((x**2+3)/(x-1), x)",
+    "rhs": "(x-3)*(x+1)/(x-1)**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*x/(x - 1) - (x**2 + 3)/(x - 1)**2",
+     "rhs": "(x - 3)*(x + 1)/(x - 1)**2"
+    }
+   },
+   {
+    "claim_en": "x^2 - 2x - 3 = (x-3)(x+1)",
+    "lhs": "x**2-2*x-3",
+    "rhs": "(x-3)*(x+1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "x**2 - 2*x - 3",
+     "rhs": "(x - 3)*(x + 1)"
+    }
+   },
+   {
+    "claim_en": "f(-1) = 4/(-2) = -2",
+    "lhs": "((-1)**2+3)/((-1)-1)",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-2",
+     "rhs": "-2"
+    }
+   },
+   {
+    "claim_en": "f(3) = 12/2 = 6",
+    "lhs": "(3**2+3)/(3-1)",
+    "rhs": "6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "6",
+     "rhs": "6"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 10168,
+  "output_tokens": 23364,
+  "output_tokens_details": {
+   "thinking_tokens": 17442
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.12764,
+ "batch_price": true,
+ "fails": []
+}

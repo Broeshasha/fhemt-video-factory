@@ -1,0 +1,429 @@
+{
+ "id": "MIST-3004-MC-MATH-122",
+ "job": {
+  "id": "MIST-3004-MC-MATH-122",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "v2/math_ch03",
+  "module": "3004",
+  "chapter": "chapter_03",
+  "also_modules": [
+   "3014"
+  ],
+  "misconception": "MC-MATH-122",
+  "quiz_options_using_it": 14,
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: قراءة المقارب المائل",
+   "en": "Common mistake: reading the oblique asymptote"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "المقارب: y = x"
+    },
+    {
+     "name": "right",
+     "value": "المقارب: y = x + 1"
+    },
+    {
+     "name": "cross_out",
+     "value": "y = x"
+    },
+    {
+     "name": "fix",
+     "value": "y = x + 1"
+    }
+   ],
+   "voice_ar": "خَطَأٌ شَائِعٌ فِي قِرَاءَةِ الْمُقَارِبِ: إِيغْرِيك يُسَاوِي إِكْس!",
+   "voice_en": "A common mistake when reading the asymptote: y equals x!",
+   "caption_ar": "خطأ شائع في المقارب",
+   "caption_en": "A common mistake with the asymptote",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-122",
+    "v2/out/3004/chapter_03/extras.json#q_019"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f(x)=x-\\frac{1}{e^{x}-1}"
+     },
+     {
+      "name": "to",
+      "value": "f(x)=x+r(x)"
+     },
+     {
+      "name": "accent",
+      "value": "r(x)=-\\frac{1}{e^{x}-1}"
+     }
+    ],
+    "voice_ar": "لِنَأْخُذْ إِفْ إِكْس يُسَاوِي إِكْس نَاقِص وَاحِدٍ عَلَى إِ أُسْ إِكْس نَاقِص وَاحِدٍ.",
+    "voice_en": "Let's take f(x) = x − 1/(eˣ − 1).",
+    "caption_ar": "نكتب f(x) = x + r(x)",
+    "caption_en": "We write f(x) = x + r(x)",
+    "source_ids": [
+     "v2/out/3004/chapter_03/extras.json#q_019",
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-09"
+    ]
+   },
+   {
+    "seconds": 3.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "الباقي || لا نحذفه || نحسب نهايته"
+     },
+     {
+      "name": "accent",
+      "value": "نحسب نهايته"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "الْبَاقِي لَا نَحْذِفُهُ. نَحْسُبُ نِهَايَتَهُ.",
+    "voice_en": "We don't drop the rest. We compute its limit.",
+    "caption_ar": "لا نحذف الباقي",
+    "caption_en": "Don't drop the rest",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-122"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "-\\frac{1}{e^{x}-1}"
+     },
+     {
+      "name": "cancel",
+      "value": "e^{x}"
+     },
+     {
+      "name": "result",
+      "value": "-\\frac{1}{-1}=1"
+     }
+    ],
+    "voice_ar": "عِنْدَ نَاقِص مَا لَا نِهَايَةَ، إِ أُسْ إِكْس يَؤُولُ إِلَى صِفْرٍ. فَالْبَاقِي يَؤُولُ إِلَى وَاحِدٍ.",
+    "voice_en": "At −∞, eˣ tends to zero. So the rest tends to one.",
+    "caption_ar": "عند −∞ الباقي يؤول إلى 1",
+    "caption_en": "At −∞ the rest tends to 1",
+    "source_ids": [
+     "v2/out/3004/chapter_03/extras.json#q_019"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "y=ax+b"
+     },
+     {
+      "name": "to",
+      "value": "y=ax+b+c"
+     },
+     {
+      "name": "accent",
+      "value": "c"
+     }
+    ],
+    "voice_ar": "إِذَا آلَ الْبَاقِي إِلَى عَدَدٍ سِي، فَالْمُقَارِبُ: أَ إِكْس زَائِد بِي زَائِد سِي.",
+    "voice_en": "If the rest tends to a number c, the asymptote is ax + b + c.",
+    "caption_ar": "إذا r → c فالمقارب y = ax + b + c",
+    "caption_en": "If r → c, the asymptote is y = ax + b + c",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-122"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "المقارب: y = x"
+     },
+     {
+      "name": "right",
+      "value": "المقارب: y = x + 1"
+     },
+     {
+      "name": "cross_out",
+      "value": "y = x"
+     },
+     {
+      "name": "fix",
+      "value": "y = x + 1"
+     }
+    ],
+    "voice_ar": "إِذَنِ الْمُقَارِبُ الْمَائِلُ بِجِوَارِ نَاقِص مَا لَا نِهَايَةَ: إِيغْرِيك يُسَاوِي إِكْس زَائِد وَاحِدٍ.",
+    "voice_en": "So the oblique asymptote near −∞ is y = x + 1.",
+    "caption_ar": "المقارب هو y = x + 1",
+    "caption_en": "The asymptote is y = x + 1",
+    "source_ids": [
+     "v2/out/3004/chapter_03/extras.json#q_019"
+    ]
+   },
+   {
+    "seconds": 4.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "انظروا || إلى نهاية الباقي"
+     },
+     {
+      "name": "accent",
+      "value": "إلى نهاية الباقي"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "لِنَنْظُرْ إِلَى نِهَايَةِ الْبَاقِي قَبْلَ أَنْ نَكْتُبَ الْمُقَارِبَ.",
+    "voice_en": "Let's look at the limit of the rest before writing the asymptote.",
+    "caption_ar": "انظروا إلى نهاية الباقي",
+    "caption_en": "Look at the limit of the rest",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-122",
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-09"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 3.5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِمَزِيدٍ مِنَ الْأَخْطَاءِ الشَّائِعَةِ.",
+   "voice_en": "Follow Fhemt for more common mistakes.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_03/source.json#chapter.title",
+   "v2/brain/misconceptions/math.json#MC-MATH-122",
+   "v2/brain/math_ch03.json#skill_cards/M-LIM-09",
+   "v2/out/3004/chapter_03/extras.json#q_019"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "f(x) - x equals -1/(e^x - 1) for f(x) = x - 1/(e^x - 1)",
+    "lhs": "x - 1/(exp(x) - 1) - x",
+    "rhs": "-1/(exp(x) - 1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "e^x tends to 0 at -infinity",
+    "lhs": "limit(exp(x), x, -oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The rest -1/(e^x - 1) tends to 1 at -infinity",
+    "lhs": "limit(-1/(exp(x) - 1), x, -oo)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The rest does NOT tend to 0, so y = x is the wrong asymptote",
+    "lhs": "limit(-1/(exp(x) - 1), x, -oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "f(x) - (x + 1) tends to 0 at -infinity, so y = x + 1 is the asymptote",
+    "lhs": "limit(x - 1/(exp(x) - 1) - (x + 1), x, -oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "With a = 1, b = 0, c = 1 the asymptote ax + b + c is x + 1",
+    "lhs": "1*x + 0 + 1",
+    "rhs": "x + 1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count for M-LIM-09 exists in the pack but is not used in this short video.",
+   "The letter r is not in the pronunciation file, so the voice says «الباقي» (the rest) instead of reading r aloud."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 4 caption_ar 12 words"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 81,
+  "est_seconds": 35,
+  "declared_seconds": 40,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "f(x) - x equals -1/(e^x - 1) for f(x) = x - 1/(e^x - 1)",
+    "lhs": "x - 1/(exp(x) - 1) - x",
+    "rhs": "-1/(exp(x) - 1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-1/(exp(x) - 1)",
+     "rhs": "-1/(exp(x) - 1)"
+    }
+   },
+   {
+    "claim_en": "e^x tends to 0 at -infinity",
+    "lhs": "limit(exp(x), x, -oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "The rest -1/(e^x - 1) tends to 1 at -infinity",
+    "lhs": "limit(-1/(exp(x) - 1), x, -oo)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "The rest does NOT tend to 0, so y = x is the wrong asymptote",
+    "lhs": "limit(-1/(exp(x) - 1), x, -oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 1)",
+     "lhs": "1",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "f(x) - (x + 1) tends to 0 at -infinity, so y = x + 1 is the asymptote",
+    "lhs": "limit(x - 1/(exp(x) - 1) - (x + 1), x, -oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "With a = 1, b = 0, c = 1 the asymptote ax + b + c is x + 1",
+    "lhs": "1*x + 0 + 1",
+    "rhs": "x + 1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "x + 1",
+     "rhs": "x + 1"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3062,
+  "output_tokens": 9565,
+  "output_tokens_details": {
+   "thinking_tokens": 6416
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.051539,
+ "batch_price": true,
+ "fails": []
+}

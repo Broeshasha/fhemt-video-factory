@@ -1,0 +1,568 @@
+{
+ "id": "KEY-3004-M-SEQ-03",
+ "job": {
+  "id": "KEY-3004-M-SEQ-03",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch05",
+  "module": "3004",
+  "chapter": "chapter_05",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-SEQ-03",
+  "bac_count": 30,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "البرهان بالتراجع",
+   "en": "Proof by induction"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "نتحقق من بعض الحدود فقط"
+    },
+    {
+     "name": "right",
+     "value": "نتحقق من البداية ثم نبرهن الوراثة"
+    },
+    {
+     "name": "cross_out",
+     "value": "بعض الحدود فقط"
+    },
+    {
+     "name": "fix",
+     "value": "نبرهن الوراثة"
+    }
+   ],
+   "voice_ar": "هَلْ يَكْفِي أَنْ نَتَحَقَّقَ مِنْ بَعْضِ الحُدُودِ؟",
+   "voice_en": "Is it enough to check a few terms?",
+   "caption_ar": "لا يكفي التحقق من بعض الحدود",
+   "caption_en": "Checking a few terms is not enough",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-161"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "p(n_0)"
+     },
+     {
+      "name": "to",
+      "value": "p(n+1)"
+     },
+     {
+      "name": "accent",
+      "value": "p(n+1)"
+     }
+    ],
+    "voice_ar": "لَا. فِي البُرْهَانِ بِالتَّرَاجُعِ خُطْوَتَانِ: التَّحَقُّقُ مِنَ البِدَايَةِ، ثُمَّ الوِرَاثَةُ.",
+    "voice_en": "No. Proof by induction has two steps: the initial check, then heredity.",
+    "caption_ar": "خطوتان: التحقق ثم الوراثة",
+    "caption_en": "Two steps: check, then heredity",
+    "source_ids": [
+     "v2/brain/math_ch05.json#skill_cards/M-SEQ-03"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نفرض p(n) لكل n"
+     },
+     {
+      "name": "right",
+      "value": "نفرض p(n) من أجل n واحد كيفي"
+     },
+     {
+      "name": "cross_out",
+      "value": "لكل n"
+     },
+     {
+      "name": "fix",
+      "value": "n واحد كيفي"
+     }
+    ],
+    "voice_ar": "نَفْرِضُ القَضِيَّةَ مِنْ أَجْلِ عَدَدٍ وَاحِدٍ كَيْفِيٍّ، لَا مِنْ أَجْلِ كُلِّ الأَعْدَادِ، ثُمَّ نُبَرْهِنُ التَّالِيَةَ.",
+    "voice_en": "We assume the statement for ONE arbitrary number, not for all numbers, then prove the next one.",
+    "caption_ar": "نفرض من أجل n واحد كيفي",
+    "caption_en": "Assume it for one arbitrary n",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-161"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "مثال تطبيقي"
+     },
+     {
+      "name": "question",
+      "value": "u₀ = 1 و uₙ₊₁ = √(uₙ + 6). برهن بالتراجع أن 0 < uₙ < 3 لكل n."
+     }
+    ],
+    "voice_ar": "لِنَأْخُذْ مِثَالًا. الحَدُّ الأَوَّلُ يُسَاوِي وَاحِدًا، وَكُلُّ حَدٍّ هُوَ جَذْرُ مَجْمُوعِ الحَدِّ السَّابِقِ وَسِتَّةٍ.",
+    "voice_en": "Let's take an example. The first term equals one, and each term is the square root of the previous term plus six.",
+    "caption_ar": "مثال: برهان بالتراجع",
+    "caption_en": "Example: proof by induction",
+    "source_ids": [
+     "v2/brain/math_ch05.json#skill_cards/M-SEQ-03"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "برهن بالتراجع أن 0 < uₙ < 3 لكل n"
+     },
+     {
+      "name": "circle",
+      "value": "0 < uₙ < 3"
+     }
+    ],
+    "voice_ar": "نُرِيدُ إِثْبَاتَ أَنَّ كُلَّ حَدٍّ أَكْبَرُ تَمَامًا مِنْ صِفْرٍ وَأَصْغَرُ تَمَامًا مِنْ ثَلَاثَةٍ.",
+    "voice_en": "We want to prove that every term is strictly greater than zero and strictly less than three.",
+    "caption_ar": "المطلوب: حصر الحدود",
+    "caption_en": "Goal: bound the terms",
+    "source_ids": [
+     "v2/brain/math_ch05.json#skill_cards/M-SEQ-03"
+    ]
+   },
+   {
+    "seconds": 5.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "u_0 = 1"
+     },
+     {
+      "name": "to",
+      "value": "0 < 1 < 3"
+     },
+     {
+      "name": "accent",
+      "value": "0 < 1 < 3"
+     }
+    ],
+    "voice_ar": "أَوَّلًا التَّحَقُّقُ: وَاحِدٌ أَكْبَرُ تَمَامًا مِنْ صِفْرٍ وَأَصْغَرُ تَمَامًا مِنْ ثَلَاثَةٍ.",
+    "voice_en": "First the check: one is greater than zero and less than three.",
+    "caption_ar": "التحقق من البداية",
+    "caption_en": "The initial check",
+    "source_ids": [
+     "v2/brain/math_ch05.json#skill_cards/M-SEQ-03"
+    ]
+   },
+   {
+    "seconds": 5.5,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "0 < u_n < 3"
+     },
+     {
+      "name": "term",
+      "value": "+6"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "6 < u_n + 6 < 9"
+     }
+    ],
+    "voice_ar": "ثَانِيًا الوِرَاثَةُ: نُضِيفُ سِتَّةً إِلَى الأَطْرَافِ كُلِّهَا، فَيَصِيرُ المَجْمُوعُ بَيْنَ سِتَّةٍ وَتِسْعَةٍ.",
+    "voice_en": "Second, heredity: we add six to every side, so the sum is between six and nine.",
+    "caption_ar": "نضيف 6 إلى كل الأطراف",
+    "caption_en": "Add 6 to every side",
+    "source_ids": [
+     "v2/brain/math_ch05.json#skill_cards/M-SEQ-03"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "6 < u_n + 6 < 9"
+     },
+     {
+      "name": "to",
+      "value": "\\sqrt{6} < u_{n+1} < 3"
+     },
+     {
+      "name": "accent",
+      "value": "\\sqrt{6}"
+     }
+    ],
+    "voice_ar": "ثُمَّ نُطَبِّقُ الجَذْرَ عَلَى الأَطْرَافِ كُلِّهَا. وَجَذْرُ سِتَّةٍ أَكْبَرُ مِنْ صِفْرٍ، فَنَصِلُ إِلَى المَطْلُوبِ.",
+    "voice_en": "Then we apply the square root to every side. The root of six is greater than zero, so we reach what we wanted.",
+    "caption_ar": "نطبق الجذر على كل الأطراف",
+    "caption_en": "Apply the root to every side",
+    "source_ids": [
+     "v2/brain/math_ch05.json#skill_cards/M-SEQ-03"
+    ]
+   },
+   {
+    "seconds": 5.5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "ننسى الجذر: 6 < uₙ₊₁ < 9"
+     },
+     {
+      "name": "right",
+      "value": "نطبق الجذر: √6 < uₙ₊₁ < 3"
+     },
+     {
+      "name": "cross_out",
+      "value": "6 < uₙ₊₁ < 9"
+     },
+     {
+      "name": "fix",
+      "value": "√6 < uₙ₊₁ < 3"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: نِسْيَانُ عَمَلِيَّةِ الجَذْرِ. يَجِبُ تَطْبِيقُ كُلِّ عَمَلِيَّةٍ عَلَى كُلِّ الأَطْرَافِ.",
+    "voice_en": "A classic trap: forgetting the square-root operation. Every operation must be applied to every side.",
+    "caption_ar": "طبّق كل عملية على كل الأطراف",
+    "caption_en": "Apply every operation to every side",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-162"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "بكالوريا 2020 - جوان - علوم تجريبية - التمرين 3"
+     },
+     {
+      "name": "question",
+      "value": "u₀ = α و uₙ₊₁ = (3/4)uₙ − 1. نفرض α = −4. برهن بالتراجع أن uₙ = −4 لكل n."
+     }
+    ],
+    "voice_ar": "وَالآنَ سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا لِسَنَةِ أَلْفَيْنِ وَعِشْرِينَ: نُثْبِتُ بِالتَّرَاجُعِ أَنَّ كُلَّ حَدٍّ يُسَاوِي سَالِبَ أَرْبَعَةٍ.",
+    "voice_en": "Now a real bac question from 2020: we prove by induction that every term equals minus four.",
+    "caption_ar": "سؤال حقيقي من بكالوريا 2020",
+    "caption_en": "A real bac 2020 question",
+    "source_ids": [
+     "v2/out/3004/chapter_05/practice.json#p_02"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "u_{n+1} = \\frac{3}{4}u_n - 1"
+     },
+     {
+      "name": "to",
+      "value": "u_{n+1} = \\frac{3}{4}(-4) - 1 = -4"
+     },
+     {
+      "name": "accent",
+      "value": "-4"
+     }
+    ],
+    "voice_ar": "نَتَحَقَّقُ: الحَدُّ الأَوَّلُ يُسَاوِي سَالِبَ أَرْبَعَةٍ. ثُمَّ نَفْرِضُ ذَلِكَ، فَنَجِدُ الحَدَّ التَّالِيَ سَالِبَ أَرْبَعَةٍ أَيْضًا.",
+    "voice_en": "We check: the first term equals minus four. Then we assume it, and find the next term is also minus four.",
+    "caption_ar": "التالي أيضا يساوي −4",
+    "caption_en": "The next term is also −4",
+    "source_ids": [
+     "v2/out/3004/chapter_05/practice.json#p_02"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "30 سؤالا منقطا في فهرسنا للبكالوريا بين 2008 و2026"
+     },
+     {
+      "name": "circle",
+      "value": "30 سؤالا منقطا"
+     }
+    ],
+    "voice_ar": "فِي فِهْرِسِنَا لِأَسْئِلَةِ البَكَالُورْيَا الحَقِيقِيَّةِ، ثَلَاثُونَ سُؤَالًا مُنَقَّطًا تَسْتَعْمِلُ هَذِهِ المَهَارَةَ بَيْنَ أَلْفَيْنِ وَثَمَانِيَةٍ وَأَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ.",
+    "voice_en": "In our index of real bac papers, thirty scored questions use this skill, between 2008 and 2026.",
+    "caption_ar": "30 سؤالا منقطا في فهرسنا",
+    "caption_en": "30 scored questions in our index",
+    "source_ids": [
+     "v2/brain/math/bac_steps.json#3004/count/M-SEQ-03"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة في التطبيق"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "v2/brain/math_ch05.json#skill_cards/M-SEQ-03"
+   ]
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_05/source.json#chapter.title",
+   "v2/brain/math_ch05.json#skill_cards/M-SEQ-03",
+   "v2/brain/misconceptions/math.json#MC-MATH-161",
+   "v2/brain/misconceptions/math.json#MC-MATH-162",
+   "v2/brain/math/bac_steps.json#3004/count/M-SEQ-03",
+   "v2/out/3004/chapter_05/practice.json#p_02"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Adding 6 to 0 gives 6 (lower bound after adding 6)",
+    "lhs": "Integer(0) + 6",
+    "rhs": "Integer(6)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Adding 6 to 3 gives 9 (upper bound after adding 6)",
+    "lhs": "Integer(3) + 6",
+    "rhs": "Integer(9)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The square root of 9 is 3",
+    "lhs": "sqrt(Integer(9))",
+    "rhs": "Integer(3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version: the square root of 9 is NOT 9 (forgetting the root operation)",
+    "lhs": "sqrt(Integer(9))",
+    "rhs": "Integer(9)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The square root of 6 is positive, so it is equal to its absolute value",
+    "lhs": "Abs(sqrt(Integer(6)))",
+    "rhs": "sqrt(Integer(6))",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(3/4)(-4) = -3",
+    "lhs": "Rational(3,4)*(-4)",
+    "rhs": "Integer(-3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(3/4)(-4) - 1 = -4",
+    "lhs": "Rational(3,4)*(-4) - 1",
+    "rhs": "Integer(-4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The wrong line '6 < uₙ₊₁ < 9' is an illustration of forgetting the square-root operation on the pack's own worked example; the pack describes the mistake but does not write this exact wrong line.",
+   "The hook wrong line 'checking only some terms' is taken from the misconception text (thinks checking a few terms is enough); no data on how many students do this."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 9 bac_paper.exam_sheet.header 47 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 163,
+  "est_seconds": 71,
+  "declared_seconds": 76,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Adding 6 to 0 gives 6 (lower bound after adding 6)",
+    "lhs": "Integer(0) + 6",
+    "rhs": "Integer(6)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "6",
+     "rhs": "6"
+    }
+   },
+   {
+    "claim_en": "Adding 6 to 3 gives 9 (upper bound after adding 6)",
+    "lhs": "Integer(3) + 6",
+    "rhs": "Integer(9)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "9",
+     "rhs": "9"
+    }
+   },
+   {
+    "claim_en": "The square root of 9 is 3",
+    "lhs": "sqrt(Integer(9))",
+    "rhs": "Integer(3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3",
+     "rhs": "3"
+    }
+   },
+   {
+    "claim_en": "Wrong version: the square root of 9 is NOT 9 (forgetting the root operation)",
+    "lhs": "sqrt(Integer(9))",
+    "rhs": "Integer(9)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 6)",
+     "lhs": "3",
+     "rhs": "9"
+    }
+   },
+   {
+    "claim_en": "The square root of 6 is positive, so it is equal to its absolute value",
+    "lhs": "Abs(sqrt(Integer(6)))",
+    "rhs": "sqrt(Integer(6))",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "sqrt(6)",
+     "rhs": "sqrt(6)"
+    }
+   },
+   {
+    "claim_en": "(3/4)(-4) = -3",
+    "lhs": "Rational(3,4)*(-4)",
+    "rhs": "Integer(-3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-3",
+     "rhs": "-3"
+    }
+   },
+   {
+    "claim_en": "(3/4)(-4) - 1 = -4",
+    "lhs": "Rational(3,4)*(-4) - 1",
+    "rhs": "Integer(-4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-4",
+     "rhs": "-4"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3993,
+  "output_tokens": 16604,
+  "output_tokens_details": {
+   "thinking_tokens": 11261
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.087665,
+ "batch_price": true
+}

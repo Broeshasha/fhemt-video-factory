@@ -1,0 +1,447 @@
+{
+ "id": "KEY-3015-M-CPLX-05",
+ "job": {
+  "id": "KEY-3015-M-CPLX-05",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch10",
+  "module": "3015",
+  "chapter": "chapter_10",
+  "also_modules": [],
+  "skill": "M-CPLX-05",
+  "bac_count": 0,
+  "styles": [
+   "wrong_right",
+   "notebook",
+   "math_motion"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "كثيرات الحدود في الأعداد المركبة",
+   "en": "Polynomial equations in complex numbers"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "wrong_right",
+   "notebook",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "P(1) = 0 ⇒ (z + 1)Q(z)"
+    },
+    {
+     "name": "right",
+     "value": "P(1) = 0 ⇒ (z − 1)Q(z)"
+    },
+    {
+     "name": "cross_out",
+     "value": "(z + 1)"
+    },
+    {
+     "name": "fix",
+     "value": "(z − 1)"
+    }
+   ],
+   "voice_ar": "هَلْ نَكْتُبُ زِدْ زَائِدَ وَاحِدٍ أَمْ زِدْ نَاقِصَ وَاحِدٍ؟",
+   "voice_en": "Do we write z plus one or z minus one?",
+   "caption_ar": "زائد أم ناقص؟",
+   "caption_en": "Plus or minus?",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-252"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "P(a) = 0 || P(z) = (z − a)Q(z)"
+     }
+    ],
+    "voice_ar": "إِذَا كَانَ بِي مِنْ أَ يُسَاوِي صِفْرًا، فَبِي مِنْ زِدْ يُسَاوِي زِدْ نَاقِصَ أَ فِي كِيو.",
+    "voice_en": "If P(a) equals zero, then P(z) equals (z minus a) times Q.",
+    "caption_ar": "إذا كان P(a) = 0",
+    "caption_en": "If P(a) = 0",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "P(z) = z³ − 3z² + 4z − 2 || P(1) = 0 ؟"
+     }
+    ],
+    "voice_ar": "لَدَيْنَا بِي مِنْ زِدْ يُسَاوِي زِدْ مُكَعَّبٌ نَاقِصَ ثَلَاثَةِ زِدْ تَرْبِيعٍ زَائِدَ أَرْبَعَةِ زِدْ نَاقِصَ اثْنَيْنِ.",
+    "voice_en": "We have P(z) = z cubed minus 3 z squared plus 4 z minus 2.",
+    "caption_ar": "مثال من الدرس",
+    "caption_en": "Example from the lesson",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "P(1) = 1 - 3 + 4 - 2"
+     },
+     {
+      "name": "to",
+      "value": "P(1) = 0"
+     },
+     {
+      "name": "accent",
+      "value": "0"
+     }
+    ],
+    "voice_ar": "لِنَتَحَقَّقْ أَوَّلًا: بِي مِنْ وَاحِدٍ يُسَاوِي وَاحِدًا نَاقِصَ ثَلَاثَةٍ زَائِدَ أَرْبَعَةٍ نَاقِصَ اثْنَيْنِ، أَيْ صِفْرًا.",
+    "voice_en": "Let's check first: P(1) = 1 − 3 + 4 − 2, which is zero.",
+    "caption_ar": "نتحقق: P(1) = 0",
+    "caption_en": "Check: P(1) = 0",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-05"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "تحقق أولا أن الجذر يعدم P"
+     },
+     {
+      "name": "color",
+      "value": "amber"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: نَتَحَقَّقُ أَوَّلًا أَنَّ الجَذْرَ يُعْدِمُ كَثِيرَ الحُدُودِ.",
+    "voice_en": "Remember: first we check that the root makes the polynomial zero.",
+    "caption_ar": "تحقق أولا",
+    "caption_en": "Check first",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-05"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "P(z) = z^3 - 3z^2 + 4z - 2"
+     },
+     {
+      "name": "to",
+      "value": "P(z) = (z - 1)(z^2 - 2z + 2)"
+     },
+     {
+      "name": "accent",
+      "value": "z^2 - 2z + 2"
+     }
+    ],
+    "voice_ar": "ثُمَّ نَكْتُبُ بِي مِنْ زِدْ يُسَاوِي زِدْ نَاقِصَ وَاحِدٍ فِي زِدْ تَرْبِيعٍ نَاقِصَ اثْنَيْنِ زِدْ زَائِدَ اثْنَيْنِ، بِالمُطَابَقَةِ.",
+    "voice_en": "Then P(z) = (z − 1)(z² − 2z + 2), by matching coefficients.",
+    "caption_ar": "التحليل بالمطابقة",
+    "caption_en": "Factorising by matching",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-05"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "P(z) = (z + a)Q(z)"
+     },
+     {
+      "name": "right",
+      "value": "P(z) = (z − a)Q(z)"
+     },
+     {
+      "name": "cross_out",
+      "value": "(z + a)"
+     },
+     {
+      "name": "fix",
+      "value": "(z − a)"
+     }
+    ],
+    "voice_ar": "خَطَأٌ شَائِعٌ: كِتَابَةُ زِدْ زَائِدِ أَ. الصَّحِيحُ هُوَ زِدْ نَاقِصُ أَ.",
+    "voice_en": "A common mistake: writing z plus a. The right one is z minus a.",
+    "caption_ar": "انتبهوا لإشارة a",
+    "caption_en": "Watch the sign of a",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-252"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "z^2 - 2z + 2 = 0"
+     },
+     {
+      "name": "to",
+      "value": "\\Delta = -4"
+     },
+     {
+      "name": "accent",
+      "value": "-4"
+     }
+    ],
+    "voice_ar": "بَعْدَ ذَلِكَ نَحُلُّ زِدْ تَرْبِيعٌ نَاقِصَ اثْنَيْنِ زِدْ زَائِدَ اثْنَيْنِ يُسَاوِي صِفْرًا. دِلْتَا تُسَاوِي نَاقِصَ أَرْبَعَةٍ.",
+    "voice_en": "Next we solve z² − 2z + 2 = 0. Delta equals −4.",
+    "caption_ar": "نحل Q(z) = 0",
+    "caption_en": "Solve Q(z) = 0",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-05"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "z = 1 ± i || S = {1 ; 1 − i ; 1 + i}"
+     }
+    ],
+    "voice_ar": "إِذَنِ المَجْمُوعَةُ: وَاحِدٌ، وَوَاحِدٌ نَاقِصُ الوَحْدَةِ التَّخَيُّلِيَّةِ، وَوَاحِدٌ زَائِدُ الوَحْدَةِ التَّخَيُّلِيَّةِ.",
+    "voice_en": "So the solution set: 1, 1 minus i, and 1 plus i.",
+    "caption_ar": "الحلول الثلاثة",
+    "caption_en": "The three solutions",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "جذر تخيلي صرف iα: الجزء الحقيقي = 0 والتخيلي = 0 معا"
+     },
+     {
+      "name": "color",
+      "value": "soft"
+     }
+    ],
+    "voice_ar": "وَإِذَا كَانَ الجَذْرُ تَخَيُّلِيًّا صِرْفًا، فَالجُزْءُ الحَقِيقِيُّ وَالجُزْءُ التَّخَيُّلِيُّ مَعْدُومَانِ مَعًا.",
+    "voice_en": "And if the root is purely imaginary, the real part and the imaginary part are both zero.",
+    "caption_ar": "جذر تخيلي صرف",
+    "caption_en": "Purely imaginary root",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-05",
+     "tm/brain/misconceptions/math.json#MC-MATH-253"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3015/chapter_10/source.json#chapter.title",
+   "tm/brain/tm_ch10.json#skill_cards/M-CPLX-05",
+   "tm/brain/misconceptions/math.json#MC-MATH-252",
+   "tm/brain/misconceptions/math.json#MC-MATH-253"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "P(1) = 1 - 3 + 4 - 2 equals 0",
+    "lhs": "1 - 3 + 4 - 2",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(z - 1)(z^2 - 2z + 2) equals z^3 - 3z^2 + 4z - 2",
+    "lhs": "(z - 1)*(z**2 - 2*z + 2)",
+    "rhs": "z**3 - 3*z**2 + 4*z - 2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong factorisation (z + 1)(z^2 - 2z + 2) is NOT equal to P(z)",
+    "lhs": "(z + 1)*(z**2 - 2*z + 2)",
+    "rhs": "z**3 - 3*z**2 + 4*z - 2",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Discriminant of z^2 - 2z + 2 is -4",
+    "lhs": "(-2)**2 - 4*1*2",
+    "rhs": "-4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "z^2 - 2z + 2 equals (z - 1)^2 + 1, so its roots satisfy (z - 1)^2 = -1, i.e. z = 1 ± i",
+    "lhs": "(z - 1)**2 + 1",
+    "rhs": "z**2 - 2*z + 2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count for M-CPLX-05 is 0 scored questions, so no bac count is shown.",
+   "The check of the roots 1 ± i and of (iα)² cannot be written with the allowed sympy names (no imaginary unit); the roots are checked through (z − 1)² + 1 = z² − 2z + 2.",
+   "The reading of the imaginary unit i is not in the PRONUNCIATION file, so the voice says «الوحدة التخيلية» (the imaginary unit)."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "variety: scene 2 repeats template notebook.handwritten_note"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 138,
+  "est_seconds": 60,
+  "declared_seconds": 80,
+  "styles_used": [
+   "math_motion",
+   "notebook",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "P(1) = 1 - 3 + 4 - 2 equals 0",
+    "lhs": "1 - 3 + 4 - 2",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "(z - 1)(z^2 - 2z + 2) equals z^3 - 3z^2 + 4z - 2",
+    "lhs": "(z - 1)*(z**2 - 2*z + 2)",
+    "rhs": "z**3 - 3*z**2 + 4*z - 2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(z - 1)*(z**2 - 2*z + 2)",
+     "rhs": "z**3 - 3*z**2 + 4*z - 2"
+    }
+   },
+   {
+    "claim_en": "The wrong factorisation (z + 1)(z^2 - 2z + 2) is NOT equal to P(z)",
+    "lhs": "(z + 1)*(z**2 - 2*z + 2)",
+    "rhs": "z**3 - 3*z**2 + 4*z - 2",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "(z + 1)*(z**2 - 2*z + 2)",
+     "rhs": "z**3 - 3*z**2 + 4*z - 2"
+    }
+   },
+   {
+    "claim_en": "Discriminant of z^2 - 2z + 2 is -4",
+    "lhs": "(-2)**2 - 4*1*2",
+    "rhs": "-4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-4",
+     "rhs": "-4"
+    }
+   },
+   {
+    "claim_en": "z^2 - 2z + 2 equals (z - 1)^2 + 1, so its roots satisfy (z - 1)^2 = -1, i.e. z = 1 ± i",
+    "lhs": "(z - 1)**2 + 1",
+    "rhs": "z**2 - 2*z + 2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(z - 1)**2 + 1",
+     "rhs": "z**2 - 2*z + 2"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2613,
+  "output_tokens": 10120,
+  "output_tokens_details": {
+   "thinking_tokens": 5884
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.053865,
+ "batch_price": true,
+ "fails": []
+}

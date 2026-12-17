@@ -1,0 +1,528 @@
+{
+ "id": "KEY-3004-M-EXP-14",
+ "job": {
+  "id": "KEY-3004-M-EXP-14",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch02",
+  "module": "3004",
+  "chapter": "chapter_02",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-EXP-14",
+  "bac_count": 2,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "whiteboard"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "المعادلة y′ = ay + b",
+   "en": "The equation y′ = ay + b"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "whiteboard"
+  ],
+  "hook": {
+   "seconds": 4.5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "y' = ay + b"
+    },
+    {
+     "name": "to",
+     "value": "y = C \\cdot e^{ax} - \\frac{b}{a}"
+    },
+    {
+     "name": "accent",
+     "value": "-\\frac{b}{a}"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَحُلُّ المُعَادَلَةَ يْغْرِيك بْرِيم يُسَاوِي أَ يْغْرِيك زَائِد بِي؟",
+   "voice_en": "How do we solve the equation y′ = ay + b?",
+   "caption_ar": "كيف نحل y′ = ay + b؟",
+   "caption_en": "How do we solve y′ = ay + b?",
+   "source_ids": [
+    "v2/brain/math_ch02.json#skill_cards/M-EXP-14"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6.5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "a معامل y في y′ = ay + b"
+     },
+     {
+      "name": "highlight",
+      "value": "معامل y"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "أَوَّلًا، نَكْتُبُ المُعَادَلَةَ عَلَى هَذَا الشَّكْلِ. ثُمَّ نَقْرَأُ أَ وَبِي. العَدَدُ أَ هُوَ مُعَامِلُ يْغْرِيك.",
+    "voice_en": "First, we write the equation in this form. Then we read a and b. The number a is the coefficient of y.",
+    "caption_ar": "اقرأ a و b أولا",
+    "caption_en": "Read a and b first",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-14",
+     "v2/brain/misconceptions/math.json#MC-MATH-057"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "y' = ay + b"
+     },
+     {
+      "name": "to",
+      "value": "y = C \\cdot e^{ax} - \\frac{b}{a}"
+     },
+     {
+      "name": "accent",
+      "value": "-\\frac{b}{a}"
+     }
+    ],
+    "voice_ar": "الحَلُّ العَامُّ: يْغْرِيك يُسَاوِي سِي ضَرْبُ إِ أُسْ أَ إِكْس، نَاقِصْ بِي عَلَى أَ.",
+    "voice_en": "The general solution: y equals C times e to the power ax, minus b over a.",
+    "caption_ar": "الحل العام",
+    "caption_en": "The general solution",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-14"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "الحل الثابت y = b/a"
+     },
+     {
+      "name": "right",
+      "value": "الحل الثابت y = −b/a"
+     },
+     {
+      "name": "cross_out",
+      "value": "b/a"
+     },
+     {
+      "name": "fix",
+      "value": "−b/a"
+     }
+    ],
+    "voice_ar": "خَطَأٌ كَلَاسِيكِيٌّ: كِتَابَةُ الحَلِّ الثَّابِتِ بِي عَلَى أَ فَقَطْ. الصَّحِيحُ هُوَ نَاقِصْ بِي عَلَى أَ.",
+    "voice_en": "A classic mistake: writing the constant solution as just b over a. The correct one is minus b over a.",
+    "caption_ar": "انتبهوا لإشارة الحل الثابت",
+    "caption_en": "Watch the sign of the constant solution",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-056"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "0 = ay + b إذن y = −b/a"
+     },
+     {
+      "name": "highlight",
+      "value": "y = −b/a"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "السَّبَبُ أَنَّ الحَلَّ الثَّابِتَ يُحَقِّقُ: صِفْرٌ يُسَاوِي أَ يْغْرِيك زَائِد بِي. إِذَنْ يْغْرِيك يُسَاوِي نَاقِصْ بِي عَلَى أَ.",
+    "voice_en": "The reason: the constant solution satisfies 0 = ay + b. So y = −b/a.",
+    "caption_ar": "الحل الثابت يحقق 0 = ay + b",
+    "caption_en": "The constant solution satisfies 0 = ay + b",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-056"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "y' = 2y - 4"
+     },
+     {
+      "name": "to",
+      "value": "y = C \\cdot e^{2x} - \\frac{-4}{2}"
+     },
+     {
+      "name": "accent",
+      "value": "-\\frac{-4}{2}"
+     }
+    ],
+    "voice_ar": "لِنَرَ مِثَالًا: يْغْرِيك بْرِيم يُسَاوِي اِثْنَيْنِ يْغْرِيك نَاقِصْ أَرْبَعَةٍ. هُنَا أَ يُسَاوِي اِثْنَيْنِ، وَبِي يُسَاوِي نَاقِصْ أَرْبَعَةٍ.",
+    "voice_en": "Let's see an example: y′ = 2y − 4. Here a = 2 and b = −4.",
+    "caption_ar": "المثال: a = 2 و b = −4",
+    "caption_en": "Example: a = 2 and b = −4",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-14"
+    ]
+   },
+   {
+    "seconds": 5.5,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "y = C \\cdot e^{2x} - \\frac{-4}{2}"
+     },
+     {
+      "name": "term",
+      "value": "-\\frac{-4}{2}"
+     },
+     {
+      "name": "direction",
+      "value": "down"
+     },
+     {
+      "name": "result",
+      "value": "+2"
+     }
+    ],
+    "voice_ar": "نَاقِصْ، نَاقِصْ أَرْبَعَةٍ عَلَى اِثْنَيْنِ، يُسَاوِي زَائِد اِثْنَيْنِ. إِذَنِ الحَلُّ الثَّابِتُ هُوَ اِثْنَانِ.",
+    "voice_en": "Minus, minus four over two, equals plus two. So the constant solution is two.",
+    "caption_ar": "الحل الثابت يساوي 2",
+    "caption_en": "The constant solution is 2",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-14"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "y(0) = C + 2 = 5 إذن C = 3"
+     },
+     {
+      "name": "highlight",
+      "value": "C = 3"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "الشَّرْطُ الاِبْتِدَائِيُّ: يْغْرِيك مِنْ صِفْرٍ يُسَاوِي خَمْسَةً. نُعَوِّضُ: سِي زَائِد اِثْنَيْنِ يُسَاوِي خَمْسَةً، إِذَنْ سِي يُسَاوِي ثَلَاثَةً.",
+    "voice_en": "The initial condition: y(0) = 5. We substitute: C + 2 = 5, so C = 3.",
+    "caption_ar": "الشرط الابتدائي يعطي C",
+    "caption_en": "The initial condition gives C",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-14",
+     "v2/brain/misconceptions/math.json#MC-MATH-058"
+    ]
+   },
+   {
+    "seconds": 5.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "y = C \\cdot e^{2x} + 2"
+     },
+     {
+      "name": "to",
+      "value": "y = 3 e^{2x} + 2"
+     },
+     {
+      "name": "accent",
+      "value": "3"
+     }
+    ],
+    "voice_ar": "إِذَنِ الحَلُّ: يْغْرِيك يُسَاوِي ثَلَاثَةُ إِ أُسْ اِثْنَيْنِ إِكْس زَائِد اِثْنَيْنِ.",
+    "voice_en": "So the solution: y = 3e^{2x} + 2.",
+    "caption_ar": "الحل النهائي",
+    "caption_en": "The final solution",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-14"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "y′ + y = 4 : a = 1"
+     },
+     {
+      "name": "right",
+      "value": "y′ = −y + 4 : a = −1"
+     },
+     {
+      "name": "cross_out",
+      "value": "a = 1"
+     },
+     {
+      "name": "fix",
+      "value": "a = −1"
+     }
+    ],
+    "voice_ar": "اِكْتُبُوا المُعَادَلَةَ أَوَّلًا عَلَى الشَّكْلِ المَطْلُوبِ. يْغْرِيك بْرِيم زَائِد يْغْرِيك يُسَاوِي أَرْبَعَةٌ، تَعْنِي أَ يُسَاوِي نَاقِصْ وَاحِدٍ.",
+    "voice_en": "Write the equation in the required form first. y′ + y = 4 means a = −1.",
+    "caption_ar": "أعيدوا الكتابة قبل القراءة",
+    "caption_en": "Rewrite before reading a and b",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-059"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4.5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_02/source.json#chapter.title",
+   "v2/brain/math_ch02.json#skill_cards/M-EXP-14",
+   "v2/brain/misconceptions/math.json#MC-MATH-056",
+   "v2/brain/misconceptions/math.json#MC-MATH-057",
+   "v2/brain/misconceptions/math.json#MC-MATH-058",
+   "v2/brain/misconceptions/math.json#MC-MATH-059"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The constant solution y = -b/a satisfies 0 = a*y + b",
+    "lhs": "a*(-b/a)+b",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The general solution y = C*exp(a*x) - b/a satisfies y' = a*y + b",
+    "lhs": "diff(C*exp(a*x)-b/a,x)",
+    "rhs": "a*(C*exp(a*x)-b/a)+b",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong constant solution b/a is not equal to -b/a",
+    "lhs": "b/a",
+    "rhs": "-b/a",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "With a = 2 and b = -4, the constant term -b/a equals 2",
+    "lhs": "-Integer(-4)/Integer(2)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "y(0) = C + 2 = 5 gives C = 3",
+    "lhs": "3*exp(0)+2",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "y = 3e^{2x} + 2 satisfies y' = 2y - 4",
+    "lhs": "diff(3*exp(2*x)+2,x)",
+    "rhs": "2*(3*exp(2*x)+2)-4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "y' + y = 4 is y' = -y + 4, so a = -1 (not 1)",
+    "lhs": "Integer(-1)",
+    "rhs": "Integer(1)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count for M-EXP-14 was left out of this video to keep the scenes short."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 154,
+  "est_seconds": 67,
+  "declared_seconds": 71,
+  "styles_used": [
+   "math_motion",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The constant solution y = -b/a satisfies 0 = a*y + b",
+    "lhs": "a*(-b/a)+b",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "The general solution y = C*exp(a*x) - b/a satisfies y' = a*y + b",
+    "lhs": "diff(C*exp(a*x)-b/a,x)",
+    "rhs": "a*(C*exp(a*x)-b/a)+b",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "C*a*exp(a*x)",
+     "rhs": "a*(C*exp(a*x) - b/a) + b"
+    }
+   },
+   {
+    "claim_en": "The wrong constant solution b/a is not equal to -b/a",
+    "lhs": "b/a",
+    "rhs": "-b/a",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "b/a",
+     "rhs": "-b/a"
+    }
+   },
+   {
+    "claim_en": "With a = 2 and b = -4, the constant term -b/a equals 2",
+    "lhs": "-Integer(-4)/Integer(2)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "y(0) = C + 2 = 5 gives C = 3",
+    "lhs": "3*exp(0)+2",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5",
+     "rhs": "5"
+    }
+   },
+   {
+    "claim_en": "y = 3e^{2x} + 2 satisfies y' = 2y - 4",
+    "lhs": "diff(3*exp(2*x)+2,x)",
+    "rhs": "2*(3*exp(2*x)+2)-4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "6*exp(2*x)",
+     "rhs": "6*exp(2*x)"
+    }
+   },
+   {
+    "claim_en": "y' + y = 4 is y' = -y + 4, so a = -1 (not 1)",
+    "lhs": "Integer(-1)",
+    "rhs": "Integer(1)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 2)",
+     "lhs": "-1",
+     "rhs": "1"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3631,
+  "output_tokens": 13053,
+  "output_tokens_details": {
+   "thinking_tokens": 8586
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.069548,
+ "batch_price": true,
+ "fails": []
+}

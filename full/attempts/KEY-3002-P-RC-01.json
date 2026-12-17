@@ -1,0 +1,384 @@
+{
+ "id": "KEY-3002-P-RC-01",
+ "job": {
+  "id": "KEY-3002-P-RC-01",
+  "kind": "key_idea",
+  "subject": "phy",
+  "batch": "v2/phy_ch02",
+  "module": "3002",
+  "chapter": "chapter_02",
+  "also_modules": [
+   "3012"
+  ],
+  "skill": "P-RC-01",
+  "bac_count": 37,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "kinetic"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "المكثفة: العلاقة بين الشحنة والتيار",
+   "en": "The capacitor: the link between charge and current"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "q = C \\cdot u_C"
+    },
+    {
+     "name": "to",
+     "value": "i = \\frac{dq}{dt}"
+    },
+    {
+     "name": "accent",
+     "value": "\\frac{dq}{dt}"
+    }
+   ],
+   "voice_ar": "هَلْ تَعْرِفُونَ كَيْفَ يَرْتَبِطُ التَّيَّارُ بِشِحْنَةِ المُكَثِّفَةِ وَبِتَوَتُّرِهَا؟ لِنَرَ ذَلِكَ.",
+   "voice_en": "Do you know how the current is linked to the capacitor's charge and its voltage? Let's see.",
+   "caption_ar": "كيف يرتبط التيار بالشحنة؟",
+   "caption_en": "How is the current linked to the charge?",
+   "source_ids": [
+    "v2/brain/phy_ch02.json#skill_cards/P-RC-01"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "لبوسان: +q و −q || q = C·u_C || C بالفاراد"
+     },
+     {
+      "name": "accent",
+      "value": "q = C·u_C"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "لَبُوسَا المُكَثِّفَةِ يَحْمِلَانِ زَائِدَ الشِّحْنَةِ وَنَاقِصَهَا. وَالشِّحْنَةُ تُسَاوِي السِّعَةَ ضَرْبَ التَّوَتُّرِ. السِّعَةُ تُقَاسُ بِالفَارَادِ. هَذِهِ القَاعِدَةُ الأُولَى.",
+    "voice_en": "The capacitor's two plates carry plus and minus the charge. The charge equals the capacitance times the voltage. Capacitance is measured in farads. This is the first rule.",
+    "caption_ar": "الشحنة = السعة × التوتر",
+    "caption_en": "Charge = capacitance × voltage",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RC-01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "i = \\frac{dq}{dt}"
+     },
+     {
+      "name": "to",
+      "value": "i = C \\cdot u_C'"
+     },
+     {
+      "name": "accent",
+      "value": "u_C'"
+     }
+    ],
+    "voice_ar": "أَمَّا التَّيَّارُ فَهُوَ مُشْتَقَّةُ الشِّحْنَةِ بِالنِّسْبَةِ لِلزَّمَنِ. وَبِمَا أَنَّ السِّعَةَ ثَابِتَةٌ، فَالتَّيَّارُ يُسَاوِي السِّعَةَ ضَرْبَ مُشْتَقَّةِ التَّوَتُّرِ.",
+    "voice_en": "The current is the derivative of the charge with respect to time. Since the capacitance is constant, the current equals the capacitance times the derivative of the voltage.",
+    "caption_ar": "التيار هو مشتقة الشحنة",
+    "caption_en": "The current is the derivative of the charge",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RC-01"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "خطأ: i = C·u_C"
+     },
+     {
+      "name": "right",
+      "value": "صواب: i = C·u_C'"
+     },
+     {
+      "name": "cross_out",
+      "value": "i = C·u_C"
+     },
+     {
+      "name": "fix",
+      "value": "u_C'"
+     }
+    ],
+    "voice_ar": "انْتَبِهُوا لِفَخٍّ كَلَاسِيكِيٍّ. قَدْ يُكْتَبُ التَّيَّارُ سِعَةً ضَرْبَ التَّوَتُّرِ. هَذَا خَلْطٌ بَيْنَ الشِّحْنَةِ وَالتَّيَّارِ. الصَّوَابُ: السِّعَةُ ضَرْبَ مُشْتَقَّةِ التَّوَتُّرِ.",
+    "voice_en": "Watch out for a classic trap. The current may be written as capacitance times voltage. This mixes up the charge and the current. The right form: capacitance times the derivative of the voltage.",
+    "caption_ar": "لا تخلطوا الشحنة بالتيار",
+    "caption_en": "Don't mix up charge and current",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-044"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "i = C \\cdot u_C'"
+     },
+     {
+      "name": "to",
+      "value": "i = 2 \\times 10^{-6} \\times 500 = 10^{-3}\\ A"
+     },
+     {
+      "name": "accent",
+      "value": "10^{-3}\\ A"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: السِّعَةُ اثْنَانِ مِيكْرُو فَارَاد، وَمُشْتَقَّةُ التَّوَتُّرِ خَمْسُمِائَةِ فُولْط فِي الثَّانِيَةِ. نَضْرِبُ: التَّيَّارُ يُسَاوِي مِلِّي أَمْبِير وَاحِدًا.",
+    "voice_en": "Example: the capacitance is 2 microfarads and the derivative of the voltage is 500 volts per second. We multiply: the current equals 1 milliampere.",
+    "caption_ar": "i = 1 mA",
+    "caption_en": "i = 1 mA",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RC-01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "الإلكترونات تعبر الدارة || لا تعبر العازل || لا تخلق داخل المكثفة"
+     },
+     {
+      "name": "accent",
+      "value": "لا تعبر العازل"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: الإِلِكْتْرُونَاتُ تَنْتَقِلُ عَبْرَ الدَّارَةِ مِنْ لَبُوسٍ إِلَى الآخَرِ. وَلَا تَعْبُرُ العَازِلَ أَبَدًا. وَلَا تُخْلَقُ دَاخِلَ المُكَثِّفَةِ.",
+    "voice_en": "Remember: electrons move through the circuit from one plate to the other. They never cross the insulator. And they are not created inside the capacitor.",
+    "caption_ar": "الإلكترونات لا تعبر العازل",
+    "caption_en": "Electrons never cross the insulator",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-045",
+     "v2/brain/phy_ch02.json#skill_cards/P-RC-01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "خطأ: الإلكترونات تعبر العازل"
+     },
+     {
+      "name": "right",
+      "value": "صواب: تنتقل عبر الدارة فقط"
+     },
+     {
+      "name": "cross_out",
+      "value": "تعبر العازل"
+     },
+     {
+      "name": "fix",
+      "value": "عبر الدارة فقط"
+     }
+    ],
+    "voice_ar": "وَمِنَ الأَخْطَاءِ الشَّائِعَةِ ظَنُّ أَنَّ الإِلِكْتْرُونَاتِ تَعْبُرُ العَازِلَ. لِنُصَحِّحْ ذَلِكَ. الصَّحِيحُ أَنَّهَا تَمُرُّ عَبْرَ الدَّارَةِ فَقَطْ.",
+    "voice_en": "A common mistake is thinking electrons cross the insulator. Let's fix that. In fact they pass through the circuit only.",
+    "caption_ar": "عبر الدارة فقط",
+    "caption_en": "Through the circuit only",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-045"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "37 سؤالا منقطا || بكالوريا 2008-2026"
+     },
+     {
+      "name": "accent",
+      "value": "37 سؤالا منقطا"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "فِي فِهْرِسِنَا لِأَوْرَاقِ البَكَالُورْيَا مِنْ أَلْفَيْنِ وَثَمَانِيَةٍ إِلَى أَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ، سَبْعَةٌ وَثَلَاثُونَ سُؤَالًا مُنَقَّطًا يَسْتَعْمِلُ هَذِهِ المَهَارَةَ.",
+    "voice_en": "In our index of real bac papers from 2008 to 2026, 37 scored questions use this skill.",
+    "caption_ar": "37 سؤالا في فهرسنا",
+    "caption_en": "37 questions in our index",
+    "source_ids": [
+     "v2/brain/phy/bac_steps.json#3002/count/P-RC-01"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3002/chapter_02/source.json#chapter.title",
+   "v2/brain/phy_ch02.json#skill_cards/P-RC-01",
+   "v2/brain/misconceptions/phy.json#MC-PHY-044",
+   "v2/brain/misconceptions/phy.json#MC-PHY-045",
+   "v2/brain/phy/bac_steps.json#3002/count/P-RC-01"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "With constant C, the derivative of q = C*u equals C times the derivative of u",
+    "lhs": "diff(C*u(t), t)",
+    "rhs": "C*diff(u(t), t)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong version i = C*u_C is not the derivative of q",
+    "lhs": "C*u(t)",
+    "rhs": "diff(C*u(t), t)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2e-6 farad times 500 V/s equals 10^-3 A",
+    "lhs": "Rational(2,1000000)*500",
+    "rhs": "Rational(1,1000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The remark that the capacitance C is constant (implied by the formula, not stated as a separate sentence in the pack)"
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 138,
+  "est_seconds": 60,
+  "declared_seconds": 67,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "With constant C, the derivative of q = C*u equals C times the derivative of u",
+    "lhs": "diff(C*u(t), t)",
+    "rhs": "C*diff(u(t), t)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "C*(2*t + 3)",
+     "rhs": "C*(2*t + 3)"
+    }
+   },
+   {
+    "claim_en": "The wrong version i = C*u_C is not the derivative of q",
+    "lhs": "C*u(t)",
+    "rhs": "diff(C*u(t), t)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "C*(t**2 + 3*t + 1)",
+     "rhs": "C*(2*t + 3)"
+    }
+   },
+   {
+    "claim_en": "2e-6 farad times 500 V/s equals 10^-3 A",
+    "lhs": "Rational(2,1000000)*500",
+    "rhs": "Rational(1,1000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/1000",
+     "rhs": "1/1000"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3380,
+  "output_tokens": 13110,
+  "output_tokens_details": {
+   "thinking_tokens": 9147
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.069582,
+ "batch_price": true,
+ "fails": []
+}

@@ -1,0 +1,510 @@
+{
+ "id": "KEY-3002-P-OSC-08",
+ "job": {
+  "id": "KEY-3002-P-OSC-08",
+  "kind": "key_idea",
+  "subject": "phy",
+  "batch": "v2/phy_ch04",
+  "module": "3002",
+  "chapter": "chapter_04",
+  "also_modules": [
+   "3012"
+  ],
+  "skill": "P-OSC-08",
+  "bac_count": 1,
+  "styles": [
+   "whiteboard",
+   "wrong_right",
+   "math_motion"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "الدارة LC: كيف نحسب الدور؟",
+   "en": "LC circuit: how to find the period"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "whiteboard",
+   "wrong_right",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "whiteboard.diagram_draw",
+   "params": [
+    {
+     "name": "figure",
+     "value": "v2/out/3002/chapter_04/svg/ch04_rlc_circuit.svg"
+    },
+    {
+     "name": "caption",
+     "value": "الدارة LC"
+    }
+   ],
+   "voice_ar": "هَلْ تَعْرِفُونَ كَيْفَ نَحْسُبُ دَوْرَ دَارَةِ إِلْ سِي؟",
+   "voice_en": "Do you know how to find the period of an LC circuit?",
+   "caption_ar": "كيف نحسب الدور؟",
+   "caption_en": "How do we find the period?",
+   "source_ids": [
+    "v2/brain/phy_ch04.json#skill_cards/P-OSC-08"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "u_L + u_C = 0"
+     },
+     {
+      "name": "to",
+      "value": "q'' + \\frac{q}{LC} = 0"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{q}{LC}"
+     }
+    ],
+    "voice_ar": "مَجْمُوعُ التَّوَتُّرَيْنِ يُسَاوِي صِفْرًا. فَنَجِدُ: المُشْتَقُّ الثَّانِي لِكِيُو زَائِدَ كِيُو عَلَى إِلْ سِي يُسَاوِي صِفْرًا.",
+    "voice_en": "The sum of the two voltages equals zero. So we get: the second derivative of q plus q over LC equals zero.",
+    "caption_ar": "مجموع التوترين يساوي صفرا",
+    "caption_en": "The sum of the voltages is zero",
+    "source_ids": [
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-08"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "ω0 = 1/√(LC)"
+     },
+     {
+      "name": "highlight",
+      "value": "√(LC)"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "وَحَلُّهَا كُوسِينُوس، مَعَ أُومِيغَا صِفْرٍ يُسَاوِي وَاحِدًا عَلَى جَذْرِ إِلْ سِي.",
+    "voice_en": "Its solution is a cosine, with omega-zero equal to one over the square root of LC.",
+    "caption_ar": "النبض الخاص للدارة",
+    "caption_en": "The natural angular frequency",
+    "source_ids": [
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-08"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\omega_0 = \\frac{1}{\\sqrt{LC}}"
+     },
+     {
+      "name": "to",
+      "value": "T_0 = 2\\pi\\sqrt{LC}"
+     },
+     {
+      "name": "accent",
+      "value": "2\\pi\\sqrt{LC}"
+     }
+    ],
+    "voice_ar": "وَمِنْهُ الدَّوْرُ الخَاصُّ: تِي صِفْرٍ يُسَاوِي اثْنَيْنِ بِي فِي جَذْرِ إِلْ سِي.",
+    "voice_en": "Hence the natural period: T-zero equals two pi times the square root of LC.",
+    "caption_ar": "الدور الخاص للدارة",
+    "caption_en": "The natural period",
+    "source_ids": [
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-08"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "T_0 = 2\\pi/\\sqrt{LC}"
+     },
+     {
+      "name": "right",
+      "value": "T_0 = 2\\pi\\sqrt{LC}"
+     },
+     {
+      "name": "cross_out",
+      "value": "2\\pi/\\sqrt{LC}"
+     },
+     {
+      "name": "fix",
+      "value": "2\\pi\\sqrt{LC}"
+     }
+    ],
+    "voice_ar": "احْذَرُوا فَخًّا مَعْرُوفًا: القِسْمَةُ عَلَى الجَذْرِ خَطَأٌ. الصَّحِيحُ هُوَ الضَّرْبُ فِي الجَذْرِ.",
+    "voice_en": "Watch out for a classic trap: dividing by the root is wrong. The right way is multiplying by the root.",
+    "caption_ar": "فخ معروف في الدور",
+    "caption_en": "A classic trap with the period",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-141"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "T_0^2 = 4\\pi^2 C \\times L"
+     },
+     {
+      "name": "term",
+      "value": "4\\pi^2 C"
+     },
+     {
+      "name": "direction",
+      "value": "down"
+     },
+     {
+      "name": "result",
+      "value": "L = \\frac{T_0^2}{4\\pi^2 C}"
+     }
+    ],
+    "voice_ar": "لِإِيجَادِ إِلْ نُرَبِّعُ الدَّوْرَ، ثُمَّ نَقْسِمُ عَلَى أَرْبَعَةِ بِي تَرْبِيعٍ فِي سِي. لَا تَنْسَوُا التَّرْبِيعَ.",
+    "voice_en": "To find L, we square the period, then divide by four pi squared times C. Do not forget the square.",
+    "caption_ar": "لا تنسوا 4π² والتربيع",
+    "caption_en": "Do not forget 4π² and the square",
+    "source_ids": [
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-08",
+     "v2/brain/misconceptions/phy.json#MC-PHY-142"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "L = 0,4 H و C = 10 µF"
+     },
+     {
+      "name": "highlight",
+      "value": "10 µF"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: إِلْ يُسَاوِي صِفْر فَاصِل أَرْبَعَةً هِنْرِي، وَسِي يُسَاوِي عَشَرَةَ مِيكْرُو فَارَاد. لِنُحَوِّلِ الوَحْدَاتِ أَوَّلًا.",
+    "voice_en": "Example: L equals 0.4 henry and C equals 10 microfarad. Let's convert the units first.",
+    "caption_ar": "مثال: نحوّل الوحدات أولا",
+    "caption_en": "Example: convert the units first",
+    "source_ids": [
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-08"
+    ]
+   },
+   {
+    "seconds": 5.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "LC = 0{,}4 \\times 10^{-5}"
+     },
+     {
+      "name": "to",
+      "value": "LC = 4 \\times 10^{-6}"
+     },
+     {
+      "name": "accent",
+      "value": "4 \\times 10^{-6}"
+     }
+    ],
+    "voice_ar": "حَاصِلُ الضَّرْبِ إِلْ سِي يُسَاوِي أَرْبَعَةً فِي عَشَرَةٍ أُسْ سَالِبِ سِتَّةٍ.",
+    "voice_en": "The product LC equals 4 times 10 to the power minus 6.",
+    "caption_ar": "نحسب الجداء LC",
+    "caption_en": "We compute the product LC",
+    "source_ids": [
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-08"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "T0 = 2π × 2 × 10⁻³ s"
+     },
+     {
+      "name": "highlight",
+      "value": "2 × 10⁻³"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "الجَذْرُ هُوَ اثْنَانِ فِي عَشَرَةٍ أُسْ سَالِبِ ثَلَاثَةٍ. إِذَنْ تِي صِفْرٍ يُقَارِبُ اثْنَيْ عَشَرَ فَاصِل سِتَّةً مِيلِي ثَانِيَةٍ.",
+    "voice_en": "The root is 2 times 10 to the power minus 3. So T-zero is about 12.6 milliseconds.",
+    "caption_ar": "نحسب الدور بالثانية",
+    "caption_en": "We compute the period in seconds",
+    "source_ids": [
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-08"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/brain/phy_ch04.json#skill_cards/P-OSC-08",
+   "v2/brain/misconceptions/phy.json#MC-PHY-141",
+   "v2/brain/misconceptions/phy.json#MC-PHY-142"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "q = Q0 cos(t/sqrt(LC) + phi) solves q'' + q/(LC) = 0",
+    "lhs": "diff(Q0*cos(t/sqrt(L*C)+phi),t,2)+Q0*cos(t/sqrt(L*C)+phi)/(L*C)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "T0 = 2π/ω0 with ω0 = 1/√(LC) gives 2π√(LC)",
+    "lhs": "2*pi/(1/sqrt(L*C))",
+    "rhs": "2*pi*sqrt(L*C)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong version 2π/√(LC) is not equal to 2π√(LC)",
+    "lhs": "2*pi/sqrt(L*C)",
+    "rhs": "2*pi*sqrt(L*C)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "From T0 = 2π√(LC), L = T0²/(4π² C)",
+    "lhs": "(2*pi*sqrt(L*C))**2/(4*pi**2*C)",
+    "rhs": "L",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "10 µF = 10^-5 F",
+    "lhs": "Integer(10)*Rational(1,1000000)",
+    "rhs": "Rational(1,100000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "LC = 0.4 × 10^-5 = 4 × 10^-6",
+    "lhs": "Rational(4,10)*Rational(1,100000)",
+    "rhs": "Rational(4,1000000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "sqrt(4 × 10^-6) = 2 × 10^-3",
+    "lhs": "sqrt(Rational(4,1000000))",
+    "rhs": "Rational(2,1000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "T0 = 2π × 2 ms is about 12.6 ms",
+    "lhs": "2*pi*2",
+    "rhs": "Float(12.6)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.05
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 124,
+  "est_seconds": 54,
+  "declared_seconds": 66,
+  "styles_used": [
+   "math_motion",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "q = Q0 cos(t/sqrt(LC) + phi) solves q'' + q/(LC) = 0",
+    "lhs": "diff(Q0*cos(t/sqrt(L*C)+phi),t,2)+Q0*cos(t/sqrt(L*C)+phi)/(L*C)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "T0 = 2π/ω0 with ω0 = 1/√(LC) gives 2π√(LC)",
+    "lhs": "2*pi/(1/sqrt(L*C))",
+    "rhs": "2*pi*sqrt(L*C)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*pi*sqrt(C)*sqrt(L)",
+     "rhs": "2*pi*sqrt(C)*sqrt(L)"
+    }
+   },
+   {
+    "claim_en": "The wrong version 2π/√(LC) is not equal to 2π√(LC)",
+    "lhs": "2*pi/sqrt(L*C)",
+    "rhs": "2*pi*sqrt(L*C)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "2*pi/(sqrt(C)*sqrt(L))",
+     "rhs": "2*pi*sqrt(C)*sqrt(L)"
+    }
+   },
+   {
+    "claim_en": "From T0 = 2π√(LC), L = T0²/(4π² C)",
+    "lhs": "(2*pi*sqrt(L*C))**2/(4*pi**2*C)",
+    "rhs": "L",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "L",
+     "rhs": "L"
+    }
+   },
+   {
+    "claim_en": "10 µF = 10^-5 F",
+    "lhs": "Integer(10)*Rational(1,1000000)",
+    "rhs": "Rational(1,100000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/100000",
+     "rhs": "1/100000"
+    }
+   },
+   {
+    "claim_en": "LC = 0.4 × 10^-5 = 4 × 10^-6",
+    "lhs": "Rational(4,10)*Rational(1,100000)",
+    "rhs": "Rational(4,1000000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/250000",
+     "rhs": "1/250000"
+    }
+   },
+   {
+    "claim_en": "sqrt(4 × 10^-6) = 2 × 10^-3",
+    "lhs": "sqrt(Rational(4,1000000))",
+    "rhs": "Rational(2,1000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/500",
+     "rhs": "1/500"
+    }
+   },
+   {
+    "claim_en": "T0 = 2π × 2 ms is about 12.6 ms",
+    "lhs": "2*pi*2",
+    "rhs": "Float(12.6)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.05,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.05 (|diff| = 0.0336)",
+     "lhs": "4*pi",
+     "rhs": "12.6000000000000"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2608,
+  "output_tokens": 12463,
+  "output_tokens_details": {
+   "thinking_tokens": 8295
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.065575,
+ "batch_price": true
+}

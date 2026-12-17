@@ -1,0 +1,795 @@
+{
+ "id": "CH-3015-10",
+ "job": {
+  "id": "CH-3015-10",
+  "kind": "chapter",
+  "subject": "math",
+  "batch": "tm/tm_ch10",
+  "module": "3015",
+  "chapter": "chapter_10",
+  "also_modules": [],
+  "example_skill": "M-CPLX-08",
+  "styles": [
+   "big_numbers",
+   "kinetic",
+   "math_motion"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   120
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "الأعداد المركبة في دقيقتين",
+   "en": "Complex numbers in 2 minutes"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "big_numbers",
+   "kinetic",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 5,
+   "template": "big_numbers.count_up",
+   "params": [
+    {
+     "name": "value",
+     "value": "6"
+    },
+    {
+     "name": "label",
+     "value": "أسئلة منقطة عن التفسير الهندسي"
+    }
+   ],
+   "voice_ar": "سِتَّةُ أَسْئِلَةٍ فِي فِهْرِسِنَا لِلْبَكَالُورْيَا تَخُصُّ التَّفْسِيرَ الهَنْدَسِيَّ.",
+   "voice_en": "Six questions in our bac index concern the geometric meaning.",
+   "caption_ar": "6 أسئلة منقطة",
+   "caption_en": "6 scored questions",
+   "source_ids": [
+    "tm/brain/math/bac_steps.json#3015/count/M-CPLX-08"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "عدد مركب || جزء حقيقي || جزء تخيلي"
+     },
+     {
+      "name": "accent",
+      "value": "جزء تخيلي"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "العَدَدُ المُرَكَّبُ لَهُ جُزْءٌ حَقِيقِيٌّ وَجُزْءٌ تَخَيُّلِيٌّ، وَمُرَبَّعُ العَدَدِ التَّخَيُّلِيِّ يُسَاوِي نَاقِصَ وَاحِدٍ.",
+    "voice_en": "A complex number has a real part and an imaginary part, and the square of the imaginary unit equals minus one.",
+    "caption_ar": "الشكل الجبري",
+    "caption_en": "Algebraic form",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "z = x + iy"
+     },
+     {
+      "name": "to",
+      "value": "\\overline{z} = x - iy"
+     },
+     {
+      "name": "accent",
+      "value": "- iy"
+     }
+    ],
+    "voice_ar": "المُرَافِقُ يُغَيِّرُ إِشَارَةَ الجُزْءِ التَّخَيُّلِيِّ. وَحَاصِلُ ضَرْبِ العَدَدِ فِي مُرَافِقِهِ يُسَاوِي مُرَبَّعَ طَوِيلَتِهِ.",
+    "voice_en": "The conjugate flips the sign of the imaginary part. A number times its conjugate equals the square of its modulus.",
+    "caption_ar": "المرافق والطويلة",
+    "caption_en": "Conjugate and modulus",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-02"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "جذران || متعاكسان"
+     },
+     {
+      "name": "accent",
+      "value": "متعاكسان"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "لِكُلِّ عَدَدٍ مُرَكَّبٍ غَيْرِ مَعْدُومٍ جَذْرَانِ مُتَعَاكِسَانِ. نَحُلُّ لِإِيجَادِهِمَا ثَلَاثَ مُعَادَلَاتٍ.",
+    "voice_en": "Every non-zero complex number has two opposite square roots. To find them we solve three equations.",
+    "caption_ar": "الجذران التربيعيان",
+    "caption_en": "Square roots",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-03"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "az^2 + bz + c = 0"
+     },
+     {
+      "name": "to",
+      "value": "z = \\frac{-b \\pm i\\sqrt{-\\Delta}}{2a}"
+     },
+     {
+      "name": "accent",
+      "value": "i\\sqrt{-\\Delta}"
+     }
+    ],
+    "voice_ar": "وَعِنْدَمَا يَكُونُ المُمَيِّزُ سَالِبًا فِي مُعَادَلَةٍ مِنَ الدَّرَجَةِ الثَّانِيَةِ بِمُعَامِلَاتٍ حَقِيقِيَّةٍ، نَجِدُ حَلَّيْنِ مُتَرَافِقَيْنِ.",
+    "voice_en": "When the discriminant is negative in a quadratic with real coefficients, we get two conjugate solutions.",
+    "caption_ar": "المعادلات في المجموعة المركبة",
+    "caption_en": "Equations in the complex numbers",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-04"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "جذر معلوم || نحلل || نطابق المعاملات"
+     },
+     {
+      "name": "accent",
+      "value": "نطابق المعاملات"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "إِذَا عَرَفْنَا جَذْرًا لِكَثِيرِ حُدُودٍ، نُحَلِّلُهُ وَنُطَابِقُ المُعَامِلَاتِ، ثُمَّ نَحُلُّ المُعَادَلَةَ المُتَبَقِّيَةَ.",
+    "voice_en": "If we know a root of a polynomial, we factor it, match the coefficients, then solve the remaining equation.",
+    "caption_ar": "كثيرات الحدود",
+    "caption_en": "Polynomial equations",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "z = r(\\cos\\theta + i\\sin\\theta)"
+     },
+     {
+      "name": "to",
+      "value": "z = re^{i\\theta}"
+     },
+     {
+      "name": "accent",
+      "value": "e^{i\\theta}"
+     }
+    ],
+    "voice_ar": "العُمْدَةُ تُعْطِينَا الشَّكْلَ المُثَلَّثِيَّ، وَمِنْهُ الشَّكْلَ الأُسِّيَّ. وَقَاعِدَةُ مُوَافِرَ تَرْفَعُ الطَّوِيلَةَ إِلَى القُوَّةِ وَتَضْرِبُ العُمْدَةَ فِي الأُسِّ.",
+    "voice_en": "The argument gives the trigonometric form, and from it the exponential form. De Moivre's rule raises the modulus to the power and multiplies the argument by the exponent.",
+    "caption_ar": "الشكل الأسي وموافر",
+    "caption_en": "Exponential form and De Moivre",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-06",
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-07"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "الطويلة || والعمدة || معا"
+     },
+     {
+      "name": "accent",
+      "value": "معا"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "فِي التَّفْسِيرِ الهَنْدَسِيِّ نَقْرَأُ الطَّوِيلَةَ وَالعُمْدَةَ مَعًا. الطَّوِيلَةُ تُعْطِينَا نِسْبَةَ الأَطْوَالِ، وَالعُمْدَةُ تُعْطِينَا الزَّاوِيَةَ.",
+    "voice_en": "In the geometric meaning we read the modulus and the argument together. The modulus gives the ratio of lengths, the argument gives the angle.",
+    "caption_ar": "التفسير الهندسي",
+    "caption_en": "Geometric meaning",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-08"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "L = \\frac{-1-2i}{2+i}"
+     },
+     {
+      "name": "to",
+      "value": "L = \\frac{-4-3i}{5}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{-4-3i}{5}"
+     }
+    ],
+    "voice_ar": "فِي المِثَالِ، نَضْرِبُ فِي مُرَافِقِ المَقَامِ، فَيُصْبِحُ المَقَامُ خَمْسَةً، وَالبَسْطُ سَالِبَ أَرْبَعَةٍ نَاقِصَ ثَلَاثَةٍ فِي العَدَدِ التَّخَيُّلِيِّ.",
+    "voice_en": "In the example, we multiply by the conjugate of the denominator, so the denominator becomes five and the numerator is minus four minus three times the imaginary unit.",
+    "caption_ar": "مثال: حساب النسبة",
+    "caption_en": "Example: computing the ratio",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-08"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "الطويلة تساوي 1 || المثلث متساوي الساقين"
+     },
+     {
+      "name": "accent",
+      "value": "المثلث متساوي الساقين"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "الطَّوِيلَةُ تُسَاوِي وَاحِدًا، إِذَنِ المُثَلَّثُ مُتَسَاوِي السَّاقَيْنِ رَأْسُهُ أَ.",
+    "voice_en": "The modulus equals one, so the triangle is isosceles at A.",
+    "caption_ar": "المثلث متساوي الساقين",
+    "caption_en": "The triangle is isosceles",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-08"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "|iz - b|"
+     },
+     {
+      "name": "term",
+      "value": "i"
+     },
+     {
+      "name": "direction",
+      "value": "left"
+     },
+     {
+      "name": "result",
+      "value": "|z - \\frac{b}{i}|"
+     }
+    ],
+    "voice_ar": "فِي مَجْمُوعَاتِ النِّقَاطِ، نُخْرِجُ مُعَامِلَ العَدَدِ المُتَغَيِّرِ أَوَّلًا. بَعْدَهَا نَقْرَأُ الدَّائِرَةَ أَوْ مَحْوَرَ القِطْعَةِ.",
+    "voice_en": "For point sets, we first factor out the coefficient of the variable. Then we read the circle or the perpendicular bisector.",
+    "caption_ar": "مجموعات النقط",
+    "caption_en": "Point sets",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-09"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "z_G = \\frac{\\alpha z_A + \\beta z_B + \\gamma z_C}{\\alpha + \\beta + \\gamma}"
+     },
+     {
+      "name": "to",
+      "value": "z_G = \\frac{z_A + z_B + z_C}{3}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{z_A + z_B + z_C}{3}"
+     }
+    ],
+    "voice_ar": "وَلِلْمَرْجَحِ صِيغَةٌ بِالمُعَامِلَاتِ، وَإِذَا تَسَاوَتِ المُعَامِلَاتُ فَهُوَ مَرْكَزُ الثِّقَلِ.",
+    "voice_en": "The barycentre has a formula with weights, and when the weights are equal it is the centroid.",
+    "caption_ar": "المرجح",
+    "caption_en": "Barycentre",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-10"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "big_numbers.growing_bars",
+    "params": [
+     {
+      "name": "bars",
+      "value": "الجذران=2 || المعادلات=2 || الشكل الأسي=3 || التفسير الهندسي=6"
+     }
+    ],
+    "voice_ar": "مِنْ بَيْنِ أَرْبَعِمِائَةٍ وَأَرْبَعَةٍ وَتِسْعِينَ سُؤَالًا مُنَقَّطًا فِي فِهْرِسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ، هَذَا عَدَدُ الأَسْئِلَةِ لِبَعْضِ المَهَارَاتِ.",
+    "voice_en": "Out of 494 scored questions in our index of real bac papers, this is the number of questions for some of the skills.",
+    "caption_ar": "أسئلة منقطة لكل مهارة",
+    "caption_en": "Scored questions per skill",
+    "source_ids": [
+     "tm/brain/math/bac_steps.json#3015/count/M-CPLX-03",
+     "tm/brain/math/bac_steps.json#3015/count/M-CPLX-04",
+     "tm/brain/math/bac_steps.json#3015/count/M-CPLX-07",
+     "tm/brain/math/bac_steps.json#3015/count/M-CPLX-08"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "z_E - z_C = z_D - z_A"
+     },
+     {
+      "name": "to",
+      "value": "z_E = -3\\sqrt{2} + i\\sqrt{2}"
+     },
+     {
+      "name": "accent",
+      "value": "-3\\sqrt{2} + i\\sqrt{2}"
+     }
+    ],
+    "voice_ar": "وَفِي البَكَالُورْيَا أَلْفَيْنِ وَثَمَانِيَةَ عَشَرَ، دَوْرَةِ جُوَان، تَقْنِيٌّ رِيَاضِيٌّ: لِيَكُونَ الرُّبَاعِيُّ مُرَبَّعًا نُسَاوِي الفَرْقَيْنِ، فَنَجِدُ لَاحِقَةَ النُّقْطَةِ.",
+    "voice_en": "In the 2018 bac (June), Technical Maths: for the quadrilateral to be a square we equate the two differences, and we find the affix of the point.",
+    "caption_ar": "بكالوريا 2018 تقني رياضي",
+    "caption_en": "Bac 2018, Technical Maths",
+    "source_ids": [
+     "tm/out/3015/chapter_10/practice.json#tp_03"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "فهمت"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِلْمَزِيدِ مِنَ الفُصُولِ فِي دَقِيقَتَيْنِ.",
+   "voice_en": "Follow Fhemt for more chapters in two minutes.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3015/chapter_10/source.json#chapter.title",
+   "tm/brain/tm_ch10.json#skill_cards/M-CPLX-01",
+   "tm/brain/tm_ch10.json#skill_cards/M-CPLX-02",
+   "tm/brain/tm_ch10.json#skill_cards/M-CPLX-03",
+   "tm/brain/tm_ch10.json#skill_cards/M-CPLX-04",
+   "tm/brain/tm_ch10.json#skill_cards/M-CPLX-05",
+   "tm/brain/tm_ch10.json#skill_cards/M-CPLX-06",
+   "tm/brain/tm_ch10.json#skill_cards/M-CPLX-07",
+   "tm/brain/tm_ch10.json#skill_cards/M-CPLX-08",
+   "tm/brain/tm_ch10.json#skill_cards/M-CPLX-09",
+   "tm/brain/tm_ch10.json#skill_cards/M-CPLX-10",
+   "tm/brain/math/bac_steps.json#3015/count/M-CPLX-03",
+   "tm/brain/math/bac_steps.json#3015/count/M-CPLX-04",
+   "tm/brain/math/bac_steps.json#3015/count/M-CPLX-07",
+   "tm/brain/math/bac_steps.json#3015/count/M-CPLX-08",
+   "tm/out/3015/chapter_10/practice.json#tp_03"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Number times its conjugate: x^2 - i^2 y^2 with i^2 = -1 equals x^2 + y^2",
+    "lhs": "x**2 - (-1)*y**2",
+    "rhs": "x**2 + y**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Real part of z_C - z_A = -1 - 2i (real parts 0 - 1)",
+    "lhs": "0 - 1",
+    "rhs": "-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Imaginary part of z_C - z_A (-1 - 1)",
+    "lhs": "-1 - 1",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Real part of z_B - z_A (3 - 1)",
+    "lhs": "3 - 1",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Imaginary part of z_B - z_A (2 - 1)",
+    "lhs": "2 - 1",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Denominator after multiplying by the conjugate: 2^2 + 1^2 = 5",
+    "lhs": "2**2 + 1**2",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Real part of the numerator (-1-2i)(2-i) is -4 using i^2 = -1",
+    "lhs": "(-1)*2 + (-2)*(-1)*(-1)",
+    "rhs": "-4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Imaginary part of the numerator (-1-2i)(2-i) is -3",
+    "lhs": "(-1)*(-1) + (-2)*2",
+    "rhs": "-3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Modulus of L = (-4-3i)/5 equals 1",
+    "lhs": "sqrt(Rational(-4,5)**2 + Rational(-3,5)**2)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Real part of z_E = z_C + z_D - z_A is -3 sqrt(2)",
+    "lhs": "-sqrt(2) + (-sqrt(2)) - sqrt(2)",
+    "rhs": "-3*sqrt(2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Imaginary part of z_E = z_C + z_D - z_A is sqrt(2)",
+    "lhs": "3*sqrt(2) - sqrt(2) - sqrt(2)",
+    "rhs": "sqrt(2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Real part of a z^2 + b z + c for z = (-b + i sqrt(-Delta))/(2a), Delta = b^2 - 4ac, is zero",
+    "lhs": "a*((-b/(2*a))**2 - (-(b**2-4*a*c))/(4*a**2)) + b*(-b/(2*a)) + c",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Imaginary part of a z^2 + b z + c for the same z is zero (2ap + b = 0)",
+    "lhs": "2*a*(-b/(2*a)) + b",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Exponent rule behind De Moivre (real analogue): (r e^t)^n = r^n e^(n t)",
+    "lhs": "(r*exp(t))**n",
+    "rhs": "r**n*exp(n*t)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Barycentre with equal weights 1,1,1 is the centroid (a+b+c)/3",
+    "lhs": "(1*a + 1*b + 1*c)/(1 + 1 + 1)",
+    "rhs": "(a + b + c)/3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The name 'imaginary unit' is used only as plain wording for i; the pack gives only i^2 = -1.",
+   "The pack gives no way to read the letter i aloud, so the voice says 'the imaginary number/unit' instead.",
+   "The simplification |iz - b| = |z - b/i| is taken from the skill card and is not machine-checked because the checker has no complex unit."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 192,
+  "est_seconds": 83,
+  "declared_seconds": 106,
+  "styles_used": [
+   "big_numbers",
+   "kinetic",
+   "math_motion"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Number times its conjugate: x^2 - i^2 y^2 with i^2 = -1 equals x^2 + y^2",
+    "lhs": "x**2 - (-1)*y**2",
+    "rhs": "x**2 + y**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "x**2 + y**2",
+     "rhs": "x**2 + y**2"
+    }
+   },
+   {
+    "claim_en": "Real part of z_C - z_A = -1 - 2i (real parts 0 - 1)",
+    "lhs": "0 - 1",
+    "rhs": "-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-1",
+     "rhs": "-1"
+    }
+   },
+   {
+    "claim_en": "Imaginary part of z_C - z_A (-1 - 1)",
+    "lhs": "-1 - 1",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-2",
+     "rhs": "-2"
+    }
+   },
+   {
+    "claim_en": "Real part of z_B - z_A (3 - 1)",
+    "lhs": "3 - 1",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "Imaginary part of z_B - z_A (2 - 1)",
+    "lhs": "2 - 1",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "Denominator after multiplying by the conjugate: 2^2 + 1^2 = 5",
+    "lhs": "2**2 + 1**2",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5",
+     "rhs": "5"
+    }
+   },
+   {
+    "claim_en": "Real part of the numerator (-1-2i)(2-i) is -4 using i^2 = -1",
+    "lhs": "(-1)*2 + (-2)*(-1)*(-1)",
+    "rhs": "-4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-4",
+     "rhs": "-4"
+    }
+   },
+   {
+    "claim_en": "Imaginary part of the numerator (-1-2i)(2-i) is -3",
+    "lhs": "(-1)*(-1) + (-2)*2",
+    "rhs": "-3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-3",
+     "rhs": "-3"
+    }
+   },
+   {
+    "claim_en": "Modulus of L = (-4-3i)/5 equals 1",
+    "lhs": "sqrt(Rational(-4,5)**2 + Rational(-3,5)**2)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "Real part of z_E = z_C + z_D - z_A is -3 sqrt(2)",
+    "lhs": "-sqrt(2) + (-sqrt(2)) - sqrt(2)",
+    "rhs": "-3*sqrt(2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-3*sqrt(2)",
+     "rhs": "-3*sqrt(2)"
+    }
+   },
+   {
+    "claim_en": "Imaginary part of z_E = z_C + z_D - z_A is sqrt(2)",
+    "lhs": "3*sqrt(2) - sqrt(2) - sqrt(2)",
+    "rhs": "sqrt(2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "sqrt(2)",
+     "rhs": "sqrt(2)"
+    }
+   },
+   {
+    "claim_en": "Real part of a z^2 + b z + c for z = (-b + i sqrt(-Delta))/(2a), Delta = b^2 - 4ac, is zero",
+    "lhs": "a*((-b/(2*a))**2 - (-(b**2-4*a*c))/(4*a**2)) + b*(-b/(2*a)) + c",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "a*(b**2/(4*a**2) - (4*a*c - b**2)/(4*a**2)) + c - b**2/(2*a)",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "Imaginary part of a z^2 + b z + c for the same z is zero (2ap + b = 0)",
+    "lhs": "2*a*(-b/(2*a)) + b",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "Exponent rule behind De Moivre (real analogue): (r e^t)^n = r^n e^(n t)",
+    "lhs": "(r*exp(t))**n",
+    "rhs": "r**n*exp(n*t)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(r*exp(t))**n",
+     "rhs": "r**n*exp(n*t)"
+    }
+   },
+   {
+    "claim_en": "Barycentre with equal weights 1,1,1 is the centroid (a+b+c)/3",
+    "lhs": "(1*a + 1*b + 1*c)/(1 + 1 + 1)",
+    "rhs": "(a + b + c)/3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "a/3 + b/3 + c/3",
+     "rhs": "a/3 + b/3 + c/3"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 8586,
+  "output_tokens": 21646,
+  "output_tokens_details": {
+   "thinking_tokens": 14268
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.117468,
+ "batch_price": true,
+ "fails": []
+}

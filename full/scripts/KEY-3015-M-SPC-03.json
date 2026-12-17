@@ -1,0 +1,547 @@
+{
+ "id": "KEY-3015-M-SPC-03",
+ "job": {
+  "id": "KEY-3015-M-SPC-03",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch12",
+  "module": "3015",
+  "chapter": "chapter_12",
+  "also_modules": [],
+  "skill": "M-SPC-03",
+  "bac_count": 1,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "الجداء السلمي والناظم: جداءان لا جداء واحد",
+   "en": "Scalar product and normal: two products, not one"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "جداء معدوم واحد يكفي"
+    },
+    {
+     "name": "right",
+     "value": "جداءان سلميان معدومان"
+    },
+    {
+     "name": "cross_out",
+     "value": "واحد يكفي"
+    },
+    {
+     "name": "fix",
+     "value": "جداءان"
+    }
+   ],
+   "voice_ar": "هَلْ يَكْفِي جِدَاءٌ سُلَّمِيٌّ مَعْدُومٌ وَاحِدٌ؟ لَا!",
+   "voice_en": "Is one zero scalar product enough? No!",
+   "caption_ar": "هل يكفي جداء واحد؟",
+   "caption_en": "Is one product enough?",
+   "source_ids": [
+    "tm/brain/tm_ch12.json#skill_cards/M-SPC-03",
+    "tm/brain/misconceptions/math.json#MC-MATH-292"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\vec{u}\\cdot\\vec{v}"
+     },
+     {
+      "name": "to",
+      "value": "xx'+yy'+zz'"
+     },
+     {
+      "name": "accent",
+      "value": "zz'"
+     }
+    ],
+    "voice_ar": "الجِدَاءُ السُّلَّمِيُّ عَدَدٌ حَقِيقِيٌّ: نَضْرِبُ الإِحْدَاثِيَّاتِ المُتَنَاظِرَةَ ثُمَّ نَجْمَعُ.",
+    "voice_en": "The scalar product is a real number: we multiply the matching coordinates, then add.",
+    "caption_ar": "الجداء السلمي عدد حقيقي",
+    "caption_en": "The scalar product is a real number",
+    "source_ids": [
+     "tm/brain/tm_ch12.json#skill_cards/M-SPC-03",
+     "tm/brain/misconceptions/math.json#MC-MATH-291"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3015/chapter_12/svg/fig_03_normal_vector.svg"
+     },
+     {
+      "name": "labels",
+      "value": "المستوي || الشعاع الناظمي"
+     },
+     {
+      "name": "accent_label",
+      "value": "الشعاع الناظمي"
+     }
+    ],
+    "voice_ar": "إِذَا كَانَ الجِدَاءُ صِفْرًا فَالشَّعَاعَانِ مُتَعَامِدَانِ. وَالنَّاظِمِيُّ يُعَامِدُ شَعَاعَيْنِ غَيْرَ مُرْتَبِطَيْنِ خَطِّيًّا.",
+    "voice_en": "If the product is zero, the vectors are orthogonal. A normal vector is orthogonal to two non-collinear vectors.",
+    "caption_ar": "الناظمي يعامد شعاعين",
+    "caption_en": "A normal is orthogonal to two vectors",
+    "source_ids": [
+     "tm/brain/tm_ch12.json#skill_cards/M-SPC-03"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\vec{n}\\cdot\\overrightarrow{AB}"
+     },
+     {
+      "name": "to",
+      "value": "2\\alpha-\\beta=0"
+     },
+     {
+      "name": "accent",
+      "value": "2\\alpha-\\beta"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: نَبْحَثُ عَنْ أَلْفَا وَبِيتَا لِيَكُونَ الشَّعَاعُ نَاظِمِيًّا لِلْمُسْتَوِي. الجِدَاءُ الأَوَّلُ: اِثْنَانِ أَلْفَا نَاقِصُ بِيتَا يُسَاوِي صِفْرًا.",
+    "voice_en": "Example: we look for alpha and beta so the vector is normal to the plane. First product: 2 alpha minus beta equals zero.",
+    "caption_ar": "الجداء الأول يساوي صفرا",
+    "caption_en": "The first product equals zero",
+    "source_ids": [
+     "tm/brain/tm_ch12.json#skill_cards/M-SPC-03"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "-2+\\beta=0"
+     },
+     {
+      "name": "term",
+      "value": "-2"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "\\beta=2"
+     }
+    ],
+    "voice_ar": "الجِدَاءُ الثَّانِي: نَاقِصُ اثْنَيْنِ زَائِدُ بِيتَا يُسَاوِي صِفْرًا. إِذَنْ بِيتَا يُسَاوِي اثْنَيْنِ.",
+    "voice_en": "Second product: minus 2 plus beta equals zero. So beta equals 2.",
+    "caption_ar": "الجداء الثاني يعطي بيتا",
+    "caption_en": "The second product gives beta",
+    "source_ids": [
+     "tm/brain/tm_ch12.json#skill_cards/M-SPC-03"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\alpha=1,\\ \\beta=2"
+     },
+     {
+      "name": "to",
+      "value": "\\vec{n}(2\\,;\\,1\\,;\\,-2)"
+     },
+     {
+      "name": "accent",
+      "value": "1"
+     }
+    ],
+    "voice_ar": "نُعَوِّضُ: أَلْفَا تُسَاوِي وَاحِدًا. فَالنَّاظِمِيُّ هُوَ: اِثْنَانِ، وَاحِدٌ، نَاقِصُ اثْنَيْنِ.",
+    "voice_en": "Substituting: alpha equals 1. So the normal is (2, 1, minus 2).",
+    "caption_ar": "النتيجة: الناظمي",
+    "caption_en": "Result: the normal vector",
+    "source_ids": [
+     "tm/brain/tm_ch12.json#skill_cards/M-SPC-03"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "شعاع واحد من المستوي يكفي"
+     },
+     {
+      "name": "right",
+      "value": "شعاعان غير مرتبطين خطيا"
+     },
+     {
+      "name": "cross_out",
+      "value": "شعاع واحد"
+     },
+     {
+      "name": "fix",
+      "value": "شعاعان"
+     }
+    ],
+    "voice_ar": "اِنْتَبِهُوا: شَعَاعٌ وَاحِدٌ مِنَ المُسْتَوِي لَا يَكْفِي. نَحْتَاجُ جِدَاءَيْنِ مَعْدُومَيْنِ.",
+    "voice_en": "Careful: one vector of the plane is not enough. We need two zero products.",
+    "caption_ar": "فخ: جداء واحد لا يكفي",
+    "caption_en": "Trap: one product is not enough",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-292",
+     "tm/brain/tm_ch12.json#skill_cards/M-SPC-03"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2018 - تقني رياضي - الموضوع الأول - التمرين 2"
+     },
+     {
+      "name": "question",
+      "value": "نعتبر B(0;3;−1) و (p): 2x − y + 2z + 5 = 0 و (Q): 2x + 2y − z + 2 = 0. بيّن أنّ (p) يشمل B ويعامد (Q)."
+     }
+    ],
+    "voice_ar": "لِنَرَ سُؤَالًا حَقِيقِيًّا مِنَ البَكَالُورْيَا، سَنَةَ أَلْفَيْنِ وَثَمَانِيَةَ عَشَرَ: بَيِّنُوا أَنَّ المُسْتَوِيَ يَشْمَلُ النُّقْطَةَ وَيُعَامِدُ مُسْتَوِيًا آخَرَ.",
+    "voice_en": "Let's see a real bac question, 2018: show that the plane contains the point and is perpendicular to another plane.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "tm/out/3015/chapter_12/practice.json#tp_02"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "2\\times0-3+2\\times(-1)+5"
+     },
+     {
+      "name": "to",
+      "value": "0"
+     },
+     {
+      "name": "accent",
+      "value": "0"
+     }
+    ],
+    "voice_ar": "النُّقْطَةُ بِي: صِفْرٌ نَاقِصُ ثَلَاثَةٍ نَاقِصُ اثْنَيْنِ زَائِدُ خَمْسَةٍ يُسَاوِي صِفْرًا.",
+    "voice_en": "Point B: 0 minus 3 minus 2 plus 5 equals zero.",
+    "caption_ar": "النقطة تحقق المعادلة",
+    "caption_en": "The point satisfies the equation",
+    "source_ids": [
+     "tm/out/3015/chapter_12/practice.json#tp_02"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\vec{n}\\cdot\\vec{n}'=4-2-2"
+     },
+     {
+      "name": "term",
+      "value": "-2-2"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "\\vec{n}\\cdot\\vec{n}'=0"
+     }
+    ],
+    "voice_ar": "ثُمَّ الجِدَاءُ السُّلَّمِيُّ لِلنَّاظِمَيْنِ: أَرْبَعَةٌ نَاقِصُ اثْنَيْنِ نَاقِصُ اثْنَيْنِ يُسَاوِي صِفْرًا. إِذَنِ المُسْتَوِيَانِ مُتَعَامِدَانِ.",
+    "voice_en": "Then the scalar product of the normals: 4 minus 2 minus 2 equals zero. So the planes are perpendicular.",
+    "caption_ar": "جداء الناظمين يساوي صفرا",
+    "caption_en": "The product of the normals is zero",
+    "source_ids": [
+     "tm/out/3015/chapter_12/practice.json#tp_02"
+    ]
+   },
+   {
+    "seconds": 5.5,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال 3ب"
+     },
+     {
+      "name": "points",
+      "value": "0.75"
+     }
+    ],
+    "voice_ar": "هَذَا الجُزْءُ مِنَ السُّؤَالِ بِصِفْرٍ فَاصِلٍ خَمْسَةٍ وَسَبْعِينَ نُقْطَةً.",
+    "voice_en": "This part of the question is worth 0.75 points.",
+    "caption_ar": "0,75 نقطة",
+    "caption_en": "0.75 points",
+    "source_ids": [
+     "tm/out/3015/chapter_12/practice.json#tp_02"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "tm/brain/tm_ch12.json#skill_cards/M-SPC-03"
+   ]
+  },
+  "source_ids": [
+   "tm/brain/tm_ch12.json#skill_cards/M-SPC-03",
+   "tm/brain/misconceptions/math.json#MC-MATH-291",
+   "tm/brain/misconceptions/math.json#MC-MATH-292",
+   "tm/out/3015/chapter_12/practice.json#tp_02"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "n(2;a;-b) dot AB(0;2;1) equals 2a - b",
+    "lhs": "2*0+a*2+(-b)*1",
+    "rhs": "2*a-b",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "n(2;a;-b) dot AC(-1;0;-1) equals -2 + b",
+    "lhs": "2*(-1)+a*0+(-b)*(-1)",
+    "rhs": "-2+b",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "beta = 2 satisfies -2 + beta = 0",
+    "lhs": "-2+2",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "alpha = 1 and beta = 2 satisfy 2 alpha - beta = 0",
+    "lhs": "2*1-2",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "B(0;3;-1) satisfies 2x - y + 2z + 5 = 0",
+    "lhs": "2*0-3+2*(-1)+5",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "n(2;2;-1) dot n'(2;-1;2) = 4 - 2 - 2",
+    "lhs": "2*2+2*(-1)+(-1)*2",
+    "rhs": "4-2-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "4 - 2 - 2 equals 0",
+    "lhs": "4-2-2",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 7 bac_paper.exam_sheet.header 56 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 135,
+  "est_seconds": 59,
+  "declared_seconds": 73,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "n(2;a;-b) dot AB(0;2;1) equals 2a - b",
+    "lhs": "2*0+a*2+(-b)*1",
+    "rhs": "2*a-b",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*a - b",
+     "rhs": "2*a - b"
+    }
+   },
+   {
+    "claim_en": "n(2;a;-b) dot AC(-1;0;-1) equals -2 + b",
+    "lhs": "2*(-1)+a*0+(-b)*(-1)",
+    "rhs": "-2+b",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "b - 2",
+     "rhs": "b - 2"
+    }
+   },
+   {
+    "claim_en": "beta = 2 satisfies -2 + beta = 0",
+    "lhs": "-2+2",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "alpha = 1 and beta = 2 satisfy 2 alpha - beta = 0",
+    "lhs": "2*1-2",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "B(0;3;-1) satisfies 2x - y + 2z + 5 = 0",
+    "lhs": "2*0-3+2*(-1)+5",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "n(2;2;-1) dot n'(2;-1;2) = 4 - 2 - 2",
+    "lhs": "2*2+2*(-1)+(-1)*2",
+    "rhs": "4-2-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "4 - 2 - 2 equals 0",
+    "lhs": "4-2-2",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4823,
+  "output_tokens": 14066,
+  "output_tokens_details": {
+   "thinking_tokens": 9240
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.075805,
+ "batch_price": true
+}

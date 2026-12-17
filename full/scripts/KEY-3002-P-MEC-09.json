@@ -1,0 +1,599 @@
+{
+ "id": "KEY-3002-P-MEC-09",
+ "job": {
+  "id": "KEY-3002-P-MEC-09",
+  "kind": "key_idea",
+  "subject": "phy",
+  "batch": "v2/phy_ch03",
+  "module": "3002",
+  "chapter": "chapter_03",
+  "also_modules": [
+   "3012"
+  ],
+  "skill": "P-MEC-09",
+  "bac_count": 27,
+  "styles": [
+   "whiteboard",
+   "wrong_right",
+   "math_motion"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "حركة القذيفة: ادرسوا كل حركة وحدها",
+   "en": "Projectile motion: study each motion on its own"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "whiteboard",
+   "wrong_right",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "whiteboard.diagram_draw",
+   "params": [
+    {
+     "name": "figure",
+     "value": "v2/out/3002/chapter_03/svg/ch03_projectile.svg"
+    },
+    {
+     "name": "caption",
+     "value": "حركة القذيفة"
+    }
+   ],
+   "voice_ar": "هَلْ تَعْرِفُونَ كَيْفَ نَدْرُسُ حَرَكَةَ الْقَذِيفَةِ؟",
+   "voice_en": "Do you know how we study the motion of a projectile?",
+   "caption_ar": "كيف ندرس حركة القذيفة؟",
+   "caption_en": "How do we study projectile motion?",
+   "source_ids": [
+    "v2/brain/phy_ch03.json#skill_cards/P-MEC-09"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "الحركة الأفقية وحدها، والشاقولية وحدها"
+     },
+     {
+      "name": "highlight",
+      "value": "والشاقولية وحدها"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "لِنَدْرُسِ الْحَرَكَتَيْنِ، الْأُفُقِيَّةَ وَالشَّاقُولِيَّةَ، كُلَّ وَاحِدَةٍ وَحْدَهَا.",
+    "voice_en": "Let's study the two motions, the horizontal and the vertical, each one on its own.",
+    "caption_ar": "كل حركة وحدها",
+    "caption_en": "Each motion on its own",
+    "source_ids": [
+     "v2/brain/phy_ch03.json#skill_cards/P-MEC-09"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3002/chapter_03/svg/ch03_projectile.svg"
+     },
+     {
+      "name": "labels",
+      "value": "الثقل شاقولي || a_x = 0 || a_y = -g"
+     },
+     {
+      "name": "accent_label",
+      "value": "a_y = -g"
+     }
+    ],
+    "voice_ar": "الثِّقْلُ شَاقُولِيٌّ. إِذَنْ أَ إِكْس يُسَاوِي صِفْرًا، وَأَ إِيغْرِيك يُسَاوِي سَالِبَ جِي.",
+    "voice_en": "The weight is vertical. So a_x equals zero and a_y equals minus g.",
+    "caption_ar": "الثقل شاقولي",
+    "caption_en": "The weight is vertical",
+    "source_ids": [
+     "v2/brain/phy_ch03.json#skill_cards/P-MEC-09",
+     "v2/brain/misconceptions/phy.json#MC-PHY-105"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "التسارع الأفقي: a_x = g cos α"
+     },
+     {
+      "name": "right",
+      "value": "التسارع الأفقي: a_x = 0"
+     },
+     {
+      "name": "cross_out",
+      "value": "a_x = g cos α"
+     },
+     {
+      "name": "fix",
+      "value": "a_x = 0"
+     }
+    ],
+    "voice_ar": "خَطَأٌ شَائِعٌ: أَنْ نَكْتُبَ أَ إِكْس يُسَاوِي جِي كُوسِينُوس أَلْفَا. الصَّحِيحُ: أَ إِكْس يُسَاوِي صِفْرًا.",
+    "voice_en": "A common mistake: writing a_x equals g cos alpha. The right answer: a_x equals zero.",
+    "caption_ar": "خطأ شائع في التسارع الأفقي",
+    "caption_en": "A common mistake with horizontal acceleration",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-105"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "v_{0x} = v_0 \\sin \\alpha"
+     },
+     {
+      "name": "to",
+      "value": "v_{0x} = v_0 \\cos \\alpha"
+     },
+     {
+      "name": "accent",
+      "value": "\\cos \\alpha"
+     }
+    ],
+    "voice_ar": "نُحَلِّلُ السُّرْعَةَ الْاِبْتِدَائِيَّةَ: الْمُرَكِّبَةُ الْأُفُقِيَّةُ مَعَ كُوسِينُوس، لَا سِينُوس.",
+    "voice_en": "We split the initial velocity: the horizontal component goes with cosine, not sine.",
+    "caption_ar": "الأفقية مع cos وليس sin",
+    "caption_en": "Horizontal goes with cos, not sin",
+    "source_ids": [
+     "v2/brain/phy_ch03.json#skill_cards/P-MEC-09",
+     "v2/brain/misconceptions/phy.json#MC-PHY-108"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.graph_draw",
+    "params": [
+     {
+      "name": "curve",
+      "value": "y = -\\frac{g x^2}{2 v_0^2 \\cos^2 \\alpha} + x \\tan \\alpha"
+     },
+     {
+      "name": "x_min",
+      "value": "0"
+     },
+     {
+      "name": "x_max",
+      "value": "35"
+     },
+     {
+      "name": "marks",
+      "value": "v_y = 0 || v = v_0 cos α"
+     },
+     {
+      "name": "accent",
+      "value": "المسار قطع مكافئ"
+     }
+    ],
+    "voice_ar": "الْمَسَارُ قَطْعٌ مُكَافِئٌ. وَعِنْدَ الذِّرْوَةِ تَنْعَدِمُ مُرَكِّبَةُ السُّرْعَةِ الشَّاقُولِيَّةِ فَقَطْ.",
+    "voice_en": "The path is a parabola. At the top, only the vertical component of the velocity becomes zero.",
+    "caption_ar": "المسار قطع مكافئ",
+    "caption_en": "The path is a parabola",
+    "source_ids": [
+     "v2/brain/phy_ch03.json#skill_cards/P-MEC-09",
+     "v2/brain/misconceptions/phy.json#MC-PHY-107"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "عند الذروة: v = 0"
+     },
+     {
+      "name": "right",
+      "value": "عند الذروة: v = v_0 cos α"
+     },
+     {
+      "name": "cross_out",
+      "value": "v = 0"
+     },
+     {
+      "name": "fix",
+      "value": "v = v_0 cos α"
+     }
+    ],
+    "voice_ar": "وَخَطَأٌ آخَرُ: أَنْ نَظُنَّ أَنَّ السُّرْعَةَ تَنْعَدِمُ عِنْدَ الذِّرْوَةِ. بَلْ تُسَاوِي فِي صِفْرٍ كُوسِينُوس أَلْفَا.",
+    "voice_en": "Another mistake: thinking the speed becomes zero at the top. It actually equals v0 cos alpha.",
+    "caption_ar": "السرعة لا تنعدم عند الذروة",
+    "caption_en": "The speed is not zero at the top",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-106"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "t_S = \\frac{v_{0y}}{g} = \\frac{10}{10}"
+     },
+     {
+      "name": "term",
+      "value": "\\frac{10}{10}"
+     },
+     {
+      "name": "direction",
+      "value": "down"
+     },
+     {
+      "name": "result",
+      "value": "t_S = 1"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: فِي صِفْرٍ عِشْرُونَ، وَأَلْفَا ثَلَاثُونَ دَرَجَةً. فِي صِفْرٍ إِيغْرِيك عَشَرَةٌ، فَزَمَنُ الذِّرْوَةِ ثَانِيَةٌ.",
+    "voice_en": "Example: v0 is twenty and alpha is thirty degrees. v0y is ten, so the time to the top is one second.",
+    "caption_ar": "زمن بلوغ الذروة: 1 s",
+    "caption_en": "Time to the top: 1 s",
+    "source_ids": [
+     "v2/brain/phy_ch03.json#skill_cards/P-MEC-09"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "H = \\frac{v_{0y}^2}{2g}"
+     },
+     {
+      "name": "to",
+      "value": "H = \\frac{10^2}{2 \\times 10} = 5"
+     },
+     {
+      "name": "accent",
+      "value": "5"
+     }
+    ],
+    "voice_ar": "أَقْصَى اِرْتِفَاعٍ يُسَاوِي مُرَبَّعَ فِي صِفْرٍ إِيغْرِيك عَلَى اِثْنَيْنِ جِي، أَيْ خَمْسَةُ أَمْتَارٍ.",
+    "voice_en": "The maximum height equals v0y squared over 2g, that is five metres.",
+    "caption_ar": "أقصى ارتفاع: 5 m",
+    "caption_en": "Maximum height: 5 m",
+    "source_ids": [
+     "v2/brain/phy_ch03.json#skill_cards/P-MEC-09"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "المدى ≈ 34,6 m"
+     },
+     {
+      "name": "highlight",
+      "value": "34,6 m"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "وَالْمَدَى يُقَارِبُ أَرْبَعَةً وَثَلَاثِينَ فَاصِلَ سِتَّةٍ مِتْرًا.",
+    "voice_en": "And the range is about thirty-four point six metres.",
+    "caption_ar": "المدى ≈ 34,6 m",
+    "caption_en": "Range ≈ 34.6 m",
+    "source_ids": [
+     "v2/brain/phy_ch03.json#skill_cards/P-MEC-09"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 6,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "And now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3002/chapter_03/source.json#chapter.title",
+   "v2/brain/phy_ch03.json#skill_cards/P-MEC-09",
+   "v2/brain/misconceptions/phy.json#MC-PHY-105",
+   "v2/brain/misconceptions/phy.json#MC-PHY-106",
+   "v2/brain/misconceptions/phy.json#MC-PHY-107",
+   "v2/brain/misconceptions/phy.json#MC-PHY-108"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The horizontal acceleration is not -g (wrong version must be false)",
+    "lhs": "-g",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The horizontal acceleration is not g cos(30 deg) (wrong version must be false)",
+    "lhs": "g*cos(pi/6)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "v0y = v0 sin(alpha) = 20 sin 30 deg = 10",
+    "lhs": "20*sin(pi/6)",
+    "rhs": "10",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "v0x = 20 cos 30 deg is about 17.3",
+    "lhs": "20*cos(pi/6)",
+    "rhs": "17.3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.05
+   },
+   {
+    "claim_en": "Swapping sin and cos in the components gives a different value (wrong version must be false)",
+    "lhs": "sin(pi/6)",
+    "rhs": "cos(pi/6)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Time to the top t_S = v0y/g = 10/10 = 1",
+    "lhs": "10/10",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Maximum height H = v0y^2/(2g) = 100/20 = 5",
+    "lhs": "10**2/(2*10)",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Range = v0x * 2 t_S is about 34.6",
+    "lhs": "20*cos(pi/6)*2",
+    "rhs": "34.6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.05
+   },
+   {
+    "claim_en": "At the top the speed v0 cos(alpha) is not zero (wrong version must be false)",
+    "lhs": "v0*cos(pi/6)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Eliminating time gives the parabola y = -g x^2/(2 v0^2 cos^2 a) + x tan a",
+    "lhs": "-g*(x/(v0*cos(a)))**2/2 + v0*sin(a)*(x/(v0*cos(a)))",
+    "rhs": "-g*x**2/(2*v0**2*cos(a)**2) + x*sin(a)/cos(a)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac count for P-MEC-09 was not used in this video.",
+   "The Arabic reading of cos and sin as «كُوسِينُوس» and «سِينُوس» is not in the pronunciation file and needs a native check."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 115,
+  "est_seconds": 50,
+  "declared_seconds": 83,
+  "styles_used": [
+   "math_motion",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The horizontal acceleration is not -g (wrong version must be false)",
+    "lhs": "-g",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "-g",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "The horizontal acceleration is not g cos(30 deg) (wrong version must be false)",
+    "lhs": "g*cos(pi/6)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "sqrt(3)*g/2",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "v0y = v0 sin(alpha) = 20 sin 30 deg = 10",
+    "lhs": "20*sin(pi/6)",
+    "rhs": "10",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "10",
+     "rhs": "10"
+    }
+   },
+   {
+    "claim_en": "v0x = 20 cos 30 deg is about 17.3",
+    "lhs": "20*cos(pi/6)",
+    "rhs": "17.3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.05,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.05 (|diff| = 0.0205)",
+     "lhs": "10*sqrt(3)",
+     "rhs": "17.3000000000000"
+    }
+   },
+   {
+    "claim_en": "Swapping sin and cos in the components gives a different value (wrong version must be false)",
+    "lhs": "sin(pi/6)",
+    "rhs": "cos(pi/6)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0.366)",
+     "lhs": "1/2",
+     "rhs": "sqrt(3)/2"
+    }
+   },
+   {
+    "claim_en": "Time to the top t_S = v0y/g = 10/10 = 1",
+    "lhs": "10/10",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "Maximum height H = v0y^2/(2g) = 100/20 = 5",
+    "lhs": "10**2/(2*10)",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5",
+     "rhs": "5"
+    }
+   },
+   {
+    "claim_en": "Range = v0x * 2 t_S is about 34.6",
+    "lhs": "20*cos(pi/6)*2",
+    "rhs": "34.6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.05,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.05 (|diff| = 0.041)",
+     "lhs": "20*sqrt(3)",
+     "rhs": "34.6000000000000"
+    }
+   },
+   {
+    "claim_en": "At the top the speed v0 cos(alpha) is not zero (wrong version must be false)",
+    "lhs": "v0*cos(pi/6)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "sqrt(3)*v0/2",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "Eliminating time gives the parabola y = -g x^2/(2 v0^2 cos^2 a) + x tan a",
+    "lhs": "-g*(x/(v0*cos(a)))**2/2 + v0*sin(a)*(x/(v0*cos(a)))",
+    "rhs": "-g*x**2/(2*v0**2*cos(a)**2) + x*sin(a)/cos(a)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-g*x**2/(2*v0**2*cos(a)**2) + x*sin(a)/cos(a)",
+     "rhs": "-g*x**2/(2*v0**2*cos(a)**2) + x*sin(a)/cos(a)"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3442,
+  "output_tokens": 12795,
+  "output_tokens_details": {
+   "thinking_tokens": 7981
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.068069,
+ "batch_price": true
+}

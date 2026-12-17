@@ -1,0 +1,310 @@
+{
+ "id": "MIST-3014-MC-MATH-357",
+ "job": {
+  "id": "MIST-3014-MC-MATH-357",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "v2/math_ari2",
+  "module": "3014",
+  "chapter": "chapter_08",
+  "also_modules": [],
+  "misconception": "MC-MATH-357",
+  "quiz_options_using_it": 11,
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: من يقسم x في المعادلة ax = by؟",
+   "en": "Common mistake: who divides x in ax = by?"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "4 يقسم x"
+    },
+    {
+     "name": "right",
+     "value": "9 يقسم x"
+    },
+    {
+     "name": "cross_out",
+     "value": "4 يقسم x"
+    },
+    {
+     "name": "fix",
+     "value": "9 يقسم x"
+    }
+   ],
+   "voice_ar": "أَرْبَعَةُ إِكْس تُسَاوِي تِسْعَةَ إِيغْرِيك. مَنْ يَقْسِمُ إِكْس؟",
+   "voice_en": "4x equals 9y. Who divides x?",
+   "caption_ar": "من يقسم x؟",
+   "caption_en": "Who divides x?",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-357",
+    "v2/brain/math_ari2.json#skill_cards/M-ARI-11"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "فخ كلاسيكي || الأربعة بجانب x"
+     },
+     {
+      "name": "accent",
+      "value": "فخ كلاسيكي"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: أَنْ نَقُولَ إِنَّ أَرْبَعَةً تَقْسِمُ إِكْس، لِأَنَّهَا بِجَانِبِهِ.",
+    "voice_en": "A classic trap: saying that 4 divides x, because it is right next to it.",
+    "caption_ar": "فخ كلاسيكي",
+    "caption_en": "A classic trap",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-357"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "4x = 9y"
+     },
+     {
+      "name": "to",
+      "value": "9 \\mid 4x \\Rightarrow 9 \\mid x"
+     },
+     {
+      "name": "accent",
+      "value": "9 \\mid x"
+     }
+    ],
+    "voice_ar": "الصَّحِيحُ: تِسْعَةٌ تَقْسِمُ أَرْبَعَةَ إِكْس، وَالقَاسِمُ المُشْتَرَكُ الأَكْبَرُ لِتِسْعَةٍ وَأَرْبَعَةٍ يُسَاوِي وَاحِدًا. إِذَنْ تِسْعَةٌ تَقْسِمُ إِكْس.",
+    "voice_en": "The right way: 9 divides 4x, and the PGCD of 9 and 4 is 1. So 9 divides x.",
+    "caption_ar": "9 تقسم x",
+    "caption_en": "9 divides x",
+    "source_ids": [
+     "v2/brain/math_ari2.json#skill_cards/M-ARI-11"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "a يقسم x"
+     },
+     {
+      "name": "right",
+      "value": "b يقسم x"
+     },
+     {
+      "name": "cross_out",
+      "value": "a يقسم x"
+     },
+     {
+      "name": "fix",
+      "value": "b"
+     }
+    ],
+    "voice_ar": "القَاعِدَةُ: فِي أَ إِكْس يُسَاوِي بِي إِيغْرِيك، مَعَ قَاسِمٍ مُشْتَرَكٍ أَكْبَرَ يُسَاوِي وَاحِدًا، العَدَدُ بِي يَقْسِمُ إِكْس.",
+    "voice_en": "The rule: in ax = by, with PGCD equal to 1, b divides x.",
+    "caption_ar": "b يقسم x وليس a",
+    "caption_en": "b divides x, not a",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-357"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "4 \\times 9k = 9y"
+     },
+     {
+      "name": "cancel",
+      "value": "9"
+     },
+     {
+      "name": "result",
+      "value": "y = 4k"
+     }
+    ],
+    "voice_ar": "نُعَوِّضُ: أَرْبَعَةٌ ضَرْبُ تِسْعَةِ كَا تُسَاوِي تِسْعَةَ إِيغْرِيك. إِذَنْ إِيغْرِيك يُسَاوِي أَرْبَعَةَ كَا.",
+    "voice_en": "Substitute: 4 times 9k equals 9y. So y equals 4k.",
+    "caption_ar": "إذن y = 4k",
+    "caption_en": "So y = 4k",
+    "source_ids": [
+     "v2/brain/math_ari2.json#skill_cards/M-ARI-11"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "x = 9k || y = 4k"
+     },
+     {
+      "name": "accent",
+      "value": "x = 9k"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "الجَوَابُ: إِكْس يُسَاوِي تِسْعَةَ كَا، وَإِيغْرِيك يُسَاوِي أَرْبَعَةَ كَا، حَيْثُ كَا عَدَدٌ صَحِيحٌ.",
+    "voice_en": "The answer: x = 9k and y = 4k, where k is an integer.",
+    "caption_ar": "الجواب: (9k ; 4k)",
+    "caption_en": "Answer: (9k ; 4k)",
+    "source_ids": [
+     "v2/brain/math_ari2.json#skill_cards/M-ARI-11"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تحقق أولا من القاسم المشترك الأكبر"
+    }
+   ],
+   "voice_ar": "تَذَكَّرُوا: تَحَقَّقُوا أَوَّلًا مِنَ الشَّرْطِ، ثُمَّ اِخْتَارُوا القَاسِمَ. تَابِعُوا فْهِمْتْ.",
+   "voice_en": "Remember: check the condition first, then choose the divisor. Follow Fhemt.",
+   "caption_ar": "تحقق أولا",
+   "caption_en": "Check first",
+   "source_ids": [
+    "v2/brain/math_ari2.json#skill_cards/M-ARI-11"
+   ]
+  },
+  "source_ids": [
+   "v2/brain/misconceptions/math.json#MC-MATH-357",
+   "v2/brain/math_ari2.json#skill_cards/M-ARI-11"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "With x = 9k, 4x equals 9 times 4k (so y = 4k)",
+    "lhs": "4*(9*k)",
+    "rhs": "9*(4*k)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong claim: 4 divides x = 9 (a solution with y = 4) is false, since 9/4 is not an integer",
+    "lhs": "Rational(9,4)",
+    "rhs": "Integer(2)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The PGCD(9 ; 4) = 1 value is stated in the pack but is not machine-checked because gcd is not an allowed function name",
+   "Pronouncing k as «كَا» is not in the pronunciation file"
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 87,
+  "est_seconds": 38,
+  "declared_seconds": 44,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "With x = 9k, 4x equals 9 times 4k (so y = 4k)",
+    "lhs": "4*(9*k)",
+    "rhs": "9*(4*k)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "36*k",
+     "rhs": "36*k"
+    }
+   },
+   {
+    "claim_en": "The wrong claim: 4 divides x = 9 (a solution with y = 4) is false, since 9/4 is not an integer",
+    "lhs": "Rational(9,4)",
+    "rhs": "Integer(2)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0.25)",
+     "lhs": "9/4",
+     "rhs": "2"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2646,
+  "output_tokens": 6816,
+  "output_tokens_details": {
+   "thinking_tokens": 4239
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.037378,
+ "batch_price": true,
+ "fails": []
+}

@@ -1,0 +1,557 @@
+{
+ "id": "KEY-3015-M-EXP-06",
+ "job": {
+  "id": "KEY-3015-M-EXP-06",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch02",
+  "module": "3015",
+  "chapter": "chapter_02",
+  "also_modules": [],
+  "skill": "M-EXP-06",
+  "bac_count": 0,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "notebook"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "حل المعادلات الأسية بوضع t = eˣ",
+   "en": "Solving exponential equations by putting t = eˣ"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "notebook"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "e^{2x} - 3e^{x} + 2 = 0"
+    },
+    {
+     "name": "to",
+     "value": "t^{2} - 3t + 2 = 0"
+    },
+    {
+     "name": "accent",
+     "value": "t^{2}"
+    }
+   ],
+   "voice_ar": "كَيْفَ نُحَوِّلُ مُعَادَلَةً أُسِّيَّةً إِلَى مُعَادَلَةٍ مِنَ الدَّرَجَةِ الثَّانِيَةِ؟",
+   "voice_en": "How do we turn an exponential equation into a quadratic equation?",
+   "caption_ar": "معادلة أسية ← درجة ثانية",
+   "caption_en": "Exponential equation → quadratic",
+   "source_ids": [
+    "tm/brain/tm_ch02.json#skill_cards/M-EXP-06"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "حل في ℝ: || e^{2x} − 3e^{x} + 2 = 0"
+     }
+    ],
+    "voice_ar": "لِنَحُلَّ فِي الأَعْدَادِ الحَقِيقِيَّةِ: إِ أُسْ اثْنَيْنِ إِكْس نَاقِصُ ثَلَاثَةِ إِ أُسْ إِكْس زَائِدُ اثْنَيْنِ يُسَاوِي صِفْرًا.",
+    "voice_en": "Let's solve in the real numbers: e^{2x} minus 3 e^x plus 2 equals zero.",
+    "caption_ar": "المعادلة المطلوب حلها",
+    "caption_en": "The equation to solve",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-06"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "e^{2x} = (e^{x})^{2}"
+     },
+     {
+      "name": "to",
+      "value": "e^{2x} = t^{2}"
+     },
+     {
+      "name": "accent",
+      "value": "t^{2}"
+     }
+    ],
+    "voice_ar": "نَضَعُ تِي يُسَاوِي إِ أُسْ إِكْس، وَتِي أَكْبَرُ تَمَامًا مِنْ صِفْرٍ. فَيُصْبِحُ إِ أُسْ اثْنَيْنِ إِكْس يُسَاوِي تِي تَرْبِيع.",
+    "voice_en": "Put t = e^x, and t is strictly greater than zero. So e^{2x} becomes t squared.",
+    "caption_ar": "نضع t = eˣ فيصبح e^{2x} = t²",
+    "caption_en": "Put t = eˣ, so e^{2x} = t²",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-06"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "e^{2x} = 2eˣ"
+     },
+     {
+      "name": "right",
+      "value": "e^{2x} = (eˣ)² = t²"
+     },
+     {
+      "name": "cross_out",
+      "value": "2eˣ"
+     },
+     {
+      "name": "fix",
+      "value": "(eˣ)²"
+     }
+    ],
+    "voice_ar": "اِنْتَبِهُوا: إِ أُسْ اثْنَيْنِ إِكْس لَا يُسَاوِي اثْنَيْنِ فِي إِ أُسْ إِكْس. بَلْ يُسَاوِي إِ أُسْ إِكْس كُلُّهُ تَرْبِيع.",
+    "voice_en": "Careful: e^{2x} does not equal 2 times e^x. It equals (e^x) all squared.",
+    "caption_ar": "فخ شائع في التعويض",
+    "caption_en": "A classic substitution trap",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-026"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "t² − 3t + 2 = 0 || (t − 1)(t − 2) = 0 || t = 1 أو t = 2"
+     }
+    ],
+    "voice_ar": "نُحَلِّلُ: تِي نَاقِصُ وَاحِدٍ فِي تِي نَاقِصُ اثْنَيْنِ يُسَاوِي صِفْرًا. إِذَنْ تِي يُسَاوِي وَاحِدًا أَوْ يُسَاوِي اثْنَيْنِ.",
+    "voice_en": "Factor: (t − 1)(t − 2) = 0. So t = 1 or t = 2.",
+    "caption_ar": "نحلل ونجد t",
+    "caption_en": "Factor and find t",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-06"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "t = eˣ > 0 : نرفض كل t ≤ 0"
+     },
+     {
+      "name": "color",
+      "value": "amber"
+     }
+    ],
+    "voice_ar": "وَتَذَكَّرُوا أَنَّ تِي أَكْبَرُ تَمَامًا مِنْ صِفْرٍ، فَنَرْفُضُ كُلَّ قِيمَةٍ سَالِبَةٍ أَوْ مُنْعَدِمَةٍ. هُنَا وَاحِدٌ وَاثْنَانِ مُوجَبَانِ، فَنَقْبَلُهُمَا.",
+    "voice_en": "Remember that t is strictly greater than zero, so we reject any negative or zero value. Here 1 and 2 are positive, so we keep them.",
+    "caption_ar": "t موجب دائما",
+    "caption_en": "t is always positive",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-06",
+     "tm/brain/misconceptions/math.json#MC-MATH-025"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "e^{x} = 2"
+     },
+     {
+      "name": "to",
+      "value": "x = \\ln 2"
+     },
+     {
+      "name": "accent",
+      "value": "\\ln 2"
+     }
+    ],
+    "voice_ar": "نَرْجِعُ إِلَى إِكْس. إِ أُسْ إِكْس يُسَاوِي وَاحِدًا تُعْطِي صِفْرًا، وَيُسَاوِي اثْنَيْنِ تُعْطِي لُوغَارِيتْم اثْنَيْنِ.",
+    "voice_en": "Go back to x. e^x = 1 gives 0, and e^x = 2 gives ln 2.",
+    "caption_ar": "نرجع إلى x بواسطة ln",
+    "caption_en": "Go back to x using ln",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-06"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "x = t"
+     },
+     {
+      "name": "right",
+      "value": "eˣ = t إذن x = ln t"
+     },
+     {
+      "name": "cross_out",
+      "value": "x = t"
+     },
+     {
+      "name": "fix",
+      "value": "x = ln t"
+     }
+    ],
+    "voice_ar": "اِنْتَبِهُوا: لَا نَكْتُبُ إِكْس يُسَاوِي تِي. بَلْ إِ أُسْ إِكْس يُسَاوِي تِي، إِذَنْ إِكْس يُسَاوِي لُوغَارِيتْم تِي.",
+    "voice_en": "Careful: we don't write x = t. Rather e^x = t, so x = ln t.",
+    "caption_ar": "لا تنسوا الرجوع إلى x",
+    "caption_en": "Don't forget to go back to x",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-028"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "x = 0 أو x = ln 2 || S = {0 ; ln 2}"
+     }
+    ],
+    "voice_ar": "إِذَنْ مَجْمُوعَةُ الحُلُولِ هِيَ: صِفْرٌ وَلُوغَارِيتْم اثْنَيْنِ. وَهَكَذَا حَلَلْنَا المُعَادَلَةَ خُطْوَةً خُطْوَةً.",
+    "voice_en": "So the solution set is: zero and ln 2. That is how we solved the equation step by step.",
+    "caption_ar": "S = {0 ; ln 2}",
+    "caption_en": "S = {0 ; ln 2}",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-06"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3015/chapter_02/source.json#chapter.title",
+   "tm/brain/tm_ch02.json#skill_cards/M-EXP-06",
+   "tm/brain/misconceptions/math.json#MC-MATH-025",
+   "tm/brain/misconceptions/math.json#MC-MATH-026",
+   "tm/brain/misconceptions/math.json#MC-MATH-028"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "e^{2x} = (e^x)^2",
+    "lhs": "exp(2*x)",
+    "rhs": "exp(x)**2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "With t = e^x, e^{2x} - 3e^x + 2 becomes t^2 - 3t + 2",
+    "lhs": "exp(2*x)-3*exp(x)+2",
+    "rhs": "exp(x)**2-3*exp(x)+2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong version e^{2x} = 2e^x is false",
+    "lhs": "exp(2*x)",
+    "rhs": "2*exp(x)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(t-1)(t-2) = t^2 - 3t + 2",
+    "lhs": "(t-1)*(t-2)",
+    "rhs": "t**2-3*t+2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "t = 1 is a root of t^2 - 3t + 2",
+    "lhs": "1**2-3*1+2",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "t = 2 is a root of t^2 - 3t + 2",
+    "lhs": "2**2-3*2+2",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "e^x = 2 gives x = ln 2",
+    "lhs": "exp(log(2))",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "e^x = 1 gives x = 0",
+    "lhs": "exp(0)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "x = ln 2 solves the original equation",
+    "lhs": "exp(2*log(2))-3*exp(log(2))+2",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "x = 0 solves the original equation",
+    "lhs": "exp(2*0)-3*exp(0)+2",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong version x = t is false: x = ln t, not t",
+    "lhs": "log(t)",
+    "rhs": "t",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count for M-EXP-06 is 0 scored questions, so no bac count is mentioned in the video.",
+   "Misconceptions MC-MATH-025 (t>0) is only used as the rule on the sticky note, with no wrong example, because the pack has no numeric example of a wrongly kept root.",
+   "MC-MATH-027 (sign of the quadratic) is not used because the worked example does not need it."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 150,
+  "est_seconds": 65,
+  "declared_seconds": 66,
+  "styles_used": [
+   "math_motion",
+   "notebook",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "e^{2x} = (e^x)^2",
+    "lhs": "exp(2*x)",
+    "rhs": "exp(x)**2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "exp(2*x)",
+     "rhs": "exp(2*x)"
+    }
+   },
+   {
+    "claim_en": "With t = e^x, e^{2x} - 3e^x + 2 becomes t^2 - 3t + 2",
+    "lhs": "exp(2*x)-3*exp(x)+2",
+    "rhs": "exp(x)**2-3*exp(x)+2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "exp(2*x) - 3*exp(x) + 2",
+     "rhs": "exp(2*x) - 3*exp(x) + 2"
+    }
+   },
+   {
+    "claim_en": "The wrong version e^{2x} = 2e^x is false",
+    "lhs": "exp(2*x)",
+    "rhs": "2*exp(x)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "exp(2*x)",
+     "rhs": "2*exp(x)"
+    }
+   },
+   {
+    "claim_en": "(t-1)(t-2) = t^2 - 3t + 2",
+    "lhs": "(t-1)*(t-2)",
+    "rhs": "t**2-3*t+2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(t - 2)*(t - 1)",
+     "rhs": "t**2 - 3*t + 2"
+    }
+   },
+   {
+    "claim_en": "t = 1 is a root of t^2 - 3t + 2",
+    "lhs": "1**2-3*1+2",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "t = 2 is a root of t^2 - 3t + 2",
+    "lhs": "2**2-3*2+2",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "e^x = 2 gives x = ln 2",
+    "lhs": "exp(log(2))",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "e^x = 1 gives x = 0",
+    "lhs": "exp(0)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "x = ln 2 solves the original equation",
+    "lhs": "exp(2*log(2))-3*exp(log(2))+2",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "x = 0 solves the original equation",
+    "lhs": "exp(2*0)-3*exp(0)+2",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "The wrong version x = t is false: x = ln t, not t",
+    "lhs": "log(t)",
+    "rhs": "t",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "log(t)",
+     "rhs": "t"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2793,
+  "output_tokens": 14931,
+  "output_tokens_details": {
+   "thinking_tokens": 10488
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.0781,
+ "batch_price": true,
+ "fails": []
+}

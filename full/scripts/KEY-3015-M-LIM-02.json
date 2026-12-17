@@ -1,0 +1,383 @@
+{
+ "id": "KEY-3015-M-LIM-02",
+ "job": {
+  "id": "KEY-3015-M-LIM-02",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch03",
+  "module": "3015",
+  "chapter": "chapter_03",
+  "also_modules": [],
+  "skill": "M-LIM-02",
+  "bac_count": 2,
+  "styles": [
+   "wrong_right",
+   "notebook",
+   "math_motion"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "المقارب الأفقي",
+   "en": "Horizontal asymptote"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "wrong_right",
+   "notebook",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "lim f(x) = 2 ثم لا نكتب شيئا"
+    },
+    {
+     "name": "right",
+     "value": "y = 2 مقارب أفقي بجوار +∞"
+    },
+    {
+     "name": "cross_out",
+     "value": "لا نكتب شيئا"
+    },
+    {
+     "name": "fix",
+     "value": "مقارب أفقي"
+    }
+   ],
+   "voice_ar": "هَلِ النِّهَايَةُ وَحْدَهَا تَكْفِي؟ لِنَرَ مَاذَا نَكْتُبُ بَعْدَهَا.",
+   "voice_en": "Is the limit alone enough? Let's see what we write after it.",
+   "caption_ar": "النهاية وحدها تكفي؟",
+   "caption_en": "Is the limit alone enough?",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-105",
+    "tm/brain/misconceptions/math.json#MC-MATH-106"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "lim f(x) = b || y = b مقارب أفقي || بجوار +∞"
+     }
+    ],
+    "voice_ar": "إِذَا كَانَتْ نِهَايَةُ الدَّالَّةِ عِنْدَ زَائِدِ مَا لَا نِهَايَةَ عَدَدًا بِي، فَالمُسْتَقِيمُ إِيغْرِيك يُسَاوِي بِي مُقَارِبٌ أُفُقِيٌّ.",
+    "voice_en": "If the limit of the function at plus infinity is a number b, then the line y = b is a horizontal asymptote.",
+    "caption_ar": "نهاية منتهية ← مقارب أفقي",
+    "caption_en": "Finite limit → horizontal asymptote",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3015/chapter_03/svg/fig_01_asymptote_y1.svg"
+     },
+     {
+      "name": "labels",
+      "value": "المنحنى || المقارب الأفقي"
+     },
+     {
+      "name": "accent_label",
+      "value": "المقارب الأفقي"
+     }
+    ],
+    "voice_ar": "لِنَنْظُرْ إِلَى الشَّكْلِ. المُسْتَقِيمُ الأُفُقِيُّ هُوَ المُقَارِبُ، وَهَذَا مَا نَكْتُبُهُ دَائِمًا مَعَ الجِهَةِ.",
+    "voice_en": "Let's look at the figure. The horizontal line is the asymptote, and this is what we always write, together with the side.",
+    "caption_ar": "المستقيم الأفقي هو المقارب",
+    "caption_en": "The horizontal line is the asymptote",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "f(x) = (2x − 1)/(x + 3) || احسب النهاية عند +∞"
+     }
+    ],
+    "voice_ar": "المِثَالُ: إِفْ إِكْس يُسَاوِي اثْنَانِ إِكْس نَاقِصُ وَاحِدٍ، عَلَى إِكْس زَائِدُ ثَلَاثَةٍ. نَحْسُبُ النِّهَايَةَ عِنْدَ زَائِدِ مَا لَا نِهَايَةَ.",
+    "voice_en": "The example: f(x) = (2x − 1)/(x + 3). We compute the limit at plus infinity.",
+    "caption_ar": "مثال: نحسب النهاية",
+    "caption_en": "Example: compute the limit",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-02"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\lim_{x \\to +\\infty} \\frac{2x-1}{x+3}"
+     },
+     {
+      "name": "to",
+      "value": "\\lim_{x \\to +\\infty} \\frac{2x}{x}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{2x}{x}"
+     }
+    ],
+    "voice_ar": "نَأْخُذُ حَاصِلَ قِسْمَةِ الحَدَّيْنِ الأَعْلَى دَرَجَةً: اثْنَانِ إِكْس عَلَى إِكْس.",
+    "voice_en": "We take the quotient of the leading terms: 2x over x.",
+    "caption_ar": "الحدان الأعلى درجة",
+    "caption_en": "The leading terms",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-02"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\frac{2x}{x}"
+     },
+     {
+      "name": "cancel",
+      "value": "x"
+     },
+     {
+      "name": "result",
+      "value": "2"
+     }
+    ],
+    "voice_ar": "إِكْس يُخْتَصَرُ مَعَ إِكْس، فَيَبْقَى اثْنَانِ. وَهُوَ عَدَدٌ حَقِيقِيٌّ.",
+    "voice_en": "x cancels with x, so 2 remains. It is a real number.",
+    "caption_ar": "النهاية تساوي 2",
+    "caption_en": "The limit equals 2",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "notebook.highlighter",
+    "params": [
+     {
+      "name": "text",
+      "value": "y = 2 مقارب أفقي لـ (C_f) بجوار +∞"
+     },
+     {
+      "name": "highlight",
+      "value": "بجوار +∞"
+     }
+    ],
+    "voice_ar": "إِذَنِ النِّهَايَةُ تُسَاوِي اثْنَيْنِ، عَدَدٌ حَقِيقِيٌّ. فَالمُسْتَقِيمُ إِيغْرِيك يُسَاوِي اثْنَيْنِ مُقَارِبٌ أُفُقِيٌّ بِجِوَارِ زَائِدِ مَا لَا نِهَايَةَ.",
+    "voice_en": "So the limit is 2, a real number. Hence the line y = 2 is a horizontal asymptote near plus infinity.",
+    "caption_ar": "نكتب الجملة الهندسية مع الجهة",
+    "caption_en": "We write the geometric sentence with the side",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-02"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "y = 2 مقارب أفقي (بلا جهة)"
+     },
+     {
+      "name": "right",
+      "value": "y = 2 مقارب أفقي بجوار +∞"
+     },
+     {
+      "name": "cross_out",
+      "value": "(بلا جهة)"
+     },
+     {
+      "name": "fix",
+      "value": "بجوار +∞"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: نِسْيَانُ الجِهَةِ. المُقَارِبُ مُرْتَبِطٌ بِالجِهَةِ الَّتِي حُسِبَتْ فِيهَا النِّهَايَةُ.",
+    "voice_en": "A classic trap: forgetting the side. The asymptote belongs to the side where the limit was computed.",
+    "caption_ar": "لا تنسوا الجهة",
+    "caption_en": "Don't forget the side",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-104"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "للجملة الهندسية علامة مستقلة: 0,25 غالبا"
+     },
+     {
+      "name": "color",
+      "value": "amber"
+     }
+    ],
+    "voice_ar": "وَفِي سُلَّمِ التَّنْقِيطِ، لِلْجُمْلَةِ الهَنْدَسِيَّةِ عَلَامَةٌ مُسْتَقِلَّةٌ، غَالِبًا صِفْرٌ فَاصِلٌ خَمْسَةٌ وَعِشْرُونَ.",
+    "voice_en": "In the marking scale, the geometric sentence has its own mark, often 0.25.",
+    "caption_ar": "للجملة علامة مستقلة",
+    "caption_en": "The sentence has its own mark",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-106"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "notebook.highlighter",
+    "params": [
+     {
+      "name": "text",
+      "value": "سؤالان منقطان في فهرس أوراق البكالوريا (2022-2026)"
+     },
+     {
+      "name": "highlight",
+      "value": "سؤالان منقطان"
+     }
+    ],
+    "voice_ar": "وَفِي فَهْرَسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ، سُؤَالَانِ مُنَقَّطَانِ يَسْتَعْمِلَانِ هَذِهِ المَهَارَةَ، فِي سَنَتَيْنِ مُخْتَلِفَتَيْنِ بَيْنَ أَلْفَيْنِ وَاثْنَيْنِ وَعِشْرِينَ وَأَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ.",
+    "voice_en": "In our index of real bac papers, 2 scored questions use this skill, in 2 different years between 2022 and 2026.",
+    "caption_ar": "سؤالان في فهرسنا",
+    "caption_en": "2 questions in our index",
+    "source_ids": [
+     "tm/brain/math/bac_steps.json#3015/count/M-LIM-02"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/tm_ch03.json#skill_cards/M-LIM-02",
+   "tm/brain/misconceptions/math.json#MC-MATH-104",
+   "tm/brain/misconceptions/math.json#MC-MATH-105",
+   "tm/brain/misconceptions/math.json#MC-MATH-106",
+   "tm/brain/math/bac_steps.json#3015/count/M-LIM-02",
+   "tm/out/3015/chapter_03/source.json#chapter.title"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The limit of (2x-1)/(x+3) as x tends to +infinity equals 2",
+    "lhs": "limit((2*x-1)/(x+3), x, oo)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The quotient of the leading terms 2x/x equals 2",
+    "lhs": "(2*x)/x",
+    "rhs": "2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The exact contents of figure fig_01_asymptote_y1 are not described in the pack; the labels 'curve' and 'horizontal asymptote' are generic.",
+   "The visual markings of the wrong example in the hook and in the trap scene are illustrative wording, not quoted from a real student answer."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 143,
+  "est_seconds": 62,
+  "declared_seconds": 73,
+  "styles_used": [
+   "math_motion",
+   "notebook",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The limit of (2x-1)/(x+3) as x tends to +infinity equals 2",
+    "lhs": "limit((2*x-1)/(x+3), x, oo)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "The quotient of the leading terms 2x/x equals 2",
+    "lhs": "(2*x)/x",
+    "rhs": "2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2493,
+  "output_tokens": 12274,
+  "output_tokens_details": {
+   "thinking_tokens": 8133
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.064515,
+ "batch_price": true
+}

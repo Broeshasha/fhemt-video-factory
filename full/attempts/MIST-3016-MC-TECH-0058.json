@@ -1,0 +1,257 @@
+{
+ "id": "MIST-3016-MC-TECH-0058",
+ "job": {
+  "id": "MIST-3016-MC-TECH-0058",
+  "kind": "mistake",
+  "subject": "tech",
+  "batch": "tm/civ_ch01",
+  "module": "3016",
+  "chapter": "chapter_01",
+  "also_modules": [],
+  "misconception": "MC-TECH-0058",
+  "quiz_options_using_it": 6,
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "kinetic"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: هل ∑F = 0 يكفي للتوازن؟",
+   "en": "Common mistake: is ∑F = 0 enough for equilibrium?"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "∑F = 0 يكفي للتوازن"
+    },
+    {
+     "name": "right",
+     "value": "∑F/x = 0 و ∑F/y = 0 و ∑M = 0"
+    },
+    {
+     "name": "cross_out",
+     "value": "∑F = 0 يكفي"
+    },
+    {
+     "name": "fix",
+     "value": "∑M = 0"
+    }
+   ],
+   "voice_ar": "هَلْ يَكْفِي أَنْ يَكُونَ مَجْمُوعُ القُوَى صِفْرًا لِيَتَوَازَنَ الجِسْمُ؟",
+   "voice_en": "Is it enough for the sum of the forces to be zero for the body to be in equilibrium?",
+   "caption_ar": "هل ∑F = 0 يكفي؟",
+   "caption_en": "Is ∑F = 0 enough?",
+   "source_ids": [
+    "tm/brain/misconceptions/tech.json#MC-TECH-0058"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "∑F = 0 || لا يكفي || ∑M = 0"
+     },
+     {
+      "name": "accent",
+      "value": "∑M = 0"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "لَا، هَذَا فَخٌّ كَلَاسِيكِيٌّ. نِسْيَانُ العَزْمِ يَتْرُكُ الجِسْمَ يَدُورُ.",
+    "voice_en": "No, this is a classic trap. Forgetting the moment leaves the body free to turn.",
+    "caption_ar": "فخ كلاسيكي: نسيان العزم",
+    "caption_en": "A classic trap: forgetting the moment",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0058",
+     "tm/out/3016/chapter_01/extras.json#q_m09"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "التوازن: ∑F/x = 0 و ∑F/y = 0 و ∑M = 0"
+     },
+     {
+      "name": "highlight",
+      "value": "∑M = 0"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "الشُّرُوطُ ثَلَاثَةٌ: مَجْمُوعُ القُوَى عَلَى إِكْس صِفْرٌ، وَعَلَى إِيغْرِيك صِفْرٌ، وَمَجْمُوعُ العُزُومِ صِفْرٌ.",
+    "voice_en": "There are three conditions: the sum of forces along x is zero, along y is zero, and the sum of moments is zero.",
+    "caption_ar": "ثلاثة شروط للتوازن",
+    "caption_en": "Three equilibrium conditions",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0058",
+     "tm/out/3016/chapter_01/extras.json#q_m04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3016/chapter_01/svg/civ_ch01_ex1_beam.svg"
+     },
+     {
+      "name": "caption",
+      "value": "قوتان على الرافدة"
+     }
+    ],
+    "voice_ar": "لِنَرَ مِثَالًا: قُوَّتَانِ نَحْوَ الأَسْفَلِ، عَشَرَةُ كِيلُو نُيُوتُن عِنْدَ مِتْرٍ، وَعِشْرُونَ عِنْدَ ثَلَاثَةِ أَمْتَارٍ مِنْ أَ.",
+    "voice_en": "Let's see an example: two downward forces, 10 kN at 1 m and 20 kN at 3 m from A.",
+    "caption_ar": "مثال: قوتان من النقطة A",
+    "caption_en": "Example: two forces from point A",
+    "source_ids": [
+     "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-05",
+     "tm/out/3016/chapter_01/svg/civ_ch01_ex1_beam.svg"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "M/A = 10×1 + 20×3 = 70 kN.m"
+     },
+     {
+      "name": "highlight",
+      "value": "70 kN.m"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "العَزْمُ حَوْلَ أَ: عَشَرَةٌ ضَرْبُ وَاحِدٍ زَائِدُ عِشْرِينَ ضَرْبُ ثَلَاثَةٍ، يُسَاوِي سَبْعِينَ كِيلُو نُيُوتُن مِتْر.",
+    "voice_en": "The moment about A: 10 times 1 plus 20 times 3 equals 70 kN.m.",
+    "caption_ar": "العزم حول A يساوي 70",
+    "caption_en": "The moment about A equals 70",
+    "source_ids": [
+     "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-05"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت لتفهموا أكثر"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِتَفْهَمُوا أَكْثَرَ.",
+   "voice_en": "Follow Fhemt to understand more.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/misconceptions/tech.json#MC-TECH-0058",
+   "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-05",
+   "tm/out/3016/chapter_01/extras.json#q_m04",
+   "tm/out/3016/chapter_01/extras.json#q_m09",
+   "tm/out/3016/chapter_01/svg/civ_ch01_ex1_beam.svg"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Moment about A: 10×1 + 20×3 = 70",
+    "lhs": "10*1 + 20*3",
+    "rhs": "70",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The pack does not say what the figure civ_ch01_ex1_beam shows exactly; it is used as the worked-example beam diagram."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 66,
+  "est_seconds": 29,
+  "declared_seconds": 37,
+  "styles_used": [
+   "kinetic",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Moment about A: 10×1 + 20×3 = 70",
+    "lhs": "10*1 + 20*3",
+    "rhs": "70",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "70",
+     "rhs": "70"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2880,
+  "output_tokens": 6037,
+  "output_tokens_details": {
+   "thinking_tokens": 3708
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.033717,
+ "batch_price": true,
+ "fails": []
+}

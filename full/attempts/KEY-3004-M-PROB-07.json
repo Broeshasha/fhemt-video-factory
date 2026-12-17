@@ -1,0 +1,468 @@
+{
+ "id": "KEY-3004-M-PROB-07",
+ "job": {
+  "id": "KEY-3004-M-PROB-07",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_prob",
+  "module": "3004",
+  "chapter": "chapter_07",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-PROB-07",
+  "bac_count": 18,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "الاحتمال الشرطي والشجرة",
+   "en": "Conditional probability and the tree"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "P_A(B)"
+    },
+    {
+     "name": "to",
+     "value": "\\frac{P(A \\cap B)}{P(A)}"
+    },
+    {
+     "name": "accent",
+     "value": "P(A)"
+    }
+   ],
+   "voice_ar": "بَعْدَ السَّحْبَةِ الأُولَى، مَاذَا بَقِيَ فِي الكِيسِ؟",
+   "voice_en": "After the first draw, what is left in the bag?",
+   "caption_ar": "ماذا بقي في الكيس؟",
+   "caption_en": "What is left in the bag?",
+   "source_ids": [
+    "v2/brain/math_prob.json#skill_cards/M-PROB-07"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "P(A \\cap B) = P(A) \\times P_A(B)"
+     },
+     {
+      "name": "term",
+      "value": "P(A)"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "P_A(B) = \\frac{P(A \\cap B)}{P(A)}"
+     }
+    ],
+    "voice_ar": "الِاحْتِمَالُ الشَّرْطِيُّ: نَقْسِمُ احْتِمَالَ حُدُوثِ الحَدَثَيْنِ مَعًا عَلَى احْتِمَالِ الشَّرْطِ. الشَّرْطُ يَكُونُ فِي المَقَامِ.",
+    "voice_en": "Conditional probability: we divide the probability of both events together by the probability of the condition. The condition goes in the denominator.",
+    "caption_ar": "الشرط في المقام",
+    "caption_en": "The condition goes in the denominator",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-07",
+     "v2/brain/misconceptions/math.json#MC-MATH-222"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "مثال تطبيقي"
+     },
+     {
+      "name": "question",
+      "value": "كيس فيه 3 بيضاء و 2 حمراء، نسحب كريتين على التوالي دون إرجاع. احسب احتمال أن تكون الكريتان حمراوين."
+     }
+    ],
+    "voice_ar": "لِنَرَ مِثَالًا: كِيسٌ فِيهِ ثَلَاثُ كُرَاتٍ بَيْضَاءَ وَكُرَتَانِ حَمْرَاوَانِ. نَسْحَبُ كُرَتَيْنِ دُونَ إِرْجَاعٍ. مَا احْتِمَالُ أَنْ تَكُونَا حَمْرَاوَيْنِ؟",
+    "voice_en": "Let's see an example: a bag with three white balls and two red balls. We draw two balls without replacement. What is the probability that both are red?",
+    "caption_ar": "كيس: 3 بيضاء و 2 حمراء",
+    "caption_en": "Bag: 3 white and 2 red",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-07"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "P(R_1) = \\frac{2}{5}"
+     },
+     {
+      "name": "to",
+      "value": "P_{R_1}(R_2) = \\frac{1}{4}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{1}{4}"
+     }
+    ],
+    "voice_ar": "فِي السَّحْبَةِ الأُولَى: حَمْرَاءُ بِاحْتِمَالِ اثْنَيْنِ عَلَى خَمْسَةٍ. ثُمَّ يَبْقَى فِي الكِيسِ أَرْبَعُ كُرَاتٍ، وَوَاحِدَةٌ مِنْهَا حَمْرَاءُ: وَاحِدٌ عَلَى أَرْبَعَةٍ.",
+    "voice_en": "First draw: red with probability 2 over 5. Then 4 balls are left in the bag, and one of them is red: 1 over 4.",
+    "caption_ar": "أعيدوا عدّ الكيس",
+    "caption_en": "Recount the bag",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-07"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\frac{2}{5} \\times \\frac{1}{4}"
+     },
+     {
+      "name": "cancel",
+      "value": "2 || 4"
+     },
+     {
+      "name": "result",
+      "value": "\\frac{1}{10}"
+     }
+    ],
+    "voice_ar": "نَضْرِبُ فَرْعَيِ المَسَارِ: اثْنَانِ عَلَى خَمْسَةٍ فِي وَاحِدٍ عَلَى أَرْبَعَةٍ. بَعْدَ الِاخْتِصَارِ نَجِدُ وَاحِدًا عَلَى عَشَرَةٍ.",
+    "voice_en": "We multiply the two branches of the path: 2 over 5 times 1 over 4. After simplifying we get 1 over 10.",
+    "caption_ar": "الجواب: 1/10",
+    "caption_en": "Answer: 1/10",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-07"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "جمع الفروع: 2/5 + 1/4"
+     },
+     {
+      "name": "right",
+      "value": "جداء الفروع: 2/5 × 1/4 = 1/10"
+     },
+     {
+      "name": "cross_out",
+      "value": "2/5 + 1/4"
+     },
+     {
+      "name": "fix",
+      "value": "2/5 × 1/4 = 1/10"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: جَمْعُ فُرُوعِ المَسَارِ. الصَّحِيحُ هُوَ الضَّرْبُ، وَالجَوَابُ وَاحِدٌ عَلَى عَشَرَةٍ. وَتَذَكَّرُوا: أَعِيدُوا عَدَّ الكِيسِ بَعْدَ السَّحْبَةِ الأُولَى.",
+    "voice_en": "A classic trap: adding the branches of a path. The right move is multiplying, and the answer is 1 over 10. And remember: recount the bag after the first draw.",
+    "caption_ar": "اضربوا ولا تجمعوا",
+    "caption_en": "Multiply, don't add",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-223",
+     "v2/brain/math_prob.json#skill_cards/M-PROB-07"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "بكالوريا 2020 - علوم تجريبية - الموضوع 2 - التمرين 2 - السؤال 2ب"
+     },
+     {
+      "name": "question",
+      "value": "كيس به ثلاث كريات بيضاء وكريتين حمراوين، نسحب كريتين على التوالي: البيضاء تعاد إلى الكيس والحمراء لا تعاد. بيّن أنّ: P(X = 1) = 27/50"
+     }
+    ],
+    "voice_ar": "سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، أَلْفَيْنِ وَعِشْرِينَ. البَيْضَاءُ تُعَادُ، وَالحَمْرَاءُ لَا تُعَادُ. المَطْلُوبُ: تَبْيِينُ احْتِمَالِ حَمْرَاءَ وَاحِدَةٍ.",
+    "voice_en": "A real bac question, 2020. The white ball is put back, the red ball is not. Required: show the probability of exactly one red ball.",
+    "caption_ar": "سؤال حقيقي من بكالوريا 2020",
+    "caption_en": "A real question from the 2020 bac",
+    "source_ids": [
+     "v2/out/3004/chapter_07/practice.json#p_09"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\frac{3}{5} \\times \\frac{2}{5} + \\frac{2}{5} \\times \\frac{3}{4}"
+     },
+     {
+      "name": "to",
+      "value": "\\frac{6}{25} + \\frac{3}{10} = \\frac{27}{50}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{27}{50}"
+     }
+    ],
+    "voice_ar": "حَالَتَانِ: بَيْضَاءُ فَحَمْرَاءُ، أَوْ حَمْرَاءُ فَبَيْضَاءُ. سِتَّةٌ عَلَى خَمْسَةٍ وَعِشْرِينَ زَائِدًا ثَلَاثَةٌ عَلَى عَشَرَةٍ يُسَاوِي سَبْعَةً وَعِشْرِينَ عَلَى خَمْسِينَ.",
+    "voice_en": "Two cases: white then red, or red then white. 6 over 25 plus 3 over 10 equals 27 over 50.",
+    "caption_ar": "حالتان ثم نجمع",
+    "caption_en": "Two cases, then add",
+    "source_ids": [
+     "v2/out/3004/chapter_07/practice.json#p_09"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "18 سؤالًا منقّطًا في فهرسنا لأوراق البكالوريا الحقيقية، بين 2018 و 2026"
+     },
+     {
+      "name": "circle",
+      "value": "18 سؤالًا منقّطًا"
+     }
+    ],
+    "voice_ar": "فِي فِهْرِسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ: ثَمَانِيَةَ عَشَرَ سُؤَالًا مُنَقَّطًا تَسْتَعْمِلُ هَذِهِ المَهَارَةَ، بَيْنَ أَلْفَيْنِ وَثَمَانِيَةَ عَشَرَ وَأَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ.",
+    "voice_en": "In our index of real bac papers: eighteen scored questions use this skill, between 2018 and 2026.",
+    "caption_ar": "18 سؤالًا في فهرسنا",
+    "caption_en": "18 questions in our index",
+    "source_ids": [
+     "v2/brain/math/bac_steps.json#3004/count/M-PROB-07"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "And now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_07/source.json#chapter.title",
+   "v2/brain/math_prob.json#skill_cards/M-PROB-07",
+   "v2/brain/misconceptions/math.json#MC-MATH-222",
+   "v2/brain/misconceptions/math.json#MC-MATH-223",
+   "v2/brain/math/bac_steps.json#3004/count/M-PROB-07",
+   "v2/out/3004/chapter_07/practice.json#p_09"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "P_A(B) = P(A∩B)/P(A), so P(A) times P_A(B) gives back P(A∩B)",
+    "lhs": "pAB/pA*pA",
+    "rhs": "pAB",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Path probability: 2/5 times 1/4 equals 1/10",
+    "lhs": "Rational(2,5)*Rational(1,4)",
+    "rhs": "Rational(1,10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong move: adding the branches 2/5 + 1/4 does NOT give 1/10",
+    "lhs": "Rational(2,5)+Rational(1,4)",
+    "rhs": "Rational(1,10)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2020: (3/5)(2/5) = 6/25",
+    "lhs": "Rational(3,5)*Rational(2,5)",
+    "rhs": "Rational(6,25)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2020: (2/5)(3/4) = 3/10",
+    "lhs": "Rational(2,5)*Rational(3,4)",
+    "rhs": "Rational(3,10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2020: 6/25 + 3/10 = 27/50",
+    "lhs": "Rational(6,25)+Rational(3,10)",
+    "rhs": "Rational(27,50)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac 2020 question text on the exam sheet is a condensed wording of the pack statement (same numbers and conditions, tree omitted).",
+   "The short explanation that second-level branches need a recount is taken from the misconception fix; no extra explanation of why a path is a product was added."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 6 bac_paper.exam_sheet.header 64 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 155,
+  "est_seconds": 67,
+  "declared_seconds": 73,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "P_A(B) = P(A∩B)/P(A), so P(A) times P_A(B) gives back P(A∩B)",
+    "lhs": "pAB/pA*pA",
+    "rhs": "pAB",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "pAB",
+     "rhs": "pAB"
+    }
+   },
+   {
+    "claim_en": "Path probability: 2/5 times 1/4 equals 1/10",
+    "lhs": "Rational(2,5)*Rational(1,4)",
+    "rhs": "Rational(1,10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/10",
+     "rhs": "1/10"
+    }
+   },
+   {
+    "claim_en": "Wrong move: adding the branches 2/5 + 1/4 does NOT give 1/10",
+    "lhs": "Rational(2,5)+Rational(1,4)",
+    "rhs": "Rational(1,10)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0.55)",
+     "lhs": "13/20",
+     "rhs": "1/10"
+    }
+   },
+   {
+    "claim_en": "Bac 2020: (3/5)(2/5) = 6/25",
+    "lhs": "Rational(3,5)*Rational(2,5)",
+    "rhs": "Rational(6,25)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "6/25",
+     "rhs": "6/25"
+    }
+   },
+   {
+    "claim_en": "Bac 2020: (2/5)(3/4) = 3/10",
+    "lhs": "Rational(2,5)*Rational(3,4)",
+    "rhs": "Rational(3,10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3/10",
+     "rhs": "3/10"
+    }
+   },
+   {
+    "claim_en": "Bac 2020: 6/25 + 3/10 = 27/50",
+    "lhs": "Rational(6,25)+Rational(3,10)",
+    "rhs": "Rational(27,50)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "27/50",
+     "rhs": "27/50"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4646,
+  "output_tokens": 20315,
+  "output_tokens_details": {
+   "thinking_tokens": 15520
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.106873,
+ "batch_price": true,
+ "fails": []
+}

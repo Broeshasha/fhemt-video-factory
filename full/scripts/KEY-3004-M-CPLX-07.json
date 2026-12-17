@@ -1,0 +1,542 @@
+{
+ "id": "KEY-3004-M-CPLX-07",
+ "job": {
+  "id": "KEY-3004-M-CPLX-07",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_cplx",
+  "module": "3004",
+  "chapter": "chapter_08",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-CPLX-07",
+  "bac_count": 41,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-code (written in session, no API)",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "الشكل الأسي وقاعدة موافر",
+   "en": "Exponential form and De Moivre"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "الطويلة تبقى r"
+    },
+    {
+     "name": "right",
+     "value": "الطويلة تصبح rⁿ"
+    },
+    {
+     "name": "cross_out",
+     "value": "تبقى r"
+    },
+    {
+     "name": "fix",
+     "value": "rⁿ"
+    }
+   ],
+   "voice_ar": "هَلْ تَرْفَعُونَ الطُّولِيَّةَ أَيْضًا عِنْدَمَا تَرْفَعُونَ عَدَدًا مُرَكَّبًا إِلَى قُوَّةٍ؟",
+   "voice_en": "Do you also raise the modulus when you raise a complex number to a power?",
+   "caption_ar": "هل نرفع الطويلة أيضا؟",
+   "caption_en": "Do we raise the modulus too?",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-262"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "1 + i"
+     },
+     {
+      "name": "to",
+      "value": "\\sqrt{2} e^{i \\pi/4}"
+     },
+     {
+      "name": "accent",
+      "value": "\\sqrt{2}"
+     }
+    ],
+    "voice_ar": "لِنَحْسُبْ وَاحِدًا زَائِدَ إِي أُسْ سِتَّةٍ. نَبْدَأُ بِالشَّكْلِ الأُسِّيِّ: الطُّولِيَّةُ جَذْرُ اثْنَيْنِ، وَالعُمْدَةُ بِي عَلَى أَرْبَعَةٍ.",
+    "voice_en": "Let's compute (1 + i) to the power 6. We start with the exponential form: the modulus is root 2, the argument is pi over 4.",
+    "caption_ar": "أولا: الشكل الأسي",
+    "caption_en": "First: the exponential form",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-07"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "(1 + i)^{6} = (\\sqrt{2})^{6} e^{i 6\\pi/4}"
+     },
+     {
+      "name": "term",
+      "value": "(\\sqrt{2})^{6}"
+     },
+     {
+      "name": "direction",
+      "value": "down"
+     },
+     {
+      "name": "result",
+      "value": "8 e^{i 3\\pi/2}"
+     }
+    ],
+    "voice_ar": "نُطَبِّقُ مُوَافْرَ. نَرْفَعُ الطُّولِيَّةَ إِلَى القُوَّةِ سِتَّةٍ، وَنَضْرِبُ العُمْدَةَ فِي سِتَّةٍ: جَذْرُ اثْنَيْنِ أُسْ سِتَّةٍ يُسَاوِي ثَمَانِيَةً.",
+    "voice_en": "We apply De Moivre. We raise the modulus to the power 6 and multiply the argument by 6: root 2 to the power 6 equals 8.",
+    "caption_ar": "نرفع الطويلة ونضرب العمدة",
+    "caption_en": "Raise the modulus, multiply the argument",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-07",
+     "v2/brain/misconceptions/math.json#MC-MATH-262"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "8 e^{i 3\\pi/2}"
+     },
+     {
+      "name": "to",
+      "value": "-8 i"
+     },
+     {
+      "name": "accent",
+      "value": "-8 i"
+     }
+    ],
+    "voice_ar": "وَالأُسِّيَّةُ بِزَاوِيَةِ ثَلَاثَةِ بِي عَلَى اثْنَيْنِ تُسَاوِي نَاقِصَ إِي. إِذَنِ الجَوَابُ: نَاقِصُ ثَمَانِيَةِ إِي.",
+    "voice_en": "The exponential with angle 3 pi over 2 equals minus i. So the answer is minus 8i.",
+    "caption_ar": "الجواب: −8i",
+    "caption_en": "Answer: −8i",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-07"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "e^{iθ} = cos θ − i sin θ"
+     },
+     {
+      "name": "right",
+      "value": "e^{iθ} = cos θ + i sin θ"
+     },
+     {
+      "name": "cross_out",
+      "value": "− i sin θ"
+     },
+     {
+      "name": "fix",
+      "value": "+ i sin θ"
+     }
+    ],
+    "voice_ar": "احْذَرُوا هَذَا الخَطَأَ الكَلَاسِيكِيَّ: الإِشَارَةُ فِي الصِّيغَةِ الأُسِّيَّةِ بَيْنَ جَيْبِ التَّمَامِ وَالجَيْبِ هِيَ زَائِدٌ، وَلَيْسَتْ نَاقِصًا.",
+    "voice_en": "Watch out for this classic mistake: in the exponential formula the sign between cosine and sine is plus, not minus.",
+    "caption_ar": "الإشارة زائد وليست ناقص",
+    "caption_en": "The sign is plus, not minus",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-259"
+    ]
+   },
+   {
+    "seconds": 10,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2009 · علوم تجريبية"
+     },
+     {
+      "name": "question",
+      "value": "Z₁ = 1 + i ، Z₂ = 1 − √3 i. عيّن قيم n بحيث يكون (Z₁/Z₂)ⁿ حقيقيا."
+     }
+    ],
+    "voice_ar": "وَهَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا: عَيِّنُوا قِيَمَ إِنْ بِحَيْثُ يَكُونُ حَاصِلُ القِسْمَةِ مَرْفُوعًا إِلَى إِنْ حَقِيقِيًّا.",
+    "voice_en": "And here is a real bac question: find the values of n for which the quotient raised to the power n is real.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "v2/out/3004/chapter_08/practice.json#p_06"
+    ]
+   },
+   {
+    "seconds": 10,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\frac{7 n \\pi}{12} = k \\pi"
+     },
+     {
+      "name": "to",
+      "value": "n = 12 k"
+     },
+     {
+      "name": "accent",
+      "value": "12 k"
+     }
+    ],
+    "voice_ar": "سَبْعَةُ إِنْ بِي عَلَى اثْنَيْ عَشَرَ تُسَاوِي كَا بِي. وَبِمَا أَنَّ سَبْعَةً وَاثْنَيْ عَشَرَ أَوَّلِيَّانِ، فَإِنْ يُسَاوِي اثْنَيْ عَشَرَ كَا.",
+    "voice_en": "7n pi over 12 equals k pi. Since 7 and 12 are coprime, n equals 12k.",
+    "caption_ar": "حقيقي ⇔ n = 12k",
+    "caption_en": "Real ⇔ n = 12k",
+    "source_ids": [
+     "v2/out/3004/chapter_08/practice.json#p_06",
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-07"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "Z₁ = 1 + i ، Z₂ = 1 − √3 i. عيّن قيم n بحيث يكون (Z₁/Z₂)ⁿ حقيقيا."
+     },
+     {
+      "name": "circle",
+      "value": "حقيقيا"
+     }
+    ],
+    "voice_ar": "الكَلِمَةُ المِفْتَاحُ هِيَ حَقِيقِيٌّ. نَكْتُبُ حَاصِلَ القِسْمَةِ عَلَى الشَّكْلِ الأُسِّيِّ، ثُمَّ نَرْفَعُهُ إِلَى القُوَّةِ إِنْ، فَتُصْبِحُ العُمْدَةُ سَبْعَةَ إِنْ بِي عَلَى اثْنَيْ عَشَرَ.",
+    "voice_en": "The key word is real. We write the quotient in exponential form, then raise it to the power n, so the argument becomes 7n pi over 12.",
+    "caption_ar": "الكلمة المفتاح: حقيقي",
+    "caption_en": "Key word: real",
+    "source_ids": [
+     "v2/out/3004/chapter_08/practice.json#p_06"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال 3أ"
+     },
+     {
+      "name": "points",
+      "value": "0.75"
+     }
+    ],
+    "voice_ar": "وَقِيمَةُ هَذَا الجُزْءِ صِفْرٌ فَاصِلْ خَمْسَةٌ وَسَبْعُونَ نُقْطَةً. تَذَكَّرُوا: لِلْقُوَى، اُكْتُبُوا العَدَدَ أَوَّلًا عَلَى الشَّكْلِ الأُسِّيِّ.",
+    "voice_en": "This part is worth 0.75 points. Remember: for powers, first write the number in exponential form.",
+    "caption_ar": "اكتبوا العدد أولا على الشكل الأسي",
+    "caption_en": "First write the number in exponential form",
+    "source_ids": [
+     "v2/out/3004/chapter_08/practice.json#p_06",
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-07"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "v2/brain/math_cplx.json#skill_cards/M-CPLX-07"
+   ]
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_08/source.json#chapter.title",
+   "v2/brain/math_cplx.json#skill_cards/M-CPLX-07",
+   "v2/brain/misconceptions/math.json#MC-MATH-259",
+   "v2/brain/misconceptions/math.json#MC-MATH-262",
+   "v2/out/3004/chapter_08/practice.json#p_06"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "(1+i)^6 = -8i",
+    "lhs": "(1+sqrt(-1))**6",
+    "rhs": "-8*sqrt(-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(sqrt2)^6 = 8",
+    "lhs": "sqrt(2)**6",
+    "rhs": "8",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "e^{i3pi/2} = -i",
+    "lhs": "exp(sqrt(-1)*3*pi/2)",
+    "rhs": "-sqrt(-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.0001
+   },
+   {
+    "claim_en": "1+i = sqrt2 e^{i pi/4}",
+    "lhs": "sqrt(2)*exp(sqrt(-1)*pi/4)",
+    "rhs": "1+sqrt(-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.0001
+   },
+   {
+    "claim_en": "6pi/4 = 3pi/2",
+    "lhs": "6*pi/4",
+    "rhs": "3*pi/2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong sign version cos - i sin is not e^{i pi/4}",
+    "lhs": "cos(pi/4)-sqrt(-1)*sin(pi/4)",
+    "rhs": "exp(sqrt(-1)*pi/4)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0.0001
+   },
+   {
+    "claim_en": "cos + i sin is e^{i pi/4}",
+    "lhs": "cos(pi/4)+sqrt(-1)*sin(pi/4)",
+    "rhs": "exp(sqrt(-1)*pi/4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.0001
+   },
+   {
+    "claim_en": "Z1/Z2 = (sqrt2/2) e^{i 7pi/12}",
+    "lhs": "(1+sqrt(-1))/(1-sqrt(3)*sqrt(-1))",
+    "rhs": "sqrt(2)/2*exp(7*sqrt(-1)*pi/12)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.0001
+   },
+   {
+    "claim_en": "7n pi/12 = k pi is equivalent to 7n = 12k",
+    "lhs": "7*n*pi/12 - k*pi",
+    "rhs": "pi*(7*n-12*k)/12",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong rule (modulus not raised) gives a different result: (sqrt2 e^{i pi/4})^6 is not sqrt2 e^{i 6pi/4}",
+    "lhs": "(sqrt(2)*exp(sqrt(-1)*pi/4))**6",
+    "rhs": "sqrt(2)*exp(sqrt(-1)*6*pi/4)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0.0001
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count (41 scored questions, 13 years) was left out to keep the video short."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 155,
+  "est_seconds": 67,
+  "declared_seconds": 77,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "(1+i)^6 = -8i",
+    "lhs": "(1+sqrt(-1))**6",
+    "rhs": "-8*sqrt(-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(1 + I)**6",
+     "rhs": "-8*I"
+    }
+   },
+   {
+    "claim_en": "(sqrt2)^6 = 8",
+    "lhs": "sqrt(2)**6",
+    "rhs": "8",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "8",
+     "rhs": "8"
+    }
+   },
+   {
+    "claim_en": "e^{i3pi/2} = -i",
+    "lhs": "exp(sqrt(-1)*3*pi/2)",
+    "rhs": "-sqrt(-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.0001,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.0001 (|diff| = 0)",
+     "lhs": "-I",
+     "rhs": "-I"
+    }
+   },
+   {
+    "claim_en": "1+i = sqrt2 e^{i pi/4}",
+    "lhs": "sqrt(2)*exp(sqrt(-1)*pi/4)",
+    "rhs": "1+sqrt(-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.0001,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.0001 (|diff| = 5.94e-140)",
+     "lhs": "sqrt(2)*exp(I*pi/4)",
+     "rhs": "1 + I"
+    }
+   },
+   {
+    "claim_en": "6pi/4 = 3pi/2",
+    "lhs": "6*pi/4",
+    "rhs": "3*pi/2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3*pi/2",
+     "rhs": "3*pi/2"
+    }
+   },
+   {
+    "claim_en": "The wrong sign version cos - i sin is not e^{i pi/4}",
+    "lhs": "cos(pi/4)-sqrt(-1)*sin(pi/4)",
+    "rhs": "exp(sqrt(-1)*pi/4)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0.0001,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.0001 (|diff| = 1.41)",
+     "lhs": "sqrt(2)/2 - sqrt(2)*I/2",
+     "rhs": "exp(I*pi/4)"
+    }
+   },
+   {
+    "claim_en": "cos + i sin is e^{i pi/4}",
+    "lhs": "cos(pi/4)+sqrt(-1)*sin(pi/4)",
+    "rhs": "exp(sqrt(-1)*pi/4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.0001,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.0001 (|diff| = 3.75e-169)",
+     "lhs": "sqrt(2)/2 + sqrt(2)*I/2",
+     "rhs": "exp(I*pi/4)"
+    }
+   },
+   {
+    "claim_en": "Z1/Z2 = (sqrt2/2) e^{i 7pi/12}",
+    "lhs": "(1+sqrt(-1))/(1-sqrt(3)*sqrt(-1))",
+    "rhs": "sqrt(2)/2*exp(7*sqrt(-1)*pi/12)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.0001,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.0001 (|diff| = 1.18e-168)",
+     "lhs": "(1 + I)/(1 - sqrt(3)*I)",
+     "rhs": "sqrt(2)*exp(7*I*pi/12)/2"
+    }
+   },
+   {
+    "claim_en": "7n pi/12 = k pi is equivalent to 7n = 12k",
+    "lhs": "7*n*pi/12 - k*pi",
+    "rhs": "pi*(7*n-12*k)/12",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-pi*k + 7*pi*n/12",
+     "rhs": "pi*(-12*k + 7*n)/12"
+    }
+   },
+   {
+    "claim_en": "Wrong rule (modulus not raised) gives a different result: (sqrt2 e^{i pi/4})^6 is not sqrt2 e^{i 6pi/4}",
+    "lhs": "(sqrt(2)*exp(sqrt(-1)*pi/4))**6",
+    "rhs": "sqrt(2)*exp(sqrt(-1)*6*pi/4)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0.0001,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.0001 (|diff| = 6.59)",
+     "lhs": "-8*I",
+     "rhs": "-sqrt(2)*I"
+    }
+   }
+  ]
+ },
+ "usage": {},
+ "cost_usd": 0.0,
+ "batch_price": false
+}

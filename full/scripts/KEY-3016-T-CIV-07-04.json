@@ -1,0 +1,557 @@
+{
+ "id": "KEY-3016-T-CIV-07-04",
+ "job": {
+  "id": "KEY-3016-T-CIV-07-04",
+  "kind": "key_idea",
+  "subject": "tech",
+  "batch": "tm/civ_ch07",
+  "module": "3016",
+  "chapter": "chapter_07",
+  "also_modules": [],
+  "skill": "T-CIV-07-04",
+  "bac_count": 0,
+  "styles": [
+   "whiteboard",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "المساحة القطبية",
+   "en": "Polar area"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "whiteboard",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "whiteboard.diagram_draw",
+   "params": [
+    {
+     "name": "figure",
+     "value": "tm/out/3016/chapter_07/svg/civ_ch07_polar.svg"
+    },
+    {
+     "name": "caption",
+     "value": "المساحة القطبية"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَحْسُبُ مَسَاحَةَ قِطْعَةِ أَرْضٍ مِنْ مَحَطَّةٍ وَاحِدَةٍ؟",
+   "voice_en": "How do we compute the area of a plot of land from a single station?",
+   "caption_ar": "المساحة من محطة واحدة",
+   "caption_en": "Area from one station",
+   "source_ids": [
+    "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-04"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 4,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3016/chapter_07/svg/civ_ch07_polar.svg"
+     },
+     {
+      "name": "labels",
+      "value": "المحطة || الطول || السمت"
+     },
+     {
+      "name": "accent_label",
+      "value": "المحطة"
+     }
+    ],
+    "voice_ar": "مِنَ المَحَطَّةِ، لِكُلِّ رَأْسٍ مَسَافَةٌ أُفُقِيَّةٌ وَسَمْتٌ.",
+    "voice_en": "From the station, each vertex has a horizontal distance and a bearing.",
+    "caption_ar": "لكل رأس طول وسمت",
+    "caption_en": "Each vertex has a length and a bearing",
+    "source_ids": [
+     "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-04"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "المساحة = ½·L1·L2·sin(G2 − G1)"
+     },
+     {
+      "name": "highlight",
+      "value": "sin(G2 − G1)"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "القَاعِدَةُ: نِصْفُ الطُّولِ الأَوَّلِ ضَرْبَ الطُّولِ الثَّانِي ضَرْبَ جَيْبِ فَرْقِ السَّمْتَيْنِ.",
+    "voice_en": "The rule: half of the first length times the second length times the sine of the bearing difference.",
+    "caption_ar": "جيب فرق السمتين",
+    "caption_en": "Sine of the bearing difference",
+    "source_ids": [
+     "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-04",
+     "tm/brain/misconceptions/tech.json#MC-TECH-1052"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "المساحة = L1·L2·sin(G2 + G1)"
+     },
+     {
+      "name": "right",
+      "value": "المساحة = ½·L1·L2·sin(G2 − G1)"
+     },
+     {
+      "name": "cross_out",
+      "value": "G2 + G1"
+     },
+     {
+      "name": "fix",
+      "value": "G2 − G1"
+     }
+    ],
+    "voice_ar": "خَطَأٌ شَائِعٌ: نَنْسَى النِّصْفَ، أَوْ نَجْمَعُ السَّمْتَيْنِ. الصَّحِيحُ هُوَ الفَرْقُ بَيْنَهُمَا.",
+    "voice_en": "A common mistake: forgetting the half, or adding the two bearings. The right move is the difference between them.",
+    "caption_ar": "الفرق وليس المجموع",
+    "caption_en": "The difference, not the sum",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-1052"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "مثال محلول"
+     },
+     {
+      "name": "question",
+      "value": "من المحطة A: النقطة B (50 m ؛ 60 gr) والنقطة C (70 m ؛ 100 gr). أوجد مساحة المثلث."
+     }
+    ],
+    "voice_ar": "لِنَحْسُبْ مِثَالًا. مِنَ المَحَطَّةِ أَ، بِي خَمْسُونَ مِتْرًا وَسِتُّونَ غْرَادًا، وَسِي سَبْعُونَ مِتْرًا وَمِائَةُ غْرَادٍ.",
+    "voice_en": "Let's compute an example. From station A, B is fifty metres and sixty gr, and C is seventy metres and one hundred gr.",
+    "caption_ar": "مثال من محطة A",
+    "caption_en": "Example from station A",
+    "source_ids": [
+     "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-04"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "الزاوية: 100 − 60 = 40 gr"
+     },
+     {
+      "name": "highlight",
+      "value": "40 gr"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "أَوَّلًا نَحْسُبُ فَرْقَ السَّمْتَيْنِ: مِائَةٌ نَاقِصُ سِتِّينَ يُسَاوِي أَرْبَعِينَ غْرَادًا.",
+    "voice_en": "First we compute the bearing difference: one hundred minus sixty equals forty gr.",
+    "caption_ar": "فرق السمتين 40 gr",
+    "caption_en": "Bearing difference: 40 gr",
+    "source_ids": [
+     "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-04"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "المساحة = ½ × 50 × 70 × sin 40"
+     },
+     {
+      "name": "circle",
+      "value": "sin 40"
+     }
+    ],
+    "voice_ar": "ثُمَّ نُطَبِّقُ القَاعِدَةَ: نِصْفٌ ضَرْبَ خَمْسِينَ ضَرْبَ سَبْعِينَ ضَرْبَ جَيْبِ أَرْبَعِينَ.",
+    "voice_en": "Then we apply the rule: half times fifty times seventy times the sine of forty.",
+    "caption_ar": "نطبق القاعدة",
+    "caption_en": "Apply the rule",
+    "source_ids": [
+     "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-04"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "النتيجة: 1028.62 m²"
+     },
+     {
+      "name": "highlight",
+      "value": "1028.62 m²"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "النَّاتِجُ أَلْفٌ وَثَمَانِيَةٌ وَعِشْرُونَ فَاصِل اثْنَانِ وَسِتُّونَ مِتْرًا مُرَبَّعًا.",
+    "voice_en": "The result is one thousand twenty-eight point sixty-two square metres.",
+    "caption_ar": "النتيجة بالمتر المربع",
+    "caption_en": "Result in square metres",
+    "source_ids": [
+     "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-04"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "المساحة = ½·L1·L2·cos(G2 − G1)"
+     },
+     {
+      "name": "right",
+      "value": "المساحة = ½·L1·L2·sin(G2 − G1)"
+     },
+     {
+      "name": "cross_out",
+      "value": "cos"
+     },
+     {
+      "name": "fix",
+      "value": "sin"
+     }
+    ],
+    "voice_ar": "خَطَأٌ آخَرُ: نَسْتَعْمِلُ جَيْبَ التَّمَامِ بَدَلَ الجَيْبِ. مِسَاحَةُ المُثَلَّثِ تَحْتَاجُ الجَيْبَ.",
+    "voice_en": "Another mistake: using cosine instead of sine. The triangle area needs the sine.",
+    "caption_ar": "المساحة بالجيب",
+    "caption_en": "Area uses the sine",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-1053"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "إذا عبر الفرق 0 gr نضيف 400"
+     },
+     {
+      "name": "highlight",
+      "value": "400"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "وَإِذَا عَبَرَ الفَرْقُ صِفْرَ غْرَادٍ، نُضِيفُ أَرْبَعَ مِائَةٍ. وَالمَحَطَّةُ خَارِجَ القِطْعَةِ تُعْطِي حَدًّا سَالِبًا.",
+    "voice_en": "If the difference crosses zero gr, we add four hundred. A station outside the plot gives a negative term.",
+    "caption_ar": "عبور الصفر: نضيف 400",
+    "caption_en": "Crossing zero: add 400",
+    "source_ids": [
+     "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-04",
+     "tm/brain/misconceptions/tech.json#MC-TECH-1054"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2026 · دورة جوان · تقني رياضي (هندسة مدنية)"
+     },
+     {
+      "name": "question",
+      "value": "قطعة أرض صناعية مقسمة إلى قطعتين. احسب المساحة باستعمال الإحداثيات القطبية."
+     }
+    ],
+    "voice_ar": "الآنَ سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا أَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ: مِسَاحَةٌ بِالإِحْدَاثِيَّاتِ القُطْبِيَّةِ.",
+    "voice_en": "Now a real question from the 2026 baccalaureate: an area using polar coordinates.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "tm/out/3016/chapter_07/practice.json#p_r01"
+    ]
+   },
+   {
+    "seconds": 4,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال الثالث"
+     },
+     {
+      "name": "points",
+      "value": "1"
+     }
+    ],
+    "voice_ar": "هَذَا السُّؤَالُ فِي التَّصْحِيحِ الرَّسْمِيِّ يُعْطَى نُقْطَةً وَاحِدَةً.",
+    "voice_en": "In the official key, this question is worth one point.",
+    "caption_ar": "نقطة واحدة",
+    "caption_en": "One point",
+    "source_ids": [
+     "tm/out/3016/chapter_07/practice.json#p_r01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "الجواب الرسمي: 39750.13 m²"
+     },
+     {
+      "name": "highlight",
+      "value": "39750.13 m²"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "وَالجَوَابُ الرَّسْمِيُّ: تِسْعَةٌ وَثَلَاثُونَ أَلْفًا وَسَبْعُمِائَةٍ وَخَمْسُونَ فَاصِل ثَلَاثَةَ عَشَرَ مِتْرًا مُرَبَّعًا.",
+    "voice_en": "The official answer: thirty-nine thousand seven hundred fifty point thirteen square metres.",
+    "caption_ar": "الجواب الرسمي",
+    "caption_en": "The official answer",
+    "source_ids": [
+     "tm/out/3016/chapter_07/practice.json#p_r01"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-04",
+   "tm/brain/misconceptions/tech.json#MC-TECH-1052",
+   "tm/brain/misconceptions/tech.json#MC-TECH-1053",
+   "tm/brain/misconceptions/tech.json#MC-TECH-1054",
+   "tm/out/3016/chapter_07/practice.json#p_r01"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Worked example: half times 50 times 70 times sin of 40 gr equals 1028.62 m²",
+    "lhs": "Rational(1,2)*50*70*sin(40*pi/200)",
+    "rhs": "Float(1028.62)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.01
+   },
+   {
+    "claim_en": "Bearing difference 100 − 60 equals 40",
+    "lhs": "100 - 60",
+    "rhs": "40",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong version with the sum of the bearings is not equal to the right version with the difference",
+    "lhs": "sin(a + b)",
+    "rhs": "sin(a - b)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong version with cos is not equal to the version with sin",
+    "lhs": "cos(a)",
+    "rhs": "sin(a)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Adding 400 gr (a full turn, 2 pi) does not change the sine",
+    "lhs": "sin(a + 2*pi)",
+    "rhs": "sin(a)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2026 polar area SABCF equals 39750.13 m²",
+    "lhs": "Rational(1,2)*(186.815*291.55*sin(51.65*pi/200) + 291.55*160*sin(65.6*pi/200))",
+    "rhs": "Float(39750.13)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.1
+   }
+  ],
+  "not_sourced": [
+   "The diagram labels (station, length, bearing) are generic descriptions of the polar figure, not quoted from the pack",
+   "The worked example header «مثال محلول» is a generic label",
+   "The exam sheet question for the real bac item is shortened and omits the point names and measured values to avoid Latin words on screen"
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 10 bac_paper.exam_sheet.header 54 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 145,
+  "est_seconds": 63,
+  "declared_seconds": 79,
+  "styles_used": [
+   "bac_paper",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Worked example: half times 50 times 70 times sin of 40 gr equals 1028.62 m²",
+    "lhs": "Rational(1,2)*50*70*sin(40*pi/200)",
+    "rhs": "Float(1028.62)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.01,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.01 (|diff| = 0.00419)",
+     "lhs": "1750*sqrt(5/8 - sqrt(5)/8)",
+     "rhs": "1028.62000000000"
+    }
+   },
+   {
+    "claim_en": "Bearing difference 100 − 60 equals 40",
+    "lhs": "100 - 60",
+    "rhs": "40",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "40",
+     "rhs": "40"
+    }
+   },
+   {
+    "claim_en": "The wrong version with the sum of the bearings is not equal to the right version with the difference",
+    "lhs": "sin(a + b)",
+    "rhs": "sin(a - b)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "sin(a + b)",
+     "rhs": "sin(a - b)"
+    }
+   },
+   {
+    "claim_en": "The wrong version with cos is not equal to the version with sin",
+    "lhs": "cos(a)",
+    "rhs": "sin(a)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "cos(a)",
+     "rhs": "sin(a)"
+    }
+   },
+   {
+    "claim_en": "Adding 400 gr (a full turn, 2 pi) does not change the sine",
+    "lhs": "sin(a + 2*pi)",
+    "rhs": "sin(a)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "sin(a)",
+     "rhs": "sin(a)"
+    }
+   },
+   {
+    "claim_en": "Bac 2026 polar area SABCF equals 39750.13 m²",
+    "lhs": "Rational(1,2)*(186.815*291.55*sin(51.65*pi/200) + 291.55*160*sin(65.6*pi/200))",
+    "rhs": "Float(39750.13)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.1,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.1 (|diff| = 0.00216)",
+     "lhs": "27232.956625*sin(0.25825*pi) + 23324.0*sin(0.328*pi)",
+     "rhs": "39750.1300000000"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 7255,
+  "output_tokens": 14120,
+  "output_tokens_details": {
+   "thinking_tokens": 8950
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.078507,
+ "batch_price": true
+}

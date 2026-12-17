@@ -1,0 +1,346 @@
+{
+ "id": "MIST-3004-MC-MATH-188",
+ "job": {
+  "id": "MIST-3004-MC-MATH-188",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "v2/math_ch06",
+  "module": "3004",
+  "chapter": "chapter_06",
+  "also_modules": [
+   "3014"
+  ],
+  "misconception": "MC-MATH-188",
+  "quiz_options_using_it": 23,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع في حساب التكامل",
+   "en": "A common mistake when computing an integral"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\int_0^1 f(x)dx"
+    },
+    {
+     "name": "to",
+     "value": "F(1)-F(0)"
+    },
+    {
+     "name": "accent",
+     "value": "F(1)-F(0)"
+    }
+   ],
+   "voice_ar": "هَلْ تَعْرِفُونَ الخَطَأَ الشَّائِعَ فِي حِسَابِ التَّكَامُلِ؟",
+   "voice_en": "Do you know the common mistake when computing an integral?",
+   "caption_ar": "خطأ شائع في التكامل",
+   "caption_en": "A common mistake in integrals",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-188"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6.5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نعوّض الحدين في f"
+     },
+     {
+      "name": "right",
+      "value": "نعوّض الحدين في F ثم نطرح"
+     },
+     {
+      "name": "cross_out",
+      "value": "في f"
+     },
+     {
+      "name": "fix",
+      "value": "في F"
+     }
+    ],
+    "voice_ar": "الخَطَأُ الشَّائِعُ: أَنْ نُعَوِّضَ الحَدَّيْنِ فِي الدَّالَّةِ نَفْسِهَا. الصَّحِيحُ: نُعَوِّضُ فِي الأَصْلِيَّةِ، ثُمَّ نَطْرَحُ.",
+    "voice_en": "The common mistake: putting the bounds into the function itself. The right way: put them into the primitive, then subtract.",
+    "caption_ar": "عوّضوا في الأصلية لا في الدالة",
+    "caption_en": "Put the bounds into the primitive, not the function",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-188"
+    ]
+   },
+   {
+    "seconds": 3.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "أصلية أولا || ثم العلوي ناقص السفلي"
+     },
+     {
+      "name": "accent",
+      "value": "أصلية أولا"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: أَصْلِيَّةٌ أَوَّلًا، ثُمَّ العُلْوِيُّ نَاقِصُ السُّفْلِيِّ.",
+    "voice_en": "Remember: a primitive first, then upper minus lower.",
+    "caption_ar": "أصلية أولا، ثم العلوي ناقص السفلي",
+    "caption_en": "Primitive first, then upper minus lower",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-04"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\int_0^1 (2x+e^{x})dx"
+     },
+     {
+      "name": "to",
+      "value": "\\left[x^{2}+e^{x}\\right]_0^1"
+     },
+     {
+      "name": "accent",
+      "value": "x^{2}+e^{x}"
+     }
+    ],
+    "voice_ar": "لِنَرَ مِثَالًا. الأَصْلِيَّةُ هِيَ إِكْس تَرْبِيعٌ زَائِدُ إِ أُسْ إِكْس.",
+    "voice_en": "Let's see an example. The primitive is x squared plus e to the x.",
+    "caption_ar": "نبدأ بإيجاد الأصلية",
+    "caption_en": "We start by finding the primitive",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-04"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "1+e-1"
+     },
+     {
+      "name": "cancel",
+      "value": "1 || -1"
+     },
+     {
+      "name": "result",
+      "value": "e"
+     }
+    ],
+    "voice_ar": "نُعَوِّضُ فِي الأَصْلِيَّةِ وَنَطْرَحُ: وَاحِدٌ زَائِدُ إِ، نَاقِصُ صِفْرٍ زَائِدِ وَاحِدٍ. الوَاحِدَانِ يَتَلَاشَيَانِ، وَالنَّاتِجُ إِ.",
+    "voice_en": "We put the bounds into the primitive and subtract: one plus e, minus zero plus one. The ones cancel, and the result is e.",
+    "caption_ar": "الواحدان يتلاشيان والناتج e",
+    "caption_en": "The ones cancel, the result is e",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-04"
+    ]
+   },
+   {
+    "seconds": 4.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "عوّضوا في الأصلية || ثم اطرحوا"
+     },
+     {
+      "name": "accent",
+      "value": "ثم اطرحوا"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "عَوِّضُوا فِي الأَصْلِيَّةِ، ثُمَّ اطْرَحُوا. بِهَذَا نَتَجَنَّبُ هَذَا الخَطَأَ.",
+    "voice_en": "Put the bounds into the primitive, then subtract. This way we avoid this mistake.",
+    "caption_ar": "عوّضوا ثم اطرحوا",
+    "caption_en": "Substitute, then subtract",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-188"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 3.5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "أخطاء شائعة وتصحيحها"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِمَزِيدٍ مِنَ الأَخْطَاءِ الشَّائِعَةِ وَتَصْحِيحِهَا، خُطْوَةً بِخُطْوَةٍ.",
+   "voice_en": "Follow Fhemt for more common mistakes and their fixes, step by step.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/brain/misconceptions/math.json#MC-MATH-188",
+   "v2/brain/math_ch06.json#skill_cards/M-INT-04"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The derivative of F(x) = x^2 + e^x is 2x + e^x",
+    "lhs": "diff(x**2 + exp(x), x)",
+    "rhs": "2*x + exp(x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "F(1) - F(0) = (1 + e) - (0 + 1) = e",
+    "lhs": "(1**2 + exp(1)) - (0**2 + exp(0))",
+    "rhs": "E",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "1 + e - 1 simplifies to e",
+    "lhs": "1 + E - 1",
+    "rhs": "E",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong move (putting the bounds into f = 2x + e^x instead of F) does NOT give e",
+    "lhs": "(2*1 + exp(1)) - (2*0 + exp(0))",
+    "rhs": "E",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 71,
+  "est_seconds": 31,
+  "declared_seconds": 34,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The derivative of F(x) = x^2 + e^x is 2x + e^x",
+    "lhs": "diff(x**2 + exp(x), x)",
+    "rhs": "2*x + exp(x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*x + exp(x)",
+     "rhs": "2*x + exp(x)"
+    }
+   },
+   {
+    "claim_en": "F(1) - F(0) = (1 + e) - (0 + 1) = e",
+    "lhs": "(1**2 + exp(1)) - (0**2 + exp(0))",
+    "rhs": "E",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "E",
+     "rhs": "E"
+    }
+   },
+   {
+    "claim_en": "1 + e - 1 simplifies to e",
+    "lhs": "1 + E - 1",
+    "rhs": "E",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "E",
+     "rhs": "E"
+    }
+   },
+   {
+    "claim_en": "The wrong move (putting the bounds into f = 2x + e^x instead of F) does NOT give e",
+    "lhs": "(2*1 + exp(1)) - (2*0 + exp(0))",
+    "rhs": "E",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 1)",
+     "lhs": "1 + E",
+     "rhs": "E"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2902,
+  "output_tokens": 8785,
+  "output_tokens_details": {
+   "thinking_tokens": 6171
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.047479,
+ "batch_price": true,
+ "fails": []
+}

@@ -1,0 +1,546 @@
+{
+ "id": "KEY-3002-P-RL-01",
+ "job": {
+  "id": "KEY-3002-P-RL-01",
+  "kind": "key_idea",
+  "subject": "phy",
+  "batch": "v2/phy_ch02",
+  "module": "3002",
+  "chapter": "chapter_02",
+  "also_modules": [
+   "3012"
+  ],
+  "skill": "P-RL-01",
+  "bac_count": 45,
+  "styles": [
+   "whiteboard",
+   "wrong_right",
+   "kinetic"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "الوشيعة واستمرارية التيار",
+   "en": "The coil and the continuity of the current"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "whiteboard",
+   "wrong_right",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "whiteboard.diagram_draw",
+   "params": [
+    {
+     "name": "figure",
+     "value": "v2/out/3002/chapter_02/svg/ch02_coil_ub.svg"
+    },
+    {
+     "name": "caption",
+     "value": "الوشيعة عند الغلق"
+    }
+   ],
+   "voice_ar": "هَلْ يَقْفِزُ التَّيَّارُ فِي الوَشِيعَةِ عِنْدَ الغَلْقِ؟",
+   "voice_en": "Does the current in a coil jump when the switch closes?",
+   "caption_ar": "هل يقفز التيار في الوشيعة؟",
+   "caption_en": "Does the current in a coil jump?",
+   "source_ids": [
+    "v2/brain/phy_ch02.json#skill_cards/P-RL-01",
+    "v2/brain/misconceptions/phy.json#MC-PHY-064"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "الوشيعة تمانع || تغير التيار || i مستمر"
+     },
+     {
+      "name": "accent",
+      "value": "i مستمر"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "الوَشِيعَةُ تُمَانِعُ تَغَيُّرَ التَّيَّارِ. لِذَلِكَ يَكُونُ التَّيَّارُ فِيهَا مُسْتَمِرًّا.",
+    "voice_en": "The coil opposes changes of the current. So the current in it is continuous.",
+    "caption_ar": "الوشيعة تمانع تغير التيار",
+    "caption_en": "The coil opposes changes of the current",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RL-01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "توتر الوشيعة: u_b = L·di/dt + r·i"
+     },
+     {
+      "name": "highlight",
+      "value": "L·di/dt"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "تَوَتُّرُ الوَشِيعَةِ لَهُ حَدَّانِ: حَدٌّ يَتَعَلَّقُ بِتَغَيُّرِ التَّيَّارِ، وَحَدٌّ لِمُقَاوَمَتِهَا الدَّاخِلِيَّةِ.",
+    "voice_en": "The coil voltage has two terms: one linked to the change of the current, and one for its internal resistance.",
+    "caption_ar": "حدان في توتر الوشيعة",
+    "caption_en": "Two terms in the coil voltage",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RL-01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "التيار يقفز عند الغلق"
+     },
+     {
+      "name": "right",
+      "value": "التيار مستمر: i(0) = 0"
+     },
+     {
+      "name": "cross_out",
+      "value": "يقفز عند الغلق"
+     },
+     {
+      "name": "fix",
+      "value": "i(0) = 0"
+     }
+    ],
+    "voice_ar": "خَطَأٌ كَلَاسِيكِيٌّ: ظَنُّ أَنَّ التَّيَّارَ يَقْفِزُ عِنْدَ الغَلْقِ. الصَّحِيحُ: التَّيَّارُ يَبْدَأُ مِنْ صِفْرٍ.",
+    "voice_en": "A classic mistake: thinking the current jumps at closing. The right idea: the current starts from zero.",
+    "caption_ar": "التيار لا يقفز",
+    "caption_en": "The current does not jump",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-064"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "عند الغلق || i(0) = 0 || u_b(0) = E"
+     },
+     {
+      "name": "accent",
+      "value": "u_b(0) = E"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "عِنْدَ الغَلْقِ، التَّيَّارُ يُسَاوِي صِفْرًا، وَتَوَتُّرُ الوَشِيعَةِ يُسَاوِي إِي.",
+    "voice_en": "At closing, the current equals zero and the coil voltage equals E.",
+    "caption_ar": "عند الغلق: i(0) = 0",
+    "caption_en": "At closing: i(0) = 0",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RL-01",
+     "v2/brain/misconceptions/phy.json#MC-PHY-064"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3002/chapter_02/svg/ch02_rl_rise.svg"
+     },
+     {
+      "name": "caption",
+      "value": "النظام الدائم"
+     }
+    ],
+    "voice_ar": "وَفِي النِّظَامِ الدَّائِمِ يَثْبُتُ التَّيَّارُ، فَيُصْبِحُ تَغَيُّرُهُ فِي الزَّمَنِ يُسَاوِي صِفْرًا.",
+    "voice_en": "In the steady state the current becomes constant, so its change in time equals zero.",
+    "caption_ar": "في النظام الدائم: di/dt = 0",
+    "caption_en": "In the steady state: di/dt = 0",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RL-01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "في النظام الدائم: قاطعة مفتوحة"
+     },
+     {
+      "name": "right",
+      "value": "في النظام الدائم: سلك، u_b = 0"
+     },
+     {
+      "name": "cross_out",
+      "value": "قاطعة مفتوحة"
+     },
+     {
+      "name": "fix",
+      "value": "سلك، u_b = 0"
+     }
+    ],
+    "voice_ar": "وَمِنَ الأَخْطَاءِ المَعْرُوفَةِ: اعْتِبَارُ الوَشِيعَةِ المِثَالِيَّةِ قَاطِعَةً مَفْتُوحَةً فِي النِّظَامِ الدَّائِمِ. الصَّحِيحُ أَنَّهَا سِلْكٌ، وَتَوَتُّرُهَا صِفْرٌ.",
+    "voice_en": "Another known mistake: treating an ideal coil as an open switch in the steady state. The truth: it is a wire, and its voltage is zero.",
+    "caption_ar": "الوشيعة المثالية سلك",
+    "caption_en": "An ideal coil is a wire",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-065"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "وشيعة: L = 0,5 H و r = 10 Ω"
+     },
+     {
+      "name": "highlight",
+      "value": "r = 10 Ω"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: وَشِيعَةٌ، إِلْ يُسَاوِي صِفْر فَاصِل خَمْسَة هِنْرِي، وَأَرْ يُسَاوِي عَشَرَةَ أُومَاتٍ.",
+    "voice_en": "Example: a coil, L equals 0.5 henry and r equals 10 ohms.",
+    "caption_ar": "مثال من الدرس",
+    "caption_en": "An example from the lesson",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RL-01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "i = 0,2 A || di/dt = 4 A/s || u_b = ؟"
+     },
+     {
+      "name": "accent",
+      "value": "u_b = ؟"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "فِي لَحْظَةٍ مُعَيَّنَةٍ، التَّيَّارُ صِفْر فَاصِل اثْنَان أَمْبِير، وَتَغَيُّرُهُ أَرْبَعَةُ أَمْبِير فِي الثَّانِيَةِ. نَحْسُبُ تَوَتُّرَ الوَشِيعَةِ.",
+    "voice_en": "At some instant the current is 0.2 A and its change is 4 A/s. Let's compute the coil voltage.",
+    "caption_ar": "المطلوب: حساب u_b",
+    "caption_en": "To find: u_b",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RL-01"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "L·di/dt = 0,5 × 4 = 2 V"
+     },
+     {
+      "name": "highlight",
+      "value": "2 V"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "الخُطْوَةُ الأُولَى: صِفْر فَاصِل خَمْسَة ضَرْبُ أَرْبَعَةٍ يُسَاوِي اثْنَيْنِ فُولْط.",
+    "voice_en": "Step one: 0.5 times 4 equals 2 volts.",
+    "caption_ar": "الخطوة الأولى",
+    "caption_en": "Step one",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RL-01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "r·i = 10 × 0,2 = 2 V || u_b = 2 + 2 = 4 V"
+     },
+     {
+      "name": "accent",
+      "value": "u_b = 2 + 2 = 4 V"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "الخُطْوَةُ الثَّانِيَةُ: عَشَرَةٌ ضَرْبُ صِفْر فَاصِل اثْنَان يُسَاوِي اثْنَيْنِ فُولْط. إِذَنْ تَوَتُّرُ الوَشِيعَةِ أَرْبَعَةُ فُولْط.",
+    "voice_en": "Step two: 10 times 0.2 equals 2 volts. So the coil voltage is 4 volts.",
+    "caption_ar": "إذن u_b = 4 V",
+    "caption_en": "So u_b = 4 V",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RL-01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "في أوراق البكالوريا (2008-2026): 45 سؤالا منقطا"
+     },
+     {
+      "name": "highlight",
+      "value": "45 سؤالا منقطا"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "فِي فِهْرِسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ مِنْ أَلْفَيْنِ وَثَمَانِيَةٍ إِلَى أَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ: خَمْسَةٌ وَأَرْبَعُونَ سُؤَالًا مُنَقَّطًا يَسْتَعْمِلُ هَذِهِ المَهَارَةَ.",
+    "voice_en": "In our index of real bac papers from 2008 to 2026: 45 scored questions use this skill.",
+    "caption_ar": "45 سؤالا منقطا في فهرسنا",
+    "caption_en": "45 scored questions in our index",
+    "source_ids": [
+     "v2/brain/phy/bac_steps.json#3002/count/P-RL-01"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "v2/brain/phy_ch02.json#skill_cards/P-RL-01"
+   ]
+  },
+  "source_ids": [
+   "v2/brain/phy_ch02.json#skill_cards/P-RL-01",
+   "v2/brain/misconceptions/phy.json#MC-PHY-064",
+   "v2/brain/misconceptions/phy.json#MC-PHY-065",
+   "v2/brain/phy/bac_steps.json#3002/count/P-RL-01"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "L di/dt = 0.5 x 4 = 2 V",
+    "lhs": "Rational(1,2)*4",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "r i = 10 x 0.2 = 2 V",
+    "lhs": "10*Rational(1,5)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "u_b = L di/dt + r i = 2 + 2 = 4 V",
+    "lhs": "Rational(1,2)*4 + 10*Rational(1,5)",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Forgetting r gives only 2 V, which is NOT the right u_b = 4 V",
+    "lhs": "Rational(1,2)*4",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Steady state di/dt = 0: u_b = r i",
+    "lhs": "L*0 + r*i",
+    "rhs": "r*i",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Ideal coil (r = 0) in steady state: u_b = 0",
+    "lhs": "L*0 + 0*i",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The pack does not say what E is physically (generator voltage); E is only read as the letter name and shown as E.",
+   "The pack gives no pronunciation for the letters L, r, the unit henry; they are read by the usual French-style letter names and the word هِنْرِي.",
+   "What the figures ch02_coil_ub and ch02_rl_rise exactly show was assumed from their ids; please check the drawings."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 155,
+  "est_seconds": 67,
+  "declared_seconds": 82,
+  "styles_used": [
+   "kinetic",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "L di/dt = 0.5 x 4 = 2 V",
+    "lhs": "Rational(1,2)*4",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "r i = 10 x 0.2 = 2 V",
+    "lhs": "10*Rational(1,5)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "u_b = L di/dt + r i = 2 + 2 = 4 V",
+    "lhs": "Rational(1,2)*4 + 10*Rational(1,5)",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4",
+     "rhs": "4"
+    }
+   },
+   {
+    "claim_en": "Forgetting r gives only 2 V, which is NOT the right u_b = 4 V",
+    "lhs": "Rational(1,2)*4",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 2)",
+     "lhs": "2",
+     "rhs": "4"
+    }
+   },
+   {
+    "claim_en": "Steady state di/dt = 0: u_b = r i",
+    "lhs": "L*0 + r*i",
+    "rhs": "r*i",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "i*r",
+     "rhs": "i*r"
+    }
+   },
+   {
+    "claim_en": "Ideal coil (r = 0) in steady state: u_b = 0",
+    "lhs": "L*0 + 0*i",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3058,
+  "output_tokens": 16441,
+  "output_tokens_details": {
+   "thinking_tokens": 11336
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.085915,
+ "batch_price": true,
+ "fails": []
+}

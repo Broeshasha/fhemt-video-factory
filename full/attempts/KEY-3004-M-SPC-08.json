@@ -1,0 +1,454 @@
+{
+ "id": "KEY-3004-M-SPC-08",
+ "job": {
+  "id": "KEY-3004-M-SPC-08",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_space",
+  "module": "3004",
+  "chapter": "chapter_10",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-SPC-08",
+  "bac_count": 7,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "المستوي الوسيطي: متى يكون مستويا؟",
+   "en": "The parametric plane: when is it really a plane?"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4.5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "وسيطان ⇒ مستوٍ دائمًا"
+    },
+    {
+     "name": "right",
+     "value": "شعاعان غير مرتبطين ⇒ مستوٍ"
+    },
+    {
+     "name": "cross_out",
+     "value": "مستوٍ دائمًا"
+    },
+    {
+     "name": "fix",
+     "value": "غير مرتبطين"
+    }
+   ],
+   "voice_ar": "هَلْ يُعْطِي وَسِيطَانِ مُسْتَوِيًا دَائِمًا؟ لَا! لِنَفْهَمْ لِمَاذَا.",
+   "voice_en": "Do two parameters always give a plane? No! Let's understand why.",
+   "caption_ar": "هل وسيطان يعني مستويا دائما؟",
+   "caption_en": "Do two parameters always mean a plane?",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-309"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "M = A"
+     },
+     {
+      "name": "to",
+      "value": "M = A + t\\vec{u} + t'\\vec{v}"
+     },
+     {
+      "name": "accent",
+      "value": "t\\vec{u} + t'\\vec{v}"
+     }
+    ],
+    "voice_ar": "المُسْتَوِي يَشْمَلُ أَ وَيُوَجِّهُهُ يُو وَفِي غَيْرُ مُرْتَبِطَيْنِ. إِذَنْ إِمْ تُسَاوِي أَ زَائِدَ تِي يُو زَائِدَ تِي بْرِيم فِي.",
+    "voice_en": "The plane passes through A and is directed by u and v, which are not collinear. So M = A + t u + t' v.",
+    "caption_ar": "نقطة + شعاعان غير مرتبطين",
+    "caption_en": "A point + two non-collinear vectors",
+    "source_ids": [
+     "v2/brain/math_space.json#skill_cards/M-SPC-08"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "x = 1 + t"
+     },
+     {
+      "name": "term",
+      "value": "1"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "t = x - 1"
+     }
+    ],
+    "voice_ar": "نُرِيدُ مُعَادَلَةً دِيكَارْتِيَّةً. مِنْ إِكْس تُسَاوِي وَاحِدًا زَائِدَ تِي، تِي تُسَاوِي إِكْس نَاقِصَ وَاحِدٍ. وَتِي بْرِيم تُسَاوِي زِدْ.",
+    "voice_en": "We want a Cartesian equation. From x = 1 + t we get t = x − 1. And t' = z.",
+    "caption_ar": "نعزل الوسيطين",
+    "caption_en": "Isolate the parameters",
+    "source_ids": [
+     "v2/brain/math_space.json#skill_cards/M-SPC-08"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "y = t + t'"
+     },
+     {
+      "name": "to",
+      "value": "y = (x - 1) + z"
+     },
+     {
+      "name": "accent",
+      "value": "(x - 1) + z"
+     }
+    ],
+    "voice_ar": "نُعَوِّضُ فِي إِيغْرِيك تُسَاوِي تِي زَائِدَ تِي بْرِيم، فَنَجِدُ إِيغْرِيك تُسَاوِي إِكْس نَاقِصَ وَاحِدٍ زَائِدَ زِدْ.",
+    "voice_en": "We substitute in y = t + t', and get y = x − 1 + z.",
+    "caption_ar": "نعوّض الوسيطين",
+    "caption_en": "Substitute the parameters",
+    "source_ids": [
+     "v2/brain/math_space.json#skill_cards/M-SPC-08"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "y = x - 1 + z"
+     },
+     {
+      "name": "term",
+      "value": "y"
+     },
+     {
+      "name": "direction",
+      "value": "left"
+     },
+     {
+      "name": "result",
+      "value": "x - y + z - 1 = 0"
+     }
+    ],
+    "voice_ar": "نَنْقُلُ كُلَّ شَيْءٍ إِلَى طَرَفٍ وَاحِدٍ. فَالمُعَادَلَةُ الدِّيكَارْتِيَّةُ: إِكْس نَاقِصَ إِيغْرِيك زَائِدَ زِدْ نَاقِصَ وَاحِدٍ تُسَاوِي صِفْرًا.",
+    "voice_en": "We move everything to one side. The Cartesian equation: x − y + z − 1 = 0.",
+    "caption_ar": "المعادلة الديكارتية",
+    "caption_en": "The Cartesian equation",
+    "source_ids": [
+     "v2/brain/math_space.json#skill_cards/M-SPC-08"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "شعاعان مرتبطان ⇒ مستوٍ"
+     },
+     {
+      "name": "right",
+      "value": "شعاعان مرتبطان ⇒ مستقيم"
+     },
+     {
+      "name": "cross_out",
+      "value": "مستوٍ"
+     },
+     {
+      "name": "fix",
+      "value": "مستقيم"
+     }
+    ],
+    "voice_ar": "انْتَبِهُوا، هَذَا فَخٌّ كَلَاسِيكِيٌّ: إِذَا كَانَ الشُّعَاعَانِ مُرْتَبِطَيْنِ خَطِّيًّا، فَالمَجْمُوعَةُ مُسْتَقِيمٌ وَلَيْسَتْ مُسْتَوِيًا.",
+    "voice_en": "Watch out, a classic trap: if the two vectors are collinear, the set is a line, not a plane.",
+    "caption_ar": "مرتبطان خطيا: مستقيم",
+    "caption_en": "Collinear: it is a line",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-309",
+     "v2/brain/math_space.json#skill_cards/M-SPC-08"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2009 - جوان - شعبة الرياضيات - الموضوع 2 - التمرين 3"
+     },
+     {
+      "name": "question",
+      "value": "(P₁): x + 2y − z − 2 = 0 و (P₂): x = 1 + 2α + β ، y = 1 + α ، z = 5 + α + β . بيّن أنّ (P₁) و (P₂) متعامدان."
+     }
+    ],
+    "voice_ar": "وَهَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، دَوْرَةِ جُوَانْ أَلْفَيْنِ وَتِسْعَةٍ. لَدَيْنَا مُسْتَوٍ بِمُعَادَلَةٍ، وَآخَرُ بِتَمْثِيلٍ وَسِيطِيٍّ.",
+    "voice_en": "And this is a real question from the Baccalaureate, June 2009 session. We have one plane given by an equation and another by a parametric representation.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "v2/out/3014/chapter_12/practice.json#p_07"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\vec{n_1}\\cdot\\vec{n_2} = 1\\times 1 + 2\\times(-1) + (-1)\\times(-1)"
+     },
+     {
+      "name": "to",
+      "value": "\\vec{n_1}\\cdot\\vec{n_2} = 0"
+     },
+     {
+      "name": "accent",
+      "value": "0"
+     }
+    ],
+    "voice_ar": "الشُّعَاعُ النَّاظِمِيُّ لِلْأَوَّلِ: وَاحِدٌ، اِثْنَانِ، سَالِبُ وَاحِدٍ. وَلِلثَّانِي: وَاحِدٌ، سَالِبُ وَاحِدٍ، سَالِبُ وَاحِدٍ. الجُدَاءُ السُّلَّمِيُّ يُسَاوِي صِفْرًا.",
+    "voice_en": "A normal vector of the first plane: (1; 2; −1). Of the second: (1; −1; −1). The dot product equals zero.",
+    "caption_ar": "الجداء السلمي معدوم",
+    "caption_en": "The dot product is zero",
+    "source_ids": [
+     "v2/out/3014/chapter_12/practice.json#p_07"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "التمرين 3 - السؤال 3"
+     },
+     {
+      "name": "points",
+      "value": "0.25"
+     }
+    ],
+    "voice_ar": "إِذَنِ المُسْتَوِيَانِ مُتَعَامِدَانِ. وَهَذَا الجُزْءُ كَانَ بِرُبْعِ نُقْطَةٍ فِي البَكَالُورْيَا. حَلُّهُ خُطْوَتَانِ: شُعَاعَانِ نَاظِمِيَّانِ، ثُمَّ جُدَاءٌ سُلَّمِيٌّ.",
+    "voice_en": "So the planes are perpendicular. This part was worth a quarter of a point in the Baccalaureate. Its solution is two steps: two normal vectors, then a dot product.",
+    "caption_ar": "ربع نقطة، خطوتان",
+    "caption_en": "A quarter point, two steps",
+    "source_ids": [
+     "v2/out/3014/chapter_12/practice.json#p_07"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا أسئلة التطبيق"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "And now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/brain/math_space.json#skill_cards/M-SPC-08",
+   "v2/brain/misconceptions/math.json#MC-MATH-309",
+   "v2/out/3014/chapter_12/practice.json#p_07"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "From x = 1 + t, t equals x − 1",
+    "lhs": "(1 + t) - 1",
+    "rhs": "t",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Substituting y = (x − 1) + z into x − y + z − 1 gives 0",
+    "lhs": "x - ((x - 1) + z) + z - 1",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Dot product of n1(1;2;-1) and n2(1;-1;-1) is 0",
+    "lhs": "1*1 + 2*(-1) + (-1)*(-1)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "n2(1;-1;-1) is orthogonal to the direction vector (2;1;1) of the parametric plane P2",
+    "lhs": "2*1 + 1*(-1) + 1*(-1)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "n2(1;-1;-1) is orthogonal to the direction vector (1;0;1) of the parametric plane P2",
+    "lhs": "1*1 + 0*(-1) + 1*(-1)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The barycentre part of the skill card was left out of this video to keep it focused on the parametric plane.",
+   "The bac-index count (7 scored questions, 2008-2017) was not used in this video."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 6 bac_paper.exam_sheet.header 63 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 147,
+  "est_seconds": 64,
+  "declared_seconds": 68,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "From x = 1 + t, t equals x − 1",
+    "lhs": "(1 + t) - 1",
+    "rhs": "t",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "t",
+     "rhs": "t"
+    }
+   },
+   {
+    "claim_en": "Substituting y = (x − 1) + z into x − y + z − 1 gives 0",
+    "lhs": "x - ((x - 1) + z) + z - 1",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "Dot product of n1(1;2;-1) and n2(1;-1;-1) is 0",
+    "lhs": "1*1 + 2*(-1) + (-1)*(-1)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "n2(1;-1;-1) is orthogonal to the direction vector (2;1;1) of the parametric plane P2",
+    "lhs": "2*1 + 1*(-1) + 1*(-1)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "n2(1;-1;-1) is orthogonal to the direction vector (1;0;1) of the parametric plane P2",
+    "lhs": "1*1 + 0*(-1) + 1*(-1)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4346,
+  "output_tokens": 16842,
+  "output_tokens_details": {
+   "thinking_tokens": 12538
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.089208,
+ "batch_price": true,
+ "fails": []
+}

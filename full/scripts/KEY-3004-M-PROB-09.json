@@ -1,0 +1,511 @@
+{
+ "id": "KEY-3004-M-PROB-09",
+ "job": {
+  "id": "KEY-3004-M-PROB-09",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_prob",
+  "module": "3004",
+  "chapter": "chapter_07",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-PROB-09",
+  "bac_count": 4,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "الاحتمالات الكلية: كل المسارات نحو الحدث",
+   "en": "Total probability: every path to the event"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "مسار واحد فقط: P(R) = (1/2)(3/4)"
+    },
+    {
+     "name": "right",
+     "value": "كل المسارات: (1/2)(3/4) + (1/2)(1/4)"
+    },
+    {
+     "name": "cross_out",
+     "value": "(1/2)(3/4)"
+    },
+    {
+     "name": "fix",
+     "value": "(1/2)(1/4)"
+    }
+   ],
+   "voice_ar": "مَسَارٌ وَاحِدٌ فَقَطْ؟ لَا يَكْفِي لِحِسَابِ الِاحْتِمَالِ!",
+   "voice_en": "Only one path? It is not enough to compute the probability!",
+   "caption_ar": "مسار واحد لا يكفي",
+   "caption_en": "One path is not enough",
+   "source_ids": [
+    "v2/brain/math_prob.json#skill_cards/M-PROB-09",
+    "v2/brain/misconceptions/math.json#MC-MATH-227"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "P(B)"
+     },
+     {
+      "name": "to",
+      "value": "P(A_1)P_{A_1}(B) + P(A_2)P_{A_2}(B)"
+     },
+     {
+      "name": "accent",
+      "value": "P_{A_1}(B)"
+     }
+    ],
+    "voice_ar": "إِذَا كَانَ الحَدَثَانِ أَ وَاحِدٌ وَأَ اثْنَانِ تَجْزِئَةً، فَاحْتِمَالُ بِي مَجْمُوعُ كُلِّ المَسَارَاتِ نَحْوَ بِي.",
+    "voice_en": "If the events A1 and A2 form a partition, the probability of B is the sum of all the paths to B.",
+    "caption_ar": "مجموع كل المسارات",
+    "caption_en": "The sum of all the paths",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-09"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "P(R) = (1/2)(3/4) + (1/2)(1/4)"
+     },
+     {
+      "name": "term",
+      "value": "(1/2)(1/4)"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "P(R) = 1/2"
+     }
+    ],
+    "voice_ar": "قِطْعَةٌ نَقْدِيَّةٌ ثُمَّ كُرَيَّةٌ. وَجْهٌ فَحَمْرَاءُ: نِصْفٌ ضَرْبُ ثَلَاثَةِ أَرْبَاعٍ. ظَهْرٌ فَحَمْرَاءُ: نِصْفٌ ضَرْبُ رُبْعٍ. فَالنَّاتِجُ نِصْفٌ.",
+    "voice_en": "A coin, then a ball. Heads then red: one half times three quarters. Tails then red: one half times one quarter. So the result is one half.",
+    "caption_ar": "نجمع المسارين نحو R",
+    "caption_en": "We add the two paths to R",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-09"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "ننسى القسمة: P_R(U_1) = 3/8"
+     },
+     {
+      "name": "right",
+      "value": "نقسم على P(R): (3/8)/(1/2)"
+     },
+     {
+      "name": "cross_out",
+      "value": "3/8"
+     },
+     {
+      "name": "fix",
+      "value": "(3/8)/(1/2)"
+     }
+    ],
+    "voice_ar": "فَخٌّ مَعْرُوفٌ: نَنْسَى القِسْمَةَ عَلَى احْتِمَالِ حَمْرَاءَ، فَنُعْطِي احْتِمَالَ المَسَارِ فَقَطْ. وَهَذَا غَيْرُ صَحِيحٍ.",
+    "voice_en": "A classic trap: forgetting to divide by the probability of red, so we give only the path probability. That is not correct.",
+    "caption_ar": "فخ: نسيان القسمة",
+    "caption_en": "Trap: forgetting the division",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-228",
+     "v2/brain/math_prob.json#skill_cards/M-PROB-09"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "P_R(U_1) = (3/8)/(1/2)"
+     },
+     {
+      "name": "to",
+      "value": "P_R(U_1) = 3/4"
+     },
+     {
+      "name": "accent",
+      "value": "3/4"
+     }
+    ],
+    "voice_ar": "الصَّحِيحُ: نَقْسِمُ المَسَارَ عَلَى مَجْمُوعِ كُلِّ المَسَارَاتِ نَحْوَ حَمْرَاءَ. ثَلَاثَةُ أَثْمَانٍ عَلَى نِصْفٍ تُسَاوِي ثَلَاثَةَ أَرْبَاعٍ.",
+    "voice_en": "The right way: divide the path by the sum of all the paths to red. Three eighths over one half equals three quarters.",
+    "caption_ar": "المسار ÷ مجموع المسارات",
+    "caption_en": "The path ÷ the sum of the paths",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-09",
+     "v2/brain/misconceptions/math.json#MC-MATH-228"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "بكالوريا 2020 - علوم تجريبية - تمرين 2"
+     },
+     {
+      "name": "question",
+      "value": "احسب P_{\\overline{M}}(A)، احتمال السحب من الوعاء U علما أن الكريتين المسحوبتين مختلفتا اللون؟"
+     }
+    ],
+    "voice_ar": "وَهَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا أَلْفَيْنِ وَعِشْرِينَ، العُلُومُ التَّجْرِيبِيَّةُ، التَّمْرِينُ الثَّانِي، السُّؤَالُ الرَّابِعُ.",
+    "voice_en": "And this is a real question from the Bac 2020, Experimental Sciences, Exercise 2, Question 4.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "v2/out/3004/chapter_07/practice.json#p_10"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "احسب P_{\\overline{M}}(A): السحب من U علما أن الكريتين مختلفتا اللون"
+     },
+     {
+      "name": "circle",
+      "value": "علما أن الكريتين مختلفتا اللون"
+     }
+    ],
+    "voice_ar": "لِنَلْحَظْ: عِبَارَةُ عِلْمًا أَنَّ تَعْنِي احْتِمَالًا شَرْطِيًّا: المَسَارُ مَقْسُومٌ عَلَى مَجْمُوعِ المَسَارَاتِ نَحْوَ الحَدَثِ المَعْلُومِ.",
+    "voice_en": "Let's notice: the phrase 'given that' means a conditional probability: the path divided by the sum of the paths to the known event.",
+    "caption_ar": "علما أن = احتمال شرطي",
+    "caption_en": "'Given that' = conditional probability",
+    "source_ids": [
+     "v2/out/3004/chapter_07/practice.json#p_10",
+     "v2/brain/math_prob.json#skill_cards/M-PROB-09"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "P_{\\overline{M}}(A) = P(A \\cap \\overline{M})/P(\\overline{M})"
+     },
+     {
+      "name": "to",
+      "value": "(8/45)(630/337) = 112/337"
+     },
+     {
+      "name": "accent",
+      "value": "112/337"
+     }
+    ],
+    "voice_ar": "المَسَارُ ثَمَانِيَةٌ عَلَى خَمْسَةٍ وَأَرْبَعِينَ، وَالمَجْمُوعُ ثَلَاثُمِائَةٍ وَسَبْعَةٌ وَثَلَاثُونَ عَلَى سِتِّمِائَةٍ وَثَلَاثِينَ. فَالنَّاتِجُ مِائَةٌ وَاثْنَا عَشَرَ عَلَى ثَلَاثِمِائَةٍ وَسَبْعَةٍ وَثَلَاثِينَ.",
+    "voice_en": "The path is 8 over 45, and the total is 337 over 630. So the result is 112 over 337.",
+    "caption_ar": "الناتج: 112/337",
+    "caption_en": "The result: 112/337",
+    "source_ids": [
+     "v2/out/3004/chapter_07/practice.json#p_10"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال 4"
+     },
+     {
+      "name": "points",
+      "value": "1"
+     }
+    ],
+    "voice_ar": "وَهَكَذَا يُحَلُّ سُؤَالٌ بِنُقْطَةٍ وَاحِدَةٍ فِي البَكَالُورْيَا. تَذَكَّرُوا: ارْسُمُوا الشَّجَرَةَ، وَأَحِيطُوا كُلَّ المَسَارَاتِ نَحْوَ الحَدَثِ.",
+    "voice_en": "This is how a one-point question in the Bac is solved. Remember: draw the tree and circle every path to the event.",
+    "caption_ar": "ارسموا الشجرة وأحيطوا المسارات",
+    "caption_en": "Draw the tree, circle the paths",
+    "source_ids": [
+     "v2/out/3004/chapter_07/practice.json#p_10",
+     "v2/brain/math_prob.json#skill_cards/M-PROB-09"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة الآن"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "And now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/brain/math_prob.json#skill_cards/M-PROB-09",
+   "v2/brain/misconceptions/math.json#MC-MATH-227",
+   "v2/brain/misconceptions/math.json#MC-MATH-228",
+   "v2/out/3004/chapter_07/practice.json#p_10"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Two paths to red sum to 1/2",
+    "lhs": "Rational(1,2)*Rational(3,4)+Rational(1,2)*Rational(1,4)",
+    "rhs": "Rational(1,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version: one path only does not give P(R)",
+    "lhs": "Rational(1,2)*Rational(3,4)",
+    "rhs": "Rational(1,2)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Path to red through U1 is 3/8",
+    "lhs": "Rational(1,2)*Rational(3,4)",
+    "rhs": "Rational(3,8)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(3/8)/(1/2) = 3/4",
+    "lhs": "Rational(3,8)/Rational(1,2)",
+    "rhs": "Rational(3,4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version: forgetting the division gives 3/8, which is not 3/4",
+    "lhs": "Rational(3,8)",
+    "rhs": "Rational(3,4)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "P(A and not M) = (1/3)(8/15) = 8/45",
+    "lhs": "Rational(1,3)*Rational(8,15)",
+    "rhs": "Rational(8,45)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "P(not M) = 1 - 293/630 = 337/630",
+    "lhs": "1-Rational(293,630)",
+    "rhs": "Rational(337,630)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(8/45)(630/337) = 112/337",
+    "lhs": "Rational(8,45)*Rational(630,337)",
+    "rhs": "Rational(112,337)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 139,
+  "est_seconds": 60,
+  "declared_seconds": 66,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Two paths to red sum to 1/2",
+    "lhs": "Rational(1,2)*Rational(3,4)+Rational(1,2)*Rational(1,4)",
+    "rhs": "Rational(1,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/2",
+     "rhs": "1/2"
+    }
+   },
+   {
+    "claim_en": "Wrong version: one path only does not give P(R)",
+    "lhs": "Rational(1,2)*Rational(3,4)",
+    "rhs": "Rational(1,2)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0.125)",
+     "lhs": "3/8",
+     "rhs": "1/2"
+    }
+   },
+   {
+    "claim_en": "Path to red through U1 is 3/8",
+    "lhs": "Rational(1,2)*Rational(3,4)",
+    "rhs": "Rational(3,8)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3/8",
+     "rhs": "3/8"
+    }
+   },
+   {
+    "claim_en": "(3/8)/(1/2) = 3/4",
+    "lhs": "Rational(3,8)/Rational(1,2)",
+    "rhs": "Rational(3,4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3/4",
+     "rhs": "3/4"
+    }
+   },
+   {
+    "claim_en": "Wrong version: forgetting the division gives 3/8, which is not 3/4",
+    "lhs": "Rational(3,8)",
+    "rhs": "Rational(3,4)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0.375)",
+     "lhs": "3/8",
+     "rhs": "3/4"
+    }
+   },
+   {
+    "claim_en": "P(A and not M) = (1/3)(8/15) = 8/45",
+    "lhs": "Rational(1,3)*Rational(8,15)",
+    "rhs": "Rational(8,45)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "8/45",
+     "rhs": "8/45"
+    }
+   },
+   {
+    "claim_en": "P(not M) = 1 - 293/630 = 337/630",
+    "lhs": "1-Rational(293,630)",
+    "rhs": "Rational(337,630)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "337/630",
+     "rhs": "337/630"
+    }
+   },
+   {
+    "claim_en": "(8/45)(630/337) = 112/337",
+    "lhs": "Rational(8,45)*Rational(630,337)",
+    "rhs": "Rational(112,337)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "112/337",
+     "rhs": "112/337"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 5033,
+  "output_tokens": 18035,
+  "output_tokens_details": {
+   "thinking_tokens": 13436
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.09586,
+ "batch_price": true
+}

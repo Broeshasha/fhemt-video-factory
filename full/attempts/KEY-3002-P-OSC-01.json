@@ -1,0 +1,539 @@
+{
+ "id": "KEY-3002-P-OSC-01",
+ "job": {
+  "id": "KEY-3002-P-OSC-01",
+  "kind": "key_idea",
+  "subject": "phy",
+  "batch": "v2/phy_ch04",
+  "module": "3002",
+  "chapter": "chapter_04",
+  "also_modules": [
+   "3012"
+  ],
+  "skill": "P-OSC-01",
+  "bac_count": 3,
+  "styles": [
+   "whiteboard",
+   "wrong_right",
+   "kinetic"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "معادلة النواس المرن",
+   "en": "Spring pendulum equation"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "whiteboard",
+   "wrong_right",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "whiteboard.diagram_draw",
+   "params": [
+    {
+     "name": "figure",
+     "value": "v2/out/3002/chapter_04/svg/ch04_spring_forces.svg"
+    },
+    {
+     "name": "caption",
+     "value": "قوة الإرجاع"
+    }
+   ],
+   "voice_ar": "لِمَاذَا يَعُودُ النَّوَاسُ الْمَرِنُ دَائِمًا نَحْوَ وَضْعِ التَّوَازُنِ؟",
+   "voice_en": "Why does the spring pendulum always go back toward the equilibrium position?",
+   "caption_ar": "لماذا يعود النواس؟",
+   "caption_en": "Why does the pendulum come back?",
+   "source_ids": [
+    "v2/brain/phy_ch04.json#skill_cards/P-OSC-01"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "قوة الإرجاع || T = −k x || نحو التوازن"
+     },
+     {
+      "name": "accent",
+      "value": "T = −k x"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "قُوَّةُ الْإِرْجَاعِ تُسَاوِي نَاقِصَ كَا إِكْس. وَالْإِشَارَةُ النَّاقِصَةُ تَجْعَلُهَا نَحْوَ التَّوَازُنِ.",
+    "voice_en": "The restoring force equals minus k x. The minus sign makes it point toward equilibrium.",
+    "caption_ar": "قوة الإرجاع تعاكس الإزاحة",
+    "caption_en": "The restoring force opposes the displacement",
+    "source_ids": [
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "القانون الثاني: \\(\\ddot{x} + \\frac{k}{m}x = 0\\)"
+     },
+     {
+      "name": "highlight",
+      "value": "\\(\\ddot{x} + \\frac{k}{m}x = 0\\)"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "الْقَانُونُ الثَّانِي لِنِيُوتُنْ يُعْطِي: الْمُشْتَقَّةُ الثَّانِيَةُ لِإِكْس، زَائِدَ كَا عَلَى إِمْ فِي إِكْس، تُسَاوِي صِفْرًا.",
+    "voice_en": "Newton's second law gives: the second derivative of x, plus k over m times x, equals zero.",
+    "caption_ar": "معادلة تفاضلية من الرتبة الثانية",
+    "caption_en": "A second-order differential equation",
+    "source_ids": [
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "\\(\\ddot{x} - \\frac{k}{m}x = 0\\)"
+     },
+     {
+      "name": "right",
+      "value": "\\(\\ddot{x} + \\frac{k}{m}x = 0\\)"
+     },
+     {
+      "name": "cross_out",
+      "value": "- \\frac{k}{m}x"
+     },
+     {
+      "name": "fix",
+      "value": "+ \\frac{k}{m}x"
+     }
+    ],
+    "voice_ar": "خَطَأٌ شَائِعٌ: كِتَابَةُ نَاقِصٍ بَدَلَ زَائِدٍ. قُوَّةُ الْإِرْجَاعِ نَاقِصُ كَا إِكْس، فَتَنْتُجُ مُعَادَلَةٌ مِنَ الرُّتْبَةِ الثَّانِيَةِ.",
+    "voice_en": "A common mistake: writing minus instead of plus. The restoring force is minus k x, so we get a second-order equation.",
+    "caption_ar": "الإشارة هي زائد",
+    "caption_en": "The sign is plus",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-123"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "\\(x = X_m\\cos(\\omega_0 t + \\varphi)\\)"
+     },
+     {
+      "name": "highlight",
+      "value": "\\varphi"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "الْحَلُّ: إِكْس يُسَاوِي السَّعَةَ ضَرْبَ جَيْبِ تَمَامِ أُومِيغَا صِفْر تِي زَائِدِ الطَّوْرِ الِابْتِدَائِيِّ.",
+    "voice_en": "The solution: x equals the amplitude times cosine of omega zero t plus the initial phase.",
+    "caption_ar": "حل المعادلة",
+    "caption_en": "The solution of the equation",
+    "source_ids": [
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "k = 20 N/m || m = 0,2 kg || 5 cm"
+     },
+     {
+      "name": "accent",
+      "value": "5 cm"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: كَا عِشْرُونَ نِيُوتُنْ لِكُلِّ مِتْرٍ، وَإِمْ صِفْر فَاصِل اثْنَان كِيلُوغْرَامٍ. نُزِيحُهُ خَمْسَةَ سَنْتِيمِتْرَاتٍ وَنَتْرُكُهُ دُونَ سُرْعَةٍ.",
+    "voice_en": "Example: k is twenty newtons per metre, and m is zero point two kilograms. We pull it five centimetres and release it with no speed.",
+    "caption_ar": "مثال: نواس مرن أفقي",
+    "caption_en": "Example: a horizontal spring pendulum",
+    "source_ids": [
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "\\(\\omega_0 = \\sqrt{k/m} = \\sqrt{20/0{,}2}\\) = 10 rad/s"
+     },
+     {
+      "name": "highlight",
+      "value": "10 rad/s"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "أُومِيغَا صِفْر تُسَاوِي جَذْرَ عِشْرِينَ عَلَى صِفْر فَاصِل اثْنَان، أَيْ عَشَرَةَ رَادْيَان فِي الثَّانِيَةِ.",
+    "voice_en": "Omega zero equals the square root of twenty over zero point two, that is ten radians per second.",
+    "caption_ar": "نحسب النبض أولا",
+    "caption_en": "First we compute the angular frequency",
+    "source_ids": [
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "x(0) = Xm || v(0) = 0 || φ = 0"
+     },
+     {
+      "name": "accent",
+      "value": "φ = 0"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "الْفَاصِلَةُ الِابْتِدَائِيَّةُ تُسَاوِي السَّعَةَ، وَالسُّرْعَةُ صِفْرٌ. إِذَنْ الطَّوْرُ الِابْتِدَائِيُّ يُسَاوِي صِفْرًا.",
+    "voice_en": "The initial position equals the amplitude, and the speed is zero. So the initial phase equals zero.",
+    "caption_ar": "الشروط الابتدائية تعطي الطور",
+    "caption_en": "The initial conditions give the phase",
+    "source_ids": [
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "\\(x(t) = 0{,}05\\cos(10\\,t)\\)"
+     },
+     {
+      "name": "highlight",
+      "value": "\\(x(t) = 0{,}05\\cos(10\\,t)\\)"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "الْجَوَابُ: إِكْس مِنْ تِي يُسَاوِي صِفْر فَاصِل صِفْر خَمْسَة، ضَرْبَ جَيْبِ تَمَامِ عَشَرَةٍ تِي.",
+    "voice_en": "The answer: x of t equals zero point zero five times cosine of ten t.",
+    "caption_ar": "الجواب النهائي",
+    "caption_en": "The final answer",
+    "source_ids": [
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "\\(x(0) = 0 \\Rightarrow \\varphi = 0\\)"
+     },
+     {
+      "name": "right",
+      "value": "\\(x(0) = X_m\\cos\\varphi\\) وإشارة \\(v(0)\\)"
+     },
+     {
+      "name": "cross_out",
+      "value": "\\varphi = 0"
+     },
+     {
+      "name": "fix",
+      "value": "إشارة \\(v(0)\\)"
+     }
+    ],
+    "voice_ar": "خَطَأٌ شَائِعٌ آخَرُ: لَا نَأْخُذُ الطَّوْرَ الِابْتِدَائِيَّ صِفْرًا دَائِمًا. نَنْظُرُ إِلَى الْفَاصِلَةِ الِابْتِدَائِيَّةِ وَإِشَارَةِ السُّرْعَةِ.",
+    "voice_en": "Another common mistake: we do not always take the initial phase as zero. We look at the initial position and the sign of the speed.",
+    "caption_ar": "انتبهوا إلى إشارة السرعة",
+    "caption_en": "Watch the sign of the speed",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-124"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالْآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/brain/phy_ch04.json#skill_cards/P-OSC-01",
+   "v2/brain/misconceptions/phy.json#MC-PHY-123",
+   "v2/brain/misconceptions/phy.json#MC-PHY-124"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "omega0 = sqrt(k/m) = sqrt(20/0.2) = 10",
+    "lhs": "sqrt(20/Rational(2,10))",
+    "rhs": "10",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "x(0) = Xm cos(0) = Xm when phi = 0",
+    "lhs": "Xm*cos(0)",
+    "rhs": "Xm",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "With Xm = 0.05 m and phi = 0, x(0) = 0.05",
+    "lhs": "Rational(5,100)*cos(0)",
+    "rhs": "Rational(1,20)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "v = x' = -Xm omega0 sin(omega0 t) for phi = 0",
+    "lhs": "diff(Xm*cos(w*t),t)",
+    "rhs": "-Xm*w*sin(w*t)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "x = Xm cos(omega0 t) with omega0 = sqrt(k/m) solves x'' + (k/m)x = 0",
+    "lhs": "diff(diff(Xm*cos(sqrt(k/m)*t),t),t) + (k/m)*Xm*cos(sqrt(k/m)*t)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "WRONG: the same x does not solve x'' - (k/m)x = 0",
+    "lhs": "diff(diff(Xm*cos(sqrt(k/m)*t),t),t) - (k/m)*Xm*cos(sqrt(k/m)*t)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Acceleration a = x'' = -omega0^2 x",
+    "lhs": "diff(diff(Xm*cos(w*t),t),t)",
+    "rhs": "-w**2*Xm*cos(w*t)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "WRONG: x(0) = 0 does not mean phi = 0 (it would give x(0) = Xm, not 0)",
+    "lhs": "Xm*cos(0)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The pack has no real bac item for this skill, so no bac question is quoted.",
+   "The bac-index count (3 scored questions, year 2016 only) was left out because it would add little to the idea.",
+   "Arabic readings of the letters k and m (كَا, إِمْ) follow French class usage; they are not listed in the PRONUNCIATION file and need a native check."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 141,
+  "est_seconds": 61,
+  "declared_seconds": 68,
+  "styles_used": [
+   "kinetic",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "omega0 = sqrt(k/m) = sqrt(20/0.2) = 10",
+    "lhs": "sqrt(20/Rational(2,10))",
+    "rhs": "10",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "10",
+     "rhs": "10"
+    }
+   },
+   {
+    "claim_en": "x(0) = Xm cos(0) = Xm when phi = 0",
+    "lhs": "Xm*cos(0)",
+    "rhs": "Xm",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "Xm",
+     "rhs": "Xm"
+    }
+   },
+   {
+    "claim_en": "With Xm = 0.05 m and phi = 0, x(0) = 0.05",
+    "lhs": "Rational(5,100)*cos(0)",
+    "rhs": "Rational(1,20)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/20",
+     "rhs": "1/20"
+    }
+   },
+   {
+    "claim_en": "v = x' = -Xm omega0 sin(omega0 t) for phi = 0",
+    "lhs": "diff(Xm*cos(w*t),t)",
+    "rhs": "-Xm*w*sin(w*t)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-Xm*w*sin(t*w)",
+     "rhs": "-Xm*w*sin(t*w)"
+    }
+   },
+   {
+    "claim_en": "x = Xm cos(omega0 t) with omega0 = sqrt(k/m) solves x'' + (k/m)x = 0",
+    "lhs": "diff(diff(Xm*cos(sqrt(k/m)*t),t),t) + (k/m)*Xm*cos(sqrt(k/m)*t)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "WRONG: the same x does not solve x'' - (k/m)x = 0",
+    "lhs": "diff(diff(Xm*cos(sqrt(k/m)*t),t),t) - (k/m)*Xm*cos(sqrt(k/m)*t)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "-2*Xm*k*cos(sqrt(k)*t/sqrt(m))/m",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "Acceleration a = x'' = -omega0^2 x",
+    "lhs": "diff(diff(Xm*cos(w*t),t),t)",
+    "rhs": "-w**2*Xm*cos(w*t)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-Xm*w**2*cos(t*w)",
+     "rhs": "-Xm*w**2*cos(t*w)"
+    }
+   },
+   {
+    "claim_en": "WRONG: x(0) = 0 does not mean phi = 0 (it would give x(0) = Xm, not 0)",
+    "lhs": "Xm*cos(0)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "Xm",
+     "rhs": "0"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3288,
+  "output_tokens": 16650,
+  "output_tokens_details": {
+   "thinking_tokens": 11792
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.08719,
+ "batch_price": true,
+ "fails": []
+}

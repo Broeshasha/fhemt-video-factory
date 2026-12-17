@@ -1,0 +1,328 @@
+{
+ "id": "MIST-3016-MC-TECH-1049",
+ "job": {
+  "id": "MIST-3016-MC-TECH-1049",
+  "kind": "mistake",
+  "subject": "tech",
+  "batch": "tm/civ_ch07",
+  "module": "3016",
+  "chapter": "chapter_07",
+  "also_modules": [],
+  "misconception": "MC-TECH-1049",
+  "quiz_options_using_it": 10,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: قاعدة المساحة بالإحداثيات",
+   "en": "Common mistake: the area rule by coordinates"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "S = \\frac{1}{2} \\sum X_n \\cdot Y_n"
+    },
+    {
+     "name": "to",
+     "value": "S = \\frac{1}{2}\\left|\\sum X_n (Y_{n-1} - Y_{n+1})\\right|"
+    },
+    {
+     "name": "accent",
+     "value": "Y_{n-1} - Y_{n+1}"
+    }
+   ],
+   "voice_ar": "هَلْ تَعْرِفُونَ خَطَأً كَلَاسِيكِيًّا فِي قَاعِدَةِ المِسَاحَةِ بِالإِحْدَاثِيَّاتِ؟",
+   "voice_en": "Do you know a classic mistake in the area rule by coordinates?",
+   "caption_ar": "خطأ كلاسيكي في المساحة",
+   "caption_en": "A classic mistake in the area rule",
+   "source_ids": [
+    "tm/brain/misconceptions/tech.json#MC-TECH-1049",
+    "tm/out/3016/chapter_07/extras.json#q_c01"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "النصف || القيمة المطلقة || الفرق"
+     },
+     {
+      "name": "accent",
+      "value": "القيمة المطلقة"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "نَنْسَى النِّصْفَ، أَوِ القِيمَةَ المُطْلَقَةَ، أَوْ نَضْرِبُ إِكْس إِنْ فِي إِيغْرِيك إِنْ.",
+    "voice_en": "We forget the half, or the absolute value, or we multiply Xn by Yn.",
+    "caption_ar": "ثلاثة أخطاء كلاسيكية",
+    "caption_en": "Three classic mistakes",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-1049"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "S = ½ Σ Xn·Yn"
+     },
+     {
+      "name": "right",
+      "value": "S = ½ |Σ Xn(Yn−1 − Yn+1)|"
+     },
+     {
+      "name": "cross_out",
+      "value": "Xn·Yn"
+     },
+     {
+      "name": "fix",
+      "value": "½ |Σ Xn(Yn−1 − Yn+1)|"
+     }
+    ],
+    "voice_ar": "لَاحِظُوا. الخَطَأُ: ضَرْبُ إِكْس إِنْ فِي إِيغْرِيك إِنْ. الصَّوَابُ: نِصْفُ القِيمَةِ المُطْلَقَةِ لِلْمَجْمُوعِ.",
+    "voice_en": "Notice. The mistake: multiplying Xn by Yn. The right way: half the absolute value of the sum.",
+    "caption_ar": "الصواب: نصف القيمة المطلقة للمجموع",
+    "caption_en": "Right: half the absolute value of the sum",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-1049",
+     "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-03",
+     "tm/out/3016/chapter_07/extras.json#q_c01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "S = \\frac{1}{2} \\times 4400"
+     },
+     {
+      "name": "term",
+      "value": "\\frac{1}{2}"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "S = 2200 \\text{ m}^2"
+     }
+    ],
+    "voice_ar": "لِنُطَبِّقْ عَلَى المُضَلَّعِ. المَجْمُوعُ أَرْبَعَةُ آلَافٍ وَأَرْبَعُمِائَةٍ. نِصْفُهُ أَلْفَانِ وَمِائَتَا مِتْرٍ مُرَبَّعٍ.",
+    "voice_en": "Let's apply it to the polygon. The sum is 4400. Its half is 2200 square metres.",
+    "caption_ar": "المجموع 4400 ← المساحة 2200 m²",
+    "caption_en": "Sum 4400, so area 2200 m²",
+    "source_ids": [
+     "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-03",
+     "tm/out/3016/chapter_07/extras.json#q_c03"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "جدول || الفرق || الجداء"
+     },
+     {
+      "name": "accent",
+      "value": "جدول"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "نَصِيحَةٌ: اُكْتُبُوا جَدْوَلًا، ثُمَّ الفَرْقَ، ثُمَّ الجُدَاءَ، وَلَا تَنْسَوُا الوَحْدَةَ.",
+    "voice_en": "Tip: write a table, then the difference, then the product, and don't forget the unit.",
+    "caption_ar": "اكتبوا جدولا",
+    "caption_en": "Write a table",
+    "source_ids": [
+     "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-03"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت لنتعلم معا"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِنَتَعَلَّمَ مَعًا.",
+   "voice_en": "Follow Fhemt so we can learn together.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/misconceptions/tech.json#MC-TECH-1049",
+   "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-03",
+   "tm/out/3016/chapter_07/extras.json#q_c01",
+   "tm/out/3016/chapter_07/extras.json#q_c03"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Terms of the sum: 50 x 40 + 60 x 40 = 4400",
+    "lhs": "50*40 + 60*40",
+    "rhs": "4400",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Half of the sum 0 + 0 + 2000 + 2400 equals 2200",
+    "lhs": "Rational(1,2)*(0 + 0 + 2000 + 2400)",
+    "rhs": "2200",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Forgetting the half gives 4400, which is NOT the area 2200",
+    "lhs": "4400",
+    "rhs": "2200",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Cross-check: the trapezoid area (50+60)/2 x 40 equals 2200",
+    "lhs": "Rational(50+60,2)*40",
+    "rhs": "2200",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 59,
+  "est_seconds": 26,
+  "declared_seconds": 35,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Terms of the sum: 50 x 40 + 60 x 40 = 4400",
+    "lhs": "50*40 + 60*40",
+    "rhs": "4400",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4400",
+     "rhs": "4400"
+    }
+   },
+   {
+    "claim_en": "Half of the sum 0 + 0 + 2000 + 2400 equals 2200",
+    "lhs": "Rational(1,2)*(0 + 0 + 2000 + 2400)",
+    "rhs": "2200",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2200",
+     "rhs": "2200"
+    }
+   },
+   {
+    "claim_en": "Forgetting the half gives 4400, which is NOT the area 2200",
+    "lhs": "4400",
+    "rhs": "2200",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 2.2e+03)",
+     "lhs": "4400",
+     "rhs": "2200"
+    }
+   },
+   {
+    "claim_en": "Cross-check: the trapezoid area (50+60)/2 x 40 equals 2200",
+    "lhs": "Rational(50+60,2)*40",
+    "rhs": "2200",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2200",
+     "rhs": "2200"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 13038,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 13038,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 3346,
+  "output_tokens": 7096,
+  "output_tokens_details": {
+   "thinking_tokens": 4543
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.064902,
+ "batch_price": true
+}

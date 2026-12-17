@@ -1,0 +1,324 @@
+{
+ "id": "MIST-3015-MC-MATH-353",
+ "job": {
+  "id": "MIST-3015-MC-MATH-353",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "tm/tm_ch08",
+  "module": "3015",
+  "chapter": "chapter_08",
+  "also_modules": [],
+  "misconception": "MC-MATH-353",
+  "quiz_options_using_it": 12,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: تركيبة بيزو",
+   "en": "Common mistake: the Bézout combination"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "3a + 2b"
+    },
+    {
+     "name": "to",
+     "value": "3a - 2b"
+    },
+    {
+     "name": "accent",
+     "value": "-"
+    }
+   ],
+   "voice_ar": "هَلْ تَكْفِي إِشَارَةٌ وَاحِدَةٌ لِتُغَيِّرَ الجَوَابَ؟",
+   "voice_en": "Can a single sign be enough to change the answer?",
+   "caption_ar": "إشارة واحدة تغيّر الجواب",
+   "caption_en": "One sign changes the answer",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-353"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "3a + 2b"
+     },
+     {
+      "name": "right",
+      "value": "3a − 2b"
+     },
+     {
+      "name": "cross_out",
+      "value": "+ 2b"
+     },
+     {
+      "name": "fix",
+      "value": "− 2b"
+     }
+    ],
+    "voice_ar": "خَطَأٌ شَائِعٌ: كِتَابَةُ ثَلَاثَةِ أَ زَائِدٍ اِثْنَيْنِ بِي. هَكَذَا لَا يَخْتَفِي حَدُّ إِنْ.",
+    "voice_en": "A common mistake: writing 3a plus 2b. This way the n term does not disappear.",
+    "caption_ar": "الإشارة الخاطئة لا تحذف n",
+    "caption_en": "The wrong sign does not remove n",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-353",
+     "tm/out/3015/chapter_08/extras.json#q_009"
+    ]
+   },
+   {
+    "seconds": 4.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "اضرب || في معامل n للآخر || ثم اطرح"
+     },
+     {
+      "name": "accent",
+      "value": "ثم اطرح"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "اِضْرِبُوا كُلَّ عَدَدٍ فِي مُعَامِلِ إِنْ لِلْآخَرِ، ثُمَّ اِطْرَحُوا.",
+    "voice_en": "Multiply each number by the other's coefficient of n, then subtract.",
+    "caption_ar": "اضربوا ثم اطرحوا",
+    "caption_en": "Multiply, then subtract",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-353",
+     "tm/brain/tm_ch08.json#skill_cards/M-ARI-10"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "12n + 9 - 12n - 8"
+     },
+     {
+      "name": "cancel",
+      "value": "12n || -12n"
+     },
+     {
+      "name": "result",
+      "value": "1"
+     }
+    ],
+    "voice_ar": "لِنَرَ: أَ يُسَاوِي أَرْبَعَةَ إِنْ زَائِدَ ثَلَاثَةٍ، وَبِي سِتَّةَ إِنْ زَائِدَ أَرْبَعَةٍ. ثَلَاثَةُ أَ نَاقِصُ اِثْنَيْنِ بِي يُسَاوِي وَاحِدًا.",
+    "voice_en": "Let's see: a = 4n + 3 and b = 6n + 4. 3a minus 2b equals 1.",
+    "caption_ar": "حدود n تختفي والناتج 1",
+    "caption_en": "The n terms vanish and the result is 1",
+    "source_ids": [
+     "tm/out/3015/chapter_08/extras.json#q_009"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "3(2n + 3) - 2(3n + 4)"
+     },
+     {
+      "name": "to",
+      "value": "1"
+     },
+     {
+      "name": "accent",
+      "value": "1"
+     }
+    ],
+    "voice_ar": "مِثَالٌ آخَرُ: ثَلَاثَةٌ فِي اِثْنَانِ إِنْ زَائِدَ ثَلَاثَةٍ، نَاقِصُ اِثْنَيْنِ فِي ثَلَاثَةِ إِنْ زَائِدَ أَرْبَعَةٍ، يُسَاوِي وَاحِدًا.",
+    "voice_en": "Another example: 3 times (2n + 3) minus 2 times (3n + 4) equals 1.",
+    "caption_ar": "مثال: النتيجة 1",
+    "caption_en": "Example: the result is 1",
+    "source_ids": [
+     "tm/brain/tm_ch08.json#skill_cards/M-ARI-10"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَذَكَّرُوا: اِخْتَارُوا تَرْكِيبَةً تَحْذِفُ إِنْ. تَابِعُوا فْهِمْتْ لِلْمَزِيدِ.",
+   "voice_en": "Remember: choose a combination that removes n. Follow Fhemt for more.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-353"
+   ]
+  },
+  "source_ids": [
+   "tm/brain/misconceptions/math.json#MC-MATH-353",
+   "tm/brain/tm_ch08.json#skill_cards/M-ARI-10",
+   "tm/out/3015/chapter_08/extras.json#q_009"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "3a - 2b equals 1 for a = 4n + 3, b = 6n + 4",
+    "lhs": "3*(4*n+3)-2*(6*n+4)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong combination 3a + 2b does not equal 1",
+    "lhs": "3*(4*n+3)+2*(6*n+4)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "12n + 9 - 12n - 8 equals 1",
+    "lhs": "12*n+9-12*n-8",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "3(2n + 3) - 2(3n + 4) equals 1",
+    "lhs": "3*(2*n+3)-2*(3*n+4)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 72,
+  "est_seconds": 31,
+  "declared_seconds": 36,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "3a - 2b equals 1 for a = 4n + 3, b = 6n + 4",
+    "lhs": "3*(4*n+3)-2*(6*n+4)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "The wrong combination 3a + 2b does not equal 1",
+    "lhs": "3*(4*n+3)+2*(6*n+4)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "24*n + 17",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "12n + 9 - 12n - 8 equals 1",
+    "lhs": "12*n+9-12*n-8",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "3(2n + 3) - 2(3n + 4) equals 1",
+    "lhs": "3*(2*n+3)-2*(3*n+4)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2439,
+  "output_tokens": 6464,
+  "output_tokens_details": {
+   "thinking_tokens": 4103
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.035411,
+ "batch_price": true,
+ "fails": []
+}

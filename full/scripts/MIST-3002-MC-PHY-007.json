@@ -1,0 +1,379 @@
+{
+ "id": "MIST-3002-MC-PHY-007",
+ "job": {
+  "id": "MIST-3002-MC-PHY-007",
+  "kind": "mistake",
+  "subject": "phy",
+  "batch": "v2/phy_ch01",
+  "module": "3002",
+  "chapter": "chapter_01",
+  "also_modules": [
+   "3012"
+  ],
+  "misconception": "MC-PHY-007",
+  "quiz_options_using_it": 9,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: تغيّر A وتغيّر Z في التفكك α",
+   "en": "Common mistake: how A and Z change in α decay"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "A - 2"
+    },
+    {
+     "name": "to",
+     "value": "A - 4"
+    },
+    {
+     "name": "accent",
+     "value": "A - 4"
+    }
+   ],
+   "voice_ar": "فِي التَّفَكُّكِ أَلْفَا، هَلْ يَنْقُصُ العَدَدُ الكُتْلِيُّ بِاثْنَيْنِ؟",
+   "voice_en": "In α decay, does the mass number drop by two?",
+   "caption_ar": "هل ينقص A بـ 2؟",
+   "caption_en": "Does A drop by 2?",
+   "source_ids": [
+    "v2/brain/misconceptions/phy.json#MC-PHY-007"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "التفكك α: A − 2"
+     },
+     {
+      "name": "right",
+      "value": "التفكك α: A − 4 و Z − 2"
+     },
+     {
+      "name": "cross_out",
+      "value": "A − 2"
+     },
+     {
+      "name": "fix",
+      "value": "A − 4"
+     }
+    ],
+    "voice_ar": "هَذَا فَخٌّ كَلَاسِيكِيٌّ: نَخْلِطُ بَيْنَ تَغَيُّرِ العَدَدِ الكُتْلِيِّ وَتَغَيُّرِ العَدَدِ الشِّحْنِيِّ.",
+    "voice_en": "This is a classic trap: mixing up the change in the mass number and the change in the atomic number.",
+    "caption_ar": "خلط بين A و Z",
+    "caption_en": "Mixing up A and Z",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-007"
+    ]
+   },
+   {
+    "seconds": 5.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "الهيليوم يحمل 4 نويات || A − 4 || Z − 2"
+     },
+     {
+      "name": "accent",
+      "value": "A − 4"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "الهِيلِيُومُ يَحْمِلُ أَرْبَعَ نُوَيَّاتٍ. إِذَنْ يَنْقُصُ العَدَدُ الكُتْلِيُّ بِأَرْبَعَةٍ، وَالعَدَدُ الشِّحْنِيُّ بِاثْنَيْنِ.",
+    "voice_en": "Helium carries four nucleons. So the mass number drops by four, and the atomic number by two.",
+    "caption_ar": "A ينقص بـ 4 و Z بـ 2",
+    "caption_en": "A drops by 4, Z by 2",
+    "source_ids": [
+     "v2/out/3002/chapter_01/extras.json#q_005",
+     "v2/brain/phy_ch01.json#skill_cards/P-NUC-03"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "238 = A + 4"
+     },
+     {
+      "name": "term",
+      "value": "4"
+     },
+     {
+      "name": "direction",
+      "value": "left"
+     },
+     {
+      "name": "result",
+      "value": "A = 234"
+     }
+    ],
+    "voice_ar": "انْحِفَاظُ العَدَدِ الكُتْلِيِّ: مِائَتَانِ وَثَمَانِيَةٌ وَثَلَاثُونَ يُسَاوِي أَ زَائِدَ أَرْبَعَةٍ. إِذَنْ أَ يُسَاوِي مِائَتَيْنِ وَأَرْبَعَةً وَثَلَاثِينَ.",
+    "voice_en": "Conservation of the mass number: 238 equals A plus 4. So A equals 234.",
+    "caption_ar": "انحفاظ A",
+    "caption_en": "Conservation of A",
+    "source_ids": [
+     "v2/brain/phy_ch01.json#skill_cards/P-NUC-03",
+     "v2/out/3002/chapter_01/extras.json#q_007"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "94 = Z + 2"
+     },
+     {
+      "name": "to",
+      "value": "Z = 92"
+     },
+     {
+      "name": "accent",
+      "value": "Z = 92"
+     }
+    ],
+    "voice_ar": "وَانْحِفَاظُ العَدَدِ الشِّحْنِيِّ: أَرْبَعَةٌ وَتِسْعُونَ يُسَاوِي زِدْ زَائِدَ اثْنَيْنِ. إِذَنْ زِدْ يُسَاوِي اثْنَيْنِ وَتِسْعِينَ.",
+    "voice_en": "And conservation of the atomic number: 94 equals Z plus 2. So Z equals 92.",
+    "caption_ar": "انحفاظ Z",
+    "caption_en": "Conservation of Z",
+    "source_ids": [
+     "v2/brain/phy_ch01.json#skill_cards/P-NUC-03",
+     "v2/out/3002/chapter_01/extras.json#q_007"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "α: A − 4 و Z − 2 || β: A ثابت و Z ± 1 || γ: لا تغيير"
+     },
+     {
+      "name": "accent",
+      "value": "α: A − 4 و Z − 2"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: أَلْفَا تُنْقِصُ أَ بِأَرْبَعَةٍ وَزِدْ بِاثْنَيْنِ. بِيتَا: أَ ثَابِتٌ وَزِدْ يَتَغَيَّرُ بِوَاحِدٍ. وَغَامَا لَا تُغَيِّرُ شَيْئًا.",
+    "voice_en": "Remember: α lowers A by four and Z by two. β: A stays, Z changes by one. γ changes nothing.",
+    "caption_ar": "α و β و γ باختصار",
+    "caption_en": "α, β, γ in short",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-007"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 3.5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "افهموا دروسكم خطوة بخطوة"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ، وَافْهَمُوا دُرُوسَكُمْ خُطْوَةً خُطْوَةً.",
+   "voice_en": "Follow Fhemt and understand your lessons step by step.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3002/chapter_01/source.json#chapter.title",
+   "v2/brain/misconceptions/phy.json#MC-PHY-007",
+   "v2/brain/phy_ch01.json#skill_cards/P-NUC-03",
+   "v2/out/3002/chapter_01/extras.json#q_005",
+   "v2/out/3002/chapter_01/extras.json#q_007"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Conservation of A: 238 = A + 4 gives A = 234",
+    "lhs": "238 - 4",
+    "rhs": "234",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Conservation of Z: 94 = Z + 2 gives Z = 92",
+    "lhs": "94 - 2",
+    "rhs": "92",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong move (A drops by 2) gives 236, which is not 234",
+    "lhs": "238 - 2",
+    "rhs": "234",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Check of the sum of A after decay: 234 + 4 = 238",
+    "lhs": "234 + 4",
+    "rhs": "238",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Check of the sum of Z after decay: 92 + 2 = 94",
+    "lhs": "92 + 2",
+    "rhs": "94",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The name of the element Pu (plutonium) was not said aloud because the pack does not name it."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 84,
+  "est_seconds": 37,
+  "declared_seconds": 41,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Conservation of A: 238 = A + 4 gives A = 234",
+    "lhs": "238 - 4",
+    "rhs": "234",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "234",
+     "rhs": "234"
+    }
+   },
+   {
+    "claim_en": "Conservation of Z: 94 = Z + 2 gives Z = 92",
+    "lhs": "94 - 2",
+    "rhs": "92",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "92",
+     "rhs": "92"
+    }
+   },
+   {
+    "claim_en": "The wrong move (A drops by 2) gives 236, which is not 234",
+    "lhs": "238 - 2",
+    "rhs": "234",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 2)",
+     "lhs": "236",
+     "rhs": "234"
+    }
+   },
+   {
+    "claim_en": "Check of the sum of A after decay: 234 + 4 = 238",
+    "lhs": "234 + 4",
+    "rhs": "238",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "238",
+     "rhs": "238"
+    }
+   },
+   {
+    "claim_en": "Check of the sum of Z after decay: 92 + 2 = 94",
+    "lhs": "92 + 2",
+    "rhs": "94",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "94",
+     "rhs": "94"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3203,
+  "output_tokens": 8365,
+  "output_tokens_details": {
+   "thinking_tokens": 5450
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.04568,
+ "batch_price": true
+}

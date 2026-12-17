@@ -1,0 +1,311 @@
+{
+ "id": "MIST-3003-MC-CHEM-036",
+ "job": {
+  "id": "MIST-3003-MC-CHEM-036",
+  "kind": "mistake",
+  "subject": "chem",
+  "batch": "v2/chem_ch02",
+  "module": "3003",
+  "chapter": "chapter_02",
+  "also_modules": [
+   "3013"
+  ],
+  "misconception": "MC-CHEM-036",
+  "quiz_options_using_it": 10,
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "kinetic"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: قوة الحمض ليست من pH وحده",
+   "en": "Common mistake: acid strength is not judged from pH alone"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "pH < 7: حمض قوي"
+    },
+    {
+     "name": "right",
+     "value": "قوي فقط إذا \\(\\tau_f = 1\\)"
+    },
+    {
+     "name": "cross_out",
+     "value": "حمض قوي"
+    },
+    {
+     "name": "fix",
+     "value": "\\(\\tau_f = 1\\)"
+    }
+   ],
+   "voice_ar": "رَقْمٌ هَيْدْرُوجِينِيٌّ أَقَلُّ مِنْ سَبْعَةٍ… فَهَلِ الحَمْضُ قَوِيٌّ؟",
+   "voice_en": "A pH below seven... so is the acid strong?",
+   "caption_ar": "أقل من 7 يعني قوي؟",
+   "caption_en": "Below 7 means strong?",
+   "source_ids": [
+    "v2/brain/misconceptions/chem.json#MC-CHEM-036"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "الحمض القوي: \\(\\tau_f = 1\\)"
+     },
+     {
+      "name": "highlight",
+      "value": "\\(\\tau_f = 1\\)"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "الحَمْضُ القَوِيُّ يَتَفَاعَلُ تَمَامًا مَعَ المَاءِ. إِذَنْ نِسْبَةُ التَّقَدُّمِ النِّهَائِيِّ تُسَاوِي وَاحِدًا.",
+    "voice_en": "A strong acid reacts completely with water. So the final progress rate equals one.",
+    "caption_ar": "الحمض القوي: النسبة تساوي 1",
+    "caption_en": "Strong acid: the rate equals 1",
+    "source_ids": [
+     "v2/brain/chem_ch02.json#skill_cards/C-EQ-03",
+     "v2/brain/misconceptions/chem.json#MC-CHEM-036"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "pH وحده || لا يكفي || قارنوا بـ c"
+     },
+     {
+      "name": "accent",
+      "value": "لا يكفي"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "الرَّقْمُ الهَيْدْرُوجِينِيُّ وَحْدَهُ لَا يَكْفِي. قَارِنُوا تَرْكِيزَ شَوَارِدِ الهَيْدْرُونِيُومِ بِتَرْكِيزِ الحَمْضِ.",
+    "voice_en": "The pH alone is not enough. Compare the concentration of hydronium ions with the concentration of the acid.",
+    "caption_ar": "pH وحده لا يكفي",
+    "caption_en": "pH alone is not enough",
+    "source_ids": [
+     "v2/brain/chem_ch02.json#skill_cards/C-EQ-03",
+     "v2/brain/misconceptions/chem.json#MC-CHEM-036"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "\\(\\tau_f < 1\\): حمض قوي"
+     },
+     {
+      "name": "right",
+      "value": "\\(\\tau_f < 1\\): حمض ضعيف"
+     },
+     {
+      "name": "cross_out",
+      "value": "حمض قوي"
+     },
+     {
+      "name": "fix",
+      "value": "حمض ضعيف"
+     }
+    ],
+    "voice_ar": "وَلَا تَخْلِطُوا: نِسْبَةٌ أَقَلُّ مِنْ وَاحِدٍ تَعْنِي حَمْضًا ضَعِيفًا، لَا قَوِيًّا.",
+    "voice_en": "And do not mix them up: a rate below one means a weak acid, not a strong one.",
+    "caption_ar": "أقل من 1: حمض ضعيف",
+    "caption_en": "Below 1: weak acid",
+    "source_ids": [
+     "v2/brain/misconceptions/chem.json#MC-CHEM-036",
+     "v2/brain/chem_ch02.json#skill_cards/C-EQ-03"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "\\(c = 0{,}01\\,\\mathrm{mol/L}\\)، \\(\\mathrm{pH} = 3{,}4\\)"
+     },
+     {
+      "name": "highlight",
+      "value": "\\(\\mathrm{pH} = 3{,}4\\)"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: التَّرْكِيزُ صِفْر فَاصِل صِفْر وَاحِد مُول فِي اللِّتْر، وَالرَّقْمُ الهَيْدْرُوجِينِيُّ ثَلَاثَة فَاصِل أَرْبَعَة.",
+    "voice_en": "Example: the concentration is 0.01 mol per litre, and the pH is 3.4.",
+    "caption_ar": "مثال من الدرس",
+    "caption_en": "Example from the lesson",
+    "source_ids": [
+     "v2/brain/chem_ch02.json#skill_cards/C-EQ-03"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "0,04 || أقل من 1 || حمض ضعيف"
+     },
+     {
+      "name": "accent",
+      "value": "حمض ضعيف"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "نَحْسُبُ: النِّسْبَةُ صِفْر فَاصِل صِفْر أَرْبَعَة، أَقَلُّ مِنْ وَاحِدٍ. إِذَنِ الحَمْضُ ضَعِيفٌ.",
+    "voice_en": "We calculate: the rate is 0.04, less than one. So the acid is weak.",
+    "caption_ar": "0,04: حمض ضعيف",
+    "caption_en": "0.04: a weak acid",
+    "source_ids": [
+     "v2/brain/chem_ch02.json#skill_cards/C-EQ-03"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِتَتَعَلَّمُوا أَكْثَرَ.",
+   "voice_en": "Follow Fhemt to learn more.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/brain/misconceptions/chem.json#MC-CHEM-036",
+   "v2/brain/chem_ch02.json#skill_cards/C-EQ-03"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "10^(-3.4) is about 4.0e-4",
+    "lhs": "Float(10)**Float(-3.4)",
+    "rhs": "Float(0.0004)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 1e-05
+   },
+   {
+    "claim_en": "tau_f = 10^(-3.4)/0.01 is about 0.04",
+    "lhs": "Float(10)**Float(-3.4)/Float(0.01)",
+    "rhs": "Float(0.04)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005
+   }
+  ],
+  "not_sourced": [
+   "The Arabic terms «الرقم الهيدروجيني» (for pH) and «شوارد الهيدرونيوم» (for H3O+) used in the voice are not in the pronunciation file or the pack; they need a native check."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 72,
+  "est_seconds": 31,
+  "declared_seconds": 34,
+  "styles_used": [
+   "kinetic",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "10^(-3.4) is about 4.0e-4",
+    "lhs": "Float(10)**Float(-3.4)",
+    "rhs": "Float(0.0004)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 1e-05,
+    "result": {
+     "ok": true,
+     "how": "tolerance 1e-05 (|diff| = 1.89e-06)",
+     "lhs": "0.000398107170553497",
+     "rhs": "0.000400000000000000"
+    }
+   },
+   {
+    "claim_en": "tau_f = 10^(-3.4)/0.01 is about 0.04",
+    "lhs": "Float(10)**Float(-3.4)/Float(0.01)",
+    "rhs": "Float(0.04)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.005 (|diff| = 0.000189)",
+     "lhs": "0.0398107170553497",
+     "rhs": "0.0400000000000000"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3940,
+  "output_tokens": 7370,
+  "output_tokens_details": {
+   "thinking_tokens": 4682
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.041442,
+ "batch_price": true,
+ "fails": []
+}

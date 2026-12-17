@@ -1,0 +1,456 @@
+{
+ "id": "KEY-3003-C-EQ-10",
+ "job": {
+  "id": "KEY-3003-C-EQ-10",
+  "kind": "key_idea",
+  "subject": "chem",
+  "batch": "v2/chem_ch02",
+  "module": "3003",
+  "chapter": "chapter_02",
+  "also_modules": [
+   "3013"
+  ],
+  "skill": "C-EQ-10",
+  "bac_count": 89,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "whiteboard"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "المعايرة حمض-أساس: علاقة التكافؤ",
+   "en": "Acid-base titration: the equivalence relation"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "whiteboard"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "c_a V_a = c_b V_{bE}"
+    },
+    {
+     "name": "to",
+     "value": "c_a = \\frac{c_b V_{bE}}{V_a}"
+    },
+    {
+     "name": "accent",
+     "value": "c_a"
+    }
+   ],
+   "voice_ar": "هَلْ تَعْرِفُونَ كَيْفَ نَجِدُ تَرْكِيزَ الحَمْضِ المَجْهُولِ؟",
+   "voice_en": "Do you know how we find the unknown concentration of the acid?",
+   "caption_ar": "كيف نجد تركيز الحمض؟",
+   "caption_en": "How do we find the acid's concentration?",
+   "source_ids": [
+    "v2/brain/chem_ch02.json#skill_cards/C-EQ-10"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3003/chapter_02/svg/card_titr.svg"
+     },
+     {
+      "name": "caption",
+      "value": "المعايرة سريعة وتامة"
+     }
+    ],
+    "voice_ar": "تَفَاعُلُ المُعَايَرَةِ بَيْنَ حَمْضٍ وَأَسَاسٍ سَرِيعٌ وَتَامٌّ. فَلْنَنْظُرْ إِلَى عَلَاقَةِ التَّكَافُؤِ.",
+    "voice_en": "The titration reaction between an acid and a base is fast and complete. Let's look at the equivalence relation.",
+    "caption_ar": "تفاعل سريع وتام",
+    "caption_en": "A fast and complete reaction",
+    "source_ids": [
+     "v2/brain/chem_ch02.json#skill_cards/C-EQ-10"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "c_a V_a = c_b V_{bE}"
+     },
+     {
+      "name": "term",
+      "value": "V_a"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "c_a = \\frac{c_b V_{bE}}{V_a}"
+     }
+    ],
+    "voice_ar": "عِنْدَ التَّكَافُؤِ: سِي أَ فِي أَ يُسَاوِي سِي بِي فِي بِي إِي. اُكْتُبُوا هَذِهِ العَلَاقَةَ قَبْلَ أَيِّ حِسَابٍ.",
+    "voice_en": "At equivalence: c_a V_a equals c_b V_bE. Write this relation before any calculation.",
+    "caption_ar": "علاقة التكافؤ أولا",
+    "caption_en": "The equivalence relation first",
+    "source_ids": [
+     "v2/brain/chem_ch02.json#skill_cards/C-EQ-10"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "قلب العلاقة: \\(c_a = c_b V_a / V_{bE}\\)"
+     },
+     {
+      "name": "right",
+      "value": "الصحيح: \\(c_a V_a = c_b V_{bE}\\)"
+     },
+     {
+      "name": "cross_out",
+      "value": "\\(c_a = c_b V_a / V_{bE}\\)"
+     },
+     {
+      "name": "fix",
+      "value": "\\(c_a V_a = c_b V_{bE}\\)"
+     }
+    ],
+    "voice_ar": "خَطَأٌ شَائِعٌ: قَلْبُ العَلَاقَةِ أَوِ الضَّرْبُ فِي اثْنَيْنِ. الصَّحِيحُ لِحَمْضٍ أُحَادِيٍّ:",
+    "voice_en": "A common mistake: inverting the relation or multiplying by two. The correct one for a monoacid:",
+    "caption_ar": "لا تقلبوا العلاقة",
+    "caption_en": "Don't invert the relation",
+    "source_ids": [
+     "v2/brain/misconceptions/chem.json#MC-CHEM-052"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "V_a = 20 mL، c_b = 0,02 mol/L، V_bE = 22 mL"
+     },
+     {
+      "name": "highlight",
+      "value": "c_b = 0,02 mol/L"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: حَجْمُ الحَمْضِ عِشْرُونَ مِيلِي لِتْر، وَتَرْكِيزُ الصُّودَا صِفْر فَاصِل صِفْر اثْنَان مُول فِي اللِّتْر.",
+    "voice_en": "Example: the acid volume is twenty mL, and the NaOH concentration is zero point zero two mol/L.",
+    "caption_ar": "معطيات المثال",
+    "caption_en": "The example's data",
+    "source_ids": [
+     "v2/brain/chem_ch02.json#skill_cards/C-EQ-10"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "c_a = \\frac{c_b V_{bE}}{V_a}"
+     },
+     {
+      "name": "to",
+      "value": "c_a = \\frac{0{,}02 \\times 22}{20}"
+     },
+     {
+      "name": "accent",
+      "value": "0{,}02 \\times 22"
+     }
+    ],
+    "voice_ar": "وَحَجْمُ التَّكَافُؤِ اثْنَانِ وَعِشْرُونَ مِيلِي لِتْر. نُعَوِّضُ: صِفْر فَاصِل صِفْر اثْنَان ضَرْب اثْنَيْنِ وَعِشْرِينَ عَلَى عِشْرِينَ.",
+    "voice_en": "The equivalence volume is twenty-two mL. We substitute: zero point zero two times twenty-two over twenty.",
+    "caption_ar": "نعوض في العلاقة",
+    "caption_en": "Substitute in the relation",
+    "source_ids": [
+     "v2/brain/chem_ch02.json#skill_cards/C-EQ-10"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "النتيجة: c_a = 2,2×10⁻² mol/L"
+     },
+     {
+      "name": "highlight",
+      "value": "2,2×10⁻² mol/L"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "النَّتِيجَةُ: سِي أَ يُسَاوِي اثْنَانِ فَاصِل اثْنَانِ ضَرْب عَشَرَةٍ أُسْ نَاقِص اثْنَيْنِ مُول فِي اللِّتْر.",
+    "voice_en": "The result: c_a equals two point two times ten to the minus two mol/L.",
+    "caption_ar": "c_a = 2,2×10⁻² mol/L",
+    "caption_en": "c_a = 2.2×10⁻² mol/L",
+    "source_ids": [
+     "v2/brain/chem_ch02.json#skill_cards/C-EQ-10"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "pH التكافؤ = 7 في كل معايرة"
+     },
+     {
+      "name": "right",
+      "value": "حمض ضعيف: pH التكافؤ > 7"
+     },
+     {
+      "name": "cross_out",
+      "value": "= 7 في كل معايرة"
+     },
+     {
+      "name": "fix",
+      "value": "> 7"
+     }
+    ],
+    "voice_ar": "فَخٌّ آخَرُ: لَيْسَ بِي هَاشْ التَّكَافُؤِ سَبْعَةً فِي كُلِّ مُعَايَرَةٍ. لِحَمْضٍ ضَعِيفٍ يَكُونُ أَكْبَرَ مِنْ سَبْعَةٍ.",
+    "voice_en": "Another trap: pH at equivalence is not seven in every titration. For a weak acid it is greater than seven.",
+    "caption_ar": "ليس دائما 7",
+    "caption_en": "Not always 7",
+    "source_ids": [
+     "v2/brain/misconceptions/chem.json#MC-CHEM-054"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3003/chapter_02/svg/fig_titr.svg"
+     },
+     {
+      "name": "caption",
+      "value": "نصف التكافؤ"
+     }
+    ],
+    "voice_ar": "قَوِيٌّ مَعَ قَوِيٍّ: بِي هَاشْ التَّكَافُؤِ سَبْعَةٌ. وَلِحَمْضٍ ضَعِيفٍ، عِنْدَ نِصْفِ التَّكَافُؤِ: بِي هَاشْ يُسَاوِي بِي كَا أَ.",
+    "voice_en": "Strong with strong: pH at equivalence is seven. For a weak acid, at half-equivalence: pH equals pKa.",
+    "caption_ar": "عند نصف التكافؤ: pH = pKa",
+    "caption_en": "At half-equivalence: pH = pKa",
+    "source_ids": [
+     "v2/brain/chem_ch02.json#skill_cards/C-EQ-10",
+     "v2/brain/misconceptions/chem.json#MC-CHEM-054",
+     "v2/brain/misconceptions/chem.json#MC-CHEM-055"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "89 سؤالا في فهرسنا للبكالوريا (2008-2026)"
+     },
+     {
+      "name": "highlight",
+      "value": "89 سؤالا"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "فِي فِهْرِسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ، تِسْعَةٌ وَثَمَانُونَ سُؤَالًا مُقَيَّمًا يَسْتَعْمِلُ هَذِهِ المَهَارَةَ، فِي خَمْسَ عَشْرَةَ سَنَةً مُخْتَلِفَةً.",
+    "voice_en": "In our index of real bac papers, 89 scored questions use this skill, in 15 different years.",
+    "caption_ar": "89 سؤالا في 15 سنة",
+    "caption_en": "89 questions in 15 years",
+    "source_ids": [
+     "v2/brain/chem/bac_steps.json#3003/count/C-EQ-10"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "v2/brain/chem_ch02.json#skill_cards/C-EQ-10"
+   ]
+  },
+  "source_ids": [
+   "v2/out/3003/chapter_02/source.json#chapter.title",
+   "v2/brain/chem_ch02.json#skill_cards/C-EQ-10",
+   "v2/brain/misconceptions/chem.json#MC-CHEM-052",
+   "v2/brain/misconceptions/chem.json#MC-CHEM-054",
+   "v2/brain/misconceptions/chem.json#MC-CHEM-055",
+   "v2/brain/chem/bac_steps.json#3003/count/C-EQ-10"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "From c_a·V_a = c_b·V_bE, c_a = c_b·V_bE/V_a (multiplying back by V_a gives c_b·V_bE)",
+    "lhs": "(cb*VbE/Va)*Va",
+    "rhs": "cb*VbE",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The inverted relation c_b·V_a/V_bE is NOT the same as c_b·V_bE/V_a",
+    "lhs": "cb*Va/VbE",
+    "rhs": "cb*VbE/Va",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "c_a = 0.02 × 22 / 20 = 0.022 = 2.2×10^-2 mol/L",
+    "lhs": "Rational(2,100)*22/20",
+    "rhs": "Rational(22,1000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2.2×10^-2 equals 0.022",
+    "lhs": "Float(2.2)*Rational(1,100)",
+    "rhs": "Float(0.022)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.0001
+   }
+  ],
+  "not_sourced": [
+   "How to find the equivalence point with parallel tangents or the peak of dpH/dV was left out for length",
+   "The titration reaction equation HA + HO- = A- + H2O (MC-CHEM-053) was left out for length"
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 151,
+  "est_seconds": 66,
+  "declared_seconds": 72,
+  "styles_used": [
+   "math_motion",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "From c_a·V_a = c_b·V_bE, c_a = c_b·V_bE/V_a (multiplying back by V_a gives c_b·V_bE)",
+    "lhs": "(cb*VbE/Va)*Va",
+    "rhs": "cb*VbE",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "VbE*cb",
+     "rhs": "VbE*cb"
+    }
+   },
+   {
+    "claim_en": "The inverted relation c_b·V_a/V_bE is NOT the same as c_b·V_bE/V_a",
+    "lhs": "cb*Va/VbE",
+    "rhs": "cb*VbE/Va",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "Va*cb/VbE",
+     "rhs": "VbE*cb/Va"
+    }
+   },
+   {
+    "claim_en": "c_a = 0.02 × 22 / 20 = 0.022 = 2.2×10^-2 mol/L",
+    "lhs": "Rational(2,100)*22/20",
+    "rhs": "Rational(22,1000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "11/500",
+     "rhs": "11/500"
+    }
+   },
+   {
+    "claim_en": "2.2×10^-2 equals 0.022",
+    "lhs": "Float(2.2)*Rational(1,100)",
+    "rhs": "Float(0.022)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.0001,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.0001 (|diff| = 3.47e-18)",
+     "lhs": "0.0220000000000000",
+     "rhs": "0.0220000000000000"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3999,
+  "output_tokens": 12917,
+  "output_tokens_details": {
+   "thinking_tokens": 8362
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.069236,
+ "batch_price": true
+}

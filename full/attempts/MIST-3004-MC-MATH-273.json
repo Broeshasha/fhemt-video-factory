@@ -1,0 +1,377 @@
+{
+ "id": "MIST-3004-MC-MATH-273",
+ "job": {
+  "id": "MIST-3004-MC-MATH-273",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "v2/math_trans",
+  "module": "3004",
+  "chapter": "chapter_09",
+  "also_modules": [
+   "3014"
+  ],
+  "misconception": "MC-MATH-273",
+  "quiz_options_using_it": 31,
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: مركز التحويل z′ = az + b",
+   "en": "Common mistake: the centre of z′ = az + b"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "المركز: ω = b"
+    },
+    {
+     "name": "right",
+     "value": "المركز: ω = b/(1 − a)"
+    },
+    {
+     "name": "cross_out",
+     "value": "ω = b"
+    },
+    {
+     "name": "fix",
+     "value": "b/(1 − a)"
+    }
+   ],
+   "voice_ar": "هَلْ تَحْسُبُونَ المَرْكَزَ بِهَذِهِ الطَّرِيقَةِ؟ هَذَا فَخٌّ كَلَاسِيكِيٌّ.",
+   "voice_en": "Do you compute the centre this way? This is a classic trap.",
+   "caption_ar": "فخ كلاسيكي في المركز",
+   "caption_en": "A classic trap with the centre",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-273"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 4,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "المركز || النقطة الصامدة || ω = aω + b"
+     },
+     {
+      "name": "accent",
+      "value": "النقطة الصامدة"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "المَرْكَزُ هُوَ النُّقْطَةُ الصَّامِدَةُ. صُورَتُهَا هِيَ نَفْسُهَا.",
+    "voice_en": "The centre is the fixed point. Its image is itself.",
+    "caption_ar": "المركز هو النقطة الصامدة",
+    "caption_en": "The centre is the fixed point",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-273"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\omega = a\\omega + b"
+     },
+     {
+      "name": "to",
+      "value": "\\omega = \\frac{b}{1-a}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{b}{1-a}"
+     }
+    ],
+    "voice_ar": "أُومِيغَا يُسَاوِي أَ ضَرْبِ أُومِيغَا زَائِدٍ بِي. إِذَنْ أُومِيغَا يُسَاوِي بِي عَلَى وَاحِدٍ نَاقِصِ أَ.",
+    "voice_en": "omega equals a times omega plus b. So omega equals b over one minus a.",
+    "caption_ar": "نحل المعادلة لنجد المركز",
+    "caption_en": "We solve the equation to find the centre",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-273",
+     "v2/brain/math_trans.json#skill_cards/M-TRF-04"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "ω = 6"
+     },
+     {
+      "name": "right",
+      "value": "ω = 6/(1 − (−2)) = 2"
+     },
+     {
+      "name": "cross_out",
+      "value": "6"
+     },
+     {
+      "name": "fix",
+      "value": "= 2"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: أَ يُسَاوِي سَالِبَ اثْنَيْنِ، وَبِي يُسَاوِي سِتَّةً. الخَطَأُ أَنْ نَقُولَ: المَرْكَزُ سِتَّةٌ.",
+    "voice_en": "Example: a equals minus two and b equals six. The mistake is to say: the centre is six.",
+    "caption_ar": "الخطأ: أخذ b مباشرة",
+    "caption_en": "The mistake: taking b directly",
+    "source_ids": [
+     "v2/out/3004/chapter_09/extras.json#q_002",
+     "v2/brain/misconceptions/math.json#MC-MATH-273"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\frac{6}{1-(-2)}"
+     },
+     {
+      "name": "to",
+      "value": "\\frac{6}{3} = 2"
+     },
+     {
+      "name": "accent",
+      "value": "2"
+     }
+    ],
+    "voice_ar": "نَحْسُبُ: سِتَّةٌ عَلَى وَاحِدٍ نَاقِصِ سَالِبِ اثْنَيْنِ. أَيْ سِتَّةٌ عَلَى ثَلَاثَةٍ، فَالنَّاتِجُ اثْنَانِ.",
+    "voice_en": "We compute: six over one minus minus two. That is six over three, so the result is two.",
+    "caption_ar": "النتيجة: المركز 2",
+    "caption_en": "Result: the centre is 2",
+    "source_ids": [
+     "v2/out/3004/chapter_09/extras.json#q_002"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "−2 × 2 + 6 = 2 || المركز = 2"
+     },
+     {
+      "name": "accent",
+      "value": "المركز = 2"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "لِنَتَحَقَّقْ: سَالِبُ اثْنَيْنِ ضَرْبُ اثْنَيْنِ زَائِدُ سِتَّةٍ يُسَاوِي اثْنَيْنِ. المَرْكَزُ اثْنَانِ.",
+    "voice_en": "Let's check: minus two times two plus six equals two. The centre is two.",
+    "caption_ar": "نتحقق: الصورة هي نفسها",
+    "caption_en": "Check: the image is itself",
+    "source_ids": [
+     "v2/out/3004/chapter_09/extras.json#q_002",
+     "v2/brain/misconceptions/math.json#MC-MATH-273"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِتَتَعَلَّمُوا أَخْطَاءً شَائِعَةً أُخْرَى، خُطْوَةً بِخُطْوَةٍ.",
+   "voice_en": "Follow Fhemt to learn other common mistakes, step by step.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_09/source.json#chapter.title",
+   "v2/brain/misconceptions/math.json#MC-MATH-273",
+   "v2/brain/math_trans.json#skill_cards/M-TRF-04",
+   "v2/out/3004/chapter_09/extras.json#q_002"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The fixed point b/(1 - a) satisfies omega = a*omega + b",
+    "lhs": "b/(1 - a)",
+    "rhs": "a*(b/(1 - a)) + b",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "For a = -2, b = 6 the centre is 6/(1 - (-2)) = 2",
+    "lhs": "6/(1 - (-2))",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "6/3 = 2",
+    "lhs": "Rational(6,3)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Check: -2*2 + 6 = 2 (2 is fixed)",
+    "lhs": "-2*2 + 6",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong answer (centre = b = 6) is not the true centre 2",
+    "lhs": "6",
+    "rhs": "6/(1 - (-2))",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 75,
+  "est_seconds": 33,
+  "declared_seconds": 36,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The fixed point b/(1 - a) satisfies omega = a*omega + b",
+    "lhs": "b/(1 - a)",
+    "rhs": "a*(b/(1 - a)) + b",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "b/(1 - a)",
+     "rhs": "a*b/(1 - a) + b"
+    }
+   },
+   {
+    "claim_en": "For a = -2, b = 6 the centre is 6/(1 - (-2)) = 2",
+    "lhs": "6/(1 - (-2))",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "6/3 = 2",
+    "lhs": "Rational(6,3)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "Check: -2*2 + 6 = 2 (2 is fixed)",
+    "lhs": "-2*2 + 6",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "The wrong answer (centre = b = 6) is not the true centre 2",
+    "lhs": "6",
+    "rhs": "6/(1 - (-2))",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 4)",
+     "lhs": "6",
+     "rhs": "2"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3254,
+  "output_tokens": 6620,
+  "output_tokens_details": {
+   "thinking_tokens": 3891
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.037006,
+ "batch_price": true,
+ "fails": []
+}

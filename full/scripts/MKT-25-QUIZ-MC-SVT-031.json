@@ -1,0 +1,190 @@
+{
+ "id": "MKT-25-QUIZ-MC-SVT-031",
+ "job": {
+  "id": "MKT-25-QUIZ-MC-SVT-031",
+  "kind": "mkt_quiz",
+  "subject": "svt",
+  "batch": "v2/svt_m02",
+  "module": "3011",
+  "chapter": "chapter_02",
+  "misconception": "MC-SVT-031",
+  "styles": [
+   "quiz",
+   "kinetic",
+   "big_numbers"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   15,
+   45
+  ]
+ },
+ "model": "claude-code (written in session, no API)",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "أين يؤثر المضاد الحيوي؟",
+   "en": "Where does the antibiotic act?"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "quiz",
+   "kinetic",
+   "big_numbers"
+  ],
+  "hook": {
+   "seconds": 7,
+   "template": "quiz.countdown",
+   "params": [
+    {
+     "name": "question",
+     "value": "مع المضاد الحيوي الماكروليد: إدماج اليوريدين المشع يرتفع إلى 70% وإدماج الأحماض الأمينية المشعة يبقى أقل من 10%. مستوى التأثير؟"
+    },
+    {
+     "name": "option_a",
+     "value": "تضاعف الحمض النووي"
+    },
+    {
+     "name": "option_b",
+     "value": "الترجمة"
+    },
+    {
+     "name": "option_c",
+     "value": "الاستنساخ"
+    },
+    {
+     "name": "correct",
+     "value": "b"
+    },
+    {
+     "name": "timer_s",
+     "value": "5"
+    }
+   ],
+   "voice_ar": "لُغْزٌ صَغِيرٌ مِنْ دَاخِلِ الخَلِيَّةِ: مَعَ هَذَا المُضَادِّ الحَيَوِيِّ، أَيْنَ يَقَعُ التَّأْثِيرُ؟ فَكِّرُوا قَلِيلًا.",
+   "voice_en": "A small puzzle from inside the cell: with this antibiotic, where is the effect? Think for a moment.",
+   "caption_ar": "أين يؤثر الماكروليد؟",
+   "caption_en": "Where does macrolide act?",
+   "source_ids": [
+    "v2/out/3011/chapter_02/extras.json#q_013"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "quiz.reveal",
+    "params": [
+     {
+      "name": "correct",
+      "value": "b"
+     },
+     {
+      "name": "why",
+      "value": "اليوريدين يُدمج: الاستنساخ سليم، والترجمة متوقفة"
+     }
+    ],
+    "voice_ar": "الجَوَابُ: التَّرْجَمَةُ. اليُورِيدِينُ يُدْمَجُ، إِذَنِ الِاسْتِنْسَاخُ سَلِيمٌ. أَمَّا الأَحْمَاضُ الأَمِينِيَّةُ فَيَبْقَى إِدْمَاجُهَا ضَعِيفًا.",
+    "voice_en": "The answer: translation. Uridine is built in, so transcription is intact. But amino-acid incorporation stays low.",
+    "caption_ar": "الجواب: الترجمة",
+    "caption_en": "The answer: translation",
+    "source_ids": [
+     "v2/out/3011/chapter_02/extras.json#q_013"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "أي منحنى ينخفض؟ || ومتى؟"
+     },
+     {
+      "name": "accent",
+      "value": "أي منحنى ينخفض؟"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "فَخٌّ مَعْرُوفٌ: رَبْطُ المُثَبِّطِ بِالخُطْوَةِ الخَطَأِ. المَرْحَلَةُ المُثَبَّطَةُ هِيَ الَّتِي يَنْخَفِضُ مُنْحَنَاهَا.",
+    "voice_en": "A common trap: linking the inhibitor to the wrong step. The inhibited stage is the one whose curve falls.",
+    "caption_ar": "المرحلة المثبطة: منحناها ينخفض",
+    "caption_en": "Inhibited stage: its curve falls",
+    "source_ids": [
+     "v2/brain/misconceptions/svt.json#MC-SVT-031",
+     "v2/brain/svt_m02.json#skill_cards/S-PROT-07"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "big_numbers.count_up",
+    "params": [
+     {
+      "name": "value",
+      "value": "29"
+     },
+     {
+      "name": "label",
+      "value": "سؤالا منقطا يستعمل هذه المهارة"
+     }
+    ],
+    "voice_ar": "وَفِي فِهْرِسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ: تِسْعَةٌ وَعِشْرُونَ سُؤَالًا مُنَقَّطًا تَسْتَعْمِلُ هَذِهِ المَهَارَةَ.",
+    "voice_en": "And in our index of real bac papers: 29 scored questions use this skill.",
+    "caption_ar": "29 سؤالا في فهرسنا",
+    "caption_en": "29 questions in our index",
+    "source_ids": [
+     "v2/brain/svt/bac_steps.json#3011/count/S-PROT-07"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "google_play"
+    },
+    {
+     "name": "line",
+     "value": "عيشوا لحظة الفهم مع فهمت"
+    }
+   ],
+   "voice_ar": "وَعِيشُوا لَحْظَةَ الفَهْمِ مَعَ فْهِمْتْ عَلَى جُوجُل بْلَاي.",
+   "voice_en": "And live the moment of understanding with Fhemt on Google Play.",
+   "caption_ar": "عيشوا لحظة الفهم مع فهمت",
+   "caption_en": "Live the click of understanding with Fhemt",
+   "source_ids": [
+    "v2/brain/svt_m02.json#skill_cards/S-PROT-07"
+   ]
+  },
+  "source_ids": [
+   "v2/brain/misconceptions/svt.json#MC-SVT-031",
+   "v2/brain/svt_m02.json#skill_cards/S-PROT-07",
+   "v2/out/3011/chapter_02/extras.json#q_013",
+   "v2/brain/svt/bac_steps.json#3011/count/S-PROT-07"
+  ],
+  "math_checks": [],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 59,
+  "est_seconds": 26,
+  "declared_seconds": 33,
+  "styles_used": [
+   "big_numbers",
+   "kinetic",
+   "quiz"
+  ],
+  "sympy": []
+ },
+ "usage": {},
+ "cost_usd": 0.0,
+ "batch_price": false
+}

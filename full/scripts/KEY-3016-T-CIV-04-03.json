@@ -1,0 +1,487 @@
+{
+ "id": "KEY-3016-T-CIV-04-03",
+ "job": {
+  "id": "KEY-3016-T-CIV-04-03",
+  "kind": "key_idea",
+  "subject": "tech",
+  "batch": "tm/civ_ch04",
+  "module": "3016",
+  "chapter": "chapter_04",
+  "also_modules": [],
+  "skill": "T-CIV-04-03",
+  "bac_count": 0,
+  "styles": [
+   "whiteboard",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "رسم منحنيي الجهد القاطع وعزم الانحناء",
+   "en": "Drawing the shear force and bending moment diagrams"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "whiteboard",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 5,
+   "template": "whiteboard.marker_highlight",
+   "params": [
+    {
+     "name": "text",
+     "value": "كيف نرسم منحنيي T و Mf؟"
+    },
+    {
+     "name": "highlight",
+     "value": "T و Mf"
+    },
+    {
+     "name": "mark",
+     "value": "circle"
+    }
+   ],
+   "voice_ar": "هَلْ تَعْرِفُونَ كَيْفَ نَرْسُمُ مُنْحَنَيَيِ الجُهْدِ القَاطِعِ وَعَزْمِ الِانْحِنَاءِ؟",
+   "voice_en": "Do you know how to draw the shear force and bending moment diagrams?",
+   "caption_ar": "كيف نرسم المنحنيين؟",
+   "caption_en": "How do we draw the two diagrams?",
+   "source_ids": [
+    "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-03"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3016/chapter_04/svg/civ_ch04_l1_tmf.svg"
+     },
+     {
+      "name": "caption",
+      "value": "نبدأ بالقيم عند حدود المقاطع"
+     }
+    ],
+    "voice_ar": "نَبْدَأُ بِالقِيَمِ عِنْدَ حُدُودِ المَقَاطِعِ، ثُمَّ نَصِلُ بَيْنَهَا حَسَبَ نَوْعِ الحُمُولَةِ.",
+    "voice_en": "We start with the values at the segment ends, then join them according to the type of load.",
+    "caption_ar": "القيم عند حدود المقاطع أولا",
+    "caption_en": "Values at segment ends first",
+    "source_ids": [
+     "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-03"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "بدون حمولة: T ثابت و Mf خطي"
+     },
+     {
+      "name": "highlight",
+      "value": "Mf خطي"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "بِلَا حُمُولَةٍ: الجُهْدُ القَاطِعُ ثَابِتٌ وَعَزْمُ الِانْحِنَاءِ خَطِّيٌّ. وَتَحْتَ قُوَّةٍ مُرَكَّزَةٍ: قَفْزَةٌ وَزَاوِيَةٌ.",
+    "voice_en": "With no load: the shear force is constant and the bending moment is linear. Under a point load: a jump and a corner.",
+    "caption_ar": "بدون حمولة: T ثابت و Mf خطي",
+    "caption_en": "No load: T constant, Mf linear",
+    "source_ids": [
+     "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-03"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "تحت q: T منحنى أو أفقي"
+     },
+     {
+      "name": "right",
+      "value": "تحت q: T مستقيم ميله −q"
+     },
+     {
+      "name": "cross_out",
+      "value": "منحنى أو أفقي"
+     },
+     {
+      "name": "fix",
+      "value": "مستقيم ميله −q"
+     }
+    ],
+    "voice_ar": "فَخٌّ شَائِعٌ: رَسْمُ الجُهْدِ القَاطِعِ مُنْحَنِيًا أَوْ أُفُقِيًّا تَحْتَ حُمُولَةٍ مُوَزَّعَةٍ مُنْتَظِمَةٍ. الصَّوَابُ: مُسْتَقِيمٌ مَيْلُهُ يُسَاوِي سَالِبَ الحُمُولَةِ.",
+    "voice_en": "A classic trap: drawing the shear force curved or flat under a uniform distributed load. The right way: a straight line whose slope equals minus the load.",
+    "caption_ar": "تحت q يكون T مستقيما",
+    "caption_en": "Under q, T is a straight line",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0012",
+     "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-03"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "قوة P = 12 kN عند 2 m من A، رافدة 6 m"
+     },
+     {
+      "name": "highlight",
+      "value": "12 kN"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: قُوَّةٌ مُرَكَّزَةٌ مِقْدَارُهَا اِثْنَا عَشَرَ كِيلُو نِيُوتِنْ، عَلَى بُعْدِ مِتْرَيْنِ مِنَ النُّقْطَةِ أَ، فِي رَافِدَةٍ طُولُهَا سِتَّةُ أَمْتَارٍ.",
+    "voice_en": "Example: a point load of 12 kN, 2 m from point A, on a beam 6 m long.",
+    "caption_ar": "مثال: قوة مركزة على رافدة",
+    "caption_en": "Example: a point load on a beam",
+    "source_ids": [
+     "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-03"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "T = 8 kN حتى B"
+     },
+     {
+      "name": "right",
+      "value": "T = 8 kN ثم T = −4 kN"
+     },
+     {
+      "name": "cross_out",
+      "value": "حتى B"
+     },
+     {
+      "name": "fix",
+      "value": "T = −4 kN"
+     }
+    ],
+    "voice_ar": "الجُهْدُ القَاطِعُ ثَمَانِيَةُ كِيلُو نِيُوتِنْ عَلَى المَجَالِ الأَوَّلِ. ثُمَّ يَقْفِزُ بِاثْنَيْ عَشَرَ، فَيُصْبِحُ سَالِبَ أَرْبَعَةٍ.",
+    "voice_en": "The shear force is 8 kN on the first interval. Then it jumps by 12 and becomes minus 4.",
+    "caption_ar": "قفزة T تساوي القوة بالضبط",
+    "caption_en": "The jump in T equals the load exactly",
+    "source_ids": [
+     "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-03",
+     "tm/brain/misconceptions/tech.json#MC-TECH-0013"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "Mf: 0 ثم 16 kN.m ثم 0 عند B"
+     },
+     {
+      "name": "highlight",
+      "value": "16 kN.m"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "عَزْمُ الِانْحِنَاءِ خَطِّيٌّ: صِفْرٌ، ثُمَّ سِتَّةَ عَشَرَ كِيلُو نِيُوتِنْ مِتْرٍ تَحْتَ القُوَّةِ، ثُمَّ صِفْرٌ عِنْدَ المُسْنَدِ الطَّرَفِيِّ.",
+    "voice_en": "The bending moment is linear: zero, then 16 kN.m under the load, then zero at the end support.",
+    "caption_ar": "Mf: مثلث قمته 16 kN.m",
+    "caption_en": "Mf: a triangle peaking at 16 kN.m",
+    "source_ids": [
+     "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-03",
+     "tm/brain/misconceptions/tech.json#MC-TECH-0014"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "بكالوريا 2022 - دورة جوان - تقني رياضي هندسة مدنية"
+     },
+     {
+      "name": "question",
+      "value": "ارسم المنحنيات البيانية للجهد القاطع T(x) وعزم الانحناء Mf(x) على طول الرافدة."
+     }
+    ],
+    "voice_ar": "وَهَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، سَنَةَ أَلْفَيْنِ وَاثْنَتَيْنِ وَعِشْرِينَ: اُرْسُمُوا مُنْحَنَيَيِ الجُهْدِ القَاطِعِ وَعَزْمِ الِانْحِنَاءِ.",
+    "voice_en": "And this is a real Bac question, 2022: draw the shear force and bending moment diagrams.",
+    "caption_ar": "سؤال حقيقي من البكالوريا 2022",
+    "caption_en": "A real Bac 2022 question",
+    "source_ids": [
+     "tm/out/3016/chapter_04/practice.json#p_r01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "رسم المنحنيين"
+     },
+     {
+      "name": "points",
+      "value": "1.75"
+     }
+    ],
+    "voice_ar": "رَسْمُ المُنْحَنَيَيْنِ فِي هَذَا السُّؤَالِ يُقَدَّرُ بِوَاحِدٍ فَاصِل خَمْسَةٍ وَسَبْعِينَ نُقْطَةً.",
+    "voice_en": "Drawing the two diagrams in this question is worth 1.75 points.",
+    "caption_ar": "رسم المنحنيين: 1.75 نقطة",
+    "caption_en": "Drawing the two diagrams: 1.75 points",
+    "source_ids": [
+     "tm/out/3016/chapter_04/practice.json#p_r01"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-03",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0012",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0013",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0014",
+   "tm/out/3016/chapter_04/practice.json#p_r01"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Under a uniform load q the slope of T is minus q",
+    "lhs": "diff(-q*x + C, x)",
+    "rhs": "-q",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Moments about A: 12 kN at 2 m gives VB = 4 kN on a 6 m beam",
+    "lhs": "12*2/6",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "VA + VB equals the load 12 kN, so VA = 8",
+    "lhs": "12 - 4",
+    "rhs": "8",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "T after the jump: 8 minus 12 = -4",
+    "lhs": "8 - 12",
+    "rhs": "-4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version: T stays 8 after the point load (it is not -4)",
+    "lhs": "8",
+    "rhs": "-4",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Mf at x = 2 equals VA times 2 = 16 kN.m",
+    "lhs": "8*2",
+    "rhs": "16",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Mf at B equals zero: 8*6 - 12*4",
+    "lhs": "8*6 - 12*4",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The pack has no bac_fact count, so no count is quoted",
+   "The letter q is not in the pronunciation file, so its name is avoided in the voice and 'the load' is said instead"
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 7 bac_paper.exam_sheet.header 50 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 135,
+  "est_seconds": 59,
+  "declared_seconds": 72,
+  "styles_used": [
+   "bac_paper",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Under a uniform load q the slope of T is minus q",
+    "lhs": "diff(-q*x + C, x)",
+    "rhs": "-q",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-q",
+     "rhs": "-q"
+    }
+   },
+   {
+    "claim_en": "Moments about A: 12 kN at 2 m gives VB = 4 kN on a 6 m beam",
+    "lhs": "12*2/6",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4",
+     "rhs": "4"
+    }
+   },
+   {
+    "claim_en": "VA + VB equals the load 12 kN, so VA = 8",
+    "lhs": "12 - 4",
+    "rhs": "8",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "8",
+     "rhs": "8"
+    }
+   },
+   {
+    "claim_en": "T after the jump: 8 minus 12 = -4",
+    "lhs": "8 - 12",
+    "rhs": "-4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-4",
+     "rhs": "-4"
+    }
+   },
+   {
+    "claim_en": "Wrong version: T stays 8 after the point load (it is not -4)",
+    "lhs": "8",
+    "rhs": "-4",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 12)",
+     "lhs": "8",
+     "rhs": "-4"
+    }
+   },
+   {
+    "claim_en": "Mf at x = 2 equals VA times 2 = 16 kN.m",
+    "lhs": "8*2",
+    "rhs": "16",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "16",
+     "rhs": "16"
+    }
+   },
+   {
+    "claim_en": "Mf at B equals zero: 8*6 - 12*4",
+    "lhs": "8*6 - 12*4",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 8667,
+  "output_tokens": 12519,
+  "output_tokens_details": {
+   "thinking_tokens": 8139
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.071914,
+ "batch_price": true
+}

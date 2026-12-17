@@ -1,0 +1,699 @@
+{
+ "id": "KEY-3004-M-SEQ-09",
+ "job": {
+  "id": "KEY-3004-M-SEQ-09",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch05",
+  "module": "3004",
+  "chapter": "chapter_05",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-SEQ-09",
+  "bac_count": 43,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "المجاميع والجداءات: عُدُّوا الحدود أولا",
+   "en": "Sums and products: count the terms first"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "n - 0"
+    },
+    {
+     "name": "to",
+     "value": "n - 0 + 1"
+    },
+    {
+     "name": "accent",
+     "value": "+ 1"
+    }
+   ],
+   "voice_ar": "كَمْ حَدًّا فِي المَجْمُوعِ؟ اِنْتَبِهُوا إِلَى وَاحِدٍ صَغِيرٍ.",
+   "voice_en": "How many terms are in the sum? Watch out for one small one.",
+   "caption_ar": "كم حدا في المجموع؟",
+   "caption_en": "How many terms in the sum?",
+   "source_ids": [
+    "v2/brain/math_ch05.json#skill_cards/M-SEQ-09",
+    "v2/brain/misconceptions/math.json#MC-MATH-175"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "N = b - a"
+     },
+     {
+      "name": "term",
+      "value": "+1"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "N = b - a + 1"
+     }
+    ],
+    "voice_ar": "عَدَدُ الحُدُودِ يُسَاوِي دَلِيلَ الأَخِيرِ نَاقِصَ دَلِيلِ الأَوَّلِ، زَائِدَ وَاحِدٍ.",
+    "voice_en": "The number of terms equals the last index minus the first index, plus one.",
+    "caption_ar": "عدد الحدود = الأخير − الأول + 1",
+    "caption_en": "Number of terms = last − first + 1",
+    "source_ids": [
+     "v2/brain/math_ch05.json#skill_cards/M-SEQ-09",
+     "v2/brain/misconceptions/math.json#MC-MATH-175"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "S = 2 + 6 + 18 + \\cdots + 2 \\times 3^{5}"
+     },
+     {
+      "name": "to",
+      "value": "S = 2 \\times 3^{0} + 2 \\times 3^{1} + \\cdots + 2 \\times 3^{5}"
+     },
+     {
+      "name": "accent",
+      "value": "3^{0}"
+     }
+    ],
+    "voice_ar": "لِنَحْسِبْ مَجْمُوعًا هَنْدَسِيًّا: اِثْنَانِ زَائِدَ سِتَّةٍ زَائِدَ ثَمَانِيَةَ عَشَرَ، وَهَكَذَا إِلَى اثْنَيْنِ ضَرْبِ ثَلَاثَةٍ أُسْ خَمْسَةٍ.",
+    "voice_en": "Let's compute a geometric sum: 2 + 6 + 18, and so on up to 2 × 3 to the power 5.",
+    "caption_ar": "مجموع هندسي أساسه 3",
+    "caption_en": "A geometric sum with ratio 3",
+    "source_ids": [
+     "v2/brain/math_ch05.json#skill_cards/M-SEQ-09"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "5 − 0 = 5 حدود"
+     },
+     {
+      "name": "right",
+      "value": "5 − 0 + 1 = 6 حدود"
+     },
+     {
+      "name": "cross_out",
+      "value": "5 حدود"
+     },
+     {
+      "name": "fix",
+      "value": "+ 1 = 6 حدود"
+     }
+    ],
+    "voice_ar": "لَكِنْ، كَمْ حَدًّا هُنَا؟ فَخٌّ شَائِعٌ: خَمْسَةٌ نَاقِصَ صِفْرٍ يُسَاوِي خَمْسَةً. هَذَا خَطَأٌ، فَالحُدُودُ سِتَّةٌ.",
+    "voice_en": "But how many terms are here? A common trap: 5 minus 0 equals 5. That is wrong; there are 6 terms.",
+    "caption_ar": "فخ شائع: نسيان + 1",
+    "caption_en": "A common trap: forgetting +1",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-175",
+     "v2/brain/math_ch05.json#skill_cards/M-SEQ-09"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "S = 2 \\times \\frac{1-3^{6}}{1-3}"
+     },
+     {
+      "name": "to",
+      "value": "S = 3^{6} - 1 = 728"
+     },
+     {
+      "name": "accent",
+      "value": "728"
+     }
+    ],
+    "voice_ar": "نُطَبِّقُ قَانُونَ المَجْمُوعِ الهَنْدَسِيِّ. النَّاتِجُ ثَلَاثَةٌ أُسْ سِتَّةٍ نَاقِصَ وَاحِدٍ، أَيْ سَبْعُمِائَةٍ وَثَمَانِيَةٌ وَعِشْرُونَ.",
+    "voice_en": "We apply the geometric-sum formula. The result is 3 to the power 6 minus 1, that is 728.",
+    "caption_ar": "S = 728",
+    "caption_en": "S = 728",
+    "source_ids": [
+     "v2/brain/math_ch05.json#skill_cards/M-SEQ-09"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2021 - علوم تجريبية - التمرين 3"
+     },
+     {
+      "name": "question",
+      "value": "uₙ = −4n + 3 و Sₙ = u₀ + u₁ + ⋯ + uₙ. عيّن العدد الطبيعي n حيث: Sₙ = −30132"
+     }
+    ],
+    "voice_ar": "سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا سَنَةَ أَلْفَيْنِ وَوَاحِدٍ وَعِشْرِينَ: عَيِّنُوا إِنْ حَيْثُ المَجْمُوعُ سَالِبُ ثَلَاثِينَ أَلْفًا وَمِائَةٍ وَاثْنَيْنِ وَثَلَاثِينَ.",
+    "voice_en": "A real bac question from 2021: find n such that the sum equals −30132.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "v2/out/3004/chapter_05/practice.json#p_08"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "S_n = \\frac{n+1}{2}\\left(u_0 + u_n\\right)"
+     },
+     {
+      "name": "to",
+      "value": "S_n = -2n^{2} + n + 3"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{n+1}{2}"
+     }
+    ],
+    "voice_ar": "نَسْتَعْمِلُ المَجْمُوعَ الحِسَابِيَّ: عَدَدُ الحُدُودِ إِنْ زَائِدَ وَاحِدٍ، نُقَسِّمُهُ عَلَى اثْنَيْنِ، وَنَضْرِبُهُ فِي الأَوَّلِ زَائِدَ الأَخِيرِ.",
+    "voice_en": "We use the arithmetic sum: the number of terms is n plus 1, divided by 2, times first plus last.",
+    "caption_ar": "عدد الحدود n + 1",
+    "caption_en": "The number of terms is n + 1",
+    "source_ids": [
+     "v2/brain/math_ch05.json#skill_cards/M-SEQ-09",
+     "v2/brain/misconceptions/math.json#MC-MATH-176",
+     "v2/out/3004/chapter_05/practice.json#p_08"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "-2n^{2} + n + 3 = -30132"
+     },
+     {
+      "name": "term",
+      "value": "-30132"
+     },
+     {
+      "name": "direction",
+      "value": "left"
+     },
+     {
+      "name": "result",
+      "value": "2n^{2} - n - 30135 = 0"
+     }
+    ],
+    "voice_ar": "نُسَاوِي المَجْمُوعَ بِالعَدَدِ المُعْطَى، ثُمَّ نَنْقُلُ كُلَّ شَيْءٍ إِلَى طَرَفٍ وَاحِدٍ.",
+    "voice_en": "We set the sum equal to the given number, then move everything to one side.",
+    "caption_ar": "ننقل كل شيء إلى طرف واحد",
+    "caption_en": "Move everything to one side",
+    "source_ids": [
+     "v2/out/3004/chapter_05/practice.json#p_08"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "Δ = 491² ، n = (1 + 491)/4 = 123"
+     },
+     {
+      "name": "circle",
+      "value": "123"
+     }
+    ],
+    "voice_ar": "المُمَيِّزُ مُرَبَّعُ أَرْبَعِمِائَةٍ وَوَاحِدٍ وَتِسْعِينَ. نَجِدُ إِنْ يُسَاوِي مِائَةً وَثَلَاثَةً وَعِشْرِينَ، وَالحَلُّ الآخَرُ سَالِبٌ، فَنَرْفُضُهُ.",
+    "voice_en": "The discriminant is 491 squared. We find n = 123, and the other root is negative, so we reject it.",
+    "caption_ar": "n = 123",
+    "caption_en": "n = 123",
+    "source_ids": [
+     "v2/out/3004/chapter_05/practice.json#p_08"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "فهرس أوراق البكالوريا الحقيقية"
+     },
+     {
+      "name": "question",
+      "value": "43 سؤالا منقطا في فهرسنا يستعمل مهارة المجاميع والجداءات، من 2008 إلى 2026."
+     }
+    ],
+    "voice_ar": "فِي فِهْرِسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ، مِنْ أَلْفَيْنِ وَثَمَانِيَةٍ إِلَى أَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ، ثَلَاثَةٌ وَأَرْبَعُونَ سُؤَالًا مُنَقَّطًا يَسْتَعْمِلُ هَذِهِ المَهَارَةَ.",
+    "voice_en": "In our index of real bac papers, 2008 to 2026, 43 scored questions use this skill.",
+    "caption_ar": "43 سؤالا في فهرسنا",
+    "caption_en": "43 questions in our index",
+    "source_ids": [
+     "v2/brain/math/bac_steps.json#3004/count/M-SEQ-09"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "v2/brain/math_ch05.json#skill_cards/M-SEQ-09"
+   ]
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_05/source.json#chapter.title",
+   "v2/brain/math_ch05.json#skill_cards/M-SEQ-09",
+   "v2/brain/misconceptions/math.json#MC-MATH-175",
+   "v2/brain/misconceptions/math.json#MC-MATH-176",
+   "v2/brain/math/bac_steps.json#3004/count/M-SEQ-09",
+   "v2/out/3004/chapter_05/practice.json#p_08"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Terms from index 0 to n: n - 0 + 1 = n + 1",
+    "lhs": "n - 0 + 1",
+    "rhs": "n + 1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong count: the number of terms is n, not n + 1",
+    "lhs": "n",
+    "rhs": "n + 1",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong count 5 - 0 is not the 6 terms",
+    "lhs": "5 - 0",
+    "rhs": "6",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Correct count 5 - 0 + 1 = 6",
+    "lhs": "5 - 0 + 1",
+    "rhs": "6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2 + 6 + 18 + 54 + 162 + 486 = 728",
+    "lhs": "2 + 6 + 18 + 54 + 162 + 486",
+    "rhs": "728",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Geometric sum 2(1 - 3^6)/(1 - 3) = 3^6 - 1",
+    "lhs": "2*(1 - 3**6)/(1 - 3)",
+    "rhs": "3**6 - 1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "3^6 - 1 = 728",
+    "lhs": "3**6 - 1",
+    "rhs": "728",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Arithmetic sum of u_0..u_n with u_n = -4n+3: (n+1)/2 (3 + (-4n+3)) = -2n^2 + n + 3",
+    "lhs": "(n + 1)/2*(3 + (-4*n + 3))",
+    "rhs": "-2*n**2 + n + 3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "-2n^2 + n + 3 = -30132 is equivalent to 2n^2 - n - 30135 = 0 (after multiplying by -1)",
+    "lhs": "-2*n**2 + n + 3 + 30132",
+    "rhs": "-(2*n**2 - n - 30135)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Discriminant 1 + 8 x 30135 = 241081",
+    "lhs": "1 + 8*30135",
+    "rhs": "241081",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "491 squared = 241081",
+    "lhs": "491**2",
+    "rhs": "241081",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "n = (1 + 491)/4 = 123",
+    "lhs": "Rational(1 + 491, 4)",
+    "rhs": "123",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The other root (1 - 491)/4 is negative (-245/2)",
+    "lhs": "Rational(1 - 491, 4)",
+    "rhs": "Rational(-245, 2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "n = 123 satisfies 2n^2 - n - 30135 = 0",
+    "lhs": "2*123**2 - 123 - 30135",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "S_123 = -2*123^2 + 123 + 3 = -30132",
+    "lhs": "-2*123**2 + 123 + 3",
+    "rhs": "-30132",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "Deriving S_n = -2n^2 + n + 3 from the arithmetic-sum formula is our own illustrative step (checked by sympy), not the official solution text.",
+   "The step from the equation S_n = -30132 to 2n^2 - n - 30135 = 0 is shown as a move to one side, with a multiplication by -1 that is not spelled out in the pack's solution steps."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 5 bac_paper.exam_sheet.header 42 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 149,
+  "est_seconds": 65,
+  "declared_seconds": 77,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Terms from index 0 to n: n - 0 + 1 = n + 1",
+    "lhs": "n - 0 + 1",
+    "rhs": "n + 1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "n + 1",
+     "rhs": "n + 1"
+    }
+   },
+   {
+    "claim_en": "Wrong count: the number of terms is n, not n + 1",
+    "lhs": "n",
+    "rhs": "n + 1",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 1)",
+     "lhs": "n",
+     "rhs": "n + 1"
+    }
+   },
+   {
+    "claim_en": "Wrong count 5 - 0 is not the 6 terms",
+    "lhs": "5 - 0",
+    "rhs": "6",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 1)",
+     "lhs": "5",
+     "rhs": "6"
+    }
+   },
+   {
+    "claim_en": "Correct count 5 - 0 + 1 = 6",
+    "lhs": "5 - 0 + 1",
+    "rhs": "6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "6",
+     "rhs": "6"
+    }
+   },
+   {
+    "claim_en": "2 + 6 + 18 + 54 + 162 + 486 = 728",
+    "lhs": "2 + 6 + 18 + 54 + 162 + 486",
+    "rhs": "728",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "728",
+     "rhs": "728"
+    }
+   },
+   {
+    "claim_en": "Geometric sum 2(1 - 3^6)/(1 - 3) = 3^6 - 1",
+    "lhs": "2*(1 - 3**6)/(1 - 3)",
+    "rhs": "3**6 - 1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "728",
+     "rhs": "728"
+    }
+   },
+   {
+    "claim_en": "3^6 - 1 = 728",
+    "lhs": "3**6 - 1",
+    "rhs": "728",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "728",
+     "rhs": "728"
+    }
+   },
+   {
+    "claim_en": "Arithmetic sum of u_0..u_n with u_n = -4n+3: (n+1)/2 (3 + (-4n+3)) = -2n^2 + n + 3",
+    "lhs": "(n + 1)/2*(3 + (-4*n + 3))",
+    "rhs": "-2*n**2 + n + 3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(6 - 4*n)*(n/2 + 1/2)",
+     "rhs": "-2*n**2 + n + 3"
+    }
+   },
+   {
+    "claim_en": "-2n^2 + n + 3 = -30132 is equivalent to 2n^2 - n - 30135 = 0 (after multiplying by -1)",
+    "lhs": "-2*n**2 + n + 3 + 30132",
+    "rhs": "-(2*n**2 - n - 30135)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-2*n**2 + n + 30135",
+     "rhs": "-2*n**2 + n + 30135"
+    }
+   },
+   {
+    "claim_en": "Discriminant 1 + 8 x 30135 = 241081",
+    "lhs": "1 + 8*30135",
+    "rhs": "241081",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "241081",
+     "rhs": "241081"
+    }
+   },
+   {
+    "claim_en": "491 squared = 241081",
+    "lhs": "491**2",
+    "rhs": "241081",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "241081",
+     "rhs": "241081"
+    }
+   },
+   {
+    "claim_en": "n = (1 + 491)/4 = 123",
+    "lhs": "Rational(1 + 491, 4)",
+    "rhs": "123",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "123",
+     "rhs": "123"
+    }
+   },
+   {
+    "claim_en": "The other root (1 - 491)/4 is negative (-245/2)",
+    "lhs": "Rational(1 - 491, 4)",
+    "rhs": "Rational(-245, 2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-245/2",
+     "rhs": "-245/2"
+    }
+   },
+   {
+    "claim_en": "n = 123 satisfies 2n^2 - n - 30135 = 0",
+    "lhs": "2*123**2 - 123 - 30135",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "S_123 = -2*123^2 + 123 + 3 = -30132",
+    "lhs": "-2*123**2 + 123 + 3",
+    "rhs": "-30132",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-30132",
+     "rhs": "-30132"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4167,
+  "output_tokens": 19452,
+  "output_tokens_details": {
+   "thinking_tokens": 13809
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.102079,
+ "batch_price": true
+}

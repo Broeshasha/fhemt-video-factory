@@ -1,0 +1,355 @@
+{
+ "id": "MIST-3015-MC-MATH-150",
+ "job": {
+  "id": "MIST-3015-MC-MATH-150",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "tm/tm_ch04",
+  "module": "3015",
+  "chapter": "chapter_04",
+  "also_modules": [],
+  "misconception": "MC-MATH-150",
+  "quiz_options_using_it": 10,
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: النقطة الثابتة في عائلة دوال",
+   "en": "Common mistake: the fixed point of a family of functions"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "النقطة (0;m)"
+    },
+    {
+     "name": "right",
+     "value": "النقطة (0;1)"
+    },
+    {
+     "name": "cross_out",
+     "value": "(0;m)"
+    },
+    {
+     "name": "fix",
+     "value": "(0;1)"
+    }
+   ],
+   "voice_ar": "نُقْطَةٌ ثَابِتَةٌ فِيهَا إِمْ؟ هَذَا خَطَأٌ شَائِعٌ.",
+   "voice_en": "A fixed point that contains m? This is a common mistake.",
+   "caption_ar": "نقطة ثابتة فيها m؟",
+   "caption_en": "A fixed point with m in it?",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-150",
+    "tm/out/3015/chapter_04/extras.json#q_047"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "ثابتة || لكل m || لا m فيها"
+     },
+     {
+      "name": "accent",
+      "value": "لا m فيها"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "النُّقْطَةُ الثَّابِتَةُ مُشْتَرَكَةٌ بَيْنَ كُلِّ المُنْحَنَيَاتِ. إِذَنْ لَا يَبْقَى فِيهَا إِمْ.",
+    "voice_en": "The fixed point is common to all the curves. So m does not stay in it.",
+    "caption_ar": "المشتركة لا تتعلق بـ m",
+    "caption_en": "The common point does not depend on m",
+    "source_ids": [
+     "tm/brain/tm_ch04.json#skill_cards/M-STU-11",
+     "tm/brain/misconceptions/math.json#MC-MATH-150"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f_m(x) = (x^2 + m x + 1)e^{-x}"
+     },
+     {
+      "name": "to",
+      "value": "f_m(x) = (x^2 + 1)e^{-x} + m x e^{-x}"
+     },
+     {
+      "name": "accent",
+      "value": "m x e^{-x}"
+     }
+    ],
+    "voice_ar": "لِنَجْمَعِ الحُدُودَ الَّتِي فِيهَا إِمْ. نَكْتُبُ: أَ مِنْ إِكْس زَائِدٌ إِمْ فِي بِي مِنْ إِكْس.",
+    "voice_en": "Let's group the terms that contain m. We write: A of x plus m times B of x.",
+    "caption_ar": "نجمع الحدود التي فيها m",
+    "caption_en": "Group the terms that contain m",
+    "source_ids": [
+     "tm/brain/tm_ch04.json#skill_cards/M-STU-11",
+     "tm/out/3015/chapter_04/extras.json#q_047"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نقطة تتعلق بـ m"
+     },
+     {
+      "name": "right",
+      "value": "B(x) = 0 ثم y = A(x)"
+     },
+     {
+      "name": "cross_out",
+      "value": "تتعلق بـ m"
+     },
+     {
+      "name": "fix",
+      "value": "B(x) = 0"
+     }
+    ],
+    "voice_ar": "الخَطَأُ: نُقْطَةٌ تَتَعَلَّقُ بِإِمْ. الصَّوَابُ: بِي مِنْ إِكْس يُسَاوِي صِفْرًا، ثُمَّ إِيغْرِيك يُسَاوِي أَ مِنْ إِكْس.",
+    "voice_en": "The mistake: a point that depends on m. The fix: B of x equals zero, then y equals A of x.",
+    "caption_ar": "الحل: B(x) = 0 ثم y = A(x)",
+    "caption_en": "The fix: B(x) = 0, then y = A(x)",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-150"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "f_m(0) = (0^2 + m \\times 0 + 1)e^{0}"
+     },
+     {
+      "name": "cancel",
+      "value": "m \\times 0"
+     },
+     {
+      "name": "result",
+      "value": "f_m(0) = 1"
+     }
+    ],
+    "voice_ar": "مَثَلًا: عِنْدَ إِكْس يُسَاوِي صِفْرًا يَخْتَفِي إِمْ، وَإِفْ إِمْ مِنْ صِفْرٍ تُسَاوِي وَاحِدًا.",
+    "voice_en": "For example: at x equal to zero, m disappears, and f_m of zero equals one.",
+    "caption_ar": "عند x = 0 يختفي m",
+    "caption_en": "At x = 0, m disappears",
+    "source_ids": [
+     "tm/out/3015/chapter_04/extras.json#q_047"
+    ]
+   },
+   {
+    "seconds": 5.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "B(x) = 0 || ثم y = A(x)"
+     },
+     {
+      "name": "accent",
+      "value": "B(x) = 0"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: بِي مِنْ إِكْس يُسَاوِي صِفْرًا، ثُمَّ إِيغْرِيك يُسَاوِي أَ مِنْ إِكْس.",
+    "voice_en": "Remember: B of x equals zero, then y equals A of x.",
+    "caption_ar": "تذكروا القاعدة",
+    "caption_en": "Remember the rule",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-150",
+     "tm/brain/tm_ch04.json#skill_cards/M-STU-11"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "المزيد من الأخطاء الشائعة"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِمَزِيدٍ مِنَ الأَخْطَاءِ الشَّائِعَةِ.",
+   "voice_en": "Follow Fhemt for more common mistakes.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/misconceptions/math.json#MC-MATH-150",
+   "tm/brain/tm_ch04.json#skill_cards/M-STU-11",
+   "tm/out/3015/chapter_04/extras.json#q_047"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Grouping the m terms: (x^2+mx+1)e^{-x} = (x^2+1)e^{-x} + m x e^{-x}",
+    "lhs": "(x**2 + m*x + 1)*exp(-x)",
+    "rhs": "(x**2 + 1)*exp(-x) + m*x*exp(-x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "f_m(0) = 1 for the family (x^2+mx+1)e^{-x}",
+    "lhs": "(0**2 + m*0 + 1)*exp(0)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong answer (0;m) is false: f_m(0) is not equal to m",
+    "lhs": "(0**2 + m*0 + 1)*exp(0)",
+    "rhs": "m",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Worked example of the pack: f_m(2) = 4 for x^2 + m(x-2)",
+    "lhs": "2**2 + m*(2 - 2)",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count for M-STU-11 is 0 scored questions, so it was not used in this video.",
+   "The quiz question q_047 is not a real bac item (real_bac false), so it is not presented as one."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 80,
+  "est_seconds": 35,
+  "declared_seconds": 42,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Grouping the m terms: (x^2+mx+1)e^{-x} = (x^2+1)e^{-x} + m x e^{-x}",
+    "lhs": "(x**2 + m*x + 1)*exp(-x)",
+    "rhs": "(x**2 + 1)*exp(-x) + m*x*exp(-x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(m*x + x**2 + 1)*exp(-x)",
+     "rhs": "m*x*exp(-x) + (x**2 + 1)*exp(-x)"
+    }
+   },
+   {
+    "claim_en": "f_m(0) = 1 for the family (x^2+mx+1)e^{-x}",
+    "lhs": "(0**2 + m*0 + 1)*exp(0)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "The wrong answer (0;m) is false: f_m(0) is not equal to m",
+    "lhs": "(0**2 + m*0 + 1)*exp(0)",
+    "rhs": "m",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "1",
+     "rhs": "m"
+    }
+   },
+   {
+    "claim_en": "Worked example of the pack: f_m(2) = 4 for x^2 + m(x-2)",
+    "lhs": "2**2 + m*(2 - 2)",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4",
+     "rhs": "4"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2803,
+  "output_tokens": 6925,
+  "output_tokens_details": {
+   "thinking_tokens": 4077
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.03808,
+ "batch_price": true
+}

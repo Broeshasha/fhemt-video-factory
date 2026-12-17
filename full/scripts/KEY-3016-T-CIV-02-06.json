@@ -1,0 +1,568 @@
+{
+ "id": "KEY-3016-T-CIV-02-06",
+ "job": {
+  "id": "KEY-3016-T-CIV-02-06",
+  "kind": "key_idea",
+  "subject": "tech",
+  "batch": "tm/civ_ch02",
+  "module": "3016",
+  "chapter": "chapter_02",
+  "also_modules": [],
+  "skill": "T-CIV-02-06",
+  "bac_count": 0,
+  "styles": [
+   "whiteboard",
+   "wrong_right",
+   "math_motion"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "القص وحساب البراغي",
+   "en": "Shear and bolts"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "whiteboard",
+   "wrong_right",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "whiteboard.diagram_draw",
+   "params": [
+    {
+     "name": "figure",
+     "value": "tm/out/3016/chapter_02/svg/civ_ch02_shear.svg"
+    },
+    {
+     "name": "caption",
+     "value": "مستوى القص في البرغي"
+    }
+   ],
+   "voice_ar": "كَمْ مُسْتَوَى قَصٍّ يَمُرُّ بِهِ البُرْغِيُّ؟ لِنَرَ مَعًا.",
+   "voice_en": "How many shear planes does the bolt cross? Let's see together.",
+   "caption_ar": "كم مستوى قص؟",
+   "caption_en": "How many shear planes?",
+   "source_ids": [
+    "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-06"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "القص: τ = T/S ≤ τ̄"
+     },
+     {
+      "name": "highlight",
+      "value": "τ = T/S"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "فِي القَصِّ نَحْسُبُ: تُو يُسَاوِي تِي عَلَى إِسْ. وَيَجِبُ أَنْ تَكُونَ تُو أَصْغَرَ مِنْ تُو بَارْ أَوْ مُسَاوِيَةً لَهَا.",
+    "voice_en": "In shear we compute: tau equals T over S. And tau must be less than or equal to tau-bar.",
+    "caption_ar": "شرط القص",
+    "caption_en": "The shear condition",
+    "source_ids": [
+     "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-06"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\tau=\\frac{T}{S}"
+     },
+     {
+      "name": "to",
+      "value": "\\tau=\\frac{F}{n\\cdot m\\cdot\\pi\\cdot d^2/4}"
+     },
+     {
+      "name": "accent",
+      "value": "n\\cdot m"
+     }
+    ],
+    "voice_ar": "إِذَا كَانَ عَدَدُ البَرَاغِي إِنْ، وَمُسْتَوَيَاتُ القَصِّ إِمْ، تَصِيرُ المُعَادَلَةُ هَكَذَا.",
+    "voice_en": "If the number of bolts is n and the shear planes are m, the equation becomes this.",
+    "caption_ar": "n براغٍ و m مستويات",
+    "caption_en": "n bolts and m planes",
+    "source_ids": [
+     "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-06"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "τ = F/(π·d²/4)"
+     },
+     {
+      "name": "right",
+      "value": "τ = F/(n·m·π·d²/4)"
+     },
+     {
+      "name": "cross_out",
+      "value": "F/(π·d²/4)"
+     },
+     {
+      "name": "fix",
+      "value": "n·m"
+     }
+    ],
+    "voice_ar": "مِنَ الأَخْطَاءِ أَنْ لَا نَقْسِمَ القُوَّةَ عَلَى البَرَاغِي، أَوْ نُخْطِئَ فِي عَدَدِ المُسْتَوَيَاتِ. الحَلُّ: إِنْ وَإِمْ فِي المَقَامِ.",
+    "voice_en": "One mistake is not sharing the force between the bolts, or getting the number of planes wrong. The fix: n and m in the denominator.",
+    "caption_ar": "خطأ شائع: نسيان n و m",
+    "caption_en": "Common mistake: forgetting n and m",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0097"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "وصلة بسيطة m = 1، شوكة m = 2"
+     },
+     {
+      "name": "highlight",
+      "value": "شوكة m = 2"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "فِي الوُصْلَةِ البَسِيطَةِ إِمْ يُسَاوِي وَاحِدًا. وَفِي الشُّوكَةِ إِمْ يُسَاوِي اثْنَيْنِ. عُدُّوا أَسْطُحَ التَّمَاسِّ الَّتِي يَمُرُّ بِهَا البُرْغِيُّ.",
+    "voice_en": "In a lap joint m equals one. In a fork m equals two. Count the contact surfaces the bolt crosses.",
+    "caption_ar": "عدوا أسطح التماس",
+    "caption_en": "Count the contact surfaces",
+    "source_ids": [
+     "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-06"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "F=40\\ kN"
+     },
+     {
+      "name": "to",
+      "value": "F=4000\\ daN"
+     },
+     {
+      "name": "accent",
+      "value": "4000"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: أَرْبَعَةُ بَرَاغٍ، وَمُسْتَوَى قَصٍّ وَاحِدٌ، وَالقُوَّةُ أَرْبَعُونَ كِيلُو نِيُوتِن، أَيْ أَرْبَعَةُ آلَافِ دِيكَا نِيُوتِن.",
+    "voice_en": "Example: four bolts, one shear plane, and the force is 40 kilonewtons, that is 4000 decanewtons.",
+    "caption_ar": "مثال: 4 براغٍ، مستوى قص واحد",
+    "caption_en": "Example: 4 bolts, one shear plane",
+    "source_ids": [
+     "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-06"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "T=\\frac{4000}{4}"
+     },
+     {
+      "name": "term",
+      "value": "4"
+     },
+     {
+      "name": "direction",
+      "value": "down"
+     },
+     {
+      "name": "result",
+      "value": "T=1000\\ daN"
+     }
+    ],
+    "voice_ar": "نَقْسِمُ القُوَّةَ عَلَى أَرْبَعَةِ بَرَاغٍ: تِي يُسَاوِي أَلْفَ دِيكَا نِيُوتِن.",
+    "voice_en": "We share the force between four bolts: T equals 1000 decanewtons.",
+    "caption_ar": "نقسم القوة على البراغي",
+    "caption_en": "Share the force between the bolts",
+    "source_ids": [
+     "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-06"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "S \\ge \\frac{1000}{1000}"
+     },
+     {
+      "name": "cancel",
+      "value": "1000 || 1000"
+     },
+     {
+      "name": "result",
+      "value": "S \\ge 1\\ cm^2"
+     }
+    ],
+    "voice_ar": "وَبِمَا أَنَّ تُو بَارْ يُسَاوِي أَلْفَ دِيكَا نِيُوتِن عَلَى سَنْتِيمِتْرٍ مُرَبَّعٍ، فَإِسْ أَكْبَرُ مِنْ أَوْ يُسَاوِي سَنْتِيمِتْرًا مُرَبَّعًا وَاحِدًا.",
+    "voice_en": "Since tau-bar equals 1000 decanewtons per square centimetre, S is greater than or equal to one square centimetre.",
+    "caption_ar": "المساحة S ≥ 1 cm²",
+    "caption_en": "Area S ≥ 1 cm²",
+    "source_ids": [
+     "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-06"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "d \\ge \\sqrt{\\frac{4}{\\pi}}"
+     },
+     {
+      "name": "to",
+      "value": "d \\ge 1.128\\ cm"
+     },
+     {
+      "name": "accent",
+      "value": "1.128"
+     }
+    ],
+    "voice_ar": "ثُمَّ دِي أَكْبَرُ مِنْ أَوْ يُسَاوِي جَذْرَ أَرْبَعَةٍ عَلَى بِي، أَيْ وَاحِدٌ فَاصِل مِائَةٌ وَثَمَانِيَةٌ وَعِشْرُونَ سَنْتِيمِتْر.",
+    "voice_en": "Then d is greater than or equal to the square root of 4 over pi, that is 1.128 cm.",
+    "caption_ar": "القطر d",
+    "caption_en": "The diameter d",
+    "source_ids": [
+     "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-06"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "الجواب: d = 12 mm"
+     },
+     {
+      "name": "highlight",
+      "value": "d = 12 mm"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "الجَوَابُ: دِي يُسَاوِي اثْنَيْ عَشَرَ مِيلِيمِتْرًا. هَكَذَا نَصِلُ إِلَى الجَوَابِ خُطْوَةً خُطْوَةً.",
+    "voice_en": "The answer: d equals 12 millimetres. This is how we reach the answer step by step.",
+    "caption_ar": "d = 12 mm",
+    "caption_en": "d = 12 mm",
+    "source_ids": [
+     "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-06"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "S = π·d²"
+     },
+     {
+      "name": "right",
+      "value": "S = π·d²/4"
+     },
+     {
+      "name": "cross_out",
+      "value": "π·d²"
+     },
+     {
+      "name": "fix",
+      "value": "π·d²/4"
+     }
+    ],
+    "voice_ar": "انْتَبِهُوا لِمِسَاحَةِ البُرْغِيِّ: لَيْسَتْ بِي دِي تَرْبِيع، بَلْ مِسَاحَةُ الدَّائِرَةِ بِي دِي تَرْبِيع عَلَى أَرْبَعَةٍ.",
+    "voice_en": "Watch the bolt's area: it is not pi d squared; the area of a circle is pi d squared over four.",
+    "caption_ar": "مساحة الدائرة π·d²/4",
+    "caption_en": "Area of the circle π·d²/4",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0098"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3016/chapter_02/source.json#chapter.title",
+   "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-06",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0097",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0098"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Solving tau = F/(n m pi d^2/4) for d at tau = tau_bar gives d = sqrt(4F/(n m pi tau_bar))",
+    "lhs": "F/(n*m*pi*(sqrt(4*F/(n*m*pi*tb)))**2/4)",
+    "rhs": "tb",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "40 kN equals 4000 daN",
+    "lhs": "40*1000/10",
+    "rhs": "4000",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "T = 4000/4 = 1000 daN",
+    "lhs": "4000/4",
+    "rhs": "1000",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "S >= 1000/1000 = 1 cm^2",
+    "lhs": "1000/1000",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "d formula with n=4, m=1, F=4000, tau_bar=1000 gives sqrt(4/pi)",
+    "lhs": "sqrt(4*4000/(4*1*pi*1000))",
+    "rhs": "sqrt(4/pi)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "sqrt(4/pi) is about 1.128",
+    "lhs": "sqrt(4/pi)",
+    "rhs": "1.128",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.001
+   },
+   {
+    "claim_en": "WRONG: tau without n and m is not the same as tau = F/(n m pi d^2/4)",
+    "lhs": "F/(pi*d**2/4)",
+    "rhs": "F/(n*m*pi*d**2/4)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "WRONG: pi d^2 is not the circle area pi d^2/4",
+    "lhs": "pi*d**2",
+    "rhs": "pi*d**2/4",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "Why 1.128 cm becomes d = 12 mm (rounding up to a chosen size) is not explained in the pack, so the script only states the pack's answer.",
+   "The pack does not say in words that tau-bar is the allowed shear stress, so it is only read as 'tau bar'.",
+   "The conversion 40 kN = 4000 daN is implied by the pack's step T = 4000/4 and was added as a check.",
+   "The pack does not describe what the figure civ_ch02_shear shows, so no labelled diagram was used.",
+   "The units daN, kN and mm are not in the pronunciation file; reading them is a suggestion needing a native check."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 169,
+  "est_seconds": 73,
+  "declared_seconds": 80,
+  "styles_used": [
+   "math_motion",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Solving tau = F/(n m pi d^2/4) for d at tau = tau_bar gives d = sqrt(4F/(n m pi tau_bar))",
+    "lhs": "F/(n*m*pi*(sqrt(4*F/(n*m*pi*tb)))**2/4)",
+    "rhs": "tb",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "tb",
+     "rhs": "tb"
+    }
+   },
+   {
+    "claim_en": "40 kN equals 4000 daN",
+    "lhs": "40*1000/10",
+    "rhs": "4000",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4000",
+     "rhs": "4000"
+    }
+   },
+   {
+    "claim_en": "T = 4000/4 = 1000 daN",
+    "lhs": "4000/4",
+    "rhs": "1000",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1000",
+     "rhs": "1000"
+    }
+   },
+   {
+    "claim_en": "S >= 1000/1000 = 1 cm^2",
+    "lhs": "1000/1000",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "d formula with n=4, m=1, F=4000, tau_bar=1000 gives sqrt(4/pi)",
+    "lhs": "sqrt(4*4000/(4*1*pi*1000))",
+    "rhs": "sqrt(4/pi)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2/sqrt(pi)",
+     "rhs": "2/sqrt(pi)"
+    }
+   },
+   {
+    "claim_en": "sqrt(4/pi) is about 1.128",
+    "lhs": "sqrt(4/pi)",
+    "rhs": "1.128",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.001,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.001 (|diff| = 0.000379)",
+     "lhs": "2/sqrt(pi)",
+     "rhs": "1.12800000000000"
+    }
+   },
+   {
+    "claim_en": "WRONG: tau without n and m is not the same as tau = F/(n m pi d^2/4)",
+    "lhs": "F/(pi*d**2/4)",
+    "rhs": "F/(n*m*pi*d**2/4)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "4*F/(pi*d**2)",
+     "rhs": "4*F/(pi*d**2*m*n)"
+    }
+   },
+   {
+    "claim_en": "WRONG: pi d^2 is not the circle area pi d^2/4",
+    "lhs": "pi*d**2",
+    "rhs": "pi*d**2/4",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "pi*d**2",
+     "rhs": "pi*d**2/4"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2630,
+  "output_tokens": 16150,
+  "output_tokens_details": {
+   "thinking_tokens": 11123
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.084032,
+ "batch_price": true
+}

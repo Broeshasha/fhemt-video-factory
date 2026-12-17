@@ -1,0 +1,349 @@
+{
+ "id": "MIST-3002-MC-PHY-129",
+ "job": {
+  "id": "MIST-3002-MC-PHY-129",
+  "kind": "mistake",
+  "subject": "phy",
+  "batch": "v2/phy_ch04",
+  "module": "3002",
+  "chapter": "chapter_04",
+  "also_modules": [
+   "3012"
+  ],
+  "misconception": "MC-PHY-129",
+  "quiz_options_using_it": 15,
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "kinetic"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: النبض والتواتر والدور",
+   "en": "Common mistake: angular frequency, frequency and period"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "T0 = 0,2 s ⇒ ω0 = 1/T0 = 5 rad/s"
+    },
+    {
+     "name": "right",
+     "value": "ω0 = 2π/T0 = 10π rad/s"
+    },
+    {
+     "name": "cross_out",
+     "value": "ω0 = 1/T0 = 5 rad/s"
+    },
+    {
+     "name": "fix",
+     "value": "ω0 = 2π/T0 = 10π rad/s"
+    }
+   ],
+   "voice_ar": "الدَّوْرُ الذَّاتِيُّ صِفْرٌ فَاصِل اثْنَانِ ثَانِيَة. هَلِ النَّبْضُ الذَّاتِيُّ خَمْسَةٌ؟ لَا!",
+   "voice_en": "The natural period is zero point two seconds. Is the natural angular frequency five? No!",
+   "caption_ar": "هل ω0 يساوي 5؟",
+   "caption_en": "Is ω0 equal to 5?",
+   "source_ids": [
+    "v2/brain/misconceptions/phy.json#MC-PHY-129",
+    "v2/out/3002/chapter_04/extras.json#q_003"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "النبض الذاتي: ω0 = 2π/T0"
+     },
+     {
+      "name": "highlight",
+      "value": "2π"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "النَّبْضُ الذَّاتِيُّ يُسَاوِي اثْنَيْنِ بِي عَلَى الدَّوْرِ الذَّاتِيِّ. هَذَا خَلْطٌ كَلَاسِيكِيٌّ: نِسْيَانُ اثْنَيْنِ بِي.",
+    "voice_en": "The natural angular frequency equals 2π over the natural period. A classic mix-up: forgetting 2π.",
+    "caption_ar": "لا تنسوا 2π",
+    "caption_en": "Do not forget 2π",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-129",
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "ω0 : rad/s || f0 : Hz || T0 : s"
+     },
+     {
+      "name": "accent",
+      "value": "ω0 : rad/s"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "لِكُلِّ مِقْدَارٍ وَحْدَتُهُ: النَّبْضُ بِالرَّادْيَان فِي الثَّانِيَة، وَالتَّوَاتُرُ بِالهِرْتْز، وَالدَّوْرُ بِالثَّانِيَة.",
+    "voice_en": "Each quantity has its own unit: angular frequency in rad/s, frequency in hertz, period in seconds.",
+    "caption_ar": "لكل مقدار وحدته",
+    "caption_en": "Each quantity has its unit",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-129"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "T0 = 0,5 s ⇒ f0 = 1/T0 = 2 Hz"
+     },
+     {
+      "name": "highlight",
+      "value": "f0 = 1/T0 = 2 Hz"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: الدَّوْرُ الذَّاتِيُّ صِفْرٌ فَاصِل خَمْسَةٌ ثَانِيَة. التَّوَاتُرُ وَاحِدٌ عَلَى الدَّوْرِ، أَيِ اثْنَانِ هِرْتْز.",
+    "voice_en": "Example: the natural period is 0.5 seconds. The frequency is one over the period, so 2 hertz.",
+    "caption_ar": "f0 = 1/T0",
+    "caption_en": "f0 = 1/T0",
+    "source_ids": [
+     "v2/out/3002/chapter_04/extras.json#q_e12",
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "12,6 = ω0 || 2 = f0"
+     },
+     {
+      "name": "accent",
+      "value": "2 = f0"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "أَمَّا اثْنَا عَشَرَ فَاصِل سِتَّةٌ فَهُوَ النَّبْضُ بِالرَّادْيَان فِي الثَّانِيَة، وَلَيْسَ التَّوَاتُرَ.",
+    "voice_en": "As for 12.6, it is the angular frequency in rad/s, not the frequency.",
+    "caption_ar": "12,6 نبض وليس تواترا",
+    "caption_en": "12.6 is ω0, not f0",
+    "source_ids": [
+     "v2/out/3002/chapter_04/extras.json#q_e12"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "لكل مقدار وحدته"
+    }
+   ],
+   "voice_ar": "تَذَكَّرُوا: لِكُلِّ مِقْدَارٍ وَحْدَتُهُ. تَابِعُوا فْهِمْتْ.",
+   "voice_en": "Remember: each quantity has its own unit. Follow Fhemt.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": [
+    "v2/brain/misconceptions/phy.json#MC-PHY-129"
+   ]
+  },
+  "source_ids": [
+   "v2/brain/misconceptions/phy.json#MC-PHY-129",
+   "v2/brain/phy_ch04.json#skill_cards/P-OSC-02",
+   "v2/out/3002/chapter_04/extras.json#q_003",
+   "v2/out/3002/chapter_04/extras.json#q_e12"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Wrong version: 1/0.2 = 5 is not the natural angular frequency 2π/0.2 = 10π",
+    "lhs": "1/Rational(2,10)",
+    "rhs": "2*pi/Rational(2,10)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "For T0 = 0.2 s, ω0 = 2π/T0 = 10π",
+    "lhs": "2*pi/Rational(2,10)",
+    "rhs": "10*pi",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "For T0 = 0.5 s, f0 = 1/T0 = 2",
+    "lhs": "1/Rational(1,2)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "For T0 = 0.5 s, ω0 = 2π/T0 ≈ 12.6",
+    "lhs": "2*pi/Rational(1,2)",
+    "rhs": "12.6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.05
+   },
+   {
+    "claim_en": "ω0 = 2π f0 with f0 = 1/T0 gives 2π/T0",
+    "lhs": "2*pi*(1/t)",
+    "rhs": "2*pi/t",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 68,
+  "est_seconds": 30,
+  "declared_seconds": 42,
+  "styles_used": [
+   "kinetic",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Wrong version: 1/0.2 = 5 is not the natural angular frequency 2π/0.2 = 10π",
+    "lhs": "1/Rational(2,10)",
+    "rhs": "2*pi/Rational(2,10)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 26.4)",
+     "lhs": "5",
+     "rhs": "10*pi"
+    }
+   },
+   {
+    "claim_en": "For T0 = 0.2 s, ω0 = 2π/T0 = 10π",
+    "lhs": "2*pi/Rational(2,10)",
+    "rhs": "10*pi",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "10*pi",
+     "rhs": "10*pi"
+    }
+   },
+   {
+    "claim_en": "For T0 = 0.5 s, f0 = 1/T0 = 2",
+    "lhs": "1/Rational(1,2)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "For T0 = 0.5 s, ω0 = 2π/T0 ≈ 12.6",
+    "lhs": "2*pi/Rational(1,2)",
+    "rhs": "12.6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.05,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.05 (|diff| = 0.0336)",
+     "lhs": "4*pi",
+     "rhs": "12.6000000000000"
+    }
+   },
+   {
+    "claim_en": "ω0 = 2π f0 with f0 = 1/T0 gives 2π/T0",
+    "lhs": "2*pi*(1/t)",
+    "rhs": "2*pi/t",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*pi/t",
+     "rhs": "2*pi/t"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3258,
+  "output_tokens": 6547,
+  "output_tokens_details": {
+   "thinking_tokens": 3864
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.036645,
+ "batch_price": true
+}

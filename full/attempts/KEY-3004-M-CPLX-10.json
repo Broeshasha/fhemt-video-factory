@@ -1,0 +1,521 @@
+{
+ "id": "KEY-3004-M-CPLX-10",
+ "job": {
+  "id": "KEY-3004-M-CPLX-10",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_cplx",
+  "module": "3004",
+  "chapter": "chapter_08",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-CPLX-10",
+  "bac_count": 9,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "notebook"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "المرجح في الأعداد المركبة",
+   "en": "Barycentre in complex numbers"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "notebook"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\frac{z_A+z_B}{2}"
+    },
+    {
+     "name": "to",
+     "value": "\\frac{\\alpha z_A+\\beta z_B+\\gamma z_C}{\\alpha+\\beta+\\gamma}"
+    },
+    {
+     "name": "accent",
+     "value": "\\alpha+\\beta+\\gamma"
+    }
+   ],
+   "voice_ar": "كَيْفَ نُعَيِّنُ لَاحِقَةَ المَرْجَحِ؟ لِنَرَ ذَلِكَ.",
+   "voice_en": "How do we find the affix of a barycentre? Let's see.",
+   "caption_ar": "كيف نعيّن لاحقة المرجح؟",
+   "caption_en": "How do we find the barycentre's affix?",
+   "source_ids": [
+    "v2/brain/math_cplx.json#skill_cards/M-CPLX-10"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "z_G = (αz_A + βz_B + γz_C)/(α + β + γ) || α + β + γ ≠ 0"
+     }
+    ],
+    "voice_ar": "قَانُونُ المَرْجَحِ: كُلُّ لَاحِقَةٍ تُضْرَبُ فِي مُعَامِلِهَا، ثُمَّ نَجْمَعُ، ثُمَّ نَقْسِمُ عَلَى مَجْمُوعِ المُعَامِلَاتِ.",
+    "voice_en": "The barycentre formula: each affix is multiplied by its coefficient, then we add, then we divide by the sum of the coefficients.",
+    "caption_ar": "نقسم على مجموع المعاملات",
+    "caption_en": "We divide by the sum of the coefficients",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-10"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\frac{z_A+z_B}{2}"
+     },
+     {
+      "name": "to",
+      "value": "\\frac{z_A+z_B+z_C}{3}"
+     },
+     {
+      "name": "accent",
+      "value": "3"
+     }
+    ],
+    "voice_ar": "المُنْتَصَفُ حَالَةٌ خَاصَّةٌ: نَقْسِمُ عَلَى اثْنَيْنِ. وَمَرْكَزُ الثِّقَلِ: نَقْسِمُ عَلَى ثَلَاثَةٍ.",
+    "voice_en": "The midpoint is a special case: we divide by two. And the centroid: we divide by three.",
+    "caption_ar": "المنتصف ومركز الثقل",
+    "caption_en": "Midpoint and centroid",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-10"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "notebook.highlighter",
+    "params": [
+     {
+      "name": "text",
+      "value": "A(2i) ، B(3) ، C(−1 − i) ؛ المعاملات 1 ، 1 ، 2"
+     },
+     {
+      "name": "highlight",
+      "value": "المعاملات 1 ، 1 ، 2"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: نُرِيدُ لَاحِقَةَ المَرْجَحِ جِي لِلنِّقَاطِ أَ وَبِي وَسِي، بِالمُعَامِلَاتِ وَاحِدٍ وَوَاحِدٍ وَاثْنَيْنِ.",
+    "voice_en": "Example: we want the affix of the barycentre G of the points A, B and C, with coefficients one, one and two.",
+    "caption_ar": "مثال: المعاملات 1 و1 و2",
+    "caption_en": "Example: coefficients 1, 1 and 2",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-10"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "1+1+2"
+     },
+     {
+      "name": "to",
+      "value": "1+1+2=4 \\neq 0"
+     },
+     {
+      "name": "accent",
+      "value": "4 \\neq 0"
+     }
+    ],
+    "voice_ar": "أَوَّلًا، نَتَحَقَّقُ: مَجْمُوعُ المُعَامِلَاتِ وَاحِدٌ وَوَاحِدٌ وَاثْنَانِ، أَيْ أَرْبَعَةٌ، وَهُوَ غَيْرُ مَعْدُومٍ.",
+    "voice_en": "First we check: the sum of the coefficients is one plus one plus two, which is four, and it is not zero.",
+    "caption_ar": "المجموع 4 غير معدوم",
+    "caption_en": "The sum is 4, not zero",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-10"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\frac{2i+3-2-2i}{4}"
+     },
+     {
+      "name": "cancel",
+      "value": "2i || -2i"
+     },
+     {
+      "name": "result",
+      "value": "\\frac{1}{4}"
+     }
+    ],
+    "voice_ar": "نَنْشُرُ وَنَخْتَصِرُ: الجُزْءَانِ التَّخَيُّلِيَّانِ يَتَلَاشَيَانِ، وَيَبْقَى ثَلَاثَةٌ نَاقِصُ اثْنَيْنِ، أَيْ وَاحِدٌ، عَلَى أَرْبَعَةٍ.",
+    "voice_en": "We expand and simplify: the two imaginary parts cancel, and what remains is three minus two, which is one, over four.",
+    "caption_ar": "نختصر فيبقى 1/4",
+    "caption_en": "We simplify and get 1/4",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-10"
+    ]
+   },
+   {
+    "seconds": 4,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "z_G = 1/4"
+     },
+     {
+      "name": "color",
+      "value": "amber"
+     }
+    ],
+    "voice_ar": "الجَوَابُ: لَاحِقَةُ جِي تُسَاوِي وَاحِدًا عَلَى أَرْبَعَةٍ.",
+    "voice_en": "The answer: the affix of G equals one over four.",
+    "caption_ar": "الجواب: z_G = 1/4",
+    "caption_en": "Answer: z_G = 1/4",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-10"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "z_G = (αz_A + βz_B + γz_C)/3"
+     },
+     {
+      "name": "right",
+      "value": "z_G = (αz_A + βz_B + γz_C)/(α + β + γ)"
+     },
+     {
+      "name": "cross_out",
+      "value": "/3"
+     },
+     {
+      "name": "fix",
+      "value": "/(α + β + γ)"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: القِسْمَةُ عَلَى عَدَدِ النِّقَاطِ. الصَّحِيحُ: نَقْسِمُ عَلَى مَجْمُوعِ المُعَامِلَاتِ، أَيْ أَرْبَعَةٍ فِي مِثَالِنَا.",
+    "voice_en": "A classic trap: dividing by the number of points. The right way: we divide by the sum of the coefficients, which is four in our example.",
+    "caption_ar": "لا نقسم على عدد النقط",
+    "caption_en": "Don't divide by the number of points",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-270"
+    ]
+   },
+   {
+    "seconds": 4,
+    "template": "notebook.highlighter",
+    "params": [
+     {
+      "name": "text",
+      "value": "انتبهوا لإشارة المعامل السالب"
+     },
+     {
+      "name": "highlight",
+      "value": "إشارة المعامل السالب"
+     }
+    ],
+    "voice_ar": "وَانْتَبِهُوا لِإِشَارَةِ المُعَامِلِ السَّالِبِ عِنْدَ الجَمْعِ.",
+    "voice_en": "And watch the sign of a negative coefficient when adding.",
+    "caption_ar": "انتبهوا لإشارة المعامل السالب",
+    "caption_en": "Watch the sign of a negative coefficient",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-270"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "A منتصف [BD]: z_D = (z_A + z_B)/2"
+     },
+     {
+      "name": "right",
+      "value": "A منتصف [BD]: z_D = 2z_A − z_B"
+     },
+     {
+      "name": "cross_out",
+      "value": "(z_A + z_B)/2"
+     },
+     {
+      "name": "fix",
+      "value": "2z_A − z_B"
+     }
+    ],
+    "voice_ar": "وَفَخٌّ آخَرُ: إِذَا كَانَتْ أَ مُنْتَصَفَ القِطْعَةِ بِي دِي، فَإِنَّ لَاحِقَةَ دِي تُسَاوِي ضِعْفَ لَاحِقَةِ أَ نَاقِصَ لَاحِقَةِ بِي.",
+    "voice_en": "Another trap: if A is the midpoint of the segment BD, then the affix of D equals twice the affix of A minus the affix of B.",
+    "caption_ar": "النظيرة: z_D = 2z_A − z_B",
+    "caption_en": "Symmetric point: z_D = 2z_A − z_B",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-271"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "And now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/brain/math_cplx.json#skill_cards/M-CPLX-10",
+   "v2/brain/misconceptions/math.json#MC-MATH-270",
+   "v2/brain/misconceptions/math.json#MC-MATH-271"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Sum of the coefficients 1 + 1 + 2 = 4",
+    "lhs": "1 + 1 + 2",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Worked example: z_G = (2i + 3 + 2(-1 - i))/4 = 1/4",
+    "lhs": "(2*i + 3 + 2*(-1 - i))/4",
+    "rhs": "Rational(1,4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Expanded form shown on screen equals 1/4",
+    "lhs": "(2*i + 3 - 2 - 2*i)/4",
+    "rhs": "Rational(1,4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version: dividing by 3 (number of points) does NOT give 1/4",
+    "lhs": "(2*i + 3 + 2*(-1 - i))/3",
+    "rhs": "Rational(1,4)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Midpoint is the barycentre with weights 1 and 1",
+    "lhs": "(1*zA + 1*zB)/(1 + 1)",
+    "rhs": "(zA + zB)/2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Centroid is the barycentre with weights 1, 1, 1",
+    "lhs": "(1*zA + 1*zB + 1*zC)/(1 + 1 + 1)",
+    "rhs": "(zA + zB + zC)/3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "If z_D = 2z_A - z_B then A is the midpoint of [BD]",
+    "lhs": "(zB + (2*zA - zB))/2",
+    "rhs": "zA",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version: (z_A + z_B)/2 is not 2z_A - z_B",
+    "lhs": "(zA + zB)/2",
+    "rhs": "2*zA - zB",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The expanded form (2i + 3 - 2 - 2i)/4 on screen is just the expansion of the pack's step; the pack shows only the result 1/4."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 123,
+  "est_seconds": 53,
+  "declared_seconds": 69,
+  "styles_used": [
+   "math_motion",
+   "notebook",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Sum of the coefficients 1 + 1 + 2 = 4",
+    "lhs": "1 + 1 + 2",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4",
+     "rhs": "4"
+    }
+   },
+   {
+    "claim_en": "Worked example: z_G = (2i + 3 + 2(-1 - i))/4 = 1/4",
+    "lhs": "(2*i + 3 + 2*(-1 - i))/4",
+    "rhs": "Rational(1,4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/4",
+     "rhs": "1/4"
+    }
+   },
+   {
+    "claim_en": "Expanded form shown on screen equals 1/4",
+    "lhs": "(2*i + 3 - 2 - 2*i)/4",
+    "rhs": "Rational(1,4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/4",
+     "rhs": "1/4"
+    }
+   },
+   {
+    "claim_en": "Wrong version: dividing by 3 (number of points) does NOT give 1/4",
+    "lhs": "(2*i + 3 + 2*(-1 - i))/3",
+    "rhs": "Rational(1,4)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0.0833)",
+     "lhs": "1/3",
+     "rhs": "1/4"
+    }
+   },
+   {
+    "claim_en": "Midpoint is the barycentre with weights 1 and 1",
+    "lhs": "(1*zA + 1*zB)/(1 + 1)",
+    "rhs": "(zA + zB)/2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "zA/2 + zB/2",
+     "rhs": "zA/2 + zB/2"
+    }
+   },
+   {
+    "claim_en": "Centroid is the barycentre with weights 1, 1, 1",
+    "lhs": "(1*zA + 1*zB + 1*zC)/(1 + 1 + 1)",
+    "rhs": "(zA + zB + zC)/3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "zA/3 + zB/3 + zC/3",
+     "rhs": "zA/3 + zB/3 + zC/3"
+    }
+   },
+   {
+    "claim_en": "If z_D = 2z_A - z_B then A is the midpoint of [BD]",
+    "lhs": "(zB + (2*zA - zB))/2",
+    "rhs": "zA",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "zA",
+     "rhs": "zA"
+    }
+   },
+   {
+    "claim_en": "Wrong version: (z_A + z_B)/2 is not 2z_A - z_B",
+    "lhs": "(zA + zB)/2",
+    "rhs": "2*zA - zB",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "zA/2 + zB/2",
+     "rhs": "2*zA - zB"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2764,
+  "output_tokens": 11912,
+  "output_tokens_details": {
+   "thinking_tokens": 7375
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.062976,
+ "batch_price": true,
+ "fails": []
+}

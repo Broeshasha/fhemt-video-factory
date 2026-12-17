@@ -1,0 +1,566 @@
+{
+ "id": "KEY-3002-P-NUC-07",
+ "job": {
+  "id": "KEY-3002-P-NUC-07",
+  "kind": "key_idea",
+  "subject": "phy",
+  "batch": "v2/phy_ch01",
+  "module": "3002",
+  "chapter": "chapter_01",
+  "also_modules": [
+   "3012"
+  ],
+  "skill": "P-NUC-07",
+  "bac_count": 14,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "kinetic"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "التأريخ وحساب المدد",
+   "en": "Dating and durations"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "N = N_0 e^{-\\lambda t}"
+    },
+    {
+     "name": "to",
+     "value": "t = \\frac{1}{\\lambda}\\ln\\frac{N_0}{N}"
+    },
+    {
+     "name": "accent",
+     "value": "\\ln\\frac{N_0}{N}"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَحْسِبُ عُمْرَ قِطْعَةِ خَشَبٍ؟",
+   "voice_en": "How do we calculate the age of a piece of wood?",
+   "caption_ar": "كيف نحسب العمر؟",
+   "caption_en": "How do we calculate the age?",
+   "source_ids": [
+    "v2/brain/phy_ch01.json#skill_cards/P-NUC-07"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "النسبة المتبقية أولا || ثم N₀/N"
+     },
+     {
+      "name": "accent",
+      "value": "ثم N₀/N"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "حَدِّدُوا أَوَّلًا النِّسْبَةَ الْمُتَبَقِّيَةَ. ثُمَّ ضَعُوا إِنْ صِفْرٍ عَلَى إِنْ.",
+    "voice_en": "First find the fraction that remains. Then put N zero over N.",
+    "caption_ar": "المتبقية أولا ثم N₀/N",
+    "caption_en": "Remaining fraction first, then N₀/N",
+    "source_ids": [
+     "v2/brain/phy_ch01.json#skill_cards/P-NUC-07"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "t = \\frac{1}{\\lambda}\\ln\\frac{N_0}{N}"
+     },
+     {
+      "name": "to",
+      "value": "t = \\frac{t_{1/2}}{\\ln 2}\\ln\\frac{N_0}{N}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{t_{1/2}}{\\ln 2}"
+     }
+    ],
+    "voice_ar": "وَبِدَلَالَةِ زَمَنِ نِصْفِ العُمُرِ: الزَّمَنُ يُسَاوِي زَمَنَ نِصْفِ العُمُرِ عَلَى لُوغَارِيتْم اثْنَيْنِ، ضَرْبَ لُوغَارِيتْم إِنْ صِفْرٍ عَلَى إِنْ.",
+    "voice_en": "In terms of the half-life: the time equals the half-life over ln 2, times ln of N zero over N.",
+    "caption_ar": "الزمن بدلالة زمن نصف العمر",
+    "caption_en": "Time using the half-life",
+    "source_ids": [
+     "v2/brain/phy_ch01.json#skill_cards/P-NUC-07"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "فقدت 75 %: بقي 75 %"
+     },
+     {
+      "name": "right",
+      "value": "فقدت 75 %: بقي 25 %"
+     },
+     {
+      "name": "cross_out",
+      "value": "بقي 75 %"
+     },
+     {
+      "name": "fix",
+      "value": "بقي 25 %"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: خَلْطُ الْمُتَفَكِّكِ بِالْمُتَبَقِّي. فَقَدَتْ خَمْسَةً وَسَبْعِينَ بِالْمِائَةِ تَعْنِي: بَقِيَ خَمْسَةٌ وَعِشْرُونَ بِالْمِائَةِ.",
+    "voice_en": "A classic trap: mixing up what decayed with what remains. Lost 75 % means 25 % remains.",
+    "caption_ar": "فقدت 75 % تعني بقي 25 %",
+    "caption_en": "Lost 75 % means 25 % remains",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-020",
+     "v2/brain/phy_ch01.json#skill_cards/P-NUC-07"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "خشب فقد 75 % من الكربون 14 || t½ = 5730 سنة || ما عمره؟"
+     },
+     {
+      "name": "accent",
+      "value": "t½ = 5730 سنة"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "قِطْعَةُ خَشَبٍ فَقَدَتْ خَمْسَةً وَسَبْعِينَ بِالْمِائَةِ مِنَ الكَرْبُونِ أَرْبَعَةَ عَشَرَ. زَمَنُ نِصْفِ العُمُرِ خَمْسَةُ آلَافٍ وَسَبْعُمِائَةٍ وَثَلَاثُونَ سَنَةً. مَا عُمْرُهَا؟",
+    "voice_en": "A piece of wood lost 75 % of its carbon 14. The half-life is 5730 years. How old is it?",
+    "caption_ar": "مثال: ما عمر القطعة؟",
+    "caption_en": "Example: how old is the piece?",
+    "source_ids": [
+     "v2/brain/phy_ch01.json#skill_cards/P-NUC-07"
+    ]
+   },
+   {
+    "seconds": 5.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\frac{N}{N_0} = 25\\%"
+     },
+     {
+      "name": "to",
+      "value": "\\frac{N_0}{N} = 4"
+     },
+     {
+      "name": "accent",
+      "value": "4"
+     }
+    ],
+    "voice_ar": "بَقِيَ خَمْسَةٌ وَعِشْرُونَ بِالْمِائَةِ. إِذَنْ إِنْ صِفْرٍ عَلَى إِنْ يُسَاوِي أَرْبَعَةً.",
+    "voice_en": "25 % remains. So N zero over N equals 4.",
+    "caption_ar": "بقي 25 % إذن N₀/N = 4",
+    "caption_en": "25 % remains, so N₀/N = 4",
+    "source_ids": [
+     "v2/brain/phy_ch01.json#skill_cards/P-NUC-07"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\frac{5730}{\\ln 2} \\times 2\\ln 2"
+     },
+     {
+      "name": "cancel",
+      "value": "\\ln 2 || \\ln 2"
+     },
+     {
+      "name": "result",
+      "value": "2 \\times 5730"
+     }
+    ],
+    "voice_ar": "تِي يُسَاوِي خَمْسَةَ آلَافٍ وَسَبْعَمِائَةٍ وَثَلَاثِينَ عَلَى لُوغَارِيتْم اثْنَيْنِ، ضَرْبَ لُوغَارِيتْم أَرْبَعَةٍ. وَلُوغَارِيتْم أَرْبَعَةٍ يُسَاوِي اثْنَيْنِ ضَرْبَ لُوغَارِيتْم اثْنَيْنِ.",
+    "voice_en": "t equals 5730 over ln 2, times ln 4. And ln 4 equals 2 times ln 2.",
+    "caption_ar": "لوغاريتم 2 يختصر",
+    "caption_en": "ln 2 cancels out",
+    "source_ids": [
+     "v2/brain/phy_ch01.json#skill_cards/P-NUC-07"
+    ]
+   },
+   {
+    "seconds": 4,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "العمر || 11460 سنة"
+     },
+     {
+      "name": "accent",
+      "value": "11460 سنة"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "إِذَنْ عُمْرُ القِطْعَةِ: أَحَدَ عَشَرَ أَلْفًا وَأَرْبَعُمِائَةٍ وَسِتُّونَ سَنَةً.",
+    "voice_en": "So the age of the piece: 11460 years.",
+    "caption_ar": "العمر 11460 سنة",
+    "caption_en": "Age: 11460 years",
+    "source_ids": [
+     "v2/brain/phy_ch01.json#skill_cards/P-NUC-07"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "t = t½ × ln(N₀/N)"
+     },
+     {
+      "name": "right",
+      "value": "t = (t½/ln 2) × ln(N₀/N)"
+     },
+     {
+      "name": "cross_out",
+      "value": "t½ × ln(N₀/N)"
+     },
+     {
+      "name": "fix",
+      "value": "(t½/ln 2) × ln(N₀/N)"
+     }
+    ],
+    "voice_ar": "وَفَخٌّ آخَرُ: نِسْيَانُ القِسْمَةِ عَلَى لُوغَارِيتْم اثْنَيْنِ. لَا تَنْسَوْا: زَمَنُ نِصْفِ العُمُرِ عَلَى لُوغَارِيتْم اثْنَيْنِ.",
+    "voice_en": "Another trap: forgetting to divide by ln 2. Do not forget: the half-life over ln 2.",
+    "caption_ar": "لا تنسوا القسمة على ln 2",
+    "caption_en": "Do not forget to divide by ln 2",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-022"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "14 سؤالا || 6 سنوات مختلفة || 2009-2021"
+     },
+     {
+      "name": "accent",
+      "value": "14 سؤالا"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "فِي فِهْرِسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ لِلْفِيزِيَاءِ: أَرْبَعَةَ عَشَرَ سُؤَالًا مُنَقَّطًا يَسْتَعْمِلُ هَذِهِ المَهَارَةَ، فِي سِتِّ سَنَوَاتٍ مُخْتَلِفَةٍ.",
+    "voice_en": "In our index of real bac physics papers: 14 scored questions use this skill, in 6 different years.",
+    "caption_ar": "14 سؤالا في 6 سنوات مختلفة",
+    "caption_en": "14 questions in 6 different years",
+    "source_ids": [
+     "v2/brain/phy/bac_steps.json#3002/count/P-NUC-07"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4.5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3002/chapter_01/source.json#chapter.title",
+   "v2/brain/phy_ch01.json#skill_cards/P-NUC-07",
+   "v2/brain/misconceptions/phy.json#MC-PHY-020",
+   "v2/brain/misconceptions/phy.json#MC-PHY-022",
+   "v2/brain/phy/bac_steps.json#3002/count/P-NUC-07"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Substituting t = (1/lambda) ln(N0/N) into N0 e^{-lambda t} gives N",
+    "lhs": "N0*exp(-lam*(log(N0/N)/lam))",
+    "rhs": "N",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "With lambda = ln2 / t_half, (1/lambda) ln(N0/N) = (t_half/ln2) ln(N0/N)",
+    "lhs": "log(N0/N)/(log(2)/t_half)",
+    "rhs": "t_half/log(2)*log(N0/N)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Lost 75 % means 100 - 75 = 25 % remains",
+    "lhs": "100-75",
+    "rhs": "25",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong claim that 75 % remains after losing 75 % is false",
+    "lhs": "75",
+    "rhs": "100-75",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "If 25 % remains, N0/N = 4",
+    "lhs": "1/Rational(25,100)",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "ln 4 = 2 ln 2",
+    "lhs": "log(4)",
+    "rhs": "2*log(2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(5730/ln2) * ln4 = 2 * 5730",
+    "lhs": "5730/log(2)*log(4)",
+    "rhs": "2*5730",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2 * 5730 = 11460",
+    "lhs": "2*5730",
+    "rhs": "11460",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong formula t = t_half ln(N0/N) (no division by ln 2) is not equal to the correct one",
+    "lhs": "t_half*log(N0/N)",
+    "rhs": "t_half/log(2)*log(N0/N)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The relation lambda = ln2 / t_half is only implied by the pack's key idea (t = (1/lambda) ln = (t_half/ln2) ln), not stated separately."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 145,
+  "est_seconds": 63,
+  "declared_seconds": 70,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Substituting t = (1/lambda) ln(N0/N) into N0 e^{-lambda t} gives N",
+    "lhs": "N0*exp(-lam*(log(N0/N)/lam))",
+    "rhs": "N",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "N",
+     "rhs": "N"
+    }
+   },
+   {
+    "claim_en": "With lambda = ln2 / t_half, (1/lambda) ln(N0/N) = (t_half/ln2) ln(N0/N)",
+    "lhs": "log(N0/N)/(log(2)/t_half)",
+    "rhs": "t_half/log(2)*log(N0/N)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "t_half*log(N0/N)/log(2)",
+     "rhs": "t_half*log(N0/N)/log(2)"
+    }
+   },
+   {
+    "claim_en": "Lost 75 % means 100 - 75 = 25 % remains",
+    "lhs": "100-75",
+    "rhs": "25",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "25",
+     "rhs": "25"
+    }
+   },
+   {
+    "claim_en": "The wrong claim that 75 % remains after losing 75 % is false",
+    "lhs": "75",
+    "rhs": "100-75",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 50)",
+     "lhs": "75",
+     "rhs": "25"
+    }
+   },
+   {
+    "claim_en": "If 25 % remains, N0/N = 4",
+    "lhs": "1/Rational(25,100)",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4",
+     "rhs": "4"
+    }
+   },
+   {
+    "claim_en": "ln 4 = 2 ln 2",
+    "lhs": "log(4)",
+    "rhs": "2*log(2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "log(4)",
+     "rhs": "2*log(2)"
+    }
+   },
+   {
+    "claim_en": "(5730/ln2) * ln4 = 2 * 5730",
+    "lhs": "5730/log(2)*log(4)",
+    "rhs": "2*5730",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5730*log(4)/log(2)",
+     "rhs": "11460"
+    }
+   },
+   {
+    "claim_en": "2 * 5730 = 11460",
+    "lhs": "2*5730",
+    "rhs": "11460",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "11460",
+     "rhs": "11460"
+    }
+   },
+   {
+    "claim_en": "The wrong formula t = t_half ln(N0/N) (no division by ln 2) is not equal to the correct one",
+    "lhs": "t_half*log(N0/N)",
+    "rhs": "t_half/log(2)*log(N0/N)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "t_half*log(N0/N)",
+     "rhs": "t_half*log(N0/N)/log(2)"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3022,
+  "output_tokens": 14387,
+  "output_tokens_details": {
+   "thinking_tokens": 9477
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.075609,
+ "batch_price": true,
+ "fails": []
+}

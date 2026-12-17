@@ -1,0 +1,491 @@
+{
+ "id": "KEY-3015-M-SEQ-02",
+ "job": {
+  "id": "KEY-3015-M-SEQ-02",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch05",
+  "module": "3015",
+  "chapter": "chapter_05",
+  "also_modules": [],
+  "skill": "M-SEQ-02",
+  "bac_count": 12,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "kinetic"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "المتتاليات الحسابية والهندسية",
+   "en": "Arithmetic and geometric sequences"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "v_n = 3 \\times 2^{n+1}"
+    },
+    {
+     "name": "to",
+     "value": "\\frac{v_{n+1}}{v_n} = 2"
+    },
+    {
+     "name": "accent",
+     "value": "2"
+    }
+   ],
+   "voice_ar": "كَيْفَ نُثْبِتُ أَنَّ مُتَتَالِيَةً مَا حِسَابِيَّةٌ أَوْ هَنْدَسِيَّةٌ؟",
+   "voice_en": "How do we prove that a sequence is arithmetic or geometric?",
+   "caption_ar": "كيف نثبت نوع المتتالية؟",
+   "caption_en": "How do we prove the type of a sequence?",
+   "source_ids": [
+    "tm/brain/tm_ch05.json#skill_cards/M-SEQ-02"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 9,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "حسابية: نجمع || هندسية: نضرب"
+     },
+     {
+      "name": "accent",
+      "value": "هندسية: نضرب"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "لِنَتَذَكَّرِ الفَرْقَ بَيْنَ النَّوْعَيْنِ. فِي الحِسَابِيَّةِ نَجْمَعُ الأَسَاسَ فِي كُلِّ خُطْوَةٍ. وَفِي الهَنْدَسِيَّةِ نَضْرِبُ فِي الأَسَاسِ.",
+    "voice_en": "Let's recall the difference between the two types. In an arithmetic sequence we add the difference at every step. In a geometric sequence we multiply by the ratio.",
+    "caption_ar": "حسابية نجمع، هندسية نضرب",
+    "caption_en": "Arithmetic adds, geometric multiplies",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-157"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "u_{n+1} = u_n + r"
+     },
+     {
+      "name": "term",
+      "value": "u_n"
+     },
+     {
+      "name": "direction",
+      "value": "left"
+     },
+     {
+      "name": "result",
+      "value": "u_{n+1} - u_n = r"
+     }
+    ],
+    "voice_ar": "لِنَبْدَأْ بِالحِسَابِيَّةِ. نَحْسُبُ الفَرْقَ بَيْنَ حَدَّيْنِ مُتَتَالِيَيْنِ. إِذَا وَجَدْنَا عَدَدًا ثَابِتًا، فَهِيَ حِسَابِيَّةٌ.",
+    "voice_en": "Let's start with arithmetic. We compute the difference between two consecutive terms. If we find a constant, it is arithmetic.",
+    "caption_ar": "الفرق ثابت: حسابية",
+    "caption_en": "Constant difference: arithmetic",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-02"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\frac{q \\times u_n}{u_n}"
+     },
+     {
+      "name": "cancel",
+      "value": "u_n"
+     },
+     {
+      "name": "result",
+      "value": "q"
+     }
+    ],
+    "voice_ar": "وَفِي الهَنْدَسِيَّةِ نَحْسُبُ النِّسْبَةَ بَيْنَ حَدَّيْنِ مُتَتَالِيَيْنِ. نُبَسِّطُ، فَيَبْقَى عَدَدٌ لَا يَتَعَلَّقُ بِالعَدَدِ إِنْ.",
+    "voice_en": "In a geometric sequence we compute the ratio between two consecutive terms. We simplify, and a number that does not depend on n remains.",
+    "caption_ar": "النسبة ثابتة: هندسية",
+    "caption_en": "Constant ratio: geometric",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\frac{v_{n+1}}{v_n} = \\frac{3 \\times 2^{n+2}}{3 \\times 2^{n+1}}"
+     },
+     {
+      "name": "to",
+      "value": "\\frac{v_{n+1}}{v_n} = 2"
+     },
+     {
+      "name": "accent",
+      "value": "2"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: فِي إِنْ يُسَاوِي ثَلَاثَةً ضَرْبَ اثْنَيْنِ أُسْ إِنْ زَائِدُ وَاحِدٍ. نَحْسُبُ النِّسْبَةَ وَنُبَسِّطُ، فَنَجِدُ اثْنَيْنِ.",
+    "voice_en": "Example: v_n equals 3 times 2 to the power n+1. We compute the ratio and simplify, and we find 2.",
+    "caption_ar": "نحسب النسبة ونبسط",
+    "caption_en": "Compute the ratio and simplify",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "هندسية || q = 2 || v_0 = 6"
+     },
+     {
+      "name": "accent",
+      "value": "v_0 = 6"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "إِذَنْ هِيَ هَنْدَسِيَّةٌ أَسَاسُهَا اثْنَانِ. وَحَدُّهَا الأَوَّلُ فِي صِفْرٍ يُسَاوِي ثَلَاثَةً ضَرْبَ اثْنَيْنِ، أَيْ سِتَّةً. هَكَذَا نُجِيبُ.",
+    "voice_en": "So it is geometric with ratio 2. Its first term v_0 equals 3 times 2, that is 6. That is how we answer.",
+    "caption_ar": "هندسية أساسها 2 وحدها الأول 6",
+    "caption_en": "Geometric, ratio 2, first term 6",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "هندسية؟ نحسب الفرق"
+     },
+     {
+      "name": "right",
+      "value": "هندسية؟ نحسب النسبة"
+     },
+     {
+      "name": "cross_out",
+      "value": "الفرق"
+     },
+     {
+      "name": "fix",
+      "value": "النسبة"
+     }
+    ],
+    "voice_ar": "انْتَبِهُوا: فِي الهَنْدَسِيَّةِ لَا نَحْسُبُ الفَرْقَ. هَذَا فَخٌّ كَلَاسِيكِيٌّ. نَحْسُبُ النِّسْبَةَ، وَنُبَسِّطُ حَتَّى نَجِدَ عَدَدًا ثَابِتًا.",
+    "voice_en": "Careful: for a geometric sequence we do not compute the difference. This is a classic trap. We compute the ratio and simplify until we get a constant.",
+    "caption_ar": "فخ كلاسيكي: الفرق بدل النسبة",
+    "caption_en": "Classic trap: difference instead of ratio",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-158"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "u_n = u_0 + nr"
+     },
+     {
+      "name": "to",
+      "value": "u_n = u_0 q^n"
+     },
+     {
+      "name": "accent",
+      "value": "q^n"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا الحَدَّ العَامَّ: فِي الحِسَابِيَّةِ نُضِيفُ الأَسَاسَ إِنْ مَرَّةً. وَفِي الهَنْدَسِيَّةِ نَضْرِبُ فِي الأَسَاسِ إِنْ مَرَّةً.",
+    "voice_en": "Remember the general term: in an arithmetic sequence we add the difference n times. In a geometric one we multiply by the ratio n times.",
+    "caption_ar": "نجمع n مرة أو نضرب n مرة",
+    "caption_en": "Add n times or multiply n times",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-157"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "12 سؤالا || في البكالوريا || 2018-2026"
+     },
+     {
+      "name": "accent",
+      "value": "12 سؤالا"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "فِي فَهْرَسِنَا لِأَسْئِلَةِ البَكَالُورْيَا الحَقِيقِيَّةِ، اثْنَا عَشَرَ سُؤَالًا مُنَقَّطًا يَسْتَعْمِلُ هَذِهِ المَهَارَةَ، بَيْنَ أَلْفَيْنِ وَثَمَانِيَةَ عَشَرَ وَأَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ.",
+    "voice_en": "In our index of real bac papers, 12 scored questions use this skill, between 2018 and 2026.",
+    "caption_ar": "12 سؤالا منقطا في فهرسنا",
+    "caption_en": "12 scored questions in our index",
+    "source_ids": [
+     "tm/brain/math/bac_steps.json#3015/count/M-SEQ-02"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/tm_ch05.json#skill_cards/M-SEQ-02",
+   "tm/brain/misconceptions/math.json#MC-MATH-157",
+   "tm/brain/misconceptions/math.json#MC-MATH-158",
+   "tm/brain/math/bac_steps.json#3015/count/M-SEQ-02"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "If u_{n+1} = u_n + r then the difference u_{n+1} - u_n equals r",
+    "lhs": "(a0 + r) - a0",
+    "rhs": "r",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "If u_{n+1} = q*u_n then the ratio u_{n+1}/u_n equals q",
+    "lhs": "q*un/un",
+    "rhs": "q",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "For v_n = 3*2^(n+1), the ratio v_{n+1}/v_n equals 2",
+    "lhs": "(3*2**(n+2))/(3*2**(n+1))",
+    "rhs": "2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "v_0 = 3*2^(0+1) = 6",
+    "lhs": "3*2**(0+1)",
+    "rhs": "6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong move: for the geometric v_n = 3*2^(n+1) the difference v_{n+1} - v_n is NOT the constant 2",
+    "lhs": "3*2**(n+2) - 3*2**(n+1)",
+    "rhs": "2",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "For u_n = u0 + n r, the difference u_{n+1} - u_n equals r",
+    "lhs": "(u0 + (n+1)*r) - (u0 + n*r)",
+    "rhs": "r",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "For u_n = u0 q^n, the ratio u_{n+1}/u_n equals q",
+    "lhs": "(u0*q**(n+1))/(u0*q**n)",
+    "rhs": "q",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 142,
+  "est_seconds": 62,
+  "declared_seconds": 68,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "If u_{n+1} = u_n + r then the difference u_{n+1} - u_n equals r",
+    "lhs": "(a0 + r) - a0",
+    "rhs": "r",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "r",
+     "rhs": "r"
+    }
+   },
+   {
+    "claim_en": "If u_{n+1} = q*u_n then the ratio u_{n+1}/u_n equals q",
+    "lhs": "q*un/un",
+    "rhs": "q",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "q",
+     "rhs": "q"
+    }
+   },
+   {
+    "claim_en": "For v_n = 3*2^(n+1), the ratio v_{n+1}/v_n equals 2",
+    "lhs": "(3*2**(n+2))/(3*2**(n+1))",
+    "rhs": "2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2**(-n - 1)*2**(n + 2)",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "v_0 = 3*2^(0+1) = 6",
+    "lhs": "3*2**(0+1)",
+    "rhs": "6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "6",
+     "rhs": "6"
+    }
+   },
+   {
+    "claim_en": "Wrong move: for the geometric v_n = 3*2^(n+1) the difference v_{n+1} - v_n is NOT the constant 2",
+    "lhs": "3*2**(n+2) - 3*2**(n+1)",
+    "rhs": "2",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "-3*2**(n + 1) + 3*2**(n + 2)",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "For u_n = u0 + n r, the difference u_{n+1} - u_n equals r",
+    "lhs": "(u0 + (n+1)*r) - (u0 + n*r)",
+    "rhs": "r",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-n*r + r*(n + 1)",
+     "rhs": "r"
+    }
+   },
+   {
+    "claim_en": "For u_n = u0 q^n, the ratio u_{n+1}/u_n equals q",
+    "lhs": "(u0*q**(n+1))/(u0*q**n)",
+    "rhs": "q",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "q**(n + 1)/q**n",
+     "rhs": "q"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3056,
+  "output_tokens": 12334,
+  "output_tokens_details": {
+   "thinking_tokens": 7912
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.065378,
+ "batch_price": true,
+ "fails": []
+}

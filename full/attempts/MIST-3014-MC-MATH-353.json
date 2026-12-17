@@ -1,0 +1,303 @@
+{
+ "id": "MIST-3014-MC-MATH-353",
+ "job": {
+  "id": "MIST-3014-MC-MATH-353",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "v2/math_ari2",
+  "module": "3014",
+  "chapter": "chapter_08",
+  "also_modules": [],
+  "misconception": "MC-MATH-353",
+  "quiz_options_using_it": 9,
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: تركيبة بيزو",
+   "en": "Common mistake: the Bézout combination"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "3a + 2b"
+    },
+    {
+     "name": "right",
+     "value": "3a − 2b"
+    },
+    {
+     "name": "cross_out",
+     "value": "+ 2b"
+    },
+    {
+     "name": "fix",
+     "value": "− 2b"
+    }
+   ],
+   "voice_ar": "إِشَارَةٌ وَاحِدَةٌ خَاطِئَةٌ، فَلَا تَخْتَفِي حُدُودُ إِنْ. فَمَا الحَلُّ؟",
+   "voice_en": "One wrong sign, and the n terms do not disappear. So what is the fix?",
+   "caption_ar": "إشارة واحدة خاطئة",
+   "caption_en": "One wrong sign",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-353"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "نريد تركيبة || تحذف n || وتعطي 1"
+     },
+     {
+      "name": "accent",
+      "value": "تحذف n"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "فِي مُبَرْهَنَةِ بِيزُو، نَبْحَثُ عَنْ تَرْكِيبَةٍ تَحْذِفُ إِنْ، وَتُعْطِي وَاحِدًا.",
+    "voice_en": "In Bézout's theorem, we look for a combination that removes n and gives one.",
+    "caption_ar": "تركيبة تحذف n",
+    "caption_en": "A combination that removes n",
+    "source_ids": [
+     "v2/brain/math_ari2.json#skill_cards/M-ARI-10"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "3(4n+1)+2(6n+1)"
+     },
+     {
+      "name": "to",
+      "value": "3(4n+1)-2(6n+1)"
+     },
+     {
+      "name": "accent",
+      "value": "-"
+     }
+    ],
+    "voice_ar": "لِنَأْخُذْ أَ يُسَاوِي أَرْبَعَةَ إِنْ زَائِدَ وَاحِدٍ، وَبِي يُسَاوِي سِتَّةَ إِنْ زَائِدَ وَاحِدٍ. نُغَيِّرُ الإِشَارَةَ.",
+    "voice_en": "Let a = 4n + 1 and b = 6n + 1. We change the sign.",
+    "caption_ar": "غيّروا الإشارة",
+    "caption_en": "Change the sign",
+    "source_ids": [
+     "v2/out/3014/chapter_08/extras.json#q_009",
+     "v2/brain/misconceptions/math.json#MC-MATH-353"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "12n+3-12n-2"
+     },
+     {
+      "name": "cancel",
+      "value": "12n || -12n"
+     },
+     {
+      "name": "result",
+      "value": "3-2=1"
+     }
+    ],
+    "voice_ar": "ثَلَاثَةٌ فِي أَ نَاقِصَ اثْنَيْنِ فِي بِي: يَذْهَبُ اثْنَا عَشَرَ إِنْ، وَيَبْقَى ثَلَاثَةٌ نَاقِصَ اثْنَيْنِ، أَيْ وَاحِدٌ.",
+    "voice_en": "Three times a minus two times b: the twelve n terms go away, and three minus two remains, which is one.",
+    "caption_ar": "حدود n تختفي",
+    "caption_en": "The n terms vanish",
+    "source_ids": [
+     "v2/out/3014/chapter_08/extras.json#q_009",
+     "v2/brain/misconceptions/math.json#MC-MATH-353"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "اضرب في معامل n في الآخر || ثم اطرح"
+     },
+     {
+      "name": "accent",
+      "value": "ثم اطرح"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "الْقَاعِدَةُ: اضْرِبُوا كُلَّ عَدَدٍ فِي مُعَامِلِ إِنْ فِي الآخَرِ، ثُمَّ اطْرَحُوا، فَتَخْتَفِي إِنْ.",
+    "voice_en": "The rule: multiply each number by the other's coefficient of n, then subtract, and n disappears.",
+    "caption_ar": "اضرب ثم اطرح",
+    "caption_en": "Multiply, then subtract",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-353",
+     "v2/brain/math_ari2.json#skill_cards/M-ARI-10"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "أخطاء شائعة وحلولها"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِمَزِيدٍ مِنَ الأَخْطَاءِ الشَّائِعَةِ.",
+   "voice_en": "Follow Fhemt for more common mistakes.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-353"
+   ]
+  },
+  "source_ids": [
+   "v2/brain/misconceptions/math.json#MC-MATH-353",
+   "v2/brain/math_ari2.json#skill_cards/M-ARI-10",
+   "v2/out/3014/chapter_08/extras.json#q_009"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "3(4n+1) - 2(6n+1) equals 1 for every n",
+    "lhs": "3*(4*n+1)-2*(6*n+1)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong combination 3(4n+1) + 2(6n+1) does not equal 1 for every n",
+    "lhs": "3*(4*n+1)+2*(6*n+1)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "12n + 3 - 12n - 2 equals 1",
+    "lhs": "12*n+3-12*n-2",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 70,
+  "est_seconds": 30,
+  "declared_seconds": 34,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "3(4n+1) - 2(6n+1) equals 1 for every n",
+    "lhs": "3*(4*n+1)-2*(6*n+1)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "The wrong combination 3(4n+1) + 2(6n+1) does not equal 1 for every n",
+    "lhs": "3*(4*n+1)+2*(6*n+1)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "24*n + 5",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "12n + 3 - 12n - 2 equals 1",
+    "lhs": "12*n+3-12*n-2",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2587,
+  "output_tokens": 7586,
+  "output_tokens_details": {
+   "thinking_tokens": 5320
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.041169,
+ "batch_price": true,
+ "fails": []
+}

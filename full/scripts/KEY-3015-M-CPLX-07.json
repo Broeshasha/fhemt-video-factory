@@ -1,0 +1,639 @@
+{
+ "id": "KEY-3015-M-CPLX-07",
+ "job": {
+  "id": "KEY-3015-M-CPLX-07",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch10",
+  "module": "3015",
+  "chapter": "chapter_10",
+  "also_modules": [],
+  "skill": "M-CPLX-07",
+  "bac_count": 3,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-code (written in session, no API)",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "الشكل الأسي وموافر",
+   "en": "Exponential form and De Moivre"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "(1+i)^6"
+    },
+    {
+     "name": "to",
+     "value": "-8i"
+    },
+    {
+     "name": "accent",
+     "value": "-8i"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَحْسُبُ قُوَّةً لِعَدَدٍ مُرَكَّبٍ بِسُهُولَةٍ؟",
+   "voice_en": "How do we compute a power of a complex number easily?",
+   "caption_ar": "كيف نحسب قوة عدد مركب؟",
+   "caption_en": "How do we compute a power of a complex number?",
+   "source_ids": [
+    "tm/brain/tm_ch10.json#skill_cards/M-CPLX-07"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6.5,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3015/chapter_10/svg/fig_04_unit_circle.svg"
+     },
+     {
+      "name": "labels",
+      "value": "الطويلة r || العمدة θ"
+     },
+     {
+      "name": "accent_label",
+      "value": "العمدة θ"
+     }
+    ],
+    "voice_ar": "نَكْتُبُ العَدَدَ المُرَكَّبَ عَلَى الشَّكْلِ الأُسِّيِّ: زِدْ يُسَاوِي أَرْ فِي إِ أُسْ إِي تِيتَا.",
+    "voice_en": "We write the complex number in exponential form: z equals r times e to the i theta.",
+    "caption_ar": "z = re^{iθ}",
+    "caption_en": "z = re^{iθ}",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-07",
+     "tm/out/3015/chapter_10/svg/fig_04_unit_circle.svg"
+    ]
+   },
+   {
+    "seconds": 5.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "e^{i\\theta}"
+     },
+     {
+      "name": "to",
+      "value": "\\cos\\theta + i\\sin\\theta"
+     },
+     {
+      "name": "accent",
+      "value": "\\cos\\theta + i\\sin\\theta"
+     }
+    ],
+    "voice_ar": "وَالعَدَدُ إِ أُسْ إِي تِيتَا يُسَاوِي كُوزِينُوس تِيتَا زَائِد إِي سِينُوس تِيتَا.",
+    "voice_en": "And e to the i theta equals cosine theta plus i sine theta.",
+    "caption_ar": "الصيغة الأساسية للشكل الأسي",
+    "caption_en": "The basic formula of exponential form",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-07",
+     "tm/brain/misconceptions/math.json#MC-MATH-259"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "(re^{i\\theta})^n = ?"
+     },
+     {
+      "name": "term",
+      "value": "n"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "r^n e^{in\\theta}"
+     }
+    ],
+    "voice_ar": "قَاعِدَةُ مُوَافِرَ: نَرْفَعُ الطَّوِيلَةَ إِلَى القُوَّةِ إِنْ، وَنَضْرِبُ العُمْدَةَ فِي إِنْ.",
+    "voice_en": "De Moivre's rule: raise the modulus to the power n, and multiply the argument by n.",
+    "caption_ar": "موافر: نرفع الطويلة ونضرب العمدة",
+    "caption_en": "De Moivre: raise the modulus, multiply the argument",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-07",
+     "tm/brain/misconceptions/math.json#MC-MATH-262"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "$(re^{i\\theta})^n = re^{in\\theta}$"
+     },
+     {
+      "name": "right",
+      "value": "$(re^{i\\theta})^n = r^n e^{in\\theta}$"
+     },
+     {
+      "name": "cross_out",
+      "value": "re^{in\\theta}"
+     },
+     {
+      "name": "fix",
+      "value": "r^n e^{in\\theta}"
+     }
+    ],
+    "voice_ar": "خَطَأٌ شَائِعٌ: نَنْسَى رَفْعَ الطَّوِيلَةِ إِلَى القُوَّةِ. الصَّحِيحُ أَنْ تَصِيرَ أَرْ أُسْ إِنْ.",
+    "voice_en": "A common mistake: forgetting to raise the modulus to the power. The right form has r to the n.",
+    "caption_ar": "لا تنسوا رفع الطويلة إلى القوة",
+    "caption_en": "Don't forget to raise the modulus to the power",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-262"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "1+i"
+     },
+     {
+      "name": "to",
+      "value": "\\sqrt{2}e^{i\\pi/4}"
+     },
+     {
+      "name": "accent",
+      "value": "e^{i\\pi/4}"
+     }
+    ],
+    "voice_ar": "لِنَحْسُبْ وَاحِدًا زَائِدَ إِي أُسْ سِتَّةٍ. الطَّوِيلَةُ جَذْرُ اثْنَيْنِ وَالعُمْدَةُ بِي عَلَى أَرْبَعَةٍ.",
+    "voice_en": "Let's compute (1 + i) to the power 6. The modulus is root 2 and the argument is pi over 4.",
+    "caption_ar": "أولا: الشكل الأسي للعدد",
+    "caption_en": "First: the exponential form",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-07"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "(\\sqrt{2}e^{i\\pi/4})^6"
+     },
+     {
+      "name": "term",
+      "value": "6"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "8e^{i3\\pi/2}"
+     }
+    ],
+    "voice_ar": "نَرْفَعُ الطَّوِيلَةَ فَنَجِدُ ثَمَانِيَةً، وَنَضْرِبُ العُمْدَةَ فِي سِتَّةٍ فَتُصْبِحُ ثَلَاثَةَ بِي عَلَى اثْنَيْنِ.",
+    "voice_en": "We raise the modulus and get 8, and multiply the argument by 6, so it becomes 3 pi over 2.",
+    "caption_ar": "نرفع الطويلة ونضرب العمدة في 6",
+    "caption_en": "Raise the modulus, multiply the argument by 6",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-07"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "8e^{i3\\pi/2}"
+     },
+     {
+      "name": "to",
+      "value": "-8i"
+     },
+     {
+      "name": "accent",
+      "value": "-8i"
+     }
+    ],
+    "voice_ar": "وَإِ أُسْ ثَلَاثَةِ بِي عَلَى اثْنَيْنِ يُسَاوِي نَاقِص إِي. إِذَنِ النَّاتِجُ نَاقِص ثَمَانِيَةٍ إِي.",
+    "voice_en": "And e to the i 3 pi over 2 equals minus i. So the result is minus 8i.",
+    "caption_ar": "(1 + i)⁶ = −8i",
+    "caption_en": "(1 + i)⁶ = −8i",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-07"
+    ]
+   },
+   {
+    "seconds": 5.5,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2018 · تقني رياضي · الموضوع الثاني · التمرين 3"
+     },
+     {
+      "name": "question",
+      "value": "اكتب العددين $\\frac{1}{z_1}$ و $\\frac{1}{z_2}$ على الشكل الأسي، حيث z₁ و z₂ حلا المعادلة (E)."
+     }
+    ],
+    "voice_ar": "هَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، سَنَةَ أَلْفَيْنِ وَثَمَانِيَةَ عَشَرَ، لِشُعْبَةِ التِّقْنِيِّ الرِّيَاضِيِّ.",
+    "voice_en": "This is a real question from the Baccalaureate, year 2018, Technical Maths stream.",
+    "caption_ar": "سؤال حقيقي من بكالوريا 2018",
+    "caption_en": "A real question from Bac 2018",
+    "source_ids": [
+     "tm/out/3015/chapter_10/practice.json#tp_02"
+    ]
+   },
+   {
+    "seconds": 4,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "اكتب العددين على الشكل الأسي"
+     },
+     {
+      "name": "circle",
+      "value": "الشكل الأسي"
+     }
+    ],
+    "voice_ar": "المَطْلُوبُ هُوَ الشَّكْلُ الأُسِّيُّ. نَحْسُبُ الطَّوِيلَةَ ثُمَّ العُمْدَةَ.",
+    "voice_en": "What is asked is the exponential form. We compute the modulus, then the argument.",
+    "caption_ar": "المطلوب: الشكل الأسي",
+    "caption_en": "Asked: the exponential form",
+    "source_ids": [
+     "tm/out/3015/chapter_10/practice.json#tp_02"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\frac{1}{z_1} = 1+\\sqrt{3}i"
+     },
+     {
+      "name": "to",
+      "value": "\\frac{1}{z_1} = 2e^{i\\pi/3}"
+     },
+     {
+      "name": "accent",
+      "value": "2e^{i\\pi/3}"
+     }
+    ],
+    "voice_ar": "الطَّوِيلَةُ اثْنَانِ وَالعُمْدَةُ بِي عَلَى ثَلَاثَةٍ. وَالعَدَدُ الآخَرُ هُوَ المُرَافِقُ.",
+    "voice_en": "The modulus is 2 and the argument is pi over 3. The other number is the conjugate.",
+    "caption_ar": "الطويلة 2 والعمدة π/3",
+    "caption_en": "Modulus 2, argument π/3",
+    "source_ids": [
+     "tm/out/3015/chapter_10/practice.json#tp_02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال الأول - ب"
+     },
+     {
+      "name": "points",
+      "value": "0.5"
+     }
+    ],
+    "voice_ar": "فِي فَهْرَسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ، ثَلَاثَةُ أَسْئِلَةٍ مُنَقَّطَةٍ تَسْتَعْمِلُ هَذِهِ المَهَارَةَ، بَيْنَ أَلْفَيْنِ وَثَمَانِيَةَ عَشَرَ وَأَلْفَيْنِ وَتِسْعَةَ عَشَرَ.",
+    "voice_en": "In our index of real Baccalaureate papers, three scored questions use this skill, between 2018 and 2019.",
+    "caption_ar": "3 أسئلة منقطة، 2018-2019",
+    "caption_en": "3 scored questions, 2018-2019",
+    "source_ids": [
+     "tm/brain/math/bac_steps.json#3015/count/M-CPLX-07",
+     "tm/out/3015/chapter_10/practice.json#tp_02"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4.5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا 3 أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا 3 أسئلة",
+   "caption_en": "Try 3 questions",
+   "source_ids": [
+    "tm/brain/tm_ch10.json#skill_cards/M-CPLX-07"
+   ]
+  },
+  "source_ids": [
+   "tm/brain/tm_ch10.json#skill_cards/M-CPLX-07",
+   "tm/brain/misconceptions/math.json#MC-MATH-259",
+   "tm/brain/misconceptions/math.json#MC-MATH-262",
+   "tm/brain/math/bac_steps.json#3015/count/M-CPLX-07",
+   "tm/out/3015/chapter_10/practice.json#tp_02",
+   "tm/out/3015/chapter_10/svg/fig_04_unit_circle.svg"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "(1+i)^6 = -8i",
+    "lhs": "(1+sqrt(-1))**6",
+    "rhs": "-8*sqrt(-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "|1+i| = sqrt(2)",
+    "lhs": "Abs(1+sqrt(-1))",
+    "rhs": "sqrt(2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "1+i = sqrt(2) e^{i pi/4}",
+    "lhs": "1+sqrt(-1)",
+    "rhs": "sqrt(2)*exp(pi*sqrt(-1)/4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(sqrt 2)^6 = 8",
+    "lhs": "sqrt(2)**6",
+    "rhs": "8",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "6 times pi/4 = 3pi/2",
+    "lhs": "6*(pi/4)",
+    "rhs": "3*pi/2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "e^{i 3pi/2} = -i",
+    "lhs": "exp(3*pi*sqrt(-1)/2)",
+    "rhs": "-sqrt(-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong version (forgetting to raise the modulus) gives -sqrt(2) i, which is NOT (1+i)^6",
+    "lhs": "(1+sqrt(-1))**6",
+    "rhs": "-sqrt(2)*sqrt(-1)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "1/z1 = 1 + sqrt(3) i for z1 = 1/4 - (sqrt(3)/4) i",
+    "lhs": "1/(Rational(1,4)-sqrt(3)/4*sqrt(-1))",
+    "rhs": "1+sqrt(3)*sqrt(-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "|1 + sqrt(3) i| = 2",
+    "lhs": "Abs(1+sqrt(3)*sqrt(-1))",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "1 + sqrt(3) i = 2 e^{i pi/3}",
+    "lhs": "1+sqrt(3)*sqrt(-1)",
+    "rhs": "2*exp(pi*sqrt(-1)/3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "1 - sqrt(3) i = 2 e^{-i pi/3}",
+    "lhs": "1-sqrt(3)*sqrt(-1)",
+    "rhs": "2*exp(-pi*sqrt(-1)/3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 8 bac_paper.exam_sheet.header 57 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 151,
+  "est_seconds": 66,
+  "declared_seconds": 72,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "(1+i)^6 = -8i",
+    "lhs": "(1+sqrt(-1))**6",
+    "rhs": "-8*sqrt(-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(1 + I)**6",
+     "rhs": "-8*I"
+    }
+   },
+   {
+    "claim_en": "|1+i| = sqrt(2)",
+    "lhs": "Abs(1+sqrt(-1))",
+    "rhs": "sqrt(2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "sqrt(2)",
+     "rhs": "sqrt(2)"
+    }
+   },
+   {
+    "claim_en": "1+i = sqrt(2) e^{i pi/4}",
+    "lhs": "1+sqrt(-1)",
+    "rhs": "sqrt(2)*exp(pi*sqrt(-1)/4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 3.71e-141)",
+     "lhs": "1 + I",
+     "rhs": "sqrt(2)*exp(I*pi/4)"
+    }
+   },
+   {
+    "claim_en": "(sqrt 2)^6 = 8",
+    "lhs": "sqrt(2)**6",
+    "rhs": "8",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "8",
+     "rhs": "8"
+    }
+   },
+   {
+    "claim_en": "6 times pi/4 = 3pi/2",
+    "lhs": "6*(pi/4)",
+    "rhs": "3*pi/2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3*pi/2",
+     "rhs": "3*pi/2"
+    }
+   },
+   {
+    "claim_en": "e^{i 3pi/2} = -i",
+    "lhs": "exp(3*pi*sqrt(-1)/2)",
+    "rhs": "-sqrt(-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-I",
+     "rhs": "-I"
+    }
+   },
+   {
+    "claim_en": "The wrong version (forgetting to raise the modulus) gives -sqrt(2) i, which is NOT (1+i)^6",
+    "lhs": "(1+sqrt(-1))**6",
+    "rhs": "-sqrt(2)*sqrt(-1)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 6.59)",
+     "lhs": "(1 + I)**6",
+     "rhs": "-sqrt(2)*I"
+    }
+   },
+   {
+    "claim_en": "1/z1 = 1 + sqrt(3) i for z1 = 1/4 - (sqrt(3)/4) i",
+    "lhs": "1/(Rational(1,4)-sqrt(3)/4*sqrt(-1))",
+    "rhs": "1+sqrt(3)*sqrt(-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/(1/4 - sqrt(3)*I/4)",
+     "rhs": "1 + sqrt(3)*I"
+    }
+   },
+   {
+    "claim_en": "|1 + sqrt(3) i| = 2",
+    "lhs": "Abs(1+sqrt(3)*sqrt(-1))",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "1 + sqrt(3) i = 2 e^{i pi/3}",
+    "lhs": "1+sqrt(3)*sqrt(-1)",
+    "rhs": "2*exp(pi*sqrt(-1)/3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 1.12e-165)",
+     "lhs": "1 + sqrt(3)*I",
+     "rhs": "2*exp(I*pi/3)"
+    }
+   },
+   {
+    "claim_en": "1 - sqrt(3) i = 2 e^{-i pi/3}",
+    "lhs": "1-sqrt(3)*sqrt(-1)",
+    "rhs": "2*exp(-pi*sqrt(-1)/3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 3.39e-167)",
+     "lhs": "1 - sqrt(3)*I",
+     "rhs": "2*exp(-I*pi/3)"
+    }
+   }
+  ]
+ },
+ "usage": {},
+ "cost_usd": 0.0,
+ "batch_price": false
+}

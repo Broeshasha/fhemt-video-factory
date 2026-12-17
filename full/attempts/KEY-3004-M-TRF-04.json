@@ -1,0 +1,475 @@
+{
+ "id": "KEY-3004-M-TRF-04",
+ "job": {
+  "id": "KEY-3004-M-TRF-04",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_trans",
+  "module": "3004",
+  "chapter": "chapter_09",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-TRF-04",
+  "bac_count": 20,
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "math_motion"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "طبيعة z′ = az + b",
+   "en": "Nature of z′ = az + b"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "$z' = z + b$ تحاك"
+    },
+    {
+     "name": "right",
+     "value": "$z' = z + b$ انسحاب"
+    },
+    {
+     "name": "cross_out",
+     "value": "تحاك"
+    },
+    {
+     "name": "fix",
+     "value": "انسحاب"
+    }
+   ],
+   "voice_ar": "هَلِ التَّحْوِيلُ زِدْ بْرِيم يُسَاوِي زِدْ زَائِدَ بِي تَحَاكٍ؟ لَا، إِنَّهُ انْسِحَابٌ!",
+   "voice_en": "Is the transformation z′ = z + b a homothety? No, it is a translation!",
+   "caption_ar": "تحاك أم انسحاب؟",
+   "caption_en": "Homothety or translation?",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-272"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 4,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "لمعرفة الطبيعة انظروا إلى $a$ فقط"
+     },
+     {
+      "name": "highlight",
+      "value": "$a$"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "لِمَعْرِفَةِ طَبِيعَةِ التَّحْوِيلِ، اُنْظُرُوا إِلَى أَ فَقَطْ.",
+    "voice_en": "To find the nature of the transformation, look only at a.",
+    "caption_ar": "انظروا إلى a فقط",
+    "caption_en": "Look only at a",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-04"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3004/chapter_09/svg/fig_01_translation.svg"
+     },
+     {
+      "name": "caption",
+      "value": "انسحاب شعاعه b"
+     }
+    ],
+    "voice_ar": "إِذَا كَانَ أَ يُسَاوِي وَاحِدًا، فَالتَّحْوِيلُ انْسِحَابٌ شُعَاعُهُ بِي. فَزِدْ زَائِدَ بِي انْسِحَابٌ.",
+    "voice_en": "If a equals 1, the transformation is a translation of vector b. So z + b is a translation.",
+    "caption_ar": "a = 1: انسحاب",
+    "caption_en": "a = 1: translation",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-04",
+     "v2/brain/misconceptions/math.json#MC-MATH-272"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "$a$ حقيقي و $a \\neq 1$: تحاك نسبته $a$"
+     },
+     {
+      "name": "highlight",
+      "value": "تحاك"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "وَإِذَا كَانَ أَ حَقِيقِيًّا وَيُخَالِفُ وَاحِدًا، فَهُوَ تَحَاكٍ نِسْبَتُهُ أَ.",
+    "voice_en": "If a is real and different from 1, it is a homothety of ratio a.",
+    "caption_ar": "a حقيقي: تحاك",
+    "caption_en": "a real: homothety",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-04"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3004/chapter_09/svg/fig_04_rotation.svg"
+     },
+     {
+      "name": "caption",
+      "value": "$|a| = 1$ و $a \\neq 1$: دوران"
+     }
+    ],
+    "voice_ar": "وَإِذَا كَانَ طُولُ أَ وَاحِدًا وَأَ يُخَالِفُ وَاحِدًا، فَهُوَ دَوَرَانٌ زَاوِيَتُهُ عُمْدَةُ أَ.",
+    "voice_en": "If the modulus of a is 1 and a is not 1, it is a rotation whose angle is the argument of a.",
+    "caption_ar": "|a| = 1: دوران",
+    "caption_en": "|a| = 1: rotation",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-04"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "a=ke^{i\\theta}"
+     },
+     {
+      "name": "to",
+      "value": "k=|a|,\\ \\theta=\\arg(a)"
+     },
+     {
+      "name": "accent",
+      "value": "k=|a|"
+     }
+    ],
+    "voice_ar": "وَفِي غَيْرِ ذَلِكَ، هُوَ تَشَابُهٌ. النِّسْبَةُ هِيَ طُولُ أَ، وَالزَّاوِيَةُ هِيَ عُمْدَةُ أَ.",
+    "voice_en": "Otherwise, it is a similarity. The ratio is the modulus of a, and the angle is the argument of a.",
+    "caption_ar": "غير ذلك: تشابه",
+    "caption_en": "Otherwise: similarity",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-04",
+     "v2/brain/misconceptions/math.json#MC-MATH-277"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "المركز: $\\omega = b$"
+     },
+     {
+      "name": "right",
+      "value": "المركز: $\\omega = \\frac{b}{1-a}$"
+     },
+     {
+      "name": "cross_out",
+      "value": "$\\omega = b$"
+     },
+     {
+      "name": "fix",
+      "value": "$\\omega = \\frac{b}{1-a}$"
+     }
+    ],
+    "voice_ar": "وَالمَرْكَزُ لَيْسَ بِي، وَلَا نَاقِصَ بِي. إِنَّهُ النُّقْطَةُ الصَّامِدَةُ: أُومِيغَا يُسَاوِي بِي عَلَى وَاحِدٍ نَاقِصِ أَ.",
+    "voice_en": "The centre is not b, nor −b. It is the fixed point: ω equals b over 1 minus a.",
+    "caption_ar": "المركز هو النقطة الصامدة",
+    "caption_en": "The centre is the fixed point",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-273",
+     "v2/brain/math_trans.json#skill_cards/M-TRF-04"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "$z' = (1+i)z - i$"
+     },
+     {
+      "name": "highlight",
+      "value": "(1+i)"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "المِثَالُ: زِدْ بْرِيم يُسَاوِي وَاحِدًا زَائِدَ آيْ ضَرْبَ زِدْ نَاقِصَ آيْ. لِنَنْظُرْ إِلَى أَ.",
+    "voice_en": "The example: z′ = (1 + i)z − i. Let's look at a.",
+    "caption_ar": "مثال: عيّنوا الطبيعة",
+    "caption_en": "Example: find the nature",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-04"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "a=1+i"
+     },
+     {
+      "name": "to",
+      "value": "a=\\sqrt{2}e^{i\\pi/4}"
+     },
+     {
+      "name": "accent",
+      "value": "\\sqrt{2}"
+     }
+    ],
+    "voice_ar": "أَ يُسَاوِي وَاحِدًا زَائِدَ آيْ. طُولُهُ جَذْرُ اثْنَيْنِ، وَلَيْسَ حَقِيقِيًّا. إِذَنْ هُوَ تَشَابُهٌ.",
+    "voice_en": "a equals 1 + i. Its modulus is √2 and it is not real. So it is a similarity.",
+    "caption_ar": "الطول جذر 2 وa غير حقيقي",
+    "caption_en": "Modulus √2, a not real",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-04"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\omega=\\frac{-i}{-i}"
+     },
+     {
+      "name": "cancel",
+      "value": "-i || -i"
+     },
+     {
+      "name": "result",
+      "value": "\\omega=1"
+     }
+    ],
+    "voice_ar": "المَرْكَزُ: أُومِيغَا يُسَاوِي نَاقِصَ آيْ عَلَى وَاحِدٍ نَاقِصِ وَاحِدٍ زَائِدِ آيْ. المَقَامُ نَاقِصُ آيْ، فَيَبْقَى وَاحِدٌ.",
+    "voice_en": "The centre: ω = −i over 1 − (1 + i). The denominator is −i, so 1 remains.",
+    "caption_ar": "المركز: ω = 1",
+    "caption_en": "Centre: ω = 1",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-04"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "تشابه مباشر: المركز $\\Omega(1)$، النسبة $\\sqrt{2}$، الزاوية $\\frac{\\pi}{4}$"
+     },
+     {
+      "name": "highlight",
+      "value": "تشابه مباشر"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "الجَوَابُ: تَشَابُهٌ مُبَاشِرٌ. المَرْكَزُ أُومِيغَا عِنْدَ وَاحِدٍ، النِّسْبَةُ جَذْرُ اثْنَيْنِ، وَالزَّاوِيَةُ بِي عَلَى أَرْبَعَةٍ.",
+    "voice_en": "The answer: a direct similarity. Centre Ω at 1, ratio √2, angle π/4.",
+    "caption_ar": "تشابه مباشر",
+    "caption_en": "Direct similarity",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-04"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "v2/brain/math_trans.json#skill_cards/M-TRF-04"
+   ]
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_09/source.json#chapter.title",
+   "v2/brain/math_trans.json#skill_cards/M-TRF-04",
+   "v2/brain/misconceptions/math.json#MC-MATH-272",
+   "v2/brain/misconceptions/math.json#MC-MATH-273",
+   "v2/brain/misconceptions/math.json#MC-MATH-277"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The centre is the fixed point: b/(1-a) satisfies omega = a*omega + b",
+    "lhs": "b/(1-a)",
+    "rhs": "a*(b/(1-a)) + b",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong centre b is not equal to b/(1-a)",
+    "lhs": "b",
+    "rhs": "b/(1-a)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Example: modulus of 1+i is sqrt(2) (real part 1, imaginary part 1)",
+    "lhs": "sqrt(1**2+1**2)",
+    "rhs": "sqrt(2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Example: centre -i/(1-(1+i)) equals 1 (q stands for i)",
+    "lhs": "(-q)/(1-(1+q))",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 148,
+  "est_seconds": 64,
+  "declared_seconds": 73,
+  "styles_used": [
+   "math_motion",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The centre is the fixed point: b/(1-a) satisfies omega = a*omega + b",
+    "lhs": "b/(1-a)",
+    "rhs": "a*(b/(1-a)) + b",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "b/(1 - a)",
+     "rhs": "a*b/(1 - a) + b"
+    }
+   },
+   {
+    "claim_en": "The wrong centre b is not equal to b/(1-a)",
+    "lhs": "b",
+    "rhs": "b/(1-a)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "b",
+     "rhs": "b/(1 - a)"
+    }
+   },
+   {
+    "claim_en": "Example: modulus of 1+i is sqrt(2) (real part 1, imaginary part 1)",
+    "lhs": "sqrt(1**2+1**2)",
+    "rhs": "sqrt(2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "sqrt(2)",
+     "rhs": "sqrt(2)"
+    }
+   },
+   {
+    "claim_en": "Example: centre -i/(1-(1+i)) equals 1 (q stands for i)",
+    "lhs": "(-q)/(1-(1+q))",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3567,
+  "output_tokens": 13712,
+  "output_tokens_details": {
+   "thinking_tokens": 9311
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.072779,
+ "batch_price": true,
+ "fails": []
+}

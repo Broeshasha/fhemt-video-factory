@@ -1,0 +1,417 @@
+{
+ "id": "MIST-3015-MC-MATH-286",
+ "job": {
+  "id": "MIST-3015-MC-MATH-286",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "tm/tm_ch12",
+  "module": "3015",
+  "chapter": "chapter_12",
+  "also_modules": [],
+  "misconception": "MC-MATH-286",
+  "quiz_options_using_it": 8,
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: الاستقامية من نسبة واحدة",
+   "en": "Common mistake: judging collinearity from one ratio"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "نسبة واحدة ⇒ مرتبطان"
+    },
+    {
+     "name": "right",
+     "value": "نفس k للإحداثيات الثلاث"
+    },
+    {
+     "name": "cross_out",
+     "value": "نسبة واحدة"
+    },
+    {
+     "name": "fix",
+     "value": "نفس k"
+    }
+   ],
+   "voice_ar": "هَلْ نِسْبَةٌ وَاحِدَةٌ تَكْفِي لِلِاسْتِقَامِيَّةِ؟",
+   "voice_en": "Is one ratio enough for collinearity?",
+   "caption_ar": "هل تكفي نسبة واحدة؟",
+   "caption_en": "Is one ratio enough?",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-286"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "نسبة واحدة || لا تكفي"
+     },
+     {
+      "name": "accent",
+      "value": "لا تكفي"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "هَذَا فَخٌّ شَائِعٌ فِي الهَنْدَسَةِ فِي الفَضَاءِ. نِسْبَةٌ وَاحِدَةٌ لَا تَكْفِي.",
+    "voice_en": "This is a classic trap in geometry in space. One ratio is not enough.",
+    "caption_ar": "فخ شائع في الهندسة",
+    "caption_en": "A classic trap in geometry",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-286",
+     "tm/out/3015/chapter_12/source.json#chapter.title"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\overrightarrow{v} = k\\,\\overrightarrow{u}"
+     },
+     {
+      "name": "to",
+      "value": "x_v = k\\,x_u,\\; y_v = k\\,y_u,\\; z_v = k\\,z_u"
+     },
+     {
+      "name": "accent",
+      "value": "k"
+     }
+    ],
+    "voice_ar": "الشَّعَاعَانِ مُرْتَبِطَانِ إِذَا كَانَ الثَّانِي يُسَاوِي كَا ضَرْبِ الأَوَّلِ، بِنَفْسِ كَا لِلْإِحْدَاثِيَّاتِ الثَّلَاثِ.",
+    "voice_en": "Two vectors are collinear if the second equals k times the first, with the same k for the three coordinates.",
+    "caption_ar": "نفس k للإحداثيات الثلاث",
+    "caption_en": "The same k for all three coordinates",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-286",
+     "tm/brain/tm_ch12.json#skill_cards/M-SPC-01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "−2/1 = −2 ⇒ مرتبطان"
+     },
+     {
+      "name": "right",
+      "value": "−1/(−2) = 1/2 ≠ −2: غير مرتبطين"
+     },
+     {
+      "name": "cross_out",
+      "value": "مرتبطان"
+     },
+     {
+      "name": "fix",
+      "value": "غير مرتبطين"
+     }
+    ],
+    "voice_ar": "لِنَأْخُذْ مِثَالًا. الشَّعَاعُ أَ بِي: وَاحِدٌ، سَالِبُ اثْنَيْنِ، وَاحِدٌ. وَالشَّعَاعُ أَ سِي: سَالِبُ اثْنَيْنِ، سَالِبُ وَاحِدٍ، وَاحِدٌ.",
+    "voice_en": "Let's take an example. Vector AB: 1, −2, 1. And vector AC: −2, −1, 1.",
+    "caption_ar": "مثال: AB و AC",
+    "caption_en": "Example: AB and AC",
+    "source_ids": [
+     "tm/brain/tm_ch12.json#skill_cards/M-SPC-01"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\frac{-2}{1} = -2"
+     },
+     {
+      "name": "to",
+      "value": "\\frac{-1}{-2} = \\frac{1}{2}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{1}{2}"
+     }
+    ],
+    "voice_ar": "النِّسْبَةُ الأُولَى سَالِبُ اثْنَيْنِ. وَالثَّانِيَةُ وَاحِدٌ عَلَى اثْنَيْنِ. نِسْبَتَانِ مُخْتَلِفَتَانِ، إِذَنْ غَيْرُ مُرْتَبِطَيْنِ.",
+    "voice_en": "The first ratio is −2. The second is 1/2. Two different ratios, so not collinear.",
+    "caption_ar": "نسبتان مختلفتان",
+    "caption_en": "Two different ratios",
+    "source_ids": [
+     "tm/brain/tm_ch12.json#skill_cards/M-SPC-01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "ليست في استقامية || تعيّن مستويا"
+     },
+     {
+      "name": "accent",
+      "value": "تعيّن مستويا"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "النِّقَاطُ أَ، بِي، سِي لَيْسَتْ فِي اسْتِقَامِيَّةٍ، فَهِيَ تُعَيِّنُ مُسْتَوِيًا. نِسْبَتَانِ مُخْتَلِفَتَانِ تَكْفِيَانِ لِنَفْيِ الِاسْتِقَامِيَّةِ.",
+    "voice_en": "The points A, B, C are not collinear, so they determine a plane. Two different ratios are enough to say no.",
+    "caption_ar": "نسبتان مختلفتان تكفيان للنفي",
+    "caption_en": "Two different ratios are enough to say no",
+    "source_ids": [
+     "tm/brain/tm_ch12.json#skill_cards/M-SPC-01"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 3,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت وافهموا أكثر"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِتَفْهَمُوا أَكْثَرَ.",
+   "voice_en": "Follow Fhemt to understand more.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/misconceptions/math.json#MC-MATH-286",
+   "tm/brain/tm_ch12.json#skill_cards/M-SPC-01",
+   "tm/out/3015/chapter_12/source.json#chapter.title"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "AB = B - A: x coordinate is 2 - 1 = 1",
+    "lhs": "Integer(2) - Integer(1)",
+    "rhs": "Integer(1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "AB: y coordinate is -1 - 1 = -2",
+    "lhs": "Integer(-1) - Integer(1)",
+    "rhs": "Integer(-2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "AC: x coordinate is -1 - 1 = -2",
+    "lhs": "Integer(-1) - Integer(1)",
+    "rhs": "Integer(-2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "AC: y coordinate is 0 - 1 = -1",
+    "lhs": "Integer(0) - Integer(1)",
+    "rhs": "Integer(-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "First ratio -2/1 equals -2",
+    "lhs": "Integer(-2)/Integer(1)",
+    "rhs": "Integer(-2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Second ratio -1/(-2) equals 1/2",
+    "lhs": "Integer(-1)/Integer(-2)",
+    "rhs": "Rational(1,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong conclusion that the two ratios are equal is false: -2 is not 1/2",
+    "lhs": "Integer(-2)",
+    "rhs": "Rational(1,2)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 78,
+  "est_seconds": 34,
+  "declared_seconds": 35,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "AB = B - A: x coordinate is 2 - 1 = 1",
+    "lhs": "Integer(2) - Integer(1)",
+    "rhs": "Integer(1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "AB: y coordinate is -1 - 1 = -2",
+    "lhs": "Integer(-1) - Integer(1)",
+    "rhs": "Integer(-2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-2",
+     "rhs": "-2"
+    }
+   },
+   {
+    "claim_en": "AC: x coordinate is -1 - 1 = -2",
+    "lhs": "Integer(-1) - Integer(1)",
+    "rhs": "Integer(-2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-2",
+     "rhs": "-2"
+    }
+   },
+   {
+    "claim_en": "AC: y coordinate is 0 - 1 = -1",
+    "lhs": "Integer(0) - Integer(1)",
+    "rhs": "Integer(-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-1",
+     "rhs": "-1"
+    }
+   },
+   {
+    "claim_en": "First ratio -2/1 equals -2",
+    "lhs": "Integer(-2)/Integer(1)",
+    "rhs": "Integer(-2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-2",
+     "rhs": "-2"
+    }
+   },
+   {
+    "claim_en": "Second ratio -1/(-2) equals 1/2",
+    "lhs": "Integer(-1)/Integer(-2)",
+    "rhs": "Rational(1,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/2",
+     "rhs": "1/2"
+    }
+   },
+   {
+    "claim_en": "The wrong conclusion that the two ratios are equal is false: -2 is not 1/2",
+    "lhs": "Integer(-2)",
+    "rhs": "Rational(1,2)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 2.5)",
+     "lhs": "-2",
+     "rhs": "1/2"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3114,
+  "output_tokens": 7886,
+  "output_tokens_details": {
+   "thinking_tokens": 4809
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.043196,
+ "batch_price": true,
+ "fails": []
+}

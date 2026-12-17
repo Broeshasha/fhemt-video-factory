@@ -1,0 +1,447 @@
+{
+ "id": "KEY-3003-C-EQ-01",
+ "job": {
+  "id": "KEY-3003-C-EQ-01",
+  "kind": "key_idea",
+  "subject": "chem",
+  "batch": "v2/chem_ch02",
+  "module": "3003",
+  "chapter": "chapter_02",
+  "also_modules": [
+   "3013"
+  ],
+  "skill": "C-EQ-01",
+  "bac_count": 45,
+  "styles": [
+   "whiteboard",
+   "wrong_right",
+   "math_motion"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "الـ pH والتركيز [H₃O⁺]",
+   "en": "pH and the concentration [H3O+]"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "whiteboard",
+   "wrong_right",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "whiteboard.marker_highlight",
+   "params": [
+    {
+     "name": "text",
+     "value": "كيف نحسب التركيز من pH؟"
+    },
+    {
+     "name": "highlight",
+     "value": "pH"
+    },
+    {
+     "name": "mark",
+     "value": "circle"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَجِدُ التَّرْكِيزَ مِنْ قِيمَةِ بِي آشْ؟",
+   "voice_en": "How do we find the concentration from the pH value?",
+   "caption_ar": "كيف نجد التركيز؟",
+   "caption_en": "How do we find the concentration?",
+   "source_ids": [
+    "v2/brain/chem_ch02.json#skill_cards/C-EQ-01"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\mathrm{pH} = -\\log[\\mathrm{H_3O^+}]"
+     },
+     {
+      "name": "to",
+      "value": "[\\mathrm{H_3O^+}] = 10^{-\\mathrm{pH}}"
+     },
+     {
+      "name": "accent",
+      "value": "10^{-\\mathrm{pH}}"
+     }
+    ],
+    "voice_ar": "لِنَتَذَكَّرِ العَلَاقَةَ: بِي آشْ يُسَاوِي نَاقِصَ لُوغَارِيتْمِ التَّرْكِيزِ. وَمِنْهَا، التَّرْكِيزُ يُسَاوِي عَشَرَةً أُسْ نَاقِصَ بِي آشْ.",
+    "voice_en": "Let's recall the relation: pH equals minus the log of the concentration. From it, the concentration equals ten to the power minus pH.",
+    "caption_ar": "العلاقة بين pH والتركيز",
+    "caption_en": "The relation between pH and concentration",
+    "source_ids": [
+     "v2/brain/chem_ch02.json#skill_cards/C-EQ-01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3003/chapter_02/svg/fig_ph_scale.svg"
+     },
+     {
+      "name": "caption",
+      "value": "حمضي أو معتدل أو أساسي"
+     }
+    ],
+    "voice_ar": "عِنْدَ خَمْسٍ وَعِشْرِينَ دَرَجَةً سِلْسِيُوس، الحَمْضِيُّ أَقَلُّ مِنْ سَبْعَةٍ، وَالمُعْتَدِلُ يُسَاوِي سَبْعَةً، وَالأَسَاسِيُّ أَكْبَرُ مِنْ سَبْعَةٍ.",
+    "voice_en": "At 25 °C, acidic is below seven, neutral equals seven, and basic is above seven.",
+    "caption_ar": "حمضي، معتدل، أساسي",
+    "caption_en": "Acidic, neutral, basic",
+    "source_ids": [
+     "v2/brain/misconceptions/chem.json#MC-CHEM-031",
+     "v2/brain/chem_ch02.json#skill_cards/C-EQ-01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "pH بدون وحدة، والتركيز بـ mol/L"
+     },
+     {
+      "name": "highlight",
+      "value": "بدون وحدة"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "التَّرْكِيزُ يُقَاسُ بِمُولْ فِي اللِّتْر. أَمَّا بِي آشْ فَهُوَ مِقْدَارٌ بِدُونِ وَحْدَةٍ، وَلَيْسَ تَرْكِيزًا.",
+    "voice_en": "Concentration is measured in moles per litre. The pH, however, is a quantity without unit, and it is not a concentration.",
+    "caption_ar": "pH بدون وحدة",
+    "caption_en": "pH has no unit",
+    "source_ids": [
+     "v2/brain/misconceptions/chem.json#MC-CHEM-030",
+     "v2/brain/chem_ch02.json#skill_cards/C-EQ-01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "[\\mathrm{H_3O^+}] = 10^{-\\mathrm{pH}}"
+     },
+     {
+      "name": "to",
+      "value": "[\\mathrm{H_3O^+}] = 10^{-3{,}4}"
+     },
+     {
+      "name": "accent",
+      "value": "10^{-3{,}4}"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: مَحْلُولٌ قِيمَةُ بِي آشْ فِيهِ ثَلَاثَةٌ فَاصِلْ أَرْبَعَةٌ. أَوْجِدُوا التَّرْكِيزَ. نُعَوِّضُ فِي العَلَاقَةِ.",
+    "voice_en": "Example: a solution whose pH is three point four. Find the concentration. We substitute in the relation.",
+    "caption_ar": "مثال: pH = 3,4",
+    "caption_en": "Example: pH = 3.4",
+    "source_ids": [
+     "v2/brain/chem_ch02.json#skill_cards/C-EQ-01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "\\([\\mathrm{H_3O^+}] = 10^{3{,}4}\\)"
+     },
+     {
+      "name": "right",
+      "value": "\\([\\mathrm{H_3O^+}] = 10^{-3{,}4}\\)"
+     },
+     {
+      "name": "cross_out",
+      "value": "10^{3{,}4}"
+     },
+     {
+      "name": "fix",
+      "value": "10^{-3{,}4}"
+     }
+    ],
+    "voice_ar": "اِنْتَبِهُوا لِفَخٍّ كَلَاسِيكِيٍّ: نِسْيَانُ إِشَارَةِ النَّاقِصِ فِي الأُسِّ. الأُسُّ هُوَ نَاقِصُ قِيمَةِ بِي آشْ.",
+    "voice_en": "Watch out for a classic trap: forgetting the minus sign in the exponent. The exponent is minus the pH value.",
+    "caption_ar": "لا تنسوا إشارة الناقص",
+    "caption_en": "Do not forget the minus sign",
+    "source_ids": [
+     "v2/brain/misconceptions/chem.json#MC-CHEM-029",
+     "v2/brain/chem_ch02.json#skill_cards/C-EQ-01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "[\\mathrm{H_3O^+}] = 10^{-3{,}4}"
+     },
+     {
+      "name": "to",
+      "value": "[\\mathrm{H_3O^+}] \\approx 4{,}0\\times 10^{-4}\\,\\mathrm{mol/L}"
+     },
+     {
+      "name": "accent",
+      "value": "4{,}0\\times 10^{-4}"
+     }
+    ],
+    "voice_ar": "بَعْدَ الحِسَابِ، التَّرْكِيزُ يُسَاوِي تَقْرِيبًا أَرْبَعَةً فَاصِلْ صِفْرًا ضَرْبَ عَشَرَةٍ أُسْ نَاقِصِ أَرْبَعَةٍ مُولْ فِي اللِّتْر.",
+    "voice_en": "After calculating, the concentration is approximately four point zero times ten to the minus four mol per litre.",
+    "caption_ar": "النتيجة بوحدة mol/L",
+    "caption_en": "The result in mol/L",
+    "source_ids": [
+     "v2/brain/chem_ch02.json#skill_cards/C-EQ-01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "نقصان pH بوحدة يضرب التركيز في 10"
+     },
+     {
+      "name": "highlight",
+      "value": "في 10"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "وَهُنَاكَ قَاعِدَةٌ مُفِيدَةٌ: عِنْدَمَا يَنْقُصُ بِي آشْ بِوَحْدَةٍ وَاحِدَةٍ، يُضْرَبُ التَّرْكِيزُ فِي عَشَرَةٍ.",
+    "voice_en": "And there is a useful rule: when the pH drops by one unit, the concentration is multiplied by ten.",
+    "caption_ar": "وحدة أقل يعني تركيزاً أكبر عشر مرات",
+    "caption_en": "One unit lower means ten times the concentration",
+    "source_ids": [
+     "v2/brain/chem_ch02.json#skill_cards/C-EQ-01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3003/chapter_02/svg/bac_2013_s2e5_fig5.svg"
+     },
+     {
+      "name": "caption",
+      "value": "45 سؤالاً منقطاً في فهرسنا"
+     }
+    ],
+    "voice_ar": "فِي فِهْرِسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ لِلْكِيمْيَاءِ، خَمْسَةٌ وَأَرْبَعُونَ سُؤَالًا مُنَقَّطًا يَسْتَعْمِلُ هَذِهِ المَهَارَةَ.",
+    "voice_en": "In our index of real bac papers for chemistry, 45 scored questions use this skill.",
+    "caption_ar": "45 سؤالاً منقطاً",
+    "caption_en": "45 scored questions",
+    "source_ids": [
+     "v2/brain/chem/bac_steps.json#3003/count/C-EQ-01"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "16 سنة مختلفة، من 2008 إلى 2026"
+     },
+     {
+      "name": "highlight",
+      "value": "16 سنة"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "وَذَلِكَ فِي سِتَّ عَشْرَةَ سَنَةً مُخْتَلِفَةً، بَيْنَ أَلْفَيْنِ وَثَمَانِيَةٍ وَأَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ.",
+    "voice_en": "That is across 16 different years, between 2008 and 2026.",
+    "caption_ar": "16 سنة مختلفة",
+    "caption_en": "16 different years",
+    "source_ids": [
+     "v2/brain/chem/bac_steps.json#3003/count/C-EQ-01"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3003/chapter_02/source.json#chapter.title",
+   "v2/brain/chem_ch02.json#skill_cards/C-EQ-01",
+   "v2/brain/misconceptions/chem.json#MC-CHEM-029",
+   "v2/brain/misconceptions/chem.json#MC-CHEM-030",
+   "v2/brain/misconceptions/chem.json#MC-CHEM-031",
+   "v2/brain/chem/bac_steps.json#3003/count/C-EQ-01"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "If [H3O+] = 10^(-x), then -log10([H3O+]) = x, i.e. pH = -log[H3O+] is consistent with [H3O+] = 10^(-pH)",
+    "lhs": "-log(10**(-x))/log(10)",
+    "rhs": "x",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "10^(-3.4) is approximately 4.0×10^(-4)",
+    "lhs": "10**(-Rational(34,10))",
+    "rhs": "Float(4.0)*10**(-4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 1e-05
+   },
+   {
+    "claim_en": "The wrong version 10^(3.4) (minus sign forgotten) is NOT equal to 10^(-3.4)",
+    "lhs": "10**(Rational(34,10))",
+    "rhs": "10**(-Rational(34,10))",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "One pH unit lower multiplies the concentration by 10",
+    "lhs": "10**(-(x-1))",
+    "rhs": "10*10**(-x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "How the letters pH are read aloud (بِي آشْ) is taken from the French-style reading convention; it is not given for pH in the pronunciation file and needs a native check.",
+   "The figures fig_ph_scale and bac_2013_s2e5_fig5 are used as illustrations; their exact content is not described in the pack, so the captions stay general."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 142,
+  "est_seconds": 62,
+  "declared_seconds": 64,
+  "styles_used": [
+   "math_motion",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "If [H3O+] = 10^(-x), then -log10([H3O+]) = x, i.e. pH = -log[H3O+] is consistent with [H3O+] = 10^(-pH)",
+    "lhs": "-log(10**(-x))/log(10)",
+    "rhs": "x",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-log(10**(-x))/log(10)",
+     "rhs": "x"
+    }
+   },
+   {
+    "claim_en": "10^(-3.4) is approximately 4.0×10^(-4)",
+    "lhs": "10**(-Rational(34,10))",
+    "rhs": "Float(4.0)*10**(-4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 1e-05,
+    "result": {
+     "ok": true,
+     "how": "tolerance 1e-05 (|diff| = 1.89e-06)",
+     "lhs": "10**(3/5)/10000",
+     "rhs": "0.000400000000000000"
+    }
+   },
+   {
+    "claim_en": "The wrong version 10^(3.4) (minus sign forgotten) is NOT equal to 10^(-3.4)",
+    "lhs": "10**(Rational(34,10))",
+    "rhs": "10**(-Rational(34,10))",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 2.51e+03)",
+     "lhs": "1000*10**(2/5)",
+     "rhs": "10**(3/5)/10000"
+    }
+   },
+   {
+    "claim_en": "One pH unit lower multiplies the concentration by 10",
+    "lhs": "10**(-(x-1))",
+    "rhs": "10*10**(-x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "10**(1 - x)",
+     "rhs": "10/10**x"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3495,
+  "output_tokens": 16137,
+  "output_tokens_details": {
+   "thinking_tokens": 11488
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.084832,
+ "batch_price": true
+}

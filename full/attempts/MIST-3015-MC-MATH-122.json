@@ -1,0 +1,326 @@
+{
+ "id": "MIST-3015-MC-MATH-122",
+ "job": {
+  "id": "MIST-3015-MC-MATH-122",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "tm/tm_ch03",
+  "module": "3015",
+  "chapter": "chapter_03",
+  "also_modules": [],
+  "misconception": "MC-MATH-122",
+  "quiz_options_using_it": 10,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: حذف الحد الباقي عند قراءة المقارب",
+   "en": "Common mistake: dropping the remaining term when reading the asymptote"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\frac{4}{e^{x}+1}"
+    },
+    {
+     "name": "to",
+     "value": "4"
+    },
+    {
+     "name": "accent",
+     "value": "4"
+    }
+   ],
+   "voice_ar": "هَلْ يَؤُولُ الحَدُّ البَاقِي دَائِمًا إِلَى صِفْرٍ؟",
+   "voice_en": "Does the remaining term always tend to zero?",
+   "caption_ar": "هل الباقي يؤول دائما إلى صفر؟",
+   "caption_en": "Does the rest always tend to zero?",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-122",
+    "tm/out/3015/chapter_03/extras.json#q_022"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "عند −∞: y = x + 2"
+     },
+     {
+      "name": "right",
+      "value": "عند −∞: y = x + 6"
+     },
+     {
+      "name": "cross_out",
+      "value": "y = x + 2"
+     },
+     {
+      "name": "fix",
+      "value": "y = x + 6"
+     }
+    ],
+    "voice_ar": "خَطَأٌ شَائِعٌ: نَحْذِفُ الحَدَّ البَاقِي، فَنَكْتُبُ المُقَارِبَ: إِيغْرِيك يُسَاوِي إِكْس زَائِدُ اثْنَيْنِ.",
+    "voice_en": "A common mistake: we drop the remaining term and write the asymptote: y = x + 2.",
+    "caption_ar": "خطأ شائع: حذف الحد الباقي",
+    "caption_en": "Common mistake: dropping the remaining term",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-122",
+     "tm/out/3015/chapter_03/extras.json#q_022"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "f(x) = ax + b + r(x) || نحسب نهاية r(x)"
+     },
+     {
+      "name": "accent",
+      "value": "نحسب نهاية r(x)"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "نَكْتُبُ إِفْ إِكْس يُسَاوِي أَ إِكْس زَائِدُ بِي زَائِدُ إِرْ إِكْس، ثُمَّ نَحْسِبُ نِهَايَةَ البَاقِي.",
+    "voice_en": "We write f(x) = ax + b + r(x), then we compute the limit of the remaining term.",
+    "caption_ar": "نكتب الباقي ونحسب نهايته",
+    "caption_en": "Write the rest and compute its limit",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-122",
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-09"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f(x)=x+2+\\frac{4}{e^{x}+1}"
+     },
+     {
+      "name": "to",
+      "value": "y=x+2+4"
+     },
+     {
+      "name": "accent",
+      "value": "4"
+     }
+    ],
+    "voice_ar": "فِي مِثَالِنَا: أَرْبَعَةٌ عَلَى أُسِّيَّةِ إِكْس زَائِدُ وَاحِدٍ تَؤُولُ إِلَى أَرْبَعَةٍ عِنْدَ نَاقِصِ مَا لَا نِهَايَةَ. إِذَنْ يُضَافُ أَرْبَعَةٌ.",
+    "voice_en": "In our example: 4/(eˣ + 1) tends to 4 at −∞. So 4 gets added.",
+    "caption_ar": "الباقي يؤول إلى 4 وليس 0",
+    "caption_en": "The rest tends to 4, not 0",
+    "source_ids": [
+     "tm/out/3015/chapter_03/extras.json#q_022",
+     "tm/brain/misconceptions/math.json#MC-MATH-122"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "x + 2 + 4 || y = x + 6"
+     },
+     {
+      "name": "accent",
+      "value": "y = x + 6"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "إِذَنِ المُقَارِبُ: إِيغْرِيك يُسَاوِي إِكْس زَائِدُ سِتَّةٍ. لَا نَنْسَى البَاقِي.",
+    "voice_en": "So the asymptote is y = x + 6. We do not forget the remaining term.",
+    "caption_ar": "المقارب: y = x + 6",
+    "caption_en": "The asymptote: y = x + 6",
+    "source_ids": [
+     "tm/out/3015/chapter_03/extras.json#q_022"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تدربوا على المقارب المائل"
+    }
+   ],
+   "voice_ar": "تَدَرَّبُوا عَلَى المُقَارِبِ المَائِلِ، وَتَابِعُونَا فِي فْهِمْتْ.",
+   "voice_en": "Practise the oblique asymptote, and follow us on Fhemt.",
+   "caption_ar": "تدربوا وتابعونا",
+   "caption_en": "Practise and follow us",
+   "source_ids": [
+    "tm/brain/tm_ch03.json#skill_cards/M-LIM-09"
+   ]
+  },
+  "source_ids": [
+   "tm/brain/misconceptions/math.json#MC-MATH-122",
+   "tm/brain/tm_ch03.json#skill_cards/M-LIM-09",
+   "tm/out/3015/chapter_03/extras.json#q_022"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "4/(e^x+1) tends to 4 as x tends to -infinity",
+    "lhs": "limit(4/(exp(x)+1), x, -oo)",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The remaining term does not tend to 0 at -infinity (the wrong belief is false)",
+    "lhs": "limit(4/(exp(x)+1), x, -oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "x + 2 + 4 equals x + 6",
+    "lhs": "x + 2 + 4",
+    "rhs": "x + 6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong asymptote y = x + 2 is not equal to y = x + 6",
+    "lhs": "x + 2",
+    "rhs": "x + 6",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 70,
+  "est_seconds": 30,
+  "declared_seconds": 34,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "4/(e^x+1) tends to 4 as x tends to -infinity",
+    "lhs": "limit(4/(exp(x)+1), x, -oo)",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4",
+     "rhs": "4"
+    }
+   },
+   {
+    "claim_en": "The remaining term does not tend to 0 at -infinity (the wrong belief is false)",
+    "lhs": "limit(4/(exp(x)+1), x, -oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 4)",
+     "lhs": "4",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "x + 2 + 4 equals x + 6",
+    "lhs": "x + 2 + 4",
+    "rhs": "x + 6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "x + 6",
+     "rhs": "x + 6"
+    }
+   },
+   {
+    "claim_en": "The wrong asymptote y = x + 2 is not equal to y = x + 6",
+    "lhs": "x + 2",
+    "rhs": "x + 6",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 4)",
+     "lhs": "x + 2",
+     "rhs": "x + 6"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2963,
+  "output_tokens": 8503,
+  "output_tokens_details": {
+   "thinking_tokens": 6077
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.04613,
+ "batch_price": true,
+ "fails": []
+}

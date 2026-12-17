@@ -1,0 +1,527 @@
+{
+ "id": "KEY-3004-M-EXP-11",
+ "job": {
+  "id": "KEY-3004-M-EXP-11",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch02",
+  "module": "3004",
+  "chapter": "chapter_02",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-EXP-11",
+  "bac_count": 30,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "الدالة ln∘u في دقيقة ونصف",
+   "en": "The function ln∘u in a minute and a half"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\ln(u(x))"
+    },
+    {
+     "name": "to",
+     "value": "\\frac{u'(x)}{u(x)}"
+    },
+    {
+     "name": "accent",
+     "value": "\\frac{u'(x)}{u(x)}"
+    }
+   ],
+   "voice_ar": "هَلْ تَعْرِفُونَ مَاذَا يَحْدُثُ عِنْدَمَا نَشْتَقُّ لُوغَارِيتْم دَالَّةٍ؟",
+   "voice_en": "Do you know what happens when we differentiate the logarithm of a function?",
+   "caption_ar": "ماذا نشتق؟ لوغاريتم دالة",
+   "caption_en": "What do we differentiate? The log of a function",
+   "source_ids": [
+    "v2/brain/math_ch02.json#skill_cards/M-EXP-11"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "math_motion.graph_draw",
+    "params": [
+     {
+      "name": "curve",
+      "value": "\\ln(x)"
+     },
+     {
+      "name": "x_min",
+      "value": "0"
+     },
+     {
+      "name": "x_max",
+      "value": "5"
+     },
+     {
+      "name": "marks",
+      "value": "(ln x)′ = 1/x"
+     },
+     {
+      "name": "accent",
+      "value": "الشرط: u(x) > 0"
+     }
+    ],
+    "voice_ar": "لُوغَارِيتْم يُو مِنْ إِكْس لَا يُوجَدُ إِلَّا حَيْثُ يُو مِنْ إِكْس أَكْبَرُ تَمَامًا مِنْ صِفْرٍ.",
+    "voice_en": "The logarithm of u(x) exists only where u(x) is strictly greater than zero.",
+    "caption_ar": "معرفة فقط حيث u(x) > 0",
+    "caption_en": "Defined only where u(x) > 0",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-11",
+     "v2/brain/misconceptions/math.json#MC-MATH-049"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "(\\ln u)'"
+     },
+     {
+      "name": "to",
+      "value": "\\frac{u'}{u}"
+     },
+     {
+      "name": "accent",
+      "value": "u'"
+     }
+    ],
+    "voice_ar": "مُشْتَقَّتُهَا يُو بْرِيم عَلَى يُو. فِي الْبَسْطِ يُو بْرِيم، وَفِي الْمَقَامِ يُو.",
+    "voice_en": "Its derivative is u prime over u. On top u prime, below u.",
+    "caption_ar": "البسط u′ والمقام u",
+    "caption_en": "u′ on top, u below",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-11"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "f(x) = ln(x² + 1). عيّن مجموعة التعريف و f′(x)."
+     },
+     {
+      "name": "circle",
+      "value": "مجموعة التعريف"
+     }
+    ],
+    "voice_ar": "لِنُطَبِّقْ عَلَى مِثَالٍ: إِفْ مِنْ إِكْس يُسَاوِي لُوغَارِيتْم إِكْس تَرْبِيع زَائِد وَاحِد. نُرِيدُ مَجْمُوعَةَ التَّعْرِيفِ وَالْمُشْتَقَّةَ.",
+    "voice_en": "Let's apply it to an example: f of x equals log of x squared plus one. We want the domain and the derivative.",
+    "caption_ar": "مثال: ln(x² + 1)",
+    "caption_en": "Example: ln(x² + 1)",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-11"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "x^2 + 1 > 0"
+     },
+     {
+      "name": "to",
+      "value": "D = \\mathbb{R}"
+     },
+     {
+      "name": "accent",
+      "value": "\\mathbb{R}"
+     }
+    ],
+    "voice_ar": "إِكْس تَرْبِيع زَائِد وَاحِد أَكْبَرُ تَمَامًا مِنْ صِفْرٍ، مِنْ أَجْلِ كُلِّ إِكْس. إِذَنِ الدَّالَّةُ مَعْرِفَةٌ عَلَى الْأَعْدَادِ الْحَقِيقِيَّةِ.",
+    "voice_en": "x squared plus one is strictly greater than zero for every x. So the function is defined on the real numbers.",
+    "caption_ar": "المجموعة: كل الأعداد الحقيقية",
+    "caption_en": "Domain: all real numbers",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-11"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "u = x^2 + 1 \\quad u' = 2x"
+     },
+     {
+      "name": "term",
+      "value": "2x"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "f'(x) = \\frac{2x}{x^2 + 1}"
+     }
+    ],
+    "voice_ar": "نَأْخُذُ يُو يُسَاوِي إِكْس تَرْبِيع زَائِد وَاحِد، فَيَكُونُ يُو بْرِيم يُسَاوِي اثْنَانِ إِكْس. نَضَعُهُ فِي الْبَسْطِ.",
+    "voice_en": "We take u equal to x squared plus one, so u prime equals two x. We put it on top.",
+    "caption_ar": "u′ = 2x في البسط",
+    "caption_en": "u′ = 2x goes on top",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-11"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "(ln u)′ = u′"
+     },
+     {
+      "name": "right",
+      "value": "(ln u)′ = u′/u"
+     },
+     {
+      "name": "cross_out",
+      "value": "= u′"
+     },
+     {
+      "name": "fix",
+      "value": "u′/u"
+     }
+    ],
+    "voice_ar": "اِنْتَبِهُوا إِلَى خَطَأٍ شَائِعٍ: نِسْيَانُ الْمَقَامِ يُو. الصَّحِيحُ: يُو بْرِيم عَلَى يُو.",
+    "voice_en": "Watch out for a common mistake: forgetting the denominator u. The correct form: u prime over u.",
+    "caption_ar": "لا تنسوا المقام u",
+    "caption_en": "Don't forget the denominator u",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-046"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2010 · علوم تجريبية · تمرين 3"
+     },
+     {
+      "name": "question",
+      "value": "دورة جوان - الموضوع الأول: f(x) = 1 + ln(2x − 1) على المجال I = ]1/2;+∞[. بيّن أن f متزايدة تماما على I ثم شكل جدول تغيراتها. (1 ن)"
+     }
+    ],
+    "voice_ar": "هَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ الْبَكَالُورْيَا، دَوْرَةِ جُوَانَ أَلْفَيْنِ وَعَشَرَةٍ. نُطَبِّقُ الْقَاعِدَةَ نَفْسَهَا.",
+    "voice_en": "This is a real bac question, June 2010. We apply the same rule.",
+    "caption_ar": "سؤال حقيقي من البكالوريا 2010",
+    "caption_en": "A real question from the 2010 bac",
+    "source_ids": [
+     "v2/out/3004/chapter_02/practice.json#p_03"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f(x) = 1 + \\ln(2x - 1)"
+     },
+     {
+      "name": "to",
+      "value": "f'(x) = \\frac{2}{2x - 1}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{2}{2x - 1}"
+     }
+    ],
+    "voice_ar": "نَشْتَقُّ: اثْنَانِ عَلَى اثْنَيْنِ إِكْس نَاقِص وَاحِدٍ. وَالْمَقَامُ أَكْبَرُ تَمَامًا مِنْ صِفْرٍ عَلَى الْمَجَالِ.",
+    "voice_en": "We differentiate: two over two x minus one. And the denominator is strictly greater than zero on the interval.",
+    "caption_ar": "f′(x) = 2/(2x − 1) > 0",
+    "caption_en": "f′(x) = 2/(2x − 1) > 0",
+    "source_ids": [
+     "v2/out/3004/chapter_02/practice.json#p_03"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "المشتقة وجدول التغيرات"
+     },
+     {
+      "name": "points",
+      "value": "1"
+     }
+    ],
+    "voice_ar": "إِذَنِ الدَّالَّةُ مُتَزَايِدَةٌ تَمَامًا، ثُمَّ نَرْسُمُ جَدْوَلَ التَّغَيُّرَاتِ. وَهَذَا الْجُزْءُ بِنُقْطَةٍ وَاحِدَةٍ.",
+    "voice_en": "So the function is strictly increasing, then we draw the variation table. This part is worth one point.",
+    "caption_ar": "الدالة متزايدة تماما",
+    "caption_en": "The function is strictly increasing",
+    "source_ids": [
+     "v2/out/3004/chapter_02/practice.json#p_03"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "ln(u(x)) معرفة ⇔ u(x) < 0"
+     },
+     {
+      "name": "right",
+      "value": "ln(u(x)) معرفة ⇔ u(x) > 0"
+     },
+     {
+      "name": "cross_out",
+      "value": "< 0"
+     },
+     {
+      "name": "fix",
+      "value": "> 0"
+     }
+    ],
+    "voice_ar": "وَلَا نَنْسَى الشَّرْطَ: يُو مِنْ إِكْس أَكْبَرُ تَمَامًا مِنْ صِفْرٍ، وَلَيْسَ أَصْغَرَ.",
+    "voice_en": "And let's not forget the condition: u(x) is strictly greater than zero, not smaller.",
+    "caption_ar": "الشرط: u(x) > 0",
+    "caption_en": "The condition: u(x) > 0",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-047"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالْآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "And now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_02/source.json#chapter.title",
+   "v2/brain/math_ch02.json#skill_cards/M-EXP-11",
+   "v2/brain/misconceptions/math.json#MC-MATH-046",
+   "v2/brain/misconceptions/math.json#MC-MATH-047",
+   "v2/brain/misconceptions/math.json#MC-MATH-049",
+   "v2/out/3004/chapter_02/practice.json#p_03"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Derivative of ln(u(x)) equals u'(x)/u(x)",
+    "lhs": "diff(log(u(x)), x)",
+    "rhs": "diff(u(x), x)/u(x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version: derivative of ln(u) is just u' (forgetting the denominator) is false",
+    "lhs": "diff(log(u(x)), x)",
+    "rhs": "diff(u(x), x)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Derivative of ln(x) is 1/x",
+    "lhs": "diff(log(x), x)",
+    "rhs": "1/x",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Derivative of u = x^2 + 1 is 2x",
+    "lhs": "diff(x**2 + 1, x)",
+    "rhs": "2*x",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Derivative of ln(x^2 + 1) is 2x/(x^2 + 1)",
+    "lhs": "diff(log(x**2 + 1), x)",
+    "rhs": "2*x/(x**2 + 1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Derivative of 1 + ln(2x - 1) is 2/(2x - 1)",
+    "lhs": "diff(1 + log(2*x - 1), x)",
+    "rhs": "2/(2*x - 1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count (30 scored questions in 15 years) is not shown because the job's styles include no big_numbers template.",
+   "The 2010 question number (I2) is not shown on screen, only year, session, stream, subject and exercise."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 154,
+  "est_seconds": 67,
+  "declared_seconds": 74,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Derivative of ln(u(x)) equals u'(x)/u(x)",
+    "lhs": "diff(log(u(x)), x)",
+    "rhs": "diff(u(x), x)/u(x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(2*x + 3)/(x**2 + 3*x + 1)",
+     "rhs": "(2*x + 3)/(x**2 + 3*x + 1)"
+    }
+   },
+   {
+    "claim_en": "Wrong version: derivative of ln(u) is just u' (forgetting the denominator) is false",
+    "lhs": "diff(log(u(x)), x)",
+    "rhs": "diff(u(x), x)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "(2*x + 3)/(x**2 + 3*x + 1)",
+     "rhs": "2*x + 3"
+    }
+   },
+   {
+    "claim_en": "Derivative of ln(x) is 1/x",
+    "lhs": "diff(log(x), x)",
+    "rhs": "1/x",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/x",
+     "rhs": "1/x"
+    }
+   },
+   {
+    "claim_en": "Derivative of u = x^2 + 1 is 2x",
+    "lhs": "diff(x**2 + 1, x)",
+    "rhs": "2*x",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*x",
+     "rhs": "2*x"
+    }
+   },
+   {
+    "claim_en": "Derivative of ln(x^2 + 1) is 2x/(x^2 + 1)",
+    "lhs": "diff(log(x**2 + 1), x)",
+    "rhs": "2*x/(x**2 + 1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*x/(x**2 + 1)",
+     "rhs": "2*x/(x**2 + 1)"
+    }
+   },
+   {
+    "claim_en": "Derivative of 1 + ln(2x - 1) is 2/(2x - 1)",
+    "lhs": "diff(1 + log(2*x - 1), x)",
+    "rhs": "2/(2*x - 1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2/(2*x - 1)",
+     "rhs": "2/(2*x - 1)"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4347,
+  "output_tokens": 16437,
+  "output_tokens_details": {
+   "thinking_tokens": 11641
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.087184,
+ "batch_price": true,
+ "fails": []
+}

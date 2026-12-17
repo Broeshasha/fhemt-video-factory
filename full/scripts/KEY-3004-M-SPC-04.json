@@ -1,0 +1,454 @@
+{
+ "id": "KEY-3004-M-SPC-04",
+ "job": {
+  "id": "KEY-3004-M-SPC-04",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_space",
+  "module": "3004",
+  "chapter": "chapter_10",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-SPC-04",
+  "bac_count": 36,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "معادلة مستوٍ: الشعاع الناظمي وحساب d",
+   "en": "Equation of a plane: the normal vector and finding d"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "ax+by+cz+d=0"
+    },
+    {
+     "name": "to",
+     "value": "\\overrightarrow{n}(a\\,;\\,b\\,;\\,c)"
+    },
+    {
+     "name": "accent",
+     "value": "(a\\,;\\,b\\,;\\,c)"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَقْرَأُ الشَّعَاعَ النَّاظِمِيَّ مِنْ مُعَادَلَةِ مُسْتَوٍ؟",
+   "voice_en": "How do we read the normal vector from the equation of a plane?",
+   "caption_ar": "كيف نقرأ الناظمي؟",
+   "caption_en": "How do we read the normal?",
+   "source_ids": [
+    "v2/brain/math_space.json#skill_cards/M-SPC-04"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3004/chapter_10/svg/fig_03_normal_vector.svg"
+     },
+     {
+      "name": "labels",
+      "value": "المستوي || الشعاع الناظمي"
+     },
+     {
+      "name": "accent_label",
+      "value": "الشعاع الناظمي"
+     }
+    ],
+    "voice_ar": "الشَّعَاعُ النَّاظِمِيُّ يَتَكَوَّنُ مِنْ مُعَامِلَاتِ إِكْس وَإِيغْرِيك وَزِدْ، بِإِشَارَاتِهَا. وَلَا نَأْخُذُ دِي، وَلَا نَحْذِفُ إِشَارَةً.",
+    "voice_en": "The normal vector is made of the coefficients of x, y and z, with their signs. We do not take d, and we do not drop a sign.",
+    "caption_ar": "معاملات x و y و z بإشاراتها",
+    "caption_en": "The coefficients of x, y, z with their signs",
+    "source_ids": [
+     "v2/brain/math_space.json#skill_cards/M-SPC-04",
+     "v2/brain/misconceptions/math.json#MC-MATH-295"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "ax+by+cz+d=0"
+     },
+     {
+      "name": "to",
+      "value": "-2x+y+5z+d=0"
+     },
+     {
+      "name": "accent",
+      "value": "-2x+y+5z"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: النَّاظِمِيُّ سَالِبُ اثْنَيْنِ وَاحِدٌ خَمْسَةٌ، وَالمُسْتَوِي يَشْمَلُ أَ. نَكْتُبُ المُعَادَلَةَ، وَدِي مَجْهُولٌ.",
+    "voice_en": "Example: the normal is (−2, 1, 5) and the plane passes through A. We write the equation, with d unknown.",
+    "caption_ar": "A(1 ; −2 ; 1) والناظمي (−2 ; 1 ; 5)",
+    "caption_en": "A(1 ; −2 ; 1) and normal (−2 ; 1 ; 5)",
+    "source_ids": [
+     "v2/brain/math_space.json#skill_cards/M-SPC-04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "-2-2+5+d=0"
+     },
+     {
+      "name": "term",
+      "value": "-2-2+5"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "d=-1"
+     }
+    ],
+    "voice_ar": "نُعَوِّضُ إِحْدَاثِيَّاتِ أَ: سَالِبُ اثْنَيْنِ نَاقِصُ اثْنَيْنِ زَائِدُ خَمْسَةٍ زَائِدُ دِي يُسَاوِي صِفْرًا. إِذَنْ دِي يُسَاوِي سَالِبَ وَاحِدٍ.",
+    "voice_en": "We substitute the coordinates of A: −2 − 2 + 5 + d = 0. So d = −1.",
+    "caption_ar": "نعوض إحداثيات A",
+    "caption_en": "Substitute the coordinates of A",
+    "source_ids": [
+     "v2/brain/math_space.json#skill_cards/M-SPC-04"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "-2x+y+5z+d=0"
+     },
+     {
+      "name": "to",
+      "value": "-2x+y+5z-1=0"
+     },
+     {
+      "name": "accent",
+      "value": "-1"
+     }
+    ],
+    "voice_ar": "الجَوَابُ: سَالِبُ اثْنَيْنِ إِكْس زَائِدُ إِيغْرِيك زَائِدُ خَمْسَةِ زِدْ نَاقِصُ وَاحِدٍ يُسَاوِي صِفْرًا.",
+    "voice_en": "The answer: −2x + y + 5z − 1 = 0.",
+    "caption_ar": "−2x + y + 5z − 1 = 0",
+    "caption_en": "−2x + y + 5z − 1 = 0",
+    "source_ids": [
+     "v2/brain/math_space.json#skill_cards/M-SPC-04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "إحداثيات A هي الناظمي: (1 ; −2 ; 1)"
+     },
+     {
+      "name": "right",
+      "value": "الناظمي هو المعطى: (−2 ; 1 ; 5)"
+     },
+     {
+      "name": "cross_out",
+      "value": "(1 ; −2 ; 1)"
+     },
+     {
+      "name": "fix",
+      "value": "(−2 ; 1 ; 5)"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: أَخْذُ إِحْدَاثِيَّاتِ النُّقْطَةِ أَ شَعَاعًا نَاظِمِيًّا. لَا، النَّاظِمِيُّ هُوَ المُعْطَى، وَيَجِبُ أَنْ تُحَقِّقَ أَ المُعَادَلَةَ.",
+    "voice_en": "A classic trap: taking the coordinates of point A as the normal vector. No: the normal is the given one, and A must satisfy the equation.",
+    "caption_ar": "فخ كلاسيكي",
+    "caption_en": "A classic trap",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-296",
+     "v2/brain/math_space.json#skill_cards/M-SPC-04"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "(\\mathcal{P})\\perp(\\mathcal{Q})"
+     },
+     {
+      "name": "to",
+      "value": "\\overrightarrow{n}\\cdot\\overrightarrow{n'}=0"
+     },
+     {
+      "name": "accent",
+      "value": "=0"
+     }
+    ],
+    "voice_ar": "يَكُونُ المُسْتَوِيَانِ مُتَعَامِدَيْنِ إِذَا كَانَ الجُدَاءُ السُّلَّمِيُّ لِنَاظِمِيَّيْهِمَا يُسَاوِي صِفْرًا.",
+    "voice_en": "Two planes are perpendicular if the dot product of their normal vectors equals zero.",
+    "caption_ar": "متعامدان ⇔ n·n′ = 0",
+    "caption_en": "Perpendicular ⇔ n·n′ = 0",
+    "source_ids": [
+     "v2/brain/math_space.json#skill_cards/M-SPC-04"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2011 · علوم تجريبية · التمرين 2 · السؤال 3ب"
+     },
+     {
+      "name": "question",
+      "value": "المستوي (𝒫) يشمل A(1;−2;1) و n⃗(−2;1;5) ناظمي له، و(𝒬) المستوي x + 2y − 7 = 0. أثبت أن (𝒫) و(𝒬) متعامدان."
+     }
+    ],
+    "voice_ar": "وَهَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا أَلْفَيْنِ وَأَحَدَ عَشَرَ، عُلُومٌ تَجْرِيبِيَّةٌ، التَّمْرِينُ الثَّانِي، السُّؤَالُ ثَلَاثَةٌ بَاءٌ: أَثْبِتُوا أَنَّ المُسْتَوِيَيْنِ مُتَعَامِدَانِ.",
+    "voice_en": "And this is a real bac question, 2011, Experimental Sciences, Exercise 2, Question 3b: prove that the two planes are perpendicular.",
+    "caption_ar": "سؤال حقيقي من البكالوريا 2011",
+    "caption_en": "A real question from the 2011 bac",
+    "source_ids": [
+     "v2/out/3004/chapter_10/practice.json#p_03"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\overrightarrow{n}\\cdot\\overrightarrow{n'}=-2+2+0"
+     },
+     {
+      "name": "cancel",
+      "value": "-2 || +2"
+     },
+     {
+      "name": "result",
+      "value": "\\overrightarrow{n}\\cdot\\overrightarrow{n'}=0"
+     }
+    ],
+    "voice_ar": "نَاظِمِيُّ المُسْتَوِي الثَّانِي وَاحِدٌ، اثْنَانِ، صِفْرٌ. نَحْسُبُ: سَالِبُ اثْنَيْنِ زَائِدُ اثْنَيْنِ زَائِدُ صِفْرٍ يُسَاوِي صِفْرًا، فَهُمَا مُتَعَامِدَانِ.",
+    "voice_en": "The normal of the second plane is (1, 2, 0). We compute: −2 + 2 + 0 = 0, so they are perpendicular.",
+    "caption_ar": "n·n′ = 0 إذن متعامدان",
+    "caption_en": "n·n′ = 0, so perpendicular",
+    "source_ids": [
+     "v2/out/3004/chapter_10/practice.json#p_03"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال 3ب"
+     },
+     {
+      "name": "points",
+      "value": "1"
+     }
+    ],
+    "voice_ar": "فِي فِهْرِسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ، سِتَّةٌ وَثَلَاثُونَ سُؤَالًا مُنَقَّطًا لِهَذِهِ المَهَارَةِ، بَيْنَ أَلْفَيْنِ وَثَمَانِيَةٍ وَأَلْفَيْنِ وَثَمَانِيَةَ عَشَرَ.",
+    "voice_en": "In our index of real bac papers there are 36 scored questions for this skill, between 2008 and 2018.",
+    "caption_ar": "هذا الجزء: 1 ن",
+    "caption_en": "This part: 1 point",
+    "source_ids": [
+     "v2/brain/math/bac_steps.json#3004/count/M-SPC-04",
+     "v2/out/3004/chapter_10/practice.json#p_03"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_10/source.json#chapter.title",
+   "v2/brain/math_space.json#skill_cards/M-SPC-04",
+   "v2/brain/misconceptions/math.json#MC-MATH-295",
+   "v2/brain/misconceptions/math.json#MC-MATH-296",
+   "v2/brain/math/bac_steps.json#3004/count/M-SPC-04",
+   "v2/out/3004/chapter_10/practice.json#p_03"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Substituting A(1;-2;1) into -2x+y+5z gives 1",
+    "lhs": "-2*1+1*(-2)+5*1",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "d = -(ax_A+by_A+cz_A) = -1",
+    "lhs": "-(-2*1+1*(-2)+5*1)",
+    "rhs": "-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "A satisfies -2x+y+5z-1=0",
+    "lhs": "-2*1+1*(-2)+5*1-1",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Normals (-2,1,5) and (1,2,0) have dot product 0",
+    "lhs": "(-2)*1+1*2+5*0",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The term 'الجداء السلمي' (dot product) is the standard name of the operation n·n′ written in the pack, but the pack itself only writes the symbol.",
+   "Session name (June) of the bac item is not stated on screen or in voice."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 2 caption_ar 11 words",
+   "long text: scene 7 bac_paper.exam_sheet.header 54 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 153,
+  "est_seconds": 67,
+  "declared_seconds": 73,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Substituting A(1;-2;1) into -2x+y+5z gives 1",
+    "lhs": "-2*1+1*(-2)+5*1",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "d = -(ax_A+by_A+cz_A) = -1",
+    "lhs": "-(-2*1+1*(-2)+5*1)",
+    "rhs": "-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-1",
+     "rhs": "-1"
+    }
+   },
+   {
+    "claim_en": "A satisfies -2x+y+5z-1=0",
+    "lhs": "-2*1+1*(-2)+5*1-1",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "Normals (-2,1,5) and (1,2,0) have dot product 0",
+    "lhs": "(-2)*1+1*2+5*0",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4496,
+  "output_tokens": 25347,
+  "output_tokens_details": {
+   "thinking_tokens": 20557
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.131883,
+ "batch_price": true
+}

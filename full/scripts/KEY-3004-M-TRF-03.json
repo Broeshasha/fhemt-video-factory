@@ -1,0 +1,556 @@
+{
+ "id": "KEY-3004-M-TRF-03",
+ "job": {
+  "id": "KEY-3004-M-TRF-03",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_trans",
+  "module": "3004",
+  "chapter": "chapter_09",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-TRF-03",
+  "bac_count": 20,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "التشابه المباشر والكتابة المركبة",
+   "en": "Direct similarity and its complex form"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "z' - \\omega = ke^{i\\theta}(z - \\omega)"
+    },
+    {
+     "name": "to",
+     "value": "z' = az + b"
+    },
+    {
+     "name": "accent",
+     "value": "az + b"
+    }
+   ],
+   "voice_ar": "هَلْ يُمْكِنُ كِتَابَةُ التَّشَابُهِ المُبَاشِرِ فِي سَطْرٍ وَاحِدٍ؟",
+   "voice_en": "Can a direct similarity be written in one line?",
+   "caption_ar": "تشابه في سطر واحد؟",
+   "caption_en": "A similarity in one line?",
+   "source_ids": [
+    "v2/brain/math_trans.json#skill_cards/M-TRF-03"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "z' - \\omega = a(z - \\omega)"
+     },
+     {
+      "name": "term",
+      "value": "\\omega"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "z' = az + \\omega(1 - a)"
+     }
+    ],
+    "voice_ar": "التَّشَابُهُ المُبَاشِرُ يَحْفَظُ نِسَبَ الأَطْوَالِ وَالزَّوَايَا المُوَجَّهَةَ. نَكْتُبُ: زِدْ بْرِيم نَاقِص أُومِيغَا يُسَاوِي أَ فِي زِدْ نَاقِص أُومِيغَا.",
+    "voice_en": "A direct similarity keeps ratios of lengths and oriented angles. We write: z′ minus omega equals a times (z minus omega).",
+    "caption_ar": "نكتب ثم ننشر",
+    "caption_en": "Write it, then expand",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-03",
+     "v2/brain/misconceptions/math.json#MC-MATH-278"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "a = 2e^{i\\pi/2}"
+     },
+     {
+      "name": "to",
+      "value": "a = 2i"
+     },
+     {
+      "name": "accent",
+      "value": "2i"
+     }
+    ],
+    "voice_ar": "المَرْكَزُ لَاحِقَتُهُ العَدَدُ التَّخَيُّلِيُّ، وَالنِّسْبَةُ اثْنَانِ، وَالزَّاوِيَةُ بِي عَلَى اثْنَيْنِ. إِذَنْ أَ يُسَاوِي اثْنَيْنِ فِي التَّخَيُّلِيِّ.",
+    "voice_en": "The centre has affix i, the ratio is 2, the angle is π/2. So a = 2i.",
+    "caption_ar": "المثال: نحسب a",
+    "caption_en": "Example: compute a",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-03"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "z' = 2iz - 2i^{2} + i"
+     },
+     {
+      "name": "cancel",
+      "value": "-2i^{2}"
+     },
+     {
+      "name": "result",
+      "value": "z' = 2iz + 2 + i"
+     }
+    ],
+    "voice_ar": "نَنْشُرُ: مُرَبَّعُ العَدَدِ التَّخَيُّلِيِّ يُسَاوِي نَاقِص وَاحِد. فَيَبْقَى زِدْ بْرِيم يُسَاوِي ضِعْفَ التَّخَيُّلِيِّ فِي زِدْ، زَائِد اثْنَيْنِ، زَائِد التَّخَيُّلِيِّ.",
+    "voice_en": "We expand: i squared equals minus 1. So z′ = 2iz + 2 + i.",
+    "caption_ar": "ننشر ونبسط",
+    "caption_en": "Expand and simplify",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-03"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "2i \\cdot 1 + 2 + i"
+     },
+     {
+      "name": "to",
+      "value": "2 + 3i"
+     },
+     {
+      "name": "accent",
+      "value": "2 + 3i"
+     }
+    ],
+    "voice_ar": "نُعَوِّضُ زِدْ يُسَاوِي وَاحِد، فَتَكُونُ صُورَةُ النُّقْطَةِ أَ: اثْنَانِ زَائِد ثَلَاثَةٌ فِي التَّخَيُّلِيِّ.",
+    "voice_en": "We substitute z = 1, so the image of point A is 2 + 3i.",
+    "caption_ar": "صورة النقطة A",
+    "caption_en": "The image of point A",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-03"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "z′ = a(z − ω)"
+     },
+     {
+      "name": "right",
+      "value": "z′ − ω = a(z − ω)"
+     },
+     {
+      "name": "cross_out",
+      "value": "z′ = a(z − ω)"
+     },
+     {
+      "name": "fix",
+      "value": "z′ − ω"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: نِسْيَانُ أُومِيغَا فِي الطَّرَفِ الأَوَّلِ. الصَّوَابُ أَنْ نَكْتُبَ زِدْ بْرِيم نَاقِص أُومِيغَا.",
+    "voice_en": "A classic trap: forgetting omega on the left side. The right way is to write z′ minus omega.",
+    "caption_ar": "لا تنسوا ω",
+    "caption_en": "Don't forget ω",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-278"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2011 - علوم تجريبية - التمرين 3 - السؤال 2ب"
+     },
+     {
+      "name": "question",
+      "value": "نعتبر التحويل T: z′ = iz − 1 − i . ما هي صورة النقطة B ذات اللاحقة 2 + 3i بالتحويل T ؟"
+     }
+    ],
+    "voice_ar": "وَالآنَ سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا لِسَنَةِ أَلْفَيْنِ وَأَحَدَ عَشَرَ: مَا صُورَةُ النُّقْطَةِ بِي بِالتَّحْوِيلِ تِي؟",
+    "voice_en": "Now a real question from the 2011 Bac: what is the image of point B by the transformation T?",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real Bac question",
+    "source_ids": [
+     "v2/out/3004/chapter_09/practice.json#p_01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "i(2 + 3i) - 1 - i"
+     },
+     {
+      "name": "to",
+      "value": "-4 + i"
+     },
+     {
+      "name": "accent",
+      "value": "-4 + i"
+     }
+    ],
+    "voice_ar": "نُعَوِّضُ: التَّخَيُّلِيُّ فِي اثْنَيْنِ زَائِد ثَلَاثَةٌ فِي التَّخَيُّلِيِّ، نَاقِص وَاحِد، نَاقِص التَّخَيُّلِيِّ، يُسَاوِي نَاقِص أَرْبَعَةٍ زَائِد التَّخَيُّلِيِّ.",
+    "voice_en": "We substitute: i(2 + 3i) − 1 − i = −4 + i.",
+    "caption_ar": "نعوض في z′",
+    "caption_en": "Substitute into z′",
+    "source_ids": [
+     "v2/out/3004/chapter_09/practice.json#p_01"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال 2ب"
+     },
+     {
+      "name": "points",
+      "value": "0.5"
+     }
+    ],
+    "voice_ar": "إِذَنْ صُورَةُ بِي هِيَ سِي. وَنَالَ هَذَا السُّؤَالُ نِصْفَ نُقْطَةٍ.",
+    "voice_en": "So the image of B is C. This question was worth half a point.",
+    "caption_ar": "صورة B هي C",
+    "caption_en": "The image of B is C",
+    "source_ids": [
+     "v2/out/3004/chapter_09/practice.json#p_01"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_09/source.json#chapter.title",
+   "v2/brain/math_trans.json#skill_cards/M-TRF-03",
+   "v2/brain/misconceptions/math.json#MC-MATH-278",
+   "v2/out/3004/chapter_09/practice.json#p_01"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Real part of a = 2e^{iπ/2} is 2cos(π/2) = 0",
+    "lhs": "2*cos(pi/2)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Imaginary part of a = 2e^{iπ/2} is 2sin(π/2) = 2",
+    "lhs": "2*sin(pi/2)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Since i² = -1, the term -2i² equals +2",
+    "lhs": "-2*(-1)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Expanding z' - w = a(z - w) gives z' = az + w(1 - a)",
+    "lhs": "a*(z - w) + w",
+    "rhs": "a*z + w*(1 - a)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong form z' = a(z - w) is NOT the same as the correct form az + w(1 - a)",
+    "lhs": "a*(z - w)",
+    "rhs": "a*z + w*(1 - a)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Image of A(1): real part is 2",
+    "lhs": "2",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Image of A(1): imaginary part is 2 + 1 = 3",
+    "lhs": "2 + 1",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2011: real part of i(2+3i) is 3*i² = -3",
+    "lhs": "3*(-1)",
+    "rhs": "-3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2011: real part of i(2+3i) - 1 - i is -3 - 1 = -4",
+    "lhs": "-3 - 1",
+    "rhs": "-4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2011: imaginary part of i(2+3i) - 1 - i is 2 - 1 = 1",
+    "lhs": "2 - 1",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The voice reads the imaginary unit i as «العَدَدُ التَّخَيُّلِيُّ»; the pronunciation file has no entry for i.",
+   "The bac count of M-TRF-03 (20 questions) was not used in this video."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 6 bac_paper.exam_sheet.header 54 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 137,
+  "est_seconds": 60,
+  "declared_seconds": 65,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Real part of a = 2e^{iπ/2} is 2cos(π/2) = 0",
+    "lhs": "2*cos(pi/2)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "Imaginary part of a = 2e^{iπ/2} is 2sin(π/2) = 2",
+    "lhs": "2*sin(pi/2)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "Since i² = -1, the term -2i² equals +2",
+    "lhs": "-2*(-1)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "Expanding z' - w = a(z - w) gives z' = az + w(1 - a)",
+    "lhs": "a*(z - w) + w",
+    "rhs": "a*z + w*(1 - a)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "a*(-w + z) + w",
+     "rhs": "a*z + w*(1 - a)"
+    }
+   },
+   {
+    "claim_en": "The wrong form z' = a(z - w) is NOT the same as the correct form az + w(1 - a)",
+    "lhs": "a*(z - w)",
+    "rhs": "a*z + w*(1 - a)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "a*(-w + z)",
+     "rhs": "a*z + w*(1 - a)"
+    }
+   },
+   {
+    "claim_en": "Image of A(1): real part is 2",
+    "lhs": "2",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "Image of A(1): imaginary part is 2 + 1 = 3",
+    "lhs": "2 + 1",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3",
+     "rhs": "3"
+    }
+   },
+   {
+    "claim_en": "Bac 2011: real part of i(2+3i) is 3*i² = -3",
+    "lhs": "3*(-1)",
+    "rhs": "-3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-3",
+     "rhs": "-3"
+    }
+   },
+   {
+    "claim_en": "Bac 2011: real part of i(2+3i) - 1 - i is -3 - 1 = -4",
+    "lhs": "-3 - 1",
+    "rhs": "-4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-4",
+     "rhs": "-4"
+    }
+   },
+   {
+    "claim_en": "Bac 2011: imaginary part of i(2+3i) - 1 - i is 2 - 1 = 1",
+    "lhs": "2 - 1",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3774,
+  "output_tokens": 13741,
+  "output_tokens_details": {
+   "thinking_tokens": 9444
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.073131,
+ "batch_price": true
+}

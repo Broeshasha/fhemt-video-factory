@@ -1,0 +1,325 @@
+{
+ "id": "MIST-3003-MC-CHEM-024",
+ "job": {
+  "id": "MIST-3003-MC-CHEM-024",
+  "kind": "mistake",
+  "subject": "chem",
+  "batch": "v2/chem_ch01",
+  "module": "3003",
+  "chapter": "chapter_01",
+  "also_modules": [
+   "3013"
+  ],
+  "misconception": "MC-CHEM-024",
+  "quiz_options_using_it": 14,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: أين نقرأ زمن نصف التفاعل؟",
+   "en": "Common mistake: where do we read the half-reaction time?"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "x(t_{1/2})=\\,?"
+    },
+    {
+     "name": "to",
+     "value": "x(t_{1/2})=\\frac{x_f}{2}"
+    },
+    {
+     "name": "accent",
+     "value": "\\frac{x_f}{2}"
+    }
+   ],
+   "voice_ar": "أَيْنَ نَقْرَأُ زَمَنَ نِصْفِ التَّفَاعُلِ عَلَى المُنْحَنَى؟",
+   "voice_en": "Where do we read the half-reaction time on the curve?",
+   "caption_ar": "أين نقرأ زمن نصف التفاعل؟",
+   "caption_en": "Where do we read the half-reaction time?",
+   "source_ids": [
+    "v2/brain/chem_ch01.json#skill_cards/C-KIN-09"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6.5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نقرأ \\(t_{1/2}\\) عند نصف المدة"
+     },
+     {
+      "name": "right",
+      "value": "نقرأ \\(t_{1/2}\\) عند \\(x_f/2\\)"
+     },
+     {
+      "name": "cross_out",
+      "value": "نصف المدة"
+     },
+     {
+      "name": "fix",
+      "value": "\\(x_f/2\\)"
+     }
+    ],
+    "voice_ar": "هَذَا فَخٌّ كَلَاسِيكِيٌّ: قِرَاءَةُ الزَّمَنِ عِنْدَ نِصْفِ المُدَّةِ. لَيْسَ هَكَذَا.",
+    "voice_en": "This is a classic trap: reading the time at half the duration. Not like this.",
+    "caption_ar": "فخ كلاسيكي: نصف المدة",
+    "caption_en": "Classic trap: half the duration",
+    "source_ids": [
+     "v2/brain/misconceptions/chem.json#MC-CHEM-024",
+     "v2/brain/chem_ch01.json#skill_cards/C-KIN-09"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "نصف التقدم || لا نصف المدة"
+     },
+     {
+      "name": "accent",
+      "value": "نصف التقدم"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "زَمَنُ نِصْفِ التَّفَاعُلِ هُوَ الزَّمَنُ اللَّازِمُ لِيَبْلُغَ التَّقَدُّمُ نِصْفَ قِيمَتِهِ النِّهَائِيَّةِ. نَنْظُرُ إِلَى التَّقَدُّمِ، لَا إِلَى المُدَّةِ.",
+    "voice_en": "The half-reaction time is the time needed for the progress to reach half its final value. We look at the progress, not the duration.",
+    "caption_ar": "نصف التقدم لا نصف المدة",
+    "caption_en": "Half the progress, not half the duration",
+    "source_ids": [
+     "v2/brain/chem_ch01.json#skill_cards/C-KIN-09"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\sigma=\\frac{\\sigma_0+\\sigma_f}{2}"
+     },
+     {
+      "name": "to",
+      "value": "\\sigma=\\frac{0{,}43+0{,}14}{2}"
+     },
+     {
+      "name": "accent",
+      "value": "0{,}43+0{,}14"
+     }
+    ],
+    "voice_ar": "نَحْسِبُ مُنْتَصَفَ القِيمَتَيْنِ الِابْتِدَائِيَّةِ وَالنِّهَائِيَّةِ لِسِيغْمَا. صِفْر فَاصِل ثَلَاثَةٌ وَأَرْبَعُونَ زَائِدًا صِفْر فَاصِل أَرْبَعَةَ عَشَرَ، عَلَى اثْنَيْنِ.",
+    "voice_en": "We compute the middle of the initial and final values of sigma. 0.43 plus 0.14, over 2.",
+    "caption_ar": "منتصف القيمتين الابتدائية والنهائية",
+    "caption_en": "The middle of the initial and final values",
+    "source_ids": [
+     "v2/brain/chem_ch01.json#skill_cards/C-KIN-09"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "σ = 0,285 S/m || ثم نسقط على محور الزمن"
+     },
+     {
+      "name": "accent",
+      "value": "σ = 0,285 S/m"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "إِذًا نَقْرَأُ زَمَنَ نِصْفِ التَّفَاعُلِ عِنْدَ صِفْر فَاصِل مِائَتَانِ وَخَمْسَةٌ وَثَمَانُونَ سِيمِنْز عَلَى المِتْرِ. ثُمَّ نُسْقِطُ عَلَى مِحْوَرِ الزَّمَنِ.",
+    "voice_en": "So we read the half-reaction time at 0.285 S/m, then project onto the time axis.",
+    "caption_ar": "نقرأ عند 0,285 S/m",
+    "caption_en": "We read at 0.285 S/m",
+    "source_ids": [
+     "v2/brain/chem_ch01.json#skill_cards/C-KIN-09"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 3,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعونا لمزيد من الأخطاء الشائعة"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِنَتَعَلَّمَ مَعًا أَخْطَاءً شَائِعَةً أُخْرَى.",
+   "voice_en": "Follow Fhemt to learn more common mistakes together.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3003/chapter_01/source.json#chapter.title",
+   "v2/brain/misconceptions/chem.json#MC-CHEM-024",
+   "v2/brain/chem_ch01.json#skill_cards/C-KIN-09"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Middle of sigma0 = 0.43 and sigma_f = 0.14 is 0.285",
+    "lhs": "(Rational(43,100)+Rational(14,100))/2",
+    "rhs": "Rational(285,1000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Half of the final progress x_f/2 is not the final value x_f (wrong reading)",
+    "lhs": "x_f/2",
+    "rhs": "x_f",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Reading at half the initial value (0.43/2 = 0.215) gives a wrong value, not 0.285",
+    "lhs": "Rational(43,100)/2",
+    "rhs": "Rational(285,1000)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Middle of initial and final values formula equals the numeric form",
+    "lhs": "(sigma0+sigma_f)/2",
+    "rhs": "sigma0/2+sigma_f/2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "Arabic readings of the Greek letter sigma and of the unit S/m (سيغما، سيمنز على المتر) are not in the PRONUNCIATION file and need a native check",
+   "The sentence that this is a classic trap uses the pack's own wording about 'half the duration'; no statistics about how many students make it"
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 77,
+  "est_seconds": 33,
+  "declared_seconds": 37,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Middle of sigma0 = 0.43 and sigma_f = 0.14 is 0.285",
+    "lhs": "(Rational(43,100)+Rational(14,100))/2",
+    "rhs": "Rational(285,1000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "57/200",
+     "rhs": "57/200"
+    }
+   },
+   {
+    "claim_en": "Half of the final progress x_f/2 is not the final value x_f (wrong reading)",
+    "lhs": "x_f/2",
+    "rhs": "x_f",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "x_f/2",
+     "rhs": "x_f"
+    }
+   },
+   {
+    "claim_en": "Reading at half the initial value (0.43/2 = 0.215) gives a wrong value, not 0.285",
+    "lhs": "Rational(43,100)/2",
+    "rhs": "Rational(285,1000)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0.07)",
+     "lhs": "43/200",
+     "rhs": "57/200"
+    }
+   },
+   {
+    "claim_en": "Middle of initial and final values formula equals the numeric form",
+    "lhs": "(sigma0+sigma_f)/2",
+    "rhs": "sigma0/2+sigma_f/2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "sigma0/2 + sigma_f/2",
+     "rhs": "sigma0/2 + sigma_f/2"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4427,
+  "output_tokens": 8217,
+  "output_tokens_details": {
+   "thinking_tokens": 5472
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.046164,
+ "batch_price": true
+}

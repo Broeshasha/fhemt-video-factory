@@ -1,0 +1,460 @@
+{
+ "id": "KEY-3014-M-ARI-03",
+ "job": {
+  "id": "KEY-3014-M-ARI-03",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ari1",
+  "module": "3014",
+  "chapter": "chapter_07",
+  "also_modules": [],
+  "skill": "M-ARI-03",
+  "bac_count": 37,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "القاسم المشترك الأكبر وخوارزمية إقليدس",
+   "en": "The greatest common divisor and Euclid's algorithm"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "أي قاسم مشترك هو القاسم المشترك الأكبر"
+    },
+    {
+     "name": "right",
+     "value": "القاسم الأكبر = آخر باق غير معدوم"
+    },
+    {
+     "name": "cross_out",
+     "value": "أي قاسم مشترك"
+    },
+    {
+     "name": "fix",
+     "value": "آخر باق غير معدوم"
+    }
+   ],
+   "voice_ar": "هَلْ كُلُّ قَاسِمٍ مُشْتَرَكٍ هُوَ القَاسِمُ المُشْتَرَكُ الأَكْبَرُ؟",
+   "voice_en": "Is every common divisor the greatest common divisor?",
+   "caption_ar": "هل كل قاسم مشترك هو الأكبر؟",
+   "caption_en": "Is every common divisor the greatest one?",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-325",
+    "v2/brain/math_ari1.json#skill_cards/M-ARI-03"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\gcd(a, b)"
+     },
+     {
+      "name": "to",
+      "value": "\\gcd(b, r)"
+     },
+     {
+      "name": "accent",
+      "value": "a = bq + r"
+     }
+    ],
+    "voice_ar": "عِنْدَمَا نَقْسِمُ أَ عَلَى بِي، يَبْقَى القَاسِمُ المُشْتَرَكُ الأَكْبَرُ نَفْسَهُ لِلْعَدَدَيْنِ بِي وَالبَاقِي. هَذِهِ فِكْرَةُ خَوَارِزْمِيَّةِ إِقْلِيدُسَ.",
+    "voice_en": "When we divide a by b, the greatest common divisor stays the same for b and the remainder. This is the idea of Euclid's algorithm.",
+    "caption_ar": "نقسم ثم نستبدل (a ، b) بـ (b ، r)",
+    "caption_en": "Divide, then replace (a, b) by (b, r)",
+    "source_ids": [
+     "v2/brain/math_ari1.json#skill_cards/M-ARI-03"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "مثال محلول"
+     },
+     {
+      "name": "question",
+      "value": "احسب القاسم المشترك الأكبر للعددين 462 و 210 بخوارزمية إقليدس."
+     }
+    ],
+    "voice_ar": "لِنَحْسُبِ القَاسِمَ المُشْتَرَكَ الأَكْبَرَ لِلْعَدَدَيْنِ أَرْبَعَمِائَةٍ وَاثْنَيْنِ وَسِتِّينَ وَمِائَتَيْنِ وَعَشَرَةٍ بِخَوَارِزْمِيَّةِ إِقْلِيدُسَ.",
+    "voice_en": "Let's compute the greatest common divisor of 462 and 210 with Euclid's algorithm.",
+    "caption_ar": "مثال: العددان 462 و 210",
+    "caption_en": "Example: the numbers 462 and 210",
+    "source_ids": [
+     "v2/brain/math_ari1.json#skill_cards/M-ARI-03"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\gcd(462, 210)"
+     },
+     {
+      "name": "to",
+      "value": "\\gcd(210, 42)"
+     },
+     {
+      "name": "accent",
+      "value": "462 = 210 \\times 2 + 42"
+     }
+    ],
+    "voice_ar": "نَقْسِمُ أَرْبَعَمِائَةٍ وَاثْنَيْنِ وَسِتِّينَ عَلَى مِائَتَيْنِ وَعَشَرَةٍ، فَيَكُونُ البَاقِي اثْنَيْنِ وَأَرْبَعِينَ. ثُمَّ نَنْتَقِلُ إِلَى مِائَتَيْنِ وَعَشَرَةٍ وَاثْنَيْنِ وَأَرْبَعِينَ.",
+    "voice_en": "We divide 462 by 210, so the remainder is 42. Then we move on to 210 and 42.",
+    "caption_ar": "القسمة الأولى: الباقي 42",
+    "caption_en": "First division: remainder 42",
+    "source_ids": [
+     "v2/brain/math_ari1.json#skill_cards/M-ARI-03"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "210 = 42 \\times 5 + 0"
+     },
+     {
+      "name": "cancel",
+      "value": "+ 0"
+     },
+     {
+      "name": "result",
+      "value": "210 = 42 \\times 5"
+     }
+    ],
+    "voice_ar": "نَقْسِمُ مِائَتَيْنِ وَعَشَرَةً عَلَى اثْنَيْنِ وَأَرْبَعِينَ، فَيَكُونُ الخَارِجُ خَمْسَةً وَالبَاقِي صِفْرًا.",
+    "voice_en": "We divide 210 by 42, so the quotient is 5 and the remainder is zero.",
+    "caption_ar": "القسمة الثانية: الباقي صفر",
+    "caption_en": "Second division: remainder zero",
+    "source_ids": [
+     "v2/brain/math_ari1.json#skill_cards/M-ARI-03"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\gcd(210, 42)"
+     },
+     {
+      "name": "to",
+      "value": "\\gcd(462, 210) = 42"
+     },
+     {
+      "name": "accent",
+      "value": "42"
+     }
+    ],
+    "voice_ar": "إِذَنِ القَاسِمُ المُشْتَرَكُ الأَكْبَرُ هُوَ اثْنَانِ وَأَرْبَعُونَ، لِأَنَّهُ آخِرُ بَاقٍ غَيْرُ مَعْدُومٍ.",
+    "voice_en": "So the greatest common divisor is 42, because it is the last non-zero remainder.",
+    "caption_ar": "الناتج: آخر باق غير معدوم",
+    "caption_en": "Result: the last non-zero remainder",
+    "source_ids": [
+     "v2/brain/math_ari1.json#skill_cards/M-ARI-03"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نتوقف عند أول باق"
+     },
+     {
+      "name": "right",
+      "value": "نواصل حتى باق معدوم"
+     },
+     {
+      "name": "cross_out",
+      "value": "نتوقف عند أول باق"
+     },
+     {
+      "name": "fix",
+      "value": "نواصل حتى باق معدوم"
+     }
+    ],
+    "voice_ar": "لَاحِظُوا فَخًّا كَلَاسِيكِيًّا: التَّوَقُّفُ عِنْدَ أَوَّلِ بَاقٍ. نُوَاصِلُ القِسْمَةَ حَتَّى البَاقِي المَعْدُومِ، وَالقَاسِمُ هُوَ البَاقِي الَّذِي قَبْلَهُ.",
+    "voice_en": "Notice a classic trap: stopping at the first remainder. We keep dividing until a zero remainder, and the divisor is the remainder just before it.",
+    "caption_ar": "لا نتوقف عند أول باق",
+    "caption_en": "Don't stop at the first remainder",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-326"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "Aₙ = (n² + 3n + 1)Bₙ + 7"
+     },
+     {
+      "name": "circle",
+      "value": "+ 7"
+     }
+    ],
+    "voice_ar": "وَفِي البَكَالُورْيَا سَنَةَ أَلْفَيْنِ وَاثْنَيْنِ وَعِشْرِينَ سُؤَالٌ حَقِيقِيٌّ: نَكْتُبُ أَ إِنْ عَلَى شَكْلِ بِي إِنْ ضَرْبَ عَدَدٍ زَائِدَ سَبْعَةٍ.",
+    "voice_en": "In the 2022 bac, a real question: we write A_n as B_n times a number, plus 7.",
+    "caption_ar": "بكالوريا 2022: نكتب Aₙ بدلالة Bₙ",
+    "caption_en": "Bac 2022: write A_n in terms of B_n",
+    "source_ids": [
+     "v2/out/3014/chapter_07/practice.json#p_03"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "التمرين الأول، السؤال 1أ"
+     },
+     {
+      "name": "points",
+      "value": "0.5"
+     }
+    ],
+    "voice_ar": "فَيَكُونُ القَاسِمُ المُشْتَرَكُ الأَكْبَرُ لِلْعَدَدَيْنِ أَ إِنْ وَبِي إِنْ هُوَ نَفْسَهُ لِبِي إِنْ وَسَبْعَةٍ. وَهَذَا الجُزْءُ بِنِصْفِ نُقْطَةٍ.",
+    "voice_en": "So the greatest common divisor of A_n and B_n is the same as that of B_n and 7. This part is worth half a point.",
+    "caption_ar": "هذا الجزء: نصف نقطة",
+    "caption_en": "This part: half a point",
+    "source_ids": [
+     "v2/out/3014/chapter_07/practice.json#p_03"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3014/chapter_07/source.json#chapter.title",
+   "v2/brain/math_ari1.json#skill_cards/M-ARI-03",
+   "v2/brain/misconceptions/math.json#MC-MATH-325",
+   "v2/brain/misconceptions/math.json#MC-MATH-326",
+   "v2/out/3014/chapter_07/practice.json#p_03"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "First Euclid step: 210 x 2 + 42 = 462",
+    "lhs": "210*2+42",
+    "rhs": "462",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Second Euclid step: 42 x 5 + 0 = 210",
+    "lhs": "42*5+0",
+    "rhs": "210",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "42 divides 462 exactly (462/42 = 11)",
+    "lhs": "Rational(462,42)",
+    "rhs": "11",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "42 divides 210 exactly (210/42 = 5)",
+    "lhs": "Rational(210,42)",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(n^2+3n+1)(n+2) = n^3+5n^2+7n+2",
+    "lhs": "(n**2+3*n+1)*(n+2)",
+    "rhs": "n**3+5*n**2+7*n+2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "A_n = (n^2+3n+1)B_n + 7",
+    "lhs": "(n**2+3*n+1)*(n+2)+7",
+    "rhs": "n**3+5*n**2+7*n+9",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 1 caption_ar 10 words"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 139,
+  "est_seconds": 60,
+  "declared_seconds": 69,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "First Euclid step: 210 x 2 + 42 = 462",
+    "lhs": "210*2+42",
+    "rhs": "462",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "462",
+     "rhs": "462"
+    }
+   },
+   {
+    "claim_en": "Second Euclid step: 42 x 5 + 0 = 210",
+    "lhs": "42*5+0",
+    "rhs": "210",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "210",
+     "rhs": "210"
+    }
+   },
+   {
+    "claim_en": "42 divides 462 exactly (462/42 = 11)",
+    "lhs": "Rational(462,42)",
+    "rhs": "11",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "11",
+     "rhs": "11"
+    }
+   },
+   {
+    "claim_en": "42 divides 210 exactly (210/42 = 5)",
+    "lhs": "Rational(210,42)",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5",
+     "rhs": "5"
+    }
+   },
+   {
+    "claim_en": "(n^2+3n+1)(n+2) = n^3+5n^2+7n+2",
+    "lhs": "(n**2+3*n+1)*(n+2)",
+    "rhs": "n**3+5*n**2+7*n+2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(n + 2)*(n**2 + 3*n + 1)",
+     "rhs": "n**3 + 5*n**2 + 7*n + 2"
+    }
+   },
+   {
+    "claim_en": "A_n = (n^2+3n+1)B_n + 7",
+    "lhs": "(n**2+3*n+1)*(n+2)+7",
+    "rhs": "n**3+5*n**2+7*n+9",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(n + 2)*(n**2 + 3*n + 1) + 7",
+     "rhs": "n**3 + 5*n**2 + 7*n + 9"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3952,
+  "output_tokens": 13851,
+  "output_tokens_details": {
+   "thinking_tokens": 9619
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.073859,
+ "batch_price": true
+}

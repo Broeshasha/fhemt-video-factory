@@ -1,0 +1,442 @@
+{
+ "id": "MIST-3004-MC-MATH-140",
+ "job": {
+  "id": "MIST-3004-MC-MATH-140",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "v2/math_ch04",
+  "module": "3004",
+  "chapter": "chapter_04",
+  "also_modules": [
+   "3014"
+  ],
+  "misconception": "MC-MATH-140",
+  "quiz_options_using_it": 13,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: قراءة مركز التناظر",
+   "en": "Common mistake: reading the centre of symmetry"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "f(4-x)+f(x)=6"
+    },
+    {
+     "name": "to",
+     "value": "\\omega(2;3)"
+    },
+    {
+     "name": "accent",
+     "value": "\\omega(2;3)"
+    }
+   ],
+   "voice_ar": "هَلْ تَعْرِفُونَ كَيْفَ نَقْرَأُ المَرْكَزَ مِنْ هَذِهِ المُعَادَلَةِ؟",
+   "voice_en": "Do you know how to read the centre from this equation?",
+   "caption_ar": "كيف نقرأ المركز؟",
+   "caption_en": "How do we read the centre?",
+   "source_ids": [
+    "v2/out/3004/chapter_04/extras.json#q_016"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "المركز ω(4;6)"
+     },
+     {
+      "name": "right",
+      "value": "المركز ω(2;3)"
+     },
+     {
+      "name": "cross_out",
+      "value": "ω(4;6)"
+     },
+     {
+      "name": "fix",
+      "value": "ω(2;3)"
+     }
+    ],
+    "voice_ar": "خَطَأٌ شَائِعٌ: نَأْخُذُ العَدَدَيْنِ كَمَا هُمَا، فَنَكْتُبُ المَرْكَزَ أَرْبَعَةً وَسِتَّةً.",
+    "voice_en": "A common mistake: we take the two numbers as they are, and write the centre as four and six.",
+    "caption_ar": "خطأ شائع: أخذ العددين كما هما",
+    "caption_en": "Common mistake: taking the two numbers as they are",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-140",
+     "v2/out/3004/chapter_04/extras.json#q_016"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "2a = 4 || 2b = 6 || نقسّم الاثنين"
+     },
+     {
+      "name": "accent",
+      "value": "نقسّم الاثنين"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "الأَرْبَعَةُ هِيَ اثْنَانِ أَ، وَالسِّتَّةُ هِيَ اثْنَانِ بِي، فَنُقَسِّمُ كُلًّا مِنْهُمَا عَلَى اثْنَيْنِ.",
+    "voice_en": "Four is two a, and six is two b, so we halve each of them.",
+    "caption_ar": "الأربعة هي 2a والستة هي 2b",
+    "caption_en": "Four is 2a and six is 2b",
+    "source_ids": [
+     "v2/out/3004/chapter_04/extras.json#q_016"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f(2a-x)+f(x)=2b"
+     },
+     {
+      "name": "to",
+      "value": "\\omega(a;b)"
+     },
+     {
+      "name": "accent",
+      "value": "\\omega(a;b)"
+     }
+    ],
+    "voice_ar": "القَاعِدَةُ: نُقَسِّمُ العَدَدَيْنِ عَلَى اثْنَيْنِ، فَنَجِدُ المَرْكَزَ أَ وَبِي.",
+    "voice_en": "The rule: we halve both numbers and find the centre a and b.",
+    "caption_ar": "قسّم الاثنين على 2",
+    "caption_en": "Halve both by 2",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-140",
+     "v2/brain/math_ch04.json#skill_cards/M-STU-07"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "f(2 − x) + f(x) = −2 ⇒ ω(2;−2)"
+     },
+     {
+      "name": "right",
+      "value": "f(2 − x) + f(x) = −2 ⇒ ω(1;−1)"
+     },
+     {
+      "name": "cross_out",
+      "value": "ω(2;−2)"
+     },
+     {
+      "name": "fix",
+      "value": "ω(1;−1)"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: إِذَا كَانَ المَجْمُوعُ سَالِبَ اثْنَيْنِ، فَالمَرْكَزُ وَاحِدٌ وَسَالِبُ وَاحِدٍ.",
+    "voice_en": "Example: if the sum is minus two, the centre is one and minus one.",
+    "caption_ar": "مثال: المجموع −2 والمركز (1;−1)",
+    "caption_en": "Example: the sum is −2 and the centre is (1;−1)",
+    "source_ids": [
+     "v2/out/3014/chapter_04/extras.json#q_031"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "قسّم الاثنين || لا تبدّل الإحداثيين"
+     },
+     {
+      "name": "accent",
+      "value": "قسّم الاثنين"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: نُقَسِّمُ الاِثْنَيْنِ مَعًا، وَلَا نُبَدِّلُ مَكَانَ الإِحْدَاثِيَّيْنِ.",
+    "voice_en": "Remember: we halve both together, and we do not swap the two coordinates.",
+    "caption_ar": "قسّم الاثنين ولا تبدّل",
+    "caption_en": "Halve both, do not swap",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-140"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت لتتعلموا المزيد"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِتَتَعَلَّمُوا المَزِيدَ.",
+   "voice_en": "Follow Fhemt to learn more.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_04/source.json#chapter.title",
+   "v2/brain/misconceptions/math.json#MC-MATH-140",
+   "v2/brain/math_ch04.json#skill_cards/M-STU-07",
+   "v2/out/3004/chapter_04/extras.json#q_016",
+   "v2/out/3014/chapter_04/extras.json#q_031"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "2a = 4 gives a = 2",
+    "lhs": "Rational(4,2)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2b = 6 gives b = 3",
+    "lhs": "Rational(6,2)",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong: taking 4 as the first coordinate of the centre instead of halving it",
+    "lhs": "4",
+    "rhs": "Rational(4,2)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong: taking 6 as the second coordinate of the centre instead of halving it",
+    "lhs": "6",
+    "rhs": "Rational(6,2)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2b = 2b gives b by halving",
+    "lhs": "(2*b)/2",
+    "rhs": "b",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2a = 2 gives a = 1",
+    "lhs": "Rational(2,2)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2b = -2 gives b = -1",
+    "lhs": "Rational(-2,2)",
+    "rhs": "-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong: taking 2 as the first coordinate when 2a = 2",
+    "lhs": "2",
+    "rhs": "Rational(2,2)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 62,
+  "est_seconds": 27,
+  "declared_seconds": 37,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "2a = 4 gives a = 2",
+    "lhs": "Rational(4,2)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "2b = 6 gives b = 3",
+    "lhs": "Rational(6,2)",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3",
+     "rhs": "3"
+    }
+   },
+   {
+    "claim_en": "Wrong: taking 4 as the first coordinate of the centre instead of halving it",
+    "lhs": "4",
+    "rhs": "Rational(4,2)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 2)",
+     "lhs": "4",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "Wrong: taking 6 as the second coordinate of the centre instead of halving it",
+    "lhs": "6",
+    "rhs": "Rational(6,2)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 3)",
+     "lhs": "6",
+     "rhs": "3"
+    }
+   },
+   {
+    "claim_en": "2b = 2b gives b by halving",
+    "lhs": "(2*b)/2",
+    "rhs": "b",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "b",
+     "rhs": "b"
+    }
+   },
+   {
+    "claim_en": "2a = 2 gives a = 1",
+    "lhs": "Rational(2,2)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "2b = -2 gives b = -1",
+    "lhs": "Rational(-2,2)",
+    "rhs": "-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-1",
+     "rhs": "-1"
+    }
+   },
+   {
+    "claim_en": "Wrong: taking 2 as the first coordinate when 2a = 2",
+    "lhs": "2",
+    "rhs": "Rational(2,2)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 1)",
+     "lhs": "2",
+     "rhs": "1"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3889,
+  "output_tokens": 7657,
+  "output_tokens_details": {
+   "thinking_tokens": 4778
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.042826,
+ "batch_price": true
+}

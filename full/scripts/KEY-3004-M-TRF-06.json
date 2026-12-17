@@ -1,0 +1,645 @@
+{
+ "id": "KEY-3004-M-TRF-06",
+ "job": {
+  "id": "KEY-3004-M-TRF-06",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_trans",
+  "module": "3004",
+  "chapter": "chapter_09",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-TRF-06",
+  "bac_count": 1,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "تركيب التشابهات: النسب تُضرب والزوايا تُجمع",
+   "en": "Composing similarities: ratios multiply, angles add"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "النسبة k₁ + k₂ والزاوية θ₁ × θ₂"
+    },
+    {
+     "name": "right",
+     "value": "النسبة k₁k₂ والزاوية θ₁ + θ₂"
+    },
+    {
+     "name": "cross_out",
+     "value": "k₁ + k₂"
+    },
+    {
+     "name": "fix",
+     "value": "k₁k₂"
+    }
+   ],
+   "voice_ar": "هَلْ تُجْمَعُ النِّسَبُ أَمْ تُضْرَبُ؟",
+   "voice_en": "Are the ratios added or multiplied?",
+   "caption_ar": "نجمع أم نضرب؟",
+   "caption_en": "Add or multiply?",
+   "source_ids": [
+    "v2/brain/math_trans.json#skill_cards/M-TRF-06",
+    "v2/brain/misconceptions/math.json#MC-MATH-280"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "k_1 + k_2 \\;,\\; \\theta_1 \\times \\theta_2"
+     },
+     {
+      "name": "to",
+      "value": "k_1 k_2 \\;,\\; \\theta_1 + \\theta_2"
+     },
+     {
+      "name": "accent",
+      "value": "k_1 k_2"
+     }
+    ],
+    "voice_ar": "عِنْدَ تَرْكِيبِ تَشَابُهَيْنِ، نُطَبِّقُ الأَوَّلَ أَوَّلًا. النِّسَبُ تُضْرَبُ، وَالزَّوَايَا تُجْمَعُ. وَإِذَا كَانَ المَرْكَزُ وَاحِدًا فَهُوَ مَرْكَزُ المُرَكَّبِ.",
+    "voice_en": "When composing two similarities, we apply the first one first. Ratios multiply, angles add. If the centre is the same, it is the centre of the composition.",
+    "caption_ar": "النسب تُضرب والزوايا تُجمع",
+    "caption_en": "Ratios multiply, angles add",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-06"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "h التحاكي (O ; −2) و r الدوران (O ; π/3). عيّن طبيعة h ∘ r."
+     },
+     {
+      "name": "circle",
+      "value": "طبيعة h ∘ r"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: تَحَاكٍ مَرْكَزُهُ أُو وَنِسْبَتُهُ سَالِبُ اثْنَيْنِ، وَدَوَرَانٌ مَرْكَزُهُ أُو وَزَاوِيَتُهُ بِي عَلَى ثَلَاثَةٍ. مَا طَبِيعَةُ المُرَكَّبِ؟",
+    "voice_en": "Example: a homothety of centre O and ratio −2, and a rotation of centre O and angle π/3. What is the nature of the composition?",
+    "caption_ar": "مثال: ما طبيعة h ∘ r؟",
+    "caption_en": "Example: what is h ∘ r?",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-06"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "z' = -2e^{i\\frac{\\pi}{3}}z"
+     },
+     {
+      "name": "term",
+      "value": "-2"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "z' = 2e^{i(\\frac{\\pi}{3}+\\pi)}z"
+     }
+    ],
+    "voice_ar": "الكِتَابَةُ المُرَكَّبَةُ لِلتَّرْكِيبِ فِيهَا العَدَدُ سَالِبُ اثْنَيْنِ. وَالسَّالِبُ يُضِيفُ إِلَى الزَّاوِيَةِ بِي. هَذَا هُوَ التَّحَاكِي ذُو النِّسْبَةِ السَّالِبَةِ.",
+    "voice_en": "The complex form of the composition contains the number −2. The negative sign adds π to the angle. This is the homothety with a negative ratio.",
+    "caption_ar": "السالب يضيف π إلى الزاوية",
+    "caption_en": "The minus adds π to the angle",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-06"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "2e^{i(\\frac{\\pi}{3}+\\pi)}"
+     },
+     {
+      "name": "to",
+      "value": "2e^{-i\\frac{2\\pi}{3}}"
+     },
+     {
+      "name": "accent",
+      "value": "-\\frac{2\\pi}{3}"
+     }
+    ],
+    "voice_ar": "إِذَنْ تَصِيرُ النِّسْبَةُ اثْنَيْنِ، وَالزَّاوِيَةُ سَالِبَ اثْنَيْنِ بِي عَلَى ثَلَاثَةٍ. هُوَ تَشَابُهٌ مُبَاشِرٌ مَرْكَزُهُ أُو.",
+    "voice_en": "So the ratio becomes 2 and the angle −2π/3. It is a direct similarity of centre O.",
+    "caption_ar": "تشابه مباشر نسبته 2",
+    "caption_en": "Direct similarity, ratio 2",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-06"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "مركزان مختلفان: نُبقي أحد المركزين"
+     },
+     {
+      "name": "right",
+      "value": "نحسب الكتابة المركبة ثم المركز b/(1 − a)"
+     },
+     {
+      "name": "cross_out",
+      "value": "نُبقي أحد المركزين"
+     },
+     {
+      "name": "fix",
+      "value": "المركز b/(1 − a)"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: عِنْدَمَا يَخْتَلِفُ المَرْكَزَانِ، لَا نَحْتَفِظُ بِأَحَدِهِمَا. نَحْسُبُ الكِتَابَةَ المُرَكَّبَةَ أَوَّلًا، ثُمَّ مَرْكَزَ المُرَكَّبِ.",
+    "voice_en": "A classic trap: when the centres differ, we do not keep one of them. We first compute the complex form, then the centre of the composition.",
+    "caption_ar": "فخ: مركزان مختلفان",
+    "caption_en": "Trap: different centres",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-281"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2016 (جوان) - علوم تجريبية - التمرين 3 - السؤال 4ب"
+     },
+     {
+      "name": "question",
+      "value": "z₁ = 1 − i ، z₂ = z̄₁ . h تحاكٍ مركزه O ونسبته 2 . R الدوران الذي مركزه O ويحوّل A إلى B . اكتب العبارة المركبة للتحويل S = h ∘ R ."
+     }
+    ],
+    "voice_ar": "وَالآنَ سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، دَوْرَةُ جُوَانَ، سَنَةَ أَلْفَيْنِ وَسِتَّةَ عَشَرَ، عُلُومٌ تَجْرِيبِيَّةٌ. اُكْتُبُوا العِبَارَةَ المُرَكَّبَةَ لِلتَّحْوِيلِ.",
+    "voice_en": "Now a real bac question, June session, 2016, Experimental Sciences. Write the complex form of the transformation.",
+    "caption_ar": "سؤال حقيقي من البكالوريا 2016",
+    "caption_en": "A real bac question, 2016",
+    "source_ids": [
+     "v2/out/3004/chapter_09/practice.json#p_08"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "z' = 2e^{i\\frac{\\pi}{2}}z"
+     },
+     {
+      "name": "to",
+      "value": "z' = 2iz"
+     },
+     {
+      "name": "accent",
+      "value": "2iz"
+     }
+    ],
+    "voice_ar": "الدَّوَرَانُ زَاوِيَتُهُ نِصْفُ بِي، وَالتَّحَاكِي نِسْبَتُهُ اثْنَانِ. فَالنِّسْبَةُ اثْنَانِ، وَالزَّاوِيَةُ نِصْفُ بِي. هَكَذَا نَحْصُلُ عَلَى العِبَارَةِ المُرَكَّبَةِ.",
+    "voice_en": "The rotation has angle π/2 and the homothety has ratio 2. So the ratio is 2 and the angle is π/2. This gives the complex form.",
+    "caption_ar": "z′ = 2iz",
+    "caption_en": "z′ = 2iz",
+    "source_ids": [
+     "v2/out/3004/chapter_09/practice.json#p_08"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "العبارة المركبة للتحويل S"
+     },
+     {
+      "name": "points",
+      "value": "0.25"
+     }
+    ],
+    "voice_ar": "هَذَا الجُزْءُ مِنَ السُّؤَالِ مُنَقَّطٌ بِرُبْعِ نُقْطَةٍ، وَيَعْتَمِدُ عَلَى قَاعِدَةٍ وَاحِدَةٍ: النِّسَبُ تُضْرَبُ وَالزَّوَايَا تُجْمَعُ.",
+    "voice_en": "This part of the question is worth a quarter of a point and relies on one rule: ratios multiply, angles add.",
+    "caption_ar": "ربع نقطة، قاعدة واحدة",
+    "caption_en": "A quarter point, one rule",
+    "source_ids": [
+     "v2/out/3004/chapter_09/practice.json#p_08",
+     "v2/brain/math_trans.json#skill_cards/M-TRF-06"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_09/source.json#chapter.title",
+   "v2/brain/math_trans.json#skill_cards/M-TRF-06",
+   "v2/brain/misconceptions/math.json#MC-MATH-280",
+   "v2/brain/misconceptions/math.json#MC-MATH-281",
+   "v2/out/3004/chapter_09/practice.json#p_08"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Real part: -2cos(pi/3) = 2cos(pi/3+pi)",
+    "lhs": "-2*cos(pi/3)",
+    "rhs": "2*cos(pi/3+pi)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Imaginary part: -2sin(pi/3) = 2sin(pi/3+pi)",
+    "lhs": "-2*sin(pi/3)",
+    "rhs": "2*sin(pi/3+pi)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2e^{i(4pi/3)} equals 2e^{-i2pi/3}: cosine parts",
+    "lhs": "2*cos(4*pi/3)",
+    "rhs": "2*cos(-2*pi/3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2e^{i(4pi/3)} equals 2e^{-i2pi/3}: sine parts",
+    "lhs": "2*sin(4*pi/3)",
+    "rhs": "2*sin(-2*pi/3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Angle pi/3 + pi = 4pi/3",
+    "lhs": "pi/3+pi",
+    "rhs": "4*pi/3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "-2pi/3 + 2pi = 4pi/3 (same angle modulo 2pi)",
+    "lhs": "-2*pi/3+2*pi",
+    "rhs": "4*pi/3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Ratio of h o r is |-2| x 1 = 2",
+    "lhs": "Abs(Integer(-2))*1",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Ratio of S = h o R is 2 x 1 = 2",
+    "lhs": "2*1",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Angle of S is 0 + pi/2 = pi/2",
+    "lhs": "0+pi/2",
+    "rhs": "pi/2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2e^{i pi/2}: real part is 0",
+    "lhs": "2*cos(pi/2)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2e^{i pi/2}: imaginary part is 2, so it equals 2i",
+    "lhs": "2*sin(pi/2)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version: adding the ratios is not the product of the ratios",
+    "lhs": "k1+k2",
+    "rhs": "k1*k2",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version: multiplying the angles is not adding them",
+    "lhs": "t1*t2",
+    "rhs": "t1+t2",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Centre b/(1-a) is the fixed point of z -> a z + b",
+    "lhs": "a*(b/(1-a))+b",
+    "rhs": "b/(1-a)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "Pronunciation of the letters O and k is not in the pronunciation file; O is read «أُو» (French reading) and k is not spoken, only shown on screen."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 6 bac_paper.exam_sheet.header 61 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 143,
+  "est_seconds": 62,
+  "declared_seconds": 71,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Real part: -2cos(pi/3) = 2cos(pi/3+pi)",
+    "lhs": "-2*cos(pi/3)",
+    "rhs": "2*cos(pi/3+pi)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-1",
+     "rhs": "-1"
+    }
+   },
+   {
+    "claim_en": "Imaginary part: -2sin(pi/3) = 2sin(pi/3+pi)",
+    "lhs": "-2*sin(pi/3)",
+    "rhs": "2*sin(pi/3+pi)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-sqrt(3)",
+     "rhs": "-sqrt(3)"
+    }
+   },
+   {
+    "claim_en": "2e^{i(4pi/3)} equals 2e^{-i2pi/3}: cosine parts",
+    "lhs": "2*cos(4*pi/3)",
+    "rhs": "2*cos(-2*pi/3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-1",
+     "rhs": "-1"
+    }
+   },
+   {
+    "claim_en": "2e^{i(4pi/3)} equals 2e^{-i2pi/3}: sine parts",
+    "lhs": "2*sin(4*pi/3)",
+    "rhs": "2*sin(-2*pi/3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-sqrt(3)",
+     "rhs": "-sqrt(3)"
+    }
+   },
+   {
+    "claim_en": "Angle pi/3 + pi = 4pi/3",
+    "lhs": "pi/3+pi",
+    "rhs": "4*pi/3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4*pi/3",
+     "rhs": "4*pi/3"
+    }
+   },
+   {
+    "claim_en": "-2pi/3 + 2pi = 4pi/3 (same angle modulo 2pi)",
+    "lhs": "-2*pi/3+2*pi",
+    "rhs": "4*pi/3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4*pi/3",
+     "rhs": "4*pi/3"
+    }
+   },
+   {
+    "claim_en": "Ratio of h o r is |-2| x 1 = 2",
+    "lhs": "Abs(Integer(-2))*1",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "Ratio of S = h o R is 2 x 1 = 2",
+    "lhs": "2*1",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "Angle of S is 0 + pi/2 = pi/2",
+    "lhs": "0+pi/2",
+    "rhs": "pi/2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "pi/2",
+     "rhs": "pi/2"
+    }
+   },
+   {
+    "claim_en": "2e^{i pi/2}: real part is 0",
+    "lhs": "2*cos(pi/2)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "2e^{i pi/2}: imaginary part is 2, so it equals 2i",
+    "lhs": "2*sin(pi/2)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "Wrong version: adding the ratios is not the product of the ratios",
+    "lhs": "k1+k2",
+    "rhs": "k1*k2",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "k1 + k2",
+     "rhs": "k1*k2"
+    }
+   },
+   {
+    "claim_en": "Wrong version: multiplying the angles is not adding them",
+    "lhs": "t1*t2",
+    "rhs": "t1+t2",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "t1*t2",
+     "rhs": "t1 + t2"
+    }
+   },
+   {
+    "claim_en": "Centre b/(1-a) is the fixed point of z -> a z + b",
+    "lhs": "a*(b/(1-a))+b",
+    "rhs": "b/(1-a)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "a*b/(1 - a) + b",
+     "rhs": "b/(1 - a)"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3865,
+  "output_tokens": 17049,
+  "output_tokens_details": {
+   "thinking_tokens": 11774
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.089762,
+ "batch_price": true
+}

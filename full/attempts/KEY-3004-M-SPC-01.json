@@ -1,0 +1,737 @@
+{
+ "id": "KEY-3004-M-SPC-01",
+ "job": {
+  "id": "KEY-3004-M-SPC-01",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_space",
+  "module": "3004",
+  "chapter": "chapter_10",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-SPC-01",
+  "bac_count": 7,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "الاستقامية والمستوي الواحد في الفضاء",
+   "en": "Collinear and coplanar in space"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\frac{-2}{1}"
+    },
+    {
+     "name": "to",
+     "value": "\\frac{-1}{-2}"
+    },
+    {
+     "name": "accent",
+     "value": "-2 \\neq \\frac{1}{2}"
+    }
+   ],
+   "voice_ar": "نِسْبَتَانِ مُخْتَلِفَتَانِ، فَمَاذَا تَعْنِي لِثَلَاثِ نِقَاطٍ؟",
+   "voice_en": "Two different ratios: what does that mean for three points?",
+   "caption_ar": "نسبتان مختلفتان",
+   "caption_en": "Two different ratios",
+   "source_ids": [
+    "v2/brain/math_space.json#skill_cards/M-SPC-01"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\vec{v} = k\\,\\vec{u}"
+     },
+     {
+      "name": "term",
+      "value": "k"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "\\vec{v} = k\\,\\vec{u}"
+     }
+    ],
+    "voice_ar": "يَكُونُ الشُّعَاعَانِ مُرْتَبِطَيْنِ خَطِّيًّا، إِذَا كَانَ الثَّانِي يُسَاوِي كَا ضَرْبَ الأَوَّلِ.",
+    "voice_en": "Two vectors are collinear if the second equals k times the first.",
+    "caption_ar": "مرتبطان خطيا: v = ku",
+    "caption_en": "Collinear: v = ku",
+    "source_ids": [
+     "v2/brain/math_space.json#skill_cards/M-SPC-01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نسبة واحدة تكفي للاستقامية"
+     },
+     {
+      "name": "right",
+      "value": "نفس k للإحداثيات الثلاث"
+     },
+     {
+      "name": "cross_out",
+      "value": "نسبة واحدة تكفي"
+     },
+     {
+      "name": "fix",
+      "value": "نفس k للإحداثيات الثلاث"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: الحُكْمُ مِنْ نِسْبَةٍ وَاحِدَةٍ فَقَطْ. يَجِبُ أَنْ يَكُونَ العَدَدُ نَفْسَهُ فِي الإِحْدَاثِيَّاتِ الثَّلَاثِ.",
+    "voice_en": "A classic trap: deciding from one ratio only. The same number must work for all three coordinates.",
+    "caption_ar": "فخ: نسبة واحدة فقط",
+    "caption_en": "Trap: only one ratio",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-286"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "مثال تطبيقي"
+     },
+     {
+      "name": "question",
+      "value": "A(1 ; 1 ; 0) ، B(2 ; −1 ; 1) ، C(−1 ; 0 ; 1). بيّن أن A ، B ، C تعيّن مستويا."
+     }
+    ],
+    "voice_ar": "لِنَأْخُذْ مِثَالًا: ثَلَاثُ نِقَاطٍ أَ وَبِي وَسِي. المَطْلُوبُ تَبْيِينُ أَنَّهَا تُعَيِّنُ مُسْتَوِيًا.",
+    "voice_en": "Let's take an example: three points A, B, C. We must show that they determine a plane.",
+    "caption_ar": "بيّن أنها تعيّن مستويا",
+    "caption_en": "Show they determine a plane",
+    "source_ids": [
+     "v2/brain/math_space.json#skill_cards/M-SPC-01"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\overrightarrow{AB} = (2-1\\,;\\,-1-1\\,;\\,1-0)"
+     },
+     {
+      "name": "to",
+      "value": "\\overrightarrow{AB} = (1\\,;\\,-2\\,;\\,1)"
+     },
+     {
+      "name": "accent",
+      "value": "(1\\,;\\,-2\\,;\\,1)"
+     }
+    ],
+    "voice_ar": "نَحْسُبُ الشُّعَاعَ أَ بِي: إِحْدَاثِيَّاتُهُ وَاحِدٌ، وَسَالِبُ اثْنَيْنِ، وَوَاحِدٌ.",
+    "voice_en": "We compute vector AB: its coordinates are 1, −2, 1.",
+    "caption_ar": "نحسب الشعاع AB",
+    "caption_en": "Compute vector AB",
+    "source_ids": [
+     "v2/brain/math_space.json#skill_cards/M-SPC-01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "AB(1 ; −2 ; 1) ، AC(−2 ; −1 ; 1)"
+     },
+     {
+      "name": "circle",
+      "value": "AC(−2 ; −1 ; 1)"
+     }
+    ],
+    "voice_ar": "ثُمَّ الشُّعَاعَ أَ سِي: إِحْدَاثِيَّاتُهُ سَالِبُ اثْنَيْنِ، وَسَالِبُ وَاحِدٍ، وَوَاحِدٌ.",
+    "voice_en": "Then vector AC: its coordinates are −2, −1, 1.",
+    "caption_ar": "ثم الشعاع AC",
+    "caption_en": "Then vector AC",
+    "source_ids": [
+     "v2/brain/math_space.json#skill_cards/M-SPC-01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\frac{-2}{1} = -2"
+     },
+     {
+      "name": "to",
+      "value": "\\frac{-1}{-2} = \\frac{1}{2}"
+     },
+     {
+      "name": "accent",
+      "value": "-2 \\neq \\frac{1}{2}"
+     }
+    ],
+    "voice_ar": "نُقَارِنُ النِّسَبَ: سَالِبُ اثْنَيْنِ عَلَى وَاحِدٍ يُسَاوِي سَالِبَ اثْنَيْنِ، لَكِنَّ سَالِبَ وَاحِدٍ عَلَى سَالِبِ اثْنَيْنِ يُسَاوِي نِصْفًا.",
+    "voice_en": "We compare the ratios: −2 over 1 equals −2, but −1 over −2 equals one half.",
+    "caption_ar": "النسبتان مختلفتان",
+    "caption_en": "The ratios are different",
+    "source_ids": [
+     "v2/brain/math_space.json#skill_cards/M-SPC-01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "أي ثلاث نقط تعين مستويا"
+     },
+     {
+      "name": "right",
+      "value": "ثلاث نقط ليست في استقامية تعين مستويا"
+     },
+     {
+      "name": "cross_out",
+      "value": "أي ثلاث نقط"
+     },
+     {
+      "name": "fix",
+      "value": "ليست في استقامية"
+     }
+    ],
+    "voice_ar": "النِّسْبَتَانِ مُخْتَلِفَتَانِ، فَالنِّقَاطُ لَيْسَتْ فِي اسْتِقَامَةٍ، إِذَنْ تُعَيِّنُ مُسْتَوِيًا. لَيْسَتْ كُلُّ ثَلَاثِ نِقَاطٍ كَذَلِكَ.",
+    "voice_en": "The ratios differ, so the points are not collinear, hence they determine a plane. Not every three points do.",
+    "caption_ar": "ليست في استقامية: تعين مستويا",
+    "caption_en": "Not collinear: determine a plane",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-287",
+     "v2/brain/math_space.json#skill_cards/M-SPC-01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "بكالوريا 2012 - علوم تجريبية - الموضوع الثاني - التمرين 2"
+     },
+     {
+      "name": "question",
+      "value": "A(−1;0;1) ، B(2;1;0) و C(1;−1;0). بيّن أنّ النقط A ، B و C تُعيّن مستويا."
+     }
+    ],
+    "voice_ar": "وَهَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا لِسَنَةِ أَلْفَيْنِ وَاثْنَيْ عَشَرَ، شُعْبَةُ العُلُومِ التَّجْرِيبِيَّةِ.",
+    "voice_en": "And this is a real Bac question from 2012, Experimental Sciences stream.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real Bac question",
+    "source_ids": [
+     "v2/out/3004/chapter_10/practice.json#p_01"
+    ]
+   },
+   {
+    "seconds": 4,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال 1"
+     },
+     {
+      "name": "points",
+      "value": "0.75"
+     }
+    ],
+    "voice_ar": "السُّؤَالُ الأَوَّلُ فِيهِ صِفْر فَاصِل خَمْسَة وَسَبْعُونَ نُقْطَةً.",
+    "voice_en": "The first question carries 0.75 points.",
+    "caption_ar": "السؤال 1: 0.75 نقطة",
+    "caption_en": "Question 1: 0.75 points",
+    "source_ids": [
+     "v2/out/3004/chapter_10/practice.json#p_01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\frac{3}{2}"
+     },
+     {
+      "name": "to",
+      "value": "\\frac{1}{-1}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{3}{2} \\neq -1"
+     }
+    ],
+    "voice_ar": "النِّسْبَةُ ثَلَاثَةٌ عَلَى اثْنَيْنِ لَا تُسَاوِي وَاحِدًا عَلَى سَالِبِ وَاحِدٍ، فَالشُّعَاعَانِ غَيْرُ مُرْتَبِطَيْنِ، وَالنِّقَاطُ تُعَيِّنُ مُسْتَوِيًا.",
+    "voice_en": "The ratio 3 over 2 is not equal to 1 over −1, so the vectors are not collinear and the points determine a plane.",
+    "caption_ar": "النسبتان مختلفتان: تعين مستويا",
+    "caption_en": "Different ratios: a plane",
+    "source_ids": [
+     "v2/out/3004/chapter_10/practice.json#p_01"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "v2/brain/math_space.json#skill_cards/M-SPC-01"
+   ]
+  },
+  "source_ids": [
+   "v2/brain/math_space.json#skill_cards/M-SPC-01",
+   "v2/brain/misconceptions/math.json#MC-MATH-286",
+   "v2/brain/misconceptions/math.json#MC-MATH-287",
+   "v2/out/3004/chapter_10/practice.json#p_01"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "-2/1 equals -2",
+    "lhs": "Rational(-2,1)",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "-1/(-2) equals 1/2",
+    "lhs": "Rational(-1,-2)",
+    "rhs": "Rational(1,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "the two ratios -2 and 1/2 are different",
+    "lhs": "-2",
+    "rhs": "Rational(1,2)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "AB x-coordinate 2-1 = 1",
+    "lhs": "2-1",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "AB y-coordinate -1-1 = -2",
+    "lhs": "-1-1",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "AB z-coordinate 1-0 = 1",
+    "lhs": "1-0",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "AC x-coordinate -1-1 = -2",
+    "lhs": "-1-1",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "AC y-coordinate 0-1 = -1",
+    "lhs": "0-1",
+    "rhs": "-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "AC z-coordinate 1-0 = 1",
+    "lhs": "1-0",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2012: AB x-coordinate 2-(-1) = 3",
+    "lhs": "2-(-1)",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2012: AB y-coordinate 1-0 = 1",
+    "lhs": "1-0",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2012: AB z-coordinate 0-1 = -1",
+    "lhs": "0-1",
+    "rhs": "-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2012: AC x-coordinate 1-(-1) = 2",
+    "lhs": "1-(-1)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2012: AC y-coordinate -1-0 = -1",
+    "lhs": "-1-0",
+    "rhs": "-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2012: AC z-coordinate 0-1 = -1",
+    "lhs": "0-1",
+    "rhs": "-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2012: ratios 3/2 and 1/(-1) are different",
+    "lhs": "Rational(3,2)",
+    "rhs": "Rational(1,-1)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count (7 questions, 2009-2015) was left out of this video to keep it short.",
+   "The second ratio comparison and the interpretation of the points D in the plane (AD = aAB + bAC) were not shown on screen."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 8 bac_paper.exam_sheet.header 57 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 137,
+  "est_seconds": 60,
+  "declared_seconds": 72,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "-2/1 equals -2",
+    "lhs": "Rational(-2,1)",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-2",
+     "rhs": "-2"
+    }
+   },
+   {
+    "claim_en": "-1/(-2) equals 1/2",
+    "lhs": "Rational(-1,-2)",
+    "rhs": "Rational(1,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/2",
+     "rhs": "1/2"
+    }
+   },
+   {
+    "claim_en": "the two ratios -2 and 1/2 are different",
+    "lhs": "-2",
+    "rhs": "Rational(1,2)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 2.5)",
+     "lhs": "-2",
+     "rhs": "1/2"
+    }
+   },
+   {
+    "claim_en": "AB x-coordinate 2-1 = 1",
+    "lhs": "2-1",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "AB y-coordinate -1-1 = -2",
+    "lhs": "-1-1",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-2",
+     "rhs": "-2"
+    }
+   },
+   {
+    "claim_en": "AB z-coordinate 1-0 = 1",
+    "lhs": "1-0",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "AC x-coordinate -1-1 = -2",
+    "lhs": "-1-1",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-2",
+     "rhs": "-2"
+    }
+   },
+   {
+    "claim_en": "AC y-coordinate 0-1 = -1",
+    "lhs": "0-1",
+    "rhs": "-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-1",
+     "rhs": "-1"
+    }
+   },
+   {
+    "claim_en": "AC z-coordinate 1-0 = 1",
+    "lhs": "1-0",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "Bac 2012: AB x-coordinate 2-(-1) = 3",
+    "lhs": "2-(-1)",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3",
+     "rhs": "3"
+    }
+   },
+   {
+    "claim_en": "Bac 2012: AB y-coordinate 1-0 = 1",
+    "lhs": "1-0",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "Bac 2012: AB z-coordinate 0-1 = -1",
+    "lhs": "0-1",
+    "rhs": "-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-1",
+     "rhs": "-1"
+    }
+   },
+   {
+    "claim_en": "Bac 2012: AC x-coordinate 1-(-1) = 2",
+    "lhs": "1-(-1)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "Bac 2012: AC y-coordinate -1-0 = -1",
+    "lhs": "-1-0",
+    "rhs": "-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-1",
+     "rhs": "-1"
+    }
+   },
+   {
+    "claim_en": "Bac 2012: AC z-coordinate 0-1 = -1",
+    "lhs": "0-1",
+    "rhs": "-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-1",
+     "rhs": "-1"
+    }
+   },
+   {
+    "claim_en": "Bac 2012: ratios 3/2 and 1/(-1) are different",
+    "lhs": "Rational(3,2)",
+    "rhs": "Rational(1,-1)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 2.5)",
+     "lhs": "3/2",
+     "rhs": "-1"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4078,
+  "output_tokens": 15338,
+  "output_tokens_details": {
+   "thinking_tokens": 9956
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.08142,
+ "batch_price": true,
+ "fails": []
+}

@@ -1,0 +1,352 @@
+{
+ "id": "MIST-3004-MC-MATH-247",
+ "job": {
+  "id": "MIST-3004-MC-MATH-247",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "v2/math_cplx",
+  "module": "3004",
+  "chapter": "chapter_08",
+  "also_modules": [
+   "3014"
+  ],
+  "misconception": "MC-MATH-247",
+  "quiz_options_using_it": 17,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: الجذران التربيعيان لعدد سالب",
+   "en": "Common mistake: the square roots of a negative number"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "(2i)^2"
+    },
+    {
+     "name": "to",
+     "value": "-4"
+    },
+    {
+     "name": "accent",
+     "value": "-4"
+    }
+   ],
+   "voice_ar": "هَلْ لِلْعَدَدِ نَاقِصِ أَرْبَعَةٍ جَذْرٌ تَرْبِيعِيٌّ؟",
+   "voice_en": "Does the number minus four have a square root?",
+   "caption_ar": "هل لـ −4 جذر تربيعي؟",
+   "caption_en": "Does −4 have a square root?",
+   "source_ids": [
+    "v2/out/3004/chapter_08/extras.json#q_e05"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "نعم || له جذران || في الأعداد المركبة"
+     },
+     {
+      "name": "accent",
+      "value": "له جذران"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "نَعَمْ، لَهُ جَذْرَانِ فِي الأَعْدَادِ المُرَكَّبَةِ. وَنِسْيَانُ ذَلِكَ خَطَأٌ شَائِعٌ.",
+    "voice_en": "Yes, it has two roots in the complex numbers. Forgetting that is a common mistake.",
+    "caption_ar": "له جذران في المركبة",
+    "caption_en": "It has two roots in the complex numbers",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-247",
+     "v2/out/3004/chapter_08/extras.json#q_e05"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "جذرا −16 هما 4 و −4"
+     },
+     {
+      "name": "right",
+      "value": "جذرا −16 هما 4i و −4i"
+     },
+     {
+      "name": "cross_out",
+      "value": "4 و −4"
+     },
+     {
+      "name": "fix",
+      "value": "4i و −4i"
+     }
+    ],
+    "voice_ar": "جَذْرَا نَاقِصِ سِتَّةَ عَشَرَ لَيْسَا أَرْبَعَةً وَنَاقِصَ أَرْبَعَةٍ. وَلَيْسَ صَحِيحًا أَنَّهُ لَا جَذْرَ لَهُ.",
+    "voice_en": "The roots of minus sixteen are not four and minus four. And it is not true that it has no root.",
+    "caption_ar": "الخطأ والصواب",
+    "caption_en": "The mistake and the fix",
+    "source_ids": [
+     "v2/out/3004/chapter_08/extras.json#q_008",
+     "v2/brain/misconceptions/math.json#MC-MATH-247"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "4^2=16"
+     },
+     {
+      "name": "to",
+      "value": "(4i)^2=-16"
+     },
+     {
+      "name": "accent",
+      "value": "(4i)^2"
+     }
+    ],
+    "voice_ar": "لِأَنَّ مُرَبَّعَ أَرْبَعَةٍ يُسَاوِي سِتَّةَ عَشَرَ، لَا سَالِبَ سِتَّةَ عَشَرَ. أَمَّا مُرَبَّعُ أَرْبَعَةِ إِي فَيُسَاوِي سَالِبَ سِتَّةَ عَشَرَ.",
+    "voice_en": "Because four squared is sixteen, not minus sixteen. But four i squared is minus sixteen.",
+    "caption_ar": "لماذا هو خطأ؟",
+    "caption_en": "Why is it wrong?",
+    "source_ids": [
+     "v2/out/3004/chapter_08/extras.json#q_008",
+     "v2/out/3004/chapter_08/extras.json#q_e05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "للعدد −a || جذران || i√a و −i√a"
+     },
+     {
+      "name": "accent",
+      "value": "جذران"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "إِذَنْ، لِلْعَدَدِ سَالِبِ أَ جَذْرَانِ: إِي جَذْرُ أَ، وَسَالِبُ إِي جَذْرِ أَ، حَيْثُ أَ أَكْبَرُ تَمَامًا مِنْ صِفْرٍ.",
+    "voice_en": "So the number minus a has two roots: i root a, and minus i root a, where a is greater than zero.",
+    "caption_ar": "القاعدة: ±i√a",
+    "caption_en": "The rule: ±i√a",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-03",
+     "v2/brain/misconceptions/math.json#MC-MATH-247"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت لمزيد من الأخطاء الشائعة"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِمَزِيدٍ مِنَ الأَخْطَاءِ الشَّائِعَةِ.",
+   "voice_en": "Follow Fhemt for more common mistakes.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_08/source.json#chapter.title",
+   "v2/brain/misconceptions/math.json#MC-MATH-247",
+   "v2/brain/math_cplx.json#skill_cards/M-CPLX-03",
+   "v2/out/3004/chapter_08/extras.json#q_008",
+   "v2/out/3004/chapter_08/extras.json#q_e05"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "(2i)^2 = -4, using i^2 = -1: 2^2 * (-1) = -4",
+    "lhs": "2**2*(-1)",
+    "rhs": "-4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(4i)^2 = -16, using i^2 = -1: 4^2 * (-1) = -16",
+    "lhs": "4**2*(-1)",
+    "rhs": "-16",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong version: 4 squared is NOT -16",
+    "lhs": "4**2",
+    "rhs": "-16",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong version: (-4) squared is NOT -16",
+    "lhs": "(-4)**2",
+    "rhs": "-16",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "sqrt(16) = 4, so the roots of -16 are ±i*sqrt(16) = ±4i",
+    "lhs": "sqrt(16)",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "i^2 = -1 is used implicitly (the pack only gives (2i)^2 = -4); the pack has no pronunciation entry for the letter i, so «إِي» (French reading) is used in the voice"
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 72,
+  "est_seconds": 31,
+  "declared_seconds": 36,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "(2i)^2 = -4, using i^2 = -1: 2^2 * (-1) = -4",
+    "lhs": "2**2*(-1)",
+    "rhs": "-4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-4",
+     "rhs": "-4"
+    }
+   },
+   {
+    "claim_en": "(4i)^2 = -16, using i^2 = -1: 4^2 * (-1) = -16",
+    "lhs": "4**2*(-1)",
+    "rhs": "-16",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-16",
+     "rhs": "-16"
+    }
+   },
+   {
+    "claim_en": "The wrong version: 4 squared is NOT -16",
+    "lhs": "4**2",
+    "rhs": "-16",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 32)",
+     "lhs": "16",
+     "rhs": "-16"
+    }
+   },
+   {
+    "claim_en": "The wrong version: (-4) squared is NOT -16",
+    "lhs": "(-4)**2",
+    "rhs": "-16",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 32)",
+     "lhs": "16",
+     "rhs": "-16"
+    }
+   },
+   {
+    "claim_en": "sqrt(16) = 4, so the roots of -16 are ±i*sqrt(16) = ±4i",
+    "lhs": "sqrt(16)",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4",
+     "rhs": "4"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2840,
+  "output_tokens": 7378,
+  "output_tokens_details": {
+   "thinking_tokens": 4822
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.040382,
+ "batch_price": true,
+ "fails": []
+}

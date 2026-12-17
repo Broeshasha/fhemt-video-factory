@@ -1,0 +1,535 @@
+{
+ "id": "KEY-3004-M-STU-12",
+ "job": {
+  "id": "KEY-3004-M-STU-12",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch04",
+  "module": "3004",
+  "chapter": "chapter_04",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-STU-12",
+  "bac_count": 1,
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "math_motion"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "الأمثلية: الموضع أم القيمة؟",
+   "en": "Optimisation: the place or the value?"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "أكبر مساحة هي x = 2"
+    },
+    {
+     "name": "right",
+     "value": "أكبر مساحة 8، عند x = 2"
+    },
+    {
+     "name": "cross_out",
+     "value": "هي x = 2"
+    },
+    {
+     "name": "fix",
+     "value": "8"
+    }
+   ],
+   "voice_ar": "المَوْضِعُ شَيْءٌ، وَالقِيمَةُ العُظْمَى شَيْءٌ آخَرُ. فَمَا الفَرْقُ؟ لِنَرَ ذَلِكَ مَعًا.",
+   "voice_en": "The place is one thing, the maximum value is another. What is the difference? Let's see it together.",
+   "caption_ar": "الموضع أم القيمة؟",
+   "caption_en": "The place or the value?",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-153"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "المقدار (مساحة، حجم، مسافة) = دالة A(x)"
+     },
+     {
+      "name": "highlight",
+      "value": "A(x)"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "الفِكْرَةُ: نُعَبِّرُ عَنِ المِقْدَارِ، كَالمِسَاحَةِ أَوِ الحَجْمِ أَوِ المَسَافَةِ، بِدَالَّةٍ أَ إِكْس عَلَى مَجَالِهَا.",
+    "voice_en": "The idea: we write the quantity, such as area, volume or distance, as a function A(x) on its interval.",
+    "caption_ar": "نكتب المقدار كدالة",
+    "caption_en": "Write the quantity as a function",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-12"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.graph_draw",
+    "params": [
+     {
+      "name": "curve",
+      "value": "x(8-2x)"
+     },
+     {
+      "name": "x_min",
+      "value": "0"
+     },
+     {
+      "name": "x_max",
+      "value": "4"
+     },
+     {
+      "name": "marks",
+      "value": "المجال ]0;4["
+     },
+     {
+      "name": "accent",
+      "value": "أين تكون أكبر ما يمكن؟"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: أَ إِكْس تُسَاوِي إِكْس فِي ثَمَانِيَةٍ نَاقِصْ اِثْنَيْنِ إِكْس، مِسَاحَةٌ عَلَى المَجَالِ مِنْ صِفْرٍ إِلَى أَرْبَعَةٍ.",
+    "voice_en": "Example: A(x) equals x times (8 minus 2x), an area on the interval from 0 to 4.",
+    "caption_ar": "مساحة على المجال ]0;4[",
+    "caption_en": "An area on the interval ]0;4[",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-12"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "A(x)=x(8-2x)"
+     },
+     {
+      "name": "to",
+      "value": "A'(x)=8-4x"
+     },
+     {
+      "name": "accent",
+      "value": "8-4x"
+     }
+    ],
+    "voice_ar": "نَشْتَقُّ الدَّالَّةَ، فَنَجِدُ أَ بْرِيم إِكْس يُسَاوِي ثَمَانِيَةً نَاقِصْ أَرْبَعَةِ إِكْس.",
+    "voice_en": "We differentiate the function and find A'(x) equals 8 minus 4x.",
+    "caption_ar": "نشتق الدالة",
+    "caption_en": "Differentiate the function",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-12"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "8-4x=0"
+     },
+     {
+      "name": "term",
+      "value": "-4x"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "8=4x"
+     }
+    ],
+    "voice_ar": "نُسَاوِي المُشْتَقَّةَ بِالصِّفْرِ: ثَمَانِيَةٌ تُسَاوِي أَرْبَعَةَ إِكْس، إِذَنْ إِكْس يُسَاوِي اِثْنَيْنِ.",
+    "voice_en": "We set the derivative to zero: 8 equals 4x, so x equals 2.",
+    "caption_ar": "المشتقة تنعدم عند x = 2",
+    "caption_en": "The derivative vanishes at x = 2",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-12"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "A′ > 0 قبل 2 و A′ < 0 بعده: قيمة عظمى"
+     },
+     {
+      "name": "highlight",
+      "value": "قيمة عظمى"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "فِي جَدْوَلِ التَّغَيُّرَاتِ، المُشْتَقَّةُ مُوجَبَةٌ قَبْلَ اِثْنَيْنِ وَسَالِبَةٌ بَعْدَهُ، فَهُنَا قِيمَةٌ عُظْمَى.",
+    "voice_en": "In the table of variations, the derivative is positive before 2 and negative after it, so this is a maximum.",
+    "caption_ar": "نقرأ الجدول: قيمة عظمى",
+    "caption_en": "Read the table: a maximum",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-12"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "A(2)=2\\times 4"
+     },
+     {
+      "name": "to",
+      "value": "A(2)=8"
+     },
+     {
+      "name": "accent",
+      "value": "8"
+     }
+    ],
+    "voice_ar": "نُعَوِّضُ إِكْس بِاثْنَيْنِ فِي الدَّالَّةِ: اِثْنَانِ فِي أَرْبَعَةٍ تُسَاوِي ثَمَانِيَةً.",
+    "voice_en": "We replace x by 2 in the function: 2 times 4 equals 8.",
+    "caption_ar": "نحسب القيمة عند 2",
+    "caption_en": "Compute the value at 2",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-12"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "أكبر مساحة 8 عند x = 2"
+     },
+     {
+      "name": "highlight",
+      "value": "8"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "الجَوَابُ: أَكْبَرُ مِسَاحَةٍ هِيَ ثَمَانِيَةٌ، وَتَكُونُ عِنْدَمَا إِكْس يُسَاوِي اِثْنَيْنِ.",
+    "voice_en": "The answer: the largest area is 8, reached when x equals 2.",
+    "caption_ar": "القيمة 8 والموضع 2",
+    "caption_en": "The value is 8, the place is 2",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-12"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "x₀ هي القيمة العظمى"
+     },
+     {
+      "name": "right",
+      "value": "A(x₀) هي القيمة العظمى، و x₀ موضعها"
+     },
+     {
+      "name": "cross_out",
+      "value": "x₀"
+     },
+     {
+      "name": "fix",
+      "value": "A(x₀)"
+     }
+    ],
+    "voice_ar": "هَذَا خَطَأٌ شَائِعٌ. إِكْس صِفْرٌ هُوَ المَكَانُ الَّذِي نَبْلُغُ فِيهِ القِيمَةَ، وَلَيْسَ القِيمَةَ نَفْسَهَا.",
+    "voice_en": "This is a common mistake. x₀ is the place where we reach the value, not the value itself.",
+    "caption_ar": "الموضع ليس القيمة",
+    "caption_en": "The place is not the value",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-153"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "لا تنس مجال x الذي يفرضه الشكل"
+     },
+     {
+      "name": "highlight",
+      "value": "مجال x"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "وَلَا تَنْسَوْا مَجَالَ إِكْس الَّذِي يَفْرِضُهُ الشَّكْلُ، وَلَا تَأْخُذُوا طَرَفَهُ بَدَلَ القِيمَةِ.",
+    "voice_en": "And do not forget the interval of x imposed by the figure, and do not take an endpoint instead of the value.",
+    "caption_ar": "لا تنس مجال x",
+    "caption_en": "Do not forget the interval of x",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-12",
+     "v2/brain/misconceptions/math.json#MC-MATH-153"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "v2/brain/math_ch04.json#skill_cards/M-STU-12"
+   ]
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_04/source.json#chapter.title",
+   "v2/brain/math_ch04.json#skill_cards/M-STU-12",
+   "v2/brain/misconceptions/math.json#MC-MATH-153"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The derivative of A(x) = x(8 - 2x) is 8 - 4x",
+    "lhs": "diff(x*(8-2*x), x)",
+    "rhs": "8-4*x",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "A'(2) = 8 - 4*2 = 0, so the derivative vanishes at x = 2",
+    "lhs": "8-4*2",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "At x = 2, 4x equals 8 (from 8 = 4x)",
+    "lhs": "4*2",
+    "rhs": "8",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "A'(1) = 4 is positive, so A' > 0 before 2",
+    "lhs": "8-4*1",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "A'(3) = -4 is negative, so A' < 0 after 2",
+    "lhs": "8-4*3",
+    "rhs": "-4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "A(2) = 2 x (8 - 4) = 8",
+    "lhs": "2*(8-2*2)",
+    "rhs": "8",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong version: the maximum value (8) is NOT the place x = 2",
+    "lhs": "2*(8-2*2)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count for M-STU-12 (1 scored question, 2011) was not used in this video.",
+   "The pack's table figures were not used because their exact content is not described in the pack."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 129,
+  "est_seconds": 56,
+  "declared_seconds": 72,
+  "styles_used": [
+   "math_motion",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The derivative of A(x) = x(8 - 2x) is 8 - 4x",
+    "lhs": "diff(x*(8-2*x), x)",
+    "rhs": "8-4*x",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "8 - 4*x",
+     "rhs": "8 - 4*x"
+    }
+   },
+   {
+    "claim_en": "A'(2) = 8 - 4*2 = 0, so the derivative vanishes at x = 2",
+    "lhs": "8-4*2",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "At x = 2, 4x equals 8 (from 8 = 4x)",
+    "lhs": "4*2",
+    "rhs": "8",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "8",
+     "rhs": "8"
+    }
+   },
+   {
+    "claim_en": "A'(1) = 4 is positive, so A' > 0 before 2",
+    "lhs": "8-4*1",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4",
+     "rhs": "4"
+    }
+   },
+   {
+    "claim_en": "A'(3) = -4 is negative, so A' < 0 after 2",
+    "lhs": "8-4*3",
+    "rhs": "-4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-4",
+     "rhs": "-4"
+    }
+   },
+   {
+    "claim_en": "A(2) = 2 x (8 - 4) = 8",
+    "lhs": "2*(8-2*2)",
+    "rhs": "8",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "8",
+     "rhs": "8"
+    }
+   },
+   {
+    "claim_en": "The wrong version: the maximum value (8) is NOT the place x = 2",
+    "lhs": "2*(8-2*2)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 6)",
+     "lhs": "8",
+     "rhs": "2"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2900,
+  "output_tokens": 15197,
+  "output_tokens_details": {
+   "thinking_tokens": 10954
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.079537,
+ "batch_price": true,
+ "fails": []
+}

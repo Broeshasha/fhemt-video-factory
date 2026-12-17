@@ -1,0 +1,262 @@
+{
+ "id": "MIST-3004-MC-MATH-207",
+ "job": {
+  "id": "MIST-3004-MC-MATH-207",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "v2/math_prob",
+  "module": "3004",
+  "chapter": "chapter_07",
+  "also_modules": [
+   "3014"
+  ],
+  "misconception": "MC-MATH-207",
+  "quiz_options_using_it": 16,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: على ماذا نقسم في الاحتمالات؟",
+   "en": "Common mistake: what do we divide by in probability?"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "P(A)=\\frac{?}{?}"
+    },
+    {
+     "name": "to",
+     "value": "P(A)=\\frac{3}{5}"
+    },
+    {
+     "name": "accent",
+     "value": "5"
+    }
+   ],
+   "voice_ar": "عَلَى أَيِّ عَدَدٍ نَقْسِمُ فِي الاحْتِمَالِ؟",
+   "voice_en": "What number do we divide by in probability?",
+   "caption_ar": "على أي عدد نقسم؟",
+   "caption_en": "What do we divide by?",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-207"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "فخ كلاسيكي || الملائمة ÷ غير الملائمة"
+     },
+     {
+      "name": "accent",
+      "value": "فخ كلاسيكي"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "هَذَا فَخٌّ كَلَاسِيكِيٌّ فِي الاحْتِمَالَاتِ. قَدْ نَقْسِمُ المُلَائِمَةَ عَلَى غَيْرِ المُلَائِمَةِ، أَوْ عَلَى عَدَدٍ خَاطِئٍ.",
+    "voice_en": "This is a classic trap in probability. We might divide the favourable cases by the unfavourable ones, or by a wrong number.",
+    "caption_ar": "فخ كلاسيكي في الاحتمالات",
+    "caption_en": "A classic trap in probability",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-207",
+     "v2/out/3004/chapter_07/source.json#chapter.title"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "الملائمة ÷ غير الملائمة"
+     },
+     {
+      "name": "right",
+      "value": "الملائمة ÷ كل الممكنة"
+     },
+     {
+      "name": "cross_out",
+      "value": "÷ غير الملائمة"
+     },
+     {
+      "name": "fix",
+      "value": "÷ كل الممكنة"
+     }
+    ],
+    "voice_ar": "الخَطَأُ: القِسْمَةُ عَلَى الحَالَاتِ غَيْرِ المُلَائِمَةِ. الصَّوَابُ: القِسْمَةُ عَلَى كُلِّ الحَالَاتِ المُمْكِنَةِ.",
+    "voice_en": "The mistake: dividing by the unfavourable cases. The right way: dividing by all the possible cases.",
+    "caption_ar": "اقسموا على كل الحالات الممكنة",
+    "caption_en": "Divide by all possible cases",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-207",
+     "v2/brain/math_prob.json#skill_cards/M-PROB-01"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "P(A)=\\frac{3}{?}"
+     },
+     {
+      "name": "to",
+      "value": "P(A)=\\frac{3}{5}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{3}{5}"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: صُنْدُوقٌ فِيهِ خَمْسُ قِطَعٍ، مِنْهَا ثَلَاثٌ سَلِيمَةٌ. احْتِمَالُ أَنْ تَكُونَ القِطْعَةُ الأُولَى سَلِيمَةً: ثَلَاثَةٌ عَلَى خَمْسَةٍ.",
+    "voice_en": "Example: a box holds five parts, three of them sound. The probability that the first part is sound: three over five.",
+    "caption_ar": "5 قطع، منها 3 سليمة",
+    "caption_en": "5 parts, 3 of them sound",
+    "source_ids": [
+     "v2/out/3004/chapter_07/extras.json#q_010"
+    ]
+   },
+   {
+    "seconds": 5.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "الملائمة || ÷ || كل الممكنة"
+     },
+     {
+      "name": "accent",
+      "value": "كل الممكنة"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "لِنَتَذَكَّرْ: فِي حَالَةِ تَسَاوِي الاحْتِمَالِ، نَقْسِمُ الحَالَاتِ المُلَائِمَةَ عَلَى كُلِّ الحَالَاتِ المُمْكِنَةِ.",
+    "voice_en": "Let's remember: under equiprobability, we divide the favourable cases by all the possible cases.",
+    "caption_ar": "الملائمة ÷ كل الممكنة",
+    "caption_en": "Favourable ÷ all possible",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-207",
+     "v2/brain/math_prob.json#skill_cards/M-PROB-01"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت للمزيد"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ، وَلْنَفْهَمِ الاحْتِمَالَاتِ خُطْوَةً خُطْوَةً.",
+   "voice_en": "Follow Fhemt, and let's understand probability step by step.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_07/source.json#chapter.title",
+   "v2/brain/misconceptions/math.json#MC-MATH-207",
+   "v2/brain/math_prob.json#skill_cards/M-PROB-01",
+   "v2/out/3004/chapter_07/extras.json#q_010"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "3/5 equals 75/125 (source explanation of the example)",
+    "lhs": "Rational(3,5)",
+    "rhs": "Rational(75,125)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The pack gives no worked example for the 'counting one case only' version of the mistake, so only the unfavourable-cases and wrong-total versions are shown."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 68,
+  "est_seconds": 30,
+  "declared_seconds": 32,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "3/5 equals 75/125 (source explanation of the example)",
+    "lhs": "Rational(3,5)",
+    "rhs": "Rational(75,125)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3/5",
+     "rhs": "3/5"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3492,
+  "output_tokens": 12398,
+  "output_tokens_details": {
+   "thinking_tokens": 10119
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.066134,
+ "batch_price": true,
+ "fails": []
+}

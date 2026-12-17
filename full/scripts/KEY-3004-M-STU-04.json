@@ -1,0 +1,614 @@
+{
+ "id": "KEY-3004-M-STU-04",
+ "job": {
+  "id": "KEY-3004-M-STU-04",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch04",
+  "module": "3004",
+  "chapter": "chapter_04",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-STU-04",
+  "bac_count": 14,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "حساب f(α) وحصره",
+   "en": "Computing and bounding f(α)"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "نترك ln α كما هو"
+    },
+    {
+     "name": "right",
+     "value": "نعوّض ln α = α − 2"
+    },
+    {
+     "name": "cross_out",
+     "value": "نترك ln α"
+    },
+    {
+     "name": "fix",
+     "value": "ln α = α − 2"
+    }
+   ],
+   "voice_ar": "لَا تَتْرُكُوا الحَدَّ الصَّعْبَ كَمَا هُوَ فِي العِبَارَةِ. لِنَرَ كَيْفَ نَتَخَلَّصُ مِنْهُ.",
+   "voice_en": "Do not leave the hard term as it is in the expression. Let's see how to get rid of it.",
+   "caption_ar": "لا تتركوا الحد الصعب",
+   "caption_en": "Don't leave the hard term",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-135"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "مثال من الدرس"
+     },
+     {
+      "name": "question",
+      "value": "α − 2 − ln α = 0 و 3.14 < α < 3.15. f(x) = x ln x − x². بيّن أن f(α) = −2α ثم احصره."
+     }
+    ],
+    "voice_ar": "هَذَا مِثَالٌ مِنَ الدَّرْسِ. نُرِيدُ حِسَابَ إِفْ أَلْفَا، ثُمَّ حَصْرَهُ.",
+    "voice_en": "This is an example from the lesson. We want to compute f(α), then bound it.",
+    "caption_ar": "مثال: احسبوا f(α) ثم احصروه",
+    "caption_en": "Example: compute f(α) then bound it",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-04"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\alpha - 2 - \\ln \\alpha = 0"
+     },
+     {
+      "name": "term",
+      "value": "\\ln \\alpha"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "\\ln \\alpha = \\alpha - 2"
+     }
+    ],
+    "voice_ar": "مِنَ المُعَادَلَةِ نَسْتَخْرِجُ الحَدَّ الصَّعْبَ: لُوغَارِيتْم أَلْفَا يُسَاوِي أَلْفَا نَاقِص اثْنَيْنِ.",
+    "voice_en": "From the equation we extract the hard term: ln α equals α minus 2.",
+    "caption_ar": "نستخرج الحد الصعب",
+    "caption_en": "Extract the hard term",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-04"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f(\\alpha) = \\alpha \\ln \\alpha - \\alpha^2"
+     },
+     {
+      "name": "to",
+      "value": "f(\\alpha) = \\alpha(\\alpha - 2) - \\alpha^2"
+     },
+     {
+      "name": "accent",
+      "value": "\\alpha(\\alpha - 2)"
+     }
+    ],
+    "voice_ar": "نُعَوِّضُ فِي إِفْ أَلْفَا: بَدَلَ لُوغَارِيتْم أَلْفَا نَكْتُبُ أَلْفَا نَاقِص اثْنَيْنِ.",
+    "voice_en": "We substitute in f(α): instead of ln α we write α minus 2.",
+    "caption_ar": "نعوّض في f(α)",
+    "caption_en": "Substitute in f(α)",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-04"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\alpha^2 - 2\\alpha - \\alpha^2"
+     },
+     {
+      "name": "cancel",
+      "value": "\\alpha^2 || -\\alpha^2"
+     },
+     {
+      "name": "result",
+      "value": "-2\\alpha"
+     }
+    ],
+    "voice_ar": "ثُمَّ نَنْشُرُ، فَيَخْتَفِي أَلْفَا تَرْبِيع مَعَ نَاقِص أَلْفَا تَرْبِيع. يَبْقَى نَاقِص اثْنَيْنِ أَلْفَا.",
+    "voice_en": "Then we expand, and α² disappears with −α². What remains is −2α.",
+    "caption_ar": "f(α) = −2α",
+    "caption_en": "f(α) = −2α",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-04"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نحتفظ بالترتيب بعد الضرب في −2"
+     },
+     {
+      "name": "right",
+      "value": "الضرب في −2 يعكس الترتيب"
+     },
+     {
+      "name": "cross_out",
+      "value": "نحتفظ بالترتيب"
+     },
+     {
+      "name": "fix",
+      "value": "يعكس الترتيب"
+     }
+    ],
+    "voice_ar": "انْتَبِهُوا إِلَى الِاتِّجَاهِ. الضَّرْبُ فِي نَاقِص اثْنَيْنِ يَعْكِسُ التَّرْتِيبَ، فَلَا نَحْتَفِظُ بِهِ.",
+    "voice_en": "Watch the direction. Multiplying by −2 reverses the order, so we do not keep it.",
+    "caption_ar": "فخ كلاسيكي: اتجاه الترتيب",
+    "caption_en": "A classic trap: the direction of the order",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-136",
+     "v2/brain/math_ch04.json#skill_cards/M-STU-04"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "3.14 < \\alpha < 3.15"
+     },
+     {
+      "name": "to",
+      "value": "-6.3 < -2\\alpha < -6.28"
+     },
+     {
+      "name": "accent",
+      "value": "-2\\alpha"
+     }
+    ],
+    "voice_ar": "الحَصْرُ الجَدِيدُ: مِنْ نَاقِص سِتَّةٍ فَاصِل ثَلَاثَةٍ إِلَى نَاقِص سِتَّةٍ فَاصِل ثَمَانِيَةٍ وَعِشْرِينَ.",
+    "voice_en": "The new bounds: from −6.3 to −6.28.",
+    "caption_ar": "الحصر بعد عكس الترتيب",
+    "caption_en": "The bounds after reversing the order",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-04"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "بكالوريا 2012 - جوان - رياضيات - الموضوع 2 - التمرين 4"
+     },
+     {
+      "name": "question",
+      "value": "g(α) = 0 مع −0.8 < α < −0.7. بيّن أن : f(α) = 2α(α + 1) ، ثم عيّن حصرا لـ f(α)."
+     }
+    ],
+    "voice_ar": "وَالآنَ سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا أَلْفَيْنِ وَاثْنَيْ عَشَرَ: الرِّيَاضِيَّاتُ، المَوْضُوعُ الثَّانِي، التَّمْرِينُ الرَّابِعُ.",
+    "voice_en": "Now a real question from the 2012 bac: Mathematics, Subject 2, Exercise 4.",
+    "caption_ar": "سؤال حقيقي من بكالوريا 2012",
+    "caption_en": "A real question from Bac 2012",
+    "source_ids": [
+     "v2/out/3014/chapter_04/practice.json#p_04"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "هذا السؤال"
+     },
+     {
+      "name": "points",
+      "value": "0.5"
+     }
+    ],
+    "voice_ar": "هَذَا السُّؤَالُ يُسَاوِي نِصْفَ نُقْطَةٍ. نَبْدَأُ بِالمُعَادَلَةِ.",
+    "voice_en": "This question is worth half a point. We start from the equation.",
+    "caption_ar": "نصف نقطة",
+    "caption_en": "Half a point",
+    "source_ids": [
+     "v2/out/3014/chapter_04/practice.json#p_04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f(\\alpha) = \\frac{\\alpha^2}{\\ln(\\alpha + 1)}"
+     },
+     {
+      "name": "to",
+      "value": "f(\\alpha) = 2\\alpha(\\alpha + 1)"
+     },
+     {
+      "name": "accent",
+      "value": "2\\alpha(\\alpha + 1)"
+     }
+    ],
+    "voice_ar": "مِنَ المُعَادَلَةِ نَجِدُ لُوغَارِيتْم أَلْفَا زَائِد وَاحِدٍ، فَتُصْبِحُ إِفْ أَلْفَا تُسَاوِي اثْنَيْنِ أَلْفَا فِي أَلْفَا زَائِد وَاحِدٍ.",
+    "voice_en": "From the equation we find ln(α + 1), so f(α) becomes 2α times (α + 1).",
+    "caption_ar": "نعوّض فنبسّط",
+    "caption_en": "Substitute, then simplify",
+    "source_ids": [
+     "v2/out/3014/chapter_04/practice.json#p_04"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.graph_draw",
+    "params": [
+     {
+      "name": "curve",
+      "value": "2x^2 + 2x"
+     },
+     {
+      "name": "x_min",
+      "value": "-1"
+     },
+     {
+      "name": "x_max",
+      "value": "0"
+     },
+     {
+      "name": "marks",
+      "value": "2(-0.7)(0.3) = -0.42 || 2(-0.8)(0.2) = -0.32"
+     },
+     {
+      "name": "accent",
+      "value": "متناقصة عندما x < −1/2"
+     }
+    ],
+    "voice_ar": "العِبَارَةُ مُتَنَاقِصَةٌ عَلَى هَذَا المَجَالِ، لِأَنَّ مُشْتَقَّتَهَا سَالِبَةٌ. فَيَنْعَكِسُ التَّرْتِيبُ.",
+    "voice_en": "The expression is decreasing on this interval, because its derivative is negative. So the order reverses.",
+    "caption_ar": "متناقصة، إذن الترتيب ينعكس",
+    "caption_en": "Decreasing, so the order reverses",
+    "source_ids": [
+     "v2/out/3014/chapter_04/practice.json#p_04"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "ومنه −0.42 < f(α) < −0.32"
+     },
+     {
+      "name": "circle",
+      "value": "−0.42 < f(α) < −0.32"
+     }
+    ],
+    "voice_ar": "النَّتِيجَةُ: إِفْ أَلْفَا بَيْنَ نَاقِص صِفْر فَاصِل اثْنَيْنِ وَأَرْبَعِينَ وَنَاقِص صِفْر فَاصِل اثْنَيْنِ وَثَلَاثِينَ.",
+    "voice_en": "The result: f(α) is between −0.42 and −0.32.",
+    "caption_ar": "الحصر النهائي",
+    "caption_en": "The final bounds",
+    "source_ids": [
+     "v2/out/3014/chapter_04/practice.json#p_04"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "v2/brain/math_ch04.json#skill_cards/M-STU-04"
+   ]
+  },
+  "source_ids": [
+   "v2/brain/math_ch04.json#skill_cards/M-STU-04",
+   "v2/brain/misconceptions/math.json#MC-MATH-135",
+   "v2/brain/misconceptions/math.json#MC-MATH-136",
+   "v2/out/3014/chapter_04/practice.json#p_04"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "α(α − 2) − α² = −2α",
+    "lhs": "a*(a-2)-a**2",
+    "rhs": "-2*a",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Multiplying 3.14 by −2 gives −6.28",
+    "lhs": "-2*Rational(314,100)",
+    "rhs": "-Rational(628,100)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Multiplying 3.15 by −2 gives −6.3",
+    "lhs": "-2*Rational(315,100)",
+    "rhs": "-Rational(63,10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version: −2 × 3.14 does not equal −6.3 (bound shifted wrongly)",
+    "lhs": "-2*Rational(314,100)",
+    "rhs": "-Rational(63,10)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "From 2ln(α+1) = α/(α+1): ln(α+1) = α/(2(α+1))",
+    "lhs": "(a/(a+1))/2",
+    "rhs": "a/(2*(a+1))",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "α² / (α/(2(α+1))) = 2α(α+1)",
+    "lhs": "a**2/(a/(2*(a+1)))",
+    "rhs": "2*a*(a+1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Derivative of 2t² + 2t is 4t + 2",
+    "lhs": "diff(2*t**2+2*t, t)",
+    "rhs": "4*t+2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2(−0.7)(0.3) = −0.42",
+    "lhs": "2*Rational(-7,10)*Rational(3,10)",
+    "rhs": "Rational(-42,100)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2(−0.8)(0.2) = −0.32",
+    "lhs": "2*Rational(-8,10)*Rational(2,10)",
+    "rhs": "Rational(-32,100)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count for this skill (14 questions) was left out of this video."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 7 bac_paper.exam_sheet.header 54 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 150,
+  "est_seconds": 65,
+  "declared_seconds": 85,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "α(α − 2) − α² = −2α",
+    "lhs": "a*(a-2)-a**2",
+    "rhs": "-2*a",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-a**2 + a*(a - 2)",
+     "rhs": "-2*a"
+    }
+   },
+   {
+    "claim_en": "Multiplying 3.14 by −2 gives −6.28",
+    "lhs": "-2*Rational(314,100)",
+    "rhs": "-Rational(628,100)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-157/25",
+     "rhs": "-157/25"
+    }
+   },
+   {
+    "claim_en": "Multiplying 3.15 by −2 gives −6.3",
+    "lhs": "-2*Rational(315,100)",
+    "rhs": "-Rational(63,10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-63/10",
+     "rhs": "-63/10"
+    }
+   },
+   {
+    "claim_en": "Wrong version: −2 × 3.14 does not equal −6.3 (bound shifted wrongly)",
+    "lhs": "-2*Rational(314,100)",
+    "rhs": "-Rational(63,10)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0.02)",
+     "lhs": "-157/25",
+     "rhs": "-63/10"
+    }
+   },
+   {
+    "claim_en": "From 2ln(α+1) = α/(α+1): ln(α+1) = α/(2(α+1))",
+    "lhs": "(a/(a+1))/2",
+    "rhs": "a/(2*(a+1))",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "a/(2*(a + 1))",
+     "rhs": "a/(2*a + 2)"
+    }
+   },
+   {
+    "claim_en": "α² / (α/(2(α+1))) = 2α(α+1)",
+    "lhs": "a**2/(a/(2*(a+1)))",
+    "rhs": "2*a*(a+1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "a*(2*a + 2)",
+     "rhs": "2*a*(a + 1)"
+    }
+   },
+   {
+    "claim_en": "Derivative of 2t² + 2t is 4t + 2",
+    "lhs": "diff(2*t**2+2*t, t)",
+    "rhs": "4*t+2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4*t + 2",
+     "rhs": "4*t + 2"
+    }
+   },
+   {
+    "claim_en": "2(−0.7)(0.3) = −0.42",
+    "lhs": "2*Rational(-7,10)*Rational(3,10)",
+    "rhs": "Rational(-42,100)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-21/50",
+     "rhs": "-21/50"
+    }
+   },
+   {
+    "claim_en": "2(−0.8)(0.2) = −0.32",
+    "lhs": "2*Rational(-8,10)*Rational(2,10)",
+    "rhs": "Rational(-32,100)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-8/25",
+     "rhs": "-8/25"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 5087,
+  "output_tokens": 15688,
+  "output_tokens_details": {
+   "thinking_tokens": 10409
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.084179,
+ "batch_price": true
+}

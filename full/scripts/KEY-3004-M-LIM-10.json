@@ -1,0 +1,505 @@
+{
+ "id": "KEY-3004-M-LIM-10",
+ "job": {
+  "id": "KEY-3004-M-LIM-10",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch03",
+  "module": "3004",
+  "chapter": "chapter_03",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-LIM-10",
+  "bac_count": 4,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "الوضع النسبي للمنحنى والمستقيم المقارب",
+   "en": "Relative position of a curve and its asymptote"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "الفرق موجب ← المنحنى تحت (Δ)"
+    },
+    {
+     "name": "right",
+     "value": "الفرق موجب ← المنحنى فوق (Δ)"
+    },
+    {
+     "name": "cross_out",
+     "value": "تحت"
+    },
+    {
+     "name": "fix",
+     "value": "فوق"
+    }
+   ],
+   "voice_ar": "الفَرْقُ مُوجَبٌ. هَلِ المُنْحَنَى تَحْتَ المُسْتَقِيمِ؟ لَا، بَلْ فَوْقَهُ!",
+   "voice_en": "The difference is positive. Is the curve below the line? No, above it!",
+   "caption_ar": "فرق موجب: فوق أم تحت؟",
+   "caption_en": "Positive difference: above or below?",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-123"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f(x)"
+     },
+     {
+      "name": "to",
+      "value": "f(x)-(ax+b)"
+     },
+     {
+      "name": "accent",
+      "value": "-(ax+b)"
+     }
+    ],
+    "voice_ar": "الفِكْرَةُ: نَدْرُسُ إِشَارَةَ الفَرْقِ، إِفْ إِكْس نَاقِص، أَ ضَرْبُ إِكْس زَائِد بِي، عَلَى كُلِّ مَجْمُوعَةِ التَّعْرِيفِ.",
+    "voice_en": "The idea: we study the sign of the difference f(x) minus (ax + b), on the whole domain.",
+    "caption_ar": "ندرس إشارة الفرق",
+    "caption_en": "Study the sign of the difference",
+    "source_ids": [
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-10"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "2x+1+\\frac{3}{x-1}-(2x+1)"
+     },
+     {
+      "name": "cancel",
+      "value": "2x+1 || -(2x+1)"
+     },
+     {
+      "name": "result",
+      "value": "\\frac{3}{x-1}"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: نَطْرَحُ المُسْتَقِيمَ مِنْ إِفْ إِكْس، فَيَبْقَى ثَلَاثَةٌ عَلَى إِكْس نَاقِص وَاحِدٍ، وَإِشَارَتُهَا إِشَارَةُ إِكْس نَاقِص وَاحِدٍ.",
+    "voice_en": "Example: we subtract the line from f(x), leaving 3 over x minus 1, whose sign is the sign of x minus 1.",
+    "caption_ar": "نطرح المستقيم من الدالة",
+    "caption_en": "Subtract the line from the function",
+    "source_ids": [
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-10"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.graph_draw",
+    "params": [
+     {
+      "name": "curve",
+      "value": "2x+1+\\frac{3}{x-1}"
+     },
+     {
+      "name": "x_min",
+      "value": "-3"
+     },
+     {
+      "name": "x_max",
+      "value": "5"
+     },
+     {
+      "name": "marks",
+      "value": "x > 1: فوق (Δ) || x < 1: تحت (Δ)"
+     },
+     {
+      "name": "accent",
+      "value": "الفرق موجب ← فوق"
+     }
+    ],
+    "voice_ar": "إِذَا كَانَ إِكْس أَكْبَرَ مِنْ وَاحِدٍ، فَالفَرْقُ مُوجَبٌ وَالمُنْحَنَى فَوْقَ المُسْتَقِيمِ. وَإِذَا كَانَ أَصْغَرَ مِنْ وَاحِدٍ، فَهُوَ تَحْتَهُ.",
+    "voice_en": "If x is greater than 1, the difference is positive and the curve is above the line. If x is less than 1, it is below it.",
+    "caption_ar": "موجب ← فوق، سالب ← تحت",
+    "caption_en": "Positive → above, negative → below",
+    "source_ids": [
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-10"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "المنحنى لا يقطع مقاربه أبدا"
+     },
+     {
+      "name": "right",
+      "value": "قد يقطع المنحنى مقاربه: f(x) − (ax + b) = 0"
+     },
+     {
+      "name": "cross_out",
+      "value": "لا يقطع مقاربه أبدا"
+     },
+     {
+      "name": "fix",
+      "value": "قد يقطع"
+     }
+    ],
+    "voice_ar": "وَهَلْ يَقْطَعُ المُنْحَنَى مُقَارِبَهُ؟ نَعَمْ، قَدْ يَحْدُثُ هَذَا! نَحُلُّ المُعَادَلَةَ: الفَرْقُ يُسَاوِي صِفْرًا، فِي مَجْمُوعَةِ التَّعْرِيفِ.",
+    "voice_en": "Can a curve cross its asymptote? Yes, it can happen! We solve the equation: the difference equals zero, in the domain.",
+    "caption_ar": "المنحنى قد يقطع مقاربه",
+    "caption_en": "A curve can cross its asymptote",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-124"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "بكالوريا 2021 (جوان) - علوم تجريبية - الموضوع الأول - التمرين 4"
+     },
+     {
+      "name": "question",
+      "value": "f(x) = 2x − 1 + ln(1 + (1 − x)/x²). بيّن أنّ (Δ): y = 2x − 1 مقارب مائل لـ(C) ثمّ ادرس وضعية (C) بالنسبة إلى (Δ)"
+     }
+    ],
+    "voice_ar": "هَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، دَوْرَةِ جُوَان، سَنَةَ أَلْفَيْنِ وَوَاحِدٍ وَعِشْرِينَ، شُعْبَةِ العُلُومِ التَّجْرِيبِيَّةِ، وَنَطْلُبُ فِيهِ دِرَاسَةَ الوَضْعِيَّةِ النِّسْبِيَّةِ.",
+    "voice_en": "This is a real bac question, June session, 2021, Experimental Sciences stream, asking for the relative position.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "v2/out/3004/chapter_03/practice.json#p_10"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "(C) فوق (Δ) على ]−∞;0[ و ]0;1[، تحت (Δ) على ]1;+∞["
+     },
+     {
+      "name": "circle",
+      "value": "تحت (Δ) على ]1;+∞["
+     }
+    ],
+    "voice_ar": "إِشَارَةُ الفَرْقِ هِيَ إِشَارَةُ وَاحِدٍ نَاقِص إِكْس. المُنْحَنَى فَوْقَ المُسْتَقِيمِ عَلَى مَجَالَيْنِ، وَتَحْتَهُ بَعْدَ العَدَدِ وَاحِدٍ.",
+    "voice_en": "The difference has the sign of 1 minus x. The curve is above the line on two intervals, and below it after 1.",
+    "caption_ar": "فوق ثم تحت",
+    "caption_en": "Above, then below",
+    "source_ids": [
+     "v2/out/3004/chapter_03/practice.json#p_10"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "2\\times 1-1+\\ln 1"
+     },
+     {
+      "name": "to",
+      "value": "1"
+     },
+     {
+      "name": "accent",
+      "value": "\\ln 1=0"
+     }
+    ],
+    "voice_ar": "وَأَخِيرًا إِفْ وَاحِدٍ يُسَاوِي وَاحِدًا، فَيَقْطَعُ المُنْحَنَى المُسْتَقِيمَ فِي النُّقْطَةِ ذَاتِ الإِحْدَاثِيَّيْنِ وَاحِدٍ وَوَاحِدٍ.",
+    "voice_en": "Finally f(1) equals 1, so the curve crosses the line at the point (1;1).",
+    "caption_ar": "التقاطع في النقطة (1;1)",
+    "caption_en": "Crossing at the point (1;1)",
+    "source_ids": [
+     "v2/out/3004/chapter_03/practice.json#p_10"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "الوضع النسبي = نهاية الفرق"
+     },
+     {
+      "name": "right",
+      "value": "الوضع النسبي = إشارة الفرق"
+     },
+     {
+      "name": "cross_out",
+      "value": "نهاية"
+     },
+     {
+      "name": "fix",
+      "value": "إشارة"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: الوَضْعُ النِّسْبِيُّ هُوَ إِشَارَةُ الفَرْقِ عَلَى كُلِّ مَجْمُوعَةِ التَّعْرِيفِ، وَلَيْسَ نِهَايَتَهُ.",
+    "voice_en": "Remember: the relative position is the sign of the difference on the whole domain, not its limit.",
+    "caption_ar": "إشارة الفرق وليس نهايته",
+    "caption_en": "The sign of the difference, not its limit",
+    "source_ids": [
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-10",
+     "v2/brain/misconceptions/math.json#MC-MATH-123"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "v2/brain/math_ch03.json#skill_cards/M-LIM-10"
+   ]
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_03/source.json#chapter.title",
+   "v2/brain/math_ch03.json#skill_cards/M-LIM-10",
+   "v2/brain/misconceptions/math.json#MC-MATH-123",
+   "v2/brain/misconceptions/math.json#MC-MATH-124",
+   "v2/out/3004/chapter_03/practice.json#p_10"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Subtracting the line 2x+1 from 2x+1+3/(x-1) leaves 3/(x-1)",
+    "lhs": "2*x+1+3/(x-1)-(2*x+1)",
+    "rhs": "3/(x-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The difference f(x) - (ax+b) expands as f(x) - ax - b",
+    "lhs": "u(x)-(a*x+b)",
+    "rhs": "u(x)-a*x-b",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "For x = 2 (x > 1) the difference 3/(x-1) is positive, equal to 3",
+    "lhs": "3/(2-1)",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "For x = 0 (x < 1) the difference 3/(x-1) is negative, equal to -3",
+    "lhs": "3/(0-1)",
+    "rhs": "-3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "ln 1 = 0",
+    "lhs": "log(1)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2*1 - 1 + ln 1 = 1",
+    "lhs": "2*1-1+log(1)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "f(1) = 2*1 - 1 + ln(1 + (1-1)/1^2) = 1 (bac 2021 item)",
+    "lhs": "2*1-1+log(1+(1-1)/1**2)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count for M-LIM-10 (4 scored questions, 2017-2024) was not used in this video.",
+   "The asymptote part of the 2021 bac item (limit of the difference tends to ln 1 = 0) is not detailed on screen; the video focuses on the relative position."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 5 bac_paper.exam_sheet.header 63 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 144,
+  "est_seconds": 63,
+  "declared_seconds": 69,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Subtracting the line 2x+1 from 2x+1+3/(x-1) leaves 3/(x-1)",
+    "lhs": "2*x+1+3/(x-1)-(2*x+1)",
+    "rhs": "3/(x-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3/(x - 1)",
+     "rhs": "3/(x - 1)"
+    }
+   },
+   {
+    "claim_en": "The difference f(x) - (ax+b) expands as f(x) - ax - b",
+    "lhs": "u(x)-(a*x+b)",
+    "rhs": "u(x)-a*x-b",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-a*x - b + x**2 + 3*x + 1",
+     "rhs": "-a*x - b + x**2 + 3*x + 1"
+    }
+   },
+   {
+    "claim_en": "For x = 2 (x > 1) the difference 3/(x-1) is positive, equal to 3",
+    "lhs": "3/(2-1)",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3",
+     "rhs": "3"
+    }
+   },
+   {
+    "claim_en": "For x = 0 (x < 1) the difference 3/(x-1) is negative, equal to -3",
+    "lhs": "3/(0-1)",
+    "rhs": "-3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-3",
+     "rhs": "-3"
+    }
+   },
+   {
+    "claim_en": "ln 1 = 0",
+    "lhs": "log(1)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "2*1 - 1 + ln 1 = 1",
+    "lhs": "2*1-1+log(1)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "f(1) = 2*1 - 1 + ln(1 + (1-1)/1^2) = 1 (bac 2021 item)",
+    "lhs": "2*1-1+log(1+(1-1)/1**2)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3867,
+  "output_tokens": 17113,
+  "output_tokens_details": {
+   "thinking_tokens": 12495
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.090084,
+ "batch_price": true
+}

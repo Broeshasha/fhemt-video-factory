@@ -1,0 +1,401 @@
+{
+ "id": "CH-3015-11",
+ "job": {
+  "id": "CH-3015-11",
+  "kind": "chapter",
+  "subject": "math",
+  "batch": "tm/tm_ch11",
+  "module": "3015",
+  "chapter": "chapter_11",
+  "also_modules": [],
+  "example_skill": "M-TRF-01",
+  "styles": [
+   "math_motion",
+   "big_numbers",
+   "whiteboard"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   120
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "التحويلات النقطية في دقيقتين",
+   "en": "Point transformations in 2 minutes"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "big_numbers",
+   "whiteboard"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "z' = z + b"
+    },
+    {
+     "name": "to",
+     "value": "z' = az + b"
+    },
+    {
+     "name": "accent",
+     "value": "a"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَعْرِفُ طَبِيعَةَ التَّحْوِيلِ مِنْ كِتَابَتِهِ المُرَكَّبَةِ؟",
+   "voice_en": "How do we know the nature of a transformation from its complex form?",
+   "caption_ar": "ما طبيعة هذا التحويل؟",
+   "caption_en": "What is the nature of this transformation?",
+   "source_ids": [
+    "tm/brain/tm_ch11.json#skill_cards/M-TRF-04"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 9,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "انسحاب: z′ = z + b ، تحاك: z′ − ω = k(z − ω)"
+     },
+     {
+      "name": "highlight",
+      "value": "z′ − ω = k(z − ω)"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "الِانْسِحَابُ: زِدْ بْرِيمْ يُسَاوِي زِدْ زَائِدْ بِي. وَالتَّحَاكِي: الْفَرْقُ بَيْنَ الصُّورَةِ وَالْمَرْكَزِ يُسَاوِي كَا فِي الْفَرْقِ بَيْنَ النُّقْطَةِ وَالْمَرْكَزِ.",
+    "voice_en": "Translation: z′ equals z plus b. Homothety: the difference between the image and the centre equals k times the difference between the point and the centre.",
+    "caption_ar": "الانسحاب والتحاكي",
+    "caption_en": "Translation and homothety",
+    "source_ids": [
+     "tm/brain/tm_ch11.json#skill_cards/M-TRF-01"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "z' - \\omega = e^{i\\theta}(z - \\omega)"
+     },
+     {
+      "name": "to",
+      "value": "\\Omega M' = \\Omega M"
+     },
+     {
+      "name": "accent",
+      "value": "\\Omega M' = \\Omega M"
+     }
+    ],
+    "voice_ar": "الدَّوَرَانُ: زِدْ بْرِيمْ نَاقِصْ أُومِيغَا يُسَاوِي عَدَدًا طُولُهُ وَاحِدٌ مَضْرُوبًا فِي زِدْ نَاقِصْ أُومِيغَا. الْمَسَافَةُ إِلَى الْمَرْكَزِ لَا تَتَغَيَّرُ.",
+    "voice_en": "Rotation: z′ minus omega equals a number of length one times z minus omega. The distance to the centre does not change.",
+    "caption_ar": "الدوران يحفظ المسافة إلى المركز",
+    "caption_en": "A rotation keeps the distance to the centre",
+    "source_ids": [
+     "tm/brain/tm_ch11.json#skill_cards/M-TRF-02"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "a حقيقي ≠ 1: تحاك ، |a| = 1 و a ≠ 1: دوران"
+     },
+     {
+      "name": "highlight",
+      "value": "|a| = 1 و a ≠ 1: دوران"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "فِي أَ زِدْ زَائِدْ بِي، نَنْظُرُ إِلَى أَ. وَاحِدٌ: انْسِحَابٌ. حَقِيقِيٌّ غَيْرُ وَاحِدٍ: تَحَاكٍ. طُولُهُ وَاحِدٌ: دَوَرَانٌ. غَيْرُ ذَلِكَ: تَشَابُهٌ.",
+    "voice_en": "In az + b, we look at a. One: translation. Real, not one: homothety. Modulus one: rotation. Otherwise: similarity.",
+    "caption_ar": "انظروا إلى a",
+    "caption_en": "Look at a",
+    "source_ids": [
+     "tm/brain/tm_ch11.json#skill_cards/M-TRF-03",
+     "tm/brain/tm_ch11.json#skill_cards/M-TRF-04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "q = \\frac{z_C - z_A}{z_B - z_A}"
+     },
+     {
+      "name": "to",
+      "value": "|q| = \\frac{AC}{AB}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{AC}{AB}"
+     }
+    ],
+    "voice_ar": "مِنْ نُقْطَةٍ إِلَى صُورَتِهَا: نَحْسُبُ خَارِجَ قِسْمَةِ فَرْقَيْنِ بَيْنَ لَاحِقَاتِ النِّقَاطِ. طُولُهُ نِسْبَةُ التَّشَابُهِ، وَعُمْدَتُهُ زَاوِيَتُهُ.",
+    "voice_en": "From a point to its image: we compute the quotient of two differences of affixes. Its modulus is the ratio, its argument is the angle.",
+    "caption_ar": "من نقطة إلى صورتها",
+    "caption_en": "From a point to its image",
+    "source_ids": [
+     "tm/brain/tm_ch11.json#skill_cards/M-TRF-05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3015/chapter_11/svg/fig_09_area.svg"
+     },
+     {
+      "name": "caption",
+      "value": "المساحات تُضرب في مربع النسبة"
+     }
+    ],
+    "voice_ar": "التَّرْكِيبُ: تُضْرَبُ النِّسَبُ وَتُجْمَعُ الزَّوَايَا. التَّكْرَارُ: النِّسْبَةُ أُسْ إِنْ. الْأَطْوَالُ فِي كَا، وَالْمِسَاحَاتُ فِي كَا تَرْبِيعْ.",
+    "voice_en": "Composition: ratios multiply and angles add. Iteration: the ratio gets the power n. Lengths times k, areas times k squared.",
+    "caption_ar": "تركيب وتكرار وصور الأشكال",
+    "caption_en": "Composition, iteration, images of shapes",
+    "source_ids": [
+     "tm/brain/tm_ch11.json#skill_cards/M-TRF-06",
+     "tm/brain/tm_ch11.json#skill_cards/M-TRF-07",
+     "tm/brain/tm_ch11.json#skill_cards/M-TRF-08"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "z' - (1 + i) = -2\\left(z - (1 + i)\\right)"
+     },
+     {
+      "name": "term",
+      "value": "-(1 + i)"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "z' = -2z + 3 + 3i"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: مَرْكَزُهُ وَاحِدٌ زَائِدْ آيْ وَنِسْبَتُهُ سَالِبُ اثْنَيْنِ. النَّتِيجَةُ: زِدْ بْرِيمْ يُسَاوِي سَالِبَ اثْنَيْنِ زِدْ زَائِدْ ثَلَاثَةٍ زَائِدْ ثَلَاثَةِ آيْ.",
+    "voice_en": "Example: the centre is 1 plus i and the ratio is minus 2. Result: z′ equals minus 2z plus 3 plus 3i.",
+    "caption_ar": "تحاك نسبته سالب اثنين",
+    "caption_en": "A homothety of ratio minus two",
+    "source_ids": [
+     "tm/brain/tm_ch11.json#skill_cards/M-TRF-01"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "big_numbers.growing_bars",
+    "params": [
+     {
+      "name": "bars",
+      "value": "الانسحاب والتحاكي=2 || الدوران=2 || التشابه المباشر=1 || الأشكال والمساحات=1"
+     }
+    ],
+    "voice_ar": "فِي فِهْرِسِنَا لِأَوْرَاقِ البَكَالُورْيَا الْحَقِيقِيَّةِ مِنْ أَلْفَيْنِ وَثَمَانِيَةَ عَشَرَ إِلَى أَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ: سُؤَالَانِ مُنَقَّطَانِ لِلدَّوَرَانِ وَسُؤَالَانِ لِلِانْسِحَابِ وَالتَّحَاكِي.",
+    "voice_en": "In our index of real bac papers, 2018 to 2026: two scored questions for rotation and two for translation and homothety.",
+    "caption_ar": "أسئلة منقطة في فهرسنا",
+    "caption_en": "Scored questions in our index",
+    "source_ids": [
+     "tm/brain/math/bac_steps.json#3015/count/M-TRF-01",
+     "tm/brain/math/bac_steps.json#3015/count/M-TRF-02",
+     "tm/brain/math/bac_steps.json#3015/count/M-TRF-03",
+     "tm/brain/math/bac_steps.json#3015/count/M-TRF-07"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 6,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَابِعُونَا فِي فْهِمْتْ لِنَفْهَمَ الدُّرُوسَ الْبَاقِيَةَ خُطْوَةً خُطْوَةً، بِهُدُوءٍ وَثِقَةٍ.",
+   "voice_en": "Follow us on Fhemt to understand the remaining lessons step by step, calmly and confidently.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3015/chapter_11/source.json#chapter.title",
+   "tm/brain/tm_ch11.json#skill_cards/M-TRF-01",
+   "tm/brain/tm_ch11.json#skill_cards/M-TRF-02",
+   "tm/brain/tm_ch11.json#skill_cards/M-TRF-03",
+   "tm/brain/tm_ch11.json#skill_cards/M-TRF-04",
+   "tm/brain/tm_ch11.json#skill_cards/M-TRF-05",
+   "tm/brain/tm_ch11.json#skill_cards/M-TRF-06",
+   "tm/brain/tm_ch11.json#skill_cards/M-TRF-07",
+   "tm/brain/tm_ch11.json#skill_cards/M-TRF-08",
+   "tm/brain/math/bac_steps.json#3015/count/M-TRF-01",
+   "tm/brain/math/bac_steps.json#3015/count/M-TRF-02",
+   "tm/brain/math/bac_steps.json#3015/count/M-TRF-03",
+   "tm/brain/math/bac_steps.json#3015/count/M-TRF-07"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Homothety form: k(z - w) + w equals kz + (1 - k)w",
+    "lhs": "k*(z-w)+w",
+    "rhs": "k*z+(1-k)*w",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Modulus of e^(i theta) is 1 because cos^2 + sin^2 = 1",
+    "lhs": "cos(t)**2+sin(t)**2",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Worked example: z' = -2(z - (1+i)) + (1+i) = -2z + 3 + 3i",
+    "lhs": "-2*(z-(1+i))+(1+i)",
+    "rhs": "-2*z+3+3*i",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Worked example: image of A(3+2i) is -2(3+2i)+3+3i = -3 - i",
+    "lhs": "-2*(3+2*i)+3+3*i",
+    "rhs": "-3-i",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The pack gives no pronunciation for the imaginary unit i or for the geometric names used in voice (read as «آيْ», «خَارِجُ قِسْمَةٍ») - needs native check.",
+   "The worked example's second step (image of A) is in the pack but is not narrated, because of the 20-word limit per scene."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 146,
+  "est_seconds": 63,
+  "declared_seconds": 71,
+  "styles_used": [
+   "big_numbers",
+   "math_motion",
+   "whiteboard"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Homothety form: k(z - w) + w equals kz + (1 - k)w",
+    "lhs": "k*(z-w)+w",
+    "rhs": "k*z+(1-k)*w",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "k*(-w + z) + w",
+     "rhs": "k*z + w*(1 - k)"
+    }
+   },
+   {
+    "claim_en": "Modulus of e^(i theta) is 1 because cos^2 + sin^2 = 1",
+    "lhs": "cos(t)**2+sin(t)**2",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "sin(t)**2 + cos(t)**2",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "Worked example: z' = -2(z - (1+i)) + (1+i) = -2z + 3 + 3i",
+    "lhs": "-2*(z-(1+i))+(1+i)",
+    "rhs": "-2*z+3+3*i",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3*i - 2*z + 3",
+     "rhs": "3*i - 2*z + 3"
+    }
+   },
+   {
+    "claim_en": "Worked example: image of A(3+2i) is -2(3+2i)+3+3i = -3 - i",
+    "lhs": "-2*(3+2*i)+3+3*i",
+    "rhs": "-3-i",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-i - 3",
+     "rhs": "-i - 3"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 7417,
+  "output_tokens": 22773,
+  "output_tokens_details": {
+   "thinking_tokens": 18287
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.121934,
+ "batch_price": true,
+ "fails": []
+}

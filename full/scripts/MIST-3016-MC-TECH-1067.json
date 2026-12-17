@@ -1,0 +1,397 @@
+{
+ "id": "MIST-3016-MC-TECH-1067",
+ "job": {
+  "id": "MIST-3016-MC-TECH-1067",
+  "kind": "mistake",
+  "subject": "tech",
+  "batch": "tm/civ_ch08",
+  "module": "3016",
+  "chapter": "chapter_08",
+  "also_modules": [],
+  "misconception": "MC-TECH-1067",
+  "quiz_options_using_it": 9,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: النسبة المئوية في ميل الطريق",
+   "en": "Common mistake: the percentage in a road grade"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "3.75\\%"
+    },
+    {
+     "name": "to",
+     "value": "0.0375"
+    },
+    {
+     "name": "accent",
+     "value": "0.0375"
+    }
+   ],
+   "voice_ar": "هَلْ تَعْرِفُونَ هَذَا الفَخَّ فِي المَيْلِ؟",
+   "voice_en": "Do you know this trap in the grade?",
+   "caption_ar": "فخ النسبة المئوية",
+   "caption_en": "The percentage trap",
+   "source_ids": [
+    "tm/brain/misconceptions/tech.json#MC-TECH-1067"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "فخ النسبة المئوية || 3.75% في الحساب؟"
+     },
+     {
+      "name": "accent",
+      "value": "فخ النسبة المئوية"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "الفَخُّ فِي النِّسْبَةِ المِئَوِيَّةِ: كِتَابَةُ ثَلَاثَةٍ فَاصِل خَمْسَةٍ وَسَبْعِينَ فِي الحِسَابِ، أَوْ نِسْيَانُ الضَّرْبِ فِي مِائَةٍ.",
+    "voice_en": "The trap is in the percentage: writing 3.75 in the calculation, or forgetting to multiply by 100.",
+    "caption_ar": "خطأ شائع في النسبة",
+    "caption_en": "A common mistake in the percentage",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-1067"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "P2 = 419.00 + 3.75 × 20 = 494.00"
+     },
+     {
+      "name": "right",
+      "value": "P2 = 419.00 + 0.0375 × 20 = 419.75"
+     },
+     {
+      "name": "cross_out",
+      "value": "3.75 × 20"
+     },
+     {
+      "name": "fix",
+      "value": "0.0375 × 20"
+     }
+    ],
+    "voice_ar": "مَثَلًا: مَنْسُوبُ بِي اثْنَيْنِ. الخَطَأُ أَنْ نَضْرِبَ ثَلَاثَةً فَاصِل خَمْسَةً وَسَبْعِينَ فِي عِشْرِينَ، فَنَحْصُلُ عَلَى أَرْبَعِمِائَةٍ وَأَرْبَعَةٍ وَتِسْعِينَ.",
+    "voice_en": "For example: the level of P2. The mistake is multiplying 3.75 by 20, which gives 494.",
+    "caption_ar": "الخطأ والصواب",
+    "caption_en": "Wrong and right",
+    "source_ids": [
+     "tm/out/3016/chapter_08/extras.json#q_b04",
+     "tm/brain/misconceptions/tech.json#MC-TECH-1067"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "p = \\frac{3.00}{80}"
+     },
+     {
+      "name": "to",
+      "value": "p = 0.0375 = 3.75\\%"
+     },
+     {
+      "name": "accent",
+      "value": "0.0375"
+     }
+    ],
+    "voice_ar": "الصَّوَابُ: المَيْلُ فَرْقُ المَنْسُوبِ عَلَى الطُّولِ. ثَلَاثَةٌ عَلَى ثَمَانِينَ يُسَاوِي صِفْر فَاصِل صِفْر ثَلَاثُمِائَةٍ وَخَمْسَةً وَسَبْعِينَ.",
+    "voice_en": "The right way: the grade is the level difference over the length. 3 over 80 equals 0.0375.",
+    "caption_ar": "الميل = الفرق ÷ الطول",
+    "caption_en": "Grade = difference ÷ length",
+    "source_ids": [
+     "tm/brain/civ_ch08.json#skill_cards/T-CIV-08-02",
+     "tm/out/3016/chapter_08/extras.json#q_b03"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "P_2 = 419.00 + 0.0375 \\times 20"
+     },
+     {
+      "name": "term",
+      "value": "0.0375 \\times 20"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "P_2 = 419.75"
+     }
+    ],
+    "voice_ar": "ثُمَّ نَضْرِبُ صِفْر فَاصِل صِفْر ثَلَاثُمِائَةٍ وَخَمْسَةً وَسَبْعِينَ فِي عِشْرِينَ، فَنَجِدُ أَرْبَعَمِائَةٍ وَتِسْعَةَ عَشَرَ فَاصِل خَمْسَةً وَسَبْعِينَ.",
+    "voice_en": "Then we multiply 0.0375 by 20 and get 419.75.",
+    "caption_ar": "منسوب P2 = 419.75",
+    "caption_en": "Level of P2 = 419.75",
+    "source_ids": [
+     "tm/brain/civ_ch08.json#skill_cards/T-CIV-08-02",
+     "tm/out/3016/chapter_08/extras.json#q_b04"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "في الحساب || 3.75% = 0.0375"
+     },
+     {
+      "name": "accent",
+      "value": "3.75% = 0.0375"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: فِي الحِسَابِ نَسْتَعْمِلُ صِفْر فَاصِل صِفْر ثَلَاثُمِائَةٍ وَخَمْسَةً وَسَبْعِينَ، لَا ثَلَاثَةً فَاصِل خَمْسَةً وَسَبْعِينَ.",
+    "voice_en": "Remember: in the calculation we use 0.0375, not 3.75.",
+    "caption_ar": "في الحساب: 0.0375",
+    "caption_en": "In the calculation: 0.0375",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-1067"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 3,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "خطوة بخطوة نحو الفهم"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِتَفْهَمُوا أَكْثَرَ.",
+   "voice_en": "Follow Fhemt to understand more.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3016/chapter_08/source.json#chapter.title",
+   "tm/brain/misconceptions/tech.json#MC-TECH-1067",
+   "tm/brain/civ_ch08.json#skill_cards/T-CIV-08-02",
+   "tm/out/3016/chapter_08/extras.json#q_b03",
+   "tm/out/3016/chapter_08/extras.json#q_b04"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "3.00 divided by 80 equals 0.0375",
+    "lhs": "Rational(3,80)",
+    "rhs": "Rational(375,10000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "0.0375 times 100 equals 3.75 percent",
+    "lhs": "Rational(375,10000)*100",
+    "rhs": "Rational(375,100)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Level difference 422.00 minus 419.00 equals 3.00",
+    "lhs": "Rational(42200,100)-Rational(41900,100)",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "P2 = 419.00 + 0.0375 x 20 = 419.75",
+    "lhs": "419 + Rational(375,10000)*20",
+    "rhs": "Rational(41975,100)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version: 419.00 + 3.75 x 20 gives 494.00",
+    "lhs": "419 + Rational(375,100)*20",
+    "rhs": "494",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong result 494.00 is not the right level 419.75",
+    "lhs": "419 + Rational(375,100)*20",
+    "rhs": "Rational(41975,100)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 92,
+  "est_seconds": 40,
+  "declared_seconds": 42,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "3.00 divided by 80 equals 0.0375",
+    "lhs": "Rational(3,80)",
+    "rhs": "Rational(375,10000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3/80",
+     "rhs": "3/80"
+    }
+   },
+   {
+    "claim_en": "0.0375 times 100 equals 3.75 percent",
+    "lhs": "Rational(375,10000)*100",
+    "rhs": "Rational(375,100)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "15/4",
+     "rhs": "15/4"
+    }
+   },
+   {
+    "claim_en": "Level difference 422.00 minus 419.00 equals 3.00",
+    "lhs": "Rational(42200,100)-Rational(41900,100)",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3",
+     "rhs": "3"
+    }
+   },
+   {
+    "claim_en": "P2 = 419.00 + 0.0375 x 20 = 419.75",
+    "lhs": "419 + Rational(375,10000)*20",
+    "rhs": "Rational(41975,100)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1679/4",
+     "rhs": "1679/4"
+    }
+   },
+   {
+    "claim_en": "Wrong version: 419.00 + 3.75 x 20 gives 494.00",
+    "lhs": "419 + Rational(375,100)*20",
+    "rhs": "494",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "494",
+     "rhs": "494"
+    }
+   },
+   {
+    "claim_en": "The wrong result 494.00 is not the right level 419.75",
+    "lhs": "419 + Rational(375,100)*20",
+    "rhs": "Rational(41975,100)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 74.2)",
+     "lhs": "494",
+     "rhs": "1679/4"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3925,
+  "output_tokens": 9585,
+  "output_tokens_details": {
+   "thinking_tokens": 6509
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.052502,
+ "batch_price": true
+}

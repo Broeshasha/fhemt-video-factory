@@ -1,0 +1,379 @@
+{
+ "id": "MIST-3015-MC-MATH-119",
+ "job": {
+  "id": "MIST-3015-MC-MATH-119",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "tm/tm_ch03",
+  "module": "3015",
+  "chapter": "chapter_03",
+  "also_modules": [],
+  "misconception": "MC-MATH-119",
+  "quiz_options_using_it": 11,
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: نهاية الدالة المركبة",
+   "en": "Common mistake: limit of a composite function"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "الخارج أولا: ln 0"
+    },
+    {
+     "name": "right",
+     "value": "الداخل أولا: u(x) → b"
+    },
+    {
+     "name": "cross_out",
+     "value": "ln 0"
+    },
+    {
+     "name": "fix",
+     "value": "u(x) → b"
+    }
+   ],
+   "voice_ar": "خَطَأٌ شَائِعٌ فِي نِهَايَةِ الدَّالَّةِ المُرَكَّبَةِ: نَبْدَأُ بِالخَارِجِ!",
+   "voice_en": "A common mistake in the limit of a composite function: we start with the outside!",
+   "caption_ar": "خطأ شائع في الدالة المركبة",
+   "caption_en": "A common mistake with composite functions",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-119"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 3.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "الداخل أولا || ثم الخارج"
+     },
+     {
+      "name": "accent",
+      "value": "الداخل أولا"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "القَاعِدَةُ بَسِيطَةٌ: الدَّاخِلُ أَوَّلًا، ثُمَّ الخَارِجُ.",
+    "voice_en": "The rule is simple: the inside first, then the outside.",
+    "caption_ar": "الداخل أولا ثم الخارج",
+    "caption_en": "Inside first, then outside",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-119",
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-08"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\lim_{x \\to +\\infty} e^{\\frac{1-2x}{x+1}}"
+     },
+     {
+      "name": "to",
+      "value": "\\lim_{x \\to +\\infty} \\frac{1-2x}{x+1}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{1-2x}{x+1}"
+     }
+    ],
+    "voice_ar": "لِنَحْسُبْ نِهَايَةَ إِي أُسْ وَاحِدٍ نَاقِصِ اثْنَيْنِ إِكْس عَلَى إِكْس زَائِدِ وَاحِدٍ. نَبْدَأُ بِالدَّاخِلِ.",
+    "voice_en": "Let's compute the limit of e to the power (1 minus 2x) over (x plus 1). We start with the inside.",
+    "caption_ar": "نبدأ بالداخل",
+    "caption_en": "We start with the inside",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-08"
+    ]
+   },
+   {
+    "seconds": 4.5,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\frac{-2x}{x}"
+     },
+     {
+      "name": "cancel",
+      "value": "x"
+     },
+     {
+      "name": "result",
+      "value": "-2"
+     }
+    ],
+    "voice_ar": "الدَّاخِلُ يَؤُولُ إِلَى سَالِبِ اثْنَيْنِ إِكْس عَلَى إِكْس، أَيْ سَالِبَ اثْنَيْنِ.",
+    "voice_en": "The inside goes to minus 2x over x, that is minus 2.",
+    "caption_ar": "الداخل يؤول إلى −2",
+    "caption_en": "The inside goes to −2",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-08"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "e^{t}, \\; t \\to -2"
+     },
+     {
+      "name": "to",
+      "value": "e^{-2}"
+     },
+     {
+      "name": "accent",
+      "value": "e^{-2}"
+     }
+    ],
+    "voice_ar": "ثُمَّ الخَارِجُ: إِي أُسْ تِي يَؤُولُ إِلَى إِي أُسْ سَالِبِ اثْنَيْنِ.",
+    "voice_en": "Then the outside: e to the t goes to e to the minus 2.",
+    "caption_ar": "ثم الخارج: e^{-2}",
+    "caption_en": "Then the outside: e^{-2}",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-08"
+    ]
+   },
+   {
+    "seconds": 4,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "الخارج أولا: e^0"
+     },
+     {
+      "name": "right",
+      "value": "الداخل أولا: e^{-2}"
+     },
+     {
+      "name": "cross_out",
+      "value": "e^0"
+     },
+     {
+      "name": "fix",
+      "value": "e^{-2}"
+     }
+    ],
+    "voice_ar": "لَيْسَ إِي أُسْ صِفْرٍ، بَلْ إِي أُسْ سَالِبِ اثْنَيْنِ.",
+    "voice_en": "Not e to the zero, but e to the minus 2.",
+    "caption_ar": "ليس e^0 بل e^{-2}",
+    "caption_en": "Not e^0 but e^{-2}",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-119",
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-08"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "t = الداخل || إلى أين يؤول t؟"
+     },
+     {
+      "name": "accent",
+      "value": "إلى أين يؤول t؟"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "ضَعُوا تِي يُسَاوِي الدَّاخِلَ، وَاسْأَلُوا: إِلَى أَيْنَ يَؤُولُ تِي؟",
+    "voice_en": "Put t equal to the inside, and ask: where does t go?",
+    "caption_ar": "إلى أين يؤول t؟",
+    "caption_en": "Where does t go?",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-08"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِلْمَزِيدِ مِنَ الدُّرُوسِ القَصِيرَةِ.",
+   "voice_en": "Follow Fhemt for more short lessons.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3015/chapter_03/source.json#chapter.title",
+   "tm/brain/misconceptions/math.json#MC-MATH-119",
+   "tm/brain/tm_ch03.json#skill_cards/M-LIM-08"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The limit of the inside (1-2x)/(x+1) as x tends to +infinity is -2",
+    "lhs": "limit((1-2*x)/(x+1), x, oo)",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The ratio -2x/x simplifies to -2",
+    "lhs": "(-2*x)/x",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The limit of e^((1-2x)/(x+1)) as x tends to +infinity is e^(-2)",
+    "lhs": "limit(exp((1-2*x)/(x+1)), x, oo)",
+    "rhs": "exp(-2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong answer e^0 is NOT equal to the right answer e^(-2)",
+    "lhs": "exp(0)",
+    "rhs": "exp(-2)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count for M-LIM-08 is 0 scored questions, so no bac count is stated.",
+   "No claim about how many students make this mistake (the pack has no data)."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 74,
+  "est_seconds": 32,
+  "declared_seconds": 35,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The limit of the inside (1-2x)/(x+1) as x tends to +infinity is -2",
+    "lhs": "limit((1-2*x)/(x+1), x, oo)",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-2",
+     "rhs": "-2"
+    }
+   },
+   {
+    "claim_en": "The ratio -2x/x simplifies to -2",
+    "lhs": "(-2*x)/x",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-2",
+     "rhs": "-2"
+    }
+   },
+   {
+    "claim_en": "The limit of e^((1-2x)/(x+1)) as x tends to +infinity is e^(-2)",
+    "lhs": "limit(exp((1-2*x)/(x+1)), x, oo)",
+    "rhs": "exp(-2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "exp(-2)",
+     "rhs": "exp(-2)"
+    }
+   },
+   {
+    "claim_en": "The wrong answer e^0 is NOT equal to the right answer e^(-2)",
+    "lhs": "exp(0)",
+    "rhs": "exp(-2)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0.865)",
+     "lhs": "1",
+     "rhs": "exp(-2)"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2528,
+  "output_tokens": 6977,
+  "output_tokens_details": {
+   "thinking_tokens": 4107
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.038065,
+ "batch_price": true,
+ "fails": []
+}

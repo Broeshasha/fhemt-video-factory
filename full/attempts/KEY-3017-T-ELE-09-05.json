@@ -1,0 +1,469 @@
+{
+ "id": "KEY-3017-T-ELE-09-05",
+ "job": {
+  "id": "KEY-3017-T-ELE-09-05",
+  "kind": "key_idea",
+  "subject": "tech",
+  "batch": "tm/ele_ch09",
+  "module": "3017",
+  "chapter": "chapter_09",
+  "also_modules": [],
+  "skill": "T-ELE-09-05",
+  "bac_count": 0,
+  "styles": [
+   "whiteboard",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "التغذية المستقرة: وظيفة واحدة لكل عنصر",
+   "en": "Regulated supply: one function per element"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "whiteboard",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "whiteboard.diagram_draw",
+   "params": [
+    {
+     "name": "figure",
+     "value": "tm/out/3017/chapter_09/svg/ele_ch09_chain.svg"
+    },
+    {
+     "name": "caption",
+     "value": "من توتر متناوب إلى توتر ثابت"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَصْنَعُ تَوَتُّرًا ثَابِتًا مِنْ تَوَتُّرٍ مُتَنَاوِبٍ؟",
+   "voice_en": "How do we make a fixed voltage from an alternating voltage?",
+   "caption_ar": "كيف نصنع توترا ثابتا؟",
+   "caption_en": "How do we make a fixed voltage?",
+   "source_ids": [
+    "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-05"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3017/chapter_09/svg/ele_ch09_chain.svg"
+     },
+     {
+      "name": "labels",
+      "value": "محول: تخفيض || جسر: تقويم || مكثفة: ترشيح || منظم: تثبيت"
+     },
+     {
+      "name": "accent_label",
+      "value": "جسر: تقويم"
+     }
+    ],
+    "voice_ar": "فِي دَارَةِ التَّغْذِيَةِ، لِكُلِّ عُنْصُرٍ وَظِيفَةٌ وَاحِدَةٌ. الْمُحَوِّلُ يُخَفِّضُ، وَالْجِسْرُ يُقَوِّمُ، وَالْمُكَثِّفَةُ تُرَشِّحُ، وَالْمُنَظِّمُ يُثَبِّتُ.",
+    "voice_en": "In the supply circuit, each element has one function. The transformer steps down, the bridge rectifies, the capacitor filters, and the regulator regulates.",
+    "caption_ar": "وظيفة واحدة لكل عنصر",
+    "caption_en": "One function per element",
+    "source_ids": [
+     "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-05",
+     "tm/brain/misconceptions/tech.json#MC-TECH-0123"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "المنظم 7812: توتر مخرج ثابت +12 V"
+     },
+     {
+      "name": "highlight",
+      "value": "+12 V"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "الْمُنَظِّمُ سَبْعَةٌ، ثَمَانِيَةٌ، وَاحِدٌ، اثْنَانِ، يُعْطِي تَوَتُّرَ مَخْرَجٍ ثَابِتًا قَدْرُهُ اثْنَا عَشَرَ فُولْط.",
+    "voice_en": "The regulator 7812 gives a fixed output voltage of 12 volts.",
+    "caption_ar": "7812: مخرج ثابت",
+    "caption_en": "7812: fixed output",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0124"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "العظمى = الفعالة ÷ √2"
+     },
+     {
+      "name": "right",
+      "value": "العظمى = الفعالة × √2"
+     },
+     {
+      "name": "cross_out",
+      "value": "÷ √2"
+     },
+     {
+      "name": "fix",
+      "value": "× √2"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: الْقِيمَةُ الْعُظْمَى لَا نَقْسِمُهَا عَلَى جَذْرِ اثْنَيْنِ. الْقِيمَةُ الْعُظْمَى تُسَاوِي الْفَعَّالَةَ ضَرْبَ جَذْرِ اثْنَيْنِ.",
+    "voice_en": "A classic trap: we do not divide the peak value by root 2. The peak equals the rms value times root 2.",
+    "caption_ar": "لا نقسم على √2",
+    "caption_en": "Do not divide by √2",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0125"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "18 V: العظمى = 18√2 ≈ 25.46 V"
+     },
+     {
+      "name": "highlight",
+      "value": "25.46 V"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: مُحَوِّلٌ ثَمَانِيَةَ عَشَرَ فُولْط. الْعُظْمَى تُسَاوِي ثَمَانِيَةَ عَشَرَ ضَرْبَ جَذْرِ اثْنَيْنِ، نَحْوُ خَمْسَةٍ وَعِشْرِينَ فَاصِل سِتَّةٍ وَأَرْبَعِينَ.",
+    "voice_en": "Example: an 18 V transformer. The peak is 18 times root 2, about 25.46.",
+    "caption_ar": "المثال: القيمة العظمى",
+    "caption_en": "Example: the peak value",
+    "source_ids": [
+     "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-05"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "جسر غرايتس: المتوسطة = العظمى ÷ π"
+     },
+     {
+      "name": "right",
+      "value": "جسر غرايتس: المتوسطة = 2 × العظمى ÷ π"
+     },
+     {
+      "name": "cross_out",
+      "value": "العظمى ÷ π"
+     },
+     {
+      "name": "fix",
+      "value": "2 × العظمى"
+     }
+    ],
+    "voice_ar": "فِي جِسْرِ غْرَايْتْس، الْقِيمَةُ الْمُتَوَسِّطَةُ ضِعْفُ الْعُظْمَى عَلَى بِي. لَا نَسْتَعْمِلُ عَلَاقَةَ نِصْفِ النَّوْبَةِ.",
+    "voice_en": "In a Graetz bridge, the average value is twice the peak over pi. We do not use the half-wave relation.",
+    "caption_ar": "جسر غرايتس: ضعف العظمى",
+    "caption_en": "Graetz bridge: twice the peak",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0122"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "المتوسطة = 2 × 25.46 ÷ π ≈ 16.21 V"
+     },
+     {
+      "name": "highlight",
+      "value": "16.21 V"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "وَنُكْمِلُ الْمِثَالَ: اثْنَانِ ضَرْبَ خَمْسَةٍ وَعِشْرِينَ فَاصِل سِتَّةٍ وَأَرْبَعِينَ عَلَى بِي. الْجَوَابُ نَحْوُ سِتَّةَ عَشَرَ فَاصِل وَاحِدٍ وَعِشْرِينَ فُولْط.",
+    "voice_en": "We finish the example: 2 times 25.46 over pi. The answer is about 16.21 V.",
+    "caption_ar": "القيمة المتوسطة ≈ 16.21 V",
+    "caption_en": "Average value ≈ 16.21 V",
+    "source_ids": [
+     "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-05"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2020 - جوان - تقني رياضي - الموضوع الثاني"
+     },
+     {
+      "name": "question",
+      "value": "المحول 24 V في الثانوي، ثم جسر غرايتس. احسب القيمة المتوسطة للتوتر بعد التقويم (ثنائيات الجسر مثالية)."
+     }
+    ],
+    "voice_ar": "وَهَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، جُوَان أَلْفَيْنِ وَعِشْرِينَ، تِقْنِيٌّ رِيَاضِيٌّ. الْمُحَوِّلُ أَرْبَعَةٌ وَعِشْرُونَ فُولْط فِي الثَّانَوِيِّ.",
+    "voice_en": "And this is a real question from the Bac, June 2020, technical maths. The transformer gives 24 V in the secondary.",
+    "caption_ar": "سؤال حقيقي من البكالوريا 2020",
+    "caption_en": "A real Bac 2020 question",
+    "source_ids": [
+     "tm/out/3017/chapter_09/practice.json#p_r15"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "احسب القيمة المتوسطة للتوتر بعد التقويم (ثنائيات الجسر مثالية)."
+     },
+     {
+      "name": "circle",
+      "value": "ثنائيات الجسر مثالية"
+     }
+    ],
+    "voice_ar": "لَاحِظُوا: ثُنَائِيَّاتُ الْجِسْرِ مِثَالِيَّةٌ. إِذَنْ نَسْتَعْمِلُ الْعَلَاقَةَ نَفْسَهَا.",
+    "voice_en": "Notice: the bridge diodes are ideal. So we use the same relation.",
+    "caption_ar": "ثنائيات مثالية: نفس العلاقة",
+    "caption_en": "Ideal diodes: same relation",
+    "source_ids": [
+     "tm/out/3017/chapter_09/practice.json#p_r15"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "المتوسطة = 2 × √2 × 24 ÷ π ≈ 21.62 V"
+     },
+     {
+      "name": "highlight",
+      "value": "21.62 V"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "اثْنَانِ ضَرْبَ جَذْرِ اثْنَيْنِ ضَرْبَ أَرْبَعَةٍ وَعِشْرِينَ عَلَى بِي. الْجَوَابُ فِي التَّصْحِيحِ: وَاحِدٌ وَعِشْرُونَ فَاصِل اثْنَانِ وَسِتُّونَ فُولْط.",
+    "voice_en": "2 times root 2 times 24 over pi. The answer in the key: 21.62 V.",
+    "caption_ar": "الجواب: 21.62 V",
+    "caption_en": "Answer: 21.62 V",
+    "source_ids": [
+     "tm/out/3017/chapter_09/practice.json#p_r15"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالْآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-05"
+   ]
+  },
+  "source_ids": [
+   "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-05",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0122",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0123",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0124",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0125",
+   "tm/out/3017/chapter_09/practice.json#p_r15"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Umax = 18*sqrt(2) is about 25.46",
+    "lhs": "18*sqrt(2)",
+    "rhs": "25.46",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005
+   },
+   {
+    "claim_en": "Umoy = 2*25.46/pi is about 16.21",
+    "lhs": "2*25.46/pi",
+    "rhs": "16.21",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.01
+   },
+   {
+    "claim_en": "Wrong: dividing by sqrt(2) does not give the peak value 18*sqrt(2)",
+    "lhs": "18/sqrt(2)",
+    "rhs": "18*sqrt(2)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong: the half-wave relation Umax/pi is not the Graetz bridge average 2*Umax/pi",
+    "lhs": "25.46/pi",
+    "rhs": "2*25.46/pi",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2020: V3moy = 2*sqrt(2)*24/pi is about 21.62",
+    "lhs": "2*sqrt(2)*24/pi",
+    "rhs": "21.62",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.02
+   }
+  ],
+  "not_sourced": [
+   "No bac_fact count in the pack, so no bac-index count is stated."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 7 bac_paper.exam_sheet.header 52 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 151,
+  "est_seconds": 66,
+  "declared_seconds": 84,
+  "styles_used": [
+   "bac_paper",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Umax = 18*sqrt(2) is about 25.46",
+    "lhs": "18*sqrt(2)",
+    "rhs": "25.46",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.005 (|diff| = 0.00416)",
+     "lhs": "18*sqrt(2)",
+     "rhs": "25.4600000000000"
+    }
+   },
+   {
+    "claim_en": "Umoy = 2*25.46/pi is about 16.21",
+    "lhs": "2*25.46/pi",
+    "rhs": "16.21",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.01,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.01 (|diff| = 0.00166)",
+     "lhs": "50.92/pi",
+     "rhs": "16.2100000000000"
+    }
+   },
+   {
+    "claim_en": "Wrong: dividing by sqrt(2) does not give the peak value 18*sqrt(2)",
+    "lhs": "18/sqrt(2)",
+    "rhs": "18*sqrt(2)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 12.7)",
+     "lhs": "9*sqrt(2)",
+     "rhs": "18*sqrt(2)"
+    }
+   },
+   {
+    "claim_en": "Wrong: the half-wave relation Umax/pi is not the Graetz bridge average 2*Umax/pi",
+    "lhs": "25.46/pi",
+    "rhs": "2*25.46/pi",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 8.1)",
+     "lhs": "25.46/pi",
+     "rhs": "50.92/pi"
+    }
+   },
+   {
+    "claim_en": "Bac 2020: V3moy = 2*sqrt(2)*24/pi is about 21.62",
+    "lhs": "2*sqrt(2)*24/pi",
+    "rhs": "21.62",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.02,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.02 (|diff| = 0.0124)",
+     "lhs": "48*sqrt(2)/pi",
+     "rhs": "21.6200000000000"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 6627,
+  "output_tokens": 13336,
+  "output_tokens_details": {
+   "thinking_tokens": 8587
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.073959,
+ "batch_price": true,
+ "fails": []
+}

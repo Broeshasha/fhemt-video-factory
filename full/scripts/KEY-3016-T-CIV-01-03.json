@@ -1,0 +1,439 @@
+{
+ "id": "KEY-3016-T-CIV-01-03",
+ "job": {
+  "id": "KEY-3016-T-CIV-01-03",
+  "kind": "key_idea",
+  "subject": "tech",
+  "batch": "tm/civ_ch01",
+  "module": "3016",
+  "chapter": "chapter_01",
+  "also_modules": [],
+  "skill": "T-CIV-01-03",
+  "bac_count": 0,
+  "styles": [
+   "whiteboard",
+   "wrong_right",
+   "notebook"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "عزم العطالة وهويغنز",
+   "en": "Inertia and Huygens"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "whiteboard",
+   "wrong_right",
+   "notebook"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "whiteboard.diagram_draw",
+   "params": [
+    {
+     "name": "figure",
+     "value": "tm/out/3016/chapter_01/svg/civ_ch01_huygens.svg"
+    },
+    {
+     "name": "caption",
+     "value": "عزم العطالة وهويغنز"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَحْسِبُ عَزْمَ العَطَالَةِ لِمَقْطَعٍ مُرَكَّبٍ؟",
+   "voice_en": "How do we calculate the moment of inertia of a composite section?",
+   "caption_ar": "عزم العطالة لمقطع مركب",
+   "caption_en": "Inertia of a composite section",
+   "source_ids": [
+    "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-03"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "مستطيل: b·h³/12"
+     },
+     {
+      "name": "highlight",
+      "value": "h³"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "نَبْدَأُ بِالمُسْتَطِيلِ حَوْلَ مِحْوَرٍ يَمُرُّ بِمَرْكَزِ الثِّقَلِ. العَرْضُ فِي الِارْتِفَاعِ مُكَعَّبًا، عَلَى اثْنَيْ عَشَرَ.",
+    "voice_en": "We start with the rectangle about an axis through the centroid. Width times height cubed, over twelve.",
+    "caption_ar": "الارتفاع h عمودي على المحور",
+    "caption_en": "The height h is perpendicular to the axis",
+    "source_ids": [
+     "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-03"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نكعب العرض: b³·h/12"
+     },
+     {
+      "name": "right",
+      "value": "نكعب البعد العمودي: b·h³/12"
+     },
+     {
+      "name": "cross_out",
+      "value": "b³·h/12"
+     },
+     {
+      "name": "fix",
+      "value": "b·h³/12"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: قَلْبُ العَرْضِ وَالِارْتِفَاعِ. الَّذِي يُكَعَّبُ هُوَ البُعْدُ العَمُودِيُّ عَلَى المِحْوَرِ.",
+    "voice_en": "A classic trap: swapping width and height. What gets cubed is the side perpendicular to the axis.",
+    "caption_ar": "كعبوا البعد العمودي",
+    "caption_en": "Cube the perpendicular side",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0073"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "هويغنز: نضيف الحد A·d² || المساحة × مربع المسافة || الحد موجب دائما"
+     }
+    ],
+    "voice_ar": "لِنَنْتَقِلْ إِلَى هُوَيْغِنْز. نُضِيفُ إِلَى عَزْمِ الجُزْءِ حَدًّا: المِسَاحَةُ فِي المَسَافَةِ مُرَبَّعَةً. هَذَا الحَدُّ مُوجَبٌ دَائِمًا.",
+    "voice_en": "Now Huygens. We add a term to the part's inertia: area times distance squared. This term is always positive.",
+    "caption_ar": "حد هويغنز موجب دائما",
+    "caption_en": "The Huygens term is always positive",
+    "source_ids": [
+     "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-03",
+     "tm/brain/misconceptions/tech.json#MC-TECH-0074"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "المقطع المركب: نجمع والثقب يطرح"
+     },
+     {
+      "name": "highlight",
+      "value": "الثقب يطرح"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "فِي المَقْطَعِ المُرَكَّبِ نَجْمَعُ عَزْمَ كُلِّ جُزْءٍ. أَمَّا الثَّقْبُ فَيُطْرَحُ.",
+    "voice_en": "In a composite section we add the inertia of each part. A hole is subtracted.",
+    "caption_ar": "الثقب يطرح",
+    "caption_en": "A hole is subtracted",
+    "source_ids": [
+     "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-03"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "احسب مركز الثقل أولا، ثم d لكل جزء"
+     },
+     {
+      "name": "color",
+      "value": "amber"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: نَحْسِبُ مَرْكَزَ الثِّقَلِ لِلْمَقْطَعِ كُلِّهِ أَوَّلًا. ثُمَّ نَجِدُ المَسَافَةَ لِكُلِّ جُزْءٍ.",
+    "voice_en": "Remember: first find the centroid of the whole section. Then find the distance for each part.",
+    "caption_ar": "مركز الثقل أولا",
+    "caption_en": "Centroid first",
+    "source_ids": [
+     "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-03"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3016/chapter_01/svg/civ_ch01_tsec.svg"
+     },
+     {
+      "name": "caption",
+      "value": "المقطع السابق"
+     }
+    ],
+    "voice_ar": "لِنُطَبِّقْ عَلَى المَقْطَعِ السَّابِقِ، حَيْثُ مَرْكَزُ الثِّقَلِ عِنْدَ عَشَرَةِ سَنْتِيمِتْرَاتٍ.",
+    "voice_en": "Let's apply it to the previous section, where the centroid is at ten centimetres.",
+    "caption_ar": "نطبق على المقطع السابق",
+    "caption_en": "Apply to the previous section",
+    "source_ids": [
+     "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-03"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "الجناح: 64 + 48×4² = 832 || الروح: 576 + 48×4² = 1344"
+     }
+    ],
+    "voice_ar": "نَجْمَعُ فِي كُلِّ جُزْءٍ عَزْمَهُ وَحَدَّ هُوَيْغِنْز. الجَنَاحُ: ثَمَانِمِائَةٍ وَاثْنَانِ وَثَلَاثُونَ. الرُّوحُ: أَلْفٌ وَثَلَاثُمِائَةٍ وَأَرْبَعَةٌ وَأَرْبَعُونَ.",
+    "voice_en": "For each part we add its own inertia and the Huygens term. Flange: 832. Web: 1344.",
+    "caption_ar": "الجناح ثم الروح",
+    "caption_en": "Flange, then web",
+    "source_ids": [
+     "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-03"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "عزم العطالة = 2176 cm⁴"
+     },
+     {
+      "name": "highlight",
+      "value": "2176 cm⁴"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "نَجْمَعُ الجُزْأَيْنِ فَنَجِدُ: أَلْفَيْنِ وَمِائَةً وَسِتَّةً وَسَبْعِينَ سَنْتِيمِتْرًا إِلَى القُوَّةِ الرَّابِعَةِ.",
+    "voice_en": "We add the two parts and get: 2176 cm to the fourth power.",
+    "caption_ar": "الجواب: 2176 cm⁴",
+    "caption_en": "Answer: 2176 cm⁴",
+    "source_ids": [
+     "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-03"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "اكعب البعد العمودي وأضف A·d² دائما"
+     },
+     {
+      "name": "color",
+      "value": "soft"
+     }
+    ],
+    "voice_ar": "لِنَتَذَكَّرْ: نُكَعِّبُ البُعْدَ العَمُودِيَّ عَلَى المِحْوَرِ، وَنُضِيفُ حَدَّ هُوَيْغِنْز المُوجَبَ دَائِمًا.",
+    "voice_en": "Let's remember: cube the side perpendicular to the axis, and always add the positive Huygens term.",
+    "caption_ar": "فكرتان للتذكر",
+    "caption_en": "Two things to remember",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0073",
+     "tm/brain/misconceptions/tech.json#MC-TECH-0074"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-03",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0073",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0074"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Flange: 64 + 48×4² = 832",
+    "lhs": "64 + 48*4**2",
+    "rhs": "832",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Web: 576 + 48×4² = 1344",
+    "lhs": "576 + 48*4**2",
+    "rhs": "1344",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Flange + web = 2176",
+    "lhs": "(64 + 48*4**2) + (576 + 48*4**2)",
+    "rhs": "2176",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Swapped formula b³h/12 is NOT the rectangle inertia b h³/12",
+    "lhs": "b**3*h/12",
+    "rhs": "b*h**3/12",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Subtracting the Huygens term (IG − A d²) is NOT the correct IG + A d²",
+    "lhs": "I_G - A*d**2",
+    "rhs": "I_G + A*d**2",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The formula W = I/v is in the pack but not covered in this video.",
+   "Circle formula πD⁴/64 not covered."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 125,
+  "est_seconds": 54,
+  "declared_seconds": 72,
+  "styles_used": [
+   "notebook",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Flange: 64 + 48×4² = 832",
+    "lhs": "64 + 48*4**2",
+    "rhs": "832",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "832",
+     "rhs": "832"
+    }
+   },
+   {
+    "claim_en": "Web: 576 + 48×4² = 1344",
+    "lhs": "576 + 48*4**2",
+    "rhs": "1344",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1344",
+     "rhs": "1344"
+    }
+   },
+   {
+    "claim_en": "Flange + web = 2176",
+    "lhs": "(64 + 48*4**2) + (576 + 48*4**2)",
+    "rhs": "2176",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2176",
+     "rhs": "2176"
+    }
+   },
+   {
+    "claim_en": "Swapped formula b³h/12 is NOT the rectangle inertia b h³/12",
+    "lhs": "b**3*h/12",
+    "rhs": "b*h**3/12",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "b**3*h/12",
+     "rhs": "b*h**3/12"
+    }
+   },
+   {
+    "claim_en": "Subtracting the Huygens term (IG − A d²) is NOT the correct IG + A d²",
+    "lhs": "I_G - A*d**2",
+    "rhs": "I_G + A*d**2",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "-A*d**2 + I_G",
+     "rhs": "A*d**2 + I_G"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2872,
+  "output_tokens": 9573,
+  "output_tokens_details": {
+   "thinking_tokens": 5528
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.051389,
+ "batch_price": true
+}

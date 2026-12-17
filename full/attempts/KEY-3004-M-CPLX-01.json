@@ -1,0 +1,653 @@
+{
+ "id": "KEY-3004-M-CPLX-01",
+ "job": {
+  "id": "KEY-3004-M-CPLX-01",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_cplx",
+  "module": "3004",
+  "chapter": "chapter_08",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-CPLX-01",
+  "bac_count": 14,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "الشكل الجبري للعدد المركب",
+   "en": "Algebraic form of a complex number"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "i^{2}"
+    },
+    {
+     "name": "to",
+     "value": "-1"
+    },
+    {
+     "name": "accent",
+     "value": "-1"
+    }
+   ],
+   "voice_ar": "هَلْ تَعْرِفُونَ كَمْ يُسَاوِي إِي تَرْبِيع؟ إِنَّهُ نَاقِص وَاحِد!",
+   "voice_en": "Do you know what i squared equals? It equals minus one!",
+   "caption_ar": "كم يساوي i²؟",
+   "caption_en": "What does i² equal?",
+   "source_ids": [
+    "v2/brain/math_cplx.json#skill_cards/M-CPLX-01",
+    "v2/brain/misconceptions/math.json#MC-MATH-238"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "z = x + iy"
+     },
+     {
+      "name": "term",
+      "value": "iy"
+     },
+     {
+      "name": "direction",
+      "value": "down"
+     },
+     {
+      "name": "result",
+      "value": "\\mathrm{Im}(z) = y"
+     }
+    ],
+    "voice_ar": "العَدَدُ المُرَكَّبُ: زِدْ يُسَاوِي إِكْس زَائِد إِي إِيغْرِيك. الجُزْءَانِ الحَقِيقِيُّ إِكْس وَالتَّخَيُّلِيُّ إِيغْرِيك عَدَدَانِ حَقِيقِيَّانِ.",
+    "voice_en": "The complex number: z equals x plus i y. The real part x and the imaginary part y are both real numbers.",
+    "caption_ar": "Re(z) = x و Im(z) = y حقيقيان",
+    "caption_en": "Re(z) = x and Im(z) = y are real",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-01",
+     "v2/brain/misconceptions/math.json#MC-MATH-241"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\frac{1+2i}{3-i}"
+     },
+     {
+      "name": "to",
+      "value": "\\frac{(1+2i)(3+i)}{(3-i)(3+i)}"
+     },
+     {
+      "name": "accent",
+      "value": "3+i"
+     }
+    ],
+    "voice_ar": "لِنَكْتُبْ وَاحِد زَائِد اثْنَيْنِ إِي عَلَى ثَلَاثَة نَاقِص إِي بِالشَّكْلِ الجَبْرِيِّ: نَضْرِبُ فِي مُرَافِقِ المَقَامِ، ثَلَاثَة زَائِد إِي.",
+    "voice_en": "Let's write (1 + 2i)/(3 − i) in algebraic form: multiply by the conjugate of the denominator, 3 + i.",
+    "caption_ar": "نضرب في مرافق المقام",
+    "caption_en": "Multiply by the conjugate of the denominator",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-01"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "3 + i + 6i + 2i^{2}"
+     },
+     {
+      "name": "term",
+      "value": "2i^{2}"
+     },
+     {
+      "name": "direction",
+      "value": "down"
+     },
+     {
+      "name": "result",
+      "value": "3 + i + 6i - 2 = 1 + 7i"
+     }
+    ],
+    "voice_ar": "ثَلَاثَة زَائِد إِي زَائِد سِتَّةُ إِي زَائِد اثْنَانِ إِي تَرْبِيع. وَإِي تَرْبِيع نَاقِص وَاحِد، فَالنَّاتِجُ وَاحِد زَائِد سَبْعَةُ إِي.",
+    "voice_en": "3 plus i plus 6i plus 2 i squared. Since i squared is minus one, the result is 1 plus 7i.",
+    "caption_ar": "البسط: 1 + 7i",
+    "caption_en": "Numerator: 1 + 7i",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-01"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "(3-i)(3+i) = 9 + 3i - 3i - i^{2}"
+     },
+     {
+      "name": "cancel",
+      "value": "3i || -3i"
+     },
+     {
+      "name": "result",
+      "value": "9 + 1 = 10"
+     }
+    ],
+    "voice_ar": "وَالمَقَامُ: تِسْعَة نَاقِص إِي تَرْبِيع، أَيْ تِسْعَة زَائِد وَاحِد، يُسَاوِي عَشَرَة.",
+    "voice_en": "The denominator: 9 minus i squared, that is 9 plus 1, equals 10.",
+    "caption_ar": "المقام: 10",
+    "caption_en": "Denominator: 10",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\frac{1+7i}{10}"
+     },
+     {
+      "name": "to",
+      "value": "\\frac{1}{10}+\\frac{7}{10}i"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{7}{10}i"
+     }
+    ],
+    "voice_ar": "إِذَنِ الجَوَابُ: وَاحِد عَلَى عَشَرَة زَائِد سَبْعَة عَلَى عَشَرَة إِي.",
+    "voice_en": "So the answer: 1 over 10 plus 7 over 10 times i.",
+    "caption_ar": "الجواب بالشكل الجبري",
+    "caption_en": "The answer in algebraic form",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-01"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "خطأ شائع: i² = 1"
+     },
+     {
+      "name": "right",
+      "value": "الصحيح: i² = −1"
+     },
+     {
+      "name": "cross_out",
+      "value": "i² = 1"
+     },
+     {
+      "name": "fix",
+      "value": "i² = −1"
+     }
+    ],
+    "voice_ar": "خَطَأٌ شَائِعٌ: كِتَابَةُ إِي تَرْبِيع يُسَاوِي وَاحِد. الصَّحِيحُ نَاقِص وَاحِد: كُلُّ حَدٍّ فِيهِ إِي تَرْبِيع يُصْبِحُ عَدَدًا حَقِيقِيًّا بِإِشَارَةٍ مُعَاكِسَةٍ.",
+    "voice_en": "A common mistake: writing i squared equals one. The right value is minus one: every term with i squared becomes a real number with the opposite sign.",
+    "caption_ar": "كل i² يصبح −1",
+    "caption_en": "Every i² becomes −1",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-238"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2015 · جوان · علوم تجريبية · الموضوع 1 · التمرين 2"
+     },
+     {
+      "name": "question",
+      "value": "عيّن العددين المركّبين α و β حيث: 2α − β = −3 و 2ᾱ + β̄ = −3 − 2i√3 (ᾱ مرافق α و β̄ مرافق β)"
+     }
+    ],
+    "voice_ar": "سُؤَالٌ حَقِيقِيٌّ مِنْ بَكَالُورْيَا أَلْفَيْنِ وَخَمْسَةَ عَشَرَ: عَيِّنُوا أَلْفَا وَبِيتَا.",
+    "voice_en": "A real question from the 2015 bac: find alpha and beta.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "v2/out/3004/chapter_08/practice.json#p_01"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "4\\alpha = -6 + 2i\\sqrt{3}"
+     },
+     {
+      "name": "to",
+      "value": "\\alpha = -\\frac{3}{2} + \\frac{\\sqrt{3}}{2}i"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{\\sqrt{3}}{2}i"
+     }
+    ],
+    "voice_ar": "نَأْخُذُ مُرَافِقَ المُعَادَلَةِ الثَّانِيَةِ ثُمَّ نَجْمَعُ، فَنَجِدُ أَلْفَا يُسَاوِي نَاقِص ثَلَاثَةٍ عَلَى اثْنَيْنِ زَائِد إِي جَذْر ثَلَاثَةٍ عَلَى اثْنَيْنِ.",
+    "voice_en": "Take the conjugate of the second equation, then add: alpha equals minus 3 over 2 plus i root 3 over 2.",
+    "caption_ar": "نجمع فنجد α",
+    "caption_en": "Add to find α",
+    "source_ids": [
+     "v2/out/3004/chapter_08/practice.json#p_01"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال الأول"
+     },
+     {
+      "name": "points",
+      "value": "0.5"
+     }
+    ],
+    "voice_ar": "وَبِيتَا يُسَاوِي إِي جَذْر ثَلَاثَةٍ. هَذَا الجُزْءُ بِنِصْفِ نُقْطَةٍ فِي البَكَالُورْيَا.",
+    "voice_en": "And beta equals i root 3. This part is worth half a point in the bac.",
+    "caption_ar": "β = i√3",
+    "caption_en": "β = i√3",
+    "source_ids": [
+     "v2/out/3004/chapter_08/practice.json#p_01"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة في فهمت"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_08/source.json#chapter.title",
+   "v2/brain/math_cplx.json#skill_cards/M-CPLX-01",
+   "v2/brain/misconceptions/math.json#MC-MATH-238",
+   "v2/brain/misconceptions/math.json#MC-MATH-241",
+   "v2/out/3004/chapter_08/practice.json#p_01"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Real part of (1+2i)(3+i) with i²=-1 is 1*3 - 2*1 = 1",
+    "lhs": "1*3 - 2*1",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Imaginary part of (1+2i)(3+i) is 1*1 + 2*3 = 7",
+    "lhs": "1*1 + 2*3",
+    "rhs": "7",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2i² = 2*(-1) = -2",
+    "lhs": "2*(-1)",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version: with i²=+1 the real part would be 3+2, not 1",
+    "lhs": "3 + 2*1",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Denominator 9 - i² = 9 + 1 = 10",
+    "lhs": "9 - (-1)",
+    "rhs": "10",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Denominator also equals 3² + 1² = 10",
+    "lhs": "3**2 + 1**2",
+    "rhs": "10",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Real part of the answer is 1/10",
+    "lhs": "1/Integer(10)",
+    "rhs": "Rational(1,10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Imaginary part of the answer is 7/10",
+    "lhs": "7/Integer(10)",
+    "rhs": "Rational(7,10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2015: real part of alpha is -6/4 = -3/2",
+    "lhs": "-6/Integer(4)",
+    "rhs": "Rational(-3,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2015: imaginary part of alpha is 2*sqrt(3)/4 = sqrt(3)/2",
+    "lhs": "2*sqrt(3)/4",
+    "rhs": "sqrt(3)/2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2015: real part of beta = 2*(-3/2) + 3 = 0",
+    "lhs": "2*Rational(-3,2) + 3",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2015: imaginary part of beta = 2*sqrt(3)/2 = sqrt(3)",
+    "lhs": "2*sqrt(3)/2",
+    "rhs": "sqrt(3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2015 check: real part of 2alpha - beta is -3",
+    "lhs": "2*Rational(-3,2) - 0",
+    "rhs": "-3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count (14 scored questions, 8 years) was not used in this video to keep it short."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 7 bac_paper.exam_sheet.header 61 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 149,
+  "est_seconds": 65,
+  "declared_seconds": 71,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Real part of (1+2i)(3+i) with i²=-1 is 1*3 - 2*1 = 1",
+    "lhs": "1*3 - 2*1",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "Imaginary part of (1+2i)(3+i) is 1*1 + 2*3 = 7",
+    "lhs": "1*1 + 2*3",
+    "rhs": "7",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "7",
+     "rhs": "7"
+    }
+   },
+   {
+    "claim_en": "2i² = 2*(-1) = -2",
+    "lhs": "2*(-1)",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-2",
+     "rhs": "-2"
+    }
+   },
+   {
+    "claim_en": "Wrong version: with i²=+1 the real part would be 3+2, not 1",
+    "lhs": "3 + 2*1",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 4)",
+     "lhs": "5",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "Denominator 9 - i² = 9 + 1 = 10",
+    "lhs": "9 - (-1)",
+    "rhs": "10",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "10",
+     "rhs": "10"
+    }
+   },
+   {
+    "claim_en": "Denominator also equals 3² + 1² = 10",
+    "lhs": "3**2 + 1**2",
+    "rhs": "10",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "10",
+     "rhs": "10"
+    }
+   },
+   {
+    "claim_en": "Real part of the answer is 1/10",
+    "lhs": "1/Integer(10)",
+    "rhs": "Rational(1,10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/10",
+     "rhs": "1/10"
+    }
+   },
+   {
+    "claim_en": "Imaginary part of the answer is 7/10",
+    "lhs": "7/Integer(10)",
+    "rhs": "Rational(7,10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "7/10",
+     "rhs": "7/10"
+    }
+   },
+   {
+    "claim_en": "Bac 2015: real part of alpha is -6/4 = -3/2",
+    "lhs": "-6/Integer(4)",
+    "rhs": "Rational(-3,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-3/2",
+     "rhs": "-3/2"
+    }
+   },
+   {
+    "claim_en": "Bac 2015: imaginary part of alpha is 2*sqrt(3)/4 = sqrt(3)/2",
+    "lhs": "2*sqrt(3)/4",
+    "rhs": "sqrt(3)/2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "sqrt(3)/2",
+     "rhs": "sqrt(3)/2"
+    }
+   },
+   {
+    "claim_en": "Bac 2015: real part of beta = 2*(-3/2) + 3 = 0",
+    "lhs": "2*Rational(-3,2) + 3",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "Bac 2015: imaginary part of beta = 2*sqrt(3)/2 = sqrt(3)",
+    "lhs": "2*sqrt(3)/2",
+    "rhs": "sqrt(3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "sqrt(3)",
+     "rhs": "sqrt(3)"
+    }
+   },
+   {
+    "claim_en": "Bac 2015 check: real part of 2alpha - beta is -3",
+    "lhs": "2*Rational(-3,2) - 0",
+    "rhs": "-3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-3",
+     "rhs": "-3"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4065,
+  "output_tokens": 19713,
+  "output_tokens_details": {
+   "thinking_tokens": 14752
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.103282,
+ "batch_price": true,
+ "fails": []
+}

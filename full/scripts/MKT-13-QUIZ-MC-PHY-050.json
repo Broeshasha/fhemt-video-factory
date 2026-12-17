@@ -1,0 +1,260 @@
+{
+ "id": "MKT-13-QUIZ-MC-PHY-050",
+ "job": {
+  "id": "MKT-13-QUIZ-MC-PHY-050",
+  "kind": "mkt_quiz",
+  "subject": "phy",
+  "batch": "v2/phy_ch02",
+  "module": "3002",
+  "chapter": "chapter_02",
+  "misconception": "MC-PHY-050",
+  "styles": [
+   "quiz",
+   "kinetic",
+   "big_numbers"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   15,
+   45
+  ]
+ },
+ "model": "claude-code (written in session, no API)",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "معادلة شحن المكثفة",
+   "en": "The capacitor charging equation"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "quiz",
+   "kinetic",
+   "big_numbers"
+  ],
+  "hook": {
+   "seconds": 7,
+   "template": "quiz.countdown",
+   "params": [
+    {
+     "name": "question",
+     "value": "تُشحن مكثفة C عبر ناقل أومي R بمولد توتره E. المعادلة التفاضلية للتوتر u_C هي:"
+    },
+    {
+     "name": "option_a",
+     "value": "$\\frac{d\\,u_C}{dt} + \\frac{u_C}{RC} = 0$"
+    },
+    {
+     "name": "option_b",
+     "value": "$\\frac{d\\,u_C}{dt} + \\frac{u_C}{RC} = \\frac{E}{RC}$"
+    },
+    {
+     "name": "option_c",
+     "value": "$\\frac{d\\,u_C}{dt} + RC\\,u_C = E$"
+    },
+    {
+     "name": "correct",
+     "value": "b"
+    },
+    {
+     "name": "timer_s",
+     "value": "5"
+    }
+   ],
+   "voice_ar": "هَلْ تَعْرِفُونَ مُعَادَلَةَ شَحْنِ المُكَثِّفَةِ؟ اخْتَارُوا الجَوَابَ الصَّحِيحَ قَبْلَ أَنْ يَنْتَهِيَ العَدَّادُ.",
+   "voice_en": "Do you know the capacitor charging equation? Pick the right answer before the timer ends.",
+   "caption_ar": "أي معادلة هي الصحيحة؟",
+   "caption_en": "Which equation is right?",
+   "source_ids": [
+    "v2/out/3002/chapter_02/extras.json#q_005"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "quiz.reveal",
+    "params": [
+     {
+      "name": "correct",
+      "value": "b"
+     },
+     {
+      "name": "why",
+      "value": "في الشحن المولد موجود: الطرف الثاني E/RC"
+     }
+    ],
+    "voice_ar": "الجَوَابُ الثَّانِي. فِي الشَّحْنِ المُوَلِّدُ مَوْجُودٌ، فَالطَّرَفُ الثَّانِي هُوَ إِ عَلَى إِرْ سِي.",
+    "voice_en": "The second answer. When charging the generator is present, so the right side is E over RC.",
+    "caption_ar": "الطرف الثاني E/RC",
+    "caption_en": "The right side is E/RC",
+    "source_ids": [
+     "v2/out/3002/chapter_02/extras.json#q_005",
+     "v2/brain/phy_ch02.json#skill_cards/P-RC-02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "قانون جمع التوترات || اقسموا كل الحدود على RC"
+     },
+     {
+      "name": "accent",
+      "value": "اقسموا كل الحدود على RC"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "الفَخُّ هُوَ إِرْ سِي فِي مَكَانِ وَاحِدٍ عَلَى إِرْ سِي. انْطَلِقُوا مِنْ قَانُونِ جَمْعِ التَّوَتُّرَاتِ، وَاقْسِمُوا كُلَّ الحُدُودِ عَلَى نَفْسِ العَدَدِ.",
+    "voice_en": "The trap is RC in place of 1 over RC. Start from the voltage law and divide every term by the same number.",
+    "caption_ar": "اقسموا كل الحدود على RC",
+    "caption_en": "Divide every term by RC",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-050",
+     "v2/brain/phy_ch02.json#skill_cards/P-RC-02"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "big_numbers.count_up",
+    "params": [
+     {
+      "name": "value",
+      "value": "71"
+     },
+     {
+      "name": "label",
+      "value": "سؤالا منقطا في فهرسنا"
+     }
+    ],
+    "voice_ar": "فِي فِهْرِسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ: وَاحِدٌ وَسَبْعُونَ سُؤَالًا مُنَقَّطًا تَسْتَعْمِلُ هَذِهِ المَهَارَةَ.",
+    "voice_en": "In our index of real bac papers: 71 scored questions use this skill.",
+    "caption_ar": "71 سؤالا، 2008-2026",
+    "caption_en": "71 questions, 2008-2026",
+    "source_ids": [
+     "v2/brain/phy/bac_steps.json#3002/count/P-RC-02"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "لحظة الفهم || هدوء الاستعداد"
+     },
+     {
+      "name": "accent",
+      "value": "لحظة الفهم"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "وَمَا أَجْمَلَ لَحْظَةَ الفَهْمِ، حِينَ تَتَّضِحُ المُعَادَلَةُ أَمَامَكُمْ.",
+    "voice_en": "And how lovely is the moment of understanding, when the equation becomes clear.",
+    "caption_ar": "لحظة الفهم",
+    "caption_en": "The moment of understanding",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RC-02"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "google_play"
+    },
+    {
+     "name": "line",
+     "value": "تدربوا مع فهمت"
+    }
+   ],
+   "voice_ar": "تَدَرَّبُوا عَلَى أَسْئِلَةٍ مِثْلِ هَذِهِ مَعَ فْهِمْتْ، عَلَى جُوجُل بْلَاي.",
+   "voice_en": "Practise questions like this with Fhemt, on Google Play.",
+   "caption_ar": "فهمت على جوجل بلاي",
+   "caption_en": "Fhemt on Google Play",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/brain/misconceptions/phy.json#MC-PHY-050",
+   "v2/brain/phy_ch02.json#skill_cards/P-RC-02",
+   "v2/out/3002/chapter_02/extras.json#q_005",
+   "v2/brain/phy/bac_steps.json#3002/count/P-RC-02"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Dividing RC*du/dt + u = E by RC gives du/dt + u/RC = E/RC (left side)",
+    "lhs": "(R*C*y + z)/(R*C)",
+    "rhs": "y + z/(R*C)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong option: du/dt + RC*u is not du/dt + u/RC",
+    "lhs": "y + R*C*z",
+    "rhs": "y + z/(R*C)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 76,
+  "est_seconds": 33,
+  "declared_seconds": 38,
+  "styles_used": [
+   "big_numbers",
+   "kinetic",
+   "quiz"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Dividing RC*du/dt + u = E by RC gives du/dt + u/RC = E/RC (left side)",
+    "lhs": "(R*C*y + z)/(R*C)",
+    "rhs": "y + z/(R*C)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(C*R*y + z)/(C*R)",
+     "rhs": "y + z/(C*R)"
+    }
+   },
+   {
+    "claim_en": "Wrong option: du/dt + RC*u is not du/dt + u/RC",
+    "lhs": "y + R*C*z",
+    "rhs": "y + z/(R*C)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "C*R*z + y",
+     "rhs": "y + z/(C*R)"
+    }
+   }
+  ]
+ },
+ "usage": {},
+ "cost_usd": 0.0,
+ "batch_price": false
+}

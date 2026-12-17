@@ -1,0 +1,565 @@
+{
+ "id": "KEY-3004-M-EXP-04",
+ "job": {
+  "id": "KEY-3004-M-EXP-04",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch02",
+  "module": "3004",
+  "chapter": "chapter_02",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-EXP-04",
+  "bac_count": 0,
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "math_motion"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "منحنى الدالة الأسية والمماس",
+   "en": "The exponential curve and its tangent"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "المماس: y = 2x"
+    },
+    {
+     "name": "right",
+     "value": "المماس: y = 2x + 1"
+    },
+    {
+     "name": "cross_out",
+     "value": "y = 2x"
+    },
+    {
+     "name": "fix",
+     "value": "y = 2x + 1"
+    }
+   ],
+   "voice_ar": "فِي مُعَادَلَةِ الْمُمَاسِّ فَخٌّ كَلَاسِيكِيٌّ: نِسْيَانُ إِفْ أَ. لِنَرَ كَيْفَ نَتَجَنَّبُهُ.",
+   "voice_en": "The tangent equation has a classic trap: forgetting f(a). Let's see how to avoid it.",
+   "caption_ar": "فخ كلاسيكي في المماس",
+   "caption_en": "A classic trap in the tangent",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-018",
+    "v2/brain/math_ch02.json#skill_cards/M-EXP-04"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3004/chapter_02/svg/fig_01_exp_curve.svg"
+     },
+     {
+      "name": "caption",
+      "value": "منحنى الدالة الأسية"
+     }
+    ],
+    "voice_ar": "الدَّالَّةُ الْأُسِّيَّةُ مُتَزَايِدَةٌ تَمَامًا. مَنْحَنَاهَا يَمُرُّ بِالنُّقْطَتَيْنِ صِفْرٍ وَاحِدٍ، وَوَاحِدٍ إِ، وَيَبْقَى فَوْقَ مِحْوَرِ الْفَوَاصِلِ.",
+    "voice_en": "The exponential function is strictly increasing. Its curve passes through the points (0;1) and (1;e), and stays above the x-axis.",
+    "caption_ar": "متزايدة تماما وفوق المحور",
+    "caption_en": "Strictly increasing, above the axis",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-04"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.graph_draw",
+    "params": [
+     {
+      "name": "curve",
+      "value": "e^{x}"
+     },
+     {
+      "name": "x_min",
+      "value": "-2"
+     },
+     {
+      "name": "x_max",
+      "value": "2"
+     },
+     {
+      "name": "marks",
+      "value": "(0;1) || (1;e)"
+     },
+     {
+      "name": "accent",
+      "value": "المماس: y = x + 1"
+     }
+    ],
+    "voice_ar": "الْمُمَاسُّ عِنْدَ النُّقْطَةِ صِفْرٍ وَاحِدٍ هُوَ: إِيغْرِيك يُسَاوِي إِكْس زَائِدُ وَاحِدٍ. لَاحِظُوا كَيْفَ يَلْمَسُ الْمَنْحَنَى.",
+    "voice_en": "The tangent at the point (0;1) is y = x + 1. Notice how it touches the curve.",
+    "caption_ar": "المماس عند (0;1)",
+    "caption_en": "The tangent at (0;1)",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "المماس: y = f′(a)(x − a) + f(a)"
+     },
+     {
+      "name": "highlight",
+      "value": "+ f(a)"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "لِأَيِّ مُمَاسٍّ: إِيغْرِيك يُسَاوِي إِفْ بْرِيم أَ، فِي إِكْس نَاقِصِ أَ، زَائِدِ إِفْ أَ. الْمَيْلُ إِفْ بْرِيم أَ.",
+    "voice_en": "For any tangent: y = f′(a)(x − a) + f(a). The slope is f′(a).",
+    "caption_ar": "لا ننسى f(a)",
+    "caption_en": "Don't forget f(a)",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-04",
+     "v2/brain/misconceptions/math.json#MC-MATH-018"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f(x) = e^{2x}"
+     },
+     {
+      "name": "to",
+      "value": "f(0) = e^{0} = 1"
+     },
+     {
+      "name": "accent",
+      "value": "1"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: إِفْ إِكْس يُسَاوِي إِ أُسْ اثْنَيْنِ إِكْس، عِنْدَ الْفَاصِلَةِ صِفْرٍ. نَحْسُبُ إِفْ صِفْرٍ: إِ أُسْ صِفْرٍ يُسَاوِي وَاحِدًا.",
+    "voice_en": "Example: f(x) = e^{2x}, at abscissa 0. We compute f(0): e^0 equals 1.",
+    "caption_ar": "الخطوة الأولى: f(0) = 1",
+    "caption_en": "Step one: f(0) = 1",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "f′(x) = 2e^{2x}، إذن f′(0) = 2"
+     },
+     {
+      "name": "highlight",
+      "value": "f′(0) = 2"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "الْمُشْتَقَّةُ: إِفْ بْرِيم إِكْس يُسَاوِي اثْنَيْنِ فِي إِ أُسْ اثْنَيْنِ إِكْس. إِذَنْ إِفْ بْرِيم صِفْرٍ يُسَاوِي اثْنَيْنِ.",
+    "voice_en": "The derivative: f′(x) = 2 times e^{2x}. So f′(0) = 2.",
+    "caption_ar": "الميل: f′(0) = 2",
+    "caption_en": "The slope: f′(0) = 2",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "y = 2(x - 0) + 1"
+     },
+     {
+      "name": "cancel",
+      "value": "- 0"
+     },
+     {
+      "name": "result",
+      "value": "y = 2x + 1"
+     }
+    ],
+    "voice_ar": "نُعَوِّضُ: إِيغْرِيك يُسَاوِي اثْنَيْنِ فِي إِكْس نَاقِصِ صِفْرٍ، زَائِدِ وَاحِدٍ. فَنَحْصُلُ عَلَى إِيغْرِيك يُسَاوِي اثْنَيْنِ إِكْس زَائِدِ وَاحِدٍ.",
+    "voice_en": "We substitute: y = 2(x − 0) + 1. So we get y = 2x + 1.",
+    "caption_ar": "الجواب: y = 2x + 1",
+    "caption_en": "Answer: y = 2x + 1",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-04"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3004/chapter_02/svg/fig_02_ekx.svg"
+     },
+     {
+      "name": "caption",
+      "value": "اتجاه تغير الدالة"
+     }
+    ],
+    "voice_ar": "إِ أُسْ كَا إِكْس: اِتِّجَاهُ التَّغَيُّرِ يَتْبَعُ إِشَارَةَ كَا.",
+    "voice_en": "e^{kx}: the direction of variation follows the sign of k.",
+    "caption_ar": "الاتجاه يتبع إشارة k",
+    "caption_en": "Direction follows the sign of k",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-04",
+     "v2/brain/misconceptions/math.json#MC-MATH-019"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "e^{kx} متزايدة دائما"
+     },
+     {
+      "name": "right",
+      "value": "متزايدة إذا k > 0، متناقصة إذا k < 0"
+     },
+     {
+      "name": "cross_out",
+      "value": "متزايدة دائما"
+     },
+     {
+      "name": "fix",
+      "value": "متناقصة إذا k < 0"
+     }
+    ],
+    "voice_ar": "الْخَطَأُ: أَنْ نَقُولَ مُتَزَايِدَةٌ دَائِمًا. الصَّحِيحُ: مُتَزَايِدَةٌ إِذَا كَانَ كَا أَكْبَرَ تَمَامًا مِنْ صِفْرٍ، وَمُتَنَاقِصَةٌ إِذَا كَانَ أَصْغَرَ.",
+    "voice_en": "The mistake: saying it always increases. Correct: increasing if k > 0, decreasing if k < 0.",
+    "caption_ar": "تزايد أو تناقص حسب k",
+    "caption_en": "Increasing or decreasing depending on k",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-019"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_02/source.json#chapter.title",
+   "v2/brain/math_ch02.json#skill_cards/M-EXP-04",
+   "v2/brain/misconceptions/math.json#MC-MATH-018",
+   "v2/brain/misconceptions/math.json#MC-MATH-019"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "f(0) = e^0 = 1 for f(x)=e^{2x}",
+    "lhs": "exp(2*0)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "derivative of e^{2x} is 2e^{2x}",
+    "lhs": "diff(exp(2*x), x)",
+    "rhs": "2*exp(2*x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "f'(0) = 2 for f(x)=e^{2x}",
+    "lhs": "limit(diff(exp(2*x), x), x, 0)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "tangent y = f'(0)(x-0)+f(0) simplifies to 2x+1",
+    "lhs": "2*(x - 0) + 1",
+    "rhs": "2*x + 1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "the wrong tangent y = 2x (forgetting f(a)) is not equal to 2x+1",
+    "lhs": "2*x",
+    "rhs": "2*x + 1",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "exp curve passes through (0;1): exp(0)=1",
+    "lhs": "exp(0)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "exp curve passes through (1;e): exp(1)=e",
+    "lhs": "exp(1)",
+    "rhs": "E",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "tangent of exp at 0 has slope 1 (derivative of exp at 0)",
+    "lhs": "limit(diff(exp(x), x), x, 0)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "tangent of exp at (0;1): 1*(x-0)+1 = x+1",
+    "lhs": "1*(x - 0) + 1",
+    "rhs": "x + 1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "derivative of e^{kx} is k e^{kx}, which has the sign of k",
+    "lhs": "diff(exp(k*x), x)",
+    "rhs": "k*exp(k*x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The wrong tangent y = 2x in the hook is built from the registry's 'forgets f(a)' mistake applied to the worked example; it is not a quoted student answer.",
+   "The bac-index count for this skill is 0 scored questions, so it is not used in this video.",
+   "The reading of the letter k as «كَا» is not in the PRONUNCIATION file and needs a native check."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 147,
+  "est_seconds": 64,
+  "declared_seconds": 67,
+  "styles_used": [
+   "math_motion",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "f(0) = e^0 = 1 for f(x)=e^{2x}",
+    "lhs": "exp(2*0)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "derivative of e^{2x} is 2e^{2x}",
+    "lhs": "diff(exp(2*x), x)",
+    "rhs": "2*exp(2*x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*exp(2*x)",
+     "rhs": "2*exp(2*x)"
+    }
+   },
+   {
+    "claim_en": "f'(0) = 2 for f(x)=e^{2x}",
+    "lhs": "limit(diff(exp(2*x), x), x, 0)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "tangent y = f'(0)(x-0)+f(0) simplifies to 2x+1",
+    "lhs": "2*(x - 0) + 1",
+    "rhs": "2*x + 1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*x + 1",
+     "rhs": "2*x + 1"
+    }
+   },
+   {
+    "claim_en": "the wrong tangent y = 2x (forgetting f(a)) is not equal to 2x+1",
+    "lhs": "2*x",
+    "rhs": "2*x + 1",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 1)",
+     "lhs": "2*x",
+     "rhs": "2*x + 1"
+    }
+   },
+   {
+    "claim_en": "exp curve passes through (0;1): exp(0)=1",
+    "lhs": "exp(0)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "exp curve passes through (1;e): exp(1)=e",
+    "lhs": "exp(1)",
+    "rhs": "E",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "E",
+     "rhs": "E"
+    }
+   },
+   {
+    "claim_en": "tangent of exp at 0 has slope 1 (derivative of exp at 0)",
+    "lhs": "limit(diff(exp(x), x), x, 0)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "tangent of exp at (0;1): 1*(x-0)+1 = x+1",
+    "lhs": "1*(x - 0) + 1",
+    "rhs": "x + 1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "x + 1",
+     "rhs": "x + 1"
+    }
+   },
+   {
+    "claim_en": "derivative of e^{kx} is k e^{kx}, which has the sign of k",
+    "lhs": "diff(exp(k*x), x)",
+    "rhs": "k*exp(k*x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "k*exp(k*x)",
+     "rhs": "k*exp(k*x)"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2877,
+  "output_tokens": 14878,
+  "output_tokens_details": {
+   "thinking_tokens": 10272
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.077919,
+ "batch_price": true
+}

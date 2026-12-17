@@ -1,0 +1,508 @@
+{
+ "id": "KEY-3004-M-STU-06",
+ "job": {
+  "id": "KEY-3004-M-STU-06",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch04",
+  "module": "3004",
+  "chapter": "chapter_04",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-STU-06",
+  "bac_count": 26,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "الوضع النسبي لمنحنيين: إشارة الفرق",
+   "en": "Relative position of two curves: the sign of the difference"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "الوضع = إشارة f(x) فقط"
+    },
+    {
+     "name": "right",
+     "value": "الوضع = إشارة f(x) − g(x)"
+    },
+    {
+     "name": "cross_out",
+     "value": "إشارة f(x) فقط"
+    },
+    {
+     "name": "fix",
+     "value": "f(x) − g(x)"
+    }
+   ],
+   "voice_ar": "أَيُّ مُنْحَنًى فَوْقَ الآخَرِ؟ إِشَارَةُ الفَرْقِ تُجِيبُ!",
+   "voice_en": "Which curve is above the other? The sign of the difference answers!",
+   "caption_ar": "أي منحنى فوق الآخر؟",
+   "caption_en": "Which curve is above the other?",
+   "source_ids": [
+    "v2/brain/math_ch04.json#skill_cards/M-STU-06"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f(x) \\ge g(x)"
+     },
+     {
+      "name": "to",
+      "value": "f(x)-g(x) \\ge 0"
+     },
+     {
+      "name": "accent",
+      "value": "f(x)-g(x)"
+     }
+    ],
+    "voice_ar": "لِمُقَارَنَةِ المُنْحَنَيَيْنِ، نَدْرُسُ إِشَارَةَ الفَرْقِ: إِفْ إِكْس نَاقِص جِي إِكْس.",
+    "voice_en": "To compare the two curves, we study the sign of the difference: f(x) minus g(x).",
+    "caption_ar": "ندرس إشارة الفرق",
+    "caption_en": "We study the sign of the difference",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-06"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "ندرس إشارة f(x) − g(x) على كل مجموعة التعريف"
+     },
+     {
+      "name": "circle",
+      "value": "كل مجموعة التعريف"
+     }
+    ],
+    "voice_ar": "نَدْرُسُهَا عَلَى كُلِّ مَجْمُوعَةِ التَّعْرِيفِ، لَا عَلَى جُزْءٍ مِنْهَا.",
+    "voice_en": "We study it on the whole domain, not on just a part of it.",
+    "caption_ar": "على كل مجموعة التعريف",
+    "caption_en": "On the whole domain",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-06"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "مثال تطبيقي"
+     },
+     {
+      "name": "question",
+      "value": "f(x) − g(x) = (x − 1)e^{−x}. ادرس الوضع النسبي لـ (C_f) و (C_g)."
+     }
+    ],
+    "voice_ar": "لِنَرَ مِثَالًا: الفَرْقُ يُسَاوِي إِكْس نَاقِص وَاحِد ضَرْب إِ أُسْ سَالِبِ إِكْس. مَا الوَضْعُ النِّسْبِيُّ؟",
+    "voice_en": "Let's see an example: the difference equals (x minus 1) times e to the minus x. What is the relative position?",
+    "caption_ar": "مثال: ادرس الوضع النسبي",
+    "caption_en": "Example: study the relative position",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-06"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "(x-1)e^{-x}"
+     },
+     {
+      "name": "cancel",
+      "value": "e^{-x}"
+     },
+     {
+      "name": "result",
+      "value": "x-1"
+     }
+    ],
+    "voice_ar": "إِ أُسْ سَالِبِ إِكْس مُوجَبٌ دَائِمًا، فَالإِشَارَةُ هِيَ إِشَارَةُ إِكْس نَاقِص وَاحِد.",
+    "voice_en": "e to the minus x is always positive, so the sign is the sign of x minus 1.",
+    "caption_ar": "العامل الموجب لا يغير الإشارة",
+    "caption_en": "The positive factor does not change the sign",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-06"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.graph_draw",
+    "params": [
+     {
+      "name": "curve",
+      "value": "(x-1)e^{-x}"
+     },
+     {
+      "name": "x_min",
+      "value": "-2"
+     },
+     {
+      "name": "x_max",
+      "value": "6"
+     },
+     {
+      "name": "marks",
+      "value": "x < 1 : سالب || x > 1 : موجب || x = 1 : معدوم"
+     },
+     {
+      "name": "accent",
+      "value": "منحنى الفرق f(x) − g(x)"
+     }
+    ],
+    "voice_ar": "إِذَا كَانَ إِكْس أَصْغَرَ مِنْ وَاحِدٍ فَهِيَ سَالِبَةٌ، وَإِذَا كَانَ أَكْبَرَ مِنْهُ فَهِيَ مُوجَبَةٌ، وَعِنْدَ وَاحِدٍ مَعْدُومَةٌ.",
+    "voice_en": "If x is less than one, it is negative; if x is greater than one, it is positive; at one it is zero.",
+    "caption_ar": "سالب، موجب، معدوم",
+    "caption_en": "Negative, positive, zero",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-06"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "(C_f) تحت (C_g) على ]−∞;1[ وفوقه على ]1;+∞[، ويتقاطعان عند x = 1"
+     },
+     {
+      "name": "circle",
+      "value": "ويتقاطعان عند x = 1"
+     }
+    ],
+    "voice_ar": "إِذَنِ المُنْحَنَى الأَوَّلُ تَحْتَ الثَّانِي قَبْلَ وَاحِدٍ، وَفَوْقَهُ بَعْدَ وَاحِدٍ، وَيَتَقَاطَعَانِ عِنْدَ وَاحِدٍ.",
+    "voice_en": "So the first curve is below the second before one, above it after one, and they cross at one.",
+    "caption_ar": "تحت، فوق، ثم تقاطع",
+    "caption_en": "Below, above, then a crossing",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-06"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "بكالوريا 2010 (جوان) - علوم تجريبية - التمرين 3"
+     },
+     {
+      "name": "question",
+      "value": "g(x) = f(x) − x على I = ]1/2;+∞[ ، حيث f(x) = 1 + ln(2x − 1). ادرس اتجاه تغير g ثم شكل جدول تغيراتها."
+     }
+    ],
+    "voice_ar": "سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، سَنَةَ أَلْفَيْنِ وَعَشْرَةٍ: جِي هِيَ الفَرْقُ إِفْ إِكْس نَاقِص إِكْس. المَطْلُوبُ: تَغَيُّرَاتُ جِي.",
+    "voice_en": "A real bac question, 2010: g is the difference f(x) minus x. What is asked: the variations of g.",
+    "caption_ar": "سؤال حقيقي: بكالوريا 2010",
+    "caption_en": "A real question: Bac 2010",
+    "source_ids": [
+     "v2/out/3004/chapter_04/practice.json#p_06"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "g(x)=1+\\ln(2x-1)-x"
+     },
+     {
+      "name": "to",
+      "value": "g'(x)=\\frac{3-2x}{2x-1}"
+     },
+     {
+      "name": "accent",
+      "value": "3-2x"
+     }
+    ],
+    "voice_ar": "نَشْتَقُّ: جِي بْرِيم إِكْس تُسَاوِي ثَلَاثَةٌ نَاقِص اثْنَيْنِ إِكْس، عَلَى اثْنَيْنِ إِكْس نَاقِص وَاحِد.",
+    "voice_en": "We differentiate: g prime of x equals (3 minus 2x) over (2x minus 1).",
+    "caption_ar": "نشتق الفرق",
+    "caption_en": "We differentiate the difference",
+    "source_ids": [
+     "v2/out/3004/chapter_04/practice.json#p_06"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "دراسة اتجاه التغير وجدول التغيرات"
+     },
+     {
+      "name": "points",
+      "value": "1.75"
+     }
+    ],
+    "voice_ar": "جِي مُتَزَايِدَةٌ ثُمَّ مُتَنَاقِصَةٌ، وَقِيمَتُهَا الكُبْرَى لُوغَارِيتْم اثْنَيْنِ نَاقِص نِصْف. هَذَا الجُزْءُ: وَاحِد فَاصِل خَمْسَة وَسَبْعُونَ نُقْطَةً.",
+    "voice_en": "g increases then decreases, and its maximum is ln 2 minus one half. This part: 1.75 points.",
+    "caption_ar": "هذا الجزء: 1,75 نقطة",
+    "caption_en": "This part: 1.75 points",
+    "source_ids": [
+     "v2/out/3004/chapter_04/practice.json#p_06"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "فهرس أوراق البكالوريا الحقيقية 2008-2026"
+     },
+     {
+      "name": "question",
+      "value": "26 سؤالا منقطا يستعمل هذه المهارة، في 16 سنة مختلفة (2009-2025)"
+     }
+    ],
+    "voice_ar": "فِي فِهْرِسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ، سِتَّةٌ وَعِشْرُونَ سُؤَالًا مُنَقَّطًا يَسْتَعْمِلُ هَذِهِ المَهَارَةَ، فِي سِتَّ عَشْرَةَ سَنَةً مُخْتَلِفَةً.",
+    "voice_en": "In our index of real bac papers, 26 scored questions use this skill, in 16 different years.",
+    "caption_ar": "26 سؤالا في 16 سنة مختلفة",
+    "caption_en": "26 questions in 16 different years",
+    "source_ids": [
+     "v2/brain/math/bac_steps.json#3004/count/M-STU-06"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة في تطبيق فهمت"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "And now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_04/source.json#chapter.title",
+   "v2/brain/math_ch04.json#skill_cards/M-STU-06",
+   "v2/brain/math/bac_steps.json#3004/count/M-STU-06",
+   "v2/out/3004/chapter_04/practice.json#p_06"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Derivative of g(x) = 1 + ln(2x-1) - x is (3-2x)/(2x-1)",
+    "lhs": "diff(1 + log(2*x - 1) - x, x)",
+    "rhs": "(3 - 2*x)/(2*x - 1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "g'(3/2) = 0, so the maximum is at x = 3/2",
+    "lhs": "(3 - 2*Rational(3,2))/(2*Rational(3,2) - 1)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "g(3/2) = 1 + ln 2 - 3/2 = ln 2 - 1/2",
+    "lhs": "1 + log(2) - Rational(3,2)",
+    "rhs": "log(2) - Rational(1,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "e^{-x} is positive, so it does not change the sign of (x-1)e^{-x}",
+    "lhs": "Abs(exp(-x))",
+    "rhs": "exp(-x)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The difference (x-1)e^{-x} is zero at x = 1",
+    "lhs": "(1 - 1)*exp(-1)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "At x = 0 the difference (x-1)e^{-x} equals -1 (negative, so x<1 gives negative)",
+    "lhs": "(0 - 1)*exp(0)",
+    "rhs": "-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The pack has no misconceptions for this skill (misconceptions_of_this_skill is empty), so no registry trap is presented; the red side of the hook only contrasts with the key idea and makes no claim about how many students make it.",
+   "The real bac item in the pack (Bac 2010, June, SE, Exercise 3, II2) asks for the variations of g = f - x, not a relative-position question; the script says exactly this and does not claim it is a position question.",
+   "No real bac relative-position question and no bac official answer on position exist in the pack, so none is shown.",
+   "The pack figures were not used (none matched the scenes exactly)."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 7 bac_paper.exam_sheet.header 47 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 155,
+  "est_seconds": 67,
+  "declared_seconds": 81,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Derivative of g(x) = 1 + ln(2x-1) - x is (3-2x)/(2x-1)",
+    "lhs": "diff(1 + log(2*x - 1) - x, x)",
+    "rhs": "(3 - 2*x)/(2*x - 1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-1 + 2/(2*x - 1)",
+     "rhs": "(3 - 2*x)/(2*x - 1)"
+    }
+   },
+   {
+    "claim_en": "g'(3/2) = 0, so the maximum is at x = 3/2",
+    "lhs": "(3 - 2*Rational(3,2))/(2*Rational(3,2) - 1)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "g(3/2) = 1 + ln 2 - 3/2 = ln 2 - 1/2",
+    "lhs": "1 + log(2) - Rational(3,2)",
+    "rhs": "log(2) - Rational(1,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-1/2 + log(2)",
+     "rhs": "-1/2 + log(2)"
+    }
+   },
+   {
+    "claim_en": "e^{-x} is positive, so it does not change the sign of (x-1)e^{-x}",
+    "lhs": "Abs(exp(-x))",
+    "rhs": "exp(-x)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "exp(-x)",
+     "rhs": "exp(-x)"
+    }
+   },
+   {
+    "claim_en": "The difference (x-1)e^{-x} is zero at x = 1",
+    "lhs": "(1 - 1)*exp(-1)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "At x = 0 the difference (x-1)e^{-x} equals -1 (negative, so x<1 gives negative)",
+    "lhs": "(0 - 1)*exp(0)",
+    "rhs": "-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-1",
+     "rhs": "-1"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3877,
+  "output_tokens": 17977,
+  "output_tokens_details": {
+   "thinking_tokens": 13012
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.094414,
+ "batch_price": true,
+ "fails": []
+}

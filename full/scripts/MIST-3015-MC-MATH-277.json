@@ -1,0 +1,423 @@
+{
+ "id": "MIST-3015-MC-MATH-277",
+ "job": {
+  "id": "MIST-3015-MC-MATH-277",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "tm/tm_ch11",
+  "module": "3015",
+  "chapter": "chapter_11",
+  "also_modules": [],
+  "misconception": "MC-MATH-277",
+  "quiz_options_using_it": 11,
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: النسبة والزاوية",
+   "en": "Common mistake: ratio vs angle"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "النسبة π/4 والزاوية √2"
+    },
+    {
+     "name": "right",
+     "value": "النسبة √2 والزاوية π/4"
+    },
+    {
+     "name": "cross_out",
+     "value": "النسبة π/4"
+    },
+    {
+     "name": "fix",
+     "value": "النسبة √2"
+    }
+   ],
+   "voice_ar": "اِنْتَبِهُوا: النِّسْبَةُ لَيْسَتْ هِيَ الزَّاوِيَةَ!",
+   "voice_en": "Careful: the ratio is not the angle!",
+   "caption_ar": "النسبة ليست الزاوية",
+   "caption_en": "The ratio is not the angle",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-277",
+    "tm/brain/tm_ch11.json#skill_cards/M-TRF-04"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "لكل عدد نسبة || ولكل عدد زاوية || نستعملهما معا"
+     },
+     {
+      "name": "accent",
+      "value": "نستعملهما معا"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "كُلُّ عَدَدٍ مُرَكَّبٍ أَ لَهُ نِسْبَةٌ وَزَاوِيَةٌ. نَسْتَعْمِلُهُمَا مَعًا، وَلَا نُهْمِلُ إِحْدَاهُمَا.",
+    "voice_en": "Every complex number a has a ratio and an angle. We use both together and do not ignore either one.",
+    "caption_ar": "نستعمل النسبة والزاوية معا",
+    "caption_en": "Use ratio and angle together",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-277"
+    ]
+   },
+   {
+    "seconds": 4.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "a = 1 + i"
+     },
+     {
+      "name": "to",
+      "value": "a = \\sqrt{2}e^{i\\pi/4}"
+     },
+     {
+      "name": "accent",
+      "value": "\\sqrt{2}e^{i\\pi/4}"
+     }
+    ],
+    "voice_ar": "لِنَأْخُذْ أَ يُسَاوِي وَاحِدًا زَائِدَ الْعَدَدِ الْخَيَالِيِّ. نَكْتُبُهُ بِالشَّكْلِ الأُسِّيِّ.",
+    "voice_en": "Let's take a = 1 + i. We write it in exponential form.",
+    "caption_ar": "نكتب a بالشكل الأسي",
+    "caption_en": "Write a in exponential form",
+    "source_ids": [
+     "tm/brain/tm_ch11.json#skill_cards/M-TRF-04"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "النسبة √2 || الزاوية π/4"
+     },
+     {
+      "name": "accent",
+      "value": "النسبة √2"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "النِّسْبَةُ جَذْرُ اثْنَيْنِ، وَالزَّاوِيَةُ بِي عَلَى أَرْبَعَةٍ. نَسْتَعْمِلُ الِاثْنَتَيْنِ مَعًا.",
+    "voice_en": "The ratio is root 2 and the angle is pi over 4. We use both together.",
+    "caption_ar": "النسبة √2 والزاوية π/4",
+    "caption_en": "Ratio √2, angle π/4",
+    "source_ids": [
+     "tm/brain/tm_ch11.json#skill_cards/M-TRF-04"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "العدد = 2"
+     },
+     {
+      "name": "right",
+      "value": "العدد = 2e^{iπ/2}"
+     },
+     {
+      "name": "cross_out",
+      "value": "= 2"
+     },
+     {
+      "name": "fix",
+      "value": "2e^{iπ/2}"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: الطُّوَيْلَةُ اثْنَانِ وَالْعُمْدَةُ بِي عَلَى اثْنَيْنِ. لَيْسَ الْعَدَدُ اثْنَيْنِ فَقَطْ.",
+    "voice_en": "Example: the modulus is 2 and the argument is pi over 2. The number is not just 2.",
+    "caption_ar": "لا نهمل الزاوية",
+    "caption_en": "Don't ignore the angle",
+    "source_ids": [
+     "tm/out/3015/chapter_11/extras.json#q_014",
+     "tm/brain/misconceptions/math.json#MC-MATH-277"
+    ]
+   },
+   {
+    "seconds": 5.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "2e^{i\\pi/2}"
+     },
+     {
+      "name": "to",
+      "value": "2i"
+     },
+     {
+      "name": "accent",
+      "value": "2i"
+     }
+    ],
+    "voice_ar": "لِأَنَّ الْعُمْدَةَ لَا تُهْمَلُ، يَصِيرُ النَّاتِجُ اثْنَيْنِ ضَرْبَ الْعَدَدِ الْخَيَالِيِّ.",
+    "voice_en": "Because the argument is not ignored, the result is 2 times i.",
+    "caption_ar": "الناتج 2i",
+    "caption_en": "The result is 2i",
+    "source_ids": [
+     "tm/out/3015/chapter_11/extras.json#q_014"
+    ]
+   },
+   {
+    "seconds": 4,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "الطويلة = النسبة || العمدة = الزاوية"
+     },
+     {
+      "name": "accent",
+      "value": "العمدة = الزاوية"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "الطُّوَيْلَةُ هِيَ النِّسْبَةُ، وَالْعُمْدَةُ هِيَ الزَّاوِيَةُ. اِنْتَبِهُوا لِلِاثْنَتَيْنِ.",
+    "voice_en": "The modulus is the ratio and the argument is the angle. Watch out for both.",
+    "caption_ar": "الطويلة نسبة والعمدة زاوية",
+    "caption_en": "Modulus = ratio, argument = angle",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-277"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 3.5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَدَرَّبُوا عَلَى هَذَا فِي فْهِمْتْ، وَتَابِعُونَا.",
+   "voice_en": "Practise this in Fhemt, and follow us.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/misconceptions/math.json#MC-MATH-277",
+   "tm/brain/tm_ch11.json#skill_cards/M-TRF-04",
+   "tm/out/3015/chapter_11/extras.json#q_014",
+   "tm/out/3015/chapter_11/source.json#chapter.title"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Modulus of 1 + i is sqrt(2)",
+    "lhs": "sqrt(1**2 + 1**2)",
+    "rhs": "sqrt(2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Real part of sqrt(2)e^{i pi/4} equals 1",
+    "lhs": "sqrt(2)*cos(pi/4)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Imaginary part of sqrt(2)e^{i pi/4} equals 1",
+    "lhs": "sqrt(2)*sin(pi/4)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Real part of 2e^{i pi/2} equals 0",
+    "lhs": "2*cos(pi/2)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Imaginary part of 2e^{i pi/2} equals 2, so the number is 2i",
+    "lhs": "2*sin(pi/2)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong answer 2 (imaginary part 0) is not the number 2i (imaginary part 2)",
+    "lhs": "2*sin(pi/2)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The step e^{i pi/2} = i is derived from the pack's explanation 2e^{i pi/2}; the pack does not write it out.",
+   "No bac count used; no statistic about how many students make this mistake (we have no such data)."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 72,
+  "est_seconds": 31,
+  "declared_seconds": 37,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Modulus of 1 + i is sqrt(2)",
+    "lhs": "sqrt(1**2 + 1**2)",
+    "rhs": "sqrt(2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "sqrt(2)",
+     "rhs": "sqrt(2)"
+    }
+   },
+   {
+    "claim_en": "Real part of sqrt(2)e^{i pi/4} equals 1",
+    "lhs": "sqrt(2)*cos(pi/4)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "Imaginary part of sqrt(2)e^{i pi/4} equals 1",
+    "lhs": "sqrt(2)*sin(pi/4)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "Real part of 2e^{i pi/2} equals 0",
+    "lhs": "2*cos(pi/2)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "Imaginary part of 2e^{i pi/2} equals 2, so the number is 2i",
+    "lhs": "2*sin(pi/2)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "The wrong answer 2 (imaginary part 0) is not the number 2i (imaginary part 2)",
+    "lhs": "2*sin(pi/2)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 2)",
+     "lhs": "2",
+     "rhs": "0"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2791,
+  "output_tokens": 8748,
+  "output_tokens_details": {
+   "thinking_tokens": 5599
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.047183,
+ "batch_price": true
+}

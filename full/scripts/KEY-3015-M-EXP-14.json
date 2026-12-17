@@ -1,0 +1,574 @@
+{
+ "id": "KEY-3015-M-EXP-14",
+ "job": {
+  "id": "KEY-3015-M-EXP-14",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch02",
+  "module": "3015",
+  "chapter": "chapter_02",
+  "also_modules": [],
+  "skill": "M-EXP-14",
+  "bac_count": 2,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "whiteboard"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "المعادلة y′ = ay + b في دقيقة",
+   "en": "The equation y′ = ay + b in a minute"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "whiteboard"
+  ],
+  "hook": {
+   "seconds": 5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "y' = a y"
+    },
+    {
+     "name": "to",
+     "value": "y = C e^{a x}"
+    },
+    {
+     "name": "accent",
+     "value": "C e^{a x}"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَحُلُّ المُعَادَلَةَ إِيغْرِيك بْرِيم يُسَاوِي أَ إِيغْرِيك زَائِد بِي؟",
+   "voice_en": "How do we solve the equation y prime equals a y plus b?",
+   "caption_ar": "كيف نحل المعادلة؟",
+   "caption_en": "How do we solve the equation?",
+   "source_ids": [
+    "tm/brain/tm_ch02.json#skill_cards/M-EXP-14"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 9,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "المعادلة: y' = a y + b"
+     },
+     {
+      "name": "highlight",
+      "value": "a y + b"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "نَكْتُبُ المُعَادَلَةَ أَوَّلًا عَلَى الشَّكْلِ إِيغْرِيك بْرِيم يُسَاوِي أَ إِيغْرِيك زَائِد بِي، ثُمَّ نَقْرَأُ أَ وَبِي.",
+    "voice_en": "First we write the equation in the form y prime equals a y plus b, then we read a and b.",
+    "caption_ar": "اكتبوا الشكل أولا",
+    "caption_en": "Write the form first",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-14"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "y' = a y + b"
+     },
+     {
+      "name": "to",
+      "value": "y = C e^{a x} - \\frac{b}{a}"
+     },
+     {
+      "name": "accent",
+      "value": "- \\frac{b}{a}"
+     }
+    ],
+    "voice_ar": "حُلُولُهَا: إِيغْرِيك يُسَاوِي سِي فِي إِ أُسْ أَ إِكْس، نَاقِص بِي عَلَى أَ.",
+    "voice_en": "Its solutions: y equals C times e to the a x, minus b over a.",
+    "caption_ar": "الحل العام",
+    "caption_en": "The general solution",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-14"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "الحل الثابت: y = - b/a"
+     },
+     {
+      "name": "highlight",
+      "value": "- b/a"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "العَدَدُ نَاقِص بِي عَلَى أَ هُوَ الحَلُّ الثَّابِتُ، بِشَرْطِ أَنْ يَكُونَ أَ مُخْتَلِفًا عَنْ صِفْرٍ.",
+    "voice_en": "The number minus b over a is the constant solution, provided a is different from zero.",
+    "caption_ar": "الحل الثابت",
+    "caption_en": "The constant solution",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-14"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "الحل الثابت: b/a"
+     },
+     {
+      "name": "right",
+      "value": "الحل الثابت: - b/a"
+     },
+     {
+      "name": "cross_out",
+      "value": "b/a"
+     },
+     {
+      "name": "fix",
+      "value": "- b/a"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: نَكْتُبُ بِي عَلَى أَ بَدَلَ نَاقِص بِي عَلَى أَ.",
+    "voice_en": "A classic trap: writing b over a instead of minus b over a.",
+    "caption_ar": "فخ الإشارة",
+    "caption_en": "The sign trap",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-056"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "0 = a y + b"
+     },
+     {
+      "name": "term",
+      "value": "b"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "y = - \\frac{b}{a}"
+     }
+    ],
+    "voice_ar": "الحَلُّ الثَّابِتُ يُحَقِّقُ صِفْرًا يُسَاوِي أَ إِيغْرِيك زَائِد بِي، إِذَنْ إِيغْرِيك يُسَاوِي نَاقِص بِي عَلَى أَ.",
+    "voice_en": "The constant solution satisfies 0 equals a y plus b, so y equals minus b over a.",
+    "caption_ar": "لماذا الإشارة سالبة؟",
+    "caption_en": "Why is the sign negative?",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-056"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "y' = 2 y - 4 ، y(0) = 5"
+     },
+     {
+      "name": "highlight",
+      "value": "y(0) = 5"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "لِنَحُلَّ: إِيغْرِيك بْرِيم يُسَاوِي اِثْنَيْنِ إِيغْرِيك نَاقِص أَرْبَعَةٍ، مَعَ إِيغْرِيك عِنْدَ صِفْرٍ يُسَاوِي خَمْسَةً.",
+    "voice_en": "Let's solve: y prime equals 2y minus 4, with y at 0 equal to 5.",
+    "caption_ar": "مثال",
+    "caption_en": "Example",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-14"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "y' = 2 y - 4"
+     },
+     {
+      "name": "to",
+      "value": "y = C e^{2 x} + 2"
+     },
+     {
+      "name": "accent",
+      "value": "+ 2"
+     }
+    ],
+    "voice_ar": "أَ يُسَاوِي اِثْنَيْنِ، وَبِي يُسَاوِي نَاقِص أَرْبَعَةٍ. فَالحَلُّ: سِي فِي إِ أُسْ اِثْنَيْنِ إِكْس زَائِد اِثْنَيْنِ.",
+    "voice_en": "a equals 2 and b equals minus 4. So the solution: C times e to the 2x, plus 2.",
+    "caption_ar": "نقرأ a و b",
+    "caption_en": "We read a and b",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-14"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "C + 2 = 5"
+     },
+     {
+      "name": "term",
+      "value": "2"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "C = 3"
+     }
+    ],
+    "voice_ar": "نُعَوِّضُ الشَّرْطَ: سِي زَائِد اِثْنَيْنِ يُسَاوِي خَمْسَةً، إِذَنْ سِي يُسَاوِي ثَلَاثَةً.",
+    "voice_en": "We put in the condition: C plus 2 equals 5, so C equals 3.",
+    "caption_ar": "الشرط يعطي C",
+    "caption_en": "The condition gives C",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-14",
+     "tm/brain/misconceptions/math.json#MC-MATH-058"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "y = C e^{2 x} + 2"
+     },
+     {
+      "name": "right",
+      "value": "y = 3 e^{2 x} + 2"
+     },
+     {
+      "name": "cross_out",
+      "value": "C"
+     },
+     {
+      "name": "fix",
+      "value": "3"
+     }
+    ],
+    "voice_ar": "الجَوَابُ: إِيغْرِيك يُسَاوِي ثَلَاثَةُ إِ أُسْ اِثْنَيْنِ إِكْس زَائِد اِثْنَيْنِ. لَا نَتْرُكُ سِي بِلَا قِيمَةٍ.",
+    "voice_en": "The answer: y equals 3 e to the 2x plus 2. We do not leave C without a value.",
+    "caption_ar": "لا نهمل الشرط",
+    "caption_en": "Don't ignore the condition",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-14",
+     "tm/brain/misconceptions/math.json#MC-MATH-058"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3015/chapter_02/svg/fig_07_diffeq_family.svg"
+     },
+     {
+      "name": "caption",
+      "value": "عائلة الحلول"
+     }
+    ],
+    "voice_ar": "لِلْحُلُولِ عَائِلَةٌ مِنَ المَنْحَنَيَاتِ، وَالشَّرْطُ الاِبْتِدَائِيُّ يَخْتَارُ مِنْهَا مَنْحَنًى وَاحِدًا.",
+    "voice_en": "The solutions form a family of curves, and the initial condition picks one curve from it.",
+    "caption_ar": "الشرط يختار حلا واحدا",
+    "caption_en": "The condition picks one solution",
+    "source_ids": [
+     "tm/out/3015/chapter_02/svg/fig_07_diffeq_family.svg",
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-14"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "tm/brain/tm_ch02.json#skill_cards/M-EXP-14"
+   ]
+  },
+  "source_ids": [
+   "tm/brain/tm_ch02.json#skill_cards/M-EXP-14",
+   "tm/brain/misconceptions/math.json#MC-MATH-056",
+   "tm/brain/misconceptions/math.json#MC-MATH-058",
+   "tm/out/3015/chapter_02/svg/fig_07_diffeq_family.svg"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "y = C e^{ax} - b/a satisfies y' = a y + b",
+    "lhs": "diff(C*exp(a*x) - b/a, x)",
+    "rhs": "a*(C*exp(a*x) - b/a) + b",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "y = C e^{ax} satisfies y' = a y",
+    "lhs": "diff(C*exp(a*x), x)",
+    "rhs": "a*(C*exp(a*x))",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "the constant solution y = -b/a satisfies 0 = a y + b",
+    "lhs": "a*(-b/a) + b",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "the wrong constant b/a does NOT satisfy 0 = a y + b",
+    "lhs": "a*(b/a) + b",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "for a = 2, b = -4: -b/a = 2",
+    "lhs": "-(-4)/2",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "y = 3e^{2x} + 2 satisfies y' = 2y - 4",
+    "lhs": "diff(3*exp(2*x) + 2, x)",
+    "rhs": "2*(3*exp(2*x) + 2) - 4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "y(0) = 3e^0 + 2 = 5",
+    "lhs": "3*exp(2*0) + 2",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "C + 2 = 5 gives C = 3",
+    "lhs": "5 - 2",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count for this skill was left out to keep the video short.",
+   "The exact content of the figure fig_07_diffeq_family is not described in the pack; the caption only reflects the family-of-solutions idea from the key idea."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 154,
+  "est_seconds": 67,
+  "declared_seconds": 94,
+  "styles_used": [
+   "math_motion",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "y = C e^{ax} - b/a satisfies y' = a y + b",
+    "lhs": "diff(C*exp(a*x) - b/a, x)",
+    "rhs": "a*(C*exp(a*x) - b/a) + b",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "C*a*exp(a*x)",
+     "rhs": "a*(C*exp(a*x) - b/a) + b"
+    }
+   },
+   {
+    "claim_en": "y = C e^{ax} satisfies y' = a y",
+    "lhs": "diff(C*exp(a*x), x)",
+    "rhs": "a*(C*exp(a*x))",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "C*a*exp(a*x)",
+     "rhs": "C*a*exp(a*x)"
+    }
+   },
+   {
+    "claim_en": "the constant solution y = -b/a satisfies 0 = a y + b",
+    "lhs": "a*(-b/a) + b",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "the wrong constant b/a does NOT satisfy 0 = a y + b",
+    "lhs": "a*(b/a) + b",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "2*b",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "for a = 2, b = -4: -b/a = 2",
+    "lhs": "-(-4)/2",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "y = 3e^{2x} + 2 satisfies y' = 2y - 4",
+    "lhs": "diff(3*exp(2*x) + 2, x)",
+    "rhs": "2*(3*exp(2*x) + 2) - 4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "6*exp(2*x)",
+     "rhs": "6*exp(2*x)"
+    }
+   },
+   {
+    "claim_en": "y(0) = 3e^0 + 2 = 5",
+    "lhs": "3*exp(2*0) + 2",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5",
+     "rhs": "5"
+    }
+   },
+   {
+    "claim_en": "C + 2 = 5 gives C = 3",
+    "lhs": "5 - 2",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3",
+     "rhs": "3"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3064,
+  "output_tokens": 10737,
+  "output_tokens_details": {
+   "thinking_tokens": 6153
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.057401,
+ "batch_price": true
+}

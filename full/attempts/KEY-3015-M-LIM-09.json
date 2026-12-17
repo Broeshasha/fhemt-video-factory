@@ -1,0 +1,518 @@
+{
+ "id": "KEY-3015-M-LIM-09",
+ "job": {
+  "id": "KEY-3015-M-LIM-09",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch03",
+  "module": "3015",
+  "chapter": "chapter_03",
+  "also_modules": [],
+  "skill": "M-LIM-09",
+  "bac_count": 15,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "المقارب المائل",
+   "en": "Oblique asymptote"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 6,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "f(x) → ∞ إذن y = ax + b مقارب"
+    },
+    {
+     "name": "right",
+     "value": "الفرق f(x) − (ax + b) → 0"
+    },
+    {
+     "name": "cross_out",
+     "value": "f(x) → ∞"
+    },
+    {
+     "name": "fix",
+     "value": "f(x) − (ax + b) → 0"
+    }
+   ],
+   "voice_ar": "هَلْ يَكْفِي أَنْ تَؤُولَ الدَّالَّةُ إِلَى مَا لَا نِهَايَةَ لِيَكُونَ المُسْتَقِيمُ مُقَارِبًا؟ لَا، وَهَذَا فَخٌّ مَعْرُوفٌ.",
+   "voice_en": "Is it enough for the function to tend to infinity for the line to be an asymptote? No, and this is a known trap.",
+   "caption_ar": "هل يكفي أن تؤول الدالة إلى ∞؟",
+   "caption_en": "Is it enough that the function tends to ∞?",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-121"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f(x)=ax+b+r(x)"
+     },
+     {
+      "name": "to",
+      "value": "r(x) \\to 0"
+     },
+     {
+      "name": "accent",
+      "value": "r(x) \\to 0"
+     }
+    ],
+    "voice_ar": "نَكْتُبُ إِفْ إِكْس يُسَاوِي أَ إِكْس زَائِدْ بِي زَائِدْ إِرْ إِكْس. إِذَا آلَتْ إِرْ إِكْس إِلَى صِفْرٍ، فَالمُسْتَقِيمُ مُقَارِبٌ مَائِلٌ.",
+    "voice_en": "We write f(x) = ax + b + r(x). If r(x) tends to zero, the line is an oblique asymptote.",
+    "caption_ar": "نكتب f(x) = ax + b + r(x)",
+    "caption_en": "Write f(x) = ax + b + r(x)",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-09"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "2x+1+\\frac{3}{x-1}-(2x+1)"
+     },
+     {
+      "name": "cancel",
+      "value": "2x+1 || -(2x+1)"
+     },
+     {
+      "name": "result",
+      "value": "\\frac{3}{x-1}"
+     }
+    ],
+    "voice_ar": "المِثَالُ: إِفْ إِكْس يُسَاوِي اِثْنَيْنِ إِكْس زَائِدْ وَاحِدٍ زَائِدْ ثَلَاثَةٍ عَلَى إِكْس نَاقِصْ وَاحِدٍ. نَطْرَحُ اِثْنَيْنِ إِكْس زَائِدْ وَاحِدٍ.",
+    "voice_en": "The example: f(x) = 2x + 1 + 3/(x − 1). We subtract 2x + 1.",
+    "caption_ar": "نحسب الفرق f(x) − (2x + 1)",
+    "caption_en": "Compute the difference f(x) − (2x + 1)",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-09"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\lim_{x \\to +\\infty}\\frac{3}{x-1}"
+     },
+     {
+      "name": "to",
+      "value": "\\lim_{x \\to +\\infty}\\frac{3}{x-1}=0"
+     },
+     {
+      "name": "accent",
+      "value": "=0"
+     }
+    ],
+    "voice_ar": "يَبْقَى ثَلَاثَةٌ عَلَى إِكْس نَاقِصْ وَاحِدٍ. وَهِيَ تَؤُولُ إِلَى صِفْرٍ عِنْدَمَا يَؤُولُ إِكْس إِلَى زَائِدْ مَا لَا نِهَايَةَ.",
+    "voice_en": "What remains is 3/(x − 1). It tends to zero when x tends to plus infinity.",
+    "caption_ar": "3/(x − 1) تؤول إلى 0",
+    "caption_en": "3/(x − 1) tends to 0",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-09"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.graph_draw",
+    "params": [
+     {
+      "name": "curve",
+      "value": "2x+1+\\frac{3}{x-1}"
+     },
+     {
+      "name": "x_min",
+      "value": "2"
+     },
+     {
+      "name": "x_max",
+      "value": "8"
+     },
+     {
+      "name": "marks",
+      "value": "y = 2x + 1"
+     },
+     {
+      "name": "accent",
+      "value": "مقارب مائل"
+     }
+    ],
+    "voice_ar": "إِذَنِ المُسْتَقِيمُ ذُو المُعَادَلَةِ إِيغْرِيك يُسَاوِي اِثْنَيْنِ إِكْس زَائِدْ وَاحِدٍ مُقَارِبٌ مَائِلٌ لِلْمُنْحَنَى بِجِوَارِ زَائِدْ مَا لَا نِهَايَةَ.",
+    "voice_en": "So the line y = 2x + 1 is an oblique asymptote to the curve near plus infinity.",
+    "caption_ar": "y = 2x + 1 مقارب مائل",
+    "caption_en": "y = 2x + 1 is an oblique asymptote",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-09"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "f(x)/x → 0 إذن y = ax + b مقارب"
+     },
+     {
+      "name": "right",
+      "value": "الفرق f(x) − (ax + b) → 0"
+     },
+     {
+      "name": "cross_out",
+      "value": "f(x)/x → 0"
+     },
+     {
+      "name": "fix",
+      "value": "f(x) − (ax + b) → 0"
+     }
+    ],
+    "voice_ar": "انْتَبِهُوا أَيْضًا: لَا يَكْفِي أَنْ تَؤُولَ إِفْ إِكْس عَلَى إِكْس إِلَى صِفْرٍ. الشَّرْطُ هُوَ أَنْ يَؤُولَ الفَرْقُ إِلَى صِفْرٍ.",
+    "voice_en": "Also watch out: it is not enough that f(x)/x tends to zero. The condition is that the difference tends to zero.",
+    "caption_ar": "الشرط: الفرق يؤول إلى 0",
+    "caption_en": "The condition: the difference tends to 0",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-121"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "بكالوريا 2024 - جوان - تقني رياضي - التمرين 4"
+     },
+     {
+      "name": "question",
+      "value": "f(x) = −x + (x + 1)eˣ . بيّن أنّ المستقيم (Δ) ذا المعادلة y = −x مقارب مائل للمنحني (C_f) عند −∞"
+     }
+    ],
+    "voice_ar": "سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، سَنَةَ أَلْفَيْنِ وَأَرْبَعَةٍ وَعِشْرِينَ، شُعْبَةِ تِقْنِيٍّ رِيَاضِيٍّ.",
+    "voice_en": "A real question from the bac, year 2024, Technical Maths stream.",
+    "caption_ar": "سؤال حقيقي من بكالوريا 2024",
+    "caption_en": "A real question from Bac 2024",
+    "source_ids": [
+     "tm/out/3015/chapter_03/practice.json#tp_08"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "بيّن أنّ y = −x مقارب مائل للمنحني (C_f) عند −∞"
+     },
+     {
+      "name": "circle",
+      "value": "مقارب مائل"
+     }
+    ],
+    "voice_ar": "المَطْلُوبُ: تَبْيِينُ أَنَّ إِيغْرِيك يُسَاوِي نَاقِصْ إِكْس مُقَارِبٌ مَائِلٌ عِنْدَ نَاقِصْ مَا لَا نِهَايَةَ.",
+    "voice_en": "Required: show that y = −x is an oblique asymptote at minus infinity.",
+    "caption_ar": "المطلوب: مقارب مائل عند −∞",
+    "caption_en": "Required: oblique asymptote at −∞",
+    "source_ids": [
+     "tm/out/3015/chapter_03/practice.json#tp_08"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f(x)-(-x)=(x+1)e^{x}"
+     },
+     {
+      "name": "to",
+      "value": "xe^{x}+e^{x} \\to 0+0"
+     },
+     {
+      "name": "accent",
+      "value": "0+0"
+     }
+    ],
+    "voice_ar": "إِكْس زَائِدْ وَاحِدٍ ضَرْبَ إِ أُسْ إِكْس، يُسَاوِي إِكْس إِ أُسْ إِكْس زَائِدْ إِ أُسْ إِكْس، وَكِلَاهُمَا يَؤُولُ إِلَى صِفْرٍ.",
+    "voice_en": "(x + 1)eˣ equals xeˣ + eˣ, and both tend to zero.",
+    "caption_ar": "الحدّان يؤولان إلى 0 عند −∞",
+    "caption_en": "Both terms tend to 0 at −∞",
+    "source_ids": [
+     "tm/out/3015/chapter_03/practice.json#tp_08"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال 3أ من الجزء الثاني"
+     },
+     {
+      "name": "points",
+      "value": "0.5"
+     }
+    ],
+    "voice_ar": "إِذَنِ النِّهَايَةُ صِفْرٌ. سُؤَالٌ بِنِصْفِ نُقْطَةٍ، وَفِي فِهْرِسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ خَمْسَةَ عَشَرَ سُؤَالًا مُنَقَّطًا يَسْتَعْمِلُ هَذِهِ المَهَارَةَ.",
+    "voice_en": "So the limit is zero. A half-point question; in our index of real bac papers, 15 scored questions use this skill.",
+    "caption_ar": "15 سؤالا منقطا في فهرسنا",
+    "caption_en": "15 scored questions in our index",
+    "source_ids": [
+     "tm/out/3015/chapter_03/practice.json#tp_08",
+     "tm/brain/math/bac_steps.json#3015/count/M-LIM-09"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3015/chapter_03/source.json#chapter.title",
+   "tm/brain/tm_ch03.json#skill_cards/M-LIM-09",
+   "tm/brain/misconceptions/math.json#MC-MATH-121",
+   "tm/out/3015/chapter_03/practice.json#tp_08",
+   "tm/brain/math/bac_steps.json#3015/count/M-LIM-09"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "f(x) − (2x + 1) = 3/(x − 1) for f(x) = 2x + 1 + 3/(x − 1)",
+    "lhs": "(2*x+1+3/(x-1))-(2*x+1)",
+    "rhs": "3/(x-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "3/(x − 1) tends to 0 as x tends to +∞",
+    "lhs": "limit(3/(x-1), x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "f(x) − (−x) = (x + 1)eˣ for f(x) = −x + (x + 1)eˣ",
+    "lhs": "(-x+(x+1)*exp(x))-(-x)",
+    "rhs": "(x+1)*exp(x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(x + 1)eˣ = xeˣ + eˣ",
+    "lhs": "(x+1)*exp(x)",
+    "rhs": "x*exp(x)+exp(x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "x eˣ tends to 0 at −∞",
+    "lhs": "limit(x*exp(x), x, -oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "eˣ tends to 0 at −∞",
+    "lhs": "limit(exp(x), x, -oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "lim at −∞ of [f(x) − (−x)] = lim (x + 1)eˣ = 0",
+    "lhs": "limit((x+1)*exp(x), x, -oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The Roman numeral II of the question number II3أ is rendered on screen as «الجزء الثاني» (part two) to avoid Latin letters in Arabic screen text."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 6 bac_paper.exam_sheet.header 45 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 180,
+  "est_seconds": 78,
+  "declared_seconds": 80,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "f(x) − (2x + 1) = 3/(x − 1) for f(x) = 2x + 1 + 3/(x − 1)",
+    "lhs": "(2*x+1+3/(x-1))-(2*x+1)",
+    "rhs": "3/(x-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3/(x - 1)",
+     "rhs": "3/(x - 1)"
+    }
+   },
+   {
+    "claim_en": "3/(x − 1) tends to 0 as x tends to +∞",
+    "lhs": "limit(3/(x-1), x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "f(x) − (−x) = (x + 1)eˣ for f(x) = −x + (x + 1)eˣ",
+    "lhs": "(-x+(x+1)*exp(x))-(-x)",
+    "rhs": "(x+1)*exp(x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(x + 1)*exp(x)",
+     "rhs": "(x + 1)*exp(x)"
+    }
+   },
+   {
+    "claim_en": "(x + 1)eˣ = xeˣ + eˣ",
+    "lhs": "(x+1)*exp(x)",
+    "rhs": "x*exp(x)+exp(x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(x + 1)*exp(x)",
+     "rhs": "x*exp(x) + exp(x)"
+    }
+   },
+   {
+    "claim_en": "x eˣ tends to 0 at −∞",
+    "lhs": "limit(x*exp(x), x, -oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "eˣ tends to 0 at −∞",
+    "lhs": "limit(exp(x), x, -oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "lim at −∞ of [f(x) − (−x)] = lim (x + 1)eˣ = 0",
+    "lhs": "limit((x+1)*exp(x), x, -oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3577,
+  "output_tokens": 19281,
+  "output_tokens_details": {
+   "thinking_tokens": 14317
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.100634,
+ "batch_price": true,
+ "fails": []
+}

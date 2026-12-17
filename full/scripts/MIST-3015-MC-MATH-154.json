@@ -1,0 +1,326 @@
+{
+ "id": "MIST-3015-MC-MATH-154",
+ "job": {
+  "id": "MIST-3015-MC-MATH-154",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "tm/tm_ch05",
+  "module": "3015",
+  "chapter": "chapter_05",
+  "also_modules": [],
+  "misconception": "MC-MATH-154",
+  "quiz_options_using_it": 19,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: حساب حدٍّ من متتالية",
+   "en": "Common mistake: computing a term of a sequence"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "u_n = n^2 - 1"
+    },
+    {
+     "name": "to",
+     "value": "u_3 = 3^2 - 1"
+    },
+    {
+     "name": "accent",
+     "value": "3^2"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَحْسُبُ حَدًّا مِنْ مُتَتَالِيَةٍ بِلَا خَطَأٍ؟",
+   "voice_en": "How do we compute a term of a sequence without a mistake?",
+   "caption_ar": "كيف نحسب الحد بلا خطأ؟",
+   "caption_en": "How to compute a term without a mistake?",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-154",
+    "tm/out/3015/chapter_05/extras.json#q_001"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "$u_3 = 2^2 - 1 = 3$"
+     },
+     {
+      "name": "right",
+      "value": "$u_3 = 3^2 - 1 = 8$"
+     },
+     {
+      "name": "cross_out",
+      "value": "$u_3 = 2^2 - 1 = 3$"
+     },
+     {
+      "name": "fix",
+      "value": "$u_3 = 3^2 - 1 = 8$"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: نَضَعُ اثْنَيْنِ فِي الدَّلِيلِ بَدَلَ ثَلَاثَةٍ.",
+    "voice_en": "A classic trap: putting 2 in the index instead of 3.",
+    "caption_ar": "خطأ في الدليل",
+    "caption_en": "A wrong index",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-154",
+     "tm/out/3015/chapter_05/extras.json#q_001"
+    ]
+   },
+   {
+    "seconds": 4,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "نعوّض n || بالدليل نفسه"
+     },
+     {
+      "name": "accent",
+      "value": "بالدليل نفسه"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "نُعَوِّضُ المُتَغَيِّرَ إِنْ بِالدَّلِيلِ نَفْسِهِ.",
+    "voice_en": "We replace the variable n by the very same index.",
+    "caption_ar": "نعوّض n بالدليل",
+    "caption_en": "Replace n by the index",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-154",
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-01"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "u_3 = 3^2 - 1"
+     },
+     {
+      "name": "to",
+      "value": "u_3 = 8"
+     },
+     {
+      "name": "accent",
+      "value": "8"
+     }
+    ],
+    "voice_ar": "إِذَنِ الحَدُّ ذُو الدَّلِيلِ ثَلَاثَةٍ: ثَلَاثَةٌ تَرْبِيعٌ نَاقِصُ وَاحِدٍ يُسَاوِي ثَمَانِيَةً.",
+    "voice_en": "So the term with index 3: 3 squared minus 1 equals 8.",
+    "caption_ar": "3² − 1 = 8",
+    "caption_en": "3² − 1 = 8",
+    "source_ids": [
+     "tm/out/3015/chapter_05/extras.json#q_001"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "الحد التالي || من الحد السابق || خطوة بخطوة"
+     },
+     {
+      "name": "accent",
+      "value": "من الحد السابق"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "فِي العَلَاقَةِ التَّرَاجُعِيَّةِ، نُطَبِّقُ الدَّالَّةَ عَلَى الحَدِّ السَّابِقِ، خُطْوَةً بِخُطْوَةٍ.",
+    "voice_en": "In a recursive rule, we apply the function to the previous term, one step at a time.",
+    "caption_ar": "كل حد من سابقه",
+    "caption_en": "Each term from the previous one",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-154",
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "u_1 = \\frac{1}{2}(1) + 2"
+     },
+     {
+      "name": "to",
+      "value": "u_1 = \\frac{5}{2}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{5}{2}"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: يُو صِفْرٌ يُسَاوِي وَاحِدًا. نُطَبِّقُ القَاعِدَةَ: نِصْفُ وَاحِدٍ زَائِدُ اثْنَيْنِ يُسَاوِي خَمْسَةً عَلَى اثْنَيْنِ.",
+    "voice_en": "Example: u₀ = 1. We apply the rule: half of 1 plus 2 equals 5/2.",
+    "caption_ar": "u₁ = 5/2",
+    "caption_en": "u₁ = 5/2",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-01"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ، وَنَتَعَلَّمُ مَعًا خُطْوَةً بِخُطْوَةٍ.",
+   "voice_en": "Follow Fhemt, and we learn together step by step.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/misconceptions/math.json#MC-MATH-154",
+   "tm/brain/tm_ch05.json#skill_cards/M-SEQ-01",
+   "tm/out/3015/chapter_05/extras.json#q_001"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "u_3 = 3^2 - 1 equals 8",
+    "lhs": "3**2 - 1",
+    "rhs": "8",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong version with index 2 (2^2 - 1 = 3) does not give u_3 = 8",
+    "lhs": "2**2 - 1",
+    "rhs": "3**2 - 1",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "u_1 = (1/2)(1) + 2 equals 5/2",
+    "lhs": "Rational(1,2)*1 + 2",
+    "rhs": "Rational(5,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 62,
+  "est_seconds": 27,
+  "declared_seconds": 34,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "u_3 = 3^2 - 1 equals 8",
+    "lhs": "3**2 - 1",
+    "rhs": "8",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "8",
+     "rhs": "8"
+    }
+   },
+   {
+    "claim_en": "The wrong version with index 2 (2^2 - 1 = 3) does not give u_3 = 8",
+    "lhs": "2**2 - 1",
+    "rhs": "3**2 - 1",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 5)",
+     "lhs": "3",
+     "rhs": "8"
+    }
+   },
+   {
+    "claim_en": "u_1 = (1/2)(1) + 2 equals 5/2",
+    "lhs": "Rational(1,2)*1 + 2",
+    "rhs": "Rational(5,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5/2",
+     "rhs": "5/2"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2818,
+  "output_tokens": 5948,
+  "output_tokens_details": {
+   "thinking_tokens": 3435
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.03321,
+ "batch_price": true
+}

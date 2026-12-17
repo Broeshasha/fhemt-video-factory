@@ -1,0 +1,422 @@
+{
+ "id": "KEY-3003-C-EST-08",
+ "job": {
+  "id": "KEY-3003-C-EST-08",
+  "kind": "key_idea",
+  "subject": "chem",
+  "batch": "v2/chem_ch03",
+  "module": "3003",
+  "chapter": "chapter_03",
+  "also_modules": [
+   "3013"
+  ],
+  "skill": "C-EST-08",
+  "bac_count": 3,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "notebook"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "مراقبة السرعة والمردود",
+   "en": "Controlling rate and yield"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "notebook"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "Q_{r,i} = K"
+    },
+    {
+     "name": "to",
+     "value": "Q_{r,i} > K"
+    },
+    {
+     "name": "accent",
+     "value": ">"
+    }
+   ],
+   "voice_ar": "مَاذَا يَحْدُثُ لِلتَّوَازُنِ عِنْدَمَا نُضِيفُ المَاءَ؟",
+   "voice_en": "What happens to the equilibrium when we add water?",
+   "caption_ar": "ماذا لو أضفنا الماء؟",
+   "caption_en": "What if we add water?",
+   "source_ids": [
+    "v2/brain/chem_ch03.json#skill_cards/C-EST-08"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "الحرارة والوسيط: يسرعان فقط || المردود يبقى ثابتا"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: الحَرَارَةُ وَالوَسِيطُ يُسَرِّعَانِ التَّفَاعُلَ فَقَطْ. أَمَّا المَرْدُودُ فَيَبْقَى ثَابِتًا.",
+    "voice_en": "Remember: heat and a catalyst only speed up the reaction. The yield stays the same.",
+    "caption_ar": "يسرعان فقط، المردود ثابت",
+    "caption_en": "They only speed up; yield is the same",
+    "source_ids": [
+     "v2/brain/chem_ch03.json#skill_cards/C-EST-08"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "Q_{r,i} = K"
+     },
+     {
+      "name": "to",
+      "value": "Q_{r,i} < K"
+     },
+     {
+      "name": "accent",
+      "value": "<"
+     }
+    ],
+    "voice_ar": "زِيَادَةُ مُتَفَاعِلٍ أَوْ نَزْعُ نَاتِجٍ تَجْعَلُ كِيو إِرْ إِي أَصْغَرَ تَمَامًا مِنْ كَا. فَتَحْدُثُ أَسْتَرَةٌ.",
+    "voice_en": "Adding a reactant or removing a product makes Qr,i smaller than K. So esterification happens.",
+    "caption_ar": "نزع ناتج: أسترة",
+    "caption_en": "Removing a product: esterification",
+    "source_ids": [
+     "v2/brain/chem_ch03.json#skill_cards/C-EST-08",
+     "v2/brain/misconceptions/chem.json#MC-CHEM-077"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "إضافة الماء ترفع مردود الأسترة"
+     },
+     {
+      "name": "right",
+      "value": "إضافة الماء: \\(Q_r > K\\) ← إماهة"
+     },
+     {
+      "name": "cross_out",
+      "value": "ترفع مردود الأسترة"
+     },
+     {
+      "name": "fix",
+      "value": "إماهة"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: إِضَافَةُ المَاءِ لَا تَرْفَعُ مَرْدُودَ الأَسْتَرَةِ. هِيَ تَجْعَلُ كِيو إِرْ أَكْبَرَ مِنْ كَا، فَتَحْدُثُ إِمَاهَةٌ.",
+    "voice_en": "A classic trap: adding water does not raise the esterification yield. It makes Qr bigger than K, so hydrolysis happens.",
+    "caption_ar": "الماء يعطي إماهة لا أسترة",
+    "caption_en": "Water gives hydrolysis, not esterification",
+    "source_ids": [
+     "v2/brain/misconceptions/chem.json#MC-CHEM-077"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "K = 4 || حمض 0,1 mol ، كحول 0,1 mol || أستر 0,2 mol ، ماء 0,2 mol || نضيف 0,2 mol من الماء"
+     }
+    ],
+    "voice_ar": "لِنَنْظُرْ إِلَى مِثَالٍ. ثَابِتُ التَّوَازُنِ كَا يُسَاوِي أَرْبَعَةً. الحَمْضُ وَالكُحُولُ صِفْرٌ فَاصِلٌ وَاحِدٌ، وَالأَسْتَرُ وَالمَاءُ صِفْرٌ فَاصِلٌ اثْنَانِ.",
+    "voice_en": "Let's look at an example. The equilibrium constant K equals 4. Acid and alcohol are 0.1, ester and water are 0.2.",
+    "caption_ar": "مثال: توازن K = 4",
+    "caption_en": "Example: equilibrium, K = 4",
+    "source_ids": [
+     "v2/brain/chem_ch03.json#skill_cards/C-EST-08"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "Q_{r,i} = \\frac{0.2 \\times 0.4}{0.1 \\times 0.1}"
+     },
+     {
+      "name": "to",
+      "value": "Q_{r,i} = 8"
+     },
+     {
+      "name": "accent",
+      "value": "8"
+     }
+    ],
+    "voice_ar": "لِنَحْسُبْ. نُضِيفُ صِفْرًا فَاصِلًا اثْنَيْنِ مِنَ المَاءِ، فَيَصِيرُ المَاءُ صِفْرًا فَاصِلًا أَرْبَعَةً. كِيو إِرْ إِي يُسَاوِي ثَمَانِيَةً.",
+    "voice_en": "Let's compute. We add 0.2 of water, so the water becomes 0.4. Qr,i equals 8.",
+    "caption_ar": "Q يساوي 8",
+    "caption_en": "Q equals 8",
+    "source_ids": [
+     "v2/brain/chem_ch03.json#skill_cards/C-EST-08"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "notebook.highlighter",
+    "params": [
+     {
+      "name": "text",
+      "value": "\\(Q_{r,i} = 8 > K = 4\\): الاتجاه غير المباشر"
+     },
+     {
+      "name": "highlight",
+      "value": "الاتجاه غير المباشر"
+     }
+    ],
+    "voice_ar": "ثَمَانِيَةٌ أَكْبَرُ تَمَامًا مِنْ أَرْبَعَةٍ. إِذَنِ الِاتِّجَاهُ غَيْرُ المُبَاشِرِ: إِمَاهَةٌ.",
+    "voice_en": "Eight is greater than four. So the reverse direction: hydrolysis.",
+    "caption_ar": "الاتجاه غير المباشر: إماهة",
+    "caption_en": "Reverse direction: hydrolysis",
+    "source_ids": [
+     "v2/brain/chem_ch03.json#skill_cards/C-EST-08"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "Q_{r,i} < K"
+     },
+     {
+      "name": "to",
+      "value": "Q_{r,i} > K"
+     },
+     {
+      "name": "accent",
+      "value": ">"
+     }
+    ],
+    "voice_ar": "نَزْعُ نَاتِجٍ أَوْ زِيَادَةُ مُتَفَاعِلٍ: أَسْتَرَةٌ. إِضَافَةُ نَاتِجٍ: إِمَاهَةٌ.",
+    "voice_en": "Removing a product or adding a reactant: esterification. Adding a product: hydrolysis.",
+    "caption_ar": "أسترة أو إماهة",
+    "caption_en": "Esterification or hydrolysis",
+    "source_ids": [
+     "v2/brain/misconceptions/chem.json#MC-CHEM-077"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "قارنوا \\(Q_{r,i}\\) بـ K بعد التغيير"
+     },
+     {
+      "name": "color",
+      "value": "amber"
+     }
+    ],
+    "voice_ar": "بَعْدَ كُلِّ تَغْيِيرٍ، احْسُبُوا كِيو إِرْ إِي، ثُمَّ قَارِنُوهُ بِكَا.",
+    "voice_en": "After every change, compute Qr,i, then compare it with K.",
+    "caption_ar": "احسبوا Q ثم قارنوه بـ K",
+    "caption_en": "Compute Q, then compare with K",
+    "source_ids": [
+     "v2/brain/chem_ch03.json#skill_cards/C-EST-08"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "3 أسئلة منقطة في فهرسنا للبكالوريا || في سنتين مختلفتين (2013-2017)"
+     }
+    ],
+    "voice_ar": "فِي فَهْرَسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ، ثَلَاثَةُ أَسْئِلَةٍ مُنَقَّطَةٍ تَسْتَعْمِلُ هَذِهِ المَهَارَةَ، فِي سَنَتَيْنِ مُخْتَلِفَتَيْنِ.",
+    "voice_en": "In our index of real bac papers, three scored questions use this skill, in two different years.",
+    "caption_ar": "3 أسئلة في فهرس البكالوريا",
+    "caption_en": "3 questions in the bac index",
+    "source_ids": [
+     "v2/brain/chem/bac_steps.json#3003/count/C-EST-08"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة في تطبيق فهمت"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "v2/brain/chem_ch03.json#skill_cards/C-EST-08"
+   ]
+  },
+  "source_ids": [
+   "v2/out/3003/chapter_03/source.json#chapter.title",
+   "v2/brain/chem_ch03.json#skill_cards/C-EST-08",
+   "v2/brain/misconceptions/chem.json#MC-CHEM-077",
+   "v2/brain/chem/bac_steps.json#3003/count/C-EST-08"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "At equilibrium Q = (0.2*0.2)/(0.1*0.1) = 4 = K",
+    "lhs": "(Rational(2,10)*Rational(2,10))/(Rational(1,10)*Rational(1,10))",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Water after adding 0.2 mol to 0.2 mol is 0.4 mol",
+    "lhs": "Rational(2,10)+Rational(2,10)",
+    "rhs": "Rational(4,10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Qr,i after adding water = (0.2*0.4)/(0.1*0.1) = 8",
+    "lhs": "(Rational(2,10)*Rational(4,10))/(Rational(1,10)*Rational(1,10))",
+    "rhs": "8",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Qr,i = 8 is not equal to K = 4 (so the system evolves; 8 > 4 gives the reverse direction)",
+    "lhs": "8",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "No real bac item or figure from the pack was used.",
+   "The reading of Qr,i aloud as letters (كِيو إِرْ إِي) and K as «كَا» follows the French-letter convention of the pronunciation file; needs native check.",
+   "The pack gives no name for Qr,i in Arabic, so none was used."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 133,
+  "est_seconds": 58,
+  "declared_seconds": 72,
+  "styles_used": [
+   "math_motion",
+   "notebook",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "At equilibrium Q = (0.2*0.2)/(0.1*0.1) = 4 = K",
+    "lhs": "(Rational(2,10)*Rational(2,10))/(Rational(1,10)*Rational(1,10))",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4",
+     "rhs": "4"
+    }
+   },
+   {
+    "claim_en": "Water after adding 0.2 mol to 0.2 mol is 0.4 mol",
+    "lhs": "Rational(2,10)+Rational(2,10)",
+    "rhs": "Rational(4,10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2/5",
+     "rhs": "2/5"
+    }
+   },
+   {
+    "claim_en": "Qr,i after adding water = (0.2*0.4)/(0.1*0.1) = 8",
+    "lhs": "(Rational(2,10)*Rational(4,10))/(Rational(1,10)*Rational(1,10))",
+    "rhs": "8",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "8",
+     "rhs": "8"
+    }
+   },
+   {
+    "claim_en": "Qr,i = 8 is not equal to K = 4 (so the system evolves; 8 > 4 gives the reverse direction)",
+    "lhs": "8",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 4)",
+     "lhs": "8",
+     "rhs": "4"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3391,
+  "output_tokens": 14559,
+  "output_tokens_details": {
+   "thinking_tokens": 10293
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.076838,
+ "batch_price": true
+}

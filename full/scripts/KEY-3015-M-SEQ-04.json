@@ -1,0 +1,443 @@
+{
+ "id": "KEY-3015-M-SEQ-04",
+ "job": {
+  "id": "KEY-3015-M-SEQ-04",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch05",
+  "module": "3015",
+  "chapter": "chapter_05",
+  "also_modules": [],
+  "skill": "M-SEQ-04",
+  "bac_count": 14,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "اتجاه تغير متتالية",
+   "en": "Direction of variation of a sequence"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "u_{n+1} = \\frac{1}{2}u_n + \\frac{1}{3}"
+    },
+    {
+     "name": "to",
+     "value": "u_{n+1} - u_n = -\\frac{1}{2}\\left(u_n - \\frac{2}{3}\\right)"
+    },
+    {
+     "name": "accent",
+     "value": "u_{n+1} - u_n"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَعْرِفُ أَنَّ مُتَتَالِيَةً مَا تَتَنَاقَصُ؟",
+   "voice_en": "How do we know that a sequence is decreasing?",
+   "caption_ar": "كيف نعرف اتجاه التغير؟",
+   "caption_en": "How do we know the direction?",
+   "source_ids": [
+    "tm/brain/tm_ch05.json#skill_cards/M-SEQ-04"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "f متزايدة إذن (uₙ) متزايدة"
+     },
+     {
+      "name": "right",
+      "value": "ندرس إشارة uₙ₊₁ − uₙ"
+     },
+     {
+      "name": "cross_out",
+      "value": "إذن (uₙ) متزايدة"
+     },
+     {
+      "name": "fix",
+      "value": "إشارة uₙ₊₁ − uₙ"
+     }
+    ],
+    "voice_ar": "كَوْنُ الدَّالَّةِ مُتَزَايِدَةً لَا يَكْفِي. نَدْرُسُ إِشَارَةَ الفَرْقِ يُو إِنْ زَائِدُ وَاحِدٍ نَاقِصِ يُو إِنْ.",
+    "voice_en": "An increasing function is not enough. We study the sign of the difference u(n+1) minus u(n).",
+    "caption_ar": "الدالة المتزايدة لا تكفي",
+    "caption_en": "An increasing function is not enough",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-156",
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-04"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "uₙ₊₁ = (1/2)uₙ + 1/3 و uₙ > 2/3 لكل n"
+     },
+     {
+      "name": "circle",
+      "value": "uₙ > 2/3"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: يُو إِنْ زَائِدُ وَاحِدٍ يُسَاوِي نِصْفَ يُو إِنْ زَائِدَ ثُلُثٍ، وَيُو إِنْ أَكْبَرُ مِنْ ثُلُثَيْنِ.",
+    "voice_en": "Example: u(n+1) equals half of u(n) plus a third, and u(n) is greater than two thirds.",
+    "caption_ar": "مثال: ادرس اتجاه التغير",
+    "caption_en": "Example: study the direction",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "u_{n+1} - u_n = \\frac{1}{2}u_n + \\frac{1}{3} - u_n"
+     },
+     {
+      "name": "term",
+      "value": "u_n"
+     },
+     {
+      "name": "direction",
+      "value": "down"
+     },
+     {
+      "name": "result",
+      "value": "-\\frac{1}{2}u_n + \\frac{1}{3}"
+     }
+    ],
+    "voice_ar": "نَحْسُبُ الفَرْقَ: نِصْفُ يُو إِنْ زَائِدُ ثُلُثٍ نَاقِصُ يُو إِنْ، فَيُصْبِحُ سَالِبَ نِصْفِ يُو إِنْ زَائِدَ ثُلُثٍ.",
+    "voice_en": "We compute the difference: half u(n) plus a third minus u(n), which becomes minus half u(n) plus a third.",
+    "caption_ar": "نحسب الفرق",
+    "caption_en": "We compute the difference",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-04"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "-\\frac{1}{2}u_n + \\frac{1}{3}"
+     },
+     {
+      "name": "to",
+      "value": "-\\frac{1}{2}\\left(u_n - \\frac{2}{3}\\right)"
+     },
+     {
+      "name": "accent",
+      "value": "u_n - \\frac{2}{3}"
+     }
+    ],
+    "voice_ar": "نُخْرِجُ العَامِلَ المُشْتَرَكَ: سَالِبُ نِصْفٍ فِي يُو إِنْ نَاقِصِ ثُلُثَيْنِ.",
+    "voice_en": "We factor: minus a half times (u(n) minus two thirds).",
+    "caption_ar": "نحلل إلى جداء عوامل",
+    "caption_en": "We factor into a product",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-04"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "uₙ − 2/3 > 0 إذن الفرق > 0"
+     },
+     {
+      "name": "right",
+      "value": "uₙ − 2/3 > 0 إذن الفرق < 0"
+     },
+     {
+      "name": "cross_out",
+      "value": "الفرق > 0"
+     },
+     {
+      "name": "fix",
+      "value": "الفرق < 0"
+     }
+    ],
+    "voice_ar": "يُو إِنْ نَاقِصُ ثُلُثَيْنِ مُوجَبٌ، وَالعَامِلُ الآخَرُ سَالِبٌ. إِذَنِ الفَرْقُ سَالِبٌ: المُتَتَالِيَةُ مُتَنَاقِصَةٌ تَمَامًا.",
+    "voice_en": "u(n) minus two thirds is positive and the other factor is negative. So the difference is negative: the sequence is strictly decreasing.",
+    "caption_ar": "الفرق سالب: متناقصة تماما",
+    "caption_en": "Negative difference: strictly decreasing",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-04",
+     "tm/brain/misconceptions/math.json#MC-MATH-163"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2025 (جوان) - تقني رياضي - الموضوع 1 - التمرين 2"
+     },
+     {
+      "name": "question",
+      "value": "u₀ = e² و uₙ₊₁ = 2√uₙ. معطى: 4 < uₙ ≤ e². ادرس اتجاه تغير (uₙ)"
+     }
+    ],
+    "voice_ar": "سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، تِقْنِيٌّ رِيَاضِيٌّ، سَنَةَ أَلْفَيْنِ وَخَمْسَةٍ وَعِشْرِينَ. ادْرُسُوا اتِّجَاهَ التَّغَيُّرِ.",
+    "voice_en": "A real bac question, Technical Maths, year 2025. Study the direction of variation.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "tm/out/3015/chapter_05/practice.json#tp_02"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "u_{n+1} - u_n = 2\\sqrt{u_n} - u_n"
+     },
+     {
+      "name": "to",
+      "value": "u_{n+1} - u_n = \\sqrt{u_n}\\left(2 - \\sqrt{u_n}\\right)"
+     },
+     {
+      "name": "accent",
+      "value": "2 - \\sqrt{u_n}"
+     }
+    ],
+    "voice_ar": "نَكْتُبُ الفَرْقَ جُدَاءً: جَذْرُ يُو إِنْ فِي اثْنَيْنِ نَاقِصِ جَذْرِ يُو إِنْ.",
+    "voice_en": "We write the difference as a product: root of u(n) times (two minus root of u(n)).",
+    "caption_ar": "الفرق جداء عاملين",
+    "caption_en": "The difference as a product",
+    "source_ids": [
+     "tm/out/3015/chapter_05/practice.json#tp_02"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال 1جـ"
+     },
+     {
+      "name": "points",
+      "value": "0.5"
+     }
+    ],
+    "voice_ar": "وَلِأَنَّ يُو إِنْ أَكْبَرُ مِنْ أَرْبَعَةٍ، جَذْرُهُ أَكْبَرُ مِنِ اثْنَيْنِ، فَالفَرْقُ سَالِبٌ. هَذِهِ الإِجَابَةُ بِنِصْفِ نُقْطَةٍ.",
+    "voice_en": "Since u(n) is greater than four, its root is greater than two, so the difference is negative. This answer is worth half a point.",
+    "caption_ar": "نصف نقطة",
+    "caption_en": "Half a point",
+    "source_ids": [
+     "tm/out/3015/chapter_05/practice.json#tp_02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "14 سؤالا منقطا في فهرسنا، 2018-2026، في 7 سنوات مختلفة"
+     },
+     {
+      "name": "circle",
+      "value": "14 سؤالا منقطا"
+     }
+    ],
+    "voice_ar": "نَجِدُ فِي فِهْرِسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ لِلتِّقْنِيِّ الرِّيَاضِيِّ أَرْبَعَةَ عَشَرَ سُؤَالًا مُنَقَّطًا فِي هَذِهِ المَهَارَةِ، مِنْ سَبْعِ سَنَوَاتٍ مُخْتَلِفَةٍ.",
+    "voice_en": "In our index of real bac papers for Technical Maths there are fourteen scored questions on this skill, from seven different years.",
+    "caption_ar": "14 سؤالا منقطا في الفهرس",
+    "caption_en": "14 scored questions in the index",
+    "source_ids": [
+     "tm/brain/math/bac_steps.json#3015/count/M-SEQ-04"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3015/chapter_05/source.json#chapter.title",
+   "tm/brain/tm_ch05.json#skill_cards/M-SEQ-04",
+   "tm/brain/misconceptions/math.json#MC-MATH-156",
+   "tm/brain/misconceptions/math.json#MC-MATH-163",
+   "tm/out/3015/chapter_05/practice.json#tp_02",
+   "tm/brain/math/bac_steps.json#3015/count/M-SEQ-04"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Worked example: u_{n+1} - u_n with u_{n+1} = u_n/2 + 1/3 equals -(1/2)(u_n - 2/3)",
+    "lhs": "Rational(1,2)*un + Rational(1,3) - un",
+    "rhs": "-Rational(1,2)*(un - Rational(2,3))",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The difference simplifies to -(1/2)u_n + 1/3",
+    "lhs": "Rational(1,2)*un + Rational(1,3) - un",
+    "rhs": "-Rational(1,2)*un + Rational(1,3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Factoring: -(1/2)u_n + 1/3 = -(1/2)(u_n - 2/3)",
+    "lhs": "-Rational(1,2)*un + Rational(1,3)",
+    "rhs": "-Rational(1,2)*(un - Rational(2,3))",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2025: for u_{n+1} = 2 sqrt(u_n), the difference 2 sqrt(u_n) - u_n equals sqrt(u_n)(2 - sqrt(u_n))",
+    "lhs": "2*sqrt(un) - un",
+    "rhs": "sqrt(un)*(2 - sqrt(un))",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 6 bac_paper.exam_sheet.header 59 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 145,
+  "est_seconds": 63,
+  "declared_seconds": 70,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Worked example: u_{n+1} - u_n with u_{n+1} = u_n/2 + 1/3 equals -(1/2)(u_n - 2/3)",
+    "lhs": "Rational(1,2)*un + Rational(1,3) - un",
+    "rhs": "-Rational(1,2)*(un - Rational(2,3))",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/3 - un/2",
+     "rhs": "1/3 - un/2"
+    }
+   },
+   {
+    "claim_en": "The difference simplifies to -(1/2)u_n + 1/3",
+    "lhs": "Rational(1,2)*un + Rational(1,3) - un",
+    "rhs": "-Rational(1,2)*un + Rational(1,3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/3 - un/2",
+     "rhs": "1/3 - un/2"
+    }
+   },
+   {
+    "claim_en": "Factoring: -(1/2)u_n + 1/3 = -(1/2)(u_n - 2/3)",
+    "lhs": "-Rational(1,2)*un + Rational(1,3)",
+    "rhs": "-Rational(1,2)*(un - Rational(2,3))",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/3 - un/2",
+     "rhs": "1/3 - un/2"
+    }
+   },
+   {
+    "claim_en": "Bac 2025: for u_{n+1} = 2 sqrt(u_n), the difference 2 sqrt(u_n) - u_n equals sqrt(u_n)(2 - sqrt(u_n))",
+    "lhs": "2*sqrt(un) - un",
+    "rhs": "sqrt(un)*(2 - sqrt(un))",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*sqrt(un) - un",
+     "rhs": "sqrt(un)*(2 - sqrt(un))"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4468,
+  "output_tokens": 16776,
+  "output_tokens_details": {
+   "thinking_tokens": 12126
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.089,
+ "batch_price": true
+}

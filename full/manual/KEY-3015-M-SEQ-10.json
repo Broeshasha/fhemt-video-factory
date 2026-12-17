@@ -1,0 +1,271 @@
+{
+ "title": {
+  "ar": "المتتاليتان المتجاورتان",
+  "en": "Adjacent sequences"
+ },
+ "skin": "light_paper",
+ "styles": [
+  "math_motion",
+  "wrong_right",
+  "notebook"
+ ],
+ "hook": {
+  "seconds": 4,
+  "template": "math_motion.equation_morph",
+  "params": [
+   {
+    "name": "from",
+    "value": "v_n-u_n"
+   },
+   {
+    "name": "to",
+    "value": "\\lim_{n \\to +\\infty}(v_n-u_n)=0"
+   },
+   {
+    "name": "accent",
+    "value": "=0"
+   }
+  ],
+  "voice_ar": "مَتَى تَكُونُ مُتَتَالِيَتَانِ مُتَجَاوِرَتَيْنِ؟ لِنَرَ ذَلِكَ فِي مِثَالٍ خُطْوَةً خُطْوَةً.",
+  "voice_en": "When are two sequences adjacent? Let's see it in an example, step by step.",
+  "caption_ar": "متى تكون المتتاليتان متجاورتين؟",
+  "caption_en": "When are two sequences adjacent?",
+  "source_ids": [
+   "tm/brain/tm_ch05.json#skill_cards/M-SEQ-10"
+  ]
+ },
+ "scenes": [
+  {
+   "seconds": 8,
+   "template": "notebook.handwritten_note",
+   "params": [
+    {
+     "name": "lines",
+     "value": "الأولى متزايدة || الثانية متناقصة || lim(uₙ − vₙ) = 0"
+    }
+   ],
+   "voice_ar": "تَكُونُ المُتَتَالِيَتَانِ مُتَجَاوِرَتَيْنِ بِثَلَاثَةِ شُرُوطٍ: إِحْدَاهُمَا مُتَزَايِدَةٌ، وَالأُخْرَى مُتَنَاقِصَةٌ، وَالفَرْقُ بَيْنَهُمَا يَؤُولُ إِلَى صِفْرٍ.",
+   "voice_en": "Two sequences are adjacent with three conditions: one is increasing, the other decreasing, and the difference between them tends to zero.",
+   "caption_ar": "ثلاثة شروط للتجاور",
+   "caption_en": "Three conditions for adjacency",
+   "source_ids": [
+    "tm/brain/tm_ch05.json#skill_cards/M-SEQ-10"
+   ]
+  },
+  {
+   "seconds": 8,
+   "template": "math_motion.term_cancel",
+   "params": [
+    {
+     "name": "expr",
+     "value": "(\\frac{1}{2}v_n+1)-(\\frac{1}{2}u_n+1)"
+    },
+    {
+     "name": "cancel",
+     "value": "+1 || -1"
+    },
+    {
+     "name": "result",
+     "value": "\\frac{1}{2}(v_n-u_n)"
+    }
+   ],
+   "voice_ar": "فِي المِثَالِ، كُلُّ حَدٍّ يُسَاوِي نِصْفَ سَابِقِهِ زَائِدَ وَاحِدٍ. فَعِنْدَ الطَّرْحِ يَخْتَفِي العَدَدُ وَاحِدٌ، وَيَبْقَى نِصْفُ الفَرْقِ.",
+   "voice_en": "In the example, each term equals half the previous one plus one. When subtracting, the number one disappears and half the difference remains.",
+   "caption_ar": "نحسب الفرق بين الحدين",
+   "caption_en": "We compute the difference of the terms",
+   "source_ids": [
+    "tm/brain/tm_ch05.json#skill_cards/M-SEQ-10"
+   ]
+  },
+  {
+   "seconds": 7,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "v_n-u_n=4\\left(\\frac{1}{2}\\right)^n"
+    },
+    {
+     "name": "to",
+     "value": "\\lim_{n \\to +\\infty}4\\left(\\frac{1}{2}\\right)^n=0"
+    },
+    {
+     "name": "accent",
+     "value": "=0"
+    }
+   ],
+   "voice_ar": "إِذَنِ الفَرْقُ بَيْنَ الحَدَّيْنِ يُسَاوِي أَرْبَعَةً فِي نِصْفٍ أُسْ إِنْ، وَنِهَايَتُهُ صِفْرٌ.",
+   "voice_en": "So the difference between the terms equals four times one half to the power n, and its limit is zero.",
+   "caption_ar": "الفرق يؤول إلى الصفر",
+   "caption_en": "The difference tends to zero",
+   "source_ids": [
+    "tm/brain/tm_ch05.json#skill_cards/M-SEQ-10"
+   ]
+  },
+  {
+   "seconds": 7,
+   "template": "notebook.sticky_note",
+   "params": [
+    {
+     "name": "text",
+     "value": "متزايدة + متناقصة + الفرق → 0: متجاورتان"
+    },
+    {
+     "name": "color",
+     "value": "amber"
+    }
+   ],
+   "voice_ar": "إِحْدَاهُمَا مُتَزَايِدَةٌ وَالأُخْرَى مُتَنَاقِصَةٌ، وَالفَرْقُ يَؤُولُ إِلَى صِفْرٍ. إِذَنْ هُمَا مُتَجَاوِرَتَانِ.",
+   "voice_en": "One is increasing, the other decreasing, and the difference tends to zero. So they are adjacent.",
+   "caption_ar": "إذن هما متجاورتان",
+   "caption_en": "So they are adjacent",
+   "source_ids": [
+    "tm/brain/tm_ch05.json#skill_cards/M-SEQ-10"
+   ]
+  },
+  {
+   "seconds": 8,
+   "template": "math_motion.term_slide",
+   "params": [
+    {
+     "name": "expr",
+     "value": "\\ell=\\frac{1}{2}\\ell+1"
+    },
+    {
+     "name": "term",
+     "value": "\\frac{1}{2}\\ell"
+    },
+    {
+     "name": "direction",
+     "value": "left"
+    },
+    {
+     "name": "result",
+     "value": "\\ell=2"
+    }
+   ],
+   "voice_ar": "الآنَ نُمَرِّرُ العَلَاقَةَ إِلَى النِّهَايَةِ: النِّهَايَةُ تُسَاوِي نِصْفَ النِّهَايَةِ زَائِدَ وَاحِدٍ، فَالنِّهَايَةُ المُشْتَرَكَةُ تُسَاوِي اثْنَيْنِ.",
+   "voice_en": "Now we pass the relation to the limit: the limit equals half the limit plus one, so the common limit equals two.",
+   "caption_ar": "النهاية المشتركة تساوي 2",
+   "caption_en": "The common limit equals 2",
+   "source_ids": [
+    "tm/brain/tm_ch05.json#skill_cards/M-SEQ-10",
+    "tm/brain/misconceptions/math.json#MC-MATH-181"
+   ]
+  },
+  {
+   "seconds": 8,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "المتزايدة فوق λ: uₙ ≥ λ ≥ vₙ"
+    },
+    {
+     "name": "right",
+     "value": "المتزايدة تحت λ: uₙ ≤ λ ≤ vₙ"
+    },
+    {
+     "name": "cross_out",
+     "value": "uₙ ≥ λ ≥ vₙ"
+    },
+    {
+     "name": "fix",
+     "value": "uₙ ≤ λ ≤ vₙ"
+    }
+   ],
+   "voice_ar": "انْتَبِهُوا لِفَخٍّ كَلَاسِيكِيٍّ: المُتَزَايِدَةُ تَبْقَى أَصْغَرَ مِنْ لَامْدَا، وَالمُتَنَاقِصَةُ تَبْقَى أَكْبَرَ مِنْهَا.",
+   "voice_en": "Watch out for a classic trap: the increasing sequence stays smaller than lambda, and the decreasing one stays larger than it.",
+   "caption_ar": "فخ كلاسيكي: جهة النهاية",
+   "caption_en": "A classic trap: the side of the limit",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-180"
+   ]
+  },
+  {
+   "seconds": 8,
+   "template": "notebook.highlighter",
+   "params": [
+    {
+     "name": "text",
+     "value": "تحقق من الشروط الثلاثة ثم مرّر العلاقة إلى النهاية"
+    },
+    {
+     "name": "highlight",
+     "value": "الشروط الثلاثة"
+    }
+   ],
+   "voice_ar": "لِنُلَخِّصْ: تَحَقَّقُوا مِنَ الشُّرُوطِ الثَّلَاثَةِ أَوَّلًا، ثُمَّ مَرِّرُوا العَلَاقَةَ إِلَى النِّهَايَةِ لِتَجِدُوا القِيمَةَ المُشْتَرَكَةَ.",
+   "voice_en": "Let's sum up: check the three conditions first, then pass the relation to the limit to find the common value.",
+   "caption_ar": "تحققوا من الشروط الثلاثة",
+   "caption_en": "Check the three conditions",
+   "source_ids": [
+    "tm/brain/tm_ch05.json#skill_cards/M-SEQ-10"
+   ]
+  }
+ ],
+ "end_card": {
+  "seconds": 4,
+  "template": "universal.end_card",
+  "params": [
+   {
+    "name": "cta",
+    "value": "try_3_questions"
+   },
+   {
+    "name": "line",
+    "value": "جرّبوا ثلاثة أسئلة"
+   }
+  ],
+  "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+  "voice_en": "Now try three questions in the Fhemt app.",
+  "caption_ar": "جرّبوا ثلاثة أسئلة",
+  "caption_en": "Try three questions",
+  "source_ids": []
+ },
+ "source_ids": [
+  "tm/out/3015/chapter_05/source.json#chapter.title",
+  "tm/brain/tm_ch05.json#skill_cards/M-SEQ-10",
+  "tm/brain/misconceptions/math.json#MC-MATH-180",
+  "tm/brain/misconceptions/math.json#MC-MATH-181"
+ ],
+ "math_checks": [
+  {
+   "claim_en": "Difference of next terms equals half the difference: (v/2+1)-(u/2+1) = (1/2)(v-u)",
+   "lhs": "(w/2+1)-(U/2+1)",
+   "rhs": "Rational(1,2)*(w-U)",
+   "assume_positive": false,
+   "expect": "equal",
+   "tolerance": 0
+  },
+  {
+   "claim_en": "v_0 - u_0 = 4 matches 4(1/2)^0",
+   "lhs": "4-0",
+   "rhs": "4*Rational(1,2)**0",
+   "assume_positive": false,
+   "expect": "equal",
+   "tolerance": 0
+  },
+  {
+   "claim_en": "The limit of 4(1/2)^n is 0",
+   "lhs": "limit(4*Rational(1,2)**n, n, oo)",
+   "rhs": "0",
+   "assume_positive": false,
+   "expect": "equal",
+   "tolerance": 0
+  },
+  {
+   "claim_en": "The fixed point l = 2 satisfies l = l/2 + 1",
+   "lhs": "2",
+   "rhs": "Rational(1,2)*2+1",
+   "assume_positive": false,
+   "expect": "equal",
+   "tolerance": 0
+  }
+ ],
+ "not_sourced": [
+  "The pack's bac_fact says 0 scored questions use this skill, so no bac count or real bac item was used.",
+  "The monotonicity of the two sequences is given in the problem statement and is not proven in the video."
+ ],
+ "job_id": "KEY-3015-M-SEQ-10"
+}

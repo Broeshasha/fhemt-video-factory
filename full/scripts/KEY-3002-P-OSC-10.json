@@ -1,0 +1,475 @@
+{
+ "id": "KEY-3002-P-OSC-10",
+ "job": {
+  "id": "KEY-3002-P-OSC-10",
+  "kind": "key_idea",
+  "subject": "phy",
+  "batch": "v2/phy_ch04",
+  "module": "3002",
+  "chapter": "chapter_04",
+  "also_modules": [
+   "3012"
+  ],
+  "skill": "P-OSC-10",
+  "bac_count": 7,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "whiteboard"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "التماثل ميكانيك-كهرباء",
+   "en": "Mechanical-electric analogy"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "whiteboard"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "m x'' + k x = 0"
+    },
+    {
+     "name": "to",
+     "value": "L q'' + \\frac{q}{C} = 0"
+    },
+    {
+     "name": "accent",
+     "value": "\\frac{q}{C}"
+    }
+   ],
+   "voice_ar": "هَلْ تَعْرِفُونَ لِمَاذَا يُشْبِهُ النَّوَّاسُ المَرِنُ الدَّارَةَ الكَهْرَبَائِيَّةَ؟ لِنَرَ مَعًا.",
+   "voice_en": "Do you know why the spring pendulum looks like the electric circuit? Let's see together.",
+   "caption_ar": "معادلتان متشابهتان",
+   "caption_en": "Two similar equations",
+   "source_ids": [
+    "v2/brain/phy_ch04.json#skill_cards/P-OSC-10"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "الكتلة (العطالة) تقابل الذاتية"
+     },
+     {
+      "name": "highlight",
+      "value": "الذاتية"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "فِي هَذَا التَّمَاثُلِ، الكُتْلَةُ، أَيِ العَطَالَةُ، تُقَابِلُ الذَّاتِيَّةَ.",
+    "voice_en": "In this analogy, the mass (inertia) matches the inductance.",
+    "caption_ar": "الكتلة تقابل الذاتية",
+    "caption_en": "Mass matches inductance",
+    "source_ids": [
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-10"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3002/chapter_04/svg/ch04_rlc_circuit.svg"
+     },
+     {
+      "name": "labels",
+      "value": "الشحنة q || شدة التيار i || الذاتية L"
+     },
+     {
+      "name": "accent_label",
+      "value": "الذاتية L"
+     }
+    ],
+    "voice_ar": "وَالمَوْضِعُ يُقَابِلُ الشِّحْنَةَ، وَالسُّرْعَةُ تُقَابِلُ شِدَّةَ التَّيَّارِ.",
+    "voice_en": "Position matches charge, and speed matches current.",
+    "caption_ar": "الموضع ↔ الشحنة",
+    "caption_en": "Position ↔ charge",
+    "source_ids": [
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-10",
+     "v2/out/3002/chapter_04/svg/ch04_rlc_circuit.svg"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "k تقابل مقلوب السعة 1/C"
+     },
+     {
+      "name": "highlight",
+      "value": "1/C"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "وَالثَّابِتُ كَا يُقَابِلُ مَقْلُوبَ السَّعَةِ، وَالِاحْتِكَاكُ يُقَابِلُ المُقَاوَمَةَ.",
+    "voice_en": "The constant k matches the inverse of the capacitance, and friction matches resistance.",
+    "caption_ar": "k تقابل 1/C",
+    "caption_en": "k matches 1/C",
+    "source_ids": [
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-10"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3002/chapter_04/svg/ch04_spring_forces.svg"
+     },
+     {
+      "name": "caption",
+      "value": "نواس مرن: m = 0,5 kg و k = 50 N/m"
+     }
+    ],
+    "voice_ar": "لِنُطَبِّقْ: نَوَّاسٌ مَرِنٌ كُتْلَتُهُ صِفْرٌ فَاصِلٌ خَمْسَةٌ كِيلُوغْرَام، وَثَابِتُهُ خَمْسُونَ نِيُوتُن عَلَى مِتْر.",
+    "voice_en": "Let's apply it: a spring pendulum of mass 0.5 kg and constant 50 N/m.",
+    "caption_ar": "مثال: نواس مرن",
+    "caption_en": "Example: spring pendulum",
+    "source_ids": [
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-10",
+     "v2/out/3002/chapter_04/svg/ch04_spring_forces.svg"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\frac{1}{C} = 50"
+     },
+     {
+      "name": "term",
+      "value": "C"
+     },
+     {
+      "name": "direction",
+      "value": "down"
+     },
+     {
+      "name": "result",
+      "value": "C = \\frac{1}{50}"
+     }
+    ],
+    "voice_ar": "الذَّاتِيَّةُ تُسَاوِي الكُتْلَةَ: صِفْرٌ فَاصِلٌ خَمْسَةٌ هِنْرِي. وَمَقْلُوبُ السَّعَةِ يُسَاوِي خَمْسِينَ.",
+    "voice_en": "The inductance equals the mass: 0.5 H. And the inverse of the capacitance equals 50.",
+    "caption_ar": "مقلوب السعة يساوي k",
+    "caption_en": "1/C equals k",
+    "source_ids": [
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-10"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "L = 0,5 H ، C = 0,02 F"
+     },
+     {
+      "name": "highlight",
+      "value": "C = 0,02 F"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "إِذَنِ السَّعَةُ وَاحِدٌ عَلَى خَمْسِينَ، أَيْ صِفْرٌ فَاصِلٌ صِفْرٌ اثْنَانِ فَارَاد.",
+    "voice_en": "So the capacitance is one over fifty, that is 0.02 F.",
+    "caption_ar": "السعة C = 0,02 F",
+    "caption_en": "Capacitance C = 0.02 F",
+    "source_ids": [
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-10"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "2\\pi\\sqrt{LC}"
+     },
+     {
+      "name": "to",
+      "value": "2\\pi\\sqrt{\\frac{m}{k}}"
+     },
+     {
+      "name": "accent",
+      "value": "\\sqrt{\\frac{m}{k}}"
+     }
+    ],
+    "voice_ar": "وَهَلْ لَهُمَا نَفْسُ الدَّوْرِ؟ نَعَمْ، دَوْرُ الدَّارَةِ يُسَاوِي دَوْرَ النَّوَّاسِ.",
+    "voice_en": "Do they have the same period? Yes, the circuit's period equals the pendulum's period.",
+    "caption_ar": "نفس الدور",
+    "caption_en": "Same period",
+    "source_ids": [
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-10"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "k ↔ C"
+     },
+     {
+      "name": "right",
+      "value": "k ↔ 1/C"
+     },
+     {
+      "name": "cross_out",
+      "value": "k ↔ C"
+     },
+     {
+      "name": "fix",
+      "value": "1/C"
+     }
+    ],
+    "voice_ar": "اِنْتَبِهُوا لِفَخٍّ كَلَاسِيكِيٍّ: رَبْطُ الثَّابِتِ بِالسَّعَةِ مُبَاشَرَةً خَطَأٌ. الصَّحِيحُ أَنَّهُ يُقَابِلُ مَقْلُوبَ السَّعَةِ.",
+    "voice_en": "Watch out for a classic trap: matching the constant directly to the capacitance is wrong. It matches the inverse of the capacitance.",
+    "caption_ar": "فخ كلاسيكي في التماثل",
+    "caption_en": "A classic trap in the analogy",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-146"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "7 أسئلة في فهرس البكالوريا (2025-2026)"
+     },
+     {
+      "name": "highlight",
+      "value": "7 أسئلة"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "فِي فِهْرِسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ: سَبْعَةُ أَسْئِلَةٍ مُنَقَّطَةٍ تَخُصُّ هَذِهِ المَهَارَةَ، بَيْنَ أَلْفَيْنِ وَخَمْسَةٍ وَعِشْرِينَ وَأَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ.",
+    "voice_en": "In our index of real bac papers: seven scored questions use this skill, between 2025 and 2026.",
+    "caption_ar": "سبعة أسئلة منقطة",
+    "caption_en": "Seven scored questions",
+    "source_ids": [
+     "v2/brain/phy/bac_steps.json#3002/count/P-OSC-10"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3002/chapter_04/source.json#chapter.title",
+   "v2/brain/phy_ch04.json#skill_cards/P-OSC-10",
+   "v2/brain/misconceptions/phy.json#MC-PHY-146",
+   "v2/brain/phy/bac_steps.json#3002/count/P-OSC-10",
+   "v2/out/3002/chapter_04/svg/ch04_rlc_circuit.svg",
+   "v2/out/3002/chapter_04/svg/ch04_spring_forces.svg"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "With L = m and C = 1/k, the period 2π√(LC) equals 2π√(m/k)",
+    "lhs": "2*pi*sqrt(m*(1/k))",
+    "rhs": "2*pi*sqrt(m/k)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "C = 1/50 equals 0.02 F",
+    "lhs": "Rational(1,50)",
+    "rhs": "Rational(2,100)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "LC = 0.5 x 0.02 = 0.01",
+    "lhs": "Rational(1,2)*Rational(1,50)",
+    "rhs": "Rational(1,100)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2π√0.01 is about 0.628 s (used only in the example, not shown)",
+    "lhs": "2*pi*sqrt(Rational(1,100))",
+    "rhs": "Float(0.628)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.001
+   },
+   {
+    "claim_en": "Wrong match k ↔ C is not the same as k ↔ 1/C",
+    "lhs": "k",
+    "rhs": "1/k",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The numeric value of the period (about 0.628 s) is not shown on screen or spoken"
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 116,
+  "est_seconds": 50,
+  "declared_seconds": 70,
+  "styles_used": [
+   "math_motion",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "With L = m and C = 1/k, the period 2π√(LC) equals 2π√(m/k)",
+    "lhs": "2*pi*sqrt(m*(1/k))",
+    "rhs": "2*pi*sqrt(m/k)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*pi*sqrt(m)/sqrt(k)",
+     "rhs": "2*pi*sqrt(m)/sqrt(k)"
+    }
+   },
+   {
+    "claim_en": "C = 1/50 equals 0.02 F",
+    "lhs": "Rational(1,50)",
+    "rhs": "Rational(2,100)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/50",
+     "rhs": "1/50"
+    }
+   },
+   {
+    "claim_en": "LC = 0.5 x 0.02 = 0.01",
+    "lhs": "Rational(1,2)*Rational(1,50)",
+    "rhs": "Rational(1,100)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/100",
+     "rhs": "1/100"
+    }
+   },
+   {
+    "claim_en": "2π√0.01 is about 0.628 s (used only in the example, not shown)",
+    "lhs": "2*pi*sqrt(Rational(1,100))",
+    "rhs": "Float(0.628)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.001,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.001 (|diff| = 0.000319)",
+     "lhs": "pi/5",
+     "rhs": "0.628000000000000"
+    }
+   },
+   {
+    "claim_en": "Wrong match k ↔ C is not the same as k ↔ 1/C",
+    "lhs": "k",
+    "rhs": "1/k",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "k",
+     "rhs": "1/k"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2511,
+  "output_tokens": 11734,
+  "output_tokens_details": {
+   "thinking_tokens": 7484
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.061833,
+ "batch_price": true
+}

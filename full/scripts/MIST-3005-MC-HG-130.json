@@ -1,0 +1,314 @@
+{
+ "id": "MIST-3005-MC-HG-130",
+ "job": {
+  "id": "MIST-3005-MC-HG-130",
+  "kind": "mistake",
+  "subject": "hg",
+  "batch": "v2/hg_ch10",
+  "module": "3005",
+  "chapter": "chapter_10",
+  "also_modules": [],
+  "misconception": "MC-HG-130",
+  "quiz_options_using_it": 14,
+  "styles": [
+   "notebook",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: الميزان التجاري فرق لا مجموع",
+   "en": "Common mistake: the trade balance is a difference, not a sum"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "notebook",
+   "kinetic",
+   "wrong_right"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "notebook.highlighter",
+   "params": [
+    {
+     "name": "text",
+     "value": "الميزان فرق، لا مجموع."
+    },
+    {
+     "name": "highlight",
+     "value": "فرق"
+    }
+   ],
+   "voice_ar": "هَلِ المِيزَانُ التِّجَارِيُّ مَجْمُوعٌ أَمْ فَرْقٌ؟",
+   "voice_en": "Is the trade balance a sum or a difference?",
+   "caption_ar": "مجموع أم فرق؟",
+   "caption_en": "Sum or difference?",
+   "source_ids": [
+    "v2/brain/hg_ch10.json#skill_cards/HG-EMG-04"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "الميزان = الصادرات + الواردات"
+     },
+     {
+      "name": "right",
+      "value": "الميزان = الصادرات - الواردات"
+     },
+     {
+      "name": "cross_out",
+      "value": "+"
+     },
+     {
+      "name": "fix",
+      "value": "-"
+     }
+    ],
+    "voice_ar": "خَطَأٌ كَلَاسِيكِيٌّ: جَمْعُ الصَّادِرَاتِ وَالوَارِدَاتِ بَدَلَ طَرْحِهَا. لِنَرَ لِمَاذَا.",
+    "voice_en": "A classic mistake: adding exports and imports instead of subtracting them. Let's see why.",
+    "caption_ar": "الجمع خطأ، الطرح صحيح",
+    "caption_en": "Adding is wrong, subtracting is right",
+    "source_ids": [
+     "v2/brain/misconceptions/hg.json#MC-HG-130"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "الميزان || فرق || لا مجموع"
+     },
+     {
+      "name": "accent",
+      "value": "فرق"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: المِيزَانُ فَرْقٌ، لَا مَجْمُوعٌ. نَطْرَحُ الوَارِدَاتِ مِنَ الصَّادِرَاتِ خِلَالَ سَنَةٍ. وَمِيزَانُ المَدْفُوعَاتِ أَوْسَعُ مِنْهُ.",
+    "voice_en": "Remember: the balance is a difference, not a sum. We subtract imports from exports over a year. The balance of payments is wider.",
+    "caption_ar": "الميزان فرق لا مجموع",
+    "caption_en": "The balance is a difference, not a sum",
+    "source_ids": [
+     "v2/brain/hg_ch10.json#skill_cards/HG-EMG-04",
+     "v2/brain/misconceptions/hg.json#MC-HG-130"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "الميزان = الصادرات - الواردات || الصادرات أكبر: فائض || الواردات أكبر: عجز"
+     }
+    ],
+    "voice_ar": "لِنُلَخِّصِ القَاعِدَةَ: الصَّادِرَاتُ نَاقِصُ الوَارِدَاتِ. الصَّادِرَاتُ أَكْبَرُ: فَائِضٌ. الوَارِدَاتُ أَكْبَرُ: عَجْزٌ.",
+    "voice_en": "Let's sum up the rule: exports minus imports. Exports bigger: surplus. Imports bigger: deficit.",
+    "caption_ar": "فائض أو عجز",
+    "caption_en": "Surplus or deficit",
+    "source_ids": [
+     "v2/brain/misconceptions/hg.json#MC-HG-130"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "اليابان: 770 - 693 = عجز"
+     },
+     {
+      "name": "right",
+      "value": "اليابان: 770 - 693 = 77، فائض"
+     },
+     {
+      "name": "cross_out",
+      "value": "عجز"
+     },
+     {
+      "name": "fix",
+      "value": "فائض"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: اليَابَانُ، أَلْفَانِ وَعَشَرَةٌ. صَادِرَاتٌ سَبْعُمِائَةٍ وَسَبْعُونَ، وَارِدَاتٌ سِتُّمِائَةٍ وَثَلَاثَةٌ وَتِسْعُونَ.",
+    "voice_en": "Example: Japan, 2010. Exports 770, imports 693.",
+    "caption_ar": "اليابان 2010",
+    "caption_en": "Japan 2010",
+    "source_ids": [
+     "v2/out/3005/chapter_10/extras.json#q_010"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "الفرق 77 مليار دولار: فائض"
+     },
+     {
+      "name": "color",
+      "value": "amber"
+     }
+    ],
+    "voice_ar": "لَاحِظُوا: الفَرْقُ سَبْعَةٌ وَسَبْعُونَ مِلْيَارَ دُولَارٍ. الصَّادِرَاتُ أَكْبَرُ، إِذَنْ فَائِضٌ.",
+    "voice_en": "Notice: the difference is 77 billion dollars. Exports are bigger, so it is a surplus.",
+    "caption_ar": "الصادرات أكبر: فائض",
+    "caption_en": "Exports bigger: surplus",
+    "source_ids": [
+     "v2/out/3005/chapter_10/extras.json#q_010"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِتَتَعَلَّمُوا المَزِيدَ مِنَ الأَخْطَاءِ الكَلَاسِيكِيَّةِ.",
+   "voice_en": "Follow Fhemt to learn more about classic mistakes.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/brain/misconceptions/hg.json#MC-HG-130",
+   "v2/brain/hg_ch10.json#skill_cards/HG-EMG-04",
+   "v2/out/3005/chapter_10/extras.json#q_010"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Japan 2010: exports minus imports = 770 - 693 = 77",
+    "lhs": "770 - 693",
+    "rhs": "77",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version: adding exports and imports (770 + 693) does not give the balance 77",
+    "lhs": "770 + 693",
+    "rhs": "77",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version in general: exports + imports is not exports - imports (for positive values)",
+    "lhs": "a + b",
+    "rhs": "a - b",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count (5 scored questions for HG-EMG-04) was left out to keep the video short.",
+   "The worked example of the bac 2016 curves was not used; the Japan 2010 quiz example was used instead."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 69,
+  "est_seconds": 30,
+  "declared_seconds": 35,
+  "styles_used": [
+   "kinetic",
+   "notebook",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Japan 2010: exports minus imports = 770 - 693 = 77",
+    "lhs": "770 - 693",
+    "rhs": "77",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "77",
+     "rhs": "77"
+    }
+   },
+   {
+    "claim_en": "Wrong version: adding exports and imports (770 + 693) does not give the balance 77",
+    "lhs": "770 + 693",
+    "rhs": "77",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 1.39e+03)",
+     "lhs": "1463",
+     "rhs": "77"
+    }
+   },
+   {
+    "claim_en": "Wrong version in general: exports + imports is not exports - imports (for positive values)",
+    "lhs": "a + b",
+    "rhs": "a - b",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "a + b",
+     "rhs": "a - b"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3912,
+  "output_tokens": 7339,
+  "output_tokens_details": {
+   "thinking_tokens": 4752
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.041259,
+ "batch_price": true
+}

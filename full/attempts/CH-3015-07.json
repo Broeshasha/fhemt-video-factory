@@ -1,0 +1,486 @@
+{
+ "id": "CH-3015-07",
+ "job": {
+  "id": "CH-3015-07",
+  "kind": "chapter",
+  "subject": "math",
+  "batch": "tm/tm_ch07",
+  "module": "3015",
+  "chapter": "chapter_07",
+  "also_modules": [],
+  "example_skill": "M-ARI-05",
+  "styles": [
+   "math_motion",
+   "big_numbers",
+   "kinetic"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   120
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "الحساب 1: القسمة والموافقات في دقيقتين",
+   "en": "Arithmetic 1: divisibility and congruences in two minutes"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "big_numbers",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 6,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "3^{2026}"
+    },
+    {
+     "name": "to",
+     "value": "3^{2026} \\equiv \\; ? \\; [7]"
+    },
+    {
+     "name": "accent",
+     "value": "?"
+    }
+   ],
+   "voice_ar": "كَمْ بَاقِي قِسْمَةِ ثَلَاثَةٍ أُسْ أَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ عَلَى سَبْعَةٍ؟ لِنَرَ مَعًا.",
+   "voice_en": "What is the remainder of 3 to the power 2026 divided by 7? Let's see together.",
+   "caption_ar": "ما باقي القسمة على 7؟",
+   "caption_en": "What is the remainder on division by 7?",
+   "source_ids": [
+    "tm/brain/tm_ch07.json#skill_cards/M-ARI-05"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 3,
+    "template": "universal.intro_sting",
+    "params": [
+     {
+      "name": "subject",
+      "value": "math"
+     },
+     {
+      "name": "title",
+      "value": "الحساب 1: القسمة والموافقات"
+     }
+    ],
+    "voice_ar": "الحِسَابُ: القِسْمَةُ وَالمُوَافَقَاتُ فِي دَقِيقَتَيْنِ.",
+    "voice_en": "Arithmetic: division and congruences in two minutes.",
+    "caption_ar": "القسمة والموافقات",
+    "caption_en": "Division and congruences",
+    "source_ids": [
+     "tm/out/3015/chapter_07/source.json#chapter.title"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "قابلية القسمة || قاسم العددين || يقسم تركيبهما"
+     },
+     {
+      "name": "accent",
+      "value": "يقسم تركيبهما"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "إِذَا قَسَمَ عَدَدٌ عَدَدَيْنِ، فَإِنَّهُ يَقْسِمُ كُلَّ مَجْمُوعٍ مِنْ مُضَاعَفَيْهِمَا.",
+    "voice_en": "If a number divides two numbers, it divides every sum of their multiples.",
+    "caption_ar": "قابلية القسمة",
+    "caption_en": "Divisibility",
+    "source_ids": [
+     "tm/brain/tm_ch07.json#skill_cards/M-ARI-01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "a = bq + r"
+     },
+     {
+      "name": "to",
+      "value": "0 \\le r < b"
+     },
+     {
+      "name": "accent",
+      "value": "0 \\le r < b"
+     }
+    ],
+    "voice_ar": "العَدَدُ يُسَاوِي المَقْسُومَ عَلَيْهِ فِي الخَارِجِ، زَائِدَ البَاقِي. وَالبَاقِي أَصْغَرُ مِنَ المَقْسُومِ عَلَيْهِ، وَلَيْسَ سَالِبًا.",
+    "voice_en": "The number equals the divisor times the quotient, plus the remainder. The remainder is smaller than the divisor and not negative.",
+    "caption_ar": "القسمة الإقليدية",
+    "caption_en": "Euclidean division",
+    "source_ids": [
+     "tm/brain/tm_ch07.json#skill_cards/M-ARI-02"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "القاسم المشترك الأكبر || نكرر القسمة || آخر باق غير معدوم"
+     },
+     {
+      "name": "accent",
+      "value": "آخر باق غير معدوم"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "القَاسِمُ المُشْتَرَكُ الأَكْبَرُ لَا يَتَغَيَّرُ إِذَا قَسَمْنَا. نُكَرِّرُ القِسْمَةَ، وَآخِرُ بَاقٍ غَيْرُ مَعْدُومٍ هُوَ الجَوَابُ.",
+    "voice_en": "The greatest common divisor does not change when we divide. We repeat the division, and the last non-zero remainder is the answer.",
+    "caption_ar": "خوارزمية إقليدس",
+    "caption_en": "Euclid's algorithm",
+    "source_ids": [
+     "tm/brain/tm_ch07.json#skill_cards/M-ARI-03"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "9 \\equiv -1 \\; [5]"
+     },
+     {
+      "name": "to",
+      "value": "9^{n} \\equiv (-1)^{n} \\; [5]"
+     },
+     {
+      "name": "accent",
+      "value": "-1"
+     }
+    ],
+    "voice_ar": "فِي المُوَافَقَاتِ نَجْمَعُ وَنَضْرِبُ وَنَرْفَعُ إِلَى قُوَّةٍ، لَكِنْ لَا نَقْسِمُ. وَتِسْعَةٌ تُوَافِقُ سَالِبَ وَاحِدٍ بِتَرْدِيدِ خَمْسَةٍ.",
+    "voice_en": "In congruences we add, multiply and raise to a power, but we never divide. And 9 is congruent to -1 modulo 5.",
+    "caption_ar": "الموافقات: لا نقسم",
+    "caption_en": "Congruences: never divide",
+    "source_ids": [
+     "tm/brain/tm_ch07.json#skill_cards/M-ARI-04"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "big_numbers.growing_bars",
+    "params": [
+     {
+      "name": "bars",
+      "value": "بواقي القوى=17 || الموافقات=14"
+     }
+    ],
+    "voice_ar": "فِي فِهْرِسِنَا لِأَسْئِلَةِ البَكَالُورْيَا الحَقِيقِيَّةِ، مِنْ أَلْفَيْنِ وَثَمَانِيَةَ عَشَرَ إِلَى أَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ، سَبْعَةَ عَشَرَ سُؤَالًا مُنَقَّطًا عَنْ بَوَاقِي القُوَى.",
+    "voice_en": "In our index of real bac questions, 2018 to 2026, 17 scored questions are about remainders of powers. (The bars also show 14 for congruences.)",
+    "caption_ar": "أسئلة البكالوريا الحقيقية المنقطة",
+    "caption_en": "Real scored bac questions",
+    "source_ids": [
+     "tm/brain/math/bac_steps.json#3015/count/M-ARI-05",
+     "tm/brain/math/bac_steps.json#3015/count/M-ARI-04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "3^{n}: 1, 3, 2, 6, 4, 5"
+     },
+     {
+      "name": "to",
+      "value": "3^{6} \\equiv 1 \\; [7]"
+     },
+     {
+      "name": "accent",
+      "value": "3^{6} \\equiv 1"
+     }
+    ],
+    "voice_ar": "بِتَرْدِيدِ سَبْعَةٍ، قُوَى ثَلَاثَةٍ هِيَ: وَاحِدٌ، ثَلَاثَةٌ، اِثْنَانِ، سِتَّةٌ، أَرْبَعَةٌ، خَمْسَةٌ. ثُمَّ نَعُودُ إِلَى وَاحِدٍ: الدَّوْرُ سِتَّةٌ.",
+    "voice_en": "Modulo 7, the powers of 3 are 1, 3, 2, 6, 4, 5. Then we return to 1: the period is 6.",
+    "caption_ar": "الدور ستة",
+    "caption_en": "The period is 6",
+    "source_ids": [
+     "tm/brain/tm_ch07.json#skill_cards/M-ARI-05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "3^{2026} \\equiv (3^{6})^{337} \\times 3^{4}"
+     },
+     {
+      "name": "cancel",
+      "value": "(3^{6})^{337}"
+     },
+     {
+      "name": "result",
+      "value": "3^{4} = 81 \\equiv 4 \\; [7]"
+     }
+    ],
+    "voice_ar": "أَلْفَانِ وَسِتَّةٌ وَعِشْرُونَ يُسَاوِي سِتَّةً فِي ثَلَاثِمِائَةٍ وَسَبْعَةٍ وَثَلَاثِينَ زَائِدَ أَرْبَعَةٍ. نَخْتَزِلُ الأُسَّ بِتَرْدِيدِ الدَّوْرِ. البَاقِي أَرْبَعَةٌ.",
+    "voice_en": "2026 = 6 × 337 + 4. We reduce the exponent modulo the period. The remainder is 4.",
+    "caption_ar": "الباقي 4",
+    "caption_en": "The remainder is 4",
+    "source_ids": [
+     "tm/brain/tm_ch07.json#skill_cards/M-ARI-05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "جمل الموافقات || نتحقق من الموافقتين || نظم التعداد || القسمة على الأساس"
+     },
+     {
+      "name": "accent",
+      "value": "نتحقق من الموافقتين"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "وَفِي جُمَلِ المُوَافَقَاتِ نُعَوِّضُ وَنَتَحَقَّقُ مِنَ المُوَافَقَتَيْنِ. وَفِي نُظُمِ التَّعْدَادِ نُكَرِّرُ القِسْمَةَ عَلَى الأَسَاسِ وَنَقْرَأُ البَوَاقِيَ مِنَ الأَخِيرِ.",
+    "voice_en": "In systems of congruences we substitute and check both congruences. In numeral systems we repeat the division by the base and read the remainders from the last.",
+    "caption_ar": "الجمل ونظم التعداد",
+    "caption_en": "Systems and numeral systems",
+    "source_ids": [
+     "tm/brain/tm_ch07.json#skill_cards/M-ARI-06",
+     "tm/brain/tm_ch07.json#skill_cards/M-ARI-07"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 6,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِلمَزِيدِ مِنَ المُرَاجَعَاتِ القَصِيرَةِ.",
+   "voice_en": "Follow Fhemt for more short reviews.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": [
+    "tm/out/3015/chapter_07/source.json#chapter.title"
+   ]
+  },
+  "source_ids": [
+   "tm/out/3015/chapter_07/source.json#chapter.title",
+   "tm/brain/tm_ch07.json#skill_cards/M-ARI-01",
+   "tm/brain/tm_ch07.json#skill_cards/M-ARI-02",
+   "tm/brain/tm_ch07.json#skill_cards/M-ARI-03",
+   "tm/brain/tm_ch07.json#skill_cards/M-ARI-04",
+   "tm/brain/tm_ch07.json#skill_cards/M-ARI-05",
+   "tm/brain/tm_ch07.json#skill_cards/M-ARI-06",
+   "tm/brain/tm_ch07.json#skill_cards/M-ARI-07",
+   "tm/brain/math/bac_steps.json#3015/count/M-ARI-05",
+   "tm/brain/math/bac_steps.json#3015/count/M-ARI-04"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "2026 = 6 × 337 + 4",
+    "lhs": "6*337+4",
+    "rhs": "2026",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "3^6 - 1 is divisible by 7 (3^6 ≡ 1 mod 7)",
+    "lhs": "3**6-1",
+    "rhs": "7*104",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "3^4 = 81",
+    "lhs": "3**4",
+    "rhs": "81",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "81 ≡ 4 mod 7 since 81 - 4 = 77 = 7 × 11",
+    "lhs": "81-4",
+    "rhs": "7*11",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "9 ≡ -1 mod 5 since 9 - (-1) = 10 = 5 × 2",
+    "lhs": "9-(-1)",
+    "rhs": "5*2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "9^3 ≡ (-1)^3 mod 5: the difference 730 = 5 × 146",
+    "lhs": "9**3-(-1)**3",
+    "rhs": "5*146",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "Skill M-ARI-08 (divisibility criteria) is not covered: our index has 0 scored bac questions for it and no count claim is made.",
+   "The voice does not mention the 14 for congruences, which is only shown in the bar chart (voice limit of 20 words per scene)."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 151,
+  "est_seconds": 66,
+  "declared_seconds": 77,
+  "styles_used": [
+   "big_numbers",
+   "kinetic",
+   "math_motion"
+  ],
+  "sympy": [
+   {
+    "claim_en": "2026 = 6 × 337 + 4",
+    "lhs": "6*337+4",
+    "rhs": "2026",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2026",
+     "rhs": "2026"
+    }
+   },
+   {
+    "claim_en": "3^6 - 1 is divisible by 7 (3^6 ≡ 1 mod 7)",
+    "lhs": "3**6-1",
+    "rhs": "7*104",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "728",
+     "rhs": "728"
+    }
+   },
+   {
+    "claim_en": "3^4 = 81",
+    "lhs": "3**4",
+    "rhs": "81",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "81",
+     "rhs": "81"
+    }
+   },
+   {
+    "claim_en": "81 ≡ 4 mod 7 since 81 - 4 = 77 = 7 × 11",
+    "lhs": "81-4",
+    "rhs": "7*11",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "77",
+     "rhs": "77"
+    }
+   },
+   {
+    "claim_en": "9 ≡ -1 mod 5 since 9 - (-1) = 10 = 5 × 2",
+    "lhs": "9-(-1)",
+    "rhs": "5*2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "10",
+     "rhs": "10"
+    }
+   },
+   {
+    "claim_en": "9^3 ≡ (-1)^3 mod 5: the difference 730 = 5 × 146",
+    "lhs": "9**3-(-1)**3",
+    "rhs": "5*146",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "730",
+     "rhs": "730"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 7266,
+  "output_tokens": 14831,
+  "output_tokens_details": {
+   "thinking_tokens": 10079
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.082073,
+ "batch_price": true,
+ "fails": []
+}

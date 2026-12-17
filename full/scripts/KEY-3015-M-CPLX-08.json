@@ -1,0 +1,622 @@
+{
+ "id": "KEY-3015-M-CPLX-08",
+ "job": {
+  "id": "KEY-3015-M-CPLX-08",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch10",
+  "module": "3015",
+  "chapter": "chapter_10",
+  "also_modules": [],
+  "skill": "M-CPLX-08",
+  "bac_count": 6,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "التفسير الهندسي للأعداد المركبة",
+   "en": "Geometric meaning of complex numbers"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "$\\arg L = \\frac{\\pi}{2}$ ⇒ متساوي الساقين"
+    },
+    {
+     "name": "right",
+     "value": "اقرؤوا الطويلة والعمدة معا"
+    },
+    {
+     "name": "cross_out",
+     "value": "متساوي الساقين"
+    },
+    {
+     "name": "fix",
+     "value": "الطويلة والعمدة"
+    }
+   ],
+   "voice_ar": "هَلْ تَكْفِي العُمْدَةُ وَحْدَهَا لِمَعْرِفَةِ نَوْعِ المُثَلَّثِ؟ لَا. لِنَرَ لِمَاذَا.",
+   "voice_en": "Is the argument alone enough to know the type of the triangle? No. Let's see why.",
+   "caption_ar": "هل تكفي العمدة وحدها؟",
+   "caption_en": "Is the argument alone enough?",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-263",
+    "tm/brain/tm_ch10.json#skill_cards/M-CPLX-08"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "L = \\frac{z_C - z_A}{z_B - z_A}"
+     },
+     {
+      "name": "to",
+      "value": "|L| = \\frac{|z_C - z_A|}{|z_B - z_A|}"
+     },
+     {
+      "name": "accent",
+      "value": "|L|"
+     }
+    ],
+    "voice_ar": "لِتَكُنِ النِّسْبَةُ إِلْ: لَاحِقَةُ سِي نَاقِصَ لَاحِقَةِ أَ، عَلَى لَاحِقَةِ بِي نَاقِصَ لَاحِقَةِ أَ. وَالطَّوِيلَةُ تُقَارِنُ بَيْنَ الطُّولَيْنِ.",
+    "voice_en": "Let L be the ratio: affix of C minus affix of A, over affix of B minus affix of A. The modulus compares the two lengths.",
+    "caption_ar": "الطويلة تقارن الطولين",
+    "caption_en": "The modulus compares the two lengths",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-08"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "$L$ تخيلية صرفة ⇒ استقامية"
+     },
+     {
+      "name": "right",
+      "value": "$L$ حقيقية ⇒ استقامية، تخيلية صرفة ⇒ تعامد"
+     },
+     {
+      "name": "cross_out",
+      "value": "استقامية"
+     },
+     {
+      "name": "fix",
+      "value": "تخيلية صرفة ⇒ تعامد"
+     }
+    ],
+    "voice_ar": "حَقِيقِيَّةٌ تَعْنِي زَاوِيَةً صِفْرًا أَوْ بِي: اسْتِقَامَةٌ. تَخْيِيلِيَّةٌ صِرْفَةٌ تَعْنِي زَاوِيَةً بِي عَلَى اثْنَيْنِ: تَعَامُدٌ.",
+    "voice_en": "Real means an angle of zero or pi: collinear. Purely imaginary means an angle of pi over two: perpendicular.",
+    "caption_ar": "حقيقية استقامة، تخيلية تعامد",
+    "caption_en": "Real = collinear, imaginary = perpendicular",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-264",
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-08"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "مثال من الدرس"
+     },
+     {
+      "name": "question",
+      "value": "$A(1 + i)$ ، $B(3 + 2i)$ ، $C(-i)$. احسب $L = \\frac{z_C - z_A}{z_B - z_A}$ واستنتج طبيعة المثلث."
+     }
+    ],
+    "voice_ar": "لِنُطَبِّقْ عَلَى مِثَالٍ: لَاحِقَةُ أَ وَاحِدٌ زَائِدُ إِي، وَبِي ثَلَاثَةٌ زَائِدُ اثْنَيْنِ إِي، وَسِي نَاقِصُ إِي.",
+    "voice_en": "Let's apply it to an example: A is 1 + i, B is 3 + 2i, and C is −i.",
+    "caption_ar": "مثال: نحسب L",
+    "caption_en": "Example: compute L",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-08"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "L = \\frac{-1 - 2i}{2 + i}"
+     },
+     {
+      "name": "to",
+      "value": "L = \\frac{-4 - 3i}{5}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{-4 - 3i}{5}"
+     }
+    ],
+    "voice_ar": "الفَرْقَانِ: نَاقِصُ وَاحِدٍ نَاقِصُ اثْنَيْنِ إِي، وَاثْنَانِ زَائِدُ إِي. بَعْدَ الحِسَابِ: إِلْ يُسَاوِي نَاقِصَ أَرْبَعَةٍ نَاقِصَ ثَلَاثَةِ إِي، عَلَى خَمْسَةٍ.",
+    "voice_en": "The two differences: −1 − 2i, and 2 + i. After the computation: L equals (−4 − 3i) over 5.",
+    "caption_ar": "نحسب L خطوة خطوة",
+    "caption_en": "Computing L step by step",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-08"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "$|L| = 1$ ⇒ المثلث متساوي الساقين رأسه A"
+     },
+     {
+      "name": "circle",
+      "value": "$|L| = 1$"
+     }
+    ],
+    "voice_ar": "هُنَا الطَّوِيلَةُ تُسَاوِي وَاحِدًا، إِذَنِ الطُّولَانِ مُتَسَاوِيَانِ. المُثَلَّثُ مُتَسَاوِي السَّاقَيْنِ رَأْسُهُ أَ.",
+    "voice_en": "Here the modulus equals 1, so the two lengths are equal. The triangle is isosceles at A.",
+    "caption_ar": "الطويلة تساوي واحدا",
+    "caption_en": "The modulus equals one",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-08"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "لاحقة الشعاع من A إلى B: $z_A - z_B$"
+     },
+     {
+      "name": "right",
+      "value": "لاحقة الشعاع من A إلى B: $z_B - z_A$ (النهاية ناقص البداية)"
+     },
+     {
+      "name": "cross_out",
+      "value": "$z_A - z_B$"
+     },
+     {
+      "name": "fix",
+      "value": "$z_B - z_A$"
+     }
+    ],
+    "voice_ar": "انْتَبِهُوا لِلتَّرْتِيبِ: لَاحِقَةُ الشُّعَاعِ هِيَ لَاحِقَةُ النِّهَايَةِ نَاقِصَ لَاحِقَةِ البِدَايَةِ.",
+    "voice_en": "Watch the order: the affix of a vector is the affix of the end minus the affix of the start.",
+    "caption_ar": "النهاية ناقص البداية",
+    "caption_en": "End minus start",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-265"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2018 - دورة جوان - تقني رياضي - التمرين 3"
+     },
+     {
+      "name": "question",
+      "value": "المثلث ذو الرؤوس A ، C ، D قائم ومتساوي الساقين في A. أوجد لاحقة النقطة E بحيث يكون الرباعي ذو الرؤوس A ، C ، E ، D بالترتيب مربعا."
+     }
+    ],
+    "voice_ar": "هَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا: المُثَلَّثُ قَائِمٌ وَمُتَسَاوِي السَّاقَيْنِ فِي أَ. المَطْلُوبُ: لَاحِقَةُ النُّقْطَةِ الَّتِي تُكَوِّنُ مُرَبَّعًا.",
+    "voice_en": "This is a real bac question: the triangle is right-angled and isosceles at A. Required: the affix of the point that makes a square.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "tm/out/3015/chapter_10/practice.json#tp_03"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "z_E - z_C = z_D - z_A"
+     },
+     {
+      "name": "term",
+      "value": "- z_C"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "z_E = z_C + z_D - z_A"
+     }
+    ],
+    "voice_ar": "لِأَنَّ المُثَلَّثَ قَائِمٌ وَمُتَسَاوِي السَّاقَيْنِ، المُرَبَّعُ مُتَوَازِي أَضْلَاعٍ. نَنْقُلُ لَاحِقَةَ سِي إِلَى الطَّرَفِ الآخَرِ.",
+    "voice_en": "Because the triangle is right isosceles, the square is a parallelogram. We move the affix of C to the other side.",
+    "caption_ar": "ننقل الحد إلى الطرف الآخر",
+    "caption_en": "Move the term to the other side",
+    "source_ids": [
+     "tm/out/3015/chapter_10/practice.json#tp_03"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال الرابع ب من الجزء الثاني"
+     },
+     {
+      "name": "points",
+      "value": "0.25"
+     }
+    ],
+    "voice_ar": "وَالنَّتِيجَةُ: لَاحِقَةُ النُّقْطَةِ المَطْلُوبَةِ تُسَاوِي نَاقِصَ ثَلَاثَةِ جَذْرِ اثْنَيْنِ زَائِدَ إِي جَذْرِ اثْنَيْنِ. هَذَا الجُزْءُ عَلَامَتُهُ رُبْعُ نُقْطَةٍ.",
+    "voice_en": "The result: the affix of the required point is −3√2 + i√2. This part is worth a quarter of a point.",
+    "caption_ar": "علامة هذا الجزء: 0.25",
+    "caption_en": "This part is worth 0.25",
+    "source_ids": [
+     "tm/out/3015/chapter_10/practice.json#tp_03"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة في فهمت"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/tm_ch10.json#skill_cards/M-CPLX-08",
+   "tm/brain/misconceptions/math.json#MC-MATH-263",
+   "tm/brain/misconceptions/math.json#MC-MATH-264",
+   "tm/brain/misconceptions/math.json#MC-MATH-265",
+   "tm/out/3015/chapter_10/practice.json#tp_03"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Real part of (-1-2i)(2-i) is -4",
+    "lhs": "(-1)*2 - (-2)*(-1)",
+    "rhs": "-4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Imaginary part of (-1-2i)(2-i) is -3",
+    "lhs": "(-1)*(-1) + (-2)*2",
+    "rhs": "-3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(2+i)(2-i) = 2^2 + 1^2 = 5",
+    "lhs": "2**2 + 1**2",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Real part of z_C - z_A is -1",
+    "lhs": "0 - 1",
+    "rhs": "-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Imaginary part of z_C - z_A is -2",
+    "lhs": "-1 - 1",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Real part of z_B - z_A is 2",
+    "lhs": "3 - 1",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Imaginary part of z_B - z_A is 1",
+    "lhs": "2 - 1",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "|L| = 1 for L = (-4-3i)/5",
+    "lhs": "sqrt((Rational(-4,5))**2 + (Rational(-3,5))**2)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version: z_A - z_B is NOT the affix of vector AB (z_B - z_A)",
+    "lhs": "a - b",
+    "rhs": "b - a",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "From z_E - z_C = z_D - z_A we get z_E = z_C + z_D - z_A",
+    "lhs": "(zD - zA) + zC",
+    "rhs": "zC + zD - zA",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Real part of z_E is -3*sqrt(2)",
+    "lhs": "-sqrt(2) + (-sqrt(2)) - sqrt(2)",
+    "rhs": "-3*sqrt(2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Imaginary part of z_E is sqrt(2)",
+    "lhs": "3*sqrt(2) - sqrt(2) - sqrt(2)",
+    "rhs": "sqrt(2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 7 bac_paper.exam_sheet.header 52 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 157,
+  "est_seconds": 68,
+  "declared_seconds": 77,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Real part of (-1-2i)(2-i) is -4",
+    "lhs": "(-1)*2 - (-2)*(-1)",
+    "rhs": "-4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-4",
+     "rhs": "-4"
+    }
+   },
+   {
+    "claim_en": "Imaginary part of (-1-2i)(2-i) is -3",
+    "lhs": "(-1)*(-1) + (-2)*2",
+    "rhs": "-3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-3",
+     "rhs": "-3"
+    }
+   },
+   {
+    "claim_en": "(2+i)(2-i) = 2^2 + 1^2 = 5",
+    "lhs": "2**2 + 1**2",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5",
+     "rhs": "5"
+    }
+   },
+   {
+    "claim_en": "Real part of z_C - z_A is -1",
+    "lhs": "0 - 1",
+    "rhs": "-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-1",
+     "rhs": "-1"
+    }
+   },
+   {
+    "claim_en": "Imaginary part of z_C - z_A is -2",
+    "lhs": "-1 - 1",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-2",
+     "rhs": "-2"
+    }
+   },
+   {
+    "claim_en": "Real part of z_B - z_A is 2",
+    "lhs": "3 - 1",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "Imaginary part of z_B - z_A is 1",
+    "lhs": "2 - 1",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "|L| = 1 for L = (-4-3i)/5",
+    "lhs": "sqrt((Rational(-4,5))**2 + (Rational(-3,5))**2)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "Wrong version: z_A - z_B is NOT the affix of vector AB (z_B - z_A)",
+    "lhs": "a - b",
+    "rhs": "b - a",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "a - b",
+     "rhs": "-a + b"
+    }
+   },
+   {
+    "claim_en": "From z_E - z_C = z_D - z_A we get z_E = z_C + z_D - z_A",
+    "lhs": "(zD - zA) + zC",
+    "rhs": "zC + zD - zA",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-zA + zC + zD",
+     "rhs": "-zA + zC + zD"
+    }
+   },
+   {
+    "claim_en": "Real part of z_E is -3*sqrt(2)",
+    "lhs": "-sqrt(2) + (-sqrt(2)) - sqrt(2)",
+    "rhs": "-3*sqrt(2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-3*sqrt(2)",
+     "rhs": "-3*sqrt(2)"
+    }
+   },
+   {
+    "claim_en": "Imaginary part of z_E is sqrt(2)",
+    "lhs": "3*sqrt(2) - sqrt(2) - sqrt(2)",
+    "rhs": "sqrt(2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "sqrt(2)",
+     "rhs": "sqrt(2)"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 13038,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 13038,
+  "cache_read_input_tokens": 0,
+  "inference_geo": "global",
+  "input_tokens": 4841,
+  "output_tokens": 16713,
+  "output_tokens_details": {
+   "thinking_tokens": 11398
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "cost_usd": 0.228964,
+ "batch_price": false
+}

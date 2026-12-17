@@ -1,0 +1,521 @@
+{
+ "id": "KEY-3015-M-PROB-04",
+ "job": {
+  "id": "KEY-3015-M-PROB-04",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch09",
+  "module": "3015",
+  "chapter": "chapter_09",
+  "also_modules": [],
+  "skill": "M-PROB-04",
+  "bac_count": 5,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "القوائم والترتيبات",
+   "en": "Lists and arrangements"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "على التوالي دون إرجاع: Cₙᵖ"
+    },
+    {
+     "name": "right",
+     "value": "على التوالي دون إرجاع: Aₙᵖ"
+    },
+    {
+     "name": "cross_out",
+     "value": "Cₙᵖ"
+    },
+    {
+     "name": "fix",
+     "value": "Aₙᵖ"
+    }
+   ],
+   "voice_ar": "عَلَى التَّوَالِي دُونَ إِرْجَاعٍ: هَلْ نَسْتَعْمِلُ سِي إِنْ بِي؟",
+   "voice_en": "Successively without replacement: do we use C n p?",
+   "caption_ar": "أي نموذج عد نختار؟",
+   "caption_en": "Which counting model do we choose?",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-217",
+    "tm/brain/tm_ch09.json#skill_cards/M-PROB-04"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "n \\times n \\times \\cdots \\times n"
+     },
+     {
+      "name": "to",
+      "value": "n^{p}"
+     },
+     {
+      "name": "accent",
+      "value": "n^{p}"
+     }
+    ],
+    "voice_ar": "فِي كُلِّ مَرْحَلَةٍ نَضْرِبُ عَدَدَ الِاخْتِيَارَاتِ. مَعَ الْإِرْجَاعِ نَحْصُلُ عَلَى إِنْ أُسْ بِي.",
+    "voice_en": "At each step we multiply the number of choices. With replacement we get n to the power p.",
+    "caption_ar": "مع الإرجاع: nᵖ",
+    "caption_en": "With replacement: nᵖ",
+    "source_ids": [
+     "tm/brain/tm_ch09.json#skill_cards/M-PROB-04",
+     "tm/brain/misconceptions/math.json#MC-MATH-218"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "A_n^p = \\frac{n!}{(n-p)!}"
+     },
+     {
+      "name": "term",
+      "value": "(n-p)!"
+     },
+     {
+      "name": "direction",
+      "value": "down"
+     },
+     {
+      "name": "result",
+      "value": "A_n^p = n(n-1)\\cdots(n-p+1)"
+     }
+    ],
+    "voice_ar": "دُونَ إِرْجَاعٍ يَنْقُصُ الْعَدَدُ بِوَاحِدٍ فِي كُلِّ مَرْحَلَةٍ. وَالنَّتِيجَةُ أَ إِنْ بِي.",
+    "voice_en": "Without replacement the number drops by one at each step. The result is A n p.",
+    "caption_ar": "دون إرجاع: Aₙᵖ",
+    "caption_en": "Without replacement: Aₙᵖ",
+    "source_ids": [
+     "tm/brain/tm_ch09.json#skill_cards/M-PROB-04"
+    ]
+   },
+   {
+    "seconds": 5.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "10^{4}"
+     },
+     {
+      "name": "to",
+      "value": "10000"
+     },
+     {
+      "name": "accent",
+      "value": "10000"
+     }
+    ],
+    "voice_ar": "رَمْزٌ مِنْ أَرْبَعَةِ أَرْقَامٍ، مَعَ التَّكْرَارِ: عَشَرَةٌ أُسْ أَرْبَعَةٍ تُسَاوِي عَشَرَةَ آلَافٍ.",
+    "voice_en": "A code of four digits, with repetition: ten to the power four equals ten thousand.",
+    "caption_ar": "مع التكرار: 10000",
+    "caption_en": "With repetition: 10000",
+    "source_ids": [
+     "tm/brain/tm_ch09.json#skill_cards/M-PROB-04"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "A_{10}^{4} = 10 \\times 9 \\times 8 \\times 7"
+     },
+     {
+      "name": "term",
+      "value": "10 \\times 9 \\times 8 \\times 7"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "5040"
+     }
+    ],
+    "voice_ar": "دُونَ تَكْرَارٍ: عَشَرَةٌ فِي تِسْعَةٍ فِي ثَمَانِيَةٍ فِي سَبْعَةٍ تُسَاوِي خَمْسَةَ آلَافٍ وَأَرْبَعِينَ.",
+    "voice_en": "Without repetition: ten times nine times eight times seven equals five thousand and forty.",
+    "caption_ar": "دون تكرار: 5040",
+    "caption_en": "Without repetition: 5040",
+    "source_ids": [
+     "tm/brain/tm_ch09.json#skill_cards/M-PROB-04"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "مع الإرجاع: Aₙᵖ"
+     },
+     {
+      "name": "right",
+      "value": "مع الإرجاع: nᵖ"
+     },
+     {
+      "name": "cross_out",
+      "value": "Aₙᵖ"
+     },
+     {
+      "name": "fix",
+      "value": "nᵖ"
+     }
+    ],
+    "voice_ar": "فَخٌّ مَعْرُوفٌ: نَنْسَى التَّكْرَارَ مَعَ الْإِرْجَاعِ. مَعَ الْإِرْجَاعِ التَّكْرَارُ مُمْكِنٌ. الْجَوَابُ الصَّحِيحُ إِنْ أُسْ بِي.",
+    "voice_en": "A known trap: forgetting repetition with replacement. With replacement repetition is possible. The right answer is n to the power p.",
+    "caption_ar": "فخ معروف: نسيان التكرار",
+    "caption_en": "A known trap: forgetting repetition",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-217"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2025 - جوان - تقني رياضي - الموضوع 2 - التمرين 1"
+     },
+     {
+      "name": "question",
+      "value": "صندوق فيه 12 كرية: 3 خضراء و 4 بيضاء و 5 حمراء. نسحب 4 كريات على التوالي دون إرجاع. ما احتمال ألاّ تبقى أي كرية خضراء؟"
+     }
+    ],
+    "voice_ar": "سُؤَالٌ حَقِيقِيٌّ مِنَ الْبَكَالُورْيَا، دَوْرَةِ جُوَانَ أَلْفَيْنِ وَخَمْسَةٍ وَعِشْرِينَ. صُنْدُوقٌ فِيهِ اثْنَتَا عَشْرَةَ كُرِيَّةً.",
+    "voice_en": "A real bac question, June 2025 session. A box has twelve balls.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "tm/out/3015/chapter_09/practice.json#tp_14"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "نسحب 4 كريات على التوالي دون إرجاع"
+     },
+     {
+      "name": "circle",
+      "value": "على التوالي دون إرجاع"
+     }
+    ],
+    "voice_ar": "لَاحِظُوا: عَلَى التَّوَالِي دُونَ إِرْجَاعٍ. إِذَنِ التَّرْتِيبُ مُهِمٌّ، وَنَسْتَعْمِلُ أَ إِنْ بِي.",
+    "voice_en": "Notice: successively without replacement. So order matters and we use A n p.",
+    "caption_ar": "على التوالي دون إرجاع",
+    "caption_en": "Successively without replacement",
+    "source_ids": [
+     "tm/out/3015/chapter_09/practice.json#tp_14"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\frac{4 \\times A_3^3 \\times A_9^1}{A_{12}^4}"
+     },
+     {
+      "name": "to",
+      "value": "\\frac{216}{11880}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{1}{55}"
+     }
+    ],
+    "voice_ar": "الْحَالَاتُ الْمُمْكِنَةُ: اثْنَا عَشَرَ فِي أَحَدَ عَشَرَ فِي عَشَرَةٍ فِي تِسْعَةٍ. الِاحْتِمَالُ وَاحِدٌ عَلَى خَمْسَةٍ وَخَمْسِينَ.",
+    "voice_en": "Possible cases: twelve times eleven times ten times nine. The probability is one over fifty-five.",
+    "caption_ar": "الاحتمال = 1/55",
+    "caption_en": "The probability is 1/55",
+    "source_ids": [
+     "tm/out/3015/chapter_09/practice.json#tp_14"
+    ]
+   },
+   {
+    "seconds": 4,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "الإجابة النموذجية"
+     },
+     {
+      "name": "points",
+      "value": "0.5"
+     }
+    ],
+    "voice_ar": "وَهَذَا الْجُزْءُ يَسْتَحِقُّ نِصْفَ نُقْطَةٍ فِي الْبَكَالُورْيَا.",
+    "voice_en": "And this part is worth half a point in the bac.",
+    "caption_ar": "نصف نقطة",
+    "caption_en": "Half a point",
+    "source_ids": [
+     "tm/out/3015/chapter_09/practice.json#tp_14"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "ثلاثة أسئلة في فهمت"
+    }
+   ],
+   "voice_ar": "وَالْآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "tm/brain/tm_ch09.json#skill_cards/M-PROB-04"
+   ]
+  },
+  "source_ids": [
+   "tm/out/3015/chapter_09/source.json#chapter.title",
+   "tm/brain/tm_ch09.json#skill_cards/M-PROB-04",
+   "tm/brain/misconceptions/math.json#MC-MATH-217",
+   "tm/brain/misconceptions/math.json#MC-MATH-218",
+   "tm/out/3015/chapter_09/practice.json#tp_14"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "With repetition: 10^4 = 10000",
+    "lhs": "10**4",
+    "rhs": "10000",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Without repetition: 10 x 9 x 8 x 7 = 5040",
+    "lhs": "10*9*8*7",
+    "rhs": "5040",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Using the arrangement formula for a draw with replacement is wrong: 10 x 9 x 8 x 7 is not 10^4",
+    "lhs": "10*9*8*7",
+    "rhs": "10**4",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Possible cases: 12 x 11 x 10 x 9 = 11880",
+    "lhs": "12*11*10*9",
+    "rhs": "11880",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "A_3^3 = 3 x 2 x 1 = 6",
+    "lhs": "3*2*1",
+    "rhs": "6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Favourable cases: 4 x 6 x 9 = 216",
+    "lhs": "4*6*9",
+    "rhs": "216",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Probability 216/11880 = 1/55",
+    "lhs": "Rational(216,11880)",
+    "rhs": "Rational(1,55)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The letter-by-letter spoken reading of C n p, A n p and n p follows our pronunciation file, not the source pack"
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 6 bac_paper.exam_sheet.header 59 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 130,
+  "est_seconds": 57,
+  "declared_seconds": 63,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "With repetition: 10^4 = 10000",
+    "lhs": "10**4",
+    "rhs": "10000",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "10000",
+     "rhs": "10000"
+    }
+   },
+   {
+    "claim_en": "Without repetition: 10 x 9 x 8 x 7 = 5040",
+    "lhs": "10*9*8*7",
+    "rhs": "5040",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5040",
+     "rhs": "5040"
+    }
+   },
+   {
+    "claim_en": "Using the arrangement formula for a draw with replacement is wrong: 10 x 9 x 8 x 7 is not 10^4",
+    "lhs": "10*9*8*7",
+    "rhs": "10**4",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 4.96e+03)",
+     "lhs": "5040",
+     "rhs": "10000"
+    }
+   },
+   {
+    "claim_en": "Possible cases: 12 x 11 x 10 x 9 = 11880",
+    "lhs": "12*11*10*9",
+    "rhs": "11880",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "11880",
+     "rhs": "11880"
+    }
+   },
+   {
+    "claim_en": "A_3^3 = 3 x 2 x 1 = 6",
+    "lhs": "3*2*1",
+    "rhs": "6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "6",
+     "rhs": "6"
+    }
+   },
+   {
+    "claim_en": "Favourable cases: 4 x 6 x 9 = 216",
+    "lhs": "4*6*9",
+    "rhs": "216",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "216",
+     "rhs": "216"
+    }
+   },
+   {
+    "claim_en": "Probability 216/11880 = 1/55",
+    "lhs": "Rational(216,11880)",
+    "rhs": "Rational(1,55)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/55",
+     "rhs": "1/55"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3203,
+  "output_tokens": 15600,
+  "output_tokens_details": {
+   "thinking_tokens": 11254
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "cost_usd": 0.16371,
+ "batch_price": false,
+ "fails": []
+}

@@ -1,0 +1,609 @@
+{
+ "id": "KEY-3015-M-SEQ-08",
+ "job": {
+  "id": "KEY-3015-M-SEQ-08",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch05",
+  "module": "3015",
+  "chapter": "chapter_05",
+  "also_modules": [],
+  "skill": "M-SEQ-08",
+  "bac_count": 20,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "المتتالية المساعدة: من أي متتالية إلى متتالية هندسية",
+   "en": "The auxiliary sequence: from any sequence to a geometric one"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "u_{n+1} = a u_n + b"
+    },
+    {
+     "name": "to",
+     "value": "v_{n+1} = a v_n"
+    },
+    {
+     "name": "accent",
+     "value": "v_n = u_n - \\ell"
+    }
+   ],
+   "voice_ar": "كَيْفَ نُحَوِّلُ مُتَتَالِيَةً صَعْبَةً إِلَى مُتَتَالِيَةٍ هَنْدَسِيَّةٍ؟",
+   "voice_en": "How do we turn a hard sequence into a geometric sequence?",
+   "caption_ar": "كيف نصنع متتالية هندسية؟",
+   "caption_en": "How do we make a geometric sequence?",
+   "source_ids": [
+    "tm/brain/tm_ch05.json#skill_cards/M-SEQ-08"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7.5,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\ell = a\\ell + b"
+     },
+     {
+      "name": "term",
+      "value": "a\\ell"
+     },
+     {
+      "name": "direction",
+      "value": "left"
+     },
+     {
+      "name": "result",
+      "value": "\\ell(1-a) = b"
+     }
+    ],
+    "voice_ar": "نَبْدَأُ بِحَلِّ المُعَادَلَةِ: إِلْ يُسَاوِي أَ إِلْ زَائِدْ بِي. نَجِدُ إِلْ يُسَاوِي بِي عَلَى وَاحِدٍ نَاقِصْ أَ.",
+    "voice_en": "We start by solving the equation: l equals a l plus b. We find l equals b over one minus a.",
+    "caption_ar": "نبدأ بالعدد ℓ",
+    "caption_en": "We start with the number ℓ",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-08",
+     "tm/brain/misconceptions/math.json#MC-MATH-172"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "v_n = u_n - \\ell"
+     },
+     {
+      "name": "to",
+      "value": "v_{n+1} = a\\,v_n"
+     },
+     {
+      "name": "accent",
+      "value": "a\\,v_n"
+     }
+    ],
+    "voice_ar": "ثُمَّ نَضَعُ فِي إِنْ يُسَاوِي يُو إِنْ نَاقِصْ إِلْ. فَيَكُونُ فِي إِنْ زَائِدْ وَاحِدٍ يُسَاوِي أَ فِي إِنْ.",
+    "voice_en": "Then we set v n equals u n minus l. So v n plus one equals a times v n.",
+    "caption_ar": "المتتالية المساعدة هندسية",
+    "caption_en": "The auxiliary sequence is geometric",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-08",
+     "tm/brain/misconceptions/math.json#MC-MATH-173"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\ell = \\frac{2}{3}\\ell + 2"
+     },
+     {
+      "name": "term",
+      "value": "\\frac{2}{3}\\ell"
+     },
+     {
+      "name": "direction",
+      "value": "left"
+     },
+     {
+      "name": "result",
+      "value": "\\ell = 6"
+     }
+    ],
+    "voice_ar": "المِثَالُ: يُو صِفْرْ يُسَاوِي خَمْسَةً عَلَى اثْنَيْنِ، وَالمُعَامِلُ اثْنَانِ عَلَى ثَلَاثَةٍ. إِذَنْ إِلْ يُسَاوِي سِتَّةً.",
+    "voice_en": "The example: u zero equals five over two, and the coefficient is two over three. So l equals six.",
+    "caption_ar": "المثال: ℓ = 6",
+    "caption_en": "The example: ℓ = 6",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-08"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "v_0 = \\frac{5}{2} - 6 = -\\frac{7}{2}"
+     },
+     {
+      "name": "to",
+      "value": "v_n = -\\frac{7}{2}\\left(\\frac{2}{3}\\right)^n"
+     },
+     {
+      "name": "accent",
+      "value": "-\\frac{7}{2}"
+     }
+    ],
+    "voice_ar": "فِي صِفْرْ يُسَاوِي سَالِبَ سَبْعَةٍ عَلَى اثْنَيْنِ. إِذَنْ فِي إِنْ يُسَاوِي فِي صِفْرْ ضَرْبَ ثُلُثَيْنِ أُسْ إِنْ.",
+    "voice_en": "v zero equals minus seven over two. So v n equals v zero times two thirds to the power n.",
+    "caption_ar": "نحسب v₀ ثم vₙ",
+    "caption_en": "We compute v₀ then vₙ",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-08"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "u_n = 6 - \\frac{7}{2}\\left(\\frac{2}{3}\\right)^n"
+     },
+     {
+      "name": "cancel",
+      "value": "\\frac{7}{2}\\left(\\frac{2}{3}\\right)^n"
+     },
+     {
+      "name": "result",
+      "value": "\\lim_{n \\to +\\infty} u_n = 6"
+     }
+    ],
+    "voice_ar": "ثُمَّ يُو إِنْ يُسَاوِي فِي إِنْ زَائِدْ إِلْ، أَيْ سِتَّةٌ نَاقِصْ سَبْعَةٌ عَلَى اثْنَيْنِ ضَرْبَ ثُلُثَيْنِ أُسْ إِنْ. وَالنِّهَايَةُ سِتَّةٌ.",
+    "voice_en": "Then u n equals v n plus l, that is six minus seven over two times two thirds to the power n. And the limit is six.",
+    "caption_ar": "النهاية تساوي 6",
+    "caption_en": "The limit equals 6",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-08"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "u_n = v_n"
+     },
+     {
+      "name": "right",
+      "value": "u_n = v_n + ℓ"
+     },
+     {
+      "name": "cross_out",
+      "value": "u_n = v_n"
+     },
+     {
+      "name": "fix",
+      "value": "+ ℓ"
+     }
+    ],
+    "voice_ar": "فَخٌّ شَائِعٌ: نِسْيَانُ إِلْ عِنْدَ الرُّجُوعِ إِلَى يُو إِنْ. الصَّحِيحُ: يُو إِنْ يُسَاوِي فِي إِنْ زَائِدْ إِلْ.",
+    "voice_en": "A classic trap: forgetting l when going back to u n. The right way: u n equals v n plus l.",
+    "caption_ar": "لا تنسوا ℓ عند الرجوع",
+    "caption_en": "Do not forget ℓ when going back",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-174"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2025 - دورة جوان - تقني رياضي - الموضوع 1 - التمرين 2 - السؤال 2أ"
+     },
+     {
+      "name": "question",
+      "value": "(v_n) المتتالية العددية المعرّفة على ℕ بـ: v_n = ln u_n − 2ln 2. بيّن أنّ (v_n) هندسيّة أساسها 1/2 ثمّ اكتب v_n بدلالة n"
+     }
+    ],
+    "voice_ar": "سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، سَنَةَ أَلْفَيْنِ وَخَمْسَةٍ وَعِشْرِينَ. بَيِّنُوا أَنَّ فِي إِنْ هَنْدَسِيَّةٌ أَسَاسُهَا نِصْفٌ.",
+    "voice_en": "A real bac question, year 2025. Show that v n is geometric with ratio one half.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real question from the bac",
+    "source_ids": [
+     "tm/out/3015/chapter_05/practice.json#tp_03"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "v_{n+1} = \\ln(2\\sqrt{u_n}) - 2\\ln 2"
+     },
+     {
+      "name": "to",
+      "value": "v_{n+1} = \\frac{1}{2}v_n"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{1}{2}"
+     }
+    ],
+    "voice_ar": "فِي الحَلِّ الرَّسْمِيِّ: فِي إِنْ زَائِدْ وَاحِدٍ يُسَاوِي نِصْفَ فِي إِنْ. وَفِي صِفْرْ يُسَاوِي اثْنَيْنِ نَاقِصْ لُوغَارِيتْم أَرْبَعَةٍ.",
+    "voice_en": "In the official solution: v n plus one equals one half of v n. And v zero equals two minus log of four.",
+    "caption_ar": "vₙ₊₁ = ½ vₙ",
+    "caption_en": "vₙ₊₁ = ½ vₙ",
+    "source_ids": [
+     "tm/out/3015/chapter_05/practice.json#tp_03"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "tm/brain/tm_ch05.json#skill_cards/M-SEQ-08"
+   ]
+  },
+  "source_ids": [
+   "tm/brain/tm_ch05.json#skill_cards/M-SEQ-08",
+   "tm/brain/misconceptions/math.json#MC-MATH-172",
+   "tm/brain/misconceptions/math.json#MC-MATH-173",
+   "tm/brain/misconceptions/math.json#MC-MATH-174",
+   "tm/out/3015/chapter_05/practice.json#tp_03"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "With l = b/(1-a): a*w + b - l = a*(w - l), so v(n+1) = a*v(n)",
+    "lhs": "a*w + b - b/(1-a)",
+    "rhs": "a*(w - b/(1-a))",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "l = b/(1-a) solves l = a*l + b",
+    "lhs": "b/(1-a)",
+    "rhs": "a*(b/(1-a)) + b",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong version l = b/a is not equal to b/(1-a)",
+    "lhs": "b/a",
+    "rhs": "b/(1-a)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Example: l = 6 solves l = (2/3)l + 2",
+    "lhs": "Rational(2,3)*6 + 2",
+    "rhs": "6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Example: v0 = 5/2 - 6 = -7/2",
+    "lhs": "Rational(5,2) - 6",
+    "rhs": "-Rational(7,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Example: the closed form gives u0 = 5/2",
+    "lhs": "6 - Rational(7,2)*Rational(2,3)**0",
+    "rhs": "Rational(5,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Example: the closed form satisfies u(n+1) = (2/3)u(n) + 2",
+    "lhs": "6 - Rational(7,2)*Rational(2,3)**(n+1)",
+    "rhs": "Rational(2,3)*(6 - Rational(7,2)*Rational(2,3)**n) + 2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Example: the limit of 6 - (7/2)(2/3)^n is 6",
+    "lhs": "limit(6 - Rational(7,2)*Rational(2,3)**n, n, oo)",
+    "rhs": "6",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2025: ln(2*sqrt(w)) - 2 ln 2 = (1/2)(ln w - 2 ln 2)",
+    "lhs": "log(2*sqrt(w)) - 2*log(2)",
+    "rhs": "Rational(1,2)*(log(w) - 2*log(2))",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2025: v0 = ln(e^2) - 2 ln 2 = 2 - 2 ln 2",
+    "lhs": "log(exp(2)) - 2*log(2)",
+    "rhs": "2 - 2*log(2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2025: ln 4 = 2 ln 2",
+    "lhs": "log(4)",
+    "rhs": "2*log(2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2025: (2 - ln 4)(1/2)^n = (1 - ln 2)/2^(n-1)",
+    "lhs": "(2 - 2*log(2))*Rational(1,2)**n",
+    "rhs": "(1 - log(2))/2**(n-1)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The count of real bac questions using this skill (20 questions, 9 years) is not shown in this video."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 7 bac_paper.exam_sheet.header 76 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 151,
+  "est_seconds": 66,
+  "declared_seconds": 69,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "With l = b/(1-a): a*w + b - l = a*(w - l), so v(n+1) = a*v(n)",
+    "lhs": "a*w + b - b/(1-a)",
+    "rhs": "a*(w - b/(1-a))",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "a*w + b - b/(1 - a)",
+     "rhs": "a*(-b/(1 - a) + w)"
+    }
+   },
+   {
+    "claim_en": "l = b/(1-a) solves l = a*l + b",
+    "lhs": "b/(1-a)",
+    "rhs": "a*(b/(1-a)) + b",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "b/(1 - a)",
+     "rhs": "a*b/(1 - a) + b"
+    }
+   },
+   {
+    "claim_en": "The wrong version l = b/a is not equal to b/(1-a)",
+    "lhs": "b/a",
+    "rhs": "b/(1-a)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "b/a",
+     "rhs": "b/(1 - a)"
+    }
+   },
+   {
+    "claim_en": "Example: l = 6 solves l = (2/3)l + 2",
+    "lhs": "Rational(2,3)*6 + 2",
+    "rhs": "6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "6",
+     "rhs": "6"
+    }
+   },
+   {
+    "claim_en": "Example: v0 = 5/2 - 6 = -7/2",
+    "lhs": "Rational(5,2) - 6",
+    "rhs": "-Rational(7,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-7/2",
+     "rhs": "-7/2"
+    }
+   },
+   {
+    "claim_en": "Example: the closed form gives u0 = 5/2",
+    "lhs": "6 - Rational(7,2)*Rational(2,3)**0",
+    "rhs": "Rational(5,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5/2",
+     "rhs": "5/2"
+    }
+   },
+   {
+    "claim_en": "Example: the closed form satisfies u(n+1) = (2/3)u(n) + 2",
+    "lhs": "6 - Rational(7,2)*Rational(2,3)**(n+1)",
+    "rhs": "Rational(2,3)*(6 - Rational(7,2)*Rational(2,3)**n) + 2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "6 - 7*(2/3)**(n + 1)/2",
+     "rhs": "6 - 7*(2/3)**n/3"
+    }
+   },
+   {
+    "claim_en": "Example: the limit of 6 - (7/2)(2/3)^n is 6",
+    "lhs": "limit(6 - Rational(7,2)*Rational(2,3)**n, n, oo)",
+    "rhs": "6",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "6",
+     "rhs": "6"
+    }
+   },
+   {
+    "claim_en": "Bac 2025: ln(2*sqrt(w)) - 2 ln 2 = (1/2)(ln w - 2 ln 2)",
+    "lhs": "log(2*sqrt(w)) - 2*log(2)",
+    "rhs": "Rational(1,2)*(log(w) - 2*log(2))",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "log(2*sqrt(w)) - 2*log(2)",
+     "rhs": "log(w)/2 - log(2)"
+    }
+   },
+   {
+    "claim_en": "Bac 2025: v0 = ln(e^2) - 2 ln 2 = 2 - 2 ln 2",
+    "lhs": "log(exp(2)) - 2*log(2)",
+    "rhs": "2 - 2*log(2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2 - 2*log(2)",
+     "rhs": "2 - 2*log(2)"
+    }
+   },
+   {
+    "claim_en": "Bac 2025: ln 4 = 2 ln 2",
+    "lhs": "log(4)",
+    "rhs": "2*log(2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "log(4)",
+     "rhs": "2*log(2)"
+    }
+   },
+   {
+    "claim_en": "Bac 2025: (2 - ln 4)(1/2)^n = (1 - ln 2)/2^(n-1)",
+    "lhs": "(2 - 2*log(2))*Rational(1,2)**n",
+    "rhs": "(1 - log(2))/2**(n-1)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(2 - 2*log(2))/2**n",
+     "rhs": "2**(1 - n)*(1 - log(2))"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4338,
+  "output_tokens": 17071,
+  "output_tokens_details": {
+   "thinking_tokens": 11967
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.090345,
+ "batch_price": true
+}

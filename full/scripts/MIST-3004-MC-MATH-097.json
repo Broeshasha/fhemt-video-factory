@@ -1,0 +1,328 @@
+{
+ "id": "MIST-3004-MC-MATH-097",
+ "job": {
+  "id": "MIST-3004-MC-MATH-097",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "v2/math_ch01",
+  "module": "3004",
+  "chapter": "chapter_01",
+  "also_modules": [
+   "3014"
+  ],
+  "misconception": "MC-MATH-097",
+  "quiz_options_using_it": 12,
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: نشتق بدل أن نبحث عن الحل",
+   "en": "Common mistake: differentiating instead of looking for the solution"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "y′ = 3x² ⇒ y = 6x"
+    },
+    {
+     "name": "right",
+     "value": "y′ = 3x² ⇒ y = x³ + 5"
+    },
+    {
+     "name": "cross_out",
+     "value": "y = 6x"
+    },
+    {
+     "name": "fix",
+     "value": "y = x³ + 5"
+    }
+   ],
+   "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: نَشْتَقُّ الدَّالَّةَ بَدَلَ أَنْ نَبْحَثَ عَنِ الحَلِّ.",
+   "voice_en": "A classic trap: we differentiate the function instead of looking for the solution.",
+   "caption_ar": "نشتق بدل أن نبحث عن الحل",
+   "caption_en": "We differentiate instead of searching for the solution",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-097",
+    "v2/out/3004/chapter_01/extras.json#q_020"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "3x^{2}"
+     },
+     {
+      "name": "to",
+      "value": "6x"
+     },
+     {
+      "name": "accent",
+      "value": "6x"
+     }
+    ],
+    "voice_ar": "لِنَرَ المُعَادَلَةَ: المُشْتَقُّ يُسَاوِي ثَلَاثَةَ إِكْس تَرْبِيع. اِشْتِقَاقُ ثَلَاثَةِ إِكْس تَرْبِيع يُعْطِي سِتَّةَ إِكْس.",
+    "voice_en": "Let's look at the equation: the derivative equals 3x squared. Differentiating 3x squared gives 6x.",
+    "caption_ar": "اشتقاق 3x² يعطي 6x",
+    "caption_en": "Differentiating 3x² gives 6x",
+    "source_ids": [
+     "v2/out/3004/chapter_01/extras.json#q_020",
+     "v2/brain/misconceptions/math.json#MC-MATH-097"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "نبحث عن g || حيث g′ = f"
+     },
+     {
+      "name": "accent",
+      "value": "حيث g′ = f"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "لَا بَأْسَ، لِنُصَحِّحْ مَعًا. هَذَا اشْتِقَاقٌ، وَالمَطْلُوبُ العَكْسُ. نَبْحَثُ عَنْ دَالَّةٍ جِي، مُشْتَقُّهَا إِفْ.",
+    "voice_en": "No worries, let's fix it together. That is differentiating, and what is asked is the opposite. We look for a function g whose derivative is f.",
+    "caption_ar": "نبحث عن g حيث g′ = f",
+    "caption_en": "Look for g with g′ = f",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-097",
+     "v2/brain/math_ch01.json#skill_cards/M-DER-08"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "y' = 3x^{2}"
+     },
+     {
+      "name": "to",
+      "value": "y = x^{3} + 5"
+     },
+     {
+      "name": "accent",
+      "value": "x^{3} + 5"
+     }
+    ],
+    "voice_ar": "فِي المِثَالِ: نَبْحَثُ عَنْ دَالَّةٍ مُشْتَقُّهَا ثَلَاثَةُ إِكْس تَرْبِيع. إِنَّ إِكْس مُكَعَّب زَائِدَ خَمْسَةٍ حَلٌّ.",
+    "voice_en": "In the example: we look for a function whose derivative is 3x squared. x cubed plus 5 is a solution.",
+    "caption_ar": "الحل: x³ + 5",
+    "caption_en": "The solution: x³ + 5",
+    "source_ids": [
+     "v2/out/3004/chapter_01/extras.json#q_020"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "نتحقق بالاشتقاق || الحلول: g + c"
+     },
+     {
+      "name": "accent",
+      "value": "الحلول: g + c"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "تَحَقَّقُوا بِالِاشْتِقَاقِ: مُشْتَقُّ إِكْس مُكَعَّب زَائِدِ خَمْسَةٍ هُوَ ثَلَاثَةُ إِكْس تَرْبِيع. وَالحُلُولُ كُلُّهَا جِي زَائِد سِي.",
+    "voice_en": "Check by differentiating: the derivative of x cubed plus 5 is 3x squared. And all the solutions are g plus c.",
+    "caption_ar": "نتحقق بالاشتقاق، والحلول g + c",
+    "caption_en": "Check by differentiating; solutions are g + c",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-DER-08",
+     "v2/out/3004/chapter_01/extras.json#q_020"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِمَزِيدٍ مِنَ الأَفْكَارِ الوَاضِحَةِ.",
+   "voice_en": "Follow Fhemt for more clear ideas.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_01/source.json#chapter.title",
+   "v2/brain/misconceptions/math.json#MC-MATH-097",
+   "v2/brain/math_ch01.json#skill_cards/M-DER-08",
+   "v2/out/3004/chapter_01/extras.json#q_020"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The derivative of 3x^2 is 6x (what the wrong move gives)",
+    "lhs": "diff(3*x**2, x)",
+    "rhs": "6*x",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The derivative of x^3 + 5 is 3x^2, so x^3 + 5 solves y' = 3x^2",
+    "lhs": "diff(x**3 + 5, x)",
+    "rhs": "3*x**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "6x is NOT a solution of y' = 3x^2 (its derivative is not 3x^2)",
+    "lhs": "diff(6*x, x)",
+    "rhs": "3*x**2",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "x^3 + c solves y' = 3x^2 for every constant c",
+    "lhs": "diff(x**3 + c, x)",
+    "rhs": "3*x**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "No data on how many students make this mistake, so the script only calls it a classic trap."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 74,
+  "est_seconds": 32,
+  "declared_seconds": 33,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The derivative of 3x^2 is 6x (what the wrong move gives)",
+    "lhs": "diff(3*x**2, x)",
+    "rhs": "6*x",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "6*x",
+     "rhs": "6*x"
+    }
+   },
+   {
+    "claim_en": "The derivative of x^3 + 5 is 3x^2, so x^3 + 5 solves y' = 3x^2",
+    "lhs": "diff(x**3 + 5, x)",
+    "rhs": "3*x**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3*x**2",
+     "rhs": "3*x**2"
+    }
+   },
+   {
+    "claim_en": "6x is NOT a solution of y' = 3x^2 (its derivative is not 3x^2)",
+    "lhs": "diff(6*x, x)",
+    "rhs": "3*x**2",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "6",
+     "rhs": "3*x**2"
+    }
+   },
+   {
+    "claim_en": "x^3 + c solves y' = 3x^2 for every constant c",
+    "lhs": "diff(x**3 + c, x)",
+    "rhs": "3*x**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3*x**2",
+     "rhs": "3*x**2"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3171,
+  "output_tokens": 7839,
+  "output_tokens_details": {
+   "thinking_tokens": 5264
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.043018,
+ "batch_price": true
+}

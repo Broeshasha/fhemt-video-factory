@@ -1,0 +1,392 @@
+{
+ "id": "CH-3003-02",
+ "job": {
+  "id": "CH-3003-02",
+  "kind": "chapter",
+  "subject": "chem",
+  "batch": "v2/chem_ch02",
+  "module": "3003",
+  "chapter": "chapter_02",
+  "also_modules": [
+   "3013"
+  ],
+  "example_skill": "C-EQ-10",
+  "styles": [
+   "math_motion",
+   "big_numbers",
+   "whiteboard"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   120
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "الفصل في دقيقتين: تطور جملة نحو التوازن",
+   "en": "Chapter in 2 minutes: Towards equilibrium"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "big_numbers",
+   "whiteboard"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\mathrm{pH} = -\\log[\\mathrm{H_3O^+}]"
+    },
+    {
+     "name": "to",
+     "value": "[\\mathrm{H_3O^+}] = 10^{-\\mathrm{pH}}"
+    },
+    {
+     "name": "accent",
+     "value": "10^{-\\mathrm{pH}}"
+    }
+   ],
+   "voice_ar": "هَلْ تَعْرِفُونَ كَيْفَ نَجِدُ التَّرْكِيزَ مِنَ الأُسِّ الهِيدْرُوجِينِيِّ؟",
+   "voice_en": "Do you know how to find the concentration from the pH?",
+   "caption_ar": "من الأس الهيدروجيني إلى التركيز",
+   "caption_en": "From pH to concentration",
+   "source_ids": [
+    "v2/brain/chem_ch02.json#skill_cards/C-EQ-01"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 9,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "عند 25 °C المحلول الحمضي له pH < 7"
+     },
+     {
+      "name": "highlight",
+      "value": "pH < 7"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "الأُسُّ الهِيدْرُوجِينِيُّ يَقِيسُ الحُمُوضَةَ. عِنْدَ خَمْسٍ وَعِشْرِينَ دَرَجَةً مِئَوِيَّةً، الحَمْضِيُّ أُسُّهُ أَصْغَرُ مِنْ سَبْعَةٍ. نُقْصَانُ وَحْدَةٍ يَضْرِبُ التَّرْكِيزَ فِي عَشَرَةٍ.",
+    "voice_en": "The pH measures acidity. At 25 °C, an acidic solution has a pH smaller than 7. One unit lower multiplies the concentration by 10.",
+    "caption_ar": "الحمضي أصغر من 7",
+    "caption_en": "Acidic is below 7",
+    "source_ids": [
+     "v2/brain/chem_ch02.json#skill_cards/C-EQ-01"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3003/chapter_02/svg/fig_proton.svg"
+     },
+     {
+      "name": "caption",
+      "value": "الحمض يفقد بروتونا والأساس يكتسبه"
+     }
+    ],
+    "voice_ar": "الحَمْضُ يَفْقِدُ بُرُوتُونًا، وَالأَسَاسُ يَكْتَسِبُهُ. وَفَرْدَا الثُّنَائِيَّةِ يَخْتَلِفَانِ بِبُرُوتُونٍ وَاحِدٍ. وَالمَاءُ يَكُونُ حَمْضًا أَوْ أَسَاسًا.",
+    "voice_en": "An acid loses a proton, a base gains it. The two forms of a couple differ by one proton. Water can be an acid or a base.",
+    "caption_ar": "حمض وأساس برونشتد",
+    "caption_en": "Brønsted acid and base",
+    "source_ids": [
+     "v2/brain/chem_ch02.json#skill_cards/C-EQ-02"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\tau_f = \\frac{x_f}{x_{max}}"
+     },
+     {
+      "name": "to",
+      "value": "\\tau_f = \\frac{10^{-\\mathrm{pH}}}{c}"
+     },
+     {
+      "name": "accent",
+      "value": "10^{-\\mathrm{pH}}"
+     }
+    ],
+    "voice_ar": "نِسْبَةُ التَّقَدُّمِ النِّهَائِيِّ تُحَدِّدُ قُوَّةَ الحَمْضِ. إِذَا سَاوَتْ وَاحِدًا فَالحَمْضُ قَوِيٌّ. وَإِذَا كَانَتْ أَصْغَرَ مِنْ وَاحِدٍ فَهُوَ ضَعِيفٌ.",
+    "voice_en": "The final progress rate decides the strength of the acid. If it equals one the acid is strong. If it is smaller than one it is weak.",
+    "caption_ar": "نسبة التقدم النهائي",
+    "caption_en": "Final progress rate",
+    "source_ids": [
+     "v2/brain/chem_ch02.json#skill_cards/C-EQ-03"
+    ]
+   },
+   {
+    "seconds": 10,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3003/chapter_02/svg/fig_predom.svg"
+     },
+     {
+      "name": "caption",
+      "value": "الصفة الغالبة بين الحمض والأساس"
+     }
+    ],
+    "voice_ar": "الصِّفَةُ الغَالِبَةُ تُعْرَفُ بِالمُقَارَنَةِ. إِذَا كَانَ الأُسُّ الهِيدْرُوجِينِيُّ أَصْغَرَ مِنْ بِي كَا فَالحَمْضُ غَالِبٌ، وَإِذَا كَانَ أَكْبَرَ فَالأَسَاسُ غَالِبٌ.",
+    "voice_en": "The predominant form is found by comparing. If the pH is smaller than pKa the acid predominates; if it is larger the base predominates.",
+    "caption_ar": "الصفة الغالبة",
+    "caption_en": "Predominant form",
+    "source_ids": [
+     "v2/brain/chem_ch02.json#skill_cards/C-EQ-07",
+     "v2/brain/chem_ch02.json#skill_cards/C-EQ-08"
+    ]
+   },
+   {
+    "seconds": 10,
+    "template": "big_numbers.count_up",
+    "params": [
+     {
+      "name": "value",
+      "value": "89"
+     },
+     {
+      "name": "label",
+      "value": "أسئلة منقطة عن المعايرة، 2008-2026"
+     }
+    ],
+    "voice_ar": "فِي فِهْرِسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ، تِسْعَةٌ وَثَمَانُونَ سُؤَالًا مُنَقَّطًا عَنِ المُعَايَرَةِ، مِنْ أَلْفَيْنِ وَثَمَانِيَةٍ إِلَى أَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ.",
+    "voice_en": "In our index of real bac papers, 89 scored questions are about titration, from 2008 to 2026.",
+    "caption_ar": "89 سؤالا عن المعايرة",
+    "caption_en": "89 questions on titration",
+    "source_ids": [
+     "v2/brain/chem/bac_steps.json#3003/count/C-EQ-10"
+    ]
+   },
+   {
+    "seconds": 10,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "c_aV_a = c_bV_{bE}"
+     },
+     {
+      "name": "term",
+      "value": "V_a"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "c_a = \\frac{c_bV_{bE}}{V_a}"
+     }
+    ],
+    "voice_ar": "عِنْدَ التَّكَافُؤِ: سِي أَ فِي أَ يُسَاوِي سِي بِي فِي بِي إِي. نَقْسِمُ الطَّرَفَيْنِ عَلَى فِي أَ، فَنَجِدُ سِي أَ.",
+    "voice_en": "At equivalence: c_a·V_a equals c_b·V_bE. We divide both sides by V_a and find c_a.",
+    "caption_ar": "علاقة التكافؤ",
+    "caption_en": "The equivalence relation",
+    "source_ids": [
+     "v2/brain/chem_ch02.json#skill_cards/C-EQ-10"
+    ]
+   },
+   {
+    "seconds": 10,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "c_a = \\frac{0{,}02 \\times 22}{20}"
+     },
+     {
+      "name": "to",
+      "value": "c_a = 2{,}2\\times 10^{-2}\\,\\mathrm{mol/L}"
+     },
+     {
+      "name": "accent",
+      "value": "2{,}2\\times 10^{-2}"
+     }
+    ],
+    "voice_ar": "صِفْر فَاصِل صِفْر اثْنَانِ ضَرْبَ اثْنَيْنِ وَعِشْرِينَ عَلَى عِشْرِينَ. اثْنَانِ فَاصِل اثْنَانِ ضَرْبَ عَشَرَةٍ أُسْ سَالِبِ اثْنَيْنِ مُول فِي اللِّتْر.",
+    "voice_en": "0.02 times 22 over 20. That is 2.2 times 10 to the power minus 2 mol/L.",
+    "caption_ar": "النتيجة: التركيز",
+    "caption_en": "The result: the concentration",
+    "source_ids": [
+     "v2/brain/chem_ch02.json#skill_cards/C-EQ-10"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "نتعلم معا خطوة بخطوة"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ، وَلِنَتَعَلَّمْ مَعًا خُطْوَةً بِخُطْوَةٍ.",
+   "voice_en": "Follow Fhemt, and let's learn together step by step.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/brain/chem_ch02.json#skill_cards/C-EQ-01",
+   "v2/brain/chem_ch02.json#skill_cards/C-EQ-02",
+   "v2/brain/chem_ch02.json#skill_cards/C-EQ-03",
+   "v2/brain/chem_ch02.json#skill_cards/C-EQ-07",
+   "v2/brain/chem_ch02.json#skill_cards/C-EQ-08",
+   "v2/brain/chem_ch02.json#skill_cards/C-EQ-10",
+   "v2/brain/chem/bac_steps.json#3003/count/C-EQ-10"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "If [H3O+] = 10^(-pH) then -log10([H3O+]) gives back pH",
+    "lhs": "log(10**(-pH))/log(10)",
+    "rhs": "-pH",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Dividing c_a*V_a = c_b*V_bE by V_a gives c_a = c_b*V_bE/V_a",
+    "lhs": "c_b*V_bE/V_a*V_a",
+    "rhs": "c_b*V_bE",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "0.02 × 22 / 20 = 0.022",
+    "lhs": "Rational(2,100)*22/20",
+    "rhs": "Rational(22,1000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2.2 × 10^-2 = 0.022",
+    "lhs": "Rational(22,10)*Rational(1,100)",
+    "rhs": "Rational(22,1000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The chapter skills on Ke, quotient Qr and K, conductivity, acid-base reaction K, coloured indicators, and dilution and purity are not covered in this short video, to keep it short.",
+   "The spoken readings of pH (as «الأُسُّ الهِيدْرُوجِينِيُّ») and pKa (as «بِي كَا») are not in the PRONUNCIATION file and need a native check.",
+   "The pack has no real bac item for this chapter, so no bac question is quoted."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 144,
+  "est_seconds": 63,
+  "declared_seconds": 75,
+  "styles_used": [
+   "big_numbers",
+   "math_motion",
+   "whiteboard"
+  ],
+  "sympy": [
+   {
+    "claim_en": "If [H3O+] = 10^(-pH) then -log10([H3O+]) gives back pH",
+    "lhs": "log(10**(-pH))/log(10)",
+    "rhs": "-pH",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "log(10**(-pH))/log(10)",
+     "rhs": "-pH"
+    }
+   },
+   {
+    "claim_en": "Dividing c_a*V_a = c_b*V_bE by V_a gives c_a = c_b*V_bE/V_a",
+    "lhs": "c_b*V_bE/V_a*V_a",
+    "rhs": "c_b*V_bE",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "V_bE*c_b",
+     "rhs": "V_bE*c_b"
+    }
+   },
+   {
+    "claim_en": "0.02 × 22 / 20 = 0.022",
+    "lhs": "Rational(2,100)*22/20",
+    "rhs": "Rational(22,1000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "11/500",
+     "rhs": "11/500"
+    }
+   },
+   {
+    "claim_en": "2.2 × 10^-2 = 0.022",
+    "lhs": "Rational(22,10)*Rational(1,100)",
+    "rhs": "Rational(22,1000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "11/500",
+     "rhs": "11/500"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 9425,
+  "output_tokens": 17423,
+  "output_tokens_details": {
+   "thinking_tokens": 13271
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.097192,
+ "batch_price": true
+}

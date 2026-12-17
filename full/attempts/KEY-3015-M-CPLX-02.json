@@ -1,0 +1,550 @@
+{
+ "id": "KEY-3015-M-CPLX-02",
+ "job": {
+  "id": "KEY-3015-M-CPLX-02",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch10",
+  "module": "3015",
+  "chapter": "chapter_10",
+  "also_modules": [],
+  "skill": "M-CPLX-02",
+  "bac_count": 1,
+  "styles": [
+   "wrong_right",
+   "notebook",
+   "math_motion"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "المرافق والطويلة",
+   "en": "Conjugate and modulus"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "wrong_right",
+   "notebook",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "$|a + ib|$ = $a + b$"
+    },
+    {
+     "name": "right",
+     "value": "$|a + ib|$ = $\\sqrt{a^2 + b^2}$"
+    },
+    {
+     "name": "cross_out",
+     "value": "$a + b$"
+    },
+    {
+     "name": "fix",
+     "value": "$\\sqrt{a^2 + b^2}$"
+    }
+   ],
+   "voice_ar": "هَلْ طُولِيَّةُ العَدَدِ المُرَكَّبِ تُسَاوِي مَجْمُوعَ جُزْأَيْهِ؟ لَا! لِنَرَ الصَّحِيحَ.",
+   "voice_en": "Is the modulus of a complex number equal to the sum of its two parts? No! Let's see the right way.",
+   "caption_ar": "هل الطويلة مجموع الجزأين؟",
+   "caption_en": "Is the modulus the sum of the two parts?",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-242"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "المرافق: $\\bar{z} = x - iy$ || الطويلة: $|z| = \\sqrt{x^2 + y^2}$"
+     }
+    ],
+    "voice_ar": "لِنَتَذَكَّرِ القَاعِدَتَيْنِ. المُرَافِقُ: نُغَيِّرُ إِشَارَةَ الجُزْءِ التَّخَيُّلِيِّ فَقَطْ. وَالطُّولِيَّةُ: جَذْرُ مَجْمُوعِ مُرَبَّعِ الجُزْءِ الحَقِيقِيِّ وَمُرَبَّعِ الجُزْءِ التَّخَيُّلِيِّ.",
+    "voice_en": "Let's recall the two rules. The conjugate: only the sign of the imaginary part changes. The modulus: the root of the sum of the square of the real part and the square of the imaginary part.",
+    "caption_ar": "قاعدتان أساسيتان",
+    "caption_en": "Two key rules",
+    "source_ids": [
+     "tm/brain/math/../../tm_ch10.json#skill_cards/M-CPLX-02",
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-02"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "z \\bar{z}"
+     },
+     {
+      "name": "to",
+      "value": "|z|^2"
+     },
+     {
+      "name": "accent",
+      "value": "|z|^2"
+     }
+    ],
+    "voice_ar": "لَاحِظُوا: إِذَا ضَرَبْنَا العَدَدَ فِي مُرَافِقِهِ، حَصَلْنَا عَلَى مُرَبَّعِ طُولِيَّتِهِ.",
+    "voice_en": "Notice: if we multiply the number by its conjugate, we get the square of its modulus.",
+    "caption_ar": "العدد في مرافقه",
+    "caption_en": "A number times its conjugate",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-02"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "المرافق: $-x + iy$"
+     },
+     {
+      "name": "right",
+      "value": "المرافق: $x - iy$"
+     },
+     {
+      "name": "cross_out",
+      "value": "$-x + iy$"
+     },
+     {
+      "name": "fix",
+      "value": "$x - iy$"
+     }
+    ],
+    "voice_ar": "خَطَأٌ شَائِعٌ: تَغْيِيرُ إِشَارَةِ الجُزْءِ الحَقِيقِيِّ. الصَّحِيحُ أَنْ نُغَيِّرَ إِشَارَةَ الجُزْءِ التَّخَيُّلِيِّ فَقَطْ.",
+    "voice_en": "A common mistake: changing the sign of the real part. The right way is to change only the sign of the imaginary part.",
+    "caption_ar": "نغيّر إشارة الجزء التخيلي فقط",
+    "caption_en": "Change only the imaginary part's sign",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-244"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "notebook.highlighter",
+    "params": [
+     {
+      "name": "text",
+      "value": "المسافة: $AB$ = $|z_B - z_A|$"
+     },
+     {
+      "name": "highlight",
+      "value": "$|z_B - z_A|$"
+     }
+    ],
+    "voice_ar": "وَالمَسَافَةُ بَيْنَ نُقْطَتَيْنِ هِيَ طُولِيَّةُ الفَرْقِ بَيْنَ لَاحِقَتَيْهِمَا: زِدْ بِي نَاقِص زِدْ أَ.",
+    "voice_en": "The distance between two points is the modulus of the difference of their complex numbers: z_B minus z_A.",
+    "caption_ar": "المسافة = طويلة الفرق",
+    "caption_en": "Distance = modulus of the difference",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-02"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "z_B - z_A = (5 + 3i) - (2 - i)"
+     },
+     {
+      "name": "to",
+      "value": "z_B - z_A = 3 + 4i"
+     },
+     {
+      "name": "accent",
+      "value": "3 + 4i"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: النُّقْطَتَانِ أَ وَبِي. نَحْسُبُ الفَرْقَ: الجُزْءُ الحَقِيقِيُّ ثَلَاثَةٌ، وَالجُزْءُ التَّخَيُّلِيُّ أَرْبَعَةٌ.",
+    "voice_en": "Example: points A and B. We compute the difference: the real part is three and the imaginary part is four.",
+    "caption_ar": "نحسب الفرق أولا",
+    "caption_en": "First compute the difference",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-02"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "notebook.highlighter",
+    "params": [
+     {
+      "name": "text",
+      "value": "$AB$ = $\\sqrt{9 + 16}$ = $5$"
+     },
+     {
+      "name": "highlight",
+      "value": "$5$"
+     }
+    ],
+    "voice_ar": "نُطَبِّقُ القَاعِدَةَ: إِذَنِ المَسَافَةُ جَذْرُ تِسْعَةٍ زَائِدِ سِتَّةَ عَشَرَ، أَيْ خَمْسَةٌ.",
+    "voice_en": "We apply the rule: so the distance is the root of nine plus sixteen, that is five.",
+    "caption_ar": "المسافة تساوي 5",
+    "caption_en": "The distance is 5",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "|(2 - i)^4| = |2 - i|^4"
+     },
+     {
+      "name": "to",
+      "value": "(\\sqrt{5})^4 = 25"
+     },
+     {
+      "name": "accent",
+      "value": "25"
+     }
+    ],
+    "voice_ar": "ثُمَّ نَحْسُبُ طُولِيَّةَ القُوَّةِ الرَّابِعَةِ. طُولِيَّةُ العَدَدِ المُعْطَى جَذْرُ خَمْسَةٍ، وَبِالقُوَّةِ الرَّابِعَةِ نَحْصُلُ عَلَى خَمْسَةٍ وَعِشْرِينَ.",
+    "voice_en": "Then we compute the modulus of the fourth power. The modulus of the given number is the root of five, and to the fourth power we get twenty-five.",
+    "caption_ar": "طويلة القوة الرابعة تساوي 25",
+    "caption_en": "Modulus of the 4th power is 25",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-02"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "$|z^n|$ = $n|z|$"
+     },
+     {
+      "name": "right",
+      "value": "$|z^n|$ = $|z|^n$"
+     },
+     {
+      "name": "cross_out",
+      "value": "$n|z|$"
+     },
+     {
+      "name": "fix",
+      "value": "$|z|^n$"
+     }
+    ],
+    "voice_ar": "وَهَذَا فَخٌّ آخَرُ: طُولِيَّةُ القُوَّةِ لَا تُسَاوِي إِنْ ضَرْبَ الطُّولِيَّةِ. الصَّحِيحُ: الطُّولِيَّةُ أُسْ إِنْ.",
+    "voice_en": "And here is another trap: the modulus of a power is not n times the modulus. The right way: the modulus to the power n.",
+    "caption_ar": "فخ آخر: الأسّ",
+    "caption_en": "Another trap: the exponent",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-243"
+    ]
+   },
+   {
+    "seconds": 4,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "الطويلة عدد حقيقي موجب دائما"
+     },
+     {
+      "name": "color",
+      "value": "amber"
+     }
+    ],
+    "voice_ar": "وَأَخِيرًا، تَذَكَّرُوا: الطُّولِيَّةُ دَائِمًا عَدَدٌ حَقِيقِيٌّ مُوجَبٌ.",
+    "voice_en": "Finally, remember: a modulus is always a non-negative real number.",
+    "caption_ar": "الطويلة عدد حقيقي موجب",
+    "caption_en": "A modulus is a non-negative real",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-02"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3015/chapter_10/source.json#chapter.title",
+   "tm/brain/tm_ch10.json#skill_cards/M-CPLX-02",
+   "tm/brain/misconceptions/math.json#MC-MATH-242",
+   "tm/brain/misconceptions/math.json#MC-MATH-243",
+   "tm/brain/misconceptions/math.json#MC-MATH-244"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "sqrt(9+16) = 5",
+    "lhs": "sqrt(9+16)",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(sqrt 5)^4 = 25",
+    "lhs": "sqrt(5)**4",
+    "rhs": "25",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Real part of z_B - z_A is 5 - 2 = 3",
+    "lhs": "5-2",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Imaginary part of z_B - z_A is 3 - (-1) = 4",
+    "lhs": "3-(-1)",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "sqrt(3^2+4^2) = 5",
+    "lhs": "sqrt(3**2+4**2)",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "|2 - i| = sqrt(2^2 + (-1)^2) = sqrt 5",
+    "lhs": "sqrt(2**2+(-1)**2)",
+    "rhs": "sqrt(5)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong: sqrt(a^2+b^2) is not equal to a+b",
+    "lhs": "sqrt(a**2+b**2)",
+    "rhs": "a+b",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong: r^n is not equal to n*r",
+    "lhs": "r**n",
+    "rhs": "n*r",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "z times conjugate: x^2+y^2 = |z|^2",
+    "lhs": "x**2+y**2",
+    "rhs": "sqrt(x**2+y**2)**2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": false,
+  "fails": [
+   "ids: scene 1 source id not in pack: tm/brain/math/../../tm_ch10.json#skill_cards/M-CPLX-02"
+  ],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 130,
+  "est_seconds": 57,
+  "declared_seconds": 64,
+  "styles_used": [
+   "math_motion",
+   "notebook",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "sqrt(9+16) = 5",
+    "lhs": "sqrt(9+16)",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5",
+     "rhs": "5"
+    }
+   },
+   {
+    "claim_en": "(sqrt 5)^4 = 25",
+    "lhs": "sqrt(5)**4",
+    "rhs": "25",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "25",
+     "rhs": "25"
+    }
+   },
+   {
+    "claim_en": "Real part of z_B - z_A is 5 - 2 = 3",
+    "lhs": "5-2",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3",
+     "rhs": "3"
+    }
+   },
+   {
+    "claim_en": "Imaginary part of z_B - z_A is 3 - (-1) = 4",
+    "lhs": "3-(-1)",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4",
+     "rhs": "4"
+    }
+   },
+   {
+    "claim_en": "sqrt(3^2+4^2) = 5",
+    "lhs": "sqrt(3**2+4**2)",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5",
+     "rhs": "5"
+    }
+   },
+   {
+    "claim_en": "|2 - i| = sqrt(2^2 + (-1)^2) = sqrt 5",
+    "lhs": "sqrt(2**2+(-1)**2)",
+    "rhs": "sqrt(5)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "sqrt(5)",
+     "rhs": "sqrt(5)"
+    }
+   },
+   {
+    "claim_en": "Wrong: sqrt(a^2+b^2) is not equal to a+b",
+    "lhs": "sqrt(a**2+b**2)",
+    "rhs": "a+b",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "sqrt(a**2 + b**2)",
+     "rhs": "a + b"
+    }
+   },
+   {
+    "claim_en": "Wrong: r^n is not equal to n*r",
+    "lhs": "r**n",
+    "rhs": "n*r",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "r**n",
+     "rhs": "n*r"
+    }
+   },
+   {
+    "claim_en": "z times conjugate: x^2+y^2 = |z|^2",
+    "lhs": "x**2+y**2",
+    "rhs": "sqrt(x**2+y**2)**2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "x**2 + y**2",
+     "rhs": "x**2 + y**2"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3288,
+  "output_tokens": 13070,
+  "output_tokens_details": {
+   "thinking_tokens": 8527
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.06929,
+ "batch_price": true,
+ "fails": [
+  "ids: scene 1 source id not in pack: tm/brain/math/../../tm_ch10.json#skill_cards/M-CPLX-02"
+ ]
+}

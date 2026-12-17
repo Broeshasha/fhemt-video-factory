@@ -1,0 +1,995 @@
+{
+ "id": "KEY-3015-M-ARI-14",
+ "job": {
+  "id": "KEY-3015-M-ARI-14",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch08",
+  "module": "3015",
+  "chapter": "chapter_08",
+  "also_modules": [],
+  "skill": "M-ARI-14",
+  "bac_count": 10,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "حلول تحت شروط",
+   "en": "Solutions under conditions"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "5x - 3y = 2"
+    },
+    {
+     "name": "to",
+     "value": "x = 3k + 1 ,\\ y = 5k + 1"
+    },
+    {
+     "name": "accent",
+     "value": "k"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَجِدُ حُلُولَ خَمْسَةِ إِكْسْ نَاقِصِ ثَلَاثَةِ إِيغْرِيكْ يُسَاوِي اثْنَيْنِ، بِشَرْطٍ؟",
+   "voice_en": "How do we find the solutions of 5x − 3y = 2, under a condition?",
+   "caption_ar": "حلول تحت شروط",
+   "caption_en": "Solutions under conditions",
+   "source_ids": [
+    "tm/brain/tm_ch08.json#skill_cards/M-ARI-14"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "x \\le 10"
+     },
+     {
+      "name": "term",
+      "value": "x"
+     },
+     {
+      "name": "direction",
+      "value": "down"
+     },
+     {
+      "name": "result",
+      "value": "3k + 1 \\le 10"
+     }
+    ],
+    "voice_ar": "الحَلُّ العَامُّ: إِكْسْ يُسَاوِي ثَلَاثَةَ كَا زَائِدَ وَاحِدٍ. فَنُعَوِّضُ فِي الشَّرْطِ إِكْسْ أَصْغَرُ مِنْ أَوْ يُسَاوِي عَشَرَةً.",
+    "voice_en": "The general solution: x = 3k + 1. So we substitute in the condition x ≤ 10.",
+    "caption_ar": "الشرط يصبح متراجحة في k",
+    "caption_en": "The condition becomes an inequality in k",
+    "source_ids": [
+     "tm/brain/tm_ch08.json#skill_cards/M-ARI-14"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "3k+1 \\ge 0 ,\\ 5k+1 \\ge 0 ,\\ 3k+1 \\le 10"
+     },
+     {
+      "name": "to",
+      "value": "0 \\le k \\le 3"
+     },
+     {
+      "name": "accent",
+      "value": "0 \\le k \\le 3"
+     }
+    ],
+    "voice_ar": "نَكْتُبُ الشُّرُوطَ عَلَى إِكْسْ وَإِيغْرِيكْ، وَنَحُلُّ كُلَّ مُتَرَاجِحَةٍ فِي كَا. فَنَجِدُ: كَا بَيْنَ صِفْرٍ وَثَلَاثَةٍ.",
+    "voice_en": "We write the conditions on x and y and solve each inequality for k. We find: k between 0 and 3.",
+    "caption_ar": "نحل كل شرط في k",
+    "caption_en": "Solve each condition for k",
+    "source_ids": [
+     "tm/brain/tm_ch08.json#skill_cards/M-ARI-14"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نحتفظ بحد واحد: k ≤ 3"
+     },
+     {
+      "name": "right",
+      "value": "نأخذ الحدين: 0 ≤ k ≤ 3"
+     },
+     {
+      "name": "cross_out",
+      "value": "k ≤ 3"
+     },
+     {
+      "name": "fix",
+      "value": "0 ≤ k ≤ 3"
+     }
+    ],
+    "voice_ar": "خَطَأٌ شَائِعٌ: نَحْتَفِظُ بِحَدٍّ وَاحِدٍ فَقَطْ. الصَّوَابُ: نَأْخُذُ الحَدَّيْنِ. وَمَعَ مُعَامِلٍ سَالِبٍ يَنْعَكِسُ الِاتِّجَاهُ.",
+    "voice_en": "A common mistake: keeping only one bound. The right way: take both bounds. And with a negative coefficient the direction flips.",
+    "caption_ar": "خذوا الحدين معا",
+    "caption_en": "Take both bounds",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-365",
+     "tm/brain/tm_ch08.json#skill_cards/M-ARI-14"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "k \\in \\{0;1;2;3\\}"
+     },
+     {
+      "name": "to",
+      "value": "(1;1),\\ (4;6),\\ (7;11),\\ (10;16)"
+     },
+     {
+      "name": "accent",
+      "value": "(1;1),\\ (4;6),\\ (7;11),\\ (10;16)"
+     }
+    ],
+    "voice_ar": "نُعَوِّضُ كَا مِنْ صِفْرٍ إِلَى ثَلَاثَةٍ، فَنَحْصُلُ عَلَى أَرْبَعِ ثُنَائِيَّاتٍ: وَاحِدٌ وَوَاحِدٌ، أَرْبَعَةٌ وَسِتَّةٌ، سَبْعَةٌ وَأَحَدَ عَشَرَ، عَشَرَةٌ وَسِتَّةَ عَشَرَ.",
+    "voice_en": "We substitute k from 0 to 3 and get four pairs: (1;1), (4;6), (7;11), (10;16).",
+    "caption_ar": "أربع ثنائيات حلول",
+    "caption_en": "Four solution pairs",
+    "source_ids": [
+     "tm/brain/tm_ch08.json#skill_cards/M-ARI-14"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "بكالوريا 2020 - جوان - تقني رياضي - الموضوع الأول - التمرين 2 - السؤال 3"
+     },
+     {
+      "name": "question",
+      "value": "حلول (E₂) هي (24k + 2 ; 77k + 3) مع k ∈ ℤ. جد الثنائيات (x;y) التي تحقق: |y − x| ≤ 54"
+     }
+    ],
+    "voice_ar": "هَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، سَنَةَ أَلْفَيْنِ وَعِشْرِينَ، شُعْبَةِ تِقْنِيٍّ رِيَاضِيٍّ. الشَّرْطُ فِيهِ قِيمَةٌ مُطْلَقَةٌ.",
+    "voice_en": "This is a real bac question, year 2020, Technical Maths stream. The condition in it is an absolute value.",
+    "caption_ar": "سؤال حقيقي من البكالوريا 2020",
+    "caption_en": "A real bac 2020 question",
+    "source_ids": [
+     "tm/out/3015/chapter_08/practice.json#tp_02"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "|53k + 1| \\le 54"
+     },
+     {
+      "name": "term",
+      "value": "1"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "-55 \\le 53k \\le 53"
+     }
+    ],
+    "voice_ar": "نَحْسُبُ الفَرْقَ، فَنَجِدُ: ثَلَاثَةٌ وَخَمْسُونَ كَا زَائِدُ وَاحِدٍ. ثُمَّ نُحَوِّلُ القِيمَةَ المُطْلَقَةَ إِلَى حَدَّيْنِ.",
+    "voice_en": "We compute the difference and find 53k + 1. Then we turn the absolute value into two bounds.",
+    "caption_ar": "القيمة المطلقة تعطي حدين",
+    "caption_en": "The absolute value gives two bounds",
+    "source_ids": [
+     "tm/out/3015/chapter_08/practice.json#tp_02"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "k \\in \\{-1;0;1\\}"
+     },
+     {
+      "name": "to",
+      "value": "(-22;-74),\\ (2;3),\\ (26;80)"
+     },
+     {
+      "name": "accent",
+      "value": "(-22;-74),\\ (2;3),\\ (26;80)"
+     }
+    ],
+    "voice_ar": "فَكَا تُسَاوِي سَالِبَ وَاحِدٍ أَوْ صِفْرًا أَوْ وَاحِدًا. فَنَحْصُلُ عَلَى ثَلَاثِ ثُنَائِيَّاتٍ.",
+    "voice_en": "So k is −1, 0 or 1. We get three pairs.",
+    "caption_ar": "ثلاث ثنائيات حلول",
+    "caption_en": "Three solution pairs",
+    "source_ids": [
+     "tm/out/3015/chapter_08/practice.json#tp_02"
+    ]
+   },
+   {
+    "seconds": 4,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال 3"
+     },
+     {
+      "name": "points",
+      "value": "0.75"
+     }
+    ],
+    "voice_ar": "نِقَاطُ هَذَا الجُزْءِ: صِفْرٌ فَاصِلٌ خَمْسَةٌ وَسَبْعُونَ.",
+    "voice_en": "The marks for this part: 0.75.",
+    "caption_ar": "0,75 نقطة",
+    "caption_en": "0.75 points",
+    "source_ids": [
+     "tm/out/3015/chapter_08/practice.json#tp_02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "10 أسئلة منقطة تستعمل هذه المهارة، من 2020 إلى 2026"
+     },
+     {
+      "name": "circle",
+      "value": "10 أسئلة منقطة"
+     }
+    ],
+    "voice_ar": "فِي فَهْرَسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ، عَشَرَةُ أَسْئِلَةٍ مُنَقَّطَةٍ تَسْتَعْمِلُ هَذِهِ المَهَارَةَ، مِنْ أَلْفَيْنِ وَعِشْرِينَ إِلَى أَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ.",
+    "voice_en": "In our index of real bac papers, 10 scored questions use this skill, from 2020 to 2026.",
+    "caption_ar": "10 أسئلة منقطة في فهرسنا",
+    "caption_en": "10 scored questions in our index",
+    "source_ids": [
+     "tm/brain/math/bac_steps.json#3015/count/M-ARI-14"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/tm_ch08.json#skill_cards/M-ARI-14",
+   "tm/brain/misconceptions/math.json#MC-MATH-365",
+   "tm/brain/math/bac_steps.json#3015/count/M-ARI-14",
+   "tm/out/3015/chapter_08/practice.json#tp_02"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "x = 3k+1, y = 5k+1 solve 5x - 3y = 2 for every k",
+    "lhs": "5*(3*k+1) - 3*(5*k+1)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "3k+1 <= 10 gives 3k <= 9",
+    "lhs": "10 - 1",
+    "rhs": "9",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "k = 3 gives x = 10",
+    "lhs": "3*3 + 1",
+    "rhs": "10",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "k = 4 gives x = 13, above 10",
+    "lhs": "3*4 + 1",
+    "rhs": "13",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "k = 0 gives x = 1",
+    "lhs": "3*0 + 1",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "k = 0 gives y = 1",
+    "lhs": "5*0 + 1",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "k = 1 gives x = 4",
+    "lhs": "3*1 + 1",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "k = 1 gives y = 6",
+    "lhs": "5*1 + 1",
+    "rhs": "6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "k = 2 gives x = 7",
+    "lhs": "3*2 + 1",
+    "rhs": "7",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "k = 2 gives y = 11",
+    "lhs": "5*2 + 1",
+    "rhs": "11",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "k = 3 gives y = 16",
+    "lhs": "5*3 + 1",
+    "rhs": "16",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(1;1) solves 5x - 3y = 2",
+    "lhs": "5*1 - 3*1",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(4;6) solves 5x - 3y = 2",
+    "lhs": "5*4 - 3*6",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(7;11) solves 5x - 3y = 2",
+    "lhs": "5*7 - 3*11",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(10;16) solves 5x - 3y = 2",
+    "lhs": "5*10 - 3*16",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(24k+2 ; 77k+3) solves 77x - 24y = 82",
+    "lhs": "77*(24*k+2) - 24*(77*k+3)",
+    "rhs": "82",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "y - x = 53k + 1",
+    "lhs": "(77*k+3) - (24*k+2)",
+    "rhs": "53*k + 1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "upper bound: 54 - 1 = 53",
+    "lhs": "54 - 1",
+    "rhs": "53",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "lower bound: -54 - 1 = -55",
+    "lhs": "-54 - 1",
+    "rhs": "-55",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "k = -1 satisfies |53k+1| <= 54 (value 52)",
+    "lhs": "Abs(53*(-1)+1)",
+    "rhs": "52",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "k = 1 gives |53k+1| = 54",
+    "lhs": "Abs(53*1+1)",
+    "rhs": "54",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "k = -2 gives |53k+1| = 105, which is above 54",
+    "lhs": "Abs(53*(-2)+1)",
+    "rhs": "105",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "k = 2 gives |53k+1| = 107, which is above 54",
+    "lhs": "Abs(53*2+1)",
+    "rhs": "107",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "k = -1 gives x = -22",
+    "lhs": "24*(-1)+2",
+    "rhs": "-22",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "k = -1 gives y = -74",
+    "lhs": "77*(-1)+3",
+    "rhs": "-74",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "k = 0 gives x = 2",
+    "lhs": "24*0+2",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "k = 0 gives y = 3",
+    "lhs": "77*0+3",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "k = 1 gives x = 26",
+    "lhs": "24*1+2",
+    "rhs": "26",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "k = 1 gives y = 80",
+    "lhs": "77*1+3",
+    "rhs": "80",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 5 bac_paper.exam_sheet.header 72 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 150,
+  "est_seconds": 65,
+  "declared_seconds": 70,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "x = 3k+1, y = 5k+1 solve 5x - 3y = 2 for every k",
+    "lhs": "5*(3*k+1) - 3*(5*k+1)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "3k+1 <= 10 gives 3k <= 9",
+    "lhs": "10 - 1",
+    "rhs": "9",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "9",
+     "rhs": "9"
+    }
+   },
+   {
+    "claim_en": "k = 3 gives x = 10",
+    "lhs": "3*3 + 1",
+    "rhs": "10",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "10",
+     "rhs": "10"
+    }
+   },
+   {
+    "claim_en": "k = 4 gives x = 13, above 10",
+    "lhs": "3*4 + 1",
+    "rhs": "13",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "13",
+     "rhs": "13"
+    }
+   },
+   {
+    "claim_en": "k = 0 gives x = 1",
+    "lhs": "3*0 + 1",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "k = 0 gives y = 1",
+    "lhs": "5*0 + 1",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "k = 1 gives x = 4",
+    "lhs": "3*1 + 1",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4",
+     "rhs": "4"
+    }
+   },
+   {
+    "claim_en": "k = 1 gives y = 6",
+    "lhs": "5*1 + 1",
+    "rhs": "6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "6",
+     "rhs": "6"
+    }
+   },
+   {
+    "claim_en": "k = 2 gives x = 7",
+    "lhs": "3*2 + 1",
+    "rhs": "7",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "7",
+     "rhs": "7"
+    }
+   },
+   {
+    "claim_en": "k = 2 gives y = 11",
+    "lhs": "5*2 + 1",
+    "rhs": "11",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "11",
+     "rhs": "11"
+    }
+   },
+   {
+    "claim_en": "k = 3 gives y = 16",
+    "lhs": "5*3 + 1",
+    "rhs": "16",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "16",
+     "rhs": "16"
+    }
+   },
+   {
+    "claim_en": "(1;1) solves 5x - 3y = 2",
+    "lhs": "5*1 - 3*1",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "(4;6) solves 5x - 3y = 2",
+    "lhs": "5*4 - 3*6",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "(7;11) solves 5x - 3y = 2",
+    "lhs": "5*7 - 3*11",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "(10;16) solves 5x - 3y = 2",
+    "lhs": "5*10 - 3*16",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "(24k+2 ; 77k+3) solves 77x - 24y = 82",
+    "lhs": "77*(24*k+2) - 24*(77*k+3)",
+    "rhs": "82",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "82",
+     "rhs": "82"
+    }
+   },
+   {
+    "claim_en": "y - x = 53k + 1",
+    "lhs": "(77*k+3) - (24*k+2)",
+    "rhs": "53*k + 1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "53*k + 1",
+     "rhs": "53*k + 1"
+    }
+   },
+   {
+    "claim_en": "upper bound: 54 - 1 = 53",
+    "lhs": "54 - 1",
+    "rhs": "53",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "53",
+     "rhs": "53"
+    }
+   },
+   {
+    "claim_en": "lower bound: -54 - 1 = -55",
+    "lhs": "-54 - 1",
+    "rhs": "-55",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-55",
+     "rhs": "-55"
+    }
+   },
+   {
+    "claim_en": "k = -1 satisfies |53k+1| <= 54 (value 52)",
+    "lhs": "Abs(53*(-1)+1)",
+    "rhs": "52",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "52",
+     "rhs": "52"
+    }
+   },
+   {
+    "claim_en": "k = 1 gives |53k+1| = 54",
+    "lhs": "Abs(53*1+1)",
+    "rhs": "54",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "54",
+     "rhs": "54"
+    }
+   },
+   {
+    "claim_en": "k = -2 gives |53k+1| = 105, which is above 54",
+    "lhs": "Abs(53*(-2)+1)",
+    "rhs": "105",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "105",
+     "rhs": "105"
+    }
+   },
+   {
+    "claim_en": "k = 2 gives |53k+1| = 107, which is above 54",
+    "lhs": "Abs(53*2+1)",
+    "rhs": "107",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "107",
+     "rhs": "107"
+    }
+   },
+   {
+    "claim_en": "k = -1 gives x = -22",
+    "lhs": "24*(-1)+2",
+    "rhs": "-22",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-22",
+     "rhs": "-22"
+    }
+   },
+   {
+    "claim_en": "k = -1 gives y = -74",
+    "lhs": "77*(-1)+3",
+    "rhs": "-74",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-74",
+     "rhs": "-74"
+    }
+   },
+   {
+    "claim_en": "k = 0 gives x = 2",
+    "lhs": "24*0+2",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "k = 0 gives y = 3",
+    "lhs": "77*0+3",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3",
+     "rhs": "3"
+    }
+   },
+   {
+    "claim_en": "k = 1 gives x = 26",
+    "lhs": "24*1+2",
+    "rhs": "26",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "26",
+     "rhs": "26"
+    }
+   },
+   {
+    "claim_en": "k = 1 gives y = 80",
+    "lhs": "77*1+3",
+    "rhs": "80",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "80",
+     "rhs": "80"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3470,
+  "output_tokens": 25965,
+  "output_tokens_details": {
+   "thinking_tokens": 19913
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.133947,
+ "batch_price": true,
+ "fails": []
+}

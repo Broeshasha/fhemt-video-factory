@@ -1,0 +1,453 @@
+{
+ "id": "KEY-3003-C-EQ-12",
+ "job": {
+  "id": "KEY-3003-C-EQ-12",
+  "kind": "key_idea",
+  "subject": "chem",
+  "batch": "v2/chem_ch02",
+  "module": "3003",
+  "chapter": "chapter_02",
+  "also_modules": [
+   "3013"
+  ],
+  "skill": "C-EQ-12",
+  "bac_count": 36,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "notebook"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "معامل التمديد",
+   "en": "The dilution factor"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "notebook"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "F = \\frac{c_0}{c_1}"
+    },
+    {
+     "name": "to",
+     "value": "F = \\frac{V_1}{V_0}"
+    },
+    {
+     "name": "accent",
+     "value": "\\frac{V_1}{V_0}"
+    }
+   ],
+   "voice_ar": "هَلْ نَضْرِبُ فِي التَّمْدِيدِ أَمْ نَقْسِمُ؟",
+   "voice_en": "In dilution, do we multiply or divide?",
+   "caption_ar": "نضرب أم نقسم؟",
+   "caption_en": "Multiply or divide?",
+   "source_ids": [
+    "v2/brain/chem_ch02.json#skill_cards/C-EQ-12",
+    "v2/brain/misconceptions/chem.json#MC-CHEM-058"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 9,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "معامل التمديد F || F = c_0 / c_1 = V_1 / V_0"
+     }
+    ],
+    "voice_ar": "مَعَامِلُ التَّمْدِيدِ نَرْمُزُ لَهُ بِالحَرْفِ إِفْ. إِفْ يُسَاوِي سِي صِفْرٍ عَلَى سِي وَاحِدٍ، وَيُسَاوِي فِي وَاحِدٍ عَلَى فِي صِفْرٍ.",
+    "voice_en": "We write the dilution factor with the letter F. F equals c0 over c1, and equals V1 over V0.",
+    "caption_ar": "معامل التمديد F",
+    "caption_en": "The dilution factor F",
+    "source_ids": [
+     "v2/brain/chem_ch02.json#skill_cards/C-EQ-12"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "F = \\frac{c_0}{c_1}"
+     },
+     {
+      "name": "term",
+      "value": "c_1"
+     },
+     {
+      "name": "direction",
+      "value": "left"
+     },
+     {
+      "name": "result",
+      "value": "c_0 = F \\cdot c_1"
+     }
+    ],
+    "voice_ar": "بَعْدَ مُعَايَرَةِ المَحْلُولِ المُمَدَّدِ، نَحْسُبُ سِي صِفْرٍ: هُوَ إِفْ ضَرْبَ سِي وَاحِدٍ.",
+    "voice_en": "After titrating the diluted solution, we compute c0: it is F times c1.",
+    "caption_ar": "التركيز الأصلي = F × c1",
+    "caption_en": "Original concentration = F × c1",
+    "source_ids": [
+     "v2/brain/chem_ch02.json#skill_cards/C-EQ-12"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "خطأ: \\(F = V_0/V_1\\)"
+     },
+     {
+      "name": "right",
+      "value": "صح: \\(F = V_1/V_0\\)"
+     },
+     {
+      "name": "cross_out",
+      "value": "\\(F = V_0/V_1\\)"
+     },
+     {
+      "name": "fix",
+      "value": "\\(F = V_1/V_0\\)"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: قَلْبُ الكَسْرِ، أَوِ الضَّرْبُ بَدَلَ القِسْمَةِ. الصَّحِيحُ هُوَ فِي وَاحِدٍ عَلَى فِي صِفْرٍ.",
+    "voice_en": "A classic trap: inverting the fraction, or multiplying instead of dividing. The right one is V1 over V0.",
+    "caption_ar": "لا نقلب الكسر",
+    "caption_en": "Do not invert the fraction",
+    "source_ids": [
+     "v2/brain/misconceptions/chem.json#MC-CHEM-058"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "نريد 250 mL ممدد 50 مرة || الحجم المأخوذ؟ الزجاجيات؟"
+     }
+    ],
+    "voice_ar": "لِنُطَبِّقْ. نُرِيدُ مِائَتَيْنِ وَخَمْسِينَ مِيلِي لِتْرٍ مِنْ مَحْلُولٍ مُمَدَّدٍ خَمْسِينَ مَرَّةً. مَا الحَجْمُ المَأْخُوذُ؟ وَمَا الزُّجَاجِيَّاتُ؟",
+    "voice_en": "Let's apply it. We want 250 mL of a solution diluted 50 times. What volume do we take, and which glassware?",
+    "caption_ar": "250 mL ممدد 50 مرة",
+    "caption_en": "250 mL diluted 50 times",
+    "source_ids": [
+     "v2/brain/chem_ch02.json#skill_cards/C-EQ-12"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "V_0 = \\frac{250}{50}"
+     },
+     {
+      "name": "to",
+      "value": "V_0 = 5\\,\\mathrm{mL}"
+     },
+     {
+      "name": "accent",
+      "value": "5\\,\\mathrm{mL}"
+     }
+    ],
+    "voice_ar": "نَقْسِمُ الحَجْمَ النِّهَائِيَّ عَلَى إِفْ: مِائَتَانِ وَخَمْسُونَ عَلَى خَمْسِينَ يُسَاوِي خَمْسَةَ مِيلِي لِتْرٍ.",
+    "voice_en": "We divide the final volume by F: 250 over 50 equals 5 mL.",
+    "caption_ar": "الحجم المأخوذ 5 mL",
+    "caption_en": "Volume taken: 5 mL",
+    "source_ids": [
+     "v2/brain/chem_ch02.json#skill_cards/C-EQ-12"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3003/chapter_02/svg/fig_dilution.svg"
+     },
+     {
+      "name": "labels",
+      "value": "ماصة عيارية 5 mL || حوجلة عيارية 250 mL"
+     },
+     {
+      "name": "accent_label",
+      "value": "ماصة عيارية 5 mL"
+     }
+    ],
+    "voice_ar": "نَأْخُذُ خَمْسَةَ مِيلِي لِتْرٍ بِمَاصَّةٍ عِيَارِيَّةٍ، وَنُكْمِلُ فِي حَوْجَلَةٍ عِيَارِيَّةٍ سَعَتُهَا مِائَتَانِ وَخَمْسُونَ.",
+    "voice_en": "We take 5 mL with a volumetric pipette and make up in a volumetric flask of 250 mL.",
+    "caption_ar": "ماصة عيارية وحوجلة عيارية",
+    "caption_en": "Volumetric pipette and flask",
+    "source_ids": [
+     "v2/brain/chem_ch02.json#skill_cards/C-EQ-12",
+     "v2/out/3003/chapter_02/svg/fig_dilution.svg"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "خطأ: بيشر أو مخبار للتحضير الدقيق"
+     },
+     {
+      "name": "right",
+      "value": "صح: ماصة عيارية + حوجلة عيارية"
+     },
+     {
+      "name": "cross_out",
+      "value": "بيشر أو مخبار"
+     },
+     {
+      "name": "fix",
+      "value": "حوجلة عيارية"
+     }
+    ],
+    "voice_ar": "وَلَا نَسْتَعْمِلُ البِيشَرَ أَوِ المِخْبَارَ لِلتَّحْضِيرِ الدَّقِيقِ. نَقْرَأُ أَسْفَلَ الهِلَالِ عَلَى خَطِّ العِيَارِ.",
+    "voice_en": "And we do not use a beaker or cylinder for a precise preparation. We read the bottom of the meniscus on the mark.",
+    "caption_ar": "أسفل الهلال على خط العيار",
+    "caption_en": "Bottom of the meniscus on the mark",
+    "source_ids": [
+     "v2/brain/misconceptions/chem.json#MC-CHEM-059"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "36 سؤالًا منقّطًا || في 14 سنة مختلفة (2010-2026)"
+     }
+    ],
+    "voice_ar": "فِي فَهْرَسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ لِمَادَّةِ الكِيمْيَاءِ، سِتَّةٌ وَثَلَاثُونَ سُؤَالًا مُنَقَّطًا يَسْتَعْمِلُ هَذِهِ المَهَارَةَ، فِي أَرْبَعَ عَشْرَةَ سَنَةً مُخْتَلِفَةً.",
+    "voice_en": "In our index of real bac papers for Chemistry, 36 scored questions use this skill, in 14 different years.",
+    "caption_ar": "36 سؤالًا في 14 سنة",
+    "caption_en": "36 questions in 14 years",
+    "source_ids": [
+     "v2/brain/chem/bac_steps.json#3003/count/C-EQ-12"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "الحجم المأخوذ = الحجم النهائي ÷ F"
+     },
+     {
+      "name": "color",
+      "value": "amber"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: الحَجْمُ المَأْخُوذُ يُسَاوِي الحَجْمَ النِّهَائِيَّ مَقْسُومًا عَلَى إِفْ.",
+    "voice_en": "Remember: the volume taken equals the final volume divided by F.",
+    "caption_ar": "نقسم على F",
+    "caption_en": "Divide by F",
+    "source_ids": [
+     "v2/brain/chem_ch02.json#skill_cards/C-EQ-12"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3003/chapter_02/source.json#chapter.title",
+   "v2/brain/chem_ch02.json#skill_cards/C-EQ-12",
+   "v2/brain/misconceptions/chem.json#MC-CHEM-058",
+   "v2/brain/misconceptions/chem.json#MC-CHEM-059",
+   "v2/brain/chem/bac_steps.json#3003/count/C-EQ-12",
+   "v2/out/3003/chapter_02/svg/fig_dilution.svg"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "V0 = 250/50 = 5 mL",
+    "lhs": "Rational(250,50)",
+    "rhs": "Integer(5)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "c0 = F*c1 is consistent with F = c0/c1",
+    "lhs": "(F*c1)/c1",
+    "rhs": "F",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The inverted fraction V0/V1 is not the dilution factor V1/V0",
+    "lhs": "V0/V1",
+    "rhs": "V1/V0",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Check: 250 mL final volume over 5 mL taken gives F = 50",
+    "lhs": "Rational(250,5)",
+    "rhs": "Integer(50)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Multiplying instead of dividing (250 times 50) does not give 5",
+    "lhs": "250*50",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 142,
+  "est_seconds": 62,
+  "declared_seconds": 68,
+  "styles_used": [
+   "math_motion",
+   "notebook",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "V0 = 250/50 = 5 mL",
+    "lhs": "Rational(250,50)",
+    "rhs": "Integer(5)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5",
+     "rhs": "5"
+    }
+   },
+   {
+    "claim_en": "c0 = F*c1 is consistent with F = c0/c1",
+    "lhs": "(F*c1)/c1",
+    "rhs": "F",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "F",
+     "rhs": "F"
+    }
+   },
+   {
+    "claim_en": "The inverted fraction V0/V1 is not the dilution factor V1/V0",
+    "lhs": "V0/V1",
+    "rhs": "V1/V0",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "V0/V1",
+     "rhs": "V1/V0"
+    }
+   },
+   {
+    "claim_en": "Check: 250 mL final volume over 5 mL taken gives F = 50",
+    "lhs": "Rational(250,5)",
+    "rhs": "Integer(50)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "50",
+     "rhs": "50"
+    }
+   },
+   {
+    "claim_en": "Multiplying instead of dividing (250 times 50) does not give 5",
+    "lhs": "250*50",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 1.25e+04)",
+     "lhs": "12500",
+     "rhs": "5"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3766,
+  "output_tokens": 12280,
+  "output_tokens_details": {
+   "thinking_tokens": 7981
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.065818,
+ "batch_price": true
+}

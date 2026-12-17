@@ -1,0 +1,550 @@
+{
+ "id": "KEY-3014-M-ARI-08",
+ "job": {
+  "id": "KEY-3014-M-ARI-08",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ari1",
+  "module": "3014",
+  "chapter": "chapter_07",
+  "also_modules": [],
+  "skill": "M-ARI-08",
+  "bac_count": 1,
+  "styles": [
+   "wrong_right",
+   "kinetic",
+   "math_motion"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "معايير قابلية القسمة",
+   "en": "Divisibility criteria"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "wrong_right",
+   "kinetic",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "مجموع الأرقام للقسمة على 11"
+    },
+    {
+     "name": "right",
+     "value": "المجموع المتناوب للقسمة على 11"
+    },
+    {
+     "name": "cross_out",
+     "value": "مجموع الأرقام"
+    },
+    {
+     "name": "fix",
+     "value": "المجموع المتناوب"
+    }
+   ],
+   "voice_ar": "هَلْ يَكْفِي مَجْمُوعُ الأَرْقَامِ لِلْقِسْمَةِ عَلَى أَحَدَ عَشَرَ؟",
+   "voice_en": "Is the digit sum enough for dividing by 11?",
+   "caption_ar": "هل يكفي مجموع الأرقام؟",
+   "caption_en": "Is the digit sum enough?",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-345"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 4,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "معايير القسمة || الموافقات"
+     },
+     {
+      "name": "accent",
+      "value": "الموافقات"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "لِنَتَعَرَّفْ عَلَى مَعَايِيرِ قَابِلِيَّةِ القِسْمَةِ. المِفْتَاحُ هُوَ المُوَافَقَاتُ.",
+    "voice_en": "Let's get to know the divisibility criteria. The key is congruences.",
+    "caption_ar": "معايير قابلية القسمة",
+    "caption_en": "Divisibility criteria",
+    "source_ids": [
+     "v2/brain/math_ari1.json#skill_cards/M-ARI-08",
+     "v2/out/3014/chapter_07/source.json#chapter.title"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "10 \\equiv 1 \\; [9]"
+     },
+     {
+      "name": "to",
+      "value": "N \\equiv a_0 + a_1 + a_2 + \\ldots \\; [9]"
+     },
+     {
+      "name": "accent",
+      "value": "a_0 + a_1 + a_2 + \\ldots"
+     }
+    ],
+    "voice_ar": "أَوَّلًا: عَشَرَةٌ تُوَافِقُ وَاحِدًا بِتَرْدِيدِ تِسْعَةٍ. إِذَنِ العَدَدُ يُوَافِقُ مَجْمُوعَ أَرْقَامِهِ بِتَرْدِيدِ تِسْعَةٍ، وَكَذَلِكَ بِتَرْدِيدِ ثَلَاثَةٍ.",
+    "voice_en": "First: ten is congruent to one modulo nine. So a number is congruent to its digit sum modulo nine, and also modulo three.",
+    "caption_ar": "العدد يوافق مجموع أرقامه",
+    "caption_en": "A number is congruent to its digit sum",
+    "source_ids": [
+     "v2/brain/math_ari1.json#skill_cards/M-ARI-08"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "رقم الآحاد للقسمة على 9"
+     },
+     {
+      "name": "right",
+      "value": "مجموع الأرقام ثم نختزله"
+     },
+     {
+      "name": "cross_out",
+      "value": "رقم الآحاد"
+     },
+     {
+      "name": "fix",
+      "value": "مجموع الأرقام"
+     }
+    ],
+    "voice_ar": "خَطَأٌ شَائِعٌ: رَقْمُ الآحَادِ لِلْقِسْمَةِ عَلَى تِسْعَةٍ. الصَّحِيحُ: مَجْمُوعُ الأَرْقَامِ، ثُمَّ نَخْتَزِلُهُ.",
+    "voice_en": "A common mistake: the units digit for dividing by nine. The right way: the digit sum, then reduce it.",
+    "caption_ar": "للقسمة على 9: مجموع الأرقام",
+    "caption_en": "For 9: the digit sum",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-344"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "2 و 5 و 10: رقم الآحاد || 4: آخر رقمين"
+     },
+     {
+      "name": "accent",
+      "value": "4: آخر رقمين"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "لِلْقِسْمَةِ عَلَى اِثْنَيْنِ أَوْ خَمْسَةٍ أَوْ عَشَرَةٍ: نَنْظُرُ إِلَى رَقْمِ الآحَادِ. وَلِلْقِسْمَةِ عَلَى أَرْبَعَةٍ: آخِرُ رَقْمَيْنِ.",
+    "voice_en": "For 2, 5 or 10: look at the units digit. For 4: the last two digits.",
+    "caption_ar": "الآحاد، وآخر رقمين للقسمة على 4",
+    "caption_en": "Units digit; last two digits for 4",
+    "source_ids": [
+     "v2/brain/math_ari1.json#skill_cards/M-ARI-08",
+     "v2/brain/misconceptions/math.json#MC-MATH-344"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "10 \\equiv -1 \\; [11]"
+     },
+     {
+      "name": "to",
+      "value": "N \\equiv a_0 - a_1 + a_2 - \\ldots \\; [11]"
+     },
+     {
+      "name": "accent",
+      "value": "a_0 - a_1 + a_2 - \\ldots"
+     }
+    ],
+    "voice_ar": "أَمَّا الأَحَدَ عَشَرَ: عَشَرَةٌ تُوَافِقُ سَالِبَ وَاحِدٍ بِتَرْدِيدِ أَحَدَ عَشَرَ. فَيَصِيرُ المَجْمُوعُ مُتَنَاوِبًا، وَنَبْدَأُ مِنْ رَقْمِ الآحَادِ.",
+    "voice_en": "As for eleven: ten is congruent to minus one modulo eleven. So the sum alternates, and we start from the units digit.",
+    "caption_ar": "للقسمة على 11: مجموع متناوب",
+    "caption_en": "For 11: alternating sum",
+    "source_ids": [
+     "v2/brain/math_ari1.json#skill_cards/M-ARI-08"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "918082 || يقبل القسمة على 11؟"
+     },
+     {
+      "name": "accent",
+      "value": "918082"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "لِنُطَبِّقْ: هَلْ يَقْبَلُ العَدَدُ تِسْعِمِائَةٍ وَثَمَانِيَةَ عَشَرَ أَلْفًا وَاثْنَيْنِ وَثَمَانِينَ القِسْمَةَ عَلَى أَحَدَ عَشَرَ؟",
+    "voice_en": "Let's apply it: is 918082 divisible by 11?",
+    "caption_ar": "هل 918082 يقبل القسمة على 11؟",
+    "caption_en": "Is 918082 divisible by 11?",
+    "source_ids": [
+     "v2/brain/math_ari1.json#skill_cards/M-ARI-08"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "2 - 8 + 0 - 8 + 1 - 9"
+     },
+     {
+      "name": "to",
+      "value": "-22"
+     },
+     {
+      "name": "accent",
+      "value": "-22"
+     }
+    ],
+    "voice_ar": "نَبْدَأُ مِنَ الآحَادِ: اِثْنَانِ نَاقِصَ ثَمَانِيَةٍ زَائِدَ صِفْرٍ نَاقِصَ ثَمَانِيَةٍ زَائِدَ وَاحِدٍ نَاقِصَ تِسْعَةٍ يُسَاوِي سَالِبَ اثْنَيْنِ وَعِشْرِينَ.",
+    "voice_en": "We start from the units: 2 − 8 + 0 − 8 + 1 − 9 equals −22.",
+    "caption_ar": "المجموع المتناوب يساوي -22",
+    "caption_en": "The alternating sum is −22",
+    "source_ids": [
+     "v2/brain/math_ari1.json#skill_cards/M-ARI-08"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "نعم || قابل للقسمة على 11"
+     },
+     {
+      "name": "accent",
+      "value": "نعم"
+     },
+     {
+      "name": "rhythm",
+      "value": "fast"
+     }
+    ],
+    "voice_ar": "سَالِبُ اثْنَيْنِ وَعِشْرِينَ يُوَافِقُ صِفْرًا بِتَرْدِيدِ أَحَدَ عَشَرَ. إِذَنْ نَعَمْ!",
+    "voice_en": "Minus 22 is congruent to zero modulo eleven. So yes!",
+    "caption_ar": "نعم، يقبل القسمة",
+    "caption_en": "Yes, it is divisible",
+    "source_ids": [
+     "v2/brain/math_ari1.json#skill_cards/M-ARI-08"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "-22 \\equiv 0 \\; [11]"
+     },
+     {
+      "name": "to",
+      "value": "918082 = 11 \\times 83462"
+     },
+     {
+      "name": "accent",
+      "value": "11 \\times 83462"
+     }
+    ],
+    "voice_ar": "فَالعَدَدُ يُسَاوِي أَحَدَ عَشَرَ ضَرْبَ ثَلَاثَةٍ وَثَمَانِينَ أَلْفًا وَأَرْبَعِمِائَةٍ وَاثْنَيْنِ وَسِتِّينَ.",
+    "voice_en": "So the number equals 11 × 83462.",
+    "caption_ar": "918082 = 11 × 83462",
+    "caption_en": "918082 = 11 × 83462",
+    "source_ids": [
+     "v2/brain/math_ari1.json#skill_cards/M-ARI-08"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "مجموع الأرقام للقسمة على 11"
+     },
+     {
+      "name": "right",
+      "value": "المجموع المتناوب a₀ − a₁ + a₂ − …"
+     },
+     {
+      "name": "cross_out",
+      "value": "مجموع الأرقام"
+     },
+     {
+      "name": "fix",
+      "value": "المجموع المتناوب"
+     }
+    ],
+    "voice_ar": "خَطَأٌ شَائِعٌ: مَجْمُوعُ الأَرْقَامِ لَا يَصْلُحُ لِلْقِسْمَةِ عَلَى أَحَدَ عَشَرَ. نَسْتَعْمِلُ المَجْمُوعَ المُتَنَاوِبَ.",
+    "voice_en": "A common mistake: the digit sum does not work for dividing by 11. We use the alternating sum.",
+    "caption_ar": "لـ 11: المجموع المتناوب",
+    "caption_en": "For 11: the alternating sum",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-345"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/brain/math_ari1.json#skill_cards/M-ARI-08",
+   "v2/brain/misconceptions/math.json#MC-MATH-344",
+   "v2/brain/misconceptions/math.json#MC-MATH-345",
+   "v2/out/3014/chapter_07/source.json#chapter.title"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "10 is congruent to 1 modulo 9",
+    "lhs": "10 % 9",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "10 is congruent to 1 modulo 3",
+    "lhs": "10 % 3",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "10 is congruent to -1 modulo 11",
+    "lhs": "10 % 11",
+    "rhs": "(-1) % 11",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Alternating sum of 918082 from the units digit: 2 - 8 + 0 - 8 + 1 - 9 = -22",
+    "lhs": "2 - 8 + 0 - 8 + 1 - 9",
+    "rhs": "-22",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "-22 is congruent to 0 modulo 11",
+    "lhs": "Integer(-22) % 11",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "918082 = 11 times 83462",
+    "lhs": "11 * 83462",
+    "rhs": "918082",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "918082 is divisible by 11",
+    "lhs": "918082 % 11",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count (1 scored question, 2015) was not used in this video.",
+   "Why the mistakes happen is not stated in the pack, so it is not claimed."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 150,
+  "est_seconds": 65,
+  "declared_seconds": 71,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "10 is congruent to 1 modulo 9",
+    "lhs": "10 % 9",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "10 is congruent to 1 modulo 3",
+    "lhs": "10 % 3",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "10 is congruent to -1 modulo 11",
+    "lhs": "10 % 11",
+    "rhs": "(-1) % 11",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "10",
+     "rhs": "10"
+    }
+   },
+   {
+    "claim_en": "Alternating sum of 918082 from the units digit: 2 - 8 + 0 - 8 + 1 - 9 = -22",
+    "lhs": "2 - 8 + 0 - 8 + 1 - 9",
+    "rhs": "-22",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-22",
+     "rhs": "-22"
+    }
+   },
+   {
+    "claim_en": "-22 is congruent to 0 modulo 11",
+    "lhs": "Integer(-22) % 11",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "918082 = 11 times 83462",
+    "lhs": "11 * 83462",
+    "rhs": "918082",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "918082",
+     "rhs": "918082"
+    }
+   },
+   {
+    "claim_en": "918082 is divisible by 11",
+    "lhs": "918082 % 11",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2264,
+  "output_tokens": 13812,
+  "output_tokens_details": {
+   "thinking_tokens": 8958
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.071976,
+ "batch_price": true,
+ "fails": []
+}

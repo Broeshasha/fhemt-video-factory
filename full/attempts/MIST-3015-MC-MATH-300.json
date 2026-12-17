@@ -1,0 +1,420 @@
+{
+ "id": "MIST-3015-MC-MATH-300",
+ "job": {
+  "id": "MIST-3015-MC-MATH-300",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "tm/tm_ch12",
+  "module": "3015",
+  "chapter": "chapter_12",
+  "also_modules": [],
+  "misconception": "MC-MATH-300",
+  "quiz_options_using_it": 8,
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: مسافة نقطة عن مستو",
+   "en": "Common mistake: distance from a point to a plane"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "d = 6/9 = 2/3"
+    },
+    {
+     "name": "right",
+     "value": "d = 6/√9 = 2"
+    },
+    {
+     "name": "cross_out",
+     "value": "6/9"
+    },
+    {
+     "name": "fix",
+     "value": "√9"
+    }
+   ],
+   "voice_ar": "هَلْ نَقْسِمُ عَلَى تِسْعَةٍ مُبَاشَرَةً؟ لِنَرَ هَذَا الخَطَأَ.",
+   "voice_en": "Do we divide by nine directly? Let's look at this mistake.",
+   "caption_ar": "هل نقسم على 9 مباشرة؟",
+   "caption_en": "Do we divide by 9 directly?",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-300",
+    "tm/out/3015/chapter_12/extras.json#q_025"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\frac{6}{9}"
+     },
+     {
+      "name": "to",
+      "value": "\\frac{6}{\\sqrt{9}}"
+     },
+     {
+      "name": "accent",
+      "value": "\\sqrt{9}"
+     }
+    ],
+    "voice_ar": "فِي القَانُونِ جَذْرٌ تَرْبِيعِيٌّ فِي المَقَامِ. نَقْسِمُ عَلَى جَذْرِ تِسْعَةٍ، لَا عَلَى تِسْعَةٍ.",
+    "voice_en": "The formula has a square root in the denominator. We divide by the root of nine, not by nine.",
+    "caption_ar": "المقام فيه جذر",
+    "caption_en": "The denominator has a root",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-300",
+     "tm/brain/tm_ch12.json#skill_cards/M-SPC-05"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "القيمة المطلقة || الجذر || الحد الثابت"
+     },
+     {
+      "name": "accent",
+      "value": "الجذر"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "ثَلَاثَةُ أَشْيَاءَ لَا تُنْسَى: القِيمَةُ المُطْلَقَةُ، وَالجَذْرُ، وَالحَدُّ الثَّابِتُ.",
+    "voice_en": "Three things not to forget: the absolute value, the root, and the constant term.",
+    "caption_ar": "ثلاثة أشياء لا تُنسى",
+    "caption_en": "Three things not to forget",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-300"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\frac{|0+0+0-6|}{\\sqrt{1+4+4}}"
+     },
+     {
+      "name": "to",
+      "value": "\\frac{6}{3} = 2"
+     },
+     {
+      "name": "accent",
+      "value": "2"
+     }
+    ],
+    "voice_ar": "لِنَحْسِبِ المَسَافَةَ بَيْنَ المَبْدَأِ وَالمُسْتَوِي: سِتَّةٌ عَلَى جَذْرِ وَاحِدٍ زَائِدِ أَرْبَعَةٍ زَائِدِ أَرْبَعَةٍ، أَيْ سِتَّةٌ عَلَى ثَلَاثَةٍ، يُسَاوِي اثْنَيْنِ.",
+    "voice_en": "Let's compute the distance from the origin to the plane: six over the root of one plus four plus four, that is six over three, equals two.",
+    "caption_ar": "المستوي x + 2y + 2z − 6 = 0",
+    "caption_en": "The plane x + 2y + 2z − 6 = 0",
+    "source_ids": [
+     "tm/out/3015/chapter_12/extras.json#q_025"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "d = 6"
+     },
+     {
+      "name": "right",
+      "value": "d = 6/√9 = 2"
+     },
+     {
+      "name": "cross_out",
+      "value": "d = 6"
+     },
+     {
+      "name": "fix",
+      "value": "6/√9 = 2"
+     }
+    ],
+    "voice_ar": "وَالجَوَابُ سِتَّةٌ خَطَأٌ أَيْضًا. المَقَامُ جَذْرُ تِسْعَةٍ، أَيْ ثَلَاثَةٌ.",
+    "voice_en": "The answer six is also wrong. The denominator is the root of nine, that is three.",
+    "caption_ar": "الجواب 6 خطأ أيضا",
+    "caption_en": "The answer 6 is also wrong",
+    "source_ids": [
+     "tm/out/3015/chapter_12/extras.json#q_025"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِتَتَعَلَّمُوا خُطْوَةً خُطْوَةً، وَتَتَجَنَّبُوا الأَخْطَاءَ الشَّائِعَةَ.",
+   "voice_en": "Follow Fhemt to learn step by step and avoid common mistakes.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/misconceptions/math.json#MC-MATH-300",
+   "tm/brain/tm_ch12.json#skill_cards/M-SPC-05",
+   "tm/out/3015/chapter_12/extras.json#q_025"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "6 over the root of 9 equals 2",
+    "lhs": "6/sqrt(9)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong version 6/9 does not equal 2",
+    "lhs": "Rational(6,9)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "6/9 equals 2/3",
+    "lhs": "Rational(6,9)",
+    "rhs": "Rational(2,3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The root of 1+4+4 equals 3",
+    "lhs": "sqrt(1+4+4)",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Distance from the origin to x+2y+2z-6=0 is |-6|/sqrt(1+4+4) = 2",
+    "lhs": "Abs(0+0+0-6)/sqrt(1+4+4)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "6/3 equals 2",
+    "lhs": "Rational(6,3)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The answer 6 is not the distance 2",
+    "lhs": "6",
+    "rhs": "Abs(0+0+0-6)/sqrt(1+4+4)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The root of 9 equals 3",
+    "lhs": "sqrt(9)",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "Calling d the constant term (الحد الثابت) is our reading of the pack's 'forgets d'.",
+   "The pack does not say why students pick the option 6; the video only states that 6 is a wrong answer.",
+   "The numbers 1, 4, 4 are the squares of the plane coefficients of q_025 (1, 2, 2), computed here."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 3 caption_ar 10 words"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 66,
+  "est_seconds": 29,
+  "declared_seconds": 33,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "6 over the root of 9 equals 2",
+    "lhs": "6/sqrt(9)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "The wrong version 6/9 does not equal 2",
+    "lhs": "Rational(6,9)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 1.33)",
+     "lhs": "2/3",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "6/9 equals 2/3",
+    "lhs": "Rational(6,9)",
+    "rhs": "Rational(2,3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2/3",
+     "rhs": "2/3"
+    }
+   },
+   {
+    "claim_en": "The root of 1+4+4 equals 3",
+    "lhs": "sqrt(1+4+4)",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3",
+     "rhs": "3"
+    }
+   },
+   {
+    "claim_en": "Distance from the origin to x+2y+2z-6=0 is |-6|/sqrt(1+4+4) = 2",
+    "lhs": "Abs(0+0+0-6)/sqrt(1+4+4)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "6/3 equals 2",
+    "lhs": "Rational(6,3)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "The answer 6 is not the distance 2",
+    "lhs": "6",
+    "rhs": "Abs(0+0+0-6)/sqrt(1+4+4)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 4)",
+     "lhs": "6",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "The root of 9 equals 3",
+    "lhs": "sqrt(9)",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3",
+     "rhs": "3"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2966,
+  "output_tokens": 8292,
+  "output_tokens_details": {
+   "thinking_tokens": 5519
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.045078,
+ "batch_price": true,
+ "fails": []
+}

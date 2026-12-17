@@ -1,0 +1,473 @@
+{
+ "id": "CH-3014-08",
+ "job": {
+  "id": "CH-3014-08",
+  "kind": "chapter",
+  "subject": "math",
+  "batch": "v2/math_ari2",
+  "module": "3014",
+  "chapter": "chapter_08",
+  "also_modules": [],
+  "example_skill": "M-ARI-13",
+  "styles": [
+   "big_numbers",
+   "notebook",
+   "math_motion"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   120
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "الحساب 2: بيزو وغوص في دقيقتين",
+   "en": "Arithmetic 2: Bézout and Gauss in 2 minutes"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "big_numbers",
+   "notebook",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 6,
+   "template": "big_numbers.count_up",
+   "params": [
+    {
+     "name": "value",
+     "value": "38"
+    },
+    {
+     "name": "label",
+     "value": "سؤالا عن حل المعادلات في فهرسنا"
+    }
+   ],
+   "voice_ar": "ثَمَانِيَةٌ وَثَلَاثُونَ سُؤَالًا مُقَيَّمًا فِي فِهْرِسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ تَسْتَعْمِلُ مَهَارَةً وَاحِدَةً مِنْ هَذَا الفَصْلِ. لِنَرَهَا.",
+   "voice_en": "38 scored questions in our index of real bac papers use one skill from this chapter. Let's see it.",
+   "caption_ar": "38 سؤالا في فهرسنا 2008-2026",
+   "caption_en": "38 questions in our index, 2008-2026",
+   "source_ids": [
+    "v2/brain/math/bac_steps.json#3014/count/M-ARI-13"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 2,
+    "template": "universal.intro_sting",
+    "params": [
+     {
+      "name": "subject",
+      "value": "math"
+     },
+     {
+      "name": "title",
+      "value": "الحساب 2: بيزو وغوص"
+     }
+    ],
+    "voice_ar": "فَصْلُ الحِسَابِ الثَّانِي فِي دَقِيقَتَيْنِ.",
+    "voice_en": "The chapter Arithmetic 2 in two minutes.",
+    "caption_ar": "الحساب 2 في دقيقتين",
+    "caption_en": "Arithmetic 2 in two minutes",
+    "source_ids": [
+     "v2/out/3014/chapter_08/source.json#chapter.title"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "العدد الأولي له قاسمان مختلفان بالضبط || 1 ليس أوليا"
+     }
+    ],
+    "voice_ar": "العَدَدُ الأَوَّلِيُّ لَهُ قَاسِمَانِ مُخْتَلِفَانِ بِالضَّبْطِ. وَالعَدَدُ وَاحِدٌ لَيْسَ أَوَّلِيًّا.",
+    "voice_en": "A prime number has exactly two different divisors. And the number one is not prime.",
+    "caption_ar": "الأعداد الأولية",
+    "caption_en": "Prime numbers",
+    "source_ids": [
+     "v2/brain/math_ari2.json#skill_cards/M-ARI-09"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "big_numbers.count_up",
+    "params": [
+     {
+      "name": "value",
+      "value": "17"
+     },
+     {
+      "name": "label",
+      "value": "سؤالا عن الأعداد الأولية في فهرسنا"
+     }
+    ],
+    "voice_ar": "سَبْعَةَ عَشَرَ سُؤَالًا مُقَيَّمًا عَنِ الأَعْدَادِ الأَوَّلِيَّةِ فِي فِهْرِسِنَا لِأَوْرَاقِ البَكَالُورْيَا، فِي عَشْرِ سَنَوَاتٍ مُخْتَلِفَةٍ.",
+    "voice_en": "17 scored questions on prime numbers in our index of real bac papers, in 10 different years.",
+    "caption_ar": "17 سؤالا في 10 سنوات مختلفة",
+    "caption_en": "17 questions in 10 different years",
+    "source_ids": [
+     "v2/brain/math/bac_steps.json#3014/count/M-ARI-09"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "a و b أوليان فيما بينهما ⇔ αa + βb = 1"
+     },
+     {
+      "name": "color",
+      "value": "amber"
+     }
+    ],
+    "voice_ar": "مُبَرْهَنَةُ بِيزُو: أَ وَبِي أَوَّلِيَّانِ فِيمَا بَيْنَهُمَا إِذَا وَفَقَطْ إِذَا وُجِدَتْ تَرْكِيبَةٌ خَطِّيَّةٌ لَهُمَا بِمُعَامِلَاتٍ صَحِيحَةٍ تُسَاوِي وَاحِدًا.",
+    "voice_en": "Bézout's theorem: a and b are coprime if and only if there is a linear combination of them with integer coefficients equal to one.",
+    "caption_ar": "مبرهنة بيزو",
+    "caption_en": "Bézout's theorem",
+    "source_ids": [
+     "v2/brain/math_ari2.json#skill_cards/M-ARI-10"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "notebook.highlighter",
+    "params": [
+     {
+      "name": "text",
+      "value": "إذا كان a يقسم bc و a و b أوليين فيما بينهما فإن a يقسم c"
+     },
+     {
+      "name": "highlight",
+      "value": "a و b أوليين فيما بينهما"
+     }
+    ],
+    "voice_ar": "مُبَرْهَنَةُ غَوْص: إِذَا قَسَمَ العَدَدُ أَ الجُدَاءَ بِي سِي، وَكَانَ أَ وَبِي أَوَّلِيَّيْنِ فِيمَا بَيْنَهُمَا، فَإِنَّ أَ يَقْسِمُ سِي.",
+    "voice_en": "Gauss's theorem: if a divides the product bc, and a and b are coprime, then a divides c.",
+    "caption_ar": "مبرهنة غوص وشرطها",
+    "caption_en": "Gauss's theorem and its condition",
+    "source_ids": [
+     "v2/brain/math_ari2.json#skill_cards/M-ARI-11"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "القاسم الأكبر: المشتركة بأصغر أس || المضاعف الأصغر: كل العوامل بأكبر أس || القاسم × المضاعف = ab"
+     }
+    ],
+    "voice_ar": "القَاسِمُ الأَكْبَرُ هُوَ العَوَامِلُ المُشْتَرَكَةُ بِأَصْغَرِ أُسٍّ، وَالمُضَاعَفُ الأَصْغَرُ كُلُّ العَوَامِلِ بِأَكْبَرِ أُسٍّ، وَجُدَاؤُهُمَا يُسَاوِي أَ بِي.",
+    "voice_en": "The greatest common divisor is the common factors with the smallest exponent, the least common multiple is all factors with the greatest exponent, and their product equals ab.",
+    "caption_ar": "المضاعف المشترك الأصغر",
+    "caption_en": "The least common multiple",
+    "source_ids": [
+     "v2/brain/math_ari2.json#skill_cards/M-ARI-12"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "5x - 3y = 2"
+     },
+     {
+      "name": "to",
+      "value": "5(x-1) = 3(y-1)"
+     },
+     {
+      "name": "accent",
+      "value": "(x-1)"
+     }
+    ],
+    "voice_ar": "لِنَحُلَّ خَمْسَةَ إِكْس نَاقِص ثَلَاثَةَ إِيغْرِيك يُسَاوِي اثْنَيْنِ. حَلٌّ خَاصٌّ هُوَ الثُّنَائِيَّةُ وَاحِدٌ وَاحِدٌ. نَطْرَحُ فَنَحْصُلُ عَلَى مُعَادَلَةٍ جَدِيدَةٍ.",
+    "voice_en": "Let's solve 5x − 3y = 2. A particular solution is the pair (1 ; 1). We subtract and get a new equation.",
+    "caption_ar": "حل خاص ثم الطرح",
+    "caption_en": "A particular solution, then subtract",
+    "source_ids": [
+     "v2/brain/math_ari2.json#skill_cards/M-ARI-13"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "5(x − 1) = 3(y − 1) || القاسم المشترك الأكبر لـ 5 و 3 يساوي 1 || x − 1 = 3k"
+     }
+    ],
+    "voice_ar": "القَاسِمُ المُشْتَرَكُ الأَكْبَرُ لِخَمْسَةٍ وَثَلَاثَةٍ هُوَ وَاحِدٌ، فَإِكْس نَاقِص وَاحِدٍ يُسَاوِي ثَلَاثَةَ كَا.",
+    "voice_en": "The greatest common divisor of 5 and 3 is 1, so x − 1 = 3k.",
+    "caption_ar": "نطبق غوص",
+    "caption_en": "We apply Gauss",
+    "source_ids": [
+     "v2/brain/math_ari2.json#skill_cards/M-ARI-13"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "y - 1 = 5k"
+     },
+     {
+      "name": "term",
+      "value": "-1"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "y = 5k + 1"
+     }
+    ],
+    "voice_ar": "وَإِيغْرِيك نَاقِص وَاحِدٍ يُسَاوِي خَمْسَةَ كَا، فَنَنْقُلُ الوَاحِدَ إِلَى الطَّرَفِ الآخَرِ.",
+    "voice_en": "And y − 1 = 5k, so we move the one to the other side.",
+    "caption_ar": "ننقل الواحد",
+    "caption_en": "We move the one",
+    "source_ids": [
+     "v2/brain/math_ari2.json#skill_cards/M-ARI-13"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "(x ; y) = (3k + 1 ; 5k + 1) ، k ∈ ℤ"
+     },
+     {
+      "name": "color",
+      "value": "amber"
+     }
+    ],
+    "voice_ar": "الحَلُّ العَامُّ: ثَلَاثَةُ كَا زَائِد وَاحِدٍ، وَخَمْسَةُ كَا زَائِد وَاحِدٍ، حَيْثُ كَا عَدَدٌ صَحِيحٌ. نَتَحَقَّقُ بِالتَّعْوِيضِ.",
+    "voice_en": "The general solution: 3k + 1 and 5k + 1, where k is an integer. We check by substituting.",
+    "caption_ar": "الحل العام",
+    "caption_en": "The general solution",
+    "source_ids": [
+     "v2/brain/math_ari2.json#skill_cards/M-ARI-13"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "notebook.highlighter",
+    "params": [
+     {
+      "name": "text",
+      "value": "نحوّل كل شرط على x و y إلى متراجحة في k"
+     },
+     {
+      "name": "highlight",
+      "value": "متراجحة في k"
+     }
+    ],
+    "voice_ar": "وَإِذَا طُلِبَتْ شُرُوطٌ، نُحَوِّلُ كُلَّ شَرْطٍ إِلَى مُتَرَاجِحَةٍ فِي كَا، ثُمَّ نَأْخُذُ الأَعْدَادَ الصَّحِيحَةَ بَيْنَ الحَدَّيْنِ.",
+    "voice_en": "And if conditions are given, we turn each condition into an inequality on k, then keep the integers between the bounds.",
+    "caption_ar": "الشروط تصبح متراجحة",
+    "caption_en": "Conditions become inequalities",
+    "source_ids": [
+     "v2/brain/math_ari2.json#skill_cards/M-ARI-14"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت لمزيد من الفصول"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِلْمَزِيدِ مِنَ الفُصُولِ.",
+   "voice_en": "Follow Fhemt for more chapters.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3014/chapter_08/source.json#chapter.title",
+   "v2/brain/math_ari2.json#skill_cards/M-ARI-09",
+   "v2/brain/math_ari2.json#skill_cards/M-ARI-10",
+   "v2/brain/math_ari2.json#skill_cards/M-ARI-11",
+   "v2/brain/math_ari2.json#skill_cards/M-ARI-12",
+   "v2/brain/math_ari2.json#skill_cards/M-ARI-13",
+   "v2/brain/math_ari2.json#skill_cards/M-ARI-14",
+   "v2/brain/math/bac_steps.json#3014/count/M-ARI-09",
+   "v2/brain/math/bac_steps.json#3014/count/M-ARI-13"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "(1 ; 1) is a particular solution: 5 - 3 = 2",
+    "lhs": "5*1-3*1",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Subtracting 5-3=2 from 5x-3y=2 gives 5(x-1)-3(y-1)=0 form: 5(x-1)-3(y-1) = 5x-3y-2",
+    "lhs": "5*(x-1)-3*(y-1)",
+    "rhs": "5*x-3*y-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "x - 1 = 3k gives x = 3k + 1",
+    "lhs": "(3*k+1)-1",
+    "rhs": "3*k",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "y - 1 = 5k gives y = 5k + 1",
+    "lhs": "(5*k+1)-1",
+    "rhs": "5*k",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Check by substitution: 5(3k+1) - 3(5k+1) = 2",
+    "lhs": "5*(3*k+1)-3*(5*k+1)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The short labels 'القاسم الأكبر' and 'المضاعف الأصغر' on screen are shorthand for the Arabic terms of the pack's PGCD and PPCM.",
+   "The Arabic reading of the letter k as «كَا» is not in the pronunciation file."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 180,
+  "est_seconds": 78,
+  "declared_seconds": 86,
+  "styles_used": [
+   "big_numbers",
+   "math_motion",
+   "notebook"
+  ],
+  "sympy": [
+   {
+    "claim_en": "(1 ; 1) is a particular solution: 5 - 3 = 2",
+    "lhs": "5*1-3*1",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "Subtracting 5-3=2 from 5x-3y=2 gives 5(x-1)-3(y-1)=0 form: 5(x-1)-3(y-1) = 5x-3y-2",
+    "lhs": "5*(x-1)-3*(y-1)",
+    "rhs": "5*x-3*y-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5*x - 3*y - 2",
+     "rhs": "5*x - 3*y - 2"
+    }
+   },
+   {
+    "claim_en": "x - 1 = 3k gives x = 3k + 1",
+    "lhs": "(3*k+1)-1",
+    "rhs": "3*k",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3*k",
+     "rhs": "3*k"
+    }
+   },
+   {
+    "claim_en": "y - 1 = 5k gives y = 5k + 1",
+    "lhs": "(5*k+1)-1",
+    "rhs": "5*k",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5*k",
+     "rhs": "5*k"
+    }
+   },
+   {
+    "claim_en": "Check by substitution: 5(3k+1) - 3(5k+1) = 2",
+    "lhs": "5*(3*k+1)-3*(5*k+1)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 5727,
+  "output_tokens": 17833,
+  "output_tokens_details": {
+   "thinking_tokens": 12757
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.095544,
+ "batch_price": true,
+ "fails": []
+}

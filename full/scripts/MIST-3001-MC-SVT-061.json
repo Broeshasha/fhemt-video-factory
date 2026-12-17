@@ -1,0 +1,259 @@
+{
+ "id": "MIST-3001-MC-SVT-061",
+ "job": {
+  "id": "MIST-3001-MC-SVT-061",
+  "kind": "mistake",
+  "subject": "svt",
+  "batch": "v2/svt_se03",
+  "module": "3001",
+  "chapter": "chapter_03",
+  "also_modules": [],
+  "misconception": "MC-SVT-061",
+  "quiz_options_using_it": 12,
+  "styles": [
+   "whiteboard",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: التخصص الإنزيمي",
+   "en": "Common mistake: enzyme specificity"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "whiteboard",
+   "kinetic",
+   "wrong_right"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "whiteboard.marker_highlight",
+   "params": [
+    {
+     "name": "text",
+     "value": "الإنزيم نوعي مرتين"
+    },
+    {
+     "name": "highlight",
+     "value": "مرتين"
+    },
+    {
+     "name": "mark",
+     "value": "circle"
+    }
+   ],
+   "voice_ar": "هَلِ الإِنْزِيمُ نَوْعِيٌّ مَرَّةً وَاحِدَةً فَقَطْ؟ بَلْ مَرَّتَيْنِ!",
+   "voice_en": "Is an enzyme specific only once? No, twice!",
+   "caption_ar": "الإنزيم نوعي مرتين",
+   "caption_en": "An enzyme is specific twice",
+   "source_ids": [
+    "v2/brain/svt_se03.json#skill_cards/S-ENZ-02"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "التخصص يخص الحرارة"
+     },
+     {
+      "name": "right",
+      "value": "تخصص مزدوج: ركيزة + نوع تفاعل"
+     },
+     {
+      "name": "cross_out",
+      "value": "الحرارة"
+     },
+     {
+      "name": "fix",
+      "value": "ركيزة + نوع تفاعل"
+     }
+    ],
+    "voice_ar": "خَطَأٌ شَائِعٌ: ظَنُّ أَنَّ التَّخَصُّصَ يَخُصُّ الحَرَارَةَ. الصَّحِيحُ: تَخَصُّصٌ مُزْدَوَجٌ، رَكِيزَةٌ مُعَيَّنَةٌ وَنَوْعُ تَفَاعُلٍ مُعَيَّنٌ.",
+    "voice_en": "A common mistake: thinking specificity is about temperature. The right idea: double specificity, one substrate and one type of reaction.",
+    "caption_ar": "التخصص ليس للحرارة",
+    "caption_en": "Specificity is not about temperature",
+    "source_ids": [
+     "v2/brain/misconceptions/svt.json#MC-SVT-061"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "ركيزة معينة || نوع تفاعل معين"
+     },
+     {
+      "name": "accent",
+      "value": "نوع تفاعل معين"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "الإِنْزِيمُ يَتَعَرَّفُ عَلَى رَكِيزَةٍ مُعَيَّنَةٍ، وَيُحَفِّزُ نَوْعًا وَاحِدًا مِنَ التَّفَاعُلِ عَلَيْهَا.",
+    "voice_en": "The enzyme recognises one particular substrate and catalyses one type of reaction on it.",
+    "caption_ar": "ركيزة معينة ونوع تفاعل معين",
+    "caption_en": "One substrate and one reaction type",
+    "source_ids": [
+     "v2/brain/svt_se03.json#skill_cards/S-ENZ-02"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3001/chapter_03/svg/fig_3_1_exao.svg"
+     },
+     {
+      "name": "caption",
+      "value": "يؤكسد الغلوكوز فقط"
+     }
+    ],
+    "voice_ar": "مَثَلًا، غْلُوكُوزْ أُكْسِيدَازْ يُؤَكْسِدُ الغْلُوكُوزَ فَقَطْ، وَلَا يُؤَثِّرُ عَلَى السُّكَّرُوزِ.",
+    "voice_en": "For example, glucose oxidase oxidises glucose only, and does not act on sucrose.",
+    "caption_ar": "يؤكسد الغلوكوز فقط",
+    "caption_en": "Oxidises glucose only",
+    "source_ids": [
+     "v2/brain/svt_se03.json#skill_cards/S-ENZ-02",
+     "v2/out/3001/chapter_03/svg/fig_3_1_exao.svg"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نفس الركيزة ونواتج مختلفة: تخصص للركيزة"
+     },
+     {
+      "name": "right",
+      "value": "نفس الركيزة ونواتج مختلفة: تخصص لنوع التفاعل"
+     },
+     {
+      "name": "cross_out",
+      "value": "تخصص للركيزة"
+     },
+     {
+      "name": "fix",
+      "value": "تخصص لنوع التفاعل"
+     }
+    ],
+    "voice_ar": "وَإِذَا أَعْطَى إِنْزِيمَانِ نَوَاتِجَ مُخْتَلِفَةً مِنْ نَفْسِ الرَّكِيزَةِ، فَهَذَا تَخَصُّصٌ بِالنِّسْبَةِ لِنَوْعِ التَّفَاعُلِ.",
+    "voice_en": "And if two enzymes give different products from the same substrate, this is reaction-type specificity.",
+    "caption_ar": "نفس الركيزة، نواتج مختلفة",
+    "caption_en": "Same substrate, different products",
+    "source_ids": [
+     "v2/brain/misconceptions/svt.json#MC-SVT-061",
+     "v2/brain/svt_se03.json#skill_cards/S-ENZ-02"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "بكالوريا 2015 || تأثير نوعي مزدوج || ركيزة + تفاعل"
+     },
+     {
+      "name": "accent",
+      "value": "تأثير نوعي مزدوج"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "وَفِي البَكَالُورْيَا لِسَنَةِ أَلْفَيْنِ وَخَمْسَةَ عَشَرَ، الجَوَابُ الصَّحِيحُ: تَأْثِيرٌ نَوْعِيٌّ مُزْدَوَجٌ، رَكِيزَةٌ وَتَفَاعُلٌ.",
+    "voice_en": "In the 2015 bac, the right answer: a double specific action, substrate and reaction.",
+    "caption_ar": "بكالوريا 2015: تأثير مزدوج",
+    "caption_en": "Bac 2015: a double action",
+    "source_ids": [
+     "v2/out/3001/chapter_03/extras.json#q_002"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "ركيزة + نوع تفاعل"
+    }
+   ],
+   "voice_ar": "تَذَكَّرُوا: رَكِيزَةٌ وَتَفَاعُلٌ. تَابِعُوا فْهِمْتْ لِمَزِيدٍ مِنَ الأَخْطَاءِ الشَّائِعَةِ.",
+   "voice_en": "Remember: substrate and reaction. Follow Fhemt for more common mistakes.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": [
+    "v2/brain/misconceptions/svt.json#MC-SVT-061"
+   ]
+  },
+  "source_ids": [
+   "v2/brain/misconceptions/svt.json#MC-SVT-061",
+   "v2/brain/svt_se03.json#skill_cards/S-ENZ-02",
+   "v2/out/3001/chapter_03/extras.json#q_002",
+   "v2/out/3001/chapter_03/svg/fig_3_1_exao.svg"
+  ],
+  "math_checks": [],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 79,
+  "est_seconds": 34,
+  "declared_seconds": 36,
+  "styles_used": [
+   "kinetic",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": []
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4519,
+  "output_tokens": 6293,
+  "output_tokens_details": {
+   "thinking_tokens": 3638
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.036636,
+ "batch_price": true
+}

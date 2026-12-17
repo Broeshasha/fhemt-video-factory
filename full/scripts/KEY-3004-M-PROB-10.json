@@ -1,0 +1,640 @@
+{
+ "id": "KEY-3004-M-PROB-10",
+ "job": {
+  "id": "KEY-3004-M-PROB-10",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_prob",
+  "module": "3004",
+  "chapter": "chapter_07",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-PROB-10",
+  "bac_count": 0,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "kinetic"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "قانون ثنائي الحد",
+   "en": "Binomial law"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "P(X=k)"
+    },
+    {
+     "name": "to",
+     "value": "C_n^k\\,p^k(1-p)^{n-k}"
+    },
+    {
+     "name": "accent",
+     "value": "C_n^k"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَكْتُبُ احْتِمَالَ كَا نَجَاحٍ فِي إِنْ تَجْرِبَةٍ؟",
+   "voice_en": "How do we write the probability of k successes in n trials?",
+   "caption_ar": "احتمال k نجاحا في n تجربة",
+   "caption_en": "Probability of k successes in n trials",
+   "source_ids": [
+    "v2/brain/math_prob.json#skill_cards/M-PROB-10"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "نفس التجربة || n مرة || بصفة مستقلة"
+     },
+     {
+      "name": "accent",
+      "value": "بصفة مستقلة"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "قَانُونُ ثُنَائِيِّ الحَدِّ: نُكَرِّرُ نَفْسَ تَجْرِبَةِ بِرْنُولِّي إِنْ مَرَّةً، بِصِفَةٍ مُسْتَقِلَّةٍ.",
+    "voice_en": "Binomial law: we repeat the same Bernoulli trial n times, independently.",
+    "caption_ar": "نكرر التجربة بصفة مستقلة",
+    "caption_en": "We repeat the trial independently",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-10"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "X \\sim B(n\\,;p)"
+     },
+     {
+      "name": "to",
+      "value": "P(X=k)=C_n^k\\,p^k(1-p)^{n-k}"
+     },
+     {
+      "name": "accent",
+      "value": "(1-p)^{n-k}"
+     }
+    ],
+    "voice_ar": "إِذَا كَانَ إِكْس يَتْبَعُ ثُنَائِيَّ الحَدِّ بِالوَسِيطَيْنِ إِنْ وَبِي، فَاحْتِمَالُ كَا نَجَاحٍ هُوَ هَذَا.",
+    "voice_en": "If X follows the binomial law with parameters n and p, the probability of k successes is this.",
+    "caption_ar": "القانون العام",
+    "caption_en": "The general formula",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-10"
+    ]
+   },
+   {
+    "seconds": 5.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "k نجاحا || n − k إخفاقا || Cₙᵏ مسارا"
+     },
+     {
+      "name": "accent",
+      "value": "Cₙᵏ مسارا"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "كَا نَجَاحٍ، وَإِنْ نَاقِصُ كَا إِخْفَاقٍ، وَعَدَدُ المَسَارَاتِ هُوَ التَّوْفِيقَاتُ كَا مِنْ إِنْ.",
+    "voice_en": "k successes, n minus k failures, and the number of paths is the combinations of k among n.",
+    "caption_ar": "نجاحات وإخفاقات ومسارات",
+    "caption_en": "Successes, failures and paths",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-10",
+     "v2/brain/misconceptions/math.json#MC-MATH-229"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\frac{3}{3+2}"
+     },
+     {
+      "name": "to",
+      "value": "p=\\frac{3}{5}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{3}{5}"
+     }
+    ],
+    "voice_ar": "كِيسٌ فِيهِ ثَلَاثُ كُرَاتٍ حَمْرَاءَ وَكُرَتَانِ خَضْرَاوَانِ. نَسْحَبُ خَمْسَ مَرَّاتٍ مَعَ الإِرْجَاعِ. احْتِمَالُ الحَمْرَاءِ فِي كُلِّ سَحْبَةٍ ثَلَاثَةُ أَخْمَاسٍ.",
+    "voice_en": "A bag holds 3 red and 2 green balls. We draw 5 times with replacement. The probability of red in each draw is 3/5.",
+    "caption_ar": "3 حمراء و2 خضراء، 5 سحبات",
+    "caption_en": "3 red, 2 green, 5 draws",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-10"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "n = 5 || p = 3/5 || مع الإرجاع"
+     },
+     {
+      "name": "accent",
+      "value": "p = 3/5"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "إِذَنْ إِكْس يَتْبَعُ ثُنَائِيَّ الحَدِّ بِالوَسِيطَيْنِ خَمْسَةٍ وَثَلَاثَةِ أَخْمَاسٍ. السَّحْبُ مَعَ الإِرْجَاعِ، فَالتَّجَارِبُ مُسْتَقِلَّةٌ.",
+    "voice_en": "So X follows the binomial law with parameters 5 and 3/5. Drawing with replacement makes the trials independent.",
+    "caption_ar": "حدّدوا n و p أولا",
+    "caption_en": "Find n and p first",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-10",
+     "v2/brain/misconceptions/math.json#MC-MATH-231"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "P(X=3)"
+     },
+     {
+      "name": "to",
+      "value": "C_5^3\\left(\\frac{3}{5}\\right)^3\\left(\\frac{2}{5}\\right)^2"
+     },
+     {
+      "name": "accent",
+      "value": "C_5^3"
+     }
+    ],
+    "voice_ar": "نُطَبِّقُ القَانُونَ: ثَلَاثَةُ نَجَاحَاتٍ وَإِخْفَاقَانِ، وَعَدَدُ المَسَارَاتِ عَشَرَةٌ.",
+    "voice_en": "We apply the formula: three successes, two failures, and the number of paths is ten.",
+    "caption_ar": "نطبق القانون",
+    "caption_en": "Apply the formula",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-10"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\frac{216 \\times 5}{625 \\times 5}"
+     },
+     {
+      "name": "cancel",
+      "value": "5 || 5"
+     },
+     {
+      "name": "result",
+      "value": "\\frac{216}{625}"
+     }
+    ],
+    "voice_ar": "الحِسَابُ يُعْطِي أَلْفًا وَثَمَانِينَ عَلَى ثَلَاثَةِ آلَافٍ وَمِائَةٍ وَخَمْسَةٍ وَعِشْرِينَ. نَخْتَصِرُ بِخَمْسَةٍ فَنَجِدُ مِائَتَيْنِ وَسِتَّةَ عَشَرَ عَلَى سِتِّمِائَةٍ وَخَمْسَةٍ وَعِشْرِينَ.",
+    "voice_en": "The calculation gives 1080 over 3125. Simplifying by 5 gives 216 over 625.",
+    "caption_ar": "نختصر فنجد 216/625",
+    "caption_en": "Simplify to get 216/625",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-10"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "E(X)=np"
+     },
+     {
+      "name": "to",
+      "value": "E(X)=5 \\times \\frac{3}{5}=3"
+     },
+     {
+      "name": "accent",
+      "value": "3"
+     }
+    ],
+    "voice_ar": "الأَمَلُ الرِّيَاضِيُّ لِإِكْس يُسَاوِي إِنْ ضَرْبَ بِي، أَيْ خَمْسَةً ضَرْبَ ثَلَاثَةِ أَخْمَاسٍ، وَهُوَ ثَلَاثَةٌ.",
+    "voice_en": "The expectation of X equals n times p, that is 5 times 3/5, which is 3.",
+    "caption_ar": "E(X) = 3",
+    "caption_en": "E(X) = 3",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-10"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "E = np || V = np(1 − p)"
+     },
+     {
+      "name": "accent",
+      "value": "V = np(1 − p)"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "وَيُحْسَبُ التَّبَايُنُ هَكَذَا: إِنْ ضَرْبَ بِي ضَرْبَ وَاحِدٍ نَاقِصِ بِي.",
+    "voice_en": "And the variance is computed like this: n times p times (1 minus p).",
+    "caption_ar": "الأمل والتباين",
+    "caption_en": "Expectation and variance",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-10",
+     "v2/brain/misconceptions/math.json#MC-MATH-230"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نجاح واحد على الأقل: n × p"
+     },
+     {
+      "name": "right",
+      "value": "نجاح واحد على الأقل: 1 − (1 − p)ⁿ"
+     },
+     {
+      "name": "cross_out",
+      "value": "n × p"
+     },
+     {
+      "name": "fix",
+      "value": "1 − (1 − p)ⁿ"
+     }
+    ],
+    "voice_ar": "فَخٌّ مَشْهُورٌ: نَجَاحٌ وَاحِدٌ عَلَى الأَقَلِّ لَا يُحْسَبُ بِإِنْ ضَرْبَ بِي. الصَّحِيحُ: وَاحِدٌ نَاقِصُ، وَاحِدٍ نَاقِصِ بِي، كُلُّهُ أُسْ إِنْ.",
+    "voice_en": "A classic trap: at least one success is not computed as n times p. The right answer: 1 minus (1 minus p) to the power n.",
+    "caption_ar": "فخ: n × p خطأ",
+    "caption_en": "Trap: n × p is wrong",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-232"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "P(X \\ge 1)"
+     },
+     {
+      "name": "to",
+      "value": "1-P(X=0)=1-(1-p)^n"
+     },
+     {
+      "name": "accent",
+      "value": "1-P(X=0)"
+     }
+    ],
+    "voice_ar": "نَجَاحٌ وَاحِدٌ عَلَى الأَقَلِّ هُوَ عَكْسُ صِفْرِ نَجَاحٍ، فَنَطْرَحُ احْتِمَالَ صِفْرِ نَجَاحٍ مِنْ وَاحِدٍ.",
+    "voice_en": "At least one success is the opposite of zero successes, so we subtract the probability of zero successes from one.",
+    "caption_ar": "نطرح احتمال صفر نجاح من 1",
+    "caption_en": "Subtract P(zero successes) from 1",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-232"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "ثلاثة أسئلة الآن",
+   "caption_en": "Three questions now",
+   "source_ids": [
+    "v2/brain/math_prob.json#skill_cards/M-PROB-10"
+   ]
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_07/source.json#chapter.title",
+   "v2/brain/math_prob.json#skill_cards/M-PROB-10",
+   "v2/brain/misconceptions/math.json#MC-MATH-229",
+   "v2/brain/misconceptions/math.json#MC-MATH-230",
+   "v2/brain/misconceptions/math.json#MC-MATH-231",
+   "v2/brain/misconceptions/math.json#MC-MATH-232"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "P(X=3) = C(5,3)(3/5)^3(2/5)^2 with C(5,3)=10 equals 1080/3125",
+    "lhs": "10*Rational(27,125)*Rational(4,25)",
+    "rhs": "Rational(1080,3125)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "1080/3125 simplifies to 216/625",
+    "lhs": "Rational(1080,3125)",
+    "rhs": "Rational(216,625)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "10*(3/5)^3*(2/5)^2 = 216/625",
+    "lhs": "10*Rational(3,5)**3*Rational(2,5)**2",
+    "rhs": "Rational(216,625)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "C(5,3) = 5*4*3/(3*2*1) = 10",
+    "lhs": "Rational(5*4*3,3*2*1)",
+    "rhs": "Integer(10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "1080 = 216 times 5",
+    "lhs": "Integer(1080)",
+    "rhs": "216*5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "3125 = 625 times 5",
+    "lhs": "Integer(3125)",
+    "rhs": "625*5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "p = 3/(3+2) = 3/5",
+    "lhs": "Rational(3,3+2)",
+    "rhs": "Rational(3,5)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "E(X) = 5 * 3/5 = 3",
+    "lhs": "5*Rational(3,5)",
+    "rhs": "Integer(3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "WRONG: at least one success is n*p, which is not 1-(1-p)^n",
+    "lhs": "n*p",
+    "rhs": "1-(1-p)**n",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "P(X>=1) = 1 - P(X=0) = 1 - (1-p)^n with P(X=0) = (1-p)^n",
+    "lhs": "1-(1-p)**n",
+    "rhs": "1-(1-p)**n",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count for this skill is 0 scored questions, so it was left out of the video.",
+   "Arabic terms for E(X) (الأمل الرياضي) and V(X) (التباين) and the reading of k, n, p, X as letters are not in the pack, only the symbols are.",
+   "The step 3/(3+2) = 3/5 on screen is derived from the pack's numbers (3 red, 2 green)."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 172,
+  "est_seconds": 75,
+  "declared_seconds": 82,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "P(X=3) = C(5,3)(3/5)^3(2/5)^2 with C(5,3)=10 equals 1080/3125",
+    "lhs": "10*Rational(27,125)*Rational(4,25)",
+    "rhs": "Rational(1080,3125)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "216/625",
+     "rhs": "216/625"
+    }
+   },
+   {
+    "claim_en": "1080/3125 simplifies to 216/625",
+    "lhs": "Rational(1080,3125)",
+    "rhs": "Rational(216,625)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "216/625",
+     "rhs": "216/625"
+    }
+   },
+   {
+    "claim_en": "10*(3/5)^3*(2/5)^2 = 216/625",
+    "lhs": "10*Rational(3,5)**3*Rational(2,5)**2",
+    "rhs": "Rational(216,625)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "216/625",
+     "rhs": "216/625"
+    }
+   },
+   {
+    "claim_en": "C(5,3) = 5*4*3/(3*2*1) = 10",
+    "lhs": "Rational(5*4*3,3*2*1)",
+    "rhs": "Integer(10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "10",
+     "rhs": "10"
+    }
+   },
+   {
+    "claim_en": "1080 = 216 times 5",
+    "lhs": "Integer(1080)",
+    "rhs": "216*5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1080",
+     "rhs": "1080"
+    }
+   },
+   {
+    "claim_en": "3125 = 625 times 5",
+    "lhs": "Integer(3125)",
+    "rhs": "625*5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3125",
+     "rhs": "3125"
+    }
+   },
+   {
+    "claim_en": "p = 3/(3+2) = 3/5",
+    "lhs": "Rational(3,3+2)",
+    "rhs": "Rational(3,5)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3/5",
+     "rhs": "3/5"
+    }
+   },
+   {
+    "claim_en": "E(X) = 5 * 3/5 = 3",
+    "lhs": "5*Rational(3,5)",
+    "rhs": "Integer(3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3",
+     "rhs": "3"
+    }
+   },
+   {
+    "claim_en": "WRONG: at least one success is n*p, which is not 1-(1-p)^n",
+    "lhs": "n*p",
+    "rhs": "1-(1-p)**n",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "n*p",
+     "rhs": "1 - (1 - p)**n"
+    }
+   },
+   {
+    "claim_en": "P(X>=1) = 1 - P(X=0) = 1 - (1-p)^n with P(X=0) = (1-p)^n",
+    "lhs": "1-(1-p)**n",
+    "rhs": "1-(1-p)**n",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1 - (1 - p)**n",
+     "rhs": "1 - (1 - p)**n"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3814,
+  "output_tokens": 17460,
+  "output_tokens_details": {
+   "thinking_tokens": 11844
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.091766,
+ "batch_price": true
+}

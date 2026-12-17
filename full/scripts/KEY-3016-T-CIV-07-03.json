@@ -1,0 +1,451 @@
+{
+ "id": "KEY-3016-T-CIV-07-03",
+ "job": {
+  "id": "KEY-3016-T-CIV-07-03",
+  "kind": "key_idea",
+  "subject": "tech",
+  "batch": "tm/civ_ch07",
+  "module": "3016",
+  "chapter": "chapter_07",
+  "also_modules": [],
+  "skill": "T-CIV-07-03",
+  "bac_count": 0,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "المساحة بالإحداثيات القائمة",
+   "en": "Area by coordinates"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "S = \\Sigma X_n(Y_{n-1}-Y_{n+1})"
+    },
+    {
+     "name": "to",
+     "value": "S = \\frac{1}{2}\\left|\\Sigma X_n(Y_{n-1}-Y_{n+1})\\right|"
+    },
+    {
+     "name": "accent",
+     "value": "\\frac{1}{2}"
+    }
+   ],
+   "voice_ar": "هَلْ تَعْرِفُونَ مَا يَنْقُصُ هَذِهِ القَاعِدَةَ؟",
+   "voice_en": "Do you know what is missing from this rule?",
+   "caption_ar": "ماذا ينقص القاعدة؟",
+   "caption_en": "What is missing from the rule?",
+   "source_ids": [
+    "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-03"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "S = Σ Xn · Yn"
+     },
+     {
+      "name": "right",
+      "value": "S = ½ |Σ Xn(Yn−1 − Yn+1)|"
+     },
+     {
+      "name": "cross_out",
+      "value": "Xn · Yn"
+     },
+     {
+      "name": "fix",
+      "value": "½ |Σ Xn(Yn−1 − Yn+1)|"
+     }
+    ],
+    "voice_ar": "المِسَاحَةُ تُسَاوِي نِصْفَ القِيمَةِ المُطْلَقَةِ لِلْمَجْمُوعِ. وَلَا نَضْرِبُ إِكْس فِي إِيغْرِيك مُبَاشَرَةً.",
+    "voice_en": "The area equals half the absolute value of the sum. And we do not multiply X by Y directly.",
+    "caption_ar": "النصف والقيمة المطلقة",
+    "caption_en": "The half and the absolute value",
+    "source_ids": [
+     "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-03",
+     "tm/brain/misconceptions/tech.json#MC-TECH-1049"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "50 \\times 40 + 60 \\times 40"
+     },
+     {
+      "name": "to",
+      "value": "2000 + 2400"
+     },
+     {
+      "name": "accent",
+      "value": "2000 + 2400"
+     }
+    ],
+    "voice_ar": "لِنَأْخُذِ المُضَلَّعَ ذَا الرُّؤُوسِ الأَرْبَعَةِ. الحُدُودُ: صِفْرٌ، وَصِفْرٌ، وَأَلْفَانِ، وَأَلْفَانِ وَأَرْبَعُمِائَةٍ.",
+    "voice_en": "Let's take the polygon with four vertices. The terms: zero, zero, two thousand, two thousand four hundred.",
+    "caption_ar": "حدود المجموع",
+    "caption_en": "The terms of the sum",
+    "source_ids": [
+     "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-03"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "S = \\frac{4400}{2}"
+     },
+     {
+      "name": "term",
+      "value": "2"
+     },
+     {
+      "name": "direction",
+      "value": "down"
+     },
+     {
+      "name": "result",
+      "value": "S = 2200"
+     }
+    ],
+    "voice_ar": "المَجْمُوعُ أَرْبَعَةُ آلَافٍ وَأَرْبَعُمِائَةٍ. نَقْسِمُهُ عَلَى اثْنَيْنِ، فَنَجِدُ أَلْفَيْنِ وَمِائَتَيْنِ مِتْرٍ مُرَبَّعٍ.",
+    "voice_en": "The sum is 4400. We divide it by two and find 2200 square metres.",
+    "caption_ar": "نقسم على اثنين",
+    "caption_en": "We divide by two",
+    "source_ids": [
+     "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-03"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "رؤوس بغير ترتيب أو رأس منسي"
+     },
+     {
+      "name": "right",
+      "value": "الرؤوس بالترتيب حول المضلع"
+     },
+     {
+      "name": "cross_out",
+      "value": "بغير ترتيب"
+     },
+     {
+      "name": "fix",
+      "value": "بالترتيب"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: أَخْذُ الرُّؤُوسِ بِغَيْرِ تَرْتِيبِهَا. خُذُوهَا بِالتَّرْتِيبِ حَوْلَ المُضَلَّعِ. قَبْلَ الأَوَّلِ الأَخِيرُ، وَبَعْدَ الأَخِيرِ الأَوَّلُ.",
+    "voice_en": "A classic trap: taking the vertices out of order. Take them in order around the polygon. Before the first comes the last, after the last the first.",
+    "caption_ar": "الرؤوس بالترتيب",
+    "caption_en": "Vertices in order",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-1050",
+     "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-03"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "بكالوريا 2026 - تقني رياضي - الموضوع الأول"
+     },
+     {
+      "name": "question",
+      "value": "احسب مساحة القطعة الصناعية باستعمال الإحداثيات القائمة: A(300 ; 450) ، B(480 ; 500) ، C(550 ; 300) ، D(450 ; 100) ، E(300 ; 150)"
+     }
+    ],
+    "voice_ar": "هَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا سَنَةَ أَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ. المَطْلُوبُ: مِسَاحَةُ القِطْعَةِ بِالإِحْدَاثِيَّاتِ القَائِمَةِ.",
+    "voice_en": "This is a real Bac question from 2026. Required: the area of the plot by cartesian coordinates.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real Bac question",
+    "source_ids": [
+     "tm/out/3016/chapter_07/practice.json#p_r01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "S = \\frac{1}{2}\\left[300(150-500)+480(450-300)+550(500-100)+450(300-150)+300(100-450)\\right]"
+     },
+     {
+      "name": "to",
+      "value": "S = 74750"
+     },
+     {
+      "name": "accent",
+      "value": "74750"
+     }
+    ],
+    "voice_ar": "نُطَبِّقُ القَاعِدَةَ عَلَى الرُّؤُوسِ الخَمْسَةِ بِالتَّرْتِيبِ. فَنَجِدُ أَرْبَعَةً وَسَبْعِينَ أَلْفًا وَسَبْعَمِائَةٍ وَخَمْسِينَ.",
+    "voice_en": "We apply the rule to the five vertices in order. We find 74750.",
+    "caption_ar": "خمسة رؤوس بالترتيب",
+    "caption_en": "Five vertices in order",
+    "source_ids": [
+     "tm/out/3016/chapter_07/practice.json#p_r01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "الحساب بالإحداثيات القائمة"
+     },
+     {
+      "name": "points",
+      "value": "1.5"
+     }
+    ],
+    "voice_ar": "فِي التَّصْحِيحِ الرَّسْمِيِّ، هَذَا الجُزْءُ يَسْتَحِقُّ نُقْطَةً وَنِصْفًا. وَالنَّتِيجَةُ تُكْتَبُ مَعَ وَحْدَتِهَا.",
+    "voice_en": "In the official key, this part is worth one and a half points. The result is written with its unit.",
+    "caption_ar": "نقطة ونصف",
+    "caption_en": "One and a half points",
+    "source_ids": [
+     "tm/out/3016/chapter_07/practice.json#p_r01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "S = 74750 m³"
+     },
+     {
+      "name": "right",
+      "value": "S = 74750 m²"
+     },
+     {
+      "name": "cross_out",
+      "value": "m³"
+     },
+     {
+      "name": "fix",
+      "value": "m²"
+     }
+    ],
+    "voice_ar": "لَا تَنْسَوُا الوَحْدَةَ. الإِحْدَاثِيَّاتُ بِالمِتْرِ، إِذَنِ المِسَاحَةُ بِالمِتْرِ المُرَبَّعِ.",
+    "voice_en": "Do not forget the unit. Coordinates are in metres, so the area is in square metres.",
+    "caption_ar": "المساحة بالمتر المربع",
+    "caption_en": "Area in square metres",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-1059"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-03",
+   "tm/brain/misconceptions/tech.json#MC-TECH-1049",
+   "tm/brain/misconceptions/tech.json#MC-TECH-1050",
+   "tm/brain/misconceptions/tech.json#MC-TECH-1059",
+   "tm/out/3016/chapter_07/practice.json#p_r01"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "50 times 40 equals 2000",
+    "lhs": "50*40",
+    "rhs": "2000",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2000 + 2400 equals 4400",
+    "lhs": "2000+2400",
+    "rhs": "4400",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Half of 4400 equals 2200",
+    "lhs": "4400*Rational(1,2)",
+    "rhs": "2200",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Forgetting the half (4400) does not give the area 2200",
+    "lhs": "4400",
+    "rhs": "2200",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Area of the five-vertex plot from the bac formula equals 74750",
+    "lhs": "Abs(300*(150-500)+480*(450-300)+550*(500-100)+450*(300-150)+300*(100-450))*Rational(1,2)",
+    "rhs": "74750",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 5 bac_paper.exam_sheet.header 42 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 111,
+  "est_seconds": 48,
+  "declared_seconds": 66,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "50 times 40 equals 2000",
+    "lhs": "50*40",
+    "rhs": "2000",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2000",
+     "rhs": "2000"
+    }
+   },
+   {
+    "claim_en": "2000 + 2400 equals 4400",
+    "lhs": "2000+2400",
+    "rhs": "4400",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4400",
+     "rhs": "4400"
+    }
+   },
+   {
+    "claim_en": "Half of 4400 equals 2200",
+    "lhs": "4400*Rational(1,2)",
+    "rhs": "2200",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2200",
+     "rhs": "2200"
+    }
+   },
+   {
+    "claim_en": "Forgetting the half (4400) does not give the area 2200",
+    "lhs": "4400",
+    "rhs": "2200",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 2.2e+03)",
+     "lhs": "4400",
+     "rhs": "2200"
+    }
+   },
+   {
+    "claim_en": "Area of the five-vertex plot from the bac formula equals 74750",
+    "lhs": "Abs(300*(150-500)+480*(450-300)+550*(500-100)+450*(300-150)+300*(100-450))*Rational(1,2)",
+    "rhs": "74750",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "74750",
+     "rhs": "74750"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 7524,
+  "output_tokens": 9542,
+  "output_tokens_details": {
+   "thinking_tokens": 5526
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.055886,
+ "batch_price": true
+}

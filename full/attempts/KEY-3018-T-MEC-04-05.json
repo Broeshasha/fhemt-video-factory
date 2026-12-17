@@ -1,0 +1,463 @@
+{
+ "id": "KEY-3018-T-MEC-04-05",
+ "job": {
+  "id": "KEY-3018-T-MEC-04-05",
+  "kind": "key_idea",
+  "subject": "tech",
+  "batch": "tm/mec_ch04",
+  "module": "3018",
+  "chapter": "chapter_04",
+  "also_modules": [],
+  "skill": "T-MEC-04-05",
+  "bac_count": 0,
+  "styles": [
+   "whiteboard",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "الاستطاعة والمزدوجة",
+   "en": "Power and torque"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "whiteboard",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "whiteboard.marker_highlight",
+   "params": [
+    {
+     "name": "text",
+     "value": "كيف نحسب المزدوجة C من الاستطاعة P؟"
+    },
+    {
+     "name": "highlight",
+     "value": "المزدوجة C"
+    },
+    {
+     "name": "mark",
+     "value": "circle"
+    }
+   ],
+   "voice_ar": "هَلْ تَعْرِفُونَ كَيْفَ نَحْسِبُ المِزْدَوِجَةَ مِنَ الاِسْتِطَاعَةِ؟",
+   "voice_en": "Do you know how to find the torque from the power?",
+   "caption_ar": "كيف نحسب المزدوجة؟",
+   "caption_en": "How do we find the torque?",
+   "source_ids": [
+    "tm/brain/mec_ch04.json#skill_cards/T-MEC-04-05"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3018/chapter_04/svg/mec_ch04_train.svg"
+     },
+     {
+      "name": "caption",
+      "value": "نقل الحركة والاستطاعة في المخفض"
+     }
+    ],
+    "voice_ar": "فِي المُخَفِّضِ، تَنْتَقِلُ الحَرَكَةُ وَالاِسْتِطَاعَةُ مِنْ مِحْوَرٍ إِلَى آخَرَ.",
+    "voice_en": "In a reducer, motion and power pass from one shaft to another.",
+    "caption_ar": "المخفض ينقل الاستطاعة",
+    "caption_en": "The reducer transmits power",
+    "source_ids": [
+     "tm/brain/mec_ch04.json#skill_cards/T-MEC-04-05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "P = C·ω مع ω = π·N/30"
+     },
+     {
+      "name": "highlight",
+      "value": "ω = π·N/30"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "الاِسْتِطَاعَةُ تُسَاوِي المِزْدَوِجَةَ ضَرْبَ السُّرْعَةِ الزَّاوِيَّةِ أُومِيغَا. وَأُومِيغَا تُسَاوِي بِي ضَرْبَ إِنْ عَلَى ثَلَاثِينَ.",
+    "voice_en": "Power equals torque times angular speed omega. And omega equals pi times N over thirty.",
+    "caption_ar": "الاستطاعة = المزدوجة × السرعة الزاوية",
+    "caption_en": "Power = torque × angular speed",
+    "source_ids": [
+     "tm/brain/mec_ch04.json#skill_cards/T-MEC-04-05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "القسمة على η بدل الضرب"
+     },
+     {
+      "name": "right",
+      "value": "استطاعة الخروج = η × استطاعة الدخول"
+     },
+     {
+      "name": "cross_out",
+      "value": "القسمة على η"
+     },
+     {
+      "name": "fix",
+      "value": "η × استطاعة الدخول"
+     }
+    ],
+    "voice_ar": "خَطَأٌ شَائِعٌ: القِسْمَةُ عَلَى المَرْدُودِ. الصَّحِيحُ: اسْتِطَاعَةُ الخُرُوجِ تُسَاوِي المَرْدُودَ ضَرْبَ الدُّخُولِ، وَهُوَ أَصْغَرُ مِنْ وَاحِدٍ.",
+    "voice_en": "A common mistake: dividing by the efficiency. The right way: output power equals efficiency times input power, and efficiency is less than one.",
+    "caption_ar": "المردود أصغر من واحد",
+    "caption_en": "Efficiency is less than one",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0241"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "0.95 × 1500 = 1425 W"
+     },
+     {
+      "name": "highlight",
+      "value": "1425 W"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: المَرْدُودُ صِفْر فَاصِل خَمْسَةٌ وَتِسْعُونَ، وَاسْتِطَاعَةُ المُحَرِّكِ أَلْفٌ وَخَمْسُمِائَةِ وَاطْ. فَاسْتِطَاعَةُ الخُرُوجِ أَلْفٌ وَأَرْبَعُمِائَةٍ وَخَمْسَةٌ وَعِشْرُونَ وَاطْ.",
+    "voice_en": "Example: the efficiency is 0.95 and the motor power is 1500 W. So the output power is 1425 W.",
+    "caption_ar": "استطاعة الخروج 1425 W",
+    "caption_en": "Output power 1425 W",
+    "source_ids": [
+     "tm/brain/mec_ch04.json#skill_cards/T-MEC-04-05"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "المزدوجة تنقص في المخفض"
+     },
+     {
+      "name": "right",
+      "value": "المزدوجة تكبر عندما تنقص السرعة"
+     },
+     {
+      "name": "cross_out",
+      "value": "تنقص"
+     },
+     {
+      "name": "fix",
+      "value": "تكبر"
+     }
+    ],
+    "voice_ar": "فِي المُخَفِّضِ، قَدْ نَظُنُّ أَنَّ المِزْدَوِجَةَ تَنْقُصُ. بَلْ تَكْبُرُ عِنْدَمَا تَنْقُصُ السُّرْعَةُ.",
+    "voice_en": "In a reducer, we may think the torque drops. In fact it grows when the speed drops.",
+    "caption_ar": "المزدوجة تكبر",
+    "caption_en": "The torque grows",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0243"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "ω = π × 31.86/30 = 3.336 rad/s"
+     },
+     {
+      "name": "highlight",
+      "value": "3.336 rad/s"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "السُّرْعَةُ الزَّاوِيَّةُ ثَلَاثَةٌ فَاصِل ثَلَاثُمِائَةٍ وَسِتَّةٌ وَثَلَاثُونَ رَادْيَان فِي الثَّانِيَةِ. وَالمِزْدَوِجَةُ نَحْوُ أَرْبَعِمِائَةٍ وَسَبْعَةٍ وَعِشْرِينَ فَاصِل وَاحِدٍ نِيُوتُن مِتْر.",
+    "voice_en": "The angular speed is 3.336 rad/s. And the torque is about 427.1 N.m.",
+    "caption_ar": "المزدوجة ≈ 427.1 N.m",
+    "caption_en": "Torque ≈ 427.1 N.m",
+    "source_ids": [
+     "tm/brain/mec_ch04.json#skill_cards/T-MEC-04-05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "بكالوريا 2026 - تقني رياضي (هندسة ميكانيكية) - الموضوع الأول"
+     },
+     {
+      "name": "question",
+      "value": "5.7) احسب استطاعة الخروج علما أن مردود الجهاز η = 0,9 (استطاعة المحرك 1,5 kW)"
+     }
+    ],
+    "voice_ar": "وَهَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا أَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ: احْسُبُوا اسْتِطَاعَةَ الخُرُوجِ، وَالمَرْدُودُ صِفْر فَاصِل تِسْعَةٌ.",
+    "voice_en": "Here is a real question from the 2026 bac: find the output power, with efficiency 0.9.",
+    "caption_ar": "سؤال حقيقي من البكالوريا 2026",
+    "caption_en": "A real question from the 2026 bac",
+    "source_ids": [
+     "tm/out/3018/chapter_04/practice.json#p_r01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "0,9 × 1500 = 1350 W"
+     },
+     {
+      "name": "highlight",
+      "value": "1350 W"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "صِفْر فَاصِل تِسْعَةٌ ضَرْبَ أَلْفٍ وَخَمْسِمِائَةٍ يُسَاوِي أَلْفًا وَثَلَاثَمِائَةٍ وَخَمْسِينَ وَاطْ. وَهَذَا هُوَ الجَوَابُ.",
+    "voice_en": "0.9 times 1500 equals 1350 W. That is the answer.",
+    "caption_ar": "الجواب: 1350 W",
+    "caption_en": "Answer: 1350 W",
+    "source_ids": [
+     "tm/out/3018/chapter_04/practice.json#p_r01"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/mec_ch04.json#skill_cards/T-MEC-04-05",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0241",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0243",
+   "tm/out/3018/chapter_04/practice.json#p_r01"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Output power: 0.95 × 1500 = 1425 W",
+    "lhs": "Rational(95,100)*1500",
+    "rhs": "1425",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version: dividing 1500 by 0.95 does not give 1425",
+    "lhs": "1500/Rational(95,100)",
+    "rhs": "1425",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Angular speed: pi × 31.86 / 30 ≈ 3.336 rad/s",
+    "lhs": "pi*Float(31.86)/30",
+    "rhs": "Float(3.336)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.001
+   },
+   {
+    "claim_en": "Torque C = P/omega ≈ 427.1 N.m",
+    "lhs": "1425/(pi*Float(31.86)/30)",
+    "rhs": "Float(427.1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.05
+   },
+   {
+    "claim_en": "From P = C·omega we get C = P/omega",
+    "lhs": "(C*w)/w",
+    "rhs": "C",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2026 question 5.7: P14 = 0.9 × 1.5 × 10^3 = 1350 W",
+    "lhs": "Rational(9,10)*Rational(3,2)*1000",
+    "rhs": "1350",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 7 bac_paper.exam_sheet.header 60 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 131,
+  "est_seconds": 57,
+  "declared_seconds": 70,
+  "styles_used": [
+   "bac_paper",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Output power: 0.95 × 1500 = 1425 W",
+    "lhs": "Rational(95,100)*1500",
+    "rhs": "1425",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1425",
+     "rhs": "1425"
+    }
+   },
+   {
+    "claim_en": "Wrong version: dividing 1500 by 0.95 does not give 1425",
+    "lhs": "1500/Rational(95,100)",
+    "rhs": "1425",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 154)",
+     "lhs": "30000/19",
+     "rhs": "1425"
+    }
+   },
+   {
+    "claim_en": "Angular speed: pi × 31.86 / 30 ≈ 3.336 rad/s",
+    "lhs": "pi*Float(31.86)/30",
+    "rhs": "Float(3.336)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.001,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.001 (|diff| = 0.000371)",
+     "lhs": "1.062*pi",
+     "rhs": "3.33600000000000"
+    }
+   },
+   {
+    "claim_en": "Torque C = P/omega ≈ 427.1 N.m",
+    "lhs": "1425/(pi*Float(31.86)/30)",
+    "rhs": "Float(427.1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.05,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.05 (|diff| = 0.0107)",
+     "lhs": "1341.80790960452/pi",
+     "rhs": "427.100000000000"
+    }
+   },
+   {
+    "claim_en": "From P = C·omega we get C = P/omega",
+    "lhs": "(C*w)/w",
+    "rhs": "C",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "C",
+     "rhs": "C"
+    }
+   },
+   {
+    "claim_en": "Bac 2026 question 5.7: P14 = 0.9 × 1.5 × 10^3 = 1350 W",
+    "lhs": "Rational(9,10)*Rational(3,2)*1000",
+    "rhs": "1350",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1350",
+     "rhs": "1350"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 6717,
+  "output_tokens": 11720,
+  "output_tokens_details": {
+   "thinking_tokens": 7563
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.065969,
+ "batch_price": true,
+ "fails": []
+}

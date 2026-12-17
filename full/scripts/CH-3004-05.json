@@ -1,0 +1,441 @@
+{
+ "id": "CH-3004-05",
+ "job": {
+  "id": "CH-3004-05",
+  "kind": "chapter",
+  "subject": "math",
+  "batch": "v2/math_ch05",
+  "module": "3004",
+  "chapter": "chapter_05",
+  "also_modules": [
+   "3014"
+  ],
+  "example_skill": "M-SEQ-09",
+  "styles": [
+   "math_motion",
+   "big_numbers",
+   "whiteboard"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   120
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "المتتاليات العددية في دقائق",
+   "en": "Numerical sequences in a few minutes"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "math_motion",
+   "big_numbers",
+   "whiteboard"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "u_{n+1} = a\\,u_n + b"
+    },
+    {
+     "name": "to",
+     "value": "v_{n+1} = a\\,v_n"
+    },
+    {
+     "name": "accent",
+     "value": "v_n = u_n - \\ell"
+    }
+   ],
+   "voice_ar": "هَلْ تُرِيدُونَ مُرَاجَعَةَ المُتَتَالِيَاتِ العَدَدِيَّةِ فِي دَقَائِقَ؟",
+   "voice_en": "Do you want to review numerical sequences in a few minutes?",
+   "caption_ar": "المتتاليات العددية",
+   "caption_en": "Numerical sequences",
+   "source_ids": [
+    "v2/out/3004/chapter_05/source.json#chapter.title",
+    "v2/brain/math_ch05.json#skill_cards/M-SEQ-08"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8.5,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3004/chapter_05/svg/fig_01_cobweb_2026s1.svg"
+     },
+     {
+      "name": "caption",
+      "value": "من الحد إلى المنحنى ثم إلى المستقيم"
+     }
+    ],
+    "voice_ar": "أَوَّلًا: كُلُّ حَدٍّ يُحْسَبُ مِنْ سَابِقِهِ. وَبَيَانِيًّا، نَصْعَدُ مِنَ الحَدِّ إِلَى المُنْحَنَى، ثُمَّ أُفُقِيًّا إِلَى المُسْتَقِيمِ إِيغْرِيكْ يُسَاوِي إِكْس.",
+    "voice_en": "First: each term is computed from the previous one. On the graph, we go up from the term to the curve, then across to the line y = x.",
+    "caption_ar": "كل حد من سابقه",
+    "caption_en": "Each term from the previous one",
+    "source_ids": [
+     "v2/brain/math_ch05.json#skill_cards/M-SEQ-01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "u_{n+1} - u_n = r"
+     },
+     {
+      "name": "term",
+      "value": "- u_n"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "u_{n+1} = u_n + r"
+     }
+    ],
+    "voice_ar": "ثَانِيًا: الحِسَابِيَّةُ فَرْقُهَا ثَابِتٌ، وَالهَنْدَسِيَّةُ نِسْبَتُهَا ثَابِتَةٌ. نَحْسُبُ الفَرْقَ أَوِ النِّسْبَةَ لِنُثْبِتَ النَّوْعَ، ثُمَّ نَسْتَعْمِلُ صِيغَةَ الحَدِّ العَامِّ.",
+    "voice_en": "Second: an arithmetic sequence has a constant difference, a geometric one a constant ratio. We compute the difference or the ratio to prove the type, then use the general-term formula.",
+    "caption_ar": "حسابية: الفرق ثابت",
+    "caption_en": "Arithmetic: constant difference",
+    "source_ids": [
+     "v2/brain/math_ch05.json#skill_cards/M-SEQ-02"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "التحقق ثم الوراثة: p(n) ⇒ p(n + 1)"
+     },
+     {
+      "name": "highlight",
+      "value": "الوراثة"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "ثَالِثًا: البُرْهَانُ بِالتَّرَاجُعِ خُطْوَتَانِ: التَّحَقُّقُ، ثُمَّ الوِرَاثَةُ. وَلِاتِّجَاهِ التَّغَيُّرِ نَدْرُسُ إِشَارَةَ الفَرْقِ، فَدَالَّةٌ مُتَزَايِدَةٌ لَا تَكْفِي.",
+    "voice_en": "Third: proof by induction has two steps: check, then heredity. For the direction of variation we study the sign of the difference; an increasing function is not enough.",
+    "caption_ar": "خطوتان: التحقق والوراثة",
+    "caption_en": "Two steps: check and heredity",
+    "source_ids": [
+     "v2/brain/math_ch05.json#skill_cards/M-SEQ-03",
+     "v2/brain/math_ch05.json#skill_cards/M-SEQ-04"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "-1 < q < 1"
+     },
+     {
+      "name": "to",
+      "value": "\\lim_{n \\to +\\infty} q^{n} = 0"
+     },
+     {
+      "name": "accent",
+      "value": "0"
+     }
+    ],
+    "voice_ar": "رَابِعًا: مُتَتَالِيَةٌ مُتَزَايِدَةٌ وَمَحْدُودَةٌ مِنَ الأَعْلَى تَكُونُ مُتَقَارِبَةً. وَإِذَا كَانَ الأَسَاسُ بَيْنَ سَالِبِ وَاحِدٍ وَوَاحِدٍ، فَقُوَّتُهُ تَؤُولُ إِلَى صِفْرٍ.",
+    "voice_en": "Fourth: an increasing sequence bounded above is convergent. And if the ratio is between minus one and one, its power tends to zero.",
+    "caption_ar": "متقاربة، و qⁿ يؤول إلى 0",
+    "caption_en": "Convergent, and qⁿ tends to 0",
+    "source_ids": [
+     "v2/brain/math_ch05.json#skill_cards/M-SEQ-05",
+     "v2/brain/math_ch05.json#skill_cards/M-SEQ-06"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "ℓ = b/(1 − a) ، vₙ = uₙ − ℓ هندسية أساسها a"
+     },
+     {
+      "name": "highlight",
+      "value": "vₙ = uₙ − ℓ"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "خَامِسًا: فِي المُتَتَالِيَةِ المُسَاعِدَةِ، نَطْرَحُ مِنَ الحَدِّ العَدَدَ الثَّابِتَ المُنَاسِبَ، فَنَحْصُلُ عَلَى مُتَتَالِيَةٍ هَنْدَسِيَّةٍ. ثُمَّ نَسْتَنْتِجُ النَّهَايَةَ.",
+    "voice_en": "Fifth: with the auxiliary sequence, we subtract the right constant from the term and get a geometric sequence. Then we deduce the limit.",
+    "caption_ar": "المتتالية المساعدة هندسية",
+    "caption_en": "The auxiliary sequence is geometric",
+    "source_ids": [
+     "v2/brain/math_ch05.json#skill_cards/M-SEQ-08"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "big_numbers.count_up",
+    "params": [
+     {
+      "name": "value",
+      "value": "43"
+     },
+     {
+      "name": "label",
+      "value": "سؤالا مقيما عن المجاميع، 2009-2026"
+     }
+    ],
+    "voice_ar": "فِي فِهْرِسِنَا لِمَوَاضِيعِ البَكَالُورْيَا الحَقِيقِيَّةِ، ثَلَاثَةٌ وَأَرْبَعُونَ سُؤَالًا مُقَيَّمًا عَنِ المَجَامِيعِ وَالجُدَاءَاتِ، مِنْ أَلْفَيْنِ وَتِسْعَةٍ إِلَى أَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ.",
+    "voice_en": "In our index of real bac papers, 43 scored questions are about sums and products, from 2009 to 2026.",
+    "caption_ar": "43 سؤالا عن المجاميع",
+    "caption_en": "43 questions about sums",
+    "source_ids": [
+     "v2/brain/math/bac_steps.json#3004/count/M-SEQ-09"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "2 \\times \\frac{1 - 3^{6}}{1 - 3}"
+     },
+     {
+      "name": "to",
+      "value": "3^{6} - 1 = 728"
+     },
+     {
+      "name": "accent",
+      "value": "728"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: لِنَعُدَّ الحُدُودَ أَوَّلًا. المَجْمُوعُ هَنْدَسِيٌّ أَسَاسُهُ ثَلَاثَةٌ وَحَدُّهُ الأَوَّلُ اثْنَانِ، وَعَدَدُ حُدُودِهِ سِتَّةٌ. فَالنَّاتِجُ سَبْعُمِائَةٍ وَثَمَانِيَةٌ وَعِشْرُونَ.",
+    "voice_en": "Example: let's count the terms first. The sum is geometric with ratio 3, first term 2, and 6 terms. So the result is 728.",
+    "caption_ar": "S = 728",
+    "caption_en": "S = 728",
+    "source_ids": [
+     "v2/brain/math_ch05.json#skill_cards/M-SEQ-09"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4.5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت لمراجعة فصول أخرى"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِمُرَاجَعَةِ فُصُولٍ أُخْرَى.",
+   "voice_en": "Follow Fhemt to review more chapters.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_05/source.json#chapter.title",
+   "v2/brain/math_ch05.json#skill_cards/M-SEQ-01",
+   "v2/brain/math_ch05.json#skill_cards/M-SEQ-02",
+   "v2/brain/math_ch05.json#skill_cards/M-SEQ-03",
+   "v2/brain/math_ch05.json#skill_cards/M-SEQ-04",
+   "v2/brain/math_ch05.json#skill_cards/M-SEQ-05",
+   "v2/brain/math_ch05.json#skill_cards/M-SEQ-06",
+   "v2/brain/math_ch05.json#skill_cards/M-SEQ-08",
+   "v2/brain/math_ch05.json#skill_cards/M-SEQ-09",
+   "v2/brain/math/bac_steps.json#3004/count/M-SEQ-09"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Arithmetic: if w = y + r then w - y = r (constant difference)",
+    "lhs": "(y + r) - y",
+    "rhs": "r",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Example of the limit of q^n for -1 < q < 1 with q = 1/2 tends to 0",
+    "lhs": "limit(Rational(1,2)**n, n, oo)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Auxiliary sequence: with l = b/(1-a), (a*y + b) - l = a*(y - l)",
+    "lhs": "(a*y + b) - b/(1-a)",
+    "rhs": "a*(y - b/(1-a))",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Geometric sum: 2 x (1 - 3^6)/(1 - 3) = 3^6 - 1",
+    "lhs": "2*(1 - 3**6)/(1 - 3)",
+    "rhs": "3**6 - 1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "3^6 - 1 = 728",
+    "lhs": "3**6 - 1",
+    "rhs": "728",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Direct sum 2 + 6 + 18 + 54 + 162 + 486 = 728",
+    "lhs": "2 + 6 + 18 + 54 + 162 + 486",
+    "rhs": "728",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 138,
+  "est_seconds": 60,
+  "declared_seconds": 66,
+  "styles_used": [
+   "big_numbers",
+   "math_motion",
+   "whiteboard"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Arithmetic: if w = y + r then w - y = r (constant difference)",
+    "lhs": "(y + r) - y",
+    "rhs": "r",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "r",
+     "rhs": "r"
+    }
+   },
+   {
+    "claim_en": "Example of the limit of q^n for -1 < q < 1 with q = 1/2 tends to 0",
+    "lhs": "limit(Rational(1,2)**n, n, oo)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "Auxiliary sequence: with l = b/(1-a), (a*y + b) - l = a*(y - l)",
+    "lhs": "(a*y + b) - b/(1-a)",
+    "rhs": "a*(y - b/(1-a))",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "a*y + b - b/(1 - a)",
+     "rhs": "a*(-b/(1 - a) + y)"
+    }
+   },
+   {
+    "claim_en": "Geometric sum: 2 x (1 - 3^6)/(1 - 3) = 3^6 - 1",
+    "lhs": "2*(1 - 3**6)/(1 - 3)",
+    "rhs": "3**6 - 1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "728",
+     "rhs": "728"
+    }
+   },
+   {
+    "claim_en": "3^6 - 1 = 728",
+    "lhs": "3**6 - 1",
+    "rhs": "728",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "728",
+     "rhs": "728"
+    }
+   },
+   {
+    "claim_en": "Direct sum 2 + 6 + 18 + 54 + 162 + 486 = 728",
+    "lhs": "2 + 6 + 18 + 54 + 162 + 486",
+    "rhs": "728",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "728",
+     "rhs": "728"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 8635,
+  "output_tokens": 16587,
+  "output_tokens_details": {
+   "thinking_tokens": 12194
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.092222,
+ "batch_price": true
+}

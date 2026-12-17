@@ -1,0 +1,512 @@
+{
+ "id": "KEY-3004-M-LIM-07",
+ "job": {
+  "id": "KEY-3004-M-LIM-07",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch03",
+  "module": "3004",
+  "chapter": "chapter_03",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-LIM-07",
+  "bac_count": 1,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "kinetic"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "المقارنة والحصر",
+   "en": "Comparison & squeeze"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.graph_draw",
+   "params": [
+    {
+     "name": "curve",
+     "value": "\\frac{3+\\sin x}{x}"
+    },
+    {
+     "name": "x_min",
+     "value": "1"
+    },
+    {
+     "name": "x_max",
+     "value": "30"
+    },
+    {
+     "name": "marks",
+     "value": "y = 0"
+    },
+    {
+     "name": "accent",
+     "value": "المنحنى يقترب من 0"
+    }
+   ],
+   "voice_ar": "هَلْ لِعِبَارَةٍ فِيهَا جَيْبُ إِكْس نِهَايَةٌ؟ لِنَرَ.",
+   "voice_en": "Does an expression containing sin x have a limit? Let's see.",
+   "caption_ar": "هل لها نهاية؟",
+   "caption_en": "Does it have a limit?",
+   "source_ids": [
+    "v2/brain/math_ch03.json#skill_cards/M-LIM-07"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "المقارنة || الحصر"
+     },
+     {
+      "name": "accent",
+      "value": "الحصر"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "اليَوْمَ فِكْرَتَانِ تُسَاعِدَانِنَا: المُقَارَنَةُ وَالحَصْرُ. وَسَنُطَبِّقُهُمَا خُطْوَةً خُطْوَةً.",
+    "voice_en": "Today, two ideas help us: comparison and squeeze. We will apply them step by step.",
+    "caption_ar": "المقارنة والحصر",
+    "caption_en": "Comparison and squeeze",
+    "source_ids": [
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-07"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f(x) \\ge g(x)"
+     },
+     {
+      "name": "to",
+      "value": "\\lim_{x \\to +\\infty} f(x) = +\\infty"
+     },
+     {
+      "name": "accent",
+      "value": "+\\infty"
+     }
+    ],
+    "voice_ar": "المُقَارَنَةُ: إِفْ أَكْبَرُ مِنْ أَوْ يُسَاوِي جِي، وَجِي نِهَايَتُهَا زَائِدُ مَا لَا نِهَايَةَ. إِذَنْ إِفْ مِثْلُهَا.",
+    "voice_en": "Comparison: f is greater than or equal to g, and g tends to plus infinity. So f does too.",
+    "caption_ar": "المقارنة: f ≥ g و g → +∞",
+    "caption_en": "Comparison: f ≥ g and g → +∞",
+    "source_ids": [
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-07"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "f ≤ g || g → −∞ || f → −∞"
+     },
+     {
+      "name": "accent",
+      "value": "f → −∞"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "وَكَذَلِكَ: إِذَا كَانَ إِفْ أَصْغَرَ مِنْ أَوْ يُسَاوِي جِي، وَجِي تَؤُولُ إِلَى سَالِبِ مَا لَا نِهَايَةَ، فَإِفْ مِثْلُهَا.",
+    "voice_en": "Likewise: if f is less than or equal to g, and g tends to minus infinity, then f does too.",
+    "caption_ar": "المقارنة نحو −∞",
+    "caption_en": "Comparison towards −∞",
+    "source_ids": [
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-07"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "g \\le f \\le h"
+     },
+     {
+      "name": "to",
+      "value": "\\lim f = \\ell"
+     },
+     {
+      "name": "accent",
+      "value": "\\ell"
+     }
+    ],
+    "voice_ar": "الحَصْرُ: إِذَا كَانَ إِفْ مَحْصُورًا بَيْنَ جِي وَآشْ، وَلَهُمَا النِّهَايَةُ نَفْسُهَا، فَلِإِفْ هَذِهِ النِّهَايَةُ.",
+    "voice_en": "Squeeze: if f is squeezed between g and h, and both have the same limit, then f has that limit too.",
+    "caption_ar": "الحصر: نفس النهاية",
+    "caption_en": "Squeeze: same limit",
+    "source_ids": [
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-07"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "مثال || (3 + sin x) / x || x → +∞"
+     },
+     {
+      "name": "accent",
+      "value": "مثال"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "لِنَحْسُبْ نِهَايَةَ ثَلَاثَةٍ زَائِدِ جَيْبِ إِكْس، كُلُّهَا عَلَى إِكْس، عِنْدَ زَائِدِ مَا لَا نِهَايَةَ.",
+    "voice_en": "Let's compute the limit of (3 + sin x) over x as x tends to plus infinity.",
+    "caption_ar": "مثال: نهاية عند +∞",
+    "caption_en": "Example: a limit at +∞",
+    "source_ids": [
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-07"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "-1 \\le \\sin x \\le 1"
+     },
+     {
+      "name": "to",
+      "value": "2 \\le 3 + \\sin x \\le 4"
+     },
+     {
+      "name": "accent",
+      "value": "2 \\le 3 + \\sin x \\le 4"
+     }
+    ],
+    "voice_ar": "أَوَّلًا نَحْصُرُ جَيْبَ إِكْس بَيْنَ سَالِبِ وَاحِدٍ وَوَاحِدٍ. ثُمَّ نُضِيفُ ثَلَاثَةً: فَيَكُونُ ثَلَاثَةٌ زَائِدُ جَيْبِ إِكْس بَيْنَ اثْنَيْنِ وَأَرْبَعَةٍ.",
+    "voice_en": "First we bound sin x between −1 and 1. Then we add 3: so 3 + sin x is between 2 and 4.",
+    "caption_ar": "أولا: نحصر sin x",
+    "caption_en": "First: bound sin x",
+    "source_ids": [
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-07"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "2 \\le 3 + \\sin x \\le 4"
+     },
+     {
+      "name": "term",
+      "value": "x"
+     },
+     {
+      "name": "direction",
+      "value": "down"
+     },
+     {
+      "name": "result",
+      "value": "\\frac{2}{x} \\le \\frac{3+\\sin x}{x} \\le \\frac{4}{x}"
+     }
+    ],
+    "voice_ar": "مِنْ أَجْلِ إِكْس أَكْبَرَ تَمَامًا مِنْ صِفْرٍ، نَقْسِمُ الأَطْرَافَ الثَّلَاثَةَ عَلَى إِكْس.",
+    "voice_en": "For x greater than zero, we divide the three parts by x.",
+    "caption_ar": "x > 0: نقسم على x",
+    "caption_en": "x > 0: divide by x",
+    "source_ids": [
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-07"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\frac{2}{x} \\le \\frac{3+\\sin x}{x} \\le \\frac{4}{x}"
+     },
+     {
+      "name": "to",
+      "value": "\\lim_{x \\to +\\infty} \\frac{3+\\sin x}{x} = 0"
+     },
+     {
+      "name": "accent",
+      "value": "0"
+     }
+    ],
+    "voice_ar": "اثْنَانِ عَلَى إِكْس تَؤُولُ إِلَى صِفْرٍ، وَأَرْبَعَةٌ عَلَى إِكْس كَذَلِكَ. فَالحَصْرُ يُعْطِي صِفْرًا.",
+    "voice_en": "2 over x tends to zero, and 4 over x does too. So the squeeze gives zero.",
+    "caption_ar": "الحصر يعطي 0",
+    "caption_en": "The squeeze gives 0",
+    "source_ids": [
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-07"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "فيها sin x إذن لا نهاية لها"
+     },
+     {
+      "name": "right",
+      "value": "نحصر sin x بين −1 و 1"
+     },
+     {
+      "name": "cross_out",
+      "value": "لا نهاية لها"
+     },
+     {
+      "name": "fix",
+      "value": "بين −1 و 1"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: نَظُنُّ أَنَّ العِبَارَةَ بِلَا نِهَايَةٍ لِأَنَّهَا تَتَأَرْجَحُ. الحَلُّ: نَحْصُرُ جَيْبَ إِكْس بَيْنَ سَالِبِ وَاحِدٍ وَوَاحِدٍ.",
+    "voice_en": "A classic trap: thinking the expression has no limit because it oscillates. The fix: bound sin x between −1 and 1.",
+    "caption_ar": "فخ كلاسيكي: التأرجح",
+    "caption_en": "A classic trap: oscillation",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-117"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "احصر أولا || ثم اقسم بحذر"
+     },
+     {
+      "name": "accent",
+      "value": "احصر أولا"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: نَحْصُرُ جَيْبَ إِكْس أَوَّلًا، ثُمَّ نَقْسِمُ بِحَذَرٍ، وَنَنْتَبِهُ لِإِشَارَةِ القَاسِمِ.",
+    "voice_en": "Remember: bound sin x first, then divide carefully, and watch the sign of the divisor.",
+    "caption_ar": "احصر أولا، ثم اقسم",
+    "caption_en": "Bound first, then divide",
+    "source_ids": [
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-07"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "v2/brain/math_ch03.json#skill_cards/M-LIM-07"
+   ]
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_03/source.json#chapter.title",
+   "v2/brain/math_ch03.json#skill_cards/M-LIM-07",
+   "v2/brain/misconceptions/math.json#MC-MATH-117"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The limit of (3 + sin x)/x as x tends to +infinity is 0",
+    "lhs": "limit((3 + sin(x))/x, x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The limit of 2/x as x tends to +infinity is 0",
+    "lhs": "limit(2/x, x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The limit of 4/x as x tends to +infinity is 0",
+    "lhs": "limit(4/x, x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Lower bound: 3 + (-1) = 2",
+    "lhs": "3 + (-1)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Upper bound: 3 + 1 = 4",
+    "lhs": "3 + 1",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac count (1 scored question in 2022, module 3004) was not used in this video.",
+   "How to read the letter h aloud (آشْ) is not in the pronunciation file; the French reading was assumed and needs a native check.",
+   "Reading sin x as «جَيْبُ إِكْس» is not listed in the pronunciation file and needs a native check."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 156,
+  "est_seconds": 68,
+  "declared_seconds": 79,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The limit of (3 + sin x)/x as x tends to +infinity is 0",
+    "lhs": "limit((3 + sin(x))/x, x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "The limit of 2/x as x tends to +infinity is 0",
+    "lhs": "limit(2/x, x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "The limit of 4/x as x tends to +infinity is 0",
+    "lhs": "limit(4/x, x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "Lower bound: 3 + (-1) = 2",
+    "lhs": "3 + (-1)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "Upper bound: 3 + 1 = 4",
+    "lhs": "3 + 1",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4",
+     "rhs": "4"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2505,
+  "output_tokens": 16319,
+  "output_tokens_details": {
+   "thinking_tokens": 11731
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.084752,
+ "batch_price": true,
+ "fails": []
+}

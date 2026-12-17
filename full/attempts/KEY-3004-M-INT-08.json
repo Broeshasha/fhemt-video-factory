@@ -1,0 +1,567 @@
+{
+ "id": "KEY-3004-M-INT-08",
+ "job": {
+  "id": "KEY-3004-M-INT-08",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch06",
+  "module": "3004",
+  "chapter": "chapter_06",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-INT-08",
+  "bac_count": 5,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "المكاملة بالتجزئة",
+   "en": "Integration by parts"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\int_a^b uv'"
+    },
+    {
+     "name": "to",
+     "value": "[uv]_a^b - \\int_a^b u'v"
+    },
+    {
+     "name": "accent",
+     "value": "- \\int_a^b u'v"
+    }
+   ],
+   "voice_ar": "هَلْ يُمْكِنُ تَحْوِيلُ تَكَامُلٍ صَعْبٍ إِلَى تَكَامُلٍ أَبْسَطَ؟ نَعَمْ، بِالتَّجْزِئَةِ.",
+   "voice_en": "Can a hard integral be turned into a simpler one? Yes, by parts.",
+   "caption_ar": "تكامل صعب؟ جزّئوه",
+   "caption_en": "A hard integral? Split it by parts",
+   "source_ids": [
+    "v2/brain/math_ch06.json#skill_cards/M-INT-08"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "universal.intro_sting",
+    "params": [
+     {
+      "name": "subject",
+      "value": "math"
+     },
+     {
+      "name": "title",
+      "value": "المكاملة بالتجزئة"
+     }
+    ],
+    "voice_ar": "اَلْيَوْمَ نَتَعَلَّمُ المُكَامَلَةَ بِالتَّجْزِئَةِ، وَقَدْ ظَهَرَتْ فِي أَسْئِلَةٍ حَقِيقِيَّةٍ مِنَ البَكَالُورْيَا.",
+    "voice_en": "Today we learn integration by parts, which has appeared in real bac questions.",
+    "caption_ar": "المكاملة بالتجزئة",
+    "caption_en": "Integration by parts",
+    "source_ids": [
+     "v2/out/3004/chapter_06/source.json#chapter.title",
+     "v2/brain/math_ch06.json#skill_cards/M-INT-08",
+     "v2/brain/math/bac_steps.json#3004/count/M-INT-08"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "(uv)' = u'v + uv'"
+     },
+     {
+      "name": "term",
+      "value": "u'v"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "uv' = (uv)' - u'v"
+     }
+    ],
+    "voice_ar": "اِنْطِلَاقًا مِنْ أَنَّ مُشْتَقَّةَ يُو فِي تُسَاوِي يُو بْرِيم فِي زَائِدَ يُو فِي بْرِيم، نَنْقُلُ الحَدَّ الأَوَّلَ.",
+    "voice_en": "Starting from: the derivative of uv equals u′v plus uv′, we move the first term across.",
+    "caption_ar": "من اشتقاق الجداء",
+    "caption_en": "From differentiating a product",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-198"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "u = e^{x}"
+     },
+     {
+      "name": "right",
+      "value": "u = x"
+     },
+     {
+      "name": "cross_out",
+      "value": "u = e^{x}"
+     },
+     {
+      "name": "fix",
+      "value": "u = x"
+     }
+    ],
+    "voice_ar": "لِنَحْسُبْ تَكَامُلَ إِكْس فِي إِ أُسْ إِكْس، مِنْ صِفْرٍ إِلَى وَاحِدٍ. اَلْخَطَأُ الشَّائِعُ: اِخْتِيَارُ يُو يُسَاوِي إِ أُسْ إِكْس.",
+    "voice_en": "Let's compute the integral of x·eˣ from 0 to 1. The common mistake: choosing u = eˣ.",
+    "caption_ar": "اختيار u الصحيح",
+    "caption_en": "Choosing u correctly",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-199",
+     "v2/brain/math_ch06.json#skill_cards/M-INT-08"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\int_0^1 xe^x dx"
+     },
+     {
+      "name": "to",
+      "value": "[xe^x]_0^1 - \\int_0^1 e^x dx"
+     },
+     {
+      "name": "accent",
+      "value": "- \\int_0^1 e^x dx"
+     }
+    ],
+    "voice_ar": "نَخْتَارُ كَثِيرَ الحُدُودِ، فَتَنْقُصُ دَرَجَتُهُ. يُو يُسَاوِي إِكْس، وَفِي بْرِيم يُسَاوِي إِ أُسْ إِكْس، فَيَصِيرُ التَّكَامُلُ هَكَذَا.",
+    "voice_en": "We choose the polynomial, so its degree drops. u = x and v′ = eˣ, so the integral becomes this.",
+    "caption_ar": "نطبّق الدستور",
+    "caption_en": "Apply the formula",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-08",
+     "v2/brain/misconceptions/math.json#MC-MATH-199"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "\\int_a^b uv' = [uv]_a^b + \\int_a^b u'v"
+     },
+     {
+      "name": "right",
+      "value": "\\int_a^b uv' = [uv]_a^b - \\int_a^b u'v"
+     },
+     {
+      "name": "cross_out",
+      "value": "+ \\int_a^b u'v"
+     },
+     {
+      "name": "fix",
+      "value": "- \\int_a^b u'v"
+     }
+    ],
+    "voice_ar": "اِنْتَبِهُوا لِلْإِشَارَةِ: خَطَأٌ كَلَاسِيكِيٌّ أَنْ نَكْتُبَ زَائِدًا بَدَلَ نَاقِصٍ. الصَّحِيحُ هُوَ نَاقِصٌ.",
+    "voice_en": "Watch the sign: a classic mistake is writing plus instead of minus. The correct one is minus.",
+    "caption_ar": "الإشارة: ناقص لا زائد",
+    "caption_en": "The sign: minus, not plus",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-198"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "e - (e - 1)"
+     },
+     {
+      "name": "to",
+      "value": "1"
+     },
+     {
+      "name": "accent",
+      "value": "1"
+     }
+    ],
+    "voice_ar": "نَحْسُبُ: الحَدُّ الأَوَّلُ يُسَاوِي إِ، وَتَكَامُلُ إِ أُسْ إِكْس يُسَاوِي إِ نَاقِص وَاحِدٍ. فَالنَّاتِجُ وَاحِدٌ.",
+    "voice_en": "We compute: the first term equals e, and the integral of eˣ equals e − 1. So the result is 1.",
+    "caption_ar": "الناتج يساوي 1",
+    "caption_en": "The result equals 1",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-08"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "اكتب u و u′ و v′ و v كاملة ثم اشتق النتيجة للتحقق"
+     },
+     {
+      "name": "circle",
+      "value": "اشتق النتيجة للتحقق"
+     }
+    ],
+    "voice_ar": "نَكْتُبُ الدَّوَالَّ الأَرْبَعَةَ كَامِلَةً فِي جَدْوَلٍ، وَنَشْتَقُّ النَّتِيجَةَ لِلتَّحَقُّقِ.",
+    "voice_en": "We write the four functions in full in a table, and differentiate the result to check.",
+    "caption_ar": "اشتق النتيجة للتحقق",
+    "caption_en": "Differentiate the result to check",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-08",
+     "v2/brain/misconceptions/math.json#MC-MATH-200"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "بكالوريا 2018 - علوم تجريبية - الموضوع الأول - التمرين 4"
+     },
+     {
+      "name": "question",
+      "value": "باستعمال المكاملة بالتجزئة عيّن على ℝ الدالة الأصلية للدالة x ↦ xe^{−x} والتي تنعدم من أجل x = 1"
+     }
+    ],
+    "voice_ar": "وَهَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، سَنَةَ أَلْفَيْنِ وَثَمَانِيَةَ عَشَرَ، شُعْبَةِ العُلُومِ التَّجْرِيبِيَّةِ.",
+    "voice_en": "And this is a real bac question, from 2018, Experimental Sciences stream.",
+    "caption_ar": "سؤال حقيقي: بكالوريا 2018",
+    "caption_en": "A real question: Bac 2018",
+    "source_ids": [
+     "v2/out/3004/chapter_06/practice.json#p_08"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "الجزء الثاني - السؤال 6ب"
+     },
+     {
+      "name": "points",
+      "value": "0.25"
+     }
+    ],
+    "voice_ar": "وَعَلَامَةُ هَذَا الجُزْءِ رُبْعُ نُقْطَةٍ. جَرِّبُوا حَلَّهُ بِالتَّجْزِئَةِ.",
+    "voice_en": "The mark for this part is a quarter of a point. Try solving it by parts.",
+    "caption_ar": "علامة الجزء: 0,25",
+    "caption_en": "Mark for this part: 0.25",
+    "source_ids": [
+     "v2/out/3004/chapter_06/practice.json#p_08"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة في تطبيق فهمت"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "And now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_06/source.json#chapter.title",
+   "v2/brain/math_ch06.json#skill_cards/M-INT-08",
+   "v2/brain/misconceptions/math.json#MC-MATH-198",
+   "v2/brain/misconceptions/math.json#MC-MATH-199",
+   "v2/brain/misconceptions/math.json#MC-MATH-200",
+   "v2/brain/math/bac_steps.json#3004/count/M-INT-08",
+   "v2/out/3004/chapter_06/practice.json#p_08"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Product rule: (uv)' = u'v + uv'",
+    "lhs": "diff(u(x)*v(x), x)",
+    "rhs": "diff(u(x), x)*v(x) + u(x)*diff(v(x), x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Rearranged: uv' = (uv)' - u'v",
+    "lhs": "u(x)*diff(v(x), x)",
+    "rhs": "diff(u(x)*v(x), x) - diff(u(x), x)*v(x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "u = x gives u' = 1",
+    "lhs": "diff(x, x)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "v' = e^x gives v = e^x",
+    "lhs": "diff(exp(x), x)",
+    "rhs": "exp(x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "x e^x - e^x is a primitive of x e^x",
+    "lhs": "diff(x*exp(x) - exp(x), x)",
+    "rhs": "x*exp(x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "[x e^x] from 0 to 1 equals e",
+    "lhs": "1*exp(1) - 0*exp(0)",
+    "rhs": "E",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Integral of e^x from 0 to 1 equals e - 1",
+    "lhs": "exp(1) - exp(0)",
+    "rhs": "E - 1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "e - (e - 1) = 1",
+    "lhs": "E - (E - 1)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong sign (plus instead of minus) would give e + (e - 1), which is not 1",
+    "lhs": "E + (E - 1)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count (5 scored questions, 2018-2026) is not shown as a number on screen because the allowed styles have no number template; only a general mention that the skill appeared in real bac questions.",
+   "The model solution of the real bac question is not shown (the pack's solution is about a different part: the area), to avoid mixing parts."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 8 bac_paper.exam_sheet.header 56 chars (max 40)",
+   "numbers: scene 3 voice_en 0 is not in the pack but a passing sympy check verifies it",
+   "numbers: scene 4 math_motion.equation_morph.from 0 is not in the pack but a passing sympy check verifies it",
+   "numbers: scene 4 math_motion.equation_morph.to 0 is not in the pack but a passing sympy check verifies it",
+   "numbers: scene 4 math_motion.equation_morph.accent 0 is not in the pack but a passing sympy check verifies it"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 137,
+  "est_seconds": 60,
+  "declared_seconds": 73,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Product rule: (uv)' = u'v + uv'",
+    "lhs": "diff(u(x)*v(x), x)",
+    "rhs": "diff(u(x), x)*v(x) + u(x)*diff(v(x), x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*x**2 + 6*x + (2*x + 3)*(2*x + 5) + 2",
+     "rhs": "2*x**2 + 6*x + (2*x + 3)*(2*x + 5) + 2"
+    }
+   },
+   {
+    "claim_en": "Rearranged: uv' = (uv)' - u'v",
+    "lhs": "u(x)*diff(v(x), x)",
+    "rhs": "diff(u(x)*v(x), x) - diff(u(x), x)*v(x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*x**2 + 6*x + 2",
+     "rhs": "2*x**2 + 6*x + 2"
+    }
+   },
+   {
+    "claim_en": "u = x gives u' = 1",
+    "lhs": "diff(x, x)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "v' = e^x gives v = e^x",
+    "lhs": "diff(exp(x), x)",
+    "rhs": "exp(x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "exp(x)",
+     "rhs": "exp(x)"
+    }
+   },
+   {
+    "claim_en": "x e^x - e^x is a primitive of x e^x",
+    "lhs": "diff(x*exp(x) - exp(x), x)",
+    "rhs": "x*exp(x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "x*exp(x)",
+     "rhs": "x*exp(x)"
+    }
+   },
+   {
+    "claim_en": "[x e^x] from 0 to 1 equals e",
+    "lhs": "1*exp(1) - 0*exp(0)",
+    "rhs": "E",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "E",
+     "rhs": "E"
+    }
+   },
+   {
+    "claim_en": "Integral of e^x from 0 to 1 equals e - 1",
+    "lhs": "exp(1) - exp(0)",
+    "rhs": "E - 1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-1 + E",
+     "rhs": "-1 + E"
+    }
+   },
+   {
+    "claim_en": "e - (e - 1) = 1",
+    "lhs": "E - (E - 1)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "Wrong sign (plus instead of minus) would give e + (e - 1), which is not 1",
+    "lhs": "E + (E - 1)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 3.44)",
+     "lhs": "-1 + 2*E",
+     "rhs": "1"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3968,
+  "output_tokens": 17188,
+  "output_tokens_details": {
+   "thinking_tokens": 12438
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.09056,
+ "batch_price": true,
+ "fails": []
+}

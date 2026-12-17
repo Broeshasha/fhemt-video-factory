@@ -1,0 +1,508 @@
+{
+ "id": "CH-3004-06",
+ "job": {
+  "id": "CH-3004-06",
+  "kind": "chapter",
+  "subject": "math",
+  "batch": "v2/math_ch06",
+  "module": "3004",
+  "chapter": "chapter_06",
+  "also_modules": [
+   "3014"
+  ],
+  "example_skill": "M-INT-06",
+  "styles": [
+   "big_numbers",
+   "notebook",
+   "math_motion"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   120
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "الدوال الأصلية والحساب التكاملي في دقيقتين",
+   "en": "Primitives and integral calculus in 2 minutes"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "big_numbers",
+   "notebook",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 6,
+   "template": "big_numbers.count_up",
+   "params": [
+    {
+     "name": "value",
+     "value": "22"
+    },
+    {
+     "name": "label",
+     "value": "سؤالا عن المساحات في البكالوريا"
+    }
+   ],
+   "voice_ar": "اثْنَانِ وَعِشْرُونَ سُؤَالًا مُنَقَّطًا عَنِ المَسَاحَاتِ، فِي فِهْرِسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ.",
+   "voice_en": "Twenty-two scored questions about areas, in our index of real bac papers.",
+   "caption_ar": "المساحات في البكالوريا",
+   "caption_en": "Areas in the bac",
+   "source_ids": [
+    "v2/brain/math/bac_steps.json#3004/count/M-INT-06"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "F′ = f ⇒ F أصلية لـ f || كل الأصليات: F + c"
+     }
+    ],
+    "voice_ar": "إِذَا كَانَ مُشْتَقُّ إِفْ الكَبِيرَةِ يُسَاوِي إِفْ، فَإِفْ الكَبِيرَةُ أَصْلِيَّةٌ لِلدَّالَّةِ إِفْ. وَكُلُّ الأَصْلِيَّاتِ تُكْتَبُ إِفْ زَائِدًا ثَابِتًا.",
+    "voice_en": "If the derivative of F equals f, then F is a primitive of f. And all primitives are written F plus a constant.",
+    "caption_ar": "الدالة الأصلية",
+    "caption_en": "The primitive",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "x^{n}"
+     },
+     {
+      "name": "to",
+      "value": "\\frac{x^{n+1}}{n+1}"
+     },
+     {
+      "name": "accent",
+      "value": "n+1"
+     }
+    ],
+    "voice_ar": "وَمِنَ الأَصْلِيَّاتِ المَأْلُوفَةِ: أَصْلِيَّةُ إِكْس أُسْ إِنْ هِيَ إِكْس أُسْ إِنْ زَائِدٍ وَاحِدٍ، عَلَى إِنْ زَائِدٍ وَاحِدٍ.",
+    "voice_en": "Among the usual primitives: a primitive of x to the n is x to the n plus one, over n plus one.",
+    "caption_ar": "أصلية قوة x",
+    "caption_en": "Primitive of a power of x",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "notebook.highlighter",
+    "params": [
+     {
+      "name": "text",
+      "value": "ابحث عن u ومشتقتها u′ داخل العبارة"
+     },
+     {
+      "name": "highlight",
+      "value": "u′"
+     }
+    ],
+    "voice_ar": "فِي الأَشْكَالِ المُرَكَّبَةِ، نَبْحَثُ عَنْ يُو وَمُشْتَقَّتِهَا. وَإِذَا نَقَصَ مُعَامِلٌ ثَابِتٌ، نَضْرِبُ وَنَقْسِمُ عَلَيْهِ.",
+    "voice_en": "In composite forms, we look for u and its derivative. If a constant factor is missing, we multiply and divide by it.",
+    "caption_ar": "الأشكال المركبة",
+    "caption_en": "Composite forms",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\int_a^b f(x)dx"
+     },
+     {
+      "name": "to",
+      "value": "F(b)-F(a)"
+     },
+     {
+      "name": "accent",
+      "value": "F(b)-F(a)"
+     }
+    ],
+    "voice_ar": "وَلِحِسَابِ تَكَامُلٍ، نَأْخُذُ أَيَّ أَصْلِيَّةٍ إِفْ الكَبِيرَةِ. النَّتِيجَةُ: إِفْ بِي نَاقِصُ إِفْ أَ.",
+    "voice_en": "To compute an integral, we take any primitive F. The result: F of b minus F of a.",
+    "caption_ar": "حساب تكامل",
+    "caption_en": "Computing an integral",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "f ≥ 0 : المساحة = ∫ₐᵇ f || f ≤ 0 : المساحة = −∫ₐᵇ f || نجزّئ عند تغير الإشارة"
+     }
+    ],
+    "voice_ar": "المِسَاحَةُ بَيْنَ المُنْحَنَى وَمِحْوَرِ الفَوَاصِلِ: تَكَامُلُ إِفْ إِذَا كَانَتْ إِفْ مُوجَبَةً، وَسَالِبُهُ إِذَا كَانَتْ سَالِبَةً. وَنُجَزِّئُ عِنْدَ تَغَيُّرِ الإِشَارَةِ.",
+    "voice_en": "The area between the curve and the x-axis: the integral of f if f is positive, and its negative if f is negative. We split where the sign changes.",
+    "caption_ar": "المساحات",
+    "caption_en": "Areas",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-06"
+    ]
+   },
+   {
+    "seconds": 4,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "ادرس الوضع النسبي قبل أي تكامل"
+     },
+     {
+      "name": "color",
+      "value": "amber"
+     }
+    ],
+    "voice_ar": "نَصِيحَةٌ: اِدْرُسُوا الوَضْعَ النِّسْبِيَّ قَبْلَ أَيِّ تَكَامُلٍ.",
+    "voice_en": "A tip: study the relative position before any integral.",
+    "caption_ar": "الوضع النسبي أولا",
+    "caption_en": "Relative position first",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-06"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "على [0;1] : x − x² ≥ 0 || إذن y = x هو الأعلى"
+     }
+    ],
+    "voice_ar": "بَيْنَ صِفْرٍ وَوَاحِدٍ، إِكْس أَكْبَرُ مِنْ أَوْ يُسَاوِي إِكْس تَرْبِيع. إِذَنْ مُنْحَنَى إِكْس هُوَ الأَعْلَى.",
+    "voice_en": "Between zero and one, x is greater than or equal to x squared. So the curve of x is on top.",
+    "caption_ar": "أيّ منحنى فوق؟",
+    "caption_en": "Which curve is on top?",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-06"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\int_0^1 (x-x^2)dx"
+     },
+     {
+      "name": "to",
+      "value": "\\frac{1}{2}-\\frac{1}{3}=\\frac{1}{6}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{1}{6}"
+     }
+    ],
+    "voice_ar": "التَّكَامُلُ: وَاحِدٌ عَلَى اثْنَيْنِ نَاقِصُ وَاحِدٍ عَلَى ثَلَاثَةٍ، يُسَاوِي وَاحِدًا عَلَى سِتَّةٍ.",
+    "voice_en": "The integral: one half minus one third equals one sixth.",
+    "caption_ar": "التكامل = 1/6",
+    "caption_en": "Integral = 1/6",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-06"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "A = \\frac{1}{6} \\times 4"
+     },
+     {
+      "name": "term",
+      "value": "4"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "\\frac{2}{3}"
+     }
+    ],
+    "voice_ar": "وَحْدَةُ الطُّولِ سَنْتِيمِتْرَانِ، فَالوَحْدَةُ المِسَاحِيَّةُ تُسَاوِي أَرْبَعَةَ سَنْتِيمِتْرَاتٍ مُرَبَّعَةٍ. إِذَنِ المِسَاحَةُ اثْنَانِ عَلَى ثَلَاثَةٍ سَنْتِيمِتْرٍ مُرَبَّعٍ.",
+    "voice_en": "The unit of length is two centimetres, so one area unit equals four square centimetres. So the area is two thirds of a square centimetre.",
+    "caption_ar": "المساحة = 2/3 cm²",
+    "caption_en": "Area = 2/3 cm²",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-06"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "حصر التكامل || القيمة المتوسطة || المكاملة بالتجزئة || الحجم الدوراني"
+     }
+    ],
+    "voice_ar": "وَفِي الفَصْلِ أَيْضًا: حَصْرُ التَّكَامُلِ، وَالقِيمَةُ المُتَوَسِّطَةُ، وَالمُكَامَلَةُ بِالتَّجْزِئَةِ، وَالحَجْمُ الدَّوَرَانِيُّ.",
+    "voice_en": "The chapter also has: bounding an integral, the mean value, integration by parts, and the volume of revolution.",
+    "caption_ar": "وأيضا في الفصل",
+    "caption_en": "Also in the chapter",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-05",
+     "v2/brain/math_ch06.json#skill_cards/M-INT-07",
+     "v2/brain/math_ch06.json#skill_cards/M-INT-08",
+     "v2/brain/math_ch06.json#skill_cards/M-INT-10"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "big_numbers.growing_bars",
+    "params": [
+     {
+      "name": "bars",
+      "value": "الأصليات=16 || المساحات=22 || التجزئة=5 || دوال بتكامل=4"
+     }
+    ],
+    "voice_ar": "أَعْدَادُ الأَسْئِلَةِ المُنَقَّطَةِ فِي فِهْرِسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ: سِتَّةَ عَشَرَ لِلأَصْلِيَّاتِ، وَاثْنَانِ وَعِشْرُونَ لِلْمَسَاحَاتِ، وَخَمْسَةٌ لِلتَّجْزِئَةِ، وَأَرْبَعَةٌ لِلدَّوَالِّ بِتَكَامُلٍ.",
+    "voice_en": "Numbers of scored questions in our index of real bac papers: sixteen for primitives, twenty-two for areas, five for integration by parts, four for integral functions.",
+    "caption_ar": "أسئلة البكالوريا المنقطة",
+    "caption_en": "Scored bac questions",
+    "source_ids": [
+     "v2/brain/math/bac_steps.json#3004/count/M-INT-01",
+     "v2/brain/math/bac_steps.json#3004/count/M-INT-06",
+     "v2/brain/math/bac_steps.json#3004/count/M-INT-08",
+     "v2/brain/math/bac_steps.json#3004/count/M-INT-09"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت لمراجعات أخرى"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِمُرَاجَعَاتٍ أُخْرَى، وَلْنَتَعَلَّمْ خُطْوَةً خُطْوَةً.",
+   "voice_en": "Follow Fhemt for more reviews, and let's learn step by step.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": [
+    "v2/out/3004/chapter_06/source.json#chapter.title"
+   ]
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_06/source.json#chapter.title",
+   "v2/brain/math_ch06.json#skill_cards/M-INT-01",
+   "v2/brain/math_ch06.json#skill_cards/M-INT-02",
+   "v2/brain/math_ch06.json#skill_cards/M-INT-04",
+   "v2/brain/math_ch06.json#skill_cards/M-INT-05",
+   "v2/brain/math_ch06.json#skill_cards/M-INT-06",
+   "v2/brain/math_ch06.json#skill_cards/M-INT-07",
+   "v2/brain/math_ch06.json#skill_cards/M-INT-08",
+   "v2/brain/math_ch06.json#skill_cards/M-INT-10",
+   "v2/brain/math/bac_steps.json#3004/count/M-INT-01",
+   "v2/brain/math/bac_steps.json#3004/count/M-INT-06",
+   "v2/brain/math/bac_steps.json#3004/count/M-INT-08",
+   "v2/brain/math/bac_steps.json#3004/count/M-INT-09"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The derivative of x^(n+1)/(n+1) is x^n",
+    "lhs": "diff(x**(n+1)/(n+1), x)",
+    "rhs": "x**n",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "x - x^2 = x(1 - x)",
+    "lhs": "x - x**2",
+    "rhs": "x*(1 - x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "x^2/2 - x^3/3 is a primitive of x - x^2",
+    "lhs": "diff(x**2/2 - x**3/3, x)",
+    "rhs": "x - x**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "1/2 - 1/3 = 1/6",
+    "lhs": "Rational(1,2) - Rational(1,3)",
+    "rhs": "Rational(1,6)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "With unit 2 cm, 1 area unit = 4 cm^2",
+    "lhs": "Integer(2)**2",
+    "rhs": "Integer(4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(1/6) x 4 = 2/3",
+    "lhs": "Rational(1,6)*4",
+    "rhs": "Rational(2,3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The real bac item (2016) and the skills with zero bac count (M-INT-02, M-INT-10, M-INT-11) are not used in the voice; the condition skill M-INT-03 and the equation y'' + w^2 y = 0 are not detailed to keep the video short."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 179,
+  "est_seconds": 78,
+  "declared_seconds": 90,
+  "styles_used": [
+   "big_numbers",
+   "math_motion",
+   "notebook"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The derivative of x^(n+1)/(n+1) is x^n",
+    "lhs": "diff(x**(n+1)/(n+1), x)",
+    "rhs": "x**n",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "x**(n + 1)/x",
+     "rhs": "x**n"
+    }
+   },
+   {
+    "claim_en": "x - x^2 = x(1 - x)",
+    "lhs": "x - x**2",
+    "rhs": "x*(1 - x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-x**2 + x",
+     "rhs": "x*(1 - x)"
+    }
+   },
+   {
+    "claim_en": "x^2/2 - x^3/3 is a primitive of x - x^2",
+    "lhs": "diff(x**2/2 - x**3/3, x)",
+    "rhs": "x - x**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-x**2 + x",
+     "rhs": "-x**2 + x"
+    }
+   },
+   {
+    "claim_en": "1/2 - 1/3 = 1/6",
+    "lhs": "Rational(1,2) - Rational(1,3)",
+    "rhs": "Rational(1,6)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/6",
+     "rhs": "1/6"
+    }
+   },
+   {
+    "claim_en": "With unit 2 cm, 1 area unit = 4 cm^2",
+    "lhs": "Integer(2)**2",
+    "rhs": "Integer(4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4",
+     "rhs": "4"
+    }
+   },
+   {
+    "claim_en": "(1/6) x 4 = 2/3",
+    "lhs": "Rational(1,6)*4",
+    "rhs": "Rational(2,3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2/3",
+     "rhs": "2/3"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 8805,
+  "output_tokens": 19318,
+  "output_tokens_details": {
+   "thinking_tokens": 13854
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.106047,
+ "batch_price": true,
+ "fails": []
+}

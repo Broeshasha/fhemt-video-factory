@@ -1,0 +1,582 @@
+{
+ "id": "KEY-3015-M-PROB-01",
+ "job": {
+  "id": "KEY-3015-M-PROB-01",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch09",
+  "module": "3015",
+  "chapter": "chapter_09",
+  "also_modules": [],
+  "skill": "M-PROB-01",
+  "bac_count": 20,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "«على الأقل» في الاحتمالات",
+   "en": "'At least one' in probability"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "«على الأقل» ← P = 1/6"
+    },
+    {
+     "name": "right",
+     "value": "«على الأقل» ← P = 1 − 1/6"
+    },
+    {
+     "name": "cross_out",
+     "value": "P = 1/6"
+    },
+    {
+     "name": "fix",
+     "value": "1 − 1/6"
+    }
+   ],
+   "voice_ar": "مَاذَا نَفْعَلُ حِينَ نَقْرَأُ «عَلَى الأَقَلِّ»؟",
+   "voice_en": "What do we do when we read 'at least'?",
+   "caption_ar": "ماذا نفعل مع «على الأقل»؟",
+   "caption_en": "What do we do with 'at least'?",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-209",
+    "tm/brain/tm_ch09.json#skill_cards/M-PROB-01"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "P(\\overline{A})"
+     },
+     {
+      "name": "to",
+      "value": "1 - P(A)"
+     },
+     {
+      "name": "accent",
+      "value": "1 - P(A)"
+     }
+    ],
+    "voice_ar": "الفِكْرَةُ: احْتِمَالُ الحَادِثَةِ العَكْسِيَّةِ يُسَاوِي وَاحِدًا نَاقِصَ احْتِمَالِ الحَادِثَةِ.",
+    "voice_en": "The idea: the probability of the contrary event equals one minus the probability of the event.",
+    "caption_ar": "الحادثة العكسية",
+    "caption_en": "The contrary event",
+    "source_ids": [
+     "tm/brain/tm_ch09.json#skill_cards/M-PROB-01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "مثال محلول"
+     },
+     {
+      "name": "question",
+      "value": "نسحب 3 كريات في آن واحد من كيس فيه 4 حمراء و 6 سوداء. احسب احتمال الحصول على كرية حمراء على الأقل."
+     }
+    ],
+    "voice_ar": "نَسْحَبُ ثَلَاثَ كُرَيَّاتٍ فِي آنٍ وَاحِدٍ مِنْ كِيسٍ فِيهِ أَرْبَعٌ حَمْرَاءُ وَسِتٌّ سَوْدَاءُ. مَا احْتِمَالُ حَمْرَاءَ عَلَى الأَقَلِّ؟",
+    "voice_en": "We draw three balls at once from a bag with four red and six black. What is the probability of at least one red?",
+    "caption_ar": "كرية حمراء على الأقل",
+    "caption_en": "At least one red ball",
+    "source_ids": [
+     "tm/brain/tm_ch09.json#skill_cards/M-PROB-01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "احتمال الحصول على كرية حمراء على الأقل"
+     },
+     {
+      "name": "circle",
+      "value": "على الأقل"
+     }
+    ],
+    "voice_ar": "لَاحِظُوا عِبَارَةَ «عَلَى الأَقَلِّ». إِنَّهَا تَدْعُونَا إِلَى التَّفْكِيرِ فِي الحَادِثَةِ العَكْسِيَّةِ.",
+    "voice_en": "Notice the phrase 'at least'. It invites us to think of the contrary event.",
+    "caption_ar": "فكّروا في العكس",
+    "caption_en": "Think of the contrary",
+    "source_ids": [
+     "tm/brain/tm_ch09.json#skill_cards/M-PROB-01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\frac{C_6^3}{C_{10}^3}"
+     },
+     {
+      "name": "to",
+      "value": "\\frac{20}{120} = \\frac{1}{6}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{1}{6}"
+     }
+    ],
+    "voice_ar": "العَكْسُ: وَلَا حَمْرَاءَ، أَيْ ثَلَاثُ كُرَيَّاتٍ سَوْدَاءَ. احْتِمَالُهَا وَاحِدٌ عَلَى سِتَّةٍ.",
+    "voice_en": "The contrary: no red, i.e. three black balls. Its probability is one over six.",
+    "caption_ar": "ولا حمراء: ثلاث سوداء",
+    "caption_en": "No red: three black",
+    "source_ids": [
+     "tm/brain/tm_ch09.json#skill_cards/M-PROB-01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "P = 1 - \\frac{1}{6}"
+     },
+     {
+      "name": "term",
+      "value": "\\frac{1}{6}"
+     },
+     {
+      "name": "direction",
+      "value": "down"
+     },
+     {
+      "name": "result",
+      "value": "P = \\frac{5}{6}"
+     }
+    ],
+    "voice_ar": "ثُمَّ نَطْرَحُ: وَاحِدٌ نَاقِصَ وَاحِدٍ عَلَى سِتَّةٍ يُسَاوِي خَمْسَةً عَلَى سِتَّةٍ.",
+    "voice_en": "Then we subtract: one minus one over six equals five over six.",
+    "caption_ar": "الجواب: خمسة على ستة",
+    "caption_en": "Answer: five over six",
+    "source_ids": [
+     "tm/brain/tm_ch09.json#skill_cards/M-PROB-01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نكتفي بـ P(ولا حمراء) = 1/6"
+     },
+     {
+      "name": "right",
+      "value": "P = 1 − P(ولا حمراء) = 5/6"
+     },
+     {
+      "name": "cross_out",
+      "value": "P(ولا حمراء) = 1/6"
+     },
+     {
+      "name": "fix",
+      "value": "1 − P(ولا حمراء)"
+     }
+    ],
+    "voice_ar": "وَانْتَبِهُوا لِفَخٍّ مَعْرُوفٍ: الاكْتِفَاءُ بِاحْتِمَالِ «وَلَا وَاحِدٍ». الصَّحِيحُ أَنْ نَطْرَحَهُ مِنْ وَاحِدٍ.",
+    "voice_en": "Watch out for a classic trap: stopping at the probability of 'none'. The correct move is to subtract it from one.",
+    "caption_ar": "فخّ: نسيان الطرح من 1",
+    "caption_en": "Trap: forgetting to subtract from 1",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-209"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "بكالوريا 2018 (جوان) - تقني رياضي - الموضوع 2 - التمرين 2"
+     },
+     {
+      "name": "question",
+      "value": "كيس به 7 كريات: 3 بيضاء و 4 خضراء. نسحب كريتين في آن واحد. p(A) = 4/7 حيث A «سحب كريتين مختلفتين في اللون». احسب احتمال B: «سحب كريتين من نفس اللون»."
+     }
+    ],
+    "voice_ar": "سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا أَلْفَيْنِ وَثَمَانِيَةَ عَشَرَ: نَسْحَبُ كُرَيَّتَيْنِ، وَنَطْلُبُ احْتِمَالَ أَنْ تَكُونَا مِنْ نَفْسِ اللَّوْنِ.",
+    "voice_en": "A real question from the 2018 bac: we draw two balls and ask for the probability that they are the same colour.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "tm/out/3015/chapter_09/practice.json#tp_01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "p(B) = 1 - \\frac{4}{7}"
+     },
+     {
+      "name": "term",
+      "value": "\\frac{4}{7}"
+     },
+     {
+      "name": "direction",
+      "value": "down"
+     },
+     {
+      "name": "result",
+      "value": "p(B) = \\frac{3}{7}"
+     }
+    ],
+    "voice_ar": "الحَادِثَةُ بِي هِيَ عَكْسُ الحَادِثَةِ أَ. إِذَنِ الاحْتِمَالُ وَاحِدٌ نَاقِصَ أَرْبَعَةِ أَسْبَاعٍ، أَيْ ثَلَاثَةُ أَسْبَاعٍ.",
+    "voice_en": "Event B is the contrary of event A. So the probability is one minus four sevenths, i.e. three sevenths.",
+    "caption_ar": "p(B) = 3/7",
+    "caption_en": "p(B) = 3/7",
+    "source_ids": [
+     "tm/out/3015/chapter_09/practice.json#tp_01"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال I2"
+     },
+     {
+      "name": "points",
+      "value": "1.5"
+     }
+    ],
+    "voice_ar": "وَهَذَا الجُزْءُ يَأْخُذُ وَاحِدًا فَاصِلَ خَمْسَةً فِي سُلَّمِ التَّنْقِيطِ.",
+    "voice_en": "This part is worth one point five in the marking scale.",
+    "caption_ar": "1,5 نقطة",
+    "caption_en": "1.5 points",
+    "source_ids": [
+     "tm/out/3015/chapter_09/practice.json#tp_01"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "tm/brain/tm_ch09.json#skill_cards/M-PROB-01"
+   ]
+  },
+  "source_ids": [
+   "tm/out/3015/chapter_09/source.json#chapter.title",
+   "tm/brain/tm_ch09.json#skill_cards/M-PROB-01",
+   "tm/brain/misconceptions/math.json#MC-MATH-209",
+   "tm/out/3015/chapter_09/practice.json#tp_01"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "C(6,3) = 20",
+    "lhs": "6*5*4/(3*2*1)",
+    "rhs": "20",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "C(10,3) = 120",
+    "lhs": "10*9*8/(3*2*1)",
+    "rhs": "120",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "20/120 = 1/6",
+    "lhs": "Rational(20,120)",
+    "rhs": "Rational(1,6)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "1 - 1/6 = 5/6",
+    "lhs": "1 - Rational(1,6)",
+    "rhs": "Rational(5,6)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong answer 1/6 (P of none) is not the answer 5/6",
+    "lhs": "Rational(1,6)",
+    "rhs": "Rational(5,6)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "1 - 4/7 = 3/7",
+    "lhs": "1 - Rational(4,7)",
+    "rhs": "Rational(3,7)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "C(3,2) = 3",
+    "lhs": "3*2/2",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "C(4,2) = 6",
+    "lhs": "4*3/2",
+    "rhs": "6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "C(7,2) = 21",
+    "lhs": "7*6/2",
+    "rhs": "21",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Check by counting: (3+6)/21 = 3/7",
+    "lhs": "Rational(3+6,21)",
+    "rhs": "Rational(3,7)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count (20 scored questions, 2018-2026) is available in the pack but was not used in this video to keep it short."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 7 bac_paper.exam_sheet.header 57 chars (max 40)",
+   "numbers: scene 4 math_motion.equation_morph.from 10 is not in the pack but a passing sympy check verifies it"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 125,
+  "est_seconds": 54,
+  "declared_seconds": 68,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "C(6,3) = 20",
+    "lhs": "6*5*4/(3*2*1)",
+    "rhs": "20",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "20",
+     "rhs": "20"
+    }
+   },
+   {
+    "claim_en": "C(10,3) = 120",
+    "lhs": "10*9*8/(3*2*1)",
+    "rhs": "120",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "120",
+     "rhs": "120"
+    }
+   },
+   {
+    "claim_en": "20/120 = 1/6",
+    "lhs": "Rational(20,120)",
+    "rhs": "Rational(1,6)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/6",
+     "rhs": "1/6"
+    }
+   },
+   {
+    "claim_en": "1 - 1/6 = 5/6",
+    "lhs": "1 - Rational(1,6)",
+    "rhs": "Rational(5,6)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5/6",
+     "rhs": "5/6"
+    }
+   },
+   {
+    "claim_en": "The wrong answer 1/6 (P of none) is not the answer 5/6",
+    "lhs": "Rational(1,6)",
+    "rhs": "Rational(5,6)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0.667)",
+     "lhs": "1/6",
+     "rhs": "5/6"
+    }
+   },
+   {
+    "claim_en": "1 - 4/7 = 3/7",
+    "lhs": "1 - Rational(4,7)",
+    "rhs": "Rational(3,7)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3/7",
+     "rhs": "3/7"
+    }
+   },
+   {
+    "claim_en": "C(3,2) = 3",
+    "lhs": "3*2/2",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3",
+     "rhs": "3"
+    }
+   },
+   {
+    "claim_en": "C(4,2) = 6",
+    "lhs": "4*3/2",
+    "rhs": "6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "6",
+     "rhs": "6"
+    }
+   },
+   {
+    "claim_en": "C(7,2) = 21",
+    "lhs": "7*6/2",
+    "rhs": "21",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "21",
+     "rhs": "21"
+    }
+   },
+   {
+    "claim_en": "Check by counting: (3+6)/21 = 3/7",
+    "lhs": "Rational(3+6,21)",
+    "rhs": "Rational(3,7)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3/7",
+     "rhs": "3/7"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3869,
+  "output_tokens": 12185,
+  "output_tokens_details": {
+   "thinking_tokens": 7662
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.065446,
+ "batch_price": true,
+ "fails": []
+}

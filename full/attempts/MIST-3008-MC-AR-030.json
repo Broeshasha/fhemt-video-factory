@@ -1,0 +1,296 @@
+{
+ "id": "MIST-3008-MC-AR-030",
+ "job": {
+  "id": "MIST-3008-MC-AR-030",
+  "kind": "mistake",
+  "subject": "ar",
+  "batch": "v2/ar_ch01",
+  "module": "3008",
+  "chapter": "chapter_01",
+  "also_modules": [],
+  "misconception": "MC-AR-030",
+  "quiz_options_using_it": 11,
+  "styles": [
+   "wrong_right",
+   "kinetic"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: وظيفة الكلمة في الإعراب",
+   "en": "Common mistake: the function of a word in parsing"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "wrong_right",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "كتابًا: حال منصوب"
+    },
+    {
+     "name": "right",
+     "value": "كتابًا: تمييز منصوب"
+    },
+    {
+     "name": "cross_out",
+     "value": "حال منصوب"
+    },
+    {
+     "name": "fix",
+     "value": "تمييز منصوب"
+    }
+   ],
+   "voice_ar": "هَلْ كَلِمَةُ كِتَابًا حَالٌ أَمْ تَمْيِيزٌ؟",
+   "voice_en": "Is the word \"kitaban\" a hal or a tamyiz?",
+   "caption_ar": "حال أم تمييز؟",
+   "caption_en": "Hal or tamyiz?",
+   "source_ids": [
+    "v2/brain/misconceptions/ar.json#MC-AR-030",
+    "v2/out/3008/chapter_01/extras.json#ar01_q18"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "ما دور الكلمة؟ || ثم أعرب"
+     },
+     {
+      "name": "accent",
+      "value": "ما دور الكلمة؟"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "قَبْلَ الإِعْرَابِ، اِسْأَلُوا عَنْ دَوْرِ الكَلِمَةِ. مَاذَا تَفْعَلُ فِي الجُمْلَةِ؟",
+    "voice_en": "Before parsing, ask about the role of the word. What does it do in the sentence?",
+    "caption_ar": "اسألوا عن دور الكلمة",
+    "caption_en": "Ask about the word's role",
+    "source_ids": [
+     "v2/brain/misconceptions/ar.json#MC-AR-030"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "يزيل إبهام عدد = حال"
+     },
+     {
+      "name": "right",
+      "value": "يزيل إبهام عدد = تمييز"
+     },
+     {
+      "name": "cross_out",
+      "value": "حال"
+     },
+     {
+      "name": "fix",
+      "value": "تمييز"
+     }
+    ],
+    "voice_ar": "إِذَا أَزَالَتْ إِبْهَامَ عَدَدٍ فَهِيَ تَمْيِيزٌ. وَإِذَا بَيَّنَتِ الهَيْئَةَ فَهِيَ حَالٌ.",
+    "voice_en": "If it removes the vagueness of a number, it is a tamyiz. If it shows the state, it is a hal.",
+    "caption_ar": "يزيل إبهام العدد = تمييز",
+    "caption_en": "Removes a number's vagueness = tamyiz",
+    "source_ids": [
+     "v2/brain/misconceptions/ar.json#MC-AR-030"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "عشرين كتابًا || يزيل إبهام العدد || تمييز"
+     },
+     {
+      "name": "accent",
+      "value": "تمييز"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "لِنُجَرِّبْ: اِشْتَرَيْتُ عِشْرِينَ كِتَابًا. كِتَابًا يُزِيلُ إِبْهَامَ العَدَدِ عِشْرِينَ، فَهُوَ تَمْيِيزٌ.",
+    "voice_en": "Let's try: I bought twenty books. \"Kitaban\" removes the vagueness of the number twenty, so it is a tamyiz.",
+    "caption_ar": "كتابًا يزيل إبهام العدد",
+    "caption_en": "\"Kitaban\" removes the number's vagueness",
+    "source_ids": [
+     "v2/brain/ar_ch01.json#skill_cards/AR-IRAB-01",
+     "v2/out/3008/chapter_01/extras.json#ar01_q18"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "كتابًا: مفعول به"
+     },
+     {
+      "name": "right",
+      "value": "كتابًا: تمييز منصوب"
+     },
+     {
+      "name": "cross_out",
+      "value": "مفعول به"
+     },
+     {
+      "name": "fix",
+      "value": "تمييز منصوب"
+     }
+    ],
+    "voice_ar": "وَالتَّمْيِيزُ مَنْصُوبٌ، وَعَلَامَةُ نَصْبِهِ الفَتْحَةُ الظَّاهِرَةُ عَلَى آخِرِهِ.",
+    "voice_en": "The tamyiz is accusative, and its sign is the fatha visible on its end.",
+    "caption_ar": "تمييز منصوب بالفتحة",
+    "caption_en": "Tamyiz, accusative, with the fatha",
+    "source_ids": [
+     "v2/brain/ar_ch01.json#skill_cards/AR-IRAB-01",
+     "v2/out/3008/chapter_01/extras.json#ar01_q18"
+    ]
+   },
+   {
+    "seconds": 4,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "الوظيفة || الحكم || العلامة"
+     },
+     {
+      "name": "accent",
+      "value": "الوظيفة"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "ثَلَاثُ خُطُوَاتٍ: الوَظِيفَةُ، ثُمَّ الحُكْمُ، ثُمَّ العَلَامَةُ.",
+    "voice_en": "Three steps: the function, then the case, then the sign.",
+    "caption_ar": "الوظيفة، الحكم، العلامة",
+    "caption_en": "Function, case, sign",
+    "source_ids": [
+     "v2/brain/ar_ch01.json#skill_cards/AR-IRAB-01"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "مجتهدٌ: مبتدأ مرفوع"
+     },
+     {
+      "name": "right",
+      "value": "مجتهدٌ: خبر مرفوع"
+     },
+     {
+      "name": "cross_out",
+      "value": "مبتدأ"
+     },
+     {
+      "name": "fix",
+      "value": "خبر"
+     }
+    ],
+    "voice_ar": "فَالجُمْلَةُ: الطَّالِبُ مُجْتَهِدٌ. مُجْتَهِدٌ خَبَرٌ مَرْفُوعٌ، وَلَيْسَ مُبْتَدَأً.",
+    "voice_en": "In the sentence \"the student is hard-working\", \"mujtahidun\" is a nominative predicate, not a subject.",
+    "caption_ar": "مجتهد: خبر لا مبتدأ",
+    "caption_en": "\"Mujtahid\": predicate, not subject",
+    "source_ids": [
+     "v2/out/3008/chapter_01/extras.json#ar01_q17"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 3,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "دروس قصيرة"
+    }
+   ],
+   "voice_ar": "تَابِعُونَا فِي فْهِمْتْ لِمَزِيدٍ مِنَ الدُّرُوسِ القَصِيرَةِ.",
+   "voice_en": "Follow us on Fhemt for more short lessons.",
+   "caption_ar": "تابعونا في فهمت",
+   "caption_en": "Follow us on Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/brain/misconceptions/ar.json#MC-AR-030",
+   "v2/brain/ar_ch01.json#skill_cards/AR-IRAB-01",
+   "v2/out/3008/chapter_01/extras.json#ar01_q17",
+   "v2/out/3008/chapter_01/extras.json#ar01_q18"
+  ],
+  "math_checks": [],
+  "not_sourced": [
+   "The bac-index count for AR-IRAB-01 is 0 scored questions, so it was left out of the video.",
+   "The pack has no data on how many students make this mistake, so the video presents it only as a classic trap."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 68,
+  "est_seconds": 30,
+  "declared_seconds": 36,
+  "styles_used": [
+   "kinetic",
+   "wrong_right"
+  ],
+  "sympy": []
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2437,
+  "output_tokens": 7107,
+  "output_tokens_details": {
+   "thinking_tokens": 4359
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.038624,
+ "batch_price": true,
+ "fails": []
+}

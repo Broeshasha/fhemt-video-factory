@@ -1,0 +1,555 @@
+{
+ "id": "KEY-3015-M-SEQ-03",
+ "job": {
+  "id": "KEY-3015-M-SEQ-03",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch05",
+  "module": "3015",
+  "chapter": "chapter_05",
+  "also_modules": [],
+  "skill": "M-SEQ-03",
+  "bac_count": 13,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "البرهان بالتراجع في خطوتين",
+   "en": "Proof by induction in two steps"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "p(n)"
+    },
+    {
+     "name": "to",
+     "value": "p(n+1)"
+    },
+    {
+     "name": "accent",
+     "value": "p(n+1)"
+    }
+   ],
+   "voice_ar": "كَيْفَ نُبَرْهِنُ عَلَى خَاصِّيَّةٍ لِكُلِّ الأَعْدَادِ الطَّبِيعِيَّةِ؟",
+   "voice_en": "How do we prove a property for all natural numbers?",
+   "caption_ar": "كيف نبرهن لكل n؟",
+   "caption_en": "How do we prove it for every n?",
+   "source_ids": [
+    "tm/brain/tm_ch05.json#skill_cards/M-SEQ-03"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 9,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3015/chapter_05/svg/fig_05_dominoes.svg"
+     },
+     {
+      "name": "labels",
+      "value": "التحقق || الوراثة"
+     },
+     {
+      "name": "accent_label",
+      "value": "الوراثة"
+     }
+    ],
+    "voice_ar": "فِي البُرْهَانِ بِالتَّرَاجُعِ خُطْوَتَانِ. الأُولَى: التَّحَقُّقُ مِنَ البِدَايَةِ. الثَّانِيَةُ: الوِرَاثَةُ، نَفْرِضُ الخَاصِّيَّةَ لِعَدَدٍ وَاحِدٍ كَيْفِيٍّ وَنُبَرْهِنُ عَلَى التَّالِي.",
+    "voice_en": "Induction has two steps. First: check the starting point. Second: heredity, we assume the property for one arbitrary number and prove the next one.",
+    "caption_ar": "التحقق ثم الوراثة",
+    "caption_en": "Check, then heredity",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-03"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "u_0=1"
+     },
+     {
+      "name": "to",
+      "value": "u_{n+1}=\\sqrt{u_n+6}"
+     },
+     {
+      "name": "accent",
+      "value": "\\sqrt{u_n+6}"
+     }
+    ],
+    "voice_ar": "لِنُجَرِّبْ: يُو صِفْرٌ يُسَاوِي وَاحِدًا، وَيُو إِنْ زَائِدُ وَاحِدٍ يُسَاوِي جَذْرَ يُو إِنْ زَائِدِ سِتَّةٍ.",
+    "voice_en": "Let's try: u zero equals one, and u n+1 equals the square root of u n plus six.",
+    "caption_ar": "المتتالية المعطاة",
+    "caption_en": "The given sequence",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-03"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "التحقق: 0 < 1 < 3"
+     },
+     {
+      "name": "circle",
+      "value": "0 < 1 < 3"
+     }
+    ],
+    "voice_ar": "نَبْدَأُ بِالتَّحَقُّقِ: يُو صِفْرٌ يُسَاوِي وَاحِدًا، وَصِفْرٌ أَصْغَرُ مِنْ وَاحِدٍ أَصْغَرُ مِنْ ثَلَاثَةٍ. إِذَنِ الخُطْوَةُ الأُولَى صَحِيحَةٌ.",
+    "voice_en": "We start with the check: u zero equals one, and zero is less than one, which is less than three. So the first step is true.",
+    "caption_ar": "التحقق: البداية صحيحة",
+    "caption_en": "Initial step: true",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-03"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "0<u_n<3"
+     },
+     {
+      "name": "term",
+      "value": "+6"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "6<u_n+6<9"
+     }
+    ],
+    "voice_ar": "الوِرَاثَةُ: نَفْرِضُ أَنَّ يُو إِنْ بَيْنَ صِفْرٍ وَثَلَاثَةٍ، ثُمَّ نُضِيفُ سِتَّةً لِكُلِّ الأَطْرَافِ.",
+    "voice_en": "Heredity: we assume u n is between zero and three, then add six to every side.",
+    "caption_ar": "نضيف 6 لكل الأطراف",
+    "caption_en": "Add 6 to every side",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-03",
+     "tm/brain/misconceptions/math.json#MC-MATH-162"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "6<u_n+6<9"
+     },
+     {
+      "name": "to",
+      "value": "\\sqrt6<u_{n+1}<3"
+     },
+     {
+      "name": "accent",
+      "value": "\\sqrt6<u_{n+1}<3"
+     }
+    ],
+    "voice_ar": "ثُمَّ نَأْخُذُ الجَذْرَ التَّرْبِيعِيَّ لِكُلِّ الأَطْرَافِ: جَذْرُ سِتَّةٍ أَصْغَرُ مِنْ يُو إِنْ زَائِدِ وَاحِدٍ أَصْغَرُ مِنْ ثَلَاثَةٍ.",
+    "voice_en": "Then we take the square root of every side: root six is less than u n+1, which is less than three.",
+    "caption_ar": "الجذر على كل الأطراف",
+    "caption_en": "Square root on every side",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-03"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "و √6 > 0، إذن 0 < uₙ₊₁ < 3"
+     },
+     {
+      "name": "circle",
+      "value": "0 < uₙ₊₁ < 3"
+     }
+    ],
+    "voice_ar": "وَجَذْرُ سِتَّةٍ أَكْبَرُ مِنْ صِفْرٍ. إِذَنْ صِفْرٌ أَصْغَرُ مِنْ يُو إِنْ زَائِدِ وَاحِدٍ أَصْغَرُ مِنْ ثَلَاثَةٍ، وَالوِرَاثَةُ تَامَّةٌ.",
+    "voice_en": "And root six is greater than zero. So zero is less than u n+1, which is less than three, and heredity is complete.",
+    "caption_ar": "الوراثة تامة",
+    "caption_en": "Heredity is complete",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-03"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نتحقق من بعض الحدود فقط"
+     },
+     {
+      "name": "right",
+      "value": "نتحقق ثم نبرهن p(n + 1) من p(n)"
+     },
+     {
+      "name": "cross_out",
+      "value": "بعض الحدود فقط"
+     },
+     {
+      "name": "fix",
+      "value": "نبرهن p(n + 1)"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: ظَنُّ أَنَّ التَّحَقُّقَ مِنْ بَعْضِ الحُدُودِ يَكْفِي. لَا بُدَّ مِنَ الوِرَاثَةِ لِعَدَدٍ كَيْفِيٍّ.",
+    "voice_en": "A classic trap: thinking that checking a few terms is enough. Heredity for an arbitrary number is necessary.",
+    "caption_ar": "فخ كلاسيكي في البنية",
+    "caption_en": "A classic structure trap",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-161"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "بكالوريا 2025 - تقني رياضي - الموضوع الأول - التمرين 2"
+     },
+     {
+      "name": "question",
+      "value": "u₀ = e² و uₙ₊₁ = 2√uₙ. برهن بالتراجع أن 4 < uₙ ≤ e² من أجل كل n."
+     }
+    ],
+    "voice_ar": "وَهَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا سَنَةَ أَلْفَيْنِ وَخَمْسَةٍ وَعِشْرِينَ: بَرْهِنُوا بِالتَّرَاجُعِ.",
+    "voice_en": "And this is a real question from the bac of 2025: prove by induction.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "tm/out/3015/chapter_05/practice.json#tp_01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "4<u_n\\le e^2"
+     },
+     {
+      "name": "to",
+      "value": "4<2\\sqrt{u_n}\\le 2e"
+     },
+     {
+      "name": "accent",
+      "value": "2e"
+     }
+    ],
+    "voice_ar": "فِي الحَلِّ: الجَذْرُ ثُمَّ الضَّرْبُ فِي اثْنَيْنِ عَلَى كُلِّ الأَطْرَافِ، ثُمَّ نُقَارِنُ بِالحَدِّ الأَعْلَى.",
+    "voice_en": "In the solution: the square root, then multiplying by two on every side, then we compare with the upper bound.",
+    "caption_ar": "الجذر ثم الضرب في 2",
+    "caption_en": "Root, then times 2",
+    "source_ids": [
+     "tm/out/3015/chapter_05/practice.json#tp_01"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال 1ب"
+     },
+     {
+      "name": "points",
+      "value": "0.75"
+     }
+    ],
+    "voice_ar": "وَيُحْتَسَبُ لَهُ صِفْرٌ فَاصِلٌ خَمْسَةٌ وَسَبْعُونَ نُقْطَةً.",
+    "voice_en": "It is worth zero point seventy-five points.",
+    "caption_ar": "0,75 نقطة",
+    "caption_en": "0.75 points",
+    "source_ids": [
+     "tm/out/3015/chapter_05/practice.json#tp_01"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "And now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "tm/brain/tm_ch05.json#skill_cards/M-SEQ-03"
+   ]
+  },
+  "source_ids": [
+   "tm/brain/tm_ch05.json#skill_cards/M-SEQ-03",
+   "tm/brain/misconceptions/math.json#MC-MATH-161",
+   "tm/brain/misconceptions/math.json#MC-MATH-162",
+   "tm/out/3015/chapter_05/practice.json#tp_01"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "sqrt(9) = 3 (upper bound after the square root)",
+    "lhs": "sqrt(9)",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Adding 6 to the lower bound 0 gives 6",
+    "lhs": "0 + 6",
+    "rhs": "6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Adding 6 to the upper bound 3 gives 9",
+    "lhs": "3 + 6",
+    "rhs": "9",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "sqrt(6) is about 2.449, hence positive",
+    "lhs": "sqrt(6)",
+    "rhs": "2.449",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.001
+   },
+   {
+    "claim_en": "e squared is about 7.39",
+    "lhs": "E**2",
+    "rhs": "7.39",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005
+   },
+   {
+    "claim_en": "2*sqrt(e^2) = 2e (u1 in the bac item)",
+    "lhs": "2*sqrt(exp(2))",
+    "rhs": "2*E",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "e^2 - 2e is about 1.9525 (so 2e <= e^2)",
+    "lhs": "E**2 - 2*E",
+    "rhs": "1.9525",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.001
+   },
+   {
+    "claim_en": "2*sqrt(4) = 4 (lower bound after root and doubling)",
+    "lhs": "2*sqrt(4)",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count (13 scored questions in 8 different years) was left out so it is not misrepresented.",
+   "The exact content of the dominoes figure is not described in the pack, so the diagram labels are generic (check / heredity)."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 8 bac_paper.exam_sheet.header 54 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 159,
+  "est_seconds": 69,
+  "declared_seconds": 83,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "sqrt(9) = 3 (upper bound after the square root)",
+    "lhs": "sqrt(9)",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3",
+     "rhs": "3"
+    }
+   },
+   {
+    "claim_en": "Adding 6 to the lower bound 0 gives 6",
+    "lhs": "0 + 6",
+    "rhs": "6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "6",
+     "rhs": "6"
+    }
+   },
+   {
+    "claim_en": "Adding 6 to the upper bound 3 gives 9",
+    "lhs": "3 + 6",
+    "rhs": "9",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "9",
+     "rhs": "9"
+    }
+   },
+   {
+    "claim_en": "sqrt(6) is about 2.449, hence positive",
+    "lhs": "sqrt(6)",
+    "rhs": "2.449",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.001,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.001 (|diff| = 0.00049)",
+     "lhs": "sqrt(6)",
+     "rhs": "2.44900000000000"
+    }
+   },
+   {
+    "claim_en": "e squared is about 7.39",
+    "lhs": "E**2",
+    "rhs": "7.39",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.005 (|diff| = 0.000944)",
+     "lhs": "exp(2)",
+     "rhs": "7.39000000000000"
+    }
+   },
+   {
+    "claim_en": "2*sqrt(e^2) = 2e (u1 in the bac item)",
+    "lhs": "2*sqrt(exp(2))",
+    "rhs": "2*E",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*E",
+     "rhs": "2*E"
+    }
+   },
+   {
+    "claim_en": "e^2 - 2e is about 1.9525 (so 2e <= e^2)",
+    "lhs": "E**2 - 2*E",
+    "rhs": "1.9525",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.001,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.001 (|diff| = 7.56e-06)",
+     "lhs": "-2*E + exp(2)",
+     "rhs": "1.95250000000000"
+    }
+   },
+   {
+    "claim_en": "2*sqrt(4) = 4 (lower bound after root and doubling)",
+    "lhs": "2*sqrt(4)",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4",
+     "rhs": "4"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3513,
+  "output_tokens": 17683,
+  "output_tokens_details": {
+   "thinking_tokens": 12876
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.09258,
+ "batch_price": true,
+ "fails": []
+}

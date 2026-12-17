@@ -1,0 +1,481 @@
+{
+ "id": "KEY-3004-M-TRF-05",
+ "job": {
+  "id": "KEY-3004-M-TRF-05",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_trans",
+  "module": "3004",
+  "chapter": "chapter_09",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-TRF-05",
+  "bac_count": 1,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "من نقطة إلى صورتها: النسبة والزاوية",
+   "en": "From a point to its image: ratio and angle"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\frac{z_C-z_A}{z_B-z_A}"
+    },
+    {
+     "name": "to",
+     "value": "|q|=\\frac{AC}{AB}"
+    },
+    {
+     "name": "accent",
+     "value": "|q|"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَجِدُ نِسْبَةَ التَّشَابُهِ وَزَاوِيَتَهُ مِنْ نُقْطَةٍ وَصُورَتِهَا؟",
+   "voice_en": "How do we find the ratio and the angle of a similarity from a point and its image?",
+   "caption_ar": "كيف نجد النسبة والزاوية؟",
+   "caption_en": "How do we find the ratio and angle?",
+   "source_ids": [
+    "v2/brain/math_trans.json#skill_cards/M-TRF-05"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "z_C-z_A=q(z_B-z_A)"
+     },
+     {
+      "name": "term",
+      "value": "(z_B-z_A)"
+     },
+     {
+      "name": "direction",
+      "value": "down"
+     },
+     {
+      "name": "result",
+      "value": "q=\\frac{z_C-z_A}{z_B-z_A}"
+     }
+    ],
+    "voice_ar": "لِتَكُنْ سِي صُورَةَ بِي بِتَشَابُهٍ مَرْكَزُهُ أَ. نَحْسُبُ كْيُو: فَرْقُ سِي وَأَ عَلَى فَرْقِ بِي وَأَ.",
+    "voice_en": "Let C be the image of B by a similarity of centre A. We compute q: the difference of C and A over the difference of B and A.",
+    "caption_ar": "الصورة في البسط",
+    "caption_en": "The image goes on top",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "خطأ: $\\frac{z_B-z_A}{z_C-z_A}$"
+     },
+     {
+      "name": "right",
+      "value": "صواب: $\\frac{z_C-z_A}{z_B-z_A}$"
+     },
+     {
+      "name": "cross_out",
+      "value": "$\\frac{z_B-z_A}{z_C-z_A}$"
+     },
+     {
+      "name": "fix",
+      "value": "$\\frac{z_C-z_A}{z_B-z_A}$"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: الصُّورَةُ فِي البَسْطِ. وَقَلْبُ النِّسْبَةِ خَطَأٌ كَلَاسِيكِيٌّ، لِأَنَّهُ يَقْلِبُ النِّسْبَةَ وَالزَّاوِيَةَ مَعًا.",
+    "voice_en": "Remember: the image goes on top. Flipping the fraction is a classic mistake, because it flips the ratio and the angle together.",
+    "caption_ar": "فخ كلاسيكي: قلب الكسر",
+    "caption_en": "Classic trap: flipping the fraction",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-279"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "مثال من الدرس"
+     },
+     {
+      "name": "question",
+      "value": "$A(i)$ ، $B(2+i)$ ، $C(1+2i)$. بيّن أن C صورة B بتشابه مباشر مركزه A وعيّن نسبته وزاويته."
+     }
+    ],
+    "voice_ar": "لِنُطَبِّقْ عَلَى مِثَالٍ: ثَلَاثُ نِقَاطٍ، أَ وَبِي وَسِي. نُرِيدُ نِسْبَةَ التَّشَابُهِ الَّذِي مَرْكَزُهُ أَ وَزَاوِيَتَهُ.",
+    "voice_en": "Let's apply it to an example: three points A, B and C. We want the ratio and angle of the similarity with centre A.",
+    "caption_ar": "مثال: ثلاث نقاط",
+    "caption_en": "Example: three points",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-05"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "q=\\frac{1+2i-i}{2+i-i}"
+     },
+     {
+      "name": "to",
+      "value": "q=\\frac{1+i}{2}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{1+i}{2}"
+     }
+    ],
+    "voice_ar": "نَطْرَحُ المَرْكَزَ مِنَ البَسْطِ وَالمَقَامِ. فَيَبْقَى: وَاحِدٌ زَائِدُ العَدَدِ التَّخَيُّلِيِّ، كُلُّهُ عَلَى اثْنَيْنِ.",
+    "voice_en": "We subtract the centre from the top and the bottom. What remains: one plus the imaginary unit, all over two.",
+    "caption_ar": "نطرح المركز من الاثنين",
+    "caption_en": "Subtract the centre from both",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-05"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "النسبة $\\frac{\\sqrt{2}}{2}$ والزاوية $\\frac{\\pi}{4}$"
+     },
+     {
+      "name": "circle",
+      "value": "$\\frac{\\pi}{4}$"
+     }
+    ],
+    "voice_ar": "نَقْرَأُ الجَوَابَ. النِّسْبَةُ جَذْرُ اثْنَيْنِ عَلَى اثْنَيْنِ، وَالزَّاوِيَةُ بِي عَلَى أَرْبَعَةٍ.",
+    "voice_en": "We read the answer. The ratio is root two over two, and the angle is pi over four.",
+    "caption_ar": "النسبة والزاوية",
+    "caption_en": "The ratio and the angle",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-05"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2016 - علوم تجريبية - التمرين 3 - 2ب"
+     },
+     {
+      "name": "question",
+      "value": "$z_A=\\frac{\\sqrt{3}}{2}+\\frac{1}{2}i$ ، $z_B=-\\frac{\\sqrt{3}}{2}+\\frac{1}{2}i$ ، $z_C=\\overline{z_B}$. بيّن أنّه يوجد تشابه مباشر S مركزه B يحوّل C إلى A."
+     }
+    ],
+    "voice_ar": "وَهَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، سَنَةَ أَلْفَيْنِ وَسِتَّةَ عَشَرَ. المَرْكَزُ هُوَ بِي، وَالصُّورَةُ هِيَ أَ.",
+    "voice_en": "And this is a real bac question, year 2016. The centre is B, and the image is A.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "v2/out/3004/chapter_09/practice.json#p_06"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\frac{z_A-z_B}{z_C-z_B}=i\\sqrt{3}"
+     },
+     {
+      "name": "to",
+      "value": "z_A-z_B=i\\sqrt{3}(z_C-z_B)"
+     },
+     {
+      "name": "accent",
+      "value": "i\\sqrt{3}"
+     }
+    ],
+    "voice_ar": "الصُّورَةُ فِي البَسْطِ: أَ نَاقِصُ بِي، عَلَى سِي نَاقِصُ بِي، يُسَاوِي العَدَدَ التَّخَيُّلِيَّ ضَرْبَ جَذْرِ ثَلَاثَةٍ.",
+    "voice_en": "The image goes on top: A minus B over C minus B equals the imaginary unit times root three.",
+    "caption_ar": "الصورة في البسط",
+    "caption_en": "The image goes on top",
+    "source_ids": [
+     "v2/out/3004/chapter_09/practice.json#p_06"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال 2ب"
+     },
+     {
+      "name": "points",
+      "value": "1"
+     }
+    ],
+    "voice_ar": "إِذَنِ النِّسْبَةُ جَذْرُ ثَلَاثَةٍ، وَالزَّاوِيَةُ بِي عَلَى اثْنَيْنِ. وَهَذَا الجُزْءُ يُسَاوِي نُقْطَةً وَاحِدَةً.",
+    "voice_en": "So the ratio is root three and the angle is pi over two. This part is worth one mark.",
+    "caption_ar": "النسبة √3 والزاوية π/2",
+    "caption_en": "Ratio √3, angle π/2",
+    "source_ids": [
+     "v2/out/3004/chapter_09/practice.json#p_06"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "And now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/brain/math_trans.json#skill_cards/M-TRF-05",
+   "v2/brain/misconceptions/math.json#MC-MATH-279",
+   "v2/out/3004/chapter_09/practice.json#p_06"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "(1+2i-i)/(2+i-i) = (1+i)/2",
+    "lhs": "(1+2*i-i)/(2+i-i)",
+    "rhs": "(1+i)/2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "|q| for q=(1+i)/2 is sqrt((1/2)^2+(1/2)^2) = sqrt(2)/2",
+    "lhs": "sqrt(Rational(1,2)**2+Rational(1,2)**2)",
+    "rhs": "sqrt(2)/2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "arg q = pi/4 because real and imaginary parts are equal: sin(pi/4)/cos(pi/4) = 1",
+    "lhs": "sin(pi/4)/cos(pi/4)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong (inverted) fraction is NOT equal to the right fraction",
+    "lhs": "(zB-zA)/(zC-zA)",
+    "rhs": "(zC-zA)/(zB-zA)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "From zC - zA = q(zB - zA) we get q = (zC - zA)/(zB - zA)",
+    "lhs": "(q*(zB-zA))/(zB-zA)",
+    "rhs": "q",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "z_A - z_B has real part sqrt(3)/2 - (-sqrt(3)/2) = sqrt(3)",
+    "lhs": "sqrt(3)/2-(-sqrt(3)/2)",
+    "rhs": "sqrt(3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Ratio |i*sqrt(3)| = sqrt(3)",
+    "lhs": "Abs(sqrt(3))",
+    "rhs": "sqrt(3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count for skill M-TRF-05 was left out to keep the video short.",
+   "The imaginary unit i is read aloud as «العَدَدُ التَّخَيُّلِيُّ» because the pronunciation file has no reading for it; needs native check.",
+   "Affixes are read as «لَاحِقَةُ» (the pronunciation file has no reading for z as an affix)."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 6 bac_paper.exam_sheet.header 47 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 127,
+  "est_seconds": 55,
+  "declared_seconds": 65,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "(1+2i-i)/(2+i-i) = (1+i)/2",
+    "lhs": "(1+2*i-i)/(2+i-i)",
+    "rhs": "(1+i)/2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "i/2 + 1/2",
+     "rhs": "i/2 + 1/2"
+    }
+   },
+   {
+    "claim_en": "|q| for q=(1+i)/2 is sqrt((1/2)^2+(1/2)^2) = sqrt(2)/2",
+    "lhs": "sqrt(Rational(1,2)**2+Rational(1,2)**2)",
+    "rhs": "sqrt(2)/2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "sqrt(2)/2",
+     "rhs": "sqrt(2)/2"
+    }
+   },
+   {
+    "claim_en": "arg q = pi/4 because real and imaginary parts are equal: sin(pi/4)/cos(pi/4) = 1",
+    "lhs": "sin(pi/4)/cos(pi/4)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "The wrong (inverted) fraction is NOT equal to the right fraction",
+    "lhs": "(zB-zA)/(zC-zA)",
+    "rhs": "(zC-zA)/(zB-zA)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "(-zA + zB)/(-zA + zC)",
+     "rhs": "(-zA + zC)/(-zA + zB)"
+    }
+   },
+   {
+    "claim_en": "From zC - zA = q(zB - zA) we get q = (zC - zA)/(zB - zA)",
+    "lhs": "(q*(zB-zA))/(zB-zA)",
+    "rhs": "q",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "q",
+     "rhs": "q"
+    }
+   },
+   {
+    "claim_en": "z_A - z_B has real part sqrt(3)/2 - (-sqrt(3)/2) = sqrt(3)",
+    "lhs": "sqrt(3)/2-(-sqrt(3)/2)",
+    "rhs": "sqrt(3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "sqrt(3)",
+     "rhs": "sqrt(3)"
+    }
+   },
+   {
+    "claim_en": "Ratio |i*sqrt(3)| = sqrt(3)",
+    "lhs": "Abs(sqrt(3))",
+    "rhs": "sqrt(3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "sqrt(3)",
+     "rhs": "sqrt(3)"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3900,
+  "output_tokens": 13390,
+  "output_tokens_details": {
+   "thinking_tokens": 8930
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.071502,
+ "batch_price": true
+}

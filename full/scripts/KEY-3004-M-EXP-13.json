@@ -1,0 +1,538 @@
+{
+ "id": "KEY-3004-M-EXP-13",
+ "job": {
+  "id": "KEY-3004-M-EXP-13",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch02",
+  "module": "3004",
+  "chapter": "chapter_02",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-EXP-13",
+  "bac_count": 1,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "الإشارة من قيمة حدية: eˣ ≥ x + 1",
+   "en": "Sign from an extremum: eˣ ≥ x + 1"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 6,
+   "template": "math_motion.graph_draw",
+   "params": [
+    {
+     "name": "curve",
+     "value": "e^{x}-x-1"
+    },
+    {
+     "name": "x_min",
+     "value": "-3"
+    },
+    {
+     "name": "x_max",
+     "value": "2"
+    },
+    {
+     "name": "marks",
+     "value": "g(0) = 0"
+    },
+    {
+     "name": "accent",
+     "value": "هل eˣ ≥ x + 1 ؟"
+    }
+   ],
+   "voice_ar": "هَلْ إِ أُسْ إِكْس أَكْبَرُ مِنْ إِكْس زَائِدٍ وَاحِدٍ دَائِمًا؟ لِنُثْبِتْ ذَلِكَ.",
+   "voice_en": "Is e to the x always greater than x plus one? Let's prove it.",
+   "caption_ar": "هل eˣ ≥ x + 1 دائما؟",
+   "caption_en": "Is eˣ ≥ x + 1 always?",
+   "source_ids": [
+    "v2/brain/math_ch02.json#skill_cards/M-EXP-13"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "e^{x} \\ge x+1"
+     },
+     {
+      "name": "term",
+      "value": "x+1"
+     },
+     {
+      "name": "direction",
+      "value": "left"
+     },
+     {
+      "name": "result",
+      "value": "e^{x}-x-1 \\ge 0"
+     }
+    ],
+    "voice_ar": "لِإِثْبَاتِ مُتَرَاجِحَةٍ، نَدْرُسُ الفَرْقَ بَيْنَ الطَّرَفَيْنِ. نَضَعُ جِي إِكْس يُسَاوِي إِ أُسْ إِكْس نَاقِص إِكْس نَاقِص وَاحِد.",
+    "voice_en": "To prove an inequality, we study the difference between the two sides. Let g(x) = eˣ − x − 1.",
+    "caption_ar": "ندرس الفرق g = f − h",
+    "caption_en": "Study the difference g = f − h",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-13"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "g(x)=e^{x}-x-1"
+     },
+     {
+      "name": "to",
+      "value": "g'(x)=e^{x}-1"
+     },
+     {
+      "name": "accent",
+      "value": "e^{x}-1"
+     }
+    ],
+    "voice_ar": "نَشْتَقُّ: جِي بْرِيم إِكْس يُسَاوِي إِ أُسْ إِكْس نَاقِص وَاحِد. ثُمَّ نَدْرُسُ إِشَارَتَهَا.",
+    "voice_en": "We differentiate: g′(x) = eˣ − 1. Then we study its sign.",
+    "caption_ar": "نحسب المشتقة g′",
+    "caption_en": "Compute the derivative g′",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-13"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.graph_draw",
+    "params": [
+     {
+      "name": "curve",
+      "value": "e^{x}-x-1"
+     },
+     {
+      "name": "x_min",
+      "value": "-3"
+     },
+     {
+      "name": "x_max",
+      "value": "2"
+     },
+     {
+      "name": "marks",
+      "value": "g'(x) < 0 || g'(x) > 0 || x = 0"
+     },
+     {
+      "name": "accent",
+      "value": "قيمة حدية صغرى عند x = 0"
+     }
+    ],
+    "voice_ar": "إِذَا كَانَ إِكْس أَصْغَرَ مِنْ صِفْرٍ فَالمُشْتَقَّةُ سَالِبَةٌ، وَإِذَا كَانَ أَكْبَرَ فَهِيَ مُوجِبَةٌ. إِذَنْ قِيمَةٌ صُغْرَى عِنْدَ الصِّفْرِ.",
+    "voice_en": "If x is less than zero the derivative is negative, and if x is greater it is positive. So there is a minimum at zero.",
+    "caption_ar": "قيمة صغرى عند الصفر",
+    "caption_en": "A minimum at zero",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-13"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "1-0-1"
+     },
+     {
+      "name": "cancel",
+      "value": "1 || -1"
+     },
+     {
+      "name": "result",
+      "value": "0"
+     }
+    ],
+    "voice_ar": "نَحْسِبُ القِيمَةَ: جِي صِفْر يُسَاوِي وَاحِدًا نَاقِص صِفْرٍ نَاقِص وَاحِدٍ، أَيْ صِفْرٌ.",
+    "voice_en": "We compute the value: g(0) = 1 − 0 − 1, which is zero.",
+    "caption_ar": "g(0) = 0",
+    "caption_en": "g(0) = 0",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-13"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "الصغرى هي x = 0"
+     },
+     {
+      "name": "right",
+      "value": "الصغرى هي g(0) = 0"
+     },
+     {
+      "name": "cross_out",
+      "value": "x = 0"
+     },
+     {
+      "name": "fix",
+      "value": "g(0) = 0"
+     }
+    ],
+    "voice_ar": "انْتَبِهُوا: لَا نَكْتَفِي بِمَكَانِ القِيمَةِ الصُّغْرَى. نَحْسِبُ قِيمَتَهَا، أَيْ جِي عِنْدَ تِلْكَ النُّقْطَةِ.",
+    "voice_en": "Careful: we do not stop at where the minimum is. We compute its value, that is g at that point.",
+    "caption_ar": "القيمة وليس المكان فقط",
+    "caption_en": "The value, not only the place",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-053"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "g(x) \\ge g(0) = 0"
+     },
+     {
+      "name": "to",
+      "value": "e^{x} \\ge x+1"
+     },
+     {
+      "name": "accent",
+      "value": "e^{x} \\ge x+1"
+     }
+    ],
+    "voice_ar": "إِذَنْ جِي إِكْس أَكْبَرُ مِنْ أَوْ يُسَاوِي صِفْرًا، أَيْ إِ أُسْ إِكْس أَكْبَرُ مِنْ أَوْ يُسَاوِي إِكْس زَائِدٍ وَاحِدٍ.",
+    "voice_en": "So g(x) is greater than or equal to zero, that is eˣ ≥ x + 1.",
+    "caption_ar": "eˣ ≥ x + 1 لكل x حقيقي",
+    "caption_en": "eˣ ≥ x + 1 for every real x",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-13"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "g(x) > 0 دون حساب القيمة الصغرى m"
+     },
+     {
+      "name": "right",
+      "value": "m > 0 إذن g(x) ≥ m > 0"
+     },
+     {
+      "name": "cross_out",
+      "value": "دون حساب القيمة الصغرى m"
+     },
+     {
+      "name": "fix",
+      "value": "m > 0"
+     }
+    ],
+    "voice_ar": "لَا نَسْتَنْتِجُ الإِشَارَةَ دُونَ حِسَابِ أَصْغَرِ قِيمَةٍ. إِنْ كَانَتْ مُوجِبَةً تَمَامًا فَإِنَّ جِي إِكْس أَكْبَرُ تَمَامًا مِنْ صِفْرٍ.",
+    "voice_en": "We do not conclude the sign without computing the smallest value. If it is strictly positive, then g(x) is strictly greater than zero.",
+    "caption_ar": "احسب الصغرى قبل الاستنتاج",
+    "caption_en": "Compute the minimum before concluding",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-055",
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-13"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2013 - دورة جوان - رياضيات - التمرين 4"
+     },
+     {
+      "name": "question",
+      "value": "v(x) = −3x³ + 4x² − 1 + ln x على ]0;+∞[. بعد إثبات أن v(x) ≤ 0، استنتج أن (−1 + ln x)/x² ≤ 3x − 4"
+     }
+    ],
+    "voice_ar": "هَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، دَوْرَةِ جُوَان أَلْفَيْنِ وَثَلَاثَةَ عَشَرَ، التَّمْرِينِ الرَّابِعِ.",
+    "voice_en": "This is a real question from the Bac, June session 2013, exercise 4.",
+    "caption_ar": "سؤال حقيقي: البكالوريا 2013",
+    "caption_en": "A real question: Bac 2013",
+    "source_ids": [
+     "v2/out/3014/chapter_02/practice.json#p_01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "نقسم على x² > 0"
+     },
+     {
+      "name": "circle",
+      "value": "x² > 0"
+     }
+    ],
+    "voice_ar": "نَقْسِمُ عَلَى إِكْس تَرْبِيع، وَهُوَ مُوجِبٌ تَمَامًا، فَتَبْقَى المُتَرَاجِحَةُ كَمَا هِيَ.",
+    "voice_en": "We divide by x squared, which is strictly positive, so the inequality keeps its direction.",
+    "caption_ar": "نقسم على x² الموجب",
+    "caption_en": "Divide by the positive x²",
+    "source_ids": [
+     "v2/out/3014/chapter_02/practice.json#p_01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "الجزء الأول - السؤال 2 جـ"
+     },
+     {
+      "name": "points",
+      "value": "0.5"
+     }
+    ],
+    "voice_ar": "هَذَا الجُزْءُ يُسَاوِي نِصْفَ نُقْطَةٍ، وَالحَلُّ المَعْرُوضُ اقْتِرَاحٌ مِنْ فْهِمْتْ.",
+    "voice_en": "This part is worth half a point, and the solution shown is a suggestion from Fhemt.",
+    "caption_ar": "نصف نقطة",
+    "caption_en": "Half a point",
+    "source_ids": [
+     "v2/out/3014/chapter_02/practice.json#p_01"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "v2/brain/math_ch02.json#skill_cards/M-EXP-13"
+   ]
+  },
+  "source_ids": [
+   "v2/brain/math_ch02.json#skill_cards/M-EXP-13",
+   "v2/brain/misconceptions/math.json#MC-MATH-053",
+   "v2/brain/misconceptions/math.json#MC-MATH-055",
+   "v2/out/3014/chapter_02/practice.json#p_01"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Derivative of g(x) = e^x - x - 1 is e^x - 1",
+    "lhs": "diff(exp(x)-x-1, x)",
+    "rhs": "exp(x)-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "g(0) = e^0 - 0 - 1 = 0",
+    "lhs": "exp(0)-0-1",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "g'(0) = e^0 - 1 = 0, so x = 0 is the critical point",
+    "lhs": "exp(0)-1",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "1 - 0 - 1 = 0",
+    "lhs": "1-0-1",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "e^x >= x+1 is rewritten as e^x - x - 1 >= 0 (same difference e^x - (x+1))",
+    "lhs": "exp(x)-(x+1)",
+    "rhs": "exp(x)-x-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Dividing v(x) by x^2 > 0 gives -3x + 4 + (-1 + ln x)/x^2",
+    "lhs": "(-3*x**3+4*x**2-1+log(x))/x**2",
+    "rhs": "-3*x+4+(-1+log(x))/x**2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The curve of g(x) = e^x - x - 1 in the opening and the third scene is drawn by the template, it is not a figure of the pack.",
+   "The real 2013 bac item comes from the practice file of module 3014; linking it to this skill and dividing by x² is our editorial choice, and the pack states that the solution steps are only Fhemt's suggestion.",
+   "The bac count (1 scored question, 2011) is not used in the video, to avoid mixing it with the 2013 item of another module.",
+   "Spoken reading of g′ as «جي بْرِيم» and of g as «جِي» follows the pronunciation file; they are not checked by a native teacher."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 8 bac_paper.exam_sheet.header 49 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 162,
+  "est_seconds": 70,
+  "declared_seconds": 77,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Derivative of g(x) = e^x - x - 1 is e^x - 1",
+    "lhs": "diff(exp(x)-x-1, x)",
+    "rhs": "exp(x)-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "exp(x) - 1",
+     "rhs": "exp(x) - 1"
+    }
+   },
+   {
+    "claim_en": "g(0) = e^0 - 0 - 1 = 0",
+    "lhs": "exp(0)-0-1",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "g'(0) = e^0 - 1 = 0, so x = 0 is the critical point",
+    "lhs": "exp(0)-1",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "1 - 0 - 1 = 0",
+    "lhs": "1-0-1",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "e^x >= x+1 is rewritten as e^x - x - 1 >= 0 (same difference e^x - (x+1))",
+    "lhs": "exp(x)-(x+1)",
+    "rhs": "exp(x)-x-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-x + exp(x) - 1",
+     "rhs": "-x + exp(x) - 1"
+    }
+   },
+   {
+    "claim_en": "Dividing v(x) by x^2 > 0 gives -3x + 4 + (-1 + ln x)/x^2",
+    "lhs": "(-3*x**3+4*x**2-1+log(x))/x**2",
+    "rhs": "-3*x+4+(-1+log(x))/x**2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(-3*x**3 + 4*x**2 + log(x) - 1)/x**2",
+     "rhs": "-3*x + 4 + (log(x) - 1)/x**2"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4330,
+  "output_tokens": 15685,
+  "output_tokens_details": {
+   "thinking_tokens": 10737
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.083407,
+ "batch_price": true
+}

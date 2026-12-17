@@ -1,0 +1,335 @@
+{
+ "id": "MIST-3002-MC-PHY-079",
+ "job": {
+  "id": "MIST-3002-MC-PHY-079",
+  "kind": "mistake",
+  "subject": "phy",
+  "batch": "v2/phy_ch03",
+  "module": "3002",
+  "chapter": "chapter_03",
+  "also_modules": [
+   "3012"
+  ],
+  "misconception": "MC-PHY-079",
+  "quiz_options_using_it": 6,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-code (written in session, no API)",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: التسارع في الحركة الدائرية المنتظمة",
+   "en": "Common mistake: acceleration in uniform circular motion"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "a = 0"
+    },
+    {
+     "name": "to",
+     "value": "a = \\frac{v^2}{r}"
+    },
+    {
+     "name": "accent",
+     "value": "\\frac{v^2}{r}"
+    }
+   ],
+   "voice_ar": "هَلِ التَّسَارُعُ مَعْدُومٌ فِي الحَرَكَةِ الدَّائِرِيَّةِ المُنْتَظَمَةِ؟",
+   "voice_en": "Is the acceleration zero in uniform circular motion?",
+   "caption_ar": "هل التسارع معدوم؟",
+   "caption_en": "Is the acceleration zero?",
+   "source_ids": [
+    "v2/brain/misconceptions/phy.json#MC-PHY-079"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "السرعة ثابتة || لكن الاتجاه يتغير"
+     },
+     {
+      "name": "accent",
+      "value": "لكن الاتجاه يتغير"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "السُّرْعَةُ ثَابِتَةٌ، لَكِنَّ الِاتِّجَاهَ يَتَغَيَّرُ دَائِمًا. لِذَلِكَ يُوجَدُ تَسَارُعٌ.",
+    "voice_en": "The speed is constant, but the direction always changes. That is why there is an acceleration.",
+    "caption_ar": "السرعة ثابتة والاتجاه يتغير",
+    "caption_en": "Speed constant, direction changes",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-079"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "التسارع معدوم أو مماسي"
+     },
+     {
+      "name": "right",
+      "value": "التسارع ناظمي نحو المركز"
+     },
+     {
+      "name": "cross_out",
+      "value": "معدوم أو مماسي"
+     },
+     {
+      "name": "fix",
+      "value": "ناظمي نحو المركز"
+     }
+    ],
+    "voice_ar": "هَذَا فَخٌّ كَلَاسِيكِيٌّ: أَنْ نَظُنَّ التَّسَارُعَ مَعْدُومًا أَوْ مُمَاسِيًّا.",
+    "voice_en": "This is a classic trap: thinking the acceleration is zero or tangential.",
+    "caption_ar": "فخ كلاسيكي",
+    "caption_en": "A classic trap",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-079",
+     "v2/out/3002/chapter_03/extras.json#q_005"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "a = a_t + a_n"
+     },
+     {
+      "name": "cancel",
+      "value": "a_t"
+     },
+     {
+      "name": "result",
+      "value": "a = a_n"
+     }
+    ],
+    "voice_ar": "الصَّحِيحُ: التَّسَارُعُ المُمَاسِيُّ صِفْرٌ، فَيَبْقَى التَّسَارُعُ النَّاظِمِيُّ نَحْوَ المَرْكَزِ.",
+    "voice_en": "The right idea: the tangential acceleration is zero, so only the normal acceleration towards the centre remains.",
+    "caption_ar": "المماسي صفر، يبقى الناظمي",
+    "caption_en": "Tangential is zero, normal remains",
+    "source_ids": [
+     "v2/brain/phy_ch03.json#skill_cards/P-MEC-02",
+     "v2/out/3002/chapter_03/extras.json#q_005"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "a_n = \\frac{v^2}{r}"
+     },
+     {
+      "name": "to",
+      "value": "a_n = \\frac{4^2}{2}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{4^2}{2}"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: السُّرْعَةُ أَرْبَعَةُ أَمْتَارٍ فِي الثَّانِيَةِ، وَنِصْفُ القُطْرِ مِتْرَانِ.",
+    "voice_en": "Example: the speed is 4 metres per second and the radius is 2 metres.",
+    "caption_ar": "v = 4 و r = 2",
+    "caption_en": "v = 4 and r = 2",
+    "source_ids": [
+     "v2/out/3002/chapter_03/extras.json#q_e03"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "التسارع الناظمي || 8 m/s²"
+     },
+     {
+      "name": "accent",
+      "value": "8 m/s²"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "إِذَنِ التَّسَارُعُ ثَمَانِيَةُ أَمْتَارٍ فِي الثَّانِيَةِ تَرْبِيعًا، وَلَيْسَ صِفْرًا.",
+    "voice_en": "So the acceleration is 8 metres per second squared, not zero.",
+    "caption_ar": "التسارع 8 m/s² وليس صفرا",
+    "caption_en": "Acceleration is 8 m/s², not zero",
+    "source_ids": [
+     "v2/out/3002/chapter_03/extras.json#q_e03"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَذَكَّرُوا: السُّرْعَةُ ثَابِتَةٌ وَالِاتِّجَاهُ يَتَغَيَّرُ. تَابِعُوا فْهِمْتْ لِلْمَزِيدِ.",
+   "voice_en": "Remember: the speed is constant and the direction changes. Follow Fhemt for more.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": [
+    "v2/brain/misconceptions/phy.json#MC-PHY-079"
+   ]
+  },
+  "source_ids": [
+   "v2/brain/misconceptions/phy.json#MC-PHY-079",
+   "v2/brain/phy_ch03.json#skill_cards/P-MEC-02",
+   "v2/out/3002/chapter_03/extras.json#q_005",
+   "v2/out/3002/chapter_03/extras.json#q_e03"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "With a_t = 0, a = a_t + a_n equals v^2/r",
+    "lhs": "0 + w**2/r",
+    "rhs": "w**2/r",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "For v = 4 and r = 2, a_n = v^2/r equals 8",
+    "lhs": "4**2/2",
+    "rhs": "8",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong claim a = 0 is not true for v = 4, r = 2 (a_n = 8)",
+    "lhs": "0",
+    "rhs": "4**2/2",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "For constant speed, the derivative dv/dt (tangential acceleration) is zero",
+    "lhs": "diff(4, t)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 60,
+  "est_seconds": 26,
+  "declared_seconds": 37,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "With a_t = 0, a = a_t + a_n equals v^2/r",
+    "lhs": "0 + w**2/r",
+    "rhs": "w**2/r",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "w**2/r",
+     "rhs": "w**2/r"
+    }
+   },
+   {
+    "claim_en": "For v = 4 and r = 2, a_n = v^2/r equals 8",
+    "lhs": "4**2/2",
+    "rhs": "8",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "8",
+     "rhs": "8"
+    }
+   },
+   {
+    "claim_en": "The wrong claim a = 0 is not true for v = 4, r = 2 (a_n = 8)",
+    "lhs": "0",
+    "rhs": "4**2/2",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 8)",
+     "lhs": "0",
+     "rhs": "8"
+    }
+   },
+   {
+    "claim_en": "For constant speed, the derivative dv/dt (tangential acceleration) is zero",
+    "lhs": "diff(4, t)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   }
+  ]
+ },
+ "usage": {},
+ "cost_usd": 0.0,
+ "batch_price": false
+}

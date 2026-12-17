@@ -1,0 +1,483 @@
+{
+ "id": "KEY-3015-M-ARI-02",
+ "job": {
+  "id": "KEY-3015-M-ARI-02",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch07",
+  "module": "3015",
+  "chapter": "chapter_07",
+  "also_modules": [],
+  "skill": "M-ARI-02",
+  "bac_count": 2,
+  "styles": [
+   "wrong_right",
+   "kinetic",
+   "math_motion"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "القسمة الإقليدية",
+   "en": "Euclidean division"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "wrong_right",
+   "kinetic",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "$-17$ على $5$: الباقي $-2$"
+    },
+    {
+     "name": "right",
+     "value": "$-17 = 5 \\times (-4) + 3$"
+    },
+    {
+     "name": "cross_out",
+     "value": "$-2$"
+    },
+    {
+     "name": "fix",
+     "value": "+ 3"
+    }
+   ],
+   "voice_ar": "سَالِبُ سَبْعَةَ عَشَرَ عَلَى خَمْسَةٍ: هَلِ البَاقِي سَالِبُ اثْنَيْنِ؟ لَا!",
+   "voice_en": "Minus seventeen divided by five: is the remainder minus two? No!",
+   "caption_ar": "هل الباقي يكون سالبا؟",
+   "caption_en": "Can the remainder be negative?",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-322"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "a = bq + r || 0 ≤ r < b"
+     },
+     {
+      "name": "accent",
+      "value": "0 ≤ r < b"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "نَكْتُبُ أَ يُسَاوِي بِي ضَرْبَ كُو زَائِدَ إِرْ. وَالبَاقِي إِرْ أَكْبَرُ مِنْ أَوْ يُسَاوِي صِفْرًا، وَأَصْغَرُ تَمَامًا مِنْ بِي.",
+    "voice_en": "We write a equals b times q plus r. The remainder r is greater than or equal to zero and strictly less than b.",
+    "caption_ar": "الباقي بين صفر و b",
+    "caption_en": "The remainder is between zero and b",
+    "source_ids": [
+     "tm/brain/tm_ch07.json#skill_cards/M-ARI-02"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "$-23 = 4 \\times (-5) - 3$"
+     },
+     {
+      "name": "right",
+      "value": "الباقي لا يكون سالبا"
+     },
+     {
+      "name": "cross_out",
+      "value": "- 3"
+     },
+     {
+      "name": "fix",
+      "value": "لا يكون سالبا"
+     }
+    ],
+    "voice_ar": "لِنُجْرِ القِسْمَةَ الإِقْلِيدِيَّةَ لِسَالِبِ ثَلَاثَةٍ وَعِشْرِينَ عَلَى أَرْبَعَةٍ. المُحَاوَلَةُ الأُولَى تُعْطِي بَاقِيًا سَالِبًا، فَهِيَ مَرْفُوضَةٌ.",
+    "voice_en": "Let's do the Euclidean division of minus twenty-three by four. The first attempt gives a negative remainder, so it is refused.",
+    "caption_ar": "المحاولة الأولى مرفوضة",
+    "caption_en": "The first attempt is refused",
+    "source_ids": [
+     "tm/brain/tm_ch07.json#skill_cards/M-ARI-02"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "-23 = 4 \\times (-5) - 3"
+     },
+     {
+      "name": "to",
+      "value": "-23 = 4 \\times (-6) + 1"
+     },
+     {
+      "name": "accent",
+      "value": "r = 1"
+     }
+    ],
+    "voice_ar": "نَأْخُذُ كُو أَصْغَرَ، أَيْ سَالِبَ سِتَّةٍ. فَيَصِيرُ البَاقِي وَاحِدًا. وَصِفْرٌ أَصْغَرُ مِنْ أَوْ يُسَاوِي وَاحِدًا، وَوَاحِدٌ أَصْغَرُ تَمَامًا مِنْ أَرْبَعَةٍ.",
+    "voice_en": "We take a smaller q, that is minus six. So the remainder becomes one. Zero is less than or equal to one, and one is strictly less than four.",
+    "caption_ar": "نأخذ q أصغر",
+    "caption_en": "Take a smaller q",
+    "source_ids": [
+     "tm/brain/tm_ch07.json#skill_cards/M-ARI-02"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "q = -6 || r = 1"
+     },
+     {
+      "name": "accent",
+      "value": "r = 1"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "الجَوَابُ: حَاصِلُ القِسْمَةِ سَالِبُ سِتَّةٍ، وَالبَاقِي وَاحِدٌ.",
+    "voice_en": "The answer: the quotient is minus six, and the remainder is one.",
+    "caption_ar": "الجواب",
+    "caption_en": "The answer",
+    "source_ids": [
+     "tm/brain/tm_ch07.json#skill_cards/M-ARI-02"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "الباقي هو $-6$"
+     },
+     {
+      "name": "right",
+      "value": "الباقي هو $1$"
+     },
+     {
+      "name": "cross_out",
+      "value": "$-6$"
+     },
+     {
+      "name": "fix",
+      "value": "$1$"
+     }
+    ],
+    "voice_ar": "فَخٌّ: لَا نَخْلِطُ بَيْنَ حَاصِلِ القِسْمَةِ وَالبَاقِي. كُو هُوَ الحَاصِلُ، وَإِرْ هُوَ البَاقِي.",
+    "voice_en": "A trap: do not mix up the quotient and the remainder. q is the quotient, r is the remainder.",
+    "caption_ar": "q الحاصل و r الباقي",
+    "caption_en": "q is the quotient, r the remainder",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-324"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "4 \\times (-6) + 1"
+     },
+     {
+      "name": "to",
+      "value": "-24 + 1 = -23"
+     },
+     {
+      "name": "accent",
+      "value": "-23"
+     }
+    ],
+    "voice_ar": "لِنَتَحَقَّقْ: أَرْبَعَةٌ ضَرْبَ سَالِبِ سِتَّةٍ تُسَاوِي سَالِبَ أَرْبَعَةٍ وَعِشْرِينَ. ثُمَّ نُضِيفُ وَاحِدًا فَنَجِدُ سَالِبَ ثَلَاثَةٍ وَعِشْرِينَ.",
+    "voice_en": "Let's check: four times minus six equals minus twenty-four. Then we add one and get minus twenty-three.",
+    "caption_ar": "لنتحقق من النتيجة",
+    "caption_en": "Let's check the result",
+    "source_ids": [
+     "tm/brain/tm_ch07.json#skill_cards/M-ARI-02"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "$38 = 5 \\times 6 + 8$"
+     },
+     {
+      "name": "right",
+      "value": "$0 \\le r < b$"
+     },
+     {
+      "name": "cross_out",
+      "value": "+ 8"
+     },
+     {
+      "name": "fix",
+      "value": "r < b"
+     }
+    ],
+    "voice_ar": "وَفَخٌّ ثَالِثٌ: قَبُولُ بَاقٍ أَكْبَرَ مِنَ القَاسِمِ أَوْ يُسَاوِيهِ. البَاقِي يُحَقِّقُ دَائِمًا إِرْ أَصْغَرُ تَمَامًا مِنْ بِي.",
+    "voice_en": "A third trap: accepting a remainder greater than or equal to the divisor. The remainder always satisfies r strictly less than b.",
+    "caption_ar": "الباقي أصغر من القاسم",
+    "caption_en": "The remainder is less than the divisor",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-323"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "0 ≤ r < b || حتى لو كان a سالبا"
+     },
+     {
+      "name": "accent",
+      "value": "0 ≤ r < b"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: صِفْرٌ أَصْغَرُ مِنْ أَوْ يُسَاوِي إِرْ، وَإِرْ أَصْغَرُ تَمَامًا مِنْ بِي، حَتَّى لَوْ كَانَ أَ سَالِبًا.",
+    "voice_en": "Remember: zero is less than or equal to r, and r is strictly less than b, even when a is negative.",
+    "caption_ar": "حتى لو كان a سالبا",
+    "caption_en": "Even when a is negative",
+    "source_ids": [
+     "tm/brain/tm_ch07.json#skill_cards/M-ARI-02"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3015/chapter_07/source.json#chapter.title",
+   "tm/brain/tm_ch07.json#skill_cards/M-ARI-02",
+   "tm/brain/misconceptions/math.json#MC-MATH-322",
+   "tm/brain/misconceptions/math.json#MC-MATH-323",
+   "tm/brain/misconceptions/math.json#MC-MATH-324"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "-23 = 4 x (-6) + 1",
+    "lhs": "-23",
+    "rhs": "4*(-6)+1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "-23 = 4 x (-5) - 3 holds as an equality (but its remainder is refused)",
+    "lhs": "-23",
+    "rhs": "4*(-5)-3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "-17 = 5 x (-4) + 3",
+    "lhs": "-17",
+    "rhs": "5*(-4)+3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "4 x (-6) = -24",
+    "lhs": "4*(-6)",
+    "rhs": "-24",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "-24 + 1 = -23",
+    "lhs": "-24+1",
+    "rhs": "-23",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "38 = 5 x 6 + 8 holds as an equality (but its remainder 8 is refused)",
+    "lhs": "38",
+    "rhs": "5*6+8",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The check 4 x (-6) = -24 and -24 + 1 = -23 is our own arithmetic verification, not a step printed in the pack.",
+   "The bac-index count for M-ARI-02 was not used, to keep the video short."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "numbers: scene 6 math_motion.equation_morph.to 24 is not in the pack but a passing sympy check verifies it"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 141,
+  "est_seconds": 61,
+  "declared_seconds": 64,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "-23 = 4 x (-6) + 1",
+    "lhs": "-23",
+    "rhs": "4*(-6)+1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-23",
+     "rhs": "-23"
+    }
+   },
+   {
+    "claim_en": "-23 = 4 x (-5) - 3 holds as an equality (but its remainder is refused)",
+    "lhs": "-23",
+    "rhs": "4*(-5)-3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-23",
+     "rhs": "-23"
+    }
+   },
+   {
+    "claim_en": "-17 = 5 x (-4) + 3",
+    "lhs": "-17",
+    "rhs": "5*(-4)+3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-17",
+     "rhs": "-17"
+    }
+   },
+   {
+    "claim_en": "4 x (-6) = -24",
+    "lhs": "4*(-6)",
+    "rhs": "-24",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-24",
+     "rhs": "-24"
+    }
+   },
+   {
+    "claim_en": "-24 + 1 = -23",
+    "lhs": "-24+1",
+    "rhs": "-23",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-23",
+     "rhs": "-23"
+    }
+   },
+   {
+    "claim_en": "38 = 5 x 6 + 8 holds as an equality (but its remainder 8 is refused)",
+    "lhs": "38",
+    "rhs": "5*6+8",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "38",
+     "rhs": "38"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2369,
+  "output_tokens": 15196,
+  "output_tokens_details": {
+   "thinking_tokens": 11200
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.079001,
+ "batch_price": true,
+ "fails": []
+}

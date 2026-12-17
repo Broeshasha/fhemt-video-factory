@@ -1,0 +1,520 @@
+{
+ "id": "KEY-3004-M-DER-06",
+ "job": {
+  "id": "KEY-3004-M-DER-06",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch01",
+  "module": "3004",
+  "chapter": "chapter_01",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-DER-06",
+  "bac_count": 6,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "اتجاه التغير والقيم الحدية",
+   "en": "Variations and extrema"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "f(x)=x^3-3x"
+    },
+    {
+     "name": "to",
+     "value": "f'(x)=3x^2-3"
+    },
+    {
+     "name": "accent",
+     "value": "3x^2-3"
+    }
+   ],
+   "voice_ar": "أَيْنَ تَصْعَدُ الدَّالَّةُ وَأَيْنَ تَنْزِلُ؟ الْجَوَابُ فِي الْمُشْتَقَّةِ.",
+   "voice_en": "Where does the function go up and where does it go down? The answer is in the derivative.",
+   "caption_ar": "أين تصعد الدالة وأين تنزل؟",
+   "caption_en": "Where does the function go up and down?",
+   "source_ids": [
+    "v2/brain/math_ch01.json#skill_cards/M-DER-06"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "math_motion.graph_draw",
+    "params": [
+     {
+      "name": "curve",
+      "value": "x^3-3x"
+     },
+     {
+      "name": "x_min",
+      "value": "-2"
+     },
+     {
+      "name": "x_max",
+      "value": "2"
+     },
+     {
+      "name": "marks",
+      "value": "f' > 0 : متزايدة || f' < 0 : متناقصة"
+     },
+     {
+      "name": "accent",
+      "value": "اتجاه التغير من إشارة المشتقة"
+     }
+    ],
+    "voice_ar": "إِذَا كَانَتِ الْمُشْتَقَّةُ مُوجَبَةً عَلَى مَجَالٍ، فَالدَّالَّةُ مُتَزَايِدَةٌ تَمَامًا. وَإِذَا كَانَتْ سَالِبَةً، فَهِيَ مُتَنَاقِصَةٌ تَمَامًا.",
+    "voice_en": "If the derivative is positive on an interval, the function is strictly increasing. If it is negative, it is strictly decreasing.",
+    "caption_ar": "f' > 0 متزايدة، f' < 0 متناقصة",
+    "caption_en": "f' > 0 increasing, f' < 0 decreasing",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-DER-06"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f'(x)=3x^2-3"
+     },
+     {
+      "name": "to",
+      "value": "f'(x)=3(x-1)(x+1)"
+     },
+     {
+      "name": "accent",
+      "value": "3(x-1)(x+1)"
+     }
+    ],
+    "voice_ar": "الْمُشْتَقَّةُ ثَلَاثَةُ إِكْس تَرْبِيعٍ نَاقِص ثَلَاثَةٍ. نُحَلِّلُهَا إِلَى جُدَاءِ عَوَامِلَ: ثَلَاثَةٌ فِي إِكْس نَاقِص وَاحِدٍ فِي إِكْس زَائِد وَاحِدٍ.",
+    "voice_en": "The derivative is 3x² − 3. We factor it into a product: 3 times (x − 1) times (x + 1).",
+    "caption_ar": "نحلل المشتقة إلى عوامل",
+    "caption_en": "Factor the derivative",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-DER-06"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.graph_draw",
+    "params": [
+     {
+      "name": "curve",
+      "value": "x^3-3x"
+     },
+     {
+      "name": "x_min",
+      "value": "-2"
+     },
+     {
+      "name": "x_max",
+      "value": "2"
+     },
+     {
+      "name": "marks",
+      "value": "f' > 0 : ]-∞;-1[ || f' < 0 : ]-1;1[ || f' > 0 : ]1;+∞["
+     },
+     {
+      "name": "accent",
+      "value": "f' تنعدم وتغيّر إشارتها عند -1 و 1"
+     }
+    ],
+    "voice_ar": "الْمُشْتَقَّةُ مُوجَبَةٌ قَبْلَ سَالِبِ وَاحِدٍ، وَسَالِبَةٌ بَيْنَ سَالِبِ وَاحِدٍ وَوَاحِدٍ، وَمُوجَبَةٌ بَعْدَ وَاحِدٍ. تَنْعَدِمُ وَتُغَيِّرُ إِشَارَتَهَا عِنْدَهُمَا.",
+    "voice_en": "The derivative is positive before −1, negative between −1 and 1, and positive after 1. It vanishes and changes sign at both.",
+    "caption_ar": "ندرس إشارة كل عامل",
+    "caption_en": "Study the sign of each factor",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-DER-06"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f(-1)=2"
+     },
+     {
+      "name": "to",
+      "value": "f(1)=-2"
+     },
+     {
+      "name": "accent",
+      "value": "-2"
+     }
+    ],
+    "voice_ar": "إِذًا: قِيمَةٌ عُظْمَى عِنْدَ سَالِبِ وَاحِدٍ، وَهِيَ اثْنَانِ. وَقِيمَةٌ صُغْرَى عِنْدَ وَاحِدٍ، وَهِيَ سَالِبُ اثْنَيْنِ.",
+    "voice_en": "So: a maximum at −1, equal to 2. And a minimum at 1, equal to −2.",
+    "caption_ar": "قيمة عظمى 2 وقيمة صغرى −2",
+    "caption_en": "Maximum 2 and minimum −2",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-DER-06"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "f'(c) = 0 إذن f(c) قيمة حدية"
+     },
+     {
+      "name": "right",
+      "value": "f'(c) = 0 و f' تغيّر إشارتها"
+     },
+     {
+      "name": "cross_out",
+      "value": "إذن f(c) قيمة حدية"
+     },
+     {
+      "name": "fix",
+      "value": "f' تغيّر إشارتها"
+     }
+    ],
+    "voice_ar": "اِنْتَبِهُوا لِهَذَا الْفَخِّ الْكَلَاسِيكِيِّ: اِنْعِدَامُ الْمُشْتَقَّةِ وَحْدَهُ لَا يَكْفِي. مَثَلًا إِكْس مُكَعَّب عِنْدَ صِفْرٍ. الْمُشْتَقَّةُ يَجِبُ أَنْ تُغَيِّرَ إِشَارَتَهَا أَيْضًا.",
+    "voice_en": "Watch out for this classic trap: the derivative vanishing alone is not enough. For example x³ at zero. The derivative must also change sign.",
+    "caption_ar": "انعدام المشتقة وحده لا يكفي",
+    "caption_en": "A vanishing derivative alone is not enough",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-090",
+     "v2/brain/math_ch01.json#skill_cards/M-DER-06"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2010 · علوم تجريبية · تمرين 3"
+     },
+     {
+      "name": "question",
+      "value": "f(x) = 1 + ln(2x − 1) على ]1/2;+∞[ . برهن أنه من أجل كل x من ]1;α[ فإن: f(x) ∈ ]1;α["
+     }
+    ],
+    "voice_ar": "وَهَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا سَنَةَ أَلْفَيْنِ وَعَشَرَةٍ. نَحْتَاجُ فِيهِ إِلَى رَتَابَةِ الدَّالَّةِ.",
+    "voice_en": "This is a real question from the bac of 2010. It needs the monotony of the function.",
+    "caption_ar": "سؤال حقيقي: البكالوريا 2010",
+    "caption_en": "A real question: bac 2010",
+    "source_ids": [
+     "v2/out/3004/chapter_01/practice.json#p_01"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "1 < x < α و f متزايدة تماما ⇒ f(1) < f(x) < f(α)"
+     },
+     {
+      "name": "circle",
+      "value": "f متزايدة تماما"
+     }
+    ],
+    "voice_ar": "وَاحِدٌ أَصْغَرُ مِنْ إِكْس أَصْغَرُ مِنْ أَلْفَا، وَإِفْ مُتَزَايِدَةٌ. فَإِفْ وَاحِدٍ أَصْغَرُ مِنْ إِفْ إِكْس أَصْغَرُ مِنْ إِفْ أَلْفَا.",
+    "voice_en": "1 < x < α and f is increasing. So f(1) < f(x) < f(α).",
+    "caption_ar": "الرتابة تعطي المتراجحة",
+    "caption_en": "Monotony gives the inequality",
+    "source_ids": [
+     "v2/out/3004/chapter_01/practice.json#p_01"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "هذا السؤال"
+     },
+     {
+      "name": "points",
+      "value": "0.5"
+     }
+    ],
+    "voice_ar": "نِصْفُ نُقْطَةٍ فِي البَكَالُورْيَا. وَفِي فَهْرَسِنَا، سِتَّةُ أَسْئِلَةٍ مُنَقَّطَةٍ لِلرِّيَاضِيَّاتِ تَسْتَعْمِلُ هَذِهِ الْمَهَارَةَ، بَيْنَ أَلْفَيْنِ وَثَمَانِيَةٍ وَأَلْفَيْنِ وَتِسْعَةَ عَشَرَ.",
+    "voice_en": "Half a point in the bac. In our index, six scored maths questions use this skill, between 2008 and 2019.",
+    "caption_ar": "6 أسئلة منقطة، 2008-2019",
+    "caption_en": "6 scored questions, 2008-2019",
+    "source_ids": [
+     "v2/brain/math/bac_steps.json#3004/count/M-DER-06",
+     "v2/out/3004/chapter_01/practice.json#p_01"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالْآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا 3 أسئلة",
+   "caption_en": "Try 3 questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_01/source.json#chapter.title",
+   "v2/brain/math_ch01.json#skill_cards/M-DER-06",
+   "v2/brain/misconceptions/math.json#MC-MATH-090",
+   "v2/out/3004/chapter_01/practice.json#p_01",
+   "v2/brain/math/bac_steps.json#3004/count/M-DER-06"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The derivative of x^3 - 3x is 3x^2 - 3",
+    "lhs": "diff(x**3 - 3*x, x)",
+    "rhs": "3*x**2 - 3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "3x^2 - 3 factors as 3(x-1)(x+1)",
+    "lhs": "3*x**2 - 3",
+    "rhs": "3*(x - 1)*(x + 1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "f'(1) = 0 for f' = 3(x-1)(x+1)",
+    "lhs": "3*(1 - 1)*(1 + 1)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "f'(-1) = 0 for f' = 3(x-1)(x+1)",
+    "lhs": "3*(-1 - 1)*(-1 + 1)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "f(-1) = (-1)^3 - 3(-1) = 2",
+    "lhs": "(-1)**3 - 3*(-1)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "f(1) = 1^3 - 3*1 = -2",
+    "lhs": "1**3 - 3*1",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The derivative of x^3 tends to 0 at 0 (it vanishes there, yet there is no extremum)",
+    "lhs": "limit(diff(x**3, x), x, 0)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "f(1) = 1 + ln 1 = 1 in the bac item",
+    "lhs": "1 + log(1)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The definition of alpha in the 2010 question (the pack only states g(alpha) = 0 in the solution, so the screen shows the question as in the pack)",
+   "Any explanation of why a sign change gives an extremum beyond the key idea of the skill card"
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 152,
+  "est_seconds": 66,
+  "declared_seconds": 74,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The derivative of x^3 - 3x is 3x^2 - 3",
+    "lhs": "diff(x**3 - 3*x, x)",
+    "rhs": "3*x**2 - 3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3*x**2 - 3",
+     "rhs": "3*x**2 - 3"
+    }
+   },
+   {
+    "claim_en": "3x^2 - 3 factors as 3(x-1)(x+1)",
+    "lhs": "3*x**2 - 3",
+    "rhs": "3*(x - 1)*(x + 1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3*x**2 - 3",
+     "rhs": "(x + 1)*(3*x - 3)"
+    }
+   },
+   {
+    "claim_en": "f'(1) = 0 for f' = 3(x-1)(x+1)",
+    "lhs": "3*(1 - 1)*(1 + 1)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "f'(-1) = 0 for f' = 3(x-1)(x+1)",
+    "lhs": "3*(-1 - 1)*(-1 + 1)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "f(-1) = (-1)^3 - 3(-1) = 2",
+    "lhs": "(-1)**3 - 3*(-1)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "f(1) = 1^3 - 3*1 = -2",
+    "lhs": "1**3 - 3*1",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-2",
+     "rhs": "-2"
+    }
+   },
+   {
+    "claim_en": "The derivative of x^3 tends to 0 at 0 (it vanishes there, yet there is no extremum)",
+    "lhs": "limit(diff(x**3, x), x, 0)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "f(1) = 1 + ln 1 = 1 in the bac item",
+    "lhs": "1 + log(1)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4492,
+  "output_tokens": 22460,
+  "output_tokens_details": {
+   "thinking_tokens": 17690
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.117444,
+ "batch_price": true
+}

@@ -1,0 +1,591 @@
+{
+ "id": "KEY-3017-T-ELE-09-02",
+ "job": {
+  "id": "KEY-3017-T-ELE-09-02",
+  "kind": "key_idea",
+  "subject": "tech",
+  "batch": "tm/ele_ch09",
+  "module": "3017",
+  "chapter": "chapter_09",
+  "also_modules": [],
+  "skill": "T-ELE-09-02",
+  "bac_count": 0,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "مُقَاوَمَةُ المُحَوِّلِ: لَا تَنْسَوُا المُرَبَّعَ",
+   "en": "Transformer resistance: do not forget the square"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "R_s = \\frac{P_{1CC}}{I_{2CC}}"
+    },
+    {
+     "name": "to",
+     "value": "R_s = \\frac{P_{1CC}}{I_{2CC}^{2}}"
+    },
+    {
+     "name": "accent",
+     "value": "I_{2CC}^{2}"
+    }
+   ],
+   "voice_ar": "هَلْ تَعْرِفُونَ أَيْنَ يَخْتَفِي المُرَبَّعُ فِي حِسَابِ مُقَاوَمَةِ المُحَوِّلِ؟",
+   "voice_en": "Do you know where the square disappears when calculating the transformer's resistance?",
+   "caption_ar": "أين اختفى المربع؟",
+   "caption_en": "Where did the square go?",
+   "source_ids": [
+    "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-02",
+    "tm/brain/misconceptions/tech.json#MC-TECH-0107"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "P_{1CC} = R_s \\times I_{2CC}^{2}"
+     },
+     {
+      "name": "term",
+      "value": "I_{2CC}^{2}"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "R_s = \\frac{P_{1CC}}{I_{2CC}^{2}}"
+     }
+    ],
+    "voice_ar": "الاِسْتِطَاعَةُ فِي مُقَاوَمَةٍ: المُقَاوَمَةُ ضَرْبَ مُرَبَّعِ التَّيَّارِ. إِذَنْ نَقْسِمُ عَلَى المُرَبَّعِ.",
+    "voice_en": "Power in a resistance: the resistance times the current squared. So we divide by the square.",
+    "caption_ar": "نقسم على مربع التيار",
+    "caption_en": "Divide by the current squared",
+    "source_ids": [
+     "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-02",
+     "tm/brain/misconceptions/tech.json#MC-TECH-0107"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "Rs = P1CC / I2CC"
+     },
+     {
+      "name": "right",
+      "value": "Rs = P1CC / I2CC²"
+     },
+     {
+      "name": "cross_out",
+      "value": "I2CC"
+     },
+     {
+      "name": "fix",
+      "value": "I2CC²"
+     }
+    ],
+    "voice_ar": "لَاحِظُوا الفَرْقَ. خَطَأٌ شَائِعٌ: القِسْمَةُ عَلَى التَّيَّارِ فَقَطْ. وَالصَّحِيحُ: القِسْمَةُ عَلَى مُرَبَّعِ التَّيَّارِ.",
+    "voice_en": "Notice the difference. A common mistake: dividing by the current only. The right way: divide by the current squared.",
+    "caption_ar": "الصحيح: مربع التيار",
+    "caption_en": "Right: the current squared",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0107"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "R_s = \\frac{P_{1CC}}{I_{2CC}^{2}}"
+     },
+     {
+      "name": "to",
+      "value": "R_s = \\frac{10}{5^{2}} = \\frac{10}{25} = 0.4\\,\\Omega"
+     },
+     {
+      "name": "accent",
+      "value": "0.4\\,\\Omega"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: عَشَرَةُ وَاطٍ وَخَمْسَةُ أَمْبِيرٍ. مُرَبَّعُ خَمْسَةٍ هُوَ خَمْسَةٌ وَعِشْرُونَ. إِذَنْ صِفْر فَاصِل أَرْبَعَةٌ أُومٍ.",
+    "voice_en": "Example: ten watts and five amperes. The square of five is twenty-five. So 0.4 ohm.",
+    "caption_ar": "Rs = 0.4 Ω",
+    "caption_en": "Rs = 0.4 Ω",
+    "source_ids": [
+     "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "Z_s \\times I_{2CC} = m_0 \\times U_{1CC}"
+     },
+     {
+      "name": "term",
+      "value": "I_{2CC}"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "Z_s = \\frac{0.115 \\times 18}{5} = 0.414\\,\\Omega"
+     }
+    ],
+    "voice_ar": "المُمَانَعَةُ: صِفْر فَاصِل مِائَةٌ وَخَمْسَةَ عَشَرَ ضَرْبَ ثَمَانِيَةَ عَشَرَ، عَلَى خَمْسَةٍ، تُسَاوِي صِفْر فَاصِل أَرْبَعُمِائَةٍ وَأَرْبَعَةَ عَشَرَ أُومٍ.",
+    "voice_en": "The impedance: 0.115 times 18, over 5, equals 0.414 ohm.",
+    "caption_ar": "Zs = 0.414 Ω",
+    "caption_en": "Zs = 0.414 Ω",
+    "source_ids": [
+     "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-02"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\Delta U_2 \\approx R_s \\cdot I_2"
+     },
+     {
+      "name": "to",
+      "value": "\\Delta U_2 = 0.4 \\times 5 = 2\\,V"
+     },
+     {
+      "name": "accent",
+      "value": "2\\,V"
+     }
+    ],
+    "voice_ar": "الهُبُوطُ فِي التَّوَتُّرِ لِحُمُولَةٍ مُقَاوِمِيَّةٍ: المُقَاوَمَةُ ضَرْبَ التَّيَّارِ، أَيْ صِفْر فَاصِل أَرْبَعَةٌ ضَرْبَ خَمْسَةٍ، وَالنَّتِيجَةُ اِثْنَانِ فُولْط.",
+    "voice_en": "The voltage drop for a resistive load: the resistance times the current, so 0.4 times 5, and the result is 2 volts.",
+    "caption_ar": "ΔU2 = 2 V",
+    "caption_en": "ΔU2 = 2 V",
+    "source_ids": [
+     "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-02"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2026 – تقني رياضي – الموضوع الثاني"
+     },
+     {
+      "name": "question",
+      "value": "المحول: 630VA ; 220/24V ; 50Hz — I2CC = I2N ، P10 = 25,5 W ، PT = 80,9 W. 18) احسب المقاومة المرجعة للثانوي Rs."
+     }
+    ],
+    "voice_ar": "سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا سَنَةَ أَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ، المَوْضُوعُ الثَّانِي: احْسُبُوا المُقَاوَمَةَ المَرْجِعَةَ لِلثَّانَوِيِّ.",
+    "voice_en": "A real bac question, 2026, subject 2: calculate the secondary-referred resistance.",
+    "caption_ar": "بكالوريا 2026: احسب Rs",
+    "caption_en": "Bac 2026: calculate Rs",
+    "source_ids": [
+     "tm/out/3017/chapter_09/practice.json#p_r01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "P_{T} = P_{10} + P_{1CC}"
+     },
+     {
+      "name": "term",
+      "value": "P_{10}"
+     },
+     {
+      "name": "direction",
+      "value": "left"
+     },
+     {
+      "name": "result",
+      "value": "P_{1CC} = 80.9 - 25.5 = 55.4\\,W"
+     }
+    ],
+    "voice_ar": "أَوَّلًا نَطْرَحُ: ثَمَانُونَ فَاصِل تِسْعَة نَاقِص خَمْسَةٍ وَعِشْرِينَ فَاصِل خَمْسَة، فَنَجِدُ خَمْسَةً وَخَمْسِينَ فَاصِل أَرْبَعَة وَاط.",
+    "voice_en": "First we subtract: 80.9 minus 25.5, so we find 55.4 watts.",
+    "caption_ar": "P1CC = 55.4 W",
+    "caption_en": "P1CC = 55.4 W",
+    "source_ids": [
+     "tm/out/3017/chapter_09/practice.json#p_r01"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "R_s = \\frac{P_{1CC}}{I_{2CC}^{2}}"
+     },
+     {
+      "name": "to",
+      "value": "R_s = \\frac{55.4}{26.25^{2}} \\approx 0.08\\,\\Omega"
+     },
+     {
+      "name": "accent",
+      "value": "0.08\\,\\Omega"
+     }
+    ],
+    "voice_ar": "نَقْسِمُ عَلَى مُرَبَّعِ التَّيَّارِ، أَيْ سِتَّةٍ وَعِشْرِينَ فَاصِل خَمْسَةٍ وَعِشْرِينَ تَرْبِيعًا. النَّاتِجُ صِفْر فَاصِل صِفْر ثَمَانِيَة أُومٍ.",
+    "voice_en": "We divide by the current squared, that is 26.25 squared. The result is 0.08 ohm.",
+    "caption_ar": "Rs ≈ 0.08 Ω",
+    "caption_en": "Rs ≈ 0.08 Ω",
+    "source_ids": [
+     "tm/out/3017/chapter_09/practice.json#p_r01"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "حساب المقاومة المرجعة للثانوي"
+     },
+     {
+      "name": "points",
+      "value": "0.5"
+     }
+    ],
+    "voice_ar": "وَهَذَا الجُزْءُ فِي سُلَّمِ التَّنْقِيطِ نِصْفُ نُقْطَةٍ. لَا تَنْسَوُا المُرَبَّعَ.",
+    "voice_en": "This part is worth half a point in the marking scheme. Do not forget the square.",
+    "caption_ar": "نصف نقطة",
+    "caption_en": "Half a point",
+    "source_ids": [
+     "tm/out/3017/chapter_09/practice.json#p_r01"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-02"
+   ]
+  },
+  "source_ids": [
+   "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-02",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0107",
+   "tm/out/3017/chapter_09/practice.json#p_r01"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The wrong version Rs = P1CC/I2CC is NOT equal to the right version P1CC/I2CC^2",
+    "lhs": "P/I",
+    "rhs": "P/I**2",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "From P = Rs*I^2 we get Rs = P/I^2",
+    "lhs": "(P/I**2)*I**2",
+    "rhs": "P",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Worked example: Rs = 10/5^2 = 0.4",
+    "lhs": "Rational(10,1)/Integer(5)**2",
+    "rhs": "Float(0.4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.0001
+   },
+   {
+    "claim_en": "Zs*I2CC = m0*U1CC gives Zs = m0*U1CC/I2CC",
+    "lhs": "(m0*U/I)*I",
+    "rhs": "m0*U",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Worked example: Zs = 0.115*18/5 = 0.414",
+    "lhs": "Rational(115,1000)*18/5",
+    "rhs": "Float(0.414)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.0005
+   },
+   {
+    "claim_en": "Worked example: drop = 0.4*5 = 2",
+    "lhs": "Rational(4,10)*5",
+    "rhs": "Integer(2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2026: P1CC = 80.9 - 25.5 = 55.4",
+    "lhs": "Float(80.9)-Float(25.5)",
+    "rhs": "Float(55.4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.001
+   },
+   {
+    "claim_en": "PT = P10 + P1CC gives P1CC = PT - P10",
+    "lhs": "(PT-P10)+P10",
+    "rhs": "PT",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2026: Rs = 55.4/26.25^2 is about 0.08",
+    "lhs": "Float(55.4)/Float(26.25)**2",
+    "rhs": "Float(0.08)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005
+   },
+   {
+    "claim_en": "Bac 2026: I2N = 630/24 = 26.25",
+    "lhs": "Rational(630,24)",
+    "rhs": "Float(26.25)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.0001
+   }
+  ],
+  "not_sourced": [
+   "The pack gives no Arabic name for Zs (the word 'ممانعة' is the standard Arabic term, used in the voice) and does not explain what U1CC or m0 are, so they are only read as numbers.",
+   "The Xs formula, the Rs = R2 + m0²·R1 route and misconceptions MC-TECH-0108, 0109 and 0110 are in the pack but are not covered, to keep the video within its length and focused on the square in Rs.",
+   "No bac count is used because bac_fact is null."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 6 bac_paper.exam_sheet.header 45 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 147,
+  "est_seconds": 64,
+  "declared_seconds": 68,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The wrong version Rs = P1CC/I2CC is NOT equal to the right version P1CC/I2CC^2",
+    "lhs": "P/I",
+    "rhs": "P/I**2",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "P/I",
+     "rhs": "P/I**2"
+    }
+   },
+   {
+    "claim_en": "From P = Rs*I^2 we get Rs = P/I^2",
+    "lhs": "(P/I**2)*I**2",
+    "rhs": "P",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "P",
+     "rhs": "P"
+    }
+   },
+   {
+    "claim_en": "Worked example: Rs = 10/5^2 = 0.4",
+    "lhs": "Rational(10,1)/Integer(5)**2",
+    "rhs": "Float(0.4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.0001,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.0001 (|diff| = 0)",
+     "lhs": "2/5",
+     "rhs": "0.400000000000000"
+    }
+   },
+   {
+    "claim_en": "Zs*I2CC = m0*U1CC gives Zs = m0*U1CC/I2CC",
+    "lhs": "(m0*U/I)*I",
+    "rhs": "m0*U",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "U*m0",
+     "rhs": "U*m0"
+    }
+   },
+   {
+    "claim_en": "Worked example: Zs = 0.115*18/5 = 0.414",
+    "lhs": "Rational(115,1000)*18/5",
+    "rhs": "Float(0.414)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.0005,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.0005 (|diff| = 0)",
+     "lhs": "207/500",
+     "rhs": "0.414000000000000"
+    }
+   },
+   {
+    "claim_en": "Worked example: drop = 0.4*5 = 2",
+    "lhs": "Rational(4,10)*5",
+    "rhs": "Integer(2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "Bac 2026: P1CC = 80.9 - 25.5 = 55.4",
+    "lhs": "Float(80.9)-Float(25.5)",
+    "rhs": "Float(55.4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.001,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.001 (|diff| = 7.11e-15)",
+     "lhs": "55.4000000000000",
+     "rhs": "55.4000000000000"
+    }
+   },
+   {
+    "claim_en": "PT = P10 + P1CC gives P1CC = PT - P10",
+    "lhs": "(PT-P10)+P10",
+    "rhs": "PT",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "PT",
+     "rhs": "PT"
+    }
+   },
+   {
+    "claim_en": "Bac 2026: Rs = 55.4/26.25^2 is about 0.08",
+    "lhs": "Float(55.4)/Float(26.25)**2",
+    "rhs": "Float(0.08)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.005 (|diff| = 0.000399)",
+     "lhs": "0.0803990929705215",
+     "rhs": "0.0800000000000000"
+    }
+   },
+   {
+    "claim_en": "Bac 2026: I2N = 630/24 = 26.25",
+    "lhs": "Rational(630,24)",
+    "rhs": "Float(26.25)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.0001,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.0001 (|diff| = 0)",
+     "lhs": "105/4",
+     "rhs": "26.2500000000000"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 6088,
+  "output_tokens": 21031,
+  "output_tokens_details": {
+   "thinking_tokens": 15739
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.111895,
+ "batch_price": true,
+ "fails": []
+}

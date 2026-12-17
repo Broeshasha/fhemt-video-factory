@@ -1,0 +1,441 @@
+{
+ "id": "KEY-3015-M-SEQ-01",
+ "job": {
+  "id": "KEY-3015-M-SEQ-01",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch05",
+  "module": "3015",
+  "chapter": "chapter_05",
+  "also_modules": [],
+  "skill": "M-SEQ-01",
+  "bac_count": 8,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "notebook"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "المتتاليات: الحدود والتمثيل البياني",
+   "en": "Sequences: terms and the graph"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "notebook"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "u_{n+1} = f(u_n)"
+    },
+    {
+     "name": "to",
+     "value": "u_1 = \\frac{1}{2}(1) + 2"
+    },
+    {
+     "name": "accent",
+     "value": "u_n"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَحْسِبُ الحَدَّ التَّالِيَ مِنَ الحَدِّ السَّابِقِ؟",
+   "voice_en": "How do we compute the next term from the previous one?",
+   "caption_ar": "كيف نحسب الحد التالي؟",
+   "caption_en": "How do we compute the next term?",
+   "source_ids": [
+    "tm/brain/tm_ch05.json#skill_cards/M-SEQ-01"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "uₙ = f(n) || نعوّض n بالدليل"
+     }
+    ],
+    "voice_ar": "الفِكْرَةُ: إِذَا كَانَ يُو إِنْ يُسَاوِي إِفْ إِنْ، عَوَّضْنَا إِنْ بِالدَّلِيلِ.",
+    "voice_en": "The idea: if u_n = f(n), we replace n by the index.",
+    "caption_ar": "نعوّض n بالدليل",
+    "caption_en": "Replace n by the index",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "u_{n+1} = f(u_n)"
+     },
+     {
+      "name": "to",
+      "value": "u_{n+1} = \\frac{1}{2}u_n + 2"
+     },
+     {
+      "name": "accent",
+      "value": "u_n"
+     }
+    ],
+    "voice_ar": "أَمَّا إِذَا كَانَ يُو إِنْ زَائِدُ وَاحِدٍ يُسَاوِي إِفْ يُو إِنْ، فَكُلُّ حَدٍّ يُحْسَبُ مِنْ سَابِقِهِ.",
+    "voice_en": "But if u_{n+1} = f(u_n), each term is computed from the previous one.",
+    "caption_ar": "كل حد من سابقه",
+    "caption_en": "Each term from the previous one",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "notebook.highlighter",
+    "params": [
+     {
+      "name": "text",
+      "value": "u₀ = 1 و uₙ₊₁ = (1/2)uₙ + 2"
+     },
+     {
+      "name": "highlight",
+      "value": "u₀ = 1"
+     }
+    ],
+    "voice_ar": "المِثَالُ: يُو صِفْرٌ يُسَاوِي وَاحِدًا، وَيُو إِنْ زَائِدُ وَاحِدٍ يُسَاوِي نِصْفَ يُو إِنْ زَائِدُ اثْنَيْنِ.",
+    "voice_en": "The example: u_0 = 1 and u_{n+1} = (1/2)u_n + 2.",
+    "caption_ar": "مثال من بيانات الدرس",
+    "caption_en": "A worked example",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "u_1 = \\frac{1}{2}(1) + 2"
+     },
+     {
+      "name": "to",
+      "value": "u_1 = \\frac{5}{2}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{5}{2}"
+     }
+    ],
+    "voice_ar": "نُعَوِّضُ: يُو وَاحِدٌ يُسَاوِي نِصْفَ وَاحِدٍ زَائِدُ اثْنَيْنِ، أَيْ خَمْسَةٌ عَلَى اثْنَيْنِ.",
+    "voice_en": "We substitute: u_1 = (1/2)(1) + 2, that is 5/2.",
+    "caption_ar": "نحسب u₁",
+    "caption_en": "Compute u₁",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "u_2 = \\frac{1}{2}\\times\\frac{5}{2} + 2"
+     },
+     {
+      "name": "term",
+      "value": "2"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "u_2 = \\frac{13}{4}"
+     }
+    ],
+    "voice_ar": "ثُمَّ يُو اثْنَانِ يُسَاوِي نِصْفَ خَمْسَةٍ عَلَى اثْنَيْنِ زَائِدُ اثْنَيْنِ، أَيْ ثَلَاثَةَ عَشَرَ عَلَى أَرْبَعَةٍ.",
+    "voice_en": "Then u_2 = (1/2)(5/2) + 2, that is 13/4.",
+    "caption_ar": "نحسب u₂ من u₁",
+    "caption_en": "Compute u₂ from u₁",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-01"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.graph_draw",
+    "params": [
+     {
+      "name": "curve",
+      "value": "\\frac{1}{2}x + 2"
+     },
+     {
+      "name": "x_min",
+      "value": "0"
+     },
+     {
+      "name": "x_max",
+      "value": "6"
+     },
+     {
+      "name": "marks",
+      "value": "y = x || x = 4"
+     },
+     {
+      "name": "accent",
+      "value": "الحدود تصعد نحو 4"
+     }
+    ],
+    "voice_ar": "وَلِلتَّخْمِينِ: نَحُلُّ نِصْفَ إِكْس زَائِدُ اثْنَيْنِ يُسَاوِي إِكْس، فَنَجِدُ إِكْس يُسَاوِي أَرْبَعَةً. الحُدُودُ تَصْعَدُ نَحْوَ أَرْبَعَةٍ.",
+    "voice_en": "To conjecture the limit: solve (1/2)x + 2 = x, so x = 4. The terms climb towards 4.",
+    "caption_ar": "النهاية المخمّنة 4",
+    "caption_en": "Conjectured limit: 4",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "notebook.highlighter",
+    "params": [
+     {
+      "name": "text",
+      "value": "الحدود تقترب من فاصلة تقاطع المنحنى مع y = x"
+     },
+     {
+      "name": "highlight",
+      "value": "y = x"
+     }
+    ],
+    "voice_ar": "وَلَا تَنْسَوْا: الحُدُودُ تَقْتَرِبُ مِنْ فَاصِلَةِ تَقَاطُعِ المُنْحَنَى مَعَ المُسْتَقِيمِ إِيغْرِيك يُسَاوِي إِكْس.",
+    "voice_en": "And remember: the terms approach the abscissa of the crossing of the curve with the line y = x.",
+    "caption_ar": "المستقيم y = x",
+    "caption_en": "The line y = x",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-155"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "u₂ = (1/2)(1) + 2 = 5/2"
+     },
+     {
+      "name": "right",
+      "value": "u₂ = (1/2)(5/2) + 2 = 13/4"
+     },
+     {
+      "name": "cross_out",
+      "value": "(1/2)(1)"
+     },
+     {
+      "name": "fix",
+      "value": "(1/2)(5/2)"
+     }
+    ],
+    "voice_ar": "انْتَبِهُوا لِهَذَا الفَخِّ: لَا نُعَوِّضُ بِالحَدِّ الأَوَّلِ مَرَّةً ثَانِيَةً. نُطَبِّقُ الدَّالَّةَ عَلَى الحَدِّ السَّابِقِ، خُطْوَةً بِخُطْوَةٍ.",
+    "voice_en": "Watch out for this trap: do not substitute the first term again. Apply the function to the previous term, one step at a time.",
+    "caption_ar": "نطبق f على الحد السابق",
+    "caption_en": "Apply f to the previous term",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-154"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "8 أسئلة محتسبة في 6 سنوات مختلفة"
+     },
+     {
+      "name": "color",
+      "value": "amber"
+     }
+    ],
+    "voice_ar": "فِي فَهْرَسِنَا لِأَسْئِلَةِ البَكَالُورْيَا الحَقِيقِيَّةِ، ثَمَانِيَةُ أَسْئِلَةٍ مُحْتَسَبَةٍ تَخُصُّ هَذِهِ المَهَارَةَ فِي سِتِّ سَنَوَاتٍ مُخْتَلِفَةٍ.",
+    "voice_en": "In our index of real bac papers, 8 scored questions use this skill, in 6 different years.",
+    "caption_ar": "8 أسئلة في 6 سنوات",
+    "caption_en": "8 questions in 6 years",
+    "source_ids": [
+     "tm/brain/math/bac_steps.json#3015/count/M-SEQ-01"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "And now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "tm/brain/tm_ch05.json#skill_cards/M-SEQ-01"
+   ]
+  },
+  "source_ids": [
+   "tm/out/3015/chapter_05/source.json#chapter.title",
+   "tm/brain/tm_ch05.json#skill_cards/M-SEQ-01",
+   "tm/brain/misconceptions/math.json#MC-MATH-154",
+   "tm/brain/misconceptions/math.json#MC-MATH-155",
+   "tm/brain/math/bac_steps.json#3015/count/M-SEQ-01"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "u1 = (1/2)(1) + 2 = 5/2",
+    "lhs": "Rational(1,2)*1+2",
+    "rhs": "Rational(5,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "u2 = (1/2)(5/2) + 2 = 13/4",
+    "lhs": "Rational(1,2)*Rational(5,2)+2",
+    "rhs": "Rational(13,4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "x = 4 solves (1/2)x + 2 = x",
+    "lhs": "Rational(1,2)*4+2",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version: reusing u0 again gives 5/2, which is NOT u2 = 13/4",
+    "lhs": "Rational(1,2)*1+2",
+    "rhs": "Rational(13,4)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 143,
+  "est_seconds": 62,
+  "declared_seconds": 80,
+  "styles_used": [
+   "math_motion",
+   "notebook",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "u1 = (1/2)(1) + 2 = 5/2",
+    "lhs": "Rational(1,2)*1+2",
+    "rhs": "Rational(5,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5/2",
+     "rhs": "5/2"
+    }
+   },
+   {
+    "claim_en": "u2 = (1/2)(5/2) + 2 = 13/4",
+    "lhs": "Rational(1,2)*Rational(5,2)+2",
+    "rhs": "Rational(13,4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "13/4",
+     "rhs": "13/4"
+    }
+   },
+   {
+    "claim_en": "x = 4 solves (1/2)x + 2 = x",
+    "lhs": "Rational(1,2)*4+2",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4",
+     "rhs": "4"
+    }
+   },
+   {
+    "claim_en": "Wrong version: reusing u0 again gives 5/2, which is NOT u2 = 13/4",
+    "lhs": "Rational(1,2)*1+2",
+    "rhs": "Rational(13,4)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0.75)",
+     "lhs": "5/2",
+     "rhs": "13/4"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2396,
+  "output_tokens": 10450,
+  "output_tokens_details": {
+   "thinking_tokens": 6346
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.055298,
+ "batch_price": true,
+ "fails": []
+}

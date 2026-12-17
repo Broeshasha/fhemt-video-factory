@@ -1,0 +1,391 @@
+{
+ "id": "KEY-3015-M-STU-08",
+ "job": {
+  "id": "KEY-3015-M-STU-08",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch04",
+  "module": "3015",
+  "chapter": "chapter_04",
+  "also_modules": [],
+  "skill": "M-STU-08",
+  "bac_count": 7,
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "math_motion"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "المنحنيات المستنتجة: شعاع الانسحاب",
+   "en": "Derived curves: the translation vector"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 6,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "الشعاع u⃗(−2;1)"
+    },
+    {
+     "name": "right",
+     "value": "الشعاع u⃗(2;1)"
+    },
+    {
+     "name": "cross_out",
+     "value": "u⃗(−2;1)"
+    },
+    {
+     "name": "fix",
+     "value": "u⃗(2;1)"
+    }
+   ],
+   "voice_ar": "هَلْ إِشَارَةُ نَاقِصٍ دَاخِلَ الدَّالَّةِ تَعْنِي أَنَّ الشِّعَاعَ سَالِبٌ؟ هُنَا فَخٌّ كَلَاسِيكِيٌّ، فَلْنَفْهَمْهُ مَعًا.",
+   "voice_en": "Does a minus sign inside the function mean the vector is negative? Here is a classic trap, so let's understand it together.",
+   "caption_ar": "هل الشعاع سالب؟",
+   "caption_en": "Is the vector negative?",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-143"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "y = f(x − a) + b ← انسحاب u⃗(a;b)"
+     },
+     {
+      "name": "highlight",
+      "value": "u⃗(a;b)"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "لِنَتَذَكَّرِ القَاعِدَةَ: مَنْحَنَى إِفْ عِنْدَ إِكْس نَاقِصِ أَ، زَائِدَ بِي، هُوَ صُورَةُ مَنْحَنَى إِفْ بِالِانْسِحَابِ الَّذِي شِعَاعُهُ أَ، بِي.",
+    "voice_en": "Let's recall the rule: the curve of f(x − a) + b is the image of the curve of f by the translation whose vector is (a;b).",
+    "caption_ar": "الانسحاب شعاعه (a;b)",
+    "caption_en": "The translation has vector (a;b)",
+    "source_ids": [
+     "tm/brain/tm_ch04.json#skill_cards/M-STU-08"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "h(x)=\\ln(x-2)+1"
+     },
+     {
+      "name": "to",
+      "value": "h(x)=\\ln(x-a)+b"
+     },
+     {
+      "name": "accent",
+      "value": "a=2,\\ b=1"
+     }
+    ],
+    "voice_ar": "فِي المِثَالِ: آشْ إِكْس يُسَاوِي لُوغَارِيتْم إِكْس نَاقِصِ اثْنَيْنِ، زَائِدَ وَاحِدٍ. إِذَنْ أَ يُسَاوِي اثْنَيْنِ، وَبِي يُسَاوِي وَاحِدًا.",
+    "voice_en": "In the example: h(x) = ln(x − 2) + 1. So a equals 2 and b equals 1.",
+    "caption_ar": "نحدد a و b",
+    "caption_en": "Identify a and b",
+    "source_ids": [
+     "tm/brain/tm_ch04.json#skill_cards/M-STU-08"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.graph_draw",
+    "params": [
+     {
+      "name": "curve",
+      "value": "\\ln(x-2)+1"
+     },
+     {
+      "name": "x_min",
+      "value": "3"
+     },
+     {
+      "name": "x_max",
+      "value": "9"
+     },
+     {
+      "name": "marks",
+      "value": "a = 2 || b = 1"
+     },
+     {
+      "name": "accent",
+      "value": "الشعاع u⃗(2;1)"
+     }
+    ],
+    "voice_ar": "الشِّعَاعُ هُوَ يُو اثْنَانِ، وَاحِدٌ. المَنْحَنَى يُزَاحُ بِمِقْدَارِ اثْنَيْنِ أُفُقِيًّا، وَبِمِقْدَارِ وَاحِدٍ عَمُودِيًّا.",
+    "voice_en": "The vector is u(2;1). The curve is shifted by 2 horizontally and by 1 vertically.",
+    "caption_ar": "الشعاع (2;1)",
+    "caption_en": "The vector is (2;1)",
+    "source_ids": [
+     "tm/brain/tm_ch04.json#skill_cards/M-STU-08"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "منحنى h صورة منحنى ln بالانسحاب u⃗(2;1)"
+     },
+     {
+      "name": "highlight",
+      "value": "u⃗(2;1)"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "الجَوَابُ: مَنْحَنَى آشْ هُوَ صُورَةُ مَنْحَنَى لُوغَارِيتْم بِالِانْسِحَابِ الَّذِي شِعَاعُهُ يُو اثْنَانِ، وَاحِدٌ.",
+    "voice_en": "The answer: the curve of h is the image of the curve of ln by the translation of vector u(2;1).",
+    "caption_ar": "الجواب: انسحاب (2;1)",
+    "caption_en": "Answer: translation (2;1)",
+    "source_ids": [
+     "tm/brain/tm_ch04.json#skill_cards/M-STU-08"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "الشعاع u⃗(−2;1)"
+     },
+     {
+      "name": "right",
+      "value": "الشعاع u⃗(2;1)"
+     },
+     {
+      "name": "cross_out",
+      "value": "u⃗(−2;1)"
+     },
+     {
+      "name": "fix",
+      "value": "u⃗(2;1)"
+     }
+    ],
+    "voice_ar": "الفَخُّ: ظَنُّ أَنَّ الشِّعَاعَ سَالِبُ اثْنَيْنِ، وَاحِدٌ، أَوْ بِتَبْدِيلِ المَوْضِعَيْنِ. الإِزَاحَةُ الأُفُقِيَّةُ أَ تَظْهَرُ بِإِشَارَةِ نَاقِصٍ دَاخِلَ إِفْ.",
+    "voice_en": "The trap: thinking the vector is (−2;1), or swapping the two positions. The horizontal shift a appears with a minus sign inside f.",
+    "caption_ar": "الإشارة − داخل f فقط",
+    "caption_en": "The minus is only inside f",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-143"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "|f|: نناظر ما تحت (x′x)"
+     },
+     {
+      "name": "highlight",
+      "value": "نناظر ما تحت (x′x)"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "وَقَاعِدَةٌ أُخْرَى: فِي مَنْحَنَى القِيمَةِ المُطْلَقَةِ لِإِفْ، نُنَاظِرُ مَا تَحْتَ مِحْوَرِ الفَوَاصِلِ، وَلَا نَحْذِفُهُ.",
+    "voice_en": "Another rule: for the curve of |f|, we reflect the part below the x-axis, we do not delete it.",
+    "caption_ar": "نناظر ولا نحذف",
+    "caption_en": "Reflect, don't delete",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-144"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "y=f(x)"
+     },
+     {
+      "name": "to",
+      "value": "y=f(|x|)"
+     },
+     {
+      "name": "accent",
+      "value": "x \\ge 0"
+     }
+    ],
+    "voice_ar": "وَفِي إِفْ لِلْقِيمَةِ المُطْلَقَةِ لِإِكْس، نَحْتَفِظُ بِالجُزْءِ إِكْس أَكْبَرُ مِنْ أَوْ يُسَاوِي صِفْرًا، وَنُنَاظِرُهُ بِالنِّسْبَةِ إِلَى مِحْوَرِ التَّرَاتِيبِ.",
+    "voice_en": "And for f(|x|), we keep the part x ≥ 0 and reflect it in the y-axis.",
+    "caption_ar": "f(|x|): نحتفظ بـ x ≥ 0",
+    "caption_en": "f(|x|): keep x ≥ 0",
+    "source_ids": [
+     "tm/brain/tm_ch04.json#skill_cards/M-STU-08",
+     "tm/brain/misconceptions/math.json#MC-MATH-144"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "tm/brain/tm_ch04.json#skill_cards/M-STU-08"
+   ]
+  },
+  "source_ids": [
+   "tm/out/3015/chapter_04/source.json#chapter.title",
+   "tm/brain/tm_ch04.json#skill_cards/M-STU-08",
+   "tm/brain/misconceptions/math.json#MC-MATH-143",
+   "tm/brain/misconceptions/math.json#MC-MATH-144"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "h(x) = ln(x − 2) + 1 has the form ln(x − a) + b with a = 2 and b = 1",
+    "lhs": "log(x-2)+1",
+    "rhs": "log(x-2)+Integer(1)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong reading (vector (−2;1)) would give ln(x + 2) + 1, which is not h(x)",
+    "lhs": "log(x-2)+1",
+    "rhs": "log(x+2)+1",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "For x ≥ 0, |x| = x, so f(|x|) keeps the right part of the curve unchanged",
+    "lhs": "Abs(x)",
+    "rhs": "x",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The direction of the shift (right and up) is not stated explicitly in the pack, so it is not claimed in the voice",
+   "The bac count (7 scored questions using M-STU-08) was left out to keep the video short"
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 134,
+  "est_seconds": 58,
+  "declared_seconds": 62,
+  "styles_used": [
+   "math_motion",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "h(x) = ln(x − 2) + 1 has the form ln(x − a) + b with a = 2 and b = 1",
+    "lhs": "log(x-2)+1",
+    "rhs": "log(x-2)+Integer(1)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "log(x - 2) + 1",
+     "rhs": "log(x - 2) + 1"
+    }
+   },
+   {
+    "claim_en": "The wrong reading (vector (−2;1)) would give ln(x + 2) + 1, which is not h(x)",
+    "lhs": "log(x-2)+1",
+    "rhs": "log(x+2)+1",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "log(x - 2) + 1",
+     "rhs": "log(x + 2) + 1"
+    }
+   },
+   {
+    "claim_en": "For x ≥ 0, |x| = x, so f(|x|) keeps the right part of the curve unchanged",
+    "lhs": "Abs(x)",
+    "rhs": "x",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "x",
+     "rhs": "x"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2546,
+  "output_tokens": 11382,
+  "output_tokens_details": {
+   "thinking_tokens": 7591
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.060108,
+ "batch_price": true
+}

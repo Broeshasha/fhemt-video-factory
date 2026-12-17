@@ -1,0 +1,654 @@
+{
+ "id": "KEY-3004-M-EXP-01",
+ "job": {
+  "id": "KEY-3004-M-EXP-01",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch02",
+  "module": "3004",
+  "chapter": "chapter_02",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-EXP-01",
+  "bac_count": 1,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "قواعد الدالة الأسية",
+   "en": "Exp rules"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "خطأ: $e^{a}+e^{b}=e^{a+b}$"
+    },
+    {
+     "name": "right",
+     "value": "صحيح: $e^{a}\\times e^{b}=e^{a+b}$"
+    },
+    {
+     "name": "cross_out",
+     "value": "e^{a}+e^{b}"
+    },
+    {
+     "name": "fix",
+     "value": "e^{a}\\times e^{b}"
+    }
+   ],
+   "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: هَلْ نَجْمَعُ الأُسُسَ فِي المَجْمُوعِ أَيْضًا؟",
+   "voice_en": "A classic trap: do we also add the exponents in a sum?",
+   "caption_ar": "فخ كلاسيكي في الأسية",
+   "caption_en": "A classic trap with exp",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-001"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "e^{a} \\times e^{b}"
+     },
+     {
+      "name": "to",
+      "value": "e^{a+b}"
+     },
+     {
+      "name": "accent",
+      "value": "a+b"
+     }
+    ],
+    "voice_ar": "القَاعِدَةُ الأُولَى: فِي الجُدَاءِ نَجْمَعُ الأُسُسَ. إِ أُسْ أَ ضَرْبُ إِ أُسْ بِي يُسَاوِي إِ أُسْ أَ زَائِدَ بِي.",
+    "voice_en": "First rule: in a product we add the exponents. e to a times e to b equals e to a plus b.",
+    "caption_ar": "في الجداء نجمع الأسس",
+    "caption_en": "In a product we add the exponents",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-01",
+     "v2/brain/misconceptions/math.json#MC-MATH-002"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "خطأ: $\\frac{e^{a}}{e^{b}}=e^{a+b}$"
+     },
+     {
+      "name": "right",
+      "value": "صحيح: $\\frac{e^{a}}{e^{b}}=e^{a-b}$"
+     },
+     {
+      "name": "cross_out",
+      "value": "e^{a+b}"
+     },
+     {
+      "name": "fix",
+      "value": "e^{a-b}"
+     }
+    ],
+    "voice_ar": "وَفِي القِسْمَةِ نَطْرَحُ الأُسُسَ، وَلَا نَجْمَعُهَا. إِ أُسْ أَ عَلَى إِ أُسْ بِي يُسَاوِي إِ أُسْ أَ نَاقِصَ بِي.",
+    "voice_en": "In a quotient we subtract the exponents, we do not add them. e to a over e to b equals e to a minus b.",
+    "caption_ar": "في القسمة نطرح الأسس",
+    "caption_en": "In a quotient we subtract",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-003",
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "(e^{a})^{n}"
+     },
+     {
+      "name": "to",
+      "value": "e^{na}"
+     },
+     {
+      "name": "accent",
+      "value": "na"
+     }
+    ],
+    "voice_ar": "وَفِي قُوَّةِ القُوَّةِ نَضْرِبُ الأُسَّ فِي العَدَدِ إِنْ. فَيَصِيرُ إِ أُسْ إِنْ أَ.",
+    "voice_en": "In a power of a power we multiply the exponent by n. It becomes e to n a.",
+    "caption_ar": "قوة القوة: نضرب الأس",
+    "caption_en": "Power of a power: multiply the exponent",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-004",
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-01"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "e^{2x} \\times e^{1-x}"
+     },
+     {
+      "name": "term",
+      "value": "1-x"
+     },
+     {
+      "name": "direction",
+      "value": "up"
+     },
+     {
+      "name": "result",
+      "value": "e^{2x+1-x}=e^{x+1}"
+     }
+    ],
+    "voice_ar": "لِنُبَسِّطْ: إِ أُسْ اثْنَيْنِ إِكْس ضَرْبَ إِ أُسْ وَاحِدٍ نَاقِصَ إِكْس، عَلَى إِ أُسْ إِكْس. أَوَّلًا: نَجْمَعُ أُسُسَ الجُدَاءِ.",
+    "voice_en": "Let's simplify: e to 2x times e to 1 minus x, over e to x. First: we add the exponents of the product.",
+    "caption_ar": "مثال: الجداء أولا",
+    "caption_en": "Example: the product first",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\frac{e^{x+1}}{e^{x}}=e^{x+1-x}"
+     },
+     {
+      "name": "cancel",
+      "value": "x || -x"
+     },
+     {
+      "name": "result",
+      "value": "A=e"
+     }
+    ],
+    "voice_ar": "ثُمَّ القِسْمَةُ: نَطْرَحُ الأُسُسَ، فَيَبْقَى الأُسُّ وَاحِدًا. الجَوَابُ: العِبَارَةُ تُسَاوِي العَدَدَ إِ.",
+    "voice_en": "Then the quotient: we subtract the exponents, and the exponent left is one. Answer: the expression equals the number e.",
+    "caption_ar": "ثم القسمة: الجواب e",
+    "caption_en": "Then the quotient: the answer is e",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2022 - جوان - علوم تجريبية"
+     },
+     {
+      "name": "question",
+      "value": "$f(x)=\\frac{1}{2}e^{-2x}-\\frac{9}{2}e^{-x}-2x+4$. أثبت أن: $f'(x)=-\\frac{1}{2}e^{-2x}(e^{x}-2)(4e^{x}-1)$"
+     }
+    ],
+    "voice_ar": "وَالآنَ سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، جُوَانُ أَلْفَيْنِ وَاثْنَيْنِ وَعِشْرِينَ، شُعْبَةُ العُلُومِ التَّجْرِيبِيَّةِ، التَّمْرِينُ الرَّابِعُ.",
+    "voice_en": "Now a real bac question, June 2022, Experimental Sciences stream, exercise 4.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "v2/out/3004/chapter_02/practice.json#p_01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "نشتق: $f'(x)=-e^{-2x}+\\frac{9}{2}e^{-x}-2$"
+     },
+     {
+      "name": "circle",
+      "value": "e^{-2x}"
+     }
+    ],
+    "voice_ar": "نَشْتَقُّ أَوَّلًا، ثُمَّ نُخْرِجُ العَامِلَ المُشْتَرَكَ: نَاقِصَ نِصْفٍ فِي إِ أُسْ نَاقِصِ اثْنَيْنِ إِكْس.",
+    "voice_en": "We differentiate first, then factor out the common factor: minus one half times e to minus 2x.",
+    "caption_ar": "نشتق ثم نخرج العامل المشترك",
+    "caption_en": "Differentiate, then factor",
+    "source_ids": [
+     "v2/out/3004/chapter_02/practice.json#p_01"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال 2أ"
+     },
+     {
+      "name": "points",
+      "value": "0.75"
+     }
+    ],
+    "voice_ar": "وَهَذَا السُّؤَالُ يُنَقَّطُ: صِفْر فَاصِل خَمْسَة وَسَبْعُونَ نُقْطَةً.",
+    "voice_en": "This question is marked: 0.75 points.",
+    "caption_ar": "نقطة هذا الجزء: 0.75",
+    "caption_en": "Points for this part: 0.75",
+    "source_ids": [
+     "v2/out/3004/chapter_02/practice.json#p_01"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "خطأ: $e^{a}+e^{b}=e^{a+b}$"
+     },
+     {
+      "name": "right",
+      "value": "صحيح: $e^{a}+e^{b}$ يبقى كما هو"
+     },
+     {
+      "name": "cross_out",
+      "value": "e^{a+b}"
+     },
+     {
+      "name": "fix",
+      "value": "يبقى كما هو"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: هَذِهِ القَوَاعِدُ لِلْجُدَاءِ وَالقِسْمَةِ وَالقُوَّةِ فَقَطْ. أَمَّا المَجْمُوعُ إِ أُسْ أَ زَائِد إِ أُسْ بِي فَيَبْقَى كَمَا هُوَ.",
+    "voice_en": "Remember: these rules are for products, quotients and powers only. A sum, e to a plus e to b, stays as it is.",
+    "caption_ar": "المجموع لا يبسط هكذا",
+    "caption_en": "A sum does not simplify this way",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-001",
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-01"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة في فهمت",
+   "caption_en": "Try three questions in Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/brain/math_ch02.json#skill_cards/M-EXP-01",
+   "v2/brain/misconceptions/math.json#MC-MATH-001",
+   "v2/brain/misconceptions/math.json#MC-MATH-002",
+   "v2/brain/misconceptions/math.json#MC-MATH-003",
+   "v2/brain/misconceptions/math.json#MC-MATH-004",
+   "v2/out/3004/chapter_02/practice.json#p_01"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "A sum of exponentials is NOT the exponential of the sum (wrong version must be false)",
+    "lhs": "exp(a)+exp(b)",
+    "rhs": "exp(a+b)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Product rule: e^a times e^b = e^(a+b)",
+    "lhs": "exp(a)*exp(b)",
+    "rhs": "exp(a+b)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Quotient rule: e^a / e^b = e^(a-b)",
+    "lhs": "exp(a)/exp(b)",
+    "rhs": "exp(a-b)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong quotient rule e^a / e^b = e^(a+b) is false",
+    "lhs": "exp(a)/exp(b)",
+    "rhs": "exp(a+b)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Power rule: (e^a)^n = e^(n a)",
+    "lhs": "(exp(a))**n",
+    "rhs": "exp(n*a)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong power rule (e^a)^n = e^(a+n) is false",
+    "lhs": "(exp(a))**n",
+    "rhs": "exp(a+n)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Worked example step 1: e^(2x) times e^(1-x) = e^(x+1)",
+    "lhs": "exp(2*x)*exp(1-x)",
+    "rhs": "exp(x+1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Worked example step 2: e^(x+1) / e^x = e",
+    "lhs": "exp(x+1)/exp(x)",
+    "rhs": "E",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Worked example: A = (e^(2x) times e^(1-x)) / e^x = e",
+    "lhs": "(exp(2*x)*exp(1-x))/exp(x)",
+    "rhs": "E",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2022: derivative of f is -e^(-2x) + (9/2)e^(-x) - 2",
+    "lhs": "diff(Rational(1,2)*exp(-2*x) - Rational(9,2)*exp(-x) - 2*x + 4, x)",
+    "rhs": "-exp(-2*x) + Rational(9,2)*exp(-x) - 2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2022: factoring out -(1/2)e^(-2x)",
+    "lhs": "-exp(-2*x) + Rational(9,2)*exp(-x) - 2",
+    "rhs": "-Rational(1,2)*exp(-2*x)*(2 - 9*exp(x) + 4*exp(2*x))",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Trinomial: 4t^2 - 9t + 2 = (t-2)(4t-1)",
+    "lhs": "4*t**2 - 9*t + 2",
+    "rhs": "(t-2)*(4*t-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2022: f'(x) = -(1/2)e^(-2x)(e^x - 2)(4e^x - 1)",
+    "lhs": "diff(Rational(1,2)*exp(-2*x) - Rational(9,2)*exp(-x) - 2*x + 4, x)",
+    "rhs": "-Rational(1,2)*exp(-2*x)*(exp(x)-2)*(4*exp(x)-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count for this skill (1 scored question, year 2010) was left out because it adds little to a key-idea video.",
+   "The pack does not state that the 2022 question tests this skill; the video only shows its real statement and the first solution steps (derivative, then factoring out a common factor)."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 152,
+  "est_seconds": 66,
+  "declared_seconds": 75,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "A sum of exponentials is NOT the exponential of the sum (wrong version must be false)",
+    "lhs": "exp(a)+exp(b)",
+    "rhs": "exp(a+b)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "exp(a) + exp(b)",
+     "rhs": "exp(a + b)"
+    }
+   },
+   {
+    "claim_en": "Product rule: e^a times e^b = e^(a+b)",
+    "lhs": "exp(a)*exp(b)",
+    "rhs": "exp(a+b)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "exp(a)*exp(b)",
+     "rhs": "exp(a + b)"
+    }
+   },
+   {
+    "claim_en": "Quotient rule: e^a / e^b = e^(a-b)",
+    "lhs": "exp(a)/exp(b)",
+    "rhs": "exp(a-b)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "exp(a)*exp(-b)",
+     "rhs": "exp(a - b)"
+    }
+   },
+   {
+    "claim_en": "Wrong quotient rule e^a / e^b = e^(a+b) is false",
+    "lhs": "exp(a)/exp(b)",
+    "rhs": "exp(a+b)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "exp(a)*exp(-b)",
+     "rhs": "exp(a + b)"
+    }
+   },
+   {
+    "claim_en": "Power rule: (e^a)^n = e^(n a)",
+    "lhs": "(exp(a))**n",
+    "rhs": "exp(n*a)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "exp(a*n)",
+     "rhs": "exp(a*n)"
+    }
+   },
+   {
+    "claim_en": "Wrong power rule (e^a)^n = e^(a+n) is false",
+    "lhs": "(exp(a))**n",
+    "rhs": "exp(a+n)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "exp(a*n)",
+     "rhs": "exp(a + n)"
+    }
+   },
+   {
+    "claim_en": "Worked example step 1: e^(2x) times e^(1-x) = e^(x+1)",
+    "lhs": "exp(2*x)*exp(1-x)",
+    "rhs": "exp(x+1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "exp(2*x)*exp(1 - x)",
+     "rhs": "exp(x + 1)"
+    }
+   },
+   {
+    "claim_en": "Worked example step 2: e^(x+1) / e^x = e",
+    "lhs": "exp(x+1)/exp(x)",
+    "rhs": "E",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "exp(-x)*exp(x + 1)",
+     "rhs": "E"
+    }
+   },
+   {
+    "claim_en": "Worked example: A = (e^(2x) times e^(1-x)) / e^x = e",
+    "lhs": "(exp(2*x)*exp(1-x))/exp(x)",
+    "rhs": "E",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "exp(x)*exp(1 - x)",
+     "rhs": "E"
+    }
+   },
+   {
+    "claim_en": "Bac 2022: derivative of f is -e^(-2x) + (9/2)e^(-x) - 2",
+    "lhs": "diff(Rational(1,2)*exp(-2*x) - Rational(9,2)*exp(-x) - 2*x + 4, x)",
+    "rhs": "-exp(-2*x) + Rational(9,2)*exp(-x) - 2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-2 + 9*exp(-x)/2 - exp(-2*x)",
+     "rhs": "-2 + 9*exp(-x)/2 - exp(-2*x)"
+    }
+   },
+   {
+    "claim_en": "Bac 2022: factoring out -(1/2)e^(-2x)",
+    "lhs": "-exp(-2*x) + Rational(9,2)*exp(-x) - 2",
+    "rhs": "-Rational(1,2)*exp(-2*x)*(2 - 9*exp(x) + 4*exp(2*x))",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-2 + 9*exp(-x)/2 - exp(-2*x)",
+     "rhs": "-(4*exp(2*x) - 9*exp(x) + 2)*exp(-2*x)/2"
+    }
+   },
+   {
+    "claim_en": "Trinomial: 4t^2 - 9t + 2 = (t-2)(4t-1)",
+    "lhs": "4*t**2 - 9*t + 2",
+    "rhs": "(t-2)*(4*t-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4*t**2 - 9*t + 2",
+     "rhs": "(t - 2)*(4*t - 1)"
+    }
+   },
+   {
+    "claim_en": "Bac 2022: f'(x) = -(1/2)e^(-2x)(e^x - 2)(4e^x - 1)",
+    "lhs": "diff(Rational(1,2)*exp(-2*x) - Rational(9,2)*exp(-x) - 2*x + 4, x)",
+    "rhs": "-Rational(1,2)*exp(-2*x)*(exp(x)-2)*(4*exp(x)-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-2 + 9*exp(-x)/2 - exp(-2*x)",
+     "rhs": "-(exp(x) - 2)*(4*exp(x) - 1)*exp(-2*x)/2"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4753,
+  "output_tokens": 19323,
+  "output_tokens_details": {
+   "thinking_tokens": 13910
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.10202,
+ "batch_price": true
+}

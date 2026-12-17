@@ -1,0 +1,611 @@
+{
+ "id": "KEY-3017-T-ELE-09-04",
+ "job": {
+  "id": "KEY-3017-T-ELE-09-04",
+  "kind": "key_idea",
+  "subject": "tech",
+  "batch": "tm/ele_ch09",
+  "module": "3017",
+  "chapter": "chapter_09",
+  "also_modules": [],
+  "skill": "T-ELE-09-04",
+  "bac_count": 0,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "التقويم المتحكم فيه: 2π أم π؟",
+   "en": "Controlled rectification: 2π or π?"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\frac{V_M(1+\\cos\\alpha)}{2\\pi}"
+    },
+    {
+     "name": "to",
+     "value": "\\frac{V_M(1+\\cos\\alpha)}{\\pi}"
+    },
+    {
+     "name": "accent",
+     "value": "\\pi"
+    }
+   ],
+   "voice_ar": "اِثْنَانِ بِي، أَمْ بِي فَقَطْ؟ لِنَرَ مَتَى نَخْتَارُ كُلَّ وَاحِدَةٍ.",
+   "voice_en": "Two pi, or just pi? Let's see when we choose each one.",
+   "caption_ar": "2π أم π؟",
+   "caption_en": "2π or π?",
+   "source_ids": [
+    "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-04"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "توتر موجب بين الطرفين ونبضة على البوابة"
+     },
+     {
+      "name": "circle",
+      "value": "نبضة على البوابة"
+     }
+    ],
+    "voice_ar": "يُمَرِّرُ المِقْدَاحُ بِشَرْطَيْنِ: التَّوَتُّرُ بَيْنَ طَرَفَيْهِ مُوجَبٌ، وَنَبْضَةٌ عَلَى البَوَّابَةِ.",
+    "voice_en": "The thyristor conducts under two conditions: the voltage between its terminals is positive, and there is a pulse on the gate.",
+    "caption_ar": "شرطان للتمرير",
+    "caption_en": "Two conditions to conduct",
+    "source_ids": [
+     "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-04",
+     "tm/brain/misconceptions/tech.json#MC-TECH-0119"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\beta + \\alpha = \\pi"
+     },
+     {
+      "name": "term",
+      "value": "\\alpha"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "\\beta = \\pi - \\alpha"
+     }
+    ],
+    "voice_ar": "يُمَرِّرُ مِنْ أَلْفَا إِلَى بِي. فَزَاوِيَةُ التَّمْرِيرِ بِيتَا تُسَاوِي بِي نَاقِصَ أَلْفَا.",
+    "voice_en": "It conducts from alpha to pi. So the conduction angle beta equals pi minus alpha.",
+    "caption_ar": "β = π − α",
+    "caption_en": "β = π − α",
+    "source_ids": [
+     "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-04",
+     "tm/brain/misconceptions/tech.json#MC-TECH-0118"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "جسر مختلط: 2π"
+     },
+     {
+      "name": "right",
+      "value": "مقداح واحد: 2π ، جسر مختلط: π"
+     },
+     {
+      "name": "cross_out",
+      "value": "2π"
+     },
+     {
+      "name": "fix",
+      "value": "جسر مختلط: π"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: خَلْطُ العَلَاقَتَيْنِ. مِقْدَاحٌ وَاحِدٌ: عَلَى اثْنَيْنِ بِي. جِسْرٌ مُخْتَلِطٌ: عَلَى بِي.",
+    "voice_en": "A classic trap: mixing up the two formulas. One thyristor: over two pi. Mixed bridge: over pi.",
+    "caption_ar": "لا تخلطوا بين العلاقتين",
+    "caption_en": "Don't mix up the two formulas",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0116",
+     "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-04"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "مثال تطبيقي"
+     },
+     {
+      "name": "question",
+      "value": "جسر مختلط على 220 V ، α = 60° ، R = 50 Ω. احسب التوتر والتيار المتوسطين."
+     }
+    ],
+    "voice_ar": "مِثَالٌ: جِسْرٌ مُخْتَلِطٌ عَلَى مِائَتَيْنِ وَعِشْرِينَ فُولْط، وَأَلْفَا سِتُّونَ دَرَجَةً، وَالمُقَاوَمَةُ خَمْسُونَ أُوم.",
+    "voice_en": "Example: a mixed bridge on 220 volts, alpha is 60 degrees, and the resistance is 50 ohms.",
+    "caption_ar": "مثال: جسر مختلط",
+    "caption_en": "Example: mixed bridge",
+    "source_ids": [
+     "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-04"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "V_M = V\\sqrt{2}"
+     },
+     {
+      "name": "to",
+      "value": "V_M = 220\\sqrt{2} \\approx 311.13\\,V"
+     },
+     {
+      "name": "accent",
+      "value": "311.13"
+     }
+    ],
+    "voice_ar": "أَوَّلًا: القِيمَةُ العُظْمَى تُسَاوِي مِائَتَيْنِ وَعِشْرِينَ ضَرْبَ جَذْرِ اثْنَيْنِ، أَيْ ثَلَاثُمِائَةٍ وَأَحَدَ عَشَرَ فَاصِل ثَلَاثَةَ عَشَرَ فُولْط.",
+    "voice_en": "First, the maximum value equals 220 times the square root of 2, that is 311.13 volts.",
+    "caption_ar": "أولا: القيمة العظمى",
+    "caption_en": "First: the maximum value",
+    "source_ids": [
+     "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-04"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\overline{V}\\,\\pi = 311.13 \\times 1.5"
+     },
+     {
+      "name": "term",
+      "value": "\\pi"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "\\overline{V} = \\frac{311.13 \\times 1.5}{\\pi} \\approx 148.55"
+     }
+    ],
+    "voice_ar": "نَضْرِبُ فِي وَاحِدٍ فَاصِل خَمْسَةٍ وَنَقْسِمُ عَلَى بِي: فَنَجِدُ مِائَةً وَثَمَانِيَةً وَأَرْبَعِينَ فَاصِل خَمْسَةً وَخَمْسِينَ فُولْط.",
+    "voice_en": "We multiply by 1.5 and divide by pi: we find 148.55 volts.",
+    "caption_ar": "التوتر المتوسط ≈ 148.55 V",
+    "caption_en": "Average voltage ≈ 148.55 V",
+    "source_ids": [
+     "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-04"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\overline{I} = \\frac{\\overline{V}}{R}"
+     },
+     {
+      "name": "to",
+      "value": "\\overline{I} = \\frac{148.55}{50} \\approx 2.97"
+     },
+     {
+      "name": "accent",
+      "value": "2.97"
+     }
+    ],
+    "voice_ar": "التَّيَّارُ المُتَوَسِّطُ هُوَ التَّوَتُّرُ عَلَى المُقَاوَمَةِ: اِثْنَانِ فَاصِل سَبْعَةٌ وَتِسْعُونَ أَمْبِير.",
+    "voice_en": "The average current is the voltage over the resistance: 2.97 amperes.",
+    "caption_ar": "التيار المتوسط ≈ 2.97 A",
+    "caption_en": "Average current ≈ 2.97 A",
+    "source_ids": [
+     "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-04"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2026 - دورة جوان - تقني رياضي (هندسة كهربائية) - الجزء الرابع"
+     },
+     {
+      "name": "question",
+      "value": "مقداح على التسلسل مع مقاومة تسخين R = 47 Ω ، V(t) = 220√2 sin 314t. علما أن التيار المتوسط 1,8 A ، احسب متوسط توتر الحمولة ثم زاوية القدح α."
+     }
+    ],
+    "voice_ar": "سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا: مُقَاوَمَةُ تَسْخِينٍ سَبْعَةٌ وَأَرْبَعُونَ أُوم، وَالتَّيَّارُ المُتَوَسِّطُ وَاحِدٌ فَاصِل ثَمَانِيَةٌ أَمْبِير.",
+    "voice_en": "A real question from the Baccalaureate: a heating resistor of 47 ohms, and an average current of 1.8 amperes.",
+    "caption_ar": "سؤال حقيقي من البكالوريا 2026",
+    "caption_en": "A real Bac 2026 question",
+    "source_ids": [
+     "tm/out/3017/chapter_09/practice.json#p_r02"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\overline{V} = R \\times \\overline{I}"
+     },
+     {
+      "name": "to",
+      "value": "\\overline{V} = 47 \\times 1.8 = 84.6\\,V"
+     },
+     {
+      "name": "accent",
+      "value": "84.6"
+     }
+    ],
+    "voice_ar": "أَوَّلًا: التَّوَتُّرُ المُتَوَسِّطُ يُسَاوِي المُقَاوَمَةَ ضَرْبَ التَّيَّارِ: أَرْبَعَةٌ وَثَمَانُونَ فَاصِل سِتَّةٌ فُولْط.",
+    "voice_en": "First: the average voltage equals the resistance times the current: 84.6 volts.",
+    "caption_ar": "أولا: التوتر المتوسط 84,6 V",
+    "caption_en": "First: average voltage 84.6 V",
+    "source_ids": [
+     "tm/out/3017/chapter_09/practice.json#p_r02"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\overline{V} = \\frac{V_M}{2\\pi}(1+\\cos\\alpha)"
+     },
+     {
+      "name": "term",
+      "value": "\\frac{V_M}{2\\pi}"
+     },
+     {
+      "name": "direction",
+      "value": "left"
+     },
+     {
+      "name": "result",
+      "value": "\\cos\\alpha = \\frac{84.6 \\times 2\\pi}{V_M} - 1"
+     }
+    ],
+    "voice_ar": "ثَانِيًا: مِقْدَاحٌ وَاحِدٌ، فَالعَلَاقَةُ عَلَى اثْنَيْنِ بِي. نَعْزِلُ جَيْبَ تَمَامِ أَلْفَا.",
+    "voice_en": "Second: one thyristor, so the formula is over two pi. We isolate cosine alpha.",
+    "caption_ar": "مقداح واحد: 2π",
+    "caption_en": "One thyristor: 2π",
+    "source_ids": [
+     "tm/out/3017/chapter_09/practice.json#p_r02",
+     "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-04"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "cos α = 0,707 ⇒ α = 45°"
+     },
+     {
+      "name": "circle",
+      "value": "α = 45°"
+     }
+    ],
+    "voice_ar": "جَيْبُ تَمَامِ أَلْفَا يُسَاوِي صِفْر فَاصِل سَبْعُمِائَةٍ وَسَبْعَةً، فَأَلْفَا خَمْسَةٌ وَأَرْبَعُونَ دَرَجَةً.",
+    "voice_en": "Cosine alpha equals 0.707, so alpha is 45 degrees.",
+    "caption_ar": "α = 45°",
+    "caption_en": "α = 45°",
+    "source_ids": [
+     "tm/out/3017/chapter_09/practice.json#p_r02"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-04",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0116",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0118",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0119",
+   "tm/out/3017/chapter_09/practice.json#p_r02"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Vmax = 220*sqrt(2) is about 311.13",
+    "lhs": "220*sqrt(2)",
+    "rhs": "311.13",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.01
+   },
+   {
+    "claim_en": "1 + cos 60 degrees = 1.5",
+    "lhs": "1+cos(pi/3)",
+    "rhs": "Rational(3,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Mixed bridge: 311.13*1.5/pi is about 148.55",
+    "lhs": "311.13*Rational(3,2)/pi",
+    "rhs": "148.55",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.01
+   },
+   {
+    "claim_en": "Imoy = 148.55/50 is about 2.97",
+    "lhs": "148.55/50",
+    "rhs": "2.97",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005
+   },
+   {
+    "claim_en": "Conduction angle: alpha + beta = pi with beta = pi - alpha",
+    "lhs": "alpha + (pi - alpha)",
+    "rhs": "pi",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The one-thyristor formula (over 2 pi) is NOT the mixed-bridge formula (over pi)",
+    "lhs": "Vmax*(1+cos(a))/(2*pi)",
+    "rhs": "Vmax*(1+cos(a))/pi",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2026: VRchmoy = 47 x 1.8 = 84.6 V",
+    "lhs": "47*Rational(9,5)",
+    "rhs": "84.6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.0001
+   },
+   {
+    "claim_en": "Bac 2026: cos alpha = 84.6*2*pi/(220*sqrt(2)) - 1 is about 0.707",
+    "lhs": "84.6*2*pi/(220*sqrt(2)) - 1",
+    "rhs": "0.707",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.003
+   },
+   {
+    "claim_en": "cos 45 degrees is about 0.707",
+    "lhs": "cos(pi/4)",
+    "rhs": "0.707",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.001
+   }
+  ],
+  "not_sourced": [
+   "Reading cos aloud as «جيب تمام» is a pronunciation choice, not a pack fact."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 8 bac_paper.exam_sheet.header 72 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 159,
+  "est_seconds": 69,
+  "declared_seconds": 82,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Vmax = 220*sqrt(2) is about 311.13",
+    "lhs": "220*sqrt(2)",
+    "rhs": "311.13",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.01,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.01 (|diff| = 0.00302)",
+     "lhs": "220*sqrt(2)",
+     "rhs": "311.130000000000"
+    }
+   },
+   {
+    "claim_en": "1 + cos 60 degrees = 1.5",
+    "lhs": "1+cos(pi/3)",
+    "rhs": "Rational(3,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3/2",
+     "rhs": "3/2"
+    }
+   },
+   {
+    "claim_en": "Mixed bridge: 311.13*1.5/pi is about 148.55",
+    "lhs": "311.13*Rational(3,2)/pi",
+    "rhs": "148.55",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.01,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.01 (|diff| = 0.00363)",
+     "lhs": "466.695/pi",
+     "rhs": "148.550000000000"
+    }
+   },
+   {
+    "claim_en": "Imoy = 148.55/50 is about 2.97",
+    "lhs": "148.55/50",
+    "rhs": "2.97",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.005 (|diff| = 0.001)",
+     "lhs": "2.97100000000000",
+     "rhs": "2.97000000000000"
+    }
+   },
+   {
+    "claim_en": "Conduction angle: alpha + beta = pi with beta = pi - alpha",
+    "lhs": "alpha + (pi - alpha)",
+    "rhs": "pi",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "pi",
+     "rhs": "pi"
+    }
+   },
+   {
+    "claim_en": "The one-thyristor formula (over 2 pi) is NOT the mixed-bridge formula (over pi)",
+    "lhs": "Vmax*(1+cos(a))/(2*pi)",
+    "rhs": "Vmax*(1+cos(a))/pi",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "Vmax*(cos(a) + 1)/(2*pi)",
+     "rhs": "Vmax*(cos(a) + 1)/pi"
+    }
+   },
+   {
+    "claim_en": "Bac 2026: VRchmoy = 47 x 1.8 = 84.6 V",
+    "lhs": "47*Rational(9,5)",
+    "rhs": "84.6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.0001,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.0001 (|diff| = 0)",
+     "lhs": "423/5",
+     "rhs": "84.6000000000000"
+    }
+   },
+   {
+    "claim_en": "Bac 2026: cos alpha = 84.6*2*pi/(220*sqrt(2)) - 1 is about 0.707",
+    "lhs": "84.6*2*pi/(220*sqrt(2)) - 1",
+    "rhs": "0.707",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.003,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.003 (|diff| = 0.00149)",
+     "lhs": "-1 + 0.384545454545455*sqrt(2)*pi",
+     "rhs": "0.707000000000000"
+    }
+   },
+   {
+    "claim_en": "cos 45 degrees is about 0.707",
+    "lhs": "cos(pi/4)",
+    "rhs": "0.707",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.001,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.001 (|diff| = 0.000107)",
+     "lhs": "sqrt(2)/2",
+     "rhs": "0.707000000000000"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 5608,
+  "output_tokens": 17484,
+  "output_tokens_details": {
+   "thinking_tokens": 11821
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.09368,
+ "batch_price": true,
+ "fails": []
+}

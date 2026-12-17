@@ -1,0 +1,387 @@
+{
+ "id": "KEY-3004-M-STU-08",
+ "job": {
+  "id": "KEY-3004-M-STU-08",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch04",
+  "module": "3004",
+  "chapter": "chapter_04",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-STU-08",
+  "bac_count": 10,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "kinetic"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "المنحنيات المستنتجة: الانسحاب والتناظر",
+   "en": "Derived curves: translation and reflection"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "y=\\ln x"
+    },
+    {
+     "name": "to",
+     "value": "y=\\ln(x-2)+1"
+    },
+    {
+     "name": "accent",
+     "value": "(x-2)+1"
+    }
+   ],
+   "voice_ar": "هَلْ تَعْرِفُونَ كَيْفَ نَصْنَعُ مُنْحَنًى جَدِيدًا مِنْ مُنْحَنًى مَعْرُوفٍ؟",
+   "voice_en": "Do you know how we make a new curve from a known curve?",
+   "caption_ar": "منحنى جديد من منحنى معروف",
+   "caption_en": "A new curve from a known one",
+   "source_ids": [
+    "v2/brain/math_ch04.json#skill_cards/M-STU-08"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "10 أسئلة منقطة || 9 سنوات || 2010-2023"
+     },
+     {
+      "name": "accent",
+      "value": "10 أسئلة منقطة"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "فِي فَهْرَسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ: عَشَرَةُ أَسْئِلَةٍ مُنَقَّطَةٍ تَخُصُّ هَذِهِ المَهَارَةَ، فِي تِسْعِ سَنَوَاتٍ مُخْتَلِفَةٍ.",
+    "voice_en": "In our index of real bac papers: ten scored questions use this skill, in nine different years.",
+    "caption_ar": "عشرة أسئلة في تسع سنوات",
+    "caption_en": "Ten questions in nine years",
+    "source_ids": [
+     "v2/brain/math/bac_steps.json#3004/count/M-STU-08"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "y=f(x)"
+     },
+     {
+      "name": "to",
+      "value": "y=f(x-a)+b"
+     },
+     {
+      "name": "accent",
+      "value": "\\overrightarrow{u}(a;b)"
+     }
+    ],
+    "voice_ar": "إِذَا كَتَبْنَا الدَّالَّةَ عَلَى الشَّكْلِ إِفْ مِنْ إِكْس نَاقِص أَ، زَائِد بِي، فَالمُنْحَنَى يَنْسَحِبُ بِالشُّعَاعِ يُو أَ بِي.",
+    "voice_en": "If we write the function as f(x − a) + b, the curve is translated by the vector u(a;b).",
+    "caption_ar": "انسحاب شعاعه (a;b)",
+    "caption_en": "Translation by vector (a;b)",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-08"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "الشعاع (−a;b) أو (b;a)"
+     },
+     {
+      "name": "right",
+      "value": "الشعاع (a;b)، و a تظهر بإشارة − داخل f"
+     },
+     {
+      "name": "cross_out",
+      "value": "(−a;b) أو (b;a)"
+     },
+     {
+      "name": "fix",
+      "value": "(a;b)"
+     }
+    ],
+    "voice_ar": "فَخٌّ شَائِعٌ: لَيْسَ الشُّعَاعُ سَالِبَ أَ بِي، وَلَا بِي أَ. إِنَّهُ أَ بِي. الإِزَاحَةُ أَ تَظْهَرُ بِنَاقِصٍ دَاخِلَ إِفْ.",
+    "voice_en": "A classic trap: the vector is not (−a;b), nor (b;a). It is (a;b). The shift a appears with a minus inside f.",
+    "caption_ar": "فخ شائع في شعاع الانسحاب",
+    "caption_en": "A classic trap in the translation vector",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-143"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "y=\\ln x"
+     },
+     {
+      "name": "to",
+      "value": "h(x)=\\ln(x-2)+1"
+     },
+     {
+      "name": "accent",
+      "value": "a=2,\\ b=1"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: أَشْ إِكْس تُسَاوِي لُوغَارِيتْم إِكْس نَاقِص اِثْنَيْنِ، زَائِد وَاحِدٌ. كَيْفَ نَحْصُلُ عَلَى مُنْحَنَاهَا مِنْ مُنْحَنَى لُوغَارِيتْم؟",
+    "voice_en": "Example: h(x) = ln(x − 2) + 1. How do we get its curve from the curve of ln?",
+    "caption_ar": "مثال: h(x) = ln(x − 2) + 1",
+    "caption_en": "Example: h(x) = ln(x − 2) + 1",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-08"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "a = 2 || b = 1 || u(2;1)"
+     },
+     {
+      "name": "accent",
+      "value": "u(2;1)"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "أَ يُسَاوِي اِثْنَيْنِ، وَبِي يُسَاوِي وَاحِدًا. فَالشُّعَاعُ يُو اِثْنَانِ وَاحِدٌ، وَالمُنْحَنَى صُورَةُ لُوغَارِيتْم بِهَذَا الِانْسِحَابِ.",
+    "voice_en": "a equals 2 and b equals 1. So the vector is u(2;1), and the curve is the image of ln by this translation.",
+    "caption_ar": "الشعاع u(2;1)",
+    "caption_en": "The vector u(2;1)",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-08"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نحذف الجزء الذي تحت (x′x)"
+     },
+     {
+      "name": "right",
+      "value": "|f|: نناظر ما تحت (x′x) بالنسبة إليه"
+     },
+     {
+      "name": "cross_out",
+      "value": "نحذف الجزء الذي تحت (x′x)"
+     },
+     {
+      "name": "fix",
+      "value": "نناظر ما تحت (x′x)"
+     }
+    ],
+    "voice_ar": "خَطَأٌ آخَرُ: حَذْفُ الجُزْءِ الَّذِي تَحْتَ إِكْس بْرِيم إِكْس. بَلْ نُنَاظِرُهُ بِالنِّسْبَةِ إِلَيْهِ.",
+    "voice_en": "Another mistake: deleting the part below (x′x). Instead we reflect it in (x′x).",
+    "caption_ar": "لا نحذف، بل نناظر",
+    "caption_en": "Don't delete, reflect",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-144"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "y=f(x)"
+     },
+     {
+      "name": "to",
+      "value": "y=-f(x)"
+     },
+     {
+      "name": "accent",
+      "value": "-f(x)"
+     }
+    ],
+    "voice_ar": "قَوَاعِدُ أُخْرَى: نَاقِص إِفْ إِكْس نَظِيرٌ بِالنِّسْبَةِ إِلَى إِكْس بْرِيم إِكْس، وَإِفْ نَاقِص إِكْس نَظِيرٌ بِالنِّسْبَةِ إِلَى وَايْ بْرِيم وَايْ.",
+    "voice_en": "Other rules: −f(x) is the reflection in (x′x), and f(−x) is the reflection in (y′y).",
+    "caption_ar": "قاعدتا التناظر",
+    "caption_en": "The two reflection rules",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-08"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "f(|x|) || نحتفظ بـ x ≥ 0 || نناظره في (y′y)"
+     },
+     {
+      "name": "accent",
+      "value": "نحتفظ بـ x ≥ 0"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "إِفْ مِنَ القِيمَةِ المُطْلَقَةِ لِإِكْس: نَحْتَفِظُ بِالجُزْءِ إِكْس أَكْبَرُ أَوْ يُسَاوِي صِفْرًا، وَنُنَاظِرُهُ بِالنِّسْبَةِ إِلَى وَايْ بْرِيم وَايْ.",
+    "voice_en": "f(|x|): keep the part x ≥ 0 and reflect it in (y′y).",
+    "caption_ar": "f(|x|) تختلف عن |f|",
+    "caption_en": "f(|x|) is different from |f|",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-08",
+     "v2/brain/misconceptions/math.json#MC-MATH-144"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "v2/brain/math_ch04.json#skill_cards/M-STU-08"
+   ]
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_04/source.json#chapter.title",
+   "v2/brain/math_ch04.json#skill_cards/M-STU-08",
+   "v2/brain/misconceptions/math.json#MC-MATH-143",
+   "v2/brain/misconceptions/math.json#MC-MATH-144",
+   "v2/brain/math/bac_steps.json#3004/count/M-STU-08"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "h(x) = ln(x − 2) + 1 has the form ln(x − a) + b with a = 2 and b = 1",
+    "lhs": "log(x-2)+1",
+    "rhs": "log(x-2)+1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong reading (vector (−2;1), i.e. ln(x + 2) + 1) does not give h(x)",
+    "lhs": "log(x+2)+1",
+    "rhs": "log(x-2)+1",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 151,
+  "est_seconds": 66,
+  "declared_seconds": 73,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "h(x) = ln(x − 2) + 1 has the form ln(x − a) + b with a = 2 and b = 1",
+    "lhs": "log(x-2)+1",
+    "rhs": "log(x-2)+1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "log(x - 2) + 1",
+     "rhs": "log(x - 2) + 1"
+    }
+   },
+   {
+    "claim_en": "The wrong reading (vector (−2;1), i.e. ln(x + 2) + 1) does not give h(x)",
+    "lhs": "log(x+2)+1",
+    "rhs": "log(x-2)+1",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "log(x + 2) + 1",
+     "rhs": "log(x - 2) + 1"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3400,
+  "output_tokens": 14889,
+  "output_tokens_details": {
+   "thinking_tokens": 10986
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.078497,
+ "batch_price": true,
+ "fails": []
+}

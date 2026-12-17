@@ -1,0 +1,507 @@
+{
+ "id": "KEY-3003-C-KIN-07",
+ "job": {
+  "id": "KEY-3003-C-KIN-07",
+  "kind": "key_idea",
+  "subject": "chem",
+  "batch": "v2/chem_ch01",
+  "module": "3003",
+  "chapter": "chapter_01",
+  "also_modules": [
+   "3013"
+  ],
+  "skill": "C-KIN-07",
+  "bac_count": 45,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "kinetic"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "السرعة الحجمية",
+   "en": "Volumetric rate"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\frac{x}{t}"
+    },
+    {
+     "name": "to",
+     "value": "\\frac{1}{V}\\frac{dx}{dt}"
+    },
+    {
+     "name": "accent",
+     "value": "\\frac{1}{V}"
+    }
+   ],
+   "voice_ar": "هَلْ تَعْرِفُونَ كَيْفَ نَحْسُبُ السُّرْعَةَ الحَجْمِيَّةَ؟",
+   "voice_en": "Do you know how we calculate the volumetric rate?",
+   "caption_ar": "كيف نحسب السرعة الحجمية؟",
+   "caption_en": "How do we calculate the volumetric rate?",
+   "source_ids": [
+    "v2/brain/chem_ch01.json#skill_cards/C-KIN-07"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "ميل المماس || مقسوم على V"
+     },
+     {
+      "name": "accent",
+      "value": "مقسوم على V"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "السُّرْعَةُ الحَجْمِيَّةُ هِيَ مَيْلُ المِمَاسِ لِمُنْحَنَى إِكْس بِدَلَالَةِ الزَّمَنِ، مَقْسُومًا عَلَى حَجْمِ المَزِيجِ.",
+    "voice_en": "The volumetric rate is the slope of the tangent to the x(t) curve, divided by the volume of the mixture.",
+    "caption_ar": "ميل المماس مقسوم على الحجم",
+    "caption_en": "Tangent slope divided by the volume",
+    "source_ids": [
+     "v2/brain/chem_ch01.json#skill_cards/C-KIN-07"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3003/chapter_01/svg/fig_tangent.svg"
+     },
+     {
+      "name": "labels",
+      "value": "المماس || نقطتان بعيدتان"
+     },
+     {
+      "name": "accent_label",
+      "value": "نقطتان بعيدتان"
+     }
+    ],
+    "voice_ar": "لِنَرْسُمِ المِمَاسَ عِنْدَ لَحْظَةٍ مُعَيَّنَةٍ. نَأْخُذُ نُقْطَتَيْنِ بَعِيدَتَيْنِ عَلَى المِمَاسِ نَفْسِهِ.",
+    "voice_en": "Let's draw the tangent at a given moment. We take two far-apart points on the tangent itself.",
+    "caption_ar": "نقطتان بعيدتان على المماس",
+    "caption_en": "Two far-apart points on the tangent",
+    "source_ids": [
+     "v2/brain/chem_ch01.json#skill_cards/C-KIN-07"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "(0 ; 0) || (8 min ; 10 mmol) || V = 0,5 L"
+     },
+     {
+      "name": "accent",
+      "value": "V = 0,5 L"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "المِمَاسُ يَمُرُّ بِالنُّقْطَةِ صِفْرٍ صِفْرٍ، وَبِالنُّقْطَةِ ثَمَانِي دَقَائِقَ وَعَشَرَةِ مِيلِي مُول. وَالحَجْمُ صِفْرٌ فَاصِل خَمْسَةٌ لِتْرٍ.",
+    "voice_en": "The tangent passes through the point zero, zero, and the point eight minutes, ten millimoles. The volume is zero point five litres.",
+    "caption_ar": "معطيات المثال",
+    "caption_en": "The example's data",
+    "source_ids": [
+     "v2/brain/chem_ch01.json#skill_cards/C-KIN-07"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\frac{10}{8}"
+     },
+     {
+      "name": "to",
+      "value": "1{,}25\\ \\mathrm{mmol/min}"
+     },
+     {
+      "name": "accent",
+      "value": "1{,}25"
+     }
+    ],
+    "voice_ar": "أَوَّلًا نَحْسُبُ المَيْلَ: عَشَرَةٌ عَلَى ثَمَانِيَةٍ تُسَاوِي وَاحِدًا فَاصِل خَمْسَةً وَعِشْرِينَ مِيلِي مُول فِي الدَّقِيقَةِ.",
+    "voice_en": "First we compute the slope: ten over eight equals 1.25 millimoles per minute.",
+    "caption_ar": "أولا: حساب الميل",
+    "caption_en": "First: compute the slope",
+    "source_ids": [
+     "v2/brain/chem_ch01.json#skill_cards/C-KIN-07"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "v \\times 0{,}5 = 1{,}25"
+     },
+     {
+      "name": "term",
+      "value": "0{,}5"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "v = \\frac{1{,}25}{0{,}5} = 2{,}5"
+     }
+    ],
+    "voice_ar": "ثُمَّ نَقْسِمُ عَلَى الحَجْمِ: وَاحِدٌ فَاصِل خَمْسَةٌ وَعِشْرُونَ عَلَى صِفْرٍ فَاصِل خَمْسَةٍ يُسَاوِي اِثْنَيْنِ فَاصِل خَمْسَةً.",
+    "voice_en": "Then we divide by the volume: 1.25 over 0.5 equals 2.5.",
+    "caption_ar": "ثانيا: القسمة على الحجم",
+    "caption_en": "Second: divide by the volume",
+    "source_ids": [
+     "v2/brain/chem_ch01.json#skill_cards/C-KIN-07"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "2{,}5\\ \\mathrm{mmol\\cdot L^{-1}\\cdot min^{-1}}"
+     },
+     {
+      "name": "to",
+      "value": "2{,}5\\times 10^{-3}\\ \\mathrm{mol\\cdot L^{-1}\\cdot min^{-1}}"
+     },
+     {
+      "name": "accent",
+      "value": "10^{-3}"
+     }
+    ],
+    "voice_ar": "وَبِالمُول: اِثْنَانِ فَاصِل خَمْسَةٌ فِي عَشَرَةٍ أُسْ سَالِبِ ثَلَاثَةٍ مُول فِي اللِّتْرِ فِي الدَّقِيقَةِ.",
+    "voice_en": "In moles: 2.5 times ten to the power minus three mol per litre per minute.",
+    "caption_ar": "الجواب بالمول",
+    "caption_en": "The answer in moles",
+    "source_ids": [
+     "v2/brain/chem_ch01.json#skill_cards/C-KIN-07"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نكتب v = x/t"
+     },
+     {
+      "name": "right",
+      "value": "v = (1/V)·dx/dt"
+     },
+     {
+      "name": "cross_out",
+      "value": "x/t"
+     },
+     {
+      "name": "fix",
+      "value": "1/V"
+     }
+    ],
+    "voice_ar": "وَالخَطَأُ الشَّائِعُ أَنْ نَنْسَى القِسْمَةَ عَلَى الحَجْمِ، أَوْ نَكْتُبَ إِكْس عَلَى تِي. الحَلُّ: نَقْسِمُ مَيْلَ المِمَاسِ عَلَى حَجْمِ المَزِيجِ.",
+    "voice_en": "The common mistake: forgetting to divide by the volume, or writing x over t. The fix: divide the tangent's slope by the mixture volume.",
+    "caption_ar": "لا تنسوا القسمة على V",
+    "caption_en": "Don't forget to divide by V",
+    "source_ids": [
+     "v2/brain/misconceptions/chem.json#MC-CHEM-019"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "موجبة دائما || أعظمية عند t = 0 || ثم تتناقص"
+     },
+     {
+      "name": "accent",
+      "value": "موجبة دائما"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "وَالسُّرْعَةُ مُوجَبَةٌ دَائِمًا، وَهِيَ أَعْظَمِيَّةٌ عِنْدَ لَحْظَةِ الصِّفْرِ، ثُمَّ تَتَنَاقَصُ لِأَنَّ تَرَاكِيزَ المُتَفَاعِلَاتِ تَتَنَاقَصُ.",
+    "voice_en": "The rate is always positive, largest at the moment zero, then it decreases because reactant concentrations decrease.",
+    "caption_ar": "موجبة، أعظمية ثم تتناقص",
+    "caption_en": "Positive, largest, then decreasing",
+    "source_ids": [
+     "v2/brain/chem_ch01.json#skill_cards/C-KIN-07",
+     "v2/brain/misconceptions/chem.json#MC-CHEM-020"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "تتناقص لأن الوسيط يُستهلك"
+     },
+     {
+      "name": "right",
+      "value": "تتناقص لأن التراكيز تتناقص"
+     },
+     {
+      "name": "cross_out",
+      "value": "الوسيط يُستهلك"
+     },
+     {
+      "name": "fix",
+      "value": "التراكيز تتناقص"
+     }
+    ],
+    "voice_ar": "وَلَيْسَ السَّبَبُ اسْتِهْلَاكَ الوَسِيطِ، وَلَا ارْتِفَاعَ دَرَجَةِ الحَرَارَةِ. السَّبَبُ هُوَ تَنَاقُصُ تَرَاكِيزِ المُتَفَاعِلَاتِ.",
+    "voice_en": "The cause is not the catalyst being used up, nor the temperature rising. The cause is the decrease of reactant concentrations.",
+    "caption_ar": "السبب: تناقص التراكيز",
+    "caption_en": "The cause: concentrations decrease",
+    "source_ids": [
+     "v2/brain/misconceptions/chem.json#MC-CHEM-021"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "45 سؤالا || 17 سنة مختلفة"
+     },
+     {
+      "name": "accent",
+      "value": "45 سؤالا"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "فِي فِهْرِسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ، خَمْسَةٌ وَأَرْبَعُونَ سُؤَالًا مُنَقَّطًا يَسْتَعْمِلُ هَذِهِ المَهَارَةَ فِي سَبْعَ عَشْرَةَ سَنَةً مُخْتَلِفَةً.",
+    "voice_en": "In our index of real bac papers, 45 scored questions use this skill, in 17 different years.",
+    "caption_ar": "45 سؤالا في 17 سنة مختلفة",
+    "caption_en": "45 questions in 17 different years",
+    "source_ids": [
+     "v2/brain/chem/bac_steps.json#3003/count/C-KIN-07"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة في فهمت"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3003/chapter_01/source.json#chapter.title",
+   "v2/brain/chem_ch01.json#skill_cards/C-KIN-07",
+   "v2/brain/misconceptions/chem.json#MC-CHEM-019",
+   "v2/brain/misconceptions/chem.json#MC-CHEM-020",
+   "v2/brain/misconceptions/chem.json#MC-CHEM-021",
+   "v2/brain/chem/bac_steps.json#3003/count/C-KIN-07"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The slope 10/8 equals 5/4 (1.25 mmol/min)",
+    "lhs": "Rational(10,8)",
+    "rhs": "Rational(5,4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Dividing the slope 1.25 by V = 0.5 gives 2.5",
+    "lhs": "Rational(5,4)/Rational(1,2)",
+    "rhs": "Rational(5,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2.5 mmol per L per min equals 2.5 x 10^-3 mol per L per min",
+    "lhs": "Rational(5,2)/1000",
+    "rhs": "Rational(5,2)*Rational(1,1000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong: multiplying the slope by V (instead of dividing) does not give 2.5",
+    "lhs": "Rational(5,4)*Rational(1,2)",
+    "rhs": "Rational(5,2)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong: the slope without dividing by V is not the rate 2.5",
+    "lhs": "Rational(10,8)",
+    "rhs": "Rational(5,2)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The pack does not describe what the figure fig_tangent shows, so the two diagram labels (tangent, two far-apart points) are generic and follow the skill hint."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 161,
+  "est_seconds": 70,
+  "declared_seconds": 74,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The slope 10/8 equals 5/4 (1.25 mmol/min)",
+    "lhs": "Rational(10,8)",
+    "rhs": "Rational(5,4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5/4",
+     "rhs": "5/4"
+    }
+   },
+   {
+    "claim_en": "Dividing the slope 1.25 by V = 0.5 gives 2.5",
+    "lhs": "Rational(5,4)/Rational(1,2)",
+    "rhs": "Rational(5,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5/2",
+     "rhs": "5/2"
+    }
+   },
+   {
+    "claim_en": "2.5 mmol per L per min equals 2.5 x 10^-3 mol per L per min",
+    "lhs": "Rational(5,2)/1000",
+    "rhs": "Rational(5,2)*Rational(1,1000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/400",
+     "rhs": "1/400"
+    }
+   },
+   {
+    "claim_en": "Wrong: multiplying the slope by V (instead of dividing) does not give 2.5",
+    "lhs": "Rational(5,4)*Rational(1,2)",
+    "rhs": "Rational(5,2)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 1.88)",
+     "lhs": "5/8",
+     "rhs": "5/2"
+    }
+   },
+   {
+    "claim_en": "Wrong: the slope without dividing by V is not the rate 2.5",
+    "lhs": "Rational(10,8)",
+    "rhs": "Rational(5,2)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 1.25)",
+     "lhs": "5/4",
+     "rhs": "5/2"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3673,
+  "output_tokens": 13791,
+  "output_tokens_details": {
+   "thinking_tokens": 8816
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.07328,
+ "batch_price": true
+}

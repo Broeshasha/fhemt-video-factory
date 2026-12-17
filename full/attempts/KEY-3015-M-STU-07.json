@@ -1,0 +1,544 @@
+{
+ "id": "KEY-3015-M-STU-07",
+ "job": {
+  "id": "KEY-3015-M-STU-07",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch04",
+  "module": "3015",
+  "chapter": "chapter_04",
+  "also_modules": [],
+  "skill": "M-STU-07",
+  "bac_count": 3,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "التناظر والشفعية في دراسة الدوال",
+   "en": "Symmetry and parity in function study"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "المركز (2a;2b)"
+    },
+    {
+     "name": "right",
+     "value": "المركز ω(a;b)"
+    },
+    {
+     "name": "cross_out",
+     "value": "(2a;2b)"
+    },
+    {
+     "name": "fix",
+     "value": "ω(a;b)"
+    }
+   ],
+   "voice_ar": "مَرْكَزُ التَّنَاظُرِ: هَلْ هُوَ ضِعْفُ أَ وَضِعْفُ بِي؟ لَا! لِنَرَ الصَّحِيحَ.",
+   "voice_en": "The centre of symmetry: is it double a and double b? No! Let's see the correct one.",
+   "caption_ar": "فخ شائع في مركز التناظر",
+   "caption_en": "A classic trap with the centre of symmetry",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-140"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f(2a-x)+f(x)=2b"
+     },
+     {
+      "name": "to",
+      "value": "\\omega(a;b)"
+     },
+     {
+      "name": "accent",
+      "value": "\\omega(a;b)"
+     }
+    ],
+    "voice_ar": "إِذَا كَانَ إِفْ ضِعْفِ أَ نَاقِصَ إِكْس زَائِدَ إِفْ إِكْس يُسَاوِي ضِعْفَ بِي، فَخُذُوا نِصْفَ العَدَدَيْنِ: أُومِيغَا أَ بِي.",
+    "voice_en": "If f(2a − x) + f(x) equals double b, take half of both numbers: ω(a;b).",
+    "caption_ar": "نصف العددين يعطي المركز",
+    "caption_en": "Half of both numbers gives the centre",
+    "source_ids": [
+     "tm/brain/tm_ch04.json#skill_cards/M-STU-07",
+     "tm/brain/misconceptions/math.json#MC-MATH-140"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.graph_draw",
+    "params": [
+     {
+      "name": "curve",
+      "value": "\\frac{x+1}{x-1}"
+     },
+     {
+      "name": "x_min",
+      "value": "-3"
+     },
+     {
+      "name": "x_max",
+      "value": "5"
+     },
+     {
+      "name": "marks",
+      "value": "ω(1;1)"
+     },
+     {
+      "name": "accent",
+      "value": "مركز التناظر ω(1;1)"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: إِفْ إِكْس يُسَاوِي إِكْس زَائِدَ وَاحِدٍ عَلَى إِكْس نَاقِصَ وَاحِدٍ. بَيِّنُوا أَنَّ أُومِيغَا وَاحِدٌ وَاحِدٌ مَرْكَزُ تَنَاظُرٍ.",
+    "voice_en": "Example: f(x) = (x + 1)/(x − 1). Show that ω(1;1) is a centre of symmetry.",
+    "caption_ar": "مثال: بيّنوا أن ω(1;1) مركز تناظر",
+    "caption_en": "Example: show ω(1;1) is a centre",
+    "source_ids": [
+     "tm/brain/tm_ch04.json#skill_cards/M-STU-07"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f(2-x)=\\frac{3-x}{1-x}"
+     },
+     {
+      "name": "to",
+      "value": "f(2-x)=\\frac{x-3}{x-1}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{x-3}{x-1}"
+     }
+    ],
+    "voice_ar": "نَحْسُبُ إِفْ اِثْنَيْنِ نَاقِصَ إِكْس: ثَلَاثَةٌ نَاقِصَ إِكْس عَلَى وَاحِدٍ نَاقِصَ إِكْس، ثُمَّ إِكْس نَاقِصَ ثَلَاثَةٍ عَلَى إِكْس نَاقِصَ وَاحِدٍ.",
+    "voice_en": "We compute f(2 − x): (3 − x)/(1 − x), then (x − 3)/(x − 1).",
+    "caption_ar": "نحسب f(2 − x)",
+    "caption_en": "We compute f(2 − x)",
+    "source_ids": [
+     "tm/brain/tm_ch04.json#skill_cards/M-STU-07"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\frac{x-3+x+1}{x-1}=\\frac{2(x-1)}{x-1}"
+     },
+     {
+      "name": "cancel",
+      "value": "x-1 || x-1"
+     },
+     {
+      "name": "result",
+      "value": "2"
+     }
+    ],
+    "voice_ar": "نَجْمَعُ إِفْ اِثْنَيْنِ نَاقِصَ إِكْس وَإِفْ إِكْس: البَسْطُ اِثْنَانِ فِي إِكْس نَاقِصَ وَاحِدٍ. نَحْذِفُ المُشْتَرَكَ فَيَبْقَى اِثْنَانِ.",
+    "voice_en": "We add f(2 − x) and f(x): the numerator is 2 times (x − 1). We cancel the common factor and 2 remains.",
+    "caption_ar": "نحذف العامل المشترك فيبقى 2",
+    "caption_en": "Cancel the common factor, 2 remains",
+    "source_ids": [
+     "tm/brain/tm_ch04.json#skill_cards/M-STU-07"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f(2-x)+f(x)=2\\times 1"
+     },
+     {
+      "name": "to",
+      "value": "\\omega(1;1)"
+     },
+     {
+      "name": "accent",
+      "value": "\\omega(1;1)"
+     }
+    ],
+    "voice_ar": "المَجْمُوعُ يُسَاوِي اِثْنَيْنِ، وَهُوَ ضِعْفُ وَاحِدٍ. إِذَنْ أُومِيغَا وَاحِدٌ وَاحِدٌ مَرْكَزُ تَنَاظُرٍ.",
+    "voice_en": "The sum equals 2, which is double 1. So ω(1;1) is a centre of symmetry.",
+    "caption_ar": "إذن ω(1;1) مركز تناظر",
+    "caption_en": "So ω(1;1) is a centre of symmetry",
+    "source_ids": [
+     "tm/brain/tm_ch04.json#skill_cards/M-STU-07"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "زوجية ⇒ مركز O"
+     },
+     {
+      "name": "right",
+      "value": "زوجية ⇒ محور (y′y)"
+     },
+     {
+      "name": "cross_out",
+      "value": "مركز O"
+     },
+     {
+      "name": "fix",
+      "value": "محور (y′y)"
+     }
+    ],
+    "voice_ar": "لَا تَخْلِطُوا بَيْنَ الزَّوْجِيَّةِ وَالفَرْدِيَّةِ. الزَّوْجِيَّةُ: مِحْوَرُ التَّرَاتِيبِ مِحْوَرُ تَنَاظُرٍ. الفَرْدِيَّةُ: المَبْدَأُ مَرْكَزُ تَنَاظُرٍ.",
+    "voice_en": "Don't mix up even and odd. Even: the y-axis is an axis of symmetry. Odd: the origin is a centre of symmetry.",
+    "caption_ar": "زوجية: محور. فردية: مركز",
+    "caption_en": "Even: axis. Odd: centre",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-141"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2021 - دورة جوان - تقني رياضي - التمرين 4"
+     },
+     {
+      "name": "question",
+      "value": "الدالة h معرّفة على ℝ* بـ: h(x) = |x| + 2 − (3 + ln(x²))/|x|. بيّن أن h زوجية."
+     }
+    ],
+    "voice_ar": "الآنَ سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، دَوْرَةِ جُوَانَ أَلْفَيْنِ وَوَاحِدٍ وَعِشْرِينَ: بَيِّنُوا أَنَّ الدَّالَّةَ المُعْطَاةَ زَوْجِيَّةٌ.",
+    "voice_en": "Now a real bac question, June session 2021: show that the given function is even.",
+    "caption_ar": "سؤال حقيقي من البكالوريا 2021",
+    "caption_en": "A real bac question, 2021",
+    "source_ids": [
+     "tm/out/3015/chapter_04/practice.json#tp_10"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "h(-x)=|x|+2-\\frac{3+\\ln(x^2)}{|x|}"
+     },
+     {
+      "name": "to",
+      "value": "h(-x)=h(x)"
+     },
+     {
+      "name": "accent",
+      "value": "h(-x)=h(x)"
+     }
+    ],
+    "voice_ar": "القِيمَةُ المُطْلَقَةُ لِسَالِبِ إِكْس هِيَ القِيمَةُ المُطْلَقَةُ لِإِكْس، وَمُرَبَّعُ سَالِبِ إِكْس هُوَ مُرَبَّعُ إِكْس. إِذَنِ الدَّالَّةُ زَوْجِيَّةٌ.",
+    "voice_en": "The absolute value of −x is that of x, and the square of −x is the square of x. So the function is even.",
+    "caption_ar": "h(−x) = h(x): زوجية",
+    "caption_en": "h(−x) = h(x): even",
+    "source_ids": [
+     "tm/out/3015/chapter_04/practice.json#tp_10"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال 6أ (الجزء الثاني)"
+     },
+     {
+      "name": "points",
+      "value": "0.25"
+     }
+    ],
+    "voice_ar": "نُقْطَتُهُ صِفْر فَاصِل خَمْسَةٌ وَعِشْرُونَ. وَفِكْرَةُ الزَّوْجِيَّةِ تَكْفِي لِحَلِّهِ.",
+    "voice_en": "Its mark is 0.25. And the idea of parity is enough to solve it.",
+    "caption_ar": "نقطة هذا الجزء: 0.25",
+    "caption_en": "This part is worth 0.25",
+    "source_ids": [
+     "tm/out/3015/chapter_04/practice.json#tp_10"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/tm_ch04.json#skill_cards/M-STU-07",
+   "tm/brain/misconceptions/math.json#MC-MATH-140",
+   "tm/brain/misconceptions/math.json#MC-MATH-141",
+   "tm/out/3015/chapter_04/practice.json#tp_10"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "f(2-x) for f(x)=(x+1)/(x-1) equals (3-x)/(1-x)",
+    "lhs": "((2-x)+1)/((2-x)-1)",
+    "rhs": "(3-x)/(1-x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(3-x)/(1-x) = (x-3)/(x-1)",
+    "lhs": "(3-x)/(1-x)",
+    "rhs": "(x-3)/(x-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "f(2-x)+f(x) = (x-3+x+1)/(x-1)",
+    "lhs": "(x-3)/(x-1)+(x+1)/(x-1)",
+    "rhs": "(x-3+x+1)/(x-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(x-3+x+1)/(x-1) simplifies to 2",
+    "lhs": "(x-3+x+1)/(x-1)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2 = 2 x 1, so a = b = 1",
+    "lhs": "2",
+    "rhs": "2*1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Halving 2b gives b (centre is (a;b))",
+    "lhs": "2*b/2",
+    "rhs": "b",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong reading: taking 2b as the ordinate of the centre is not equal to b",
+    "lhs": "2*b",
+    "rhs": "b",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "h(-x) = h(x) for h(x)=|x|+2-(3+ln(x^2))/|x|",
+    "lhs": "Abs(-x)+2-(3+log((-x)**2))/Abs(-x)",
+    "rhs": "Abs(x)+2-(3+log(x**2))/Abs(x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The Arabic voice terms «مِحْوَرُ التَّرَاتِيبِ» (for the y-axis) and «المَبْدَأُ» (for the origin O) are not in the pronunciation file; the letter h is avoided in the voice.",
+   "Reading «II» in the question number II6a as «الجزء الثاني» (part two) follows the English title of the pack."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 7 bac_paper.exam_sheet.header 52 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 159,
+  "est_seconds": 69,
+  "declared_seconds": 82,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "f(2-x) for f(x)=(x+1)/(x-1) equals (3-x)/(1-x)",
+    "lhs": "((2-x)+1)/((2-x)-1)",
+    "rhs": "(3-x)/(1-x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(3 - x)/(1 - x)",
+     "rhs": "(3 - x)/(1 - x)"
+    }
+   },
+   {
+    "claim_en": "(3-x)/(1-x) = (x-3)/(x-1)",
+    "lhs": "(3-x)/(1-x)",
+    "rhs": "(x-3)/(x-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(3 - x)/(1 - x)",
+     "rhs": "(x - 3)/(x - 1)"
+    }
+   },
+   {
+    "claim_en": "f(2-x)+f(x) = (x-3+x+1)/(x-1)",
+    "lhs": "(x-3)/(x-1)+(x+1)/(x-1)",
+    "rhs": "(x-3+x+1)/(x-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(x - 3)/(x - 1) + (x + 1)/(x - 1)",
+     "rhs": "(2*x - 2)/(x - 1)"
+    }
+   },
+   {
+    "claim_en": "(x-3+x+1)/(x-1) simplifies to 2",
+    "lhs": "(x-3+x+1)/(x-1)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(2*x - 2)/(x - 1)",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "2 = 2 x 1, so a = b = 1",
+    "lhs": "2",
+    "rhs": "2*1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "Halving 2b gives b (centre is (a;b))",
+    "lhs": "2*b/2",
+    "rhs": "b",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "b",
+     "rhs": "b"
+    }
+   },
+   {
+    "claim_en": "Wrong reading: taking 2b as the ordinate of the centre is not equal to b",
+    "lhs": "2*b",
+    "rhs": "b",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "2*b",
+     "rhs": "b"
+    }
+   },
+   {
+    "claim_en": "h(-x) = h(x) for h(x)=|x|+2-(3+ln(x^2))/|x|",
+    "lhs": "Abs(-x)+2-(3+log((-x)**2))/Abs(-x)",
+    "rhs": "Abs(x)+2-(3+log(x**2))/Abs(x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-(log(x**2) + 3)/Abs(x) + Abs(x) + 2",
+     "rhs": "-(log(x**2) + 3)/Abs(x) + Abs(x) + 2"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4083,
+  "output_tokens": 21773,
+  "output_tokens_details": {
+   "thinking_tokens": 16814
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.1136,
+ "batch_price": true,
+ "fails": []
+}

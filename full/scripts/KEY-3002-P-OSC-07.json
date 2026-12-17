@@ -1,0 +1,370 @@
+{
+ "id": "KEY-3002-P-OSC-07",
+ "job": {
+  "id": "KEY-3002-P-OSC-07",
+  "kind": "key_idea",
+  "subject": "phy",
+  "batch": "v2/phy_ch04",
+  "module": "3002",
+  "chapter": "chapter_04",
+  "also_modules": [
+   "3012"
+  ],
+  "skill": "P-OSC-07",
+  "bac_count": 3,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "whiteboard"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "الدارة RLC الحرة: كيف نقرأ شبه الدور؟",
+   "en": "Free RLC circuit: how do we read the pseudo-period?"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "whiteboard"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "T = ?"
+    },
+    {
+     "name": "to",
+     "value": "T = \\frac{\\Delta t}{n}"
+    },
+    {
+     "name": "accent",
+     "value": "\\frac{\\Delta t}{n}"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَقْرَأُ شِبْهَ الدَّوْرِ مِنَ البَيَانِ؟",
+   "voice_en": "How do we read the pseudo-period from the graph?",
+   "caption_ar": "كيف نقرأ شبه الدور؟",
+   "caption_en": "How do we read the pseudo-period?",
+   "source_ids": [
+    "v2/brain/phy_ch04.json#skill_cards/P-OSC-07"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3002/chapter_04/svg/ch04_rlc_circuit.svg"
+     },
+     {
+      "name": "caption",
+      "value": "مكثفة ووشيعة ومقاومة"
+     }
+    ],
+    "voice_ar": "مُكَثِّفَةٌ مَشْحُونَةٌ تَتَفَرَّغُ فِي وَشِيعَةٍ وَمُقَاوِمَةٍ، دُونَ مُوَلِّدٍ. هَذِهِ هِيَ الدَّارَةُ إِرْ إِلْ سِي الحُرَّةُ.",
+    "voice_en": "A charged capacitor discharges through a coil and a resistor, with no generator. This is the free RLC circuit.",
+    "caption_ar": "مكثفة تتفرغ دون مولد",
+    "caption_en": "A capacitor discharges, no generator",
+    "source_ids": [
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-07"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "دون مولد: اهتزازات حرة"
+     },
+     {
+      "name": "highlight",
+      "value": "اهتزازات حرة"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "دُونَ مُحَرِّضٍ خَارِجِيٍّ، تَكُونُ الِاهْتِزَازَاتُ حُرَّةً. القَسْرِيَّةُ تَحْتَاجُ هَزَّازًا يَفْرِضُ تَوَاتُرَهُ.",
+    "voice_en": "With no outside exciter, the oscillations are free. Forced ones need an exciter that imposes its frequency.",
+    "caption_ar": "دون محرض خارجي: حرة",
+    "caption_en": "No outside exciter: free",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-140"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3002/chapter_04/svg/ch04_regimes.svg"
+     },
+     {
+      "name": "labels",
+      "value": "دوري || شبه دوري || لادوري"
+     },
+     {
+      "name": "accent_label",
+      "value": "شبه دوري"
+     }
+    ],
+    "voice_ar": "إِذَا أُهْمِلَتِ المُقَاوِمَةُ فَالنِّظَامُ دَوْرِيٌّ. وَإِذَا كَانَتْ صَغِيرَةً فَهُوَ شِبْهُ دَوْرِيٍّ. وَإِذَا كَانَتْ كَبِيرَةً فَهُوَ لَادَوْرِيٌّ.",
+    "voice_en": "If the resistance is negligible, the regime is periodic. If it is small, it is pseudo-periodic. If it is large, it is aperiodic.",
+    "caption_ar": "ثلاثة أنظمة حسب المقاومة",
+    "caption_en": "Three regimes depending on R",
+    "source_ids": [
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-07"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3002/chapter_04/svg/ch04_damping.svg"
+     },
+     {
+      "name": "caption",
+      "value": "السعة تتناقص بفعل جول"
+     }
+    ],
+    "voice_ar": "السَّعَةُ تَتَنَاقَصُ بِفِعْلِ جُولْ. نَقْرَأُ شِبْهَ الدَّوْرِ بَيْنَ قِمَّتَيْنِ مُتَتَالِيَتَيْنِ، أَوْ نَسْتَعْمِلُ القَانُونَ.",
+    "voice_en": "The amplitude decreases because of the Joule effect. We read the pseudo-period between two consecutive peaks, or use the formula.",
+    "caption_ar": "شبه الدور بين قمتين",
+    "caption_en": "Pseudo-period between two peaks",
+    "source_ids": [
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-07"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "T = \\frac{\\Delta t}{n}"
+     },
+     {
+      "name": "to",
+      "value": "T = \\frac{6.3}{3}"
+     },
+     {
+      "name": "accent",
+      "value": "2.1"
+     }
+    ],
+    "voice_ar": "لِنَحْسُبْ شِبْهَ الدَّوْرِ. نَقْرَأُ ثَلَاثَةَ أَشْبَاهِ أَدْوَارٍ تَمْتَدُّ عَلَى سِتَّةٍ فَاصِل ثَلَاثَةٍ مِيلِي ثَانِيَةٍ.",
+    "voice_en": "Let's compute the pseudo-period. We read 3 pseudo-periods spanning 6.3 ms.",
+    "caption_ar": "ثلاثة أشباه أدوار",
+    "caption_en": "Three pseudo-periods",
+    "source_ids": [
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-07"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "شبه الدور T = 2.1 ms"
+     },
+     {
+      "name": "highlight",
+      "value": "2.1 ms"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "نَقْسِمُ سِتَّةً فَاصِل ثَلَاثَةً عَلَى ثَلَاثَةٍ. فَيَكُونُ شِبْهُ الدَّوْرِ اثْنَانِ فَاصِل وَاحِدٌ مِيلِي ثَانِيَةٍ.",
+    "voice_en": "We divide 6.3 by 3. So the pseudo-period is 2.1 ms.",
+    "caption_ar": "النتيجة: شبه الدور",
+    "caption_en": "Result: the pseudo-period",
+    "source_ids": [
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-07"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "الطاقة محفوظة في الدارة"
+     },
+     {
+      "name": "right",
+      "value": "الطاقة تتناقص بفعل جول"
+     },
+     {
+      "name": "cross_out",
+      "value": "محفوظة"
+     },
+     {
+      "name": "fix",
+      "value": "تتناقص بفعل جول"
+     }
+    ],
+    "voice_ar": "وَانْتَبِهُوا لِفَخٍّ كَلَاسِيكِيٍّ: ظَنُّ أَنَّ الطَّاقَةَ مَحْفُوظَةٌ. المُقَاوِمَةُ تُحَوِّلُ الطَّاقَةَ إِلَى حَرَارَةٍ بِفِعْلِ جُولْ، فَتَتَنَاقَصُ الطَّاقَةُ الكُلِّيَّةُ.",
+    "voice_en": "Watch out for a classic trap: thinking the energy is conserved. The resistance turns energy into heat (Joule effect), so the total energy decreases.",
+    "caption_ar": "فخ كلاسيكي: الطاقة",
+    "caption_en": "A classic trap: energy",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-139"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "قس عدة أشباه أدوار ثم اقسم على عددها"
+     },
+     {
+      "name": "highlight",
+      "value": "اقسم على عددها"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: قِيسُوا عِدَّةَ أَشْبَاهِ أَدْوَارٍ، ثُمَّ اقْسِمُوا عَلَى عَدَدِهَا.",
+    "voice_en": "Remember: measure several pseudo-periods, then divide by their number.",
+    "caption_ar": "اقسموا على عددها",
+    "caption_en": "Divide by their number",
+    "source_ids": [
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-07"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3002/chapter_04/svg/ch04_bac2019_uc.svg"
+     },
+     {
+      "name": "caption",
+      "value": "بيان من البكالوريا"
+     }
+    ],
+    "voice_ar": "فِي فَهْرَسِ أَسْئِلَةِ البَكَالُورْيَا الحَقِيقِيَّةِ: ثَلَاثَةُ أَسْئِلَةٍ مُنَقَّطَةٍ لِهَذِهِ المَهَارَةِ، مِنْ أَلْفَيْنِ وَسَبْعَةَ عَشَرَ إِلَى أَلْفَيْنِ وَتِسْعَةَ عَشَرَ.",
+    "voice_en": "In our index of real bac questions: 3 scored questions use this skill, from 2017 to 2019.",
+    "caption_ar": "ثلاثة أسئلة منقطة في الفهرس",
+    "caption_en": "3 scored questions in the index",
+    "source_ids": [
+     "v2/brain/phy/bac_steps.json#3002/count/P-OSC-07"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3002/chapter_04/source.json#chapter.title",
+   "v2/brain/phy_ch04.json#skill_cards/P-OSC-07",
+   "v2/brain/misconceptions/phy.json#MC-PHY-139",
+   "v2/brain/misconceptions/phy.json#MC-PHY-140",
+   "v2/brain/phy/bac_steps.json#3002/count/P-OSC-07"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "T = 6.3/3 = 2.1 ms (3 pseudo-periods last 6.3 ms)",
+    "lhs": "Rational(63,10)/Integer(3)",
+    "rhs": "Rational(21,10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 140,
+  "est_seconds": 61,
+  "declared_seconds": 68,
+  "styles_used": [
+   "math_motion",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "T = 6.3/3 = 2.1 ms (3 pseudo-periods last 6.3 ms)",
+    "lhs": "Rational(63,10)/Integer(3)",
+    "rhs": "Rational(21,10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "21/10",
+     "rhs": "21/10"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2611,
+  "output_tokens": 10752,
+  "output_tokens_details": {
+   "thinking_tokens": 6666
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.057023,
+ "batch_price": true
+}

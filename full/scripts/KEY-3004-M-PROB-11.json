@@ -1,0 +1,501 @@
+{
+ "id": "KEY-3004-M-PROB-11",
+ "job": {
+  "id": "KEY-3004-M-PROB-11",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_prob",
+  "module": "3004",
+  "chapter": "chapter_07",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-PROB-11",
+  "bac_count": 0,
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "math_motion"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "القوانين المستمرة: الاحتمال مساحة",
+   "en": "Continuous laws: probability is an area"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "P(X > t) = 1 − e^(−λt)"
+    },
+    {
+     "name": "right",
+     "value": "P(X > t) = e^(−λt)"
+    },
+    {
+     "name": "cross_out",
+     "value": "1 − e^(−λt)"
+    },
+    {
+     "name": "fix",
+     "value": "e^(−λt)"
+    }
+   ],
+   "voice_ar": "فِي القَانُونِ الأُسِّيِّ، هُنَاكَ فَخٌّ كَلَاسِيكِيٌّ. لِنَرَ الصَّحِيحَ.",
+   "voice_en": "In the exponential law, there is a classic trap. Let's see the right one.",
+   "caption_ar": "فخ كلاسيكي في القانون الأسي",
+   "caption_en": "A classic trap in the exponential law",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-234"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 9,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "الاحتمال = المساحة تحت منحنى الكثافة"
+     },
+     {
+      "name": "highlight",
+      "value": "المساحة"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "الفِكْرَةُ الأَسَاسِيَّةُ: الِاحْتِمَالُ هُوَ مِسَاحَةٌ تَحْتَ مُنْحَنَى الكَثَافَةِ. وَالمِسَاحَةُ الكُلِّيَّةُ تُسَاوِي وَاحِدًا. لِنَرَ ذَلِكَ خُطْوَةً خُطْوَةً.",
+    "voice_en": "The key idea: probability is an area under the density curve. The total area equals one. Let's see it step by step.",
+    "caption_ar": "الاحتمال = مساحة",
+    "caption_en": "Probability = area",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-11"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "P(c \\le X \\le d)"
+     },
+     {
+      "name": "to",
+      "value": "\\int_{c}^{d} f(x)\\,dx"
+     },
+     {
+      "name": "accent",
+      "value": "\\int_{c}^{d} f(x)\\,dx"
+     }
+    ],
+    "voice_ar": "احْتِمَالُ أَنْ يَقَعَ إِكْس بَيْنَ سِي وَدِي، هُوَ تَكَامُلُ الكَثَافَةِ إِفْ مِنْ سِي إِلَى دِي.",
+    "voice_en": "The probability that X falls between c and d is the integral of the density f from c to d.",
+    "caption_ar": "الاحتمال = تكامل الكثافة",
+    "caption_en": "Probability = integral of the density",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-11"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "P(X = c) > 0"
+     },
+     {
+      "name": "right",
+      "value": "P(X = c) = 0"
+     },
+     {
+      "name": "cross_out",
+      "value": "> 0"
+     },
+     {
+      "name": "fix",
+      "value": "= 0"
+     }
+    ],
+    "voice_ar": "انْتَبِهُوا: نُقْطَةٌ وَاحِدَةٌ لَا مِسَاحَةَ لَهَا. فَاحْتِمَالُ إِكْس يُسَاوِي سِي هُوَ صِفْرٌ، وَلَيْسَ أَكْبَرَ مِنْ صِفْرٍ.",
+    "voice_en": "Careful: a single point has no area. So the probability that X equals c is zero, not greater than zero.",
+    "caption_ar": "نقطة واحدة: احتمالها صفر",
+    "caption_en": "A single point: probability zero",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-233"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f(x) = \\frac{1}{b-a}"
+     },
+     {
+      "name": "to",
+      "value": "P(c \\le X \\le d) = \\frac{d-c}{b-a}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{d-c}{b-a}"
+     }
+    ],
+    "voice_ar": "فِي القَانُونِ المُنْتَظِمِ مِنْ أَ إِلَى بِي، الكَثَافَةُ وَاحِدٌ عَلَى بِي نَاقِصُ أَ.",
+    "voice_en": "In the uniform law from a to b, the density is one over b minus a.",
+    "caption_ar": "القانون المنتظم: 1/(b − a)",
+    "caption_en": "Uniform law: 1/(b − a)",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-11",
+     "v2/brain/misconceptions/math.json#MC-MATH-235"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "مدة حياة جهاز Y قانونها أسي، λ = 0,02. احسب P(Y > 100)"
+     },
+     {
+      "name": "highlight",
+      "value": "P(Y > 100)"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "مُدَّةُ حَيَاةِ جِهَازٍ، قَانُونُهَا أُسِّيٌّ، وَلَامْدَا صِفْرٌ فَاصِلٌ صِفْرٌ اثْنَانِ. مَا احْتِمَالُ أَنْ تَزِيدَ المُدَّةُ عَلَى مِائَةِ يَوْمٍ؟",
+    "voice_en": "The lifetime of a device follows an exponential law, and lambda is 0.02. What is the probability that the lifetime exceeds one hundred days?",
+    "caption_ar": "مثال: احسب P(Y > 100)",
+    "caption_en": "Example: compute P(Y > 100)",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-11"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "P(Y > t) = e^{-\\lambda t}"
+     },
+     {
+      "name": "to",
+      "value": "P(Y > 100) = e^{-0{,}02 \\times 100}"
+     },
+     {
+      "name": "accent",
+      "value": "0{,}02 \\times 100"
+     }
+    ],
+    "voice_ar": "نَكْتُبُ القَانُونَ: احْتِمَالُ أَنْ تَزِيدَ المُدَّةُ عَلَى تِي هُوَ إِ أُسْ سَالِبِ لَامْدَا تِي. ثُمَّ نُعَوِّضُ بِالأَرْقَامِ.",
+    "voice_en": "We write the law: the probability that the lifetime exceeds t is e to the minus lambda t. Then we substitute the numbers.",
+    "caption_ar": "نكتب القانون ثم نعوّض",
+    "caption_en": "Write the law, then substitute",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-11"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "λt = 0,02 × 100 = 2، إذن P(Y > 100) = e^(−2) ≈ 0,135"
+     },
+     {
+      "name": "highlight",
+      "value": "≈ 0,135"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "لَامْدَا تِي يُسَاوِي اثْنَيْنِ. إِذَنِ الِاحْتِمَالُ إِ أُسْ سَالِبِ اثْنَيْنِ، أَيْ نَحْوُ صِفْرٍ فَاصِلٍ مِائَةٍ وَخَمْسَةٍ وَثَلَاثِينَ.",
+    "voice_en": "Lambda t equals two. So the probability is e to the minus two, about 0.135.",
+    "caption_ar": "النتيجة: e^(−2) ≈ 0,135",
+    "caption_en": "Result: e^(−2) ≈ 0.135",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-11"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "P(X > t) = 1 − e^(−λt)"
+     },
+     {
+      "name": "right",
+      "value": "P(X > t) = e^(−λt)"
+     },
+     {
+      "name": "cross_out",
+      "value": "1 − e^(−λt)"
+     },
+     {
+      "name": "fix",
+      "value": "e^(−λt)"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: إِ أُسْ سَالِبِ لَامْدَا تِي لِأَكْبَرَ مِنْ تِي، وَوَاحِدٌ نَاقِصُهُ لِأَصْغَرَ مِنْ تِي أَوْ يُسَاوِيهِ.",
+    "voice_en": "Remember: e to the minus lambda t is for greater than t, and one minus it is for less than or equal to t.",
+    "caption_ar": "e^(−λt) لـ X أكبر من t",
+    "caption_en": "e^(−λt) is for X greater than t",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-234"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_07/source.json#chapter.title",
+   "v2/brain/math_prob.json#skill_cards/M-PROB-11",
+   "v2/brain/misconceptions/math.json#MC-MATH-233",
+   "v2/brain/misconceptions/math.json#MC-MATH-234",
+   "v2/brain/misconceptions/math.json#MC-MATH-235"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "P(X > t) = 1 − P(X ≤ t) for the exponential law gives e^(−λt)",
+    "lhs": "exp(-lam*t)",
+    "rhs": "1-(1-exp(-lam*t))",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong version 1 − e^(−λt) is NOT equal to P(X > t) = e^(−λt)",
+    "lhs": "1-exp(-lam*t)",
+    "rhs": "exp(-lam*t)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "λt = 0.02 × 100 = 2",
+    "lhs": "Rational(2,100)*100",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "e^(−2) ≈ 0.135",
+    "lhs": "exp(-2)",
+    "rhs": "Float(0.135)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.001
+   },
+   {
+    "claim_en": "Uniform law: P(c ≤ X ≤ d) = (d − c) × 1/(b − a) = (d − c)/(b − a)",
+    "lhs": "(d-c)*(1/(b-a))",
+    "rhs": "(d-c)/(b-a)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Uniform density times the whole length b − a gives total area 1",
+    "lhs": "(b-a)*(1/(b-a))",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "A single point has zero area: the length of [c;c] times the density is 0",
+    "lhs": "(c-c)*(1/(b-a))",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac index has 0 scored questions for skill M-PROB-11 (module 3004); not used in the video, to avoid a discouraging message.",
+   "The pack has no figure suited to continuous laws (only trees and tables), so no whiteboard.diagram_draw was used."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 143,
+  "est_seconds": 62,
+  "declared_seconds": 73,
+  "styles_used": [
+   "math_motion",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "P(X > t) = 1 − P(X ≤ t) for the exponential law gives e^(−λt)",
+    "lhs": "exp(-lam*t)",
+    "rhs": "1-(1-exp(-lam*t))",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "exp(-lam*t)",
+     "rhs": "exp(-lam*t)"
+    }
+   },
+   {
+    "claim_en": "The wrong version 1 − e^(−λt) is NOT equal to P(X > t) = e^(−λt)",
+    "lhs": "1-exp(-lam*t)",
+    "rhs": "exp(-lam*t)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "1 - exp(-lam*t)",
+     "rhs": "exp(-lam*t)"
+    }
+   },
+   {
+    "claim_en": "λt = 0.02 × 100 = 2",
+    "lhs": "Rational(2,100)*100",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "e^(−2) ≈ 0.135",
+    "lhs": "exp(-2)",
+    "rhs": "Float(0.135)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.001,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.001 (|diff| = 0.000335)",
+     "lhs": "exp(-2)",
+     "rhs": "0.135000000000000"
+    }
+   },
+   {
+    "claim_en": "Uniform law: P(c ≤ X ≤ d) = (d − c) × 1/(b − a) = (d − c)/(b − a)",
+    "lhs": "(d-c)*(1/(b-a))",
+    "rhs": "(d-c)/(b-a)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(-c + d)/(-a + b)",
+     "rhs": "(-c + d)/(-a + b)"
+    }
+   },
+   {
+    "claim_en": "Uniform density times the whole length b − a gives total area 1",
+    "lhs": "(b-a)*(1/(b-a))",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "A single point has zero area: the length of [c;c] times the density is 0",
+    "lhs": "(c-c)*(1/(b-a))",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3441,
+  "output_tokens": 16212,
+  "output_tokens_details": {
+   "thinking_tokens": 11837
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.085153,
+ "batch_price": true
+}

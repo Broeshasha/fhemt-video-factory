@@ -1,0 +1,380 @@
+{
+ "id": "KEY-3004-M-CONT-01",
+ "job": {
+  "id": "KEY-3004-M-CONT-01",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch01",
+  "module": "3004",
+  "chapter": "chapter_01",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-CONT-01",
+  "bac_count": 0,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "الاستمرارية: متى تكون الدالة مستمرة عند نقطة؟",
+   "en": "Continuity: when is a function continuous at a point?"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\lim_{x \\to a} f(x)"
+    },
+    {
+     "name": "to",
+     "value": "\\lim_{x \\to a} f(x) = f(a)"
+    },
+    {
+     "name": "accent",
+     "value": "f(a)"
+    }
+   ],
+   "voice_ar": "مَتَى نَقُولُ إِنَّ الدَّالَّةَ مُسْتَمِرَّةٌ عِنْدَ نُقْطَةٍ مُعَيَّنَةٍ؟",
+   "voice_en": "When do we say that a function is continuous at a given point?",
+   "caption_ar": "متى تكون الدالة مستمرة؟",
+   "caption_en": "When is a function continuous?",
+   "source_ids": [
+    "v2/brain/math_ch01.json#skill_cards/M-CONT-01"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "math_motion.graph_draw",
+    "params": [
+     {
+      "name": "curve",
+      "value": "1 - x^2 \\ln x"
+     },
+     {
+      "name": "x_min",
+      "value": "0"
+     },
+     {
+      "name": "x_max",
+      "value": "2"
+     },
+     {
+      "name": "marks",
+      "value": "f(0) = 1"
+     },
+     {
+      "name": "accent",
+      "value": "النهاية تساوي $f(0)$"
+     }
+    ],
+    "voice_ar": "الفِكْرَةُ بَسِيطَةٌ: نَحْسِبُ النِّهَايَةَ عِنْدَ النُّقْطَةِ، ثُمَّ نُقَارِنُهَا بِقِيمَةِ الدَّالَّةِ. إِنْ تَسَاوَتَا، فَالدَّالَّةُ مُسْتَمِرَّةٌ عِنْدَ هَذِهِ النُّقْطَةِ.",
+    "voice_en": "The idea is simple: we compute the limit at the point, then compare it with the value of the function. If they are equal, the function is continuous at this point.",
+    "caption_ar": "النهاية تساوي قيمة الدالة",
+    "caption_en": "The limit equals the function's value",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-CONT-01"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2015 - جوان - شعبة الرياضيات - التمرين 4"
+     },
+     {
+      "name": "question",
+      "value": "$f(0) = 1$ ومن أجل كل $x$ من $]0;+\\infty[$ : $f(x) = 1 - x^2 \\ln x$. ادرس استمرارية $f$ عند 0 من اليمين."
+     }
+    ],
+    "voice_ar": "هَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، دَوْرَةِ جُوَانَ أَلْفَيْنِ وَخَمْسَةَ عَشَرَ، شُعْبَةِ الرِّيَاضِيَّاتِ، التَّمْرِينِ الرَّابِعِ.",
+    "voice_en": "This is a real question from the Baccalaureate, June session 2015, Mathematics stream, Exercise 4.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "v2/out/3014/chapter_01/practice.json#p_01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال 1أ"
+     },
+     {
+      "name": "points",
+      "value": "0.5"
+     }
+    ],
+    "voice_ar": "السُّؤَالُ الأَوَّلُ، الفَقْرَةُ أَ، عَلَامَتُهَا نِصْفُ نُقْطَةٍ. لِنَرَ كَيْفَ نُجِيبُ خُطْوَةً خُطْوَةً.",
+    "voice_en": "Question 1.a is worth half a point. Let's see how to answer it step by step.",
+    "caption_ar": "نصف نقطة",
+    "caption_en": "Half a point",
+    "source_ids": [
+     "v2/out/3014/chapter_01/practice.json#p_01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\lim_{x \\to 0^+} (1 - x^2 \\ln x)"
+     },
+     {
+      "name": "cancel",
+      "value": "x^2 \\ln x"
+     },
+     {
+      "name": "result",
+      "value": "1"
+     }
+    ],
+    "voice_ar": "لِنَحْسِبِ النِّهَايَةَ مِنَ اليَمِينِ. نِهَايَةُ إِكْس تَرْبِيع لُوغَارِيتْم إِكْس عِنْدَ صِفْرٍ هِيَ صِفْرٌ، وَهِيَ نِهَايَةٌ مَرْجِعِيَّةٌ. إِذَنِ النِّهَايَةُ وَاحِدٌ.",
+    "voice_en": "Let's compute the limit from the right. The limit of x squared times ln x at zero is zero, and it is a reference limit. So the limit is one.",
+    "caption_ar": "النهاية المرجعية تساوي 0",
+    "caption_en": "The reference limit is 0",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-CONT-01",
+     "v2/out/3014/chapter_01/practice.json#p_01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\lim_{x \\to 0^+} f(x) = 1"
+     },
+     {
+      "name": "to",
+      "value": "\\lim_{x \\to 0^+} f(x) = 1 = f(0)"
+     },
+     {
+      "name": "accent",
+      "value": "f(0)"
+     }
+    ],
+    "voice_ar": "نُقَارِنُ النِّهَايَةَ بِقِيمَةِ الدَّالَّةِ: إِفْ صِفْرٍ تُسَاوِي وَاحِدًا. إِذَنِ النِّهَايَةُ تُسَاوِي إِفْ صِفْرٍ.",
+    "voice_en": "We compare the limit with the value of the function: f of zero equals one. So the limit equals f of zero.",
+    "caption_ar": "النهاية = f(0)",
+    "caption_en": "The limit = f(0)",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-CONT-01",
+     "v2/out/3014/chapter_01/practice.json#p_01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "الجواب: $f$ مستمرة على يمين 0"
+     },
+     {
+      "name": "circle",
+      "value": "مستمرة"
+     }
+    ],
+    "voice_ar": "الجَوَابُ: إِفْ مُسْتَمِرَّةٌ عِنْدَ صِفْرٍ مِنَ اليَمِينِ، أَيْ عِنْدَمَا يَكُونُ إِكْس أَكْبَرَ مِنْ صِفْرٍ. هَكَذَا نَخْتِمُ الإِجَابَةَ.",
+    "voice_en": "Answer: f is continuous at zero from the right, that is when x is greater than zero. This is how we finish the answer.",
+    "caption_ar": "f مستمرة على يمين 0",
+    "caption_en": "f is continuous on the right of 0",
+    "source_ids": [
+     "v2/out/3014/chapter_01/practice.json#p_01",
+     "v2/brain/misconceptions/math.json#MC-MATH-063"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نعوّض في $\\ln 0$ مباشرة"
+     },
+     {
+      "name": "right",
+      "value": "نحسب النهاية ثم نقارنها بـ $f(0)$"
+     },
+     {
+      "name": "cross_out",
+      "value": "$\\ln 0$"
+     },
+     {
+      "name": "fix",
+      "value": "نقارنها بـ $f(0)$"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: أَنْ نُعَوِّضَ فِي لُوغَارِيتْم صِفْرٍ، وَهُوَ غَيْرُ مُعَرَّفٍ. الصَّحِيحُ: نَحْسِبُ النِّهَايَةَ ثُمَّ نُقَارِنُهَا بِإِفْ صِفْرٍ.",
+    "voice_en": "A classic trap: plugging into ln of zero, which is not defined. The right way: compute the limit, then compare it with f of zero.",
+    "caption_ar": "لا نعوّض، بل نحسب النهاية",
+    "caption_en": "Don't plug in, compute the limit",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-064"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "الدوال المألوفة مستمرة على مجالات تعريفها"
+     },
+     {
+      "name": "circle",
+      "value": "مستمرة"
+     }
+    ],
+    "voice_ar": "وَتَذَكَّرُوا: الدَّوَالُّ المَأْلُوفَةُ مُسْتَمِرَّةٌ عَلَى كُلِّ مَجَالٍ مِنْ مَجْمُوعَةِ تَعْرِيفِهَا، فَلَا نَشُكُّ فِيهَا.",
+    "voice_en": "And remember: usual functions are continuous on every interval of their domain, so we do not doubt them.",
+    "caption_ar": "الدوال المألوفة مستمرة",
+    "caption_en": "Usual functions are continuous",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-062",
+     "v2/brain/math_ch01.json#skill_cards/M-CONT-01"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4.5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_01/source.json#chapter.title",
+   "v2/brain/math_ch01.json#skill_cards/M-CONT-01",
+   "v2/brain/misconceptions/math.json#MC-MATH-062",
+   "v2/brain/misconceptions/math.json#MC-MATH-063",
+   "v2/brain/misconceptions/math.json#MC-MATH-064",
+   "v2/out/3014/chapter_01/practice.json#p_01"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The right-hand limit of x^2 ln x at 0 is 0 (reference limit)",
+    "lhs": "limit(x**2*log(x), x, 0)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The right-hand limit of 1 - x^2 ln x at 0 is 1, which equals f(0) = 1",
+    "lhs": "limit(1 - x**2*log(x), x, 0)",
+    "rhs": "1",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count for M-CONT-01 in module 3004 is 0 scored questions, so it was not used in this video."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 2 bac_paper.exam_sheet.header 51 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 137,
+  "est_seconds": 60,
+  "declared_seconds": 62,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The right-hand limit of x^2 ln x at 0 is 0 (reference limit)",
+    "lhs": "limit(x**2*log(x), x, 0)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "The right-hand limit of 1 - x^2 ln x at 0 is 1, which equals f(0) = 1",
+    "lhs": "limit(1 - x**2*log(x), x, 0)",
+    "rhs": "1",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4511,
+  "output_tokens": 15286,
+  "output_tokens_details": {
+   "thinking_tokens": 11227
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.081593,
+ "batch_price": true
+}

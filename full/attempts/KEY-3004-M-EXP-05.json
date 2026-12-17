@@ -1,0 +1,458 @@
+{
+ "id": "KEY-3004-M-EXP-05",
+ "job": {
+  "id": "KEY-3004-M-EXP-05",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch02",
+  "module": "3004",
+  "chapter": "chapter_02",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-EXP-05",
+  "bac_count": 3,
+  "styles": [
+   "wrong_right",
+   "kinetic",
+   "math_motion"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "معادلات ومتراجحات أسية",
+   "en": "Exponential equations and inequalities"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "wrong_right",
+   "kinetic",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "$e^{x+1} > e^{2-x}$ ثم $x+1 < 2-x$"
+    },
+    {
+     "name": "right",
+     "value": "$e^{x+1} > e^{2-x}$ ثم $x+1 > 2-x$"
+    },
+    {
+     "name": "cross_out",
+     "value": "$x+1 < 2-x$"
+    },
+    {
+     "name": "fix",
+     "value": "$x+1 > 2-x$"
+    }
+   ],
+   "voice_ar": "هَلْ يَنْقَلِبُ اِتِّجَاهُ المُتَرَاجِحَةِ مَعَ الدَّالَّةِ الأُسِّيَّةِ؟ لِنَرَ مَعًا.",
+   "voice_en": "Does the direction of the inequality flip with the exponential function? Let's see together.",
+   "caption_ar": "هل ينقلب الاتجاه؟",
+   "caption_en": "Does the direction flip?",
+   "source_ids": [
+    "v2/brain/math_ch02.json#skill_cards/M-EXP-05",
+    "v2/brain/misconceptions/math.json#MC-MATH-023"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "قارنوا الأسس || الاتجاه يبقى || الأسية متزايدة"
+     },
+     {
+      "name": "accent",
+      "value": "الاتجاه يبقى"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: الدَّالَّةُ الأُسِّيَّةُ مُتَزَايِدَةٌ تَمَامًا. إِذَنْ نُقَارِنُ الأُسُسَ، وَيَبْقَى الِاتِّجَاهُ كَمَا هُوَ.",
+    "voice_en": "Remember: the exponential function is strictly increasing. So we compare the exponents, and the direction stays as it is.",
+    "caption_ar": "نقارن الأسس والاتجاه يبقى",
+    "caption_en": "Compare exponents, direction stays",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-05"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "e^{A} = e^{B}"
+     },
+     {
+      "name": "to",
+      "value": "A = B"
+     },
+     {
+      "name": "accent",
+      "value": "A = B"
+     }
+    ],
+    "voice_ar": "إِ أُسْ أَ يُسَاوِي إِ أُسْ بِي، يُكَافِئُ أَ يُسَاوِي بِي. وَالأَمْرُ نَفْسُهُ مَعَ المُتَرَاجِحَةِ، بِالِاتِّجَاهِ نَفْسِهِ.",
+    "voice_en": "e to the A equals e to the B is equivalent to A equals B. The same holds for the inequality, with the same direction.",
+    "caption_ar": "تساوي الأسس يعني تساوي الأسين",
+    "caption_en": "Equal powers means equal exponents",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "$e^{x} = k$ مع $k \\le 0$ ثم $x = \\ln|k|$"
+     },
+     {
+      "name": "right",
+      "value": "$e^{x} = k$ مع $k \\le 0$: لا حل"
+     },
+     {
+      "name": "cross_out",
+      "value": "$x = \\ln|k|$"
+     },
+     {
+      "name": "fix",
+      "value": "لا حل"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: إِ أُسْ إِكْس يُسَاوِي كَا، وَكَا سَالِبٌ أَوْ صِفْرٌ. الأُسِّيَّةُ مُوجَبَةٌ دَائِمًا، إِذَنْ لَا حَلَّ.",
+    "voice_en": "A classic trap: e to the x equals k, and k is negative or zero. The exponential is always positive, so there is no solution.",
+    "caption_ar": "فخ: k سالب أو صفر، لا حل",
+    "caption_en": "Trap: k negative or zero, no solution",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-021",
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-05"
+    ]
+   },
+   {
+    "seconds": 4.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "اكتبوا الطرفين أسية || ثم قارنوا الأسس"
+     },
+     {
+      "name": "accent",
+      "value": "ثم قارنوا الأسس"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "نَصِيحَةٌ: اُكْتُبُوا الطَّرَفَيْنِ عَلَى شَكْلِ الأُسِّيَّةِ، ثُمَّ قَارِنُوا الأُسُسَ.",
+    "voice_en": "Tip: write both sides in exponential form, then compare the exponents.",
+    "caption_ar": "اكتبوا الطرفين ثم قارنوا",
+    "caption_en": "Write both sides, then compare",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-05"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "e^{x+1} > e^{2-x}"
+     },
+     {
+      "name": "to",
+      "value": "x+1 > 2-x"
+     },
+     {
+      "name": "accent",
+      "value": "x+1 > 2-x"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: نَحُلُّ إِ أُسْ إِكْس زَائِد وَاحِد أَكْبَرُ تَمَامًا مِنْ إِ أُسْ اِثْنَيْنِ نَاقِص إِكْس. نُقَارِنُ الأُسُسَ وَالِاتِّجَاهُ نَفْسُهُ.",
+    "voice_en": "Example: we solve e to the x plus one greater than e to the two minus x. We compare the exponents and the direction is the same.",
+    "caption_ar": "نقارن الأسس، الاتجاه نفسه",
+    "caption_en": "Compare exponents, same direction",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-05"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "x+1 > 2-x"
+     },
+     {
+      "name": "term",
+      "value": "-x"
+     },
+     {
+      "name": "direction",
+      "value": "left"
+     },
+     {
+      "name": "result",
+      "value": "2x > 1"
+     }
+    ],
+    "voice_ar": "نَنْقُلُ نَاقِص إِكْس إِلَى الطَّرَفِ الأَيْسَرِ، وَنَنْقُلُ الوَاحِدَ إِلَى اليَمِينِ. نَجِدُ اِثْنَيْنِ إِكْس أَكْبَرُ تَمَامًا مِنْ وَاحِدٍ.",
+    "voice_en": "We move minus x to the left side and move the one to the right. We get two x greater than one.",
+    "caption_ar": "ننقل الحدود فنجد 2x > 1",
+    "caption_en": "Move terms: 2x > 1",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "2x > 1"
+     },
+     {
+      "name": "to",
+      "value": "S = ]\\frac{1}{2};+\\infty["
+     },
+     {
+      "name": "accent",
+      "value": "S = ]\\frac{1}{2};+\\infty["
+     }
+    ],
+    "voice_ar": "نَقْسِمُ عَلَى اثْنَيْنِ: إِكْس أَكْبَرُ تَمَامًا مِنْ نِصْفٍ. الحَلُّ: المَجَالُ المَفْتُوحُ مِنْ نِصْفٍ إِلَى زَائِدِ مَا لَا نِهَايَةَ.",
+    "voice_en": "We divide by two: x is greater than one half. The solution: the open interval from one half to plus infinity.",
+    "caption_ar": "الحل: x > 1/2",
+    "caption_en": "Solution: x > 1/2",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-05"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "3 أسئلة منقطة || في 3 سنوات || 2020 - 2025"
+     },
+     {
+      "name": "accent",
+      "value": "3 أسئلة منقطة"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "فِي فِهْرِسِ أَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ: ثَلَاثَةُ أَسْئِلَةٍ مُنَقَّطَةٍ عَنْ هَذِهِ المَهَارَةِ، فِي ثَلَاثِ سَنَوَاتٍ بَيْنَ أَلْفَيْنِ وَعِشْرِينَ وَأَلْفَيْنِ وَخَمْسَةٍ وَعِشْرِينَ.",
+    "voice_en": "In our index of real bac papers: three scored questions on this skill, in three years between 2020 and 2025.",
+    "caption_ar": "3 أسئلة منقطة في فهرس البكالوريا",
+    "caption_en": "3 scored questions in the bac index",
+    "source_ids": [
+     "v2/brain/math/bac_steps.json#3004/count/M-EXP-05"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة في تطبيق فهمت"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "And now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "v2/brain/math_ch02.json#skill_cards/M-EXP-05"
+   ]
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_02/source.json#chapter.title",
+   "v2/brain/math_ch02.json#skill_cards/M-EXP-05",
+   "v2/brain/misconceptions/math.json#MC-MATH-021",
+   "v2/brain/misconceptions/math.json#MC-MATH-023",
+   "v2/brain/math/bac_steps.json#3004/count/M-EXP-05"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "x+1 > 2-x leads to 2x > 1: the difference (x+1)-(2-x) equals 2x-1",
+    "lhs": "(x+1)-(2-x)",
+    "rhs": "2*x-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong flipped direction would use 1-2x, which is not the same as 2x-1",
+    "lhs": "(x+1)-(2-x)",
+    "rhs": "1-2*x",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "At the boundary x = 1/2, the two exponents x+1 and 2-x are equal",
+    "lhs": "Rational(1,2)+1",
+    "rhs": "2-Rational(1,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Dividing 2x by 2 gives x",
+    "lhs": "2*x/2",
+    "rhs": "x",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "For k > 0, exp(ln k) = k, so x = ln k solves e^x = k",
+    "lhs": "exp(log(k))",
+    "rhs": "k",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 145,
+  "est_seconds": 63,
+  "declared_seconds": 69,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "x+1 > 2-x leads to 2x > 1: the difference (x+1)-(2-x) equals 2x-1",
+    "lhs": "(x+1)-(2-x)",
+    "rhs": "2*x-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*x - 1",
+     "rhs": "2*x - 1"
+    }
+   },
+   {
+    "claim_en": "The wrong flipped direction would use 1-2x, which is not the same as 2x-1",
+    "lhs": "(x+1)-(2-x)",
+    "rhs": "1-2*x",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "2*x - 1",
+     "rhs": "1 - 2*x"
+    }
+   },
+   {
+    "claim_en": "At the boundary x = 1/2, the two exponents x+1 and 2-x are equal",
+    "lhs": "Rational(1,2)+1",
+    "rhs": "2-Rational(1,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3/2",
+     "rhs": "3/2"
+    }
+   },
+   {
+    "claim_en": "Dividing 2x by 2 gives x",
+    "lhs": "2*x/2",
+    "rhs": "x",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "x",
+     "rhs": "x"
+    }
+   },
+   {
+    "claim_en": "For k > 0, exp(ln k) = k, so x = ln k solves e^x = k",
+    "lhs": "exp(log(k))",
+    "rhs": "k",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "k",
+     "rhs": "k"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3323,
+  "output_tokens": 15796,
+  "output_tokens_details": {
+   "thinking_tokens": 11556
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.082955,
+ "batch_price": true,
+ "fails": []
+}

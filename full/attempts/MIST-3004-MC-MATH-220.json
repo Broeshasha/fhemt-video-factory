@@ -1,0 +1,393 @@
+{
+ "id": "MIST-3004-MC-MATH-220",
+ "job": {
+  "id": "MIST-3004-MC-MATH-220",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "v2/math_prob",
+  "module": "3004",
+  "chapter": "chapter_07",
+  "also_modules": [
+   "3014"
+  ],
+  "misconception": "MC-MATH-220",
+  "quiz_options_using_it": 16,
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: السحب في آن واحد",
+   "en": "Common mistake: drawing at once"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "سحب في آن واحد: (r/n)^p"
+    },
+    {
+     "name": "right",
+     "value": "سحب في آن واحد: C_r^2 ÷ C_n^2"
+    },
+    {
+     "name": "cross_out",
+     "value": "(r/n)^p"
+    },
+    {
+     "name": "fix",
+     "value": "C_r^2 ÷ C_n^2"
+    }
+   ],
+   "voice_ar": "سَحْبٌ فِي آنٍ وَاحِدٍ؟ احْذَرُوا هَذَا الخَطَأَ الشَّائِعَ.",
+   "voice_en": "Drawing at once? Watch out for this common mistake.",
+   "caption_ar": "سحب في آن واحد؟ انتبهوا",
+   "caption_en": "Drawing at once? Be careful",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-220"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "في آن واحد || إذن || التوفيقات"
+     },
+     {
+      "name": "accent",
+      "value": "التوفيقات"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "فِي السَّحْبِ فِي آنٍ وَاحِدٍ، الأَدَاةُ هِيَ التَّوْفِيقَاتُ. التَّرْتِيبُ لَا يُهِمُّ.",
+    "voice_en": "For a draw at once, the tool is combinations. Order does not matter.",
+    "caption_ar": "التوفيقات: الترتيب لا يهم",
+    "caption_en": "Combinations: order does not matter",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-05"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "P=(\\frac{r}{n})^{p}"
+     },
+     {
+      "name": "to",
+      "value": "P=\\frac{C_r^{2}}{C_n^{2}}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{C_r^{2}}{C_n^{2}}"
+     }
+    ],
+    "voice_ar": "الخَطَأُ: نَمُوذَجُ الإِرْجَاعِ. الصَّحِيحُ: جِدَاءُ تَوْفِيقَاتِ كُلِّ لَوْنٍ، مَقْسُومٌ عَلَى سِي إِنْ بِي.",
+    "voice_en": "The mistake: the with-replacement model. The right way: the product of the combinations of each colour, divided by C n p.",
+    "caption_ar": "جداء توفيقات كل لون ÷ C_n^p",
+    "caption_en": "Product of combinations of each colour ÷ C_n^p",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-220"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "4 حمراء || 6 سوداء || كريتان في آن واحد"
+     },
+     {
+      "name": "accent",
+      "value": "كريتان في آن واحد"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "كِيسٌ فِيهِ أَرْبَعُ كُرَاتٍ حَمْرَاءَ وَسِتُّ كُرَاتٍ سَوْدَاءَ. نَسْحَبُ كُرَتَيْنِ فِي آنٍ وَاحِدٍ. مَا احْتِمَالُ أَنْ تَكُونَا مِنْ نَفْسِ اللَّوْنِ؟",
+    "voice_en": "A bag has 4 red balls and 6 black balls. We draw two balls at once. What is the probability that they have the same colour?",
+    "caption_ar": "مثال: كريتان من نفس اللون",
+    "caption_en": "Example: two balls of the same colour",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "P=\\frac{C_4^{2}+C_6^{2}}{C_{10}^{2}}"
+     },
+     {
+      "name": "to",
+      "value": "P=\\frac{6+15}{45}=\\frac{7}{15}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{7}{15}"
+     }
+    ],
+    "voice_ar": "الحَالَاتُ كُلُّهَا خَمْسَةٌ وَأَرْبَعُونَ. نَفْسُ اللَّوْنِ: سِتَّةٌ زَائِدَ خَمْسَةَ عَشَرَ، أَيْ وَاحِدٌ وَعِشْرُونَ. فَالِاحْتِمَالُ سَبْعَةٌ عَلَى خَمْسَةَ عَشَرَ.",
+    "voice_en": "All cases: 45. Same colour: 6 plus 15, that is 21. So the probability is 7 over 15.",
+    "caption_ar": "الاحتمال = 7/15",
+    "caption_en": "The probability = 7/15",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-05"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "في آن واحد || توفيقات || بسط ومقام"
+     },
+     {
+      "name": "accent",
+      "value": "توفيقات"
+     },
+     {
+      "name": "rhythm",
+      "value": "fast"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: فِي آنٍ وَاحِدٍ، تَوْفِيقَاتٌ فِي البَسْطِ وَفِي المَقَامِ.",
+    "voice_en": "Remember: at once means combinations in the numerator and in the denominator.",
+    "caption_ar": "توفيقات في البسط والمقام",
+    "caption_en": "Combinations in numerator and denominator",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-05"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِلْمَزِيدِ مِنَ الأَخْطَاءِ الشَّائِعَةِ.",
+   "voice_en": "Follow Fhemt for more common mistakes.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_07/source.json#chapter.title",
+   "v2/brain/misconceptions/math.json#MC-MATH-220",
+   "v2/brain/math_prob.json#skill_cards/M-PROB-05"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "C(10,2) = 10*9/2 = 45",
+    "lhs": "10*9/2",
+    "rhs": "45",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "C(4,2) = 4*3/2 = 6",
+    "lhs": "4*3/2",
+    "rhs": "6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "C(6,2) = 6*5/2 = 15",
+    "lhs": "6*5/2",
+    "rhs": "15",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "6 + 15 = 21",
+    "lhs": "6+15",
+    "rhs": "21",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "21/45 = 7/15",
+    "lhs": "Rational(21,45)",
+    "rhs": "Rational(7,15)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The with-replacement formula (r/n)^p for two red out of 4 red in 10 balls differs from the at-once value C(4,2)/C(10,2) = 6/45",
+    "lhs": "Rational(4,10)**2",
+    "rhs": "Rational(6,45)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The pack does not explain why the with-replacement model does not fit a draw at once, so the video only states that it is the wrong model."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 85,
+  "est_seconds": 37,
+  "declared_seconds": 40,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "C(10,2) = 10*9/2 = 45",
+    "lhs": "10*9/2",
+    "rhs": "45",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "45",
+     "rhs": "45"
+    }
+   },
+   {
+    "claim_en": "C(4,2) = 4*3/2 = 6",
+    "lhs": "4*3/2",
+    "rhs": "6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "6",
+     "rhs": "6"
+    }
+   },
+   {
+    "claim_en": "C(6,2) = 6*5/2 = 15",
+    "lhs": "6*5/2",
+    "rhs": "15",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "15",
+     "rhs": "15"
+    }
+   },
+   {
+    "claim_en": "6 + 15 = 21",
+    "lhs": "6+15",
+    "rhs": "21",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "21",
+     "rhs": "21"
+    }
+   },
+   {
+    "claim_en": "21/45 = 7/15",
+    "lhs": "Rational(21,45)",
+    "rhs": "Rational(7,15)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "7/15",
+     "rhs": "7/15"
+    }
+   },
+   {
+    "claim_en": "The with-replacement formula (r/n)^p for two red out of 4 red in 10 balls differs from the at-once value C(4,2)/C(10,2) = 6/45",
+    "lhs": "Rational(4,10)**2",
+    "rhs": "Rational(6,45)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0.0267)",
+     "lhs": "4/25",
+     "rhs": "2/15"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3612,
+  "output_tokens": 10724,
+  "output_tokens_details": {
+   "thinking_tokens": 7809
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.057884,
+ "batch_price": true,
+ "fails": []
+}

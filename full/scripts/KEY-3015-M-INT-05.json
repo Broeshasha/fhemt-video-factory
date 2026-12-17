@@ -1,0 +1,542 @@
+{
+ "id": "KEY-3015-M-INT-05",
+ "job": {
+  "id": "KEY-3015-M-INT-05",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch06",
+  "module": "3015",
+  "chapter": "chapter_06",
+  "also_modules": [],
+  "skill": "M-INT-05",
+  "bac_count": 4,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "حصر تكامل: اضربوا في طول المجال",
+   "en": "Bounding an integral: multiply by the length of the interval"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.graph_draw",
+   "params": [
+    {
+     "name": "curve",
+     "value": "1/(1 + x)"
+    },
+    {
+     "name": "x_min",
+     "value": "0"
+    },
+    {
+     "name": "x_max",
+     "value": "1"
+    },
+    {
+     "name": "marks",
+     "value": "1/2 || 1"
+    },
+    {
+     "name": "accent",
+     "value": "I = ∫₀¹ dx/(1 + x)"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَحْصُرُ تَكَامُلَ وَاحِدٍ عَلَى وَاحِدٍ زَائِدٍ إِكْس، دُونَ حِسَابِهِ؟",
+   "voice_en": "How do we bound the integral of 1 over (1 + x) without computing it?",
+   "caption_ar": "كيف نحصر تكاملا دون حسابه؟",
+   "caption_en": "How to bound an integral without computing it?",
+   "source_ids": [
+    "tm/brain/tm_ch06.json#skill_cards/M-INT-05"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "m \\le f \\le M"
+     },
+     {
+      "name": "to",
+      "value": "m(b - a) \\le \\int_a^b f \\le M(b - a)"
+     },
+     {
+      "name": "accent",
+      "value": "(b - a)"
+     }
+    ],
+    "voice_ar": "إِذَا حَصَرْنَا الدَّالَّةَ بَيْنَ عَدَدَيْنِ، حَصَرْنَا تَكَامُلَهَا بَيْنَ العَدَدَيْنِ مَضْرُوبَيْنِ فِي طُولِ المَجَالِ.",
+    "voice_en": "If we bound the function between two numbers, we bound its integral between those numbers multiplied by the length of the interval.",
+    "caption_ar": "احصروا f ثم اضربوا في الطول",
+    "caption_en": "Bound f, then multiply by the length",
+    "source_ids": [
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-05"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "1 \\le 1 + x \\le 2"
+     },
+     {
+      "name": "term",
+      "value": "1 + x"
+     },
+     {
+      "name": "direction",
+      "value": "down"
+     },
+     {
+      "name": "result",
+      "value": "1/2 \\le 1/(1 + x) \\le 1"
+     }
+    ],
+    "voice_ar": "لِنَرَ مِثَالًا. عَلَى المَجَالِ مِنْ صِفْرٍ إِلَى وَاحِدٍ، المَقَامُ بَيْنَ وَاحِدٍ وَاثْنَيْنِ، فَالكَسْرُ بَيْنَ نِصْفٍ وَوَاحِدٍ.",
+    "voice_en": "Let's see an example. On the interval from 0 to 1, the denominator is between 1 and 2, so the fraction is between 1/2 and 1.",
+    "caption_ar": "أولا: نحصر الدالة",
+    "caption_en": "First: bound the function",
+    "source_ids": [
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "(1/2) \\times 1 \\le I \\le 1 \\times 1"
+     },
+     {
+      "name": "cancel",
+      "value": "\\times 1 || \\times 1"
+     },
+     {
+      "name": "result",
+      "value": "1/2 \\le I \\le 1"
+     }
+    ],
+    "voice_ar": "الطُّولُ وَاحِدٌ نَاقِصُ صِفْرٍ، أَيْ وَاحِدٌ. نَحْذِفُ الضَّرْبَ فِي وَاحِدٍ، فَنَحْصُلُ عَلَى الحَصْرِ المَطْلُوبِ.",
+    "voice_en": "The length is 1 minus 0, that is 1. We drop the multiplication by 1, and we get the required bound.",
+    "caption_ar": "ثانيا: نضرب في الطول",
+    "caption_en": "Second: multiply by the length",
+    "source_ids": [
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-05"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "m ≤ ∫ₐᵇ f ≤ M"
+     },
+     {
+      "name": "right",
+      "value": "m(b − a) ≤ ∫ₐᵇ f ≤ M(b − a)"
+     },
+     {
+      "name": "cross_out",
+      "value": "m ≤ ∫ₐᵇ f ≤ M"
+     },
+     {
+      "name": "fix",
+      "value": "(b − a)"
+     }
+    ],
+    "voice_ar": "فَخٌّ مَعْرُوفٌ: نِسْيَانُ الضَّرْبِ فِي طُولِ المَجَالِ. لِذَلِكَ نَكْتُبُ الطُّولَ دَائِمًا فِي الحَصْرِ.",
+    "voice_en": "A classic trap: forgetting to multiply by the length of the interval. So we always write the length in the bound.",
+    "caption_ar": "فخ: نسيان الطول",
+    "caption_en": "Trap: forgetting the length",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-192"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2022 · جوان · تقني رياضي · الموضوع الثاني · التمرين 4"
+     },
+     {
+      "name": "question",
+      "value": "علما أنّ (1/2)x + 1 ≤ 1/(x² + 1) ≤ 5/(4(1 − x)) على [−1;0]، عيّن حصرا للعدد I حيث I = ∫_{−1}^{0} dx/(x² + 1)"
+     }
+    ],
+    "voice_ar": "هَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، جُوَانْ أَلْفَيْنِ وَاثْنَيْنِ وَعِشْرِينَ، شُعْبَةِ التِّقْنِيِّ رِيَاضِيٍّ، التَّمْرِينِ الرَّابِعِ.",
+    "voice_en": "This is a real bac question, June 2022, Technical Maths stream, Exercise 4.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "tm/out/3015/chapter_06/practice.json#tp_08"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال 5 أ"
+     },
+     {
+      "name": "points",
+      "value": "0.25"
+     }
+    ],
+    "voice_ar": "هَذَا الجُزْءُ بِرُبْعِ نُقْطَةٍ. وَفِي فَهْرَسِنَا لِأَسْئِلَةِ البَكَالُورْيَا الحَقِيقِيَّةِ أَرْبَعَةُ أَسْئِلَةٍ مُنَقَّطَةٍ تَخُصُّ هَذِهِ المَهَارَةَ.",
+    "voice_en": "This part is worth a quarter of a point. In our index of real bac papers, four scored questions use this skill.",
+    "caption_ar": "ربع نقطة لهذا الجزء",
+    "caption_en": "A quarter point for this part",
+    "source_ids": [
+     "tm/out/3015/chapter_06/practice.json#tp_08",
+     "tm/brain/math/bac_steps.json#3015/count/M-INT-05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\int_{-1}^{0} ((1/2)x + 1)dx \\le I \\le \\int_{-1}^{0} 5/(4(1 - x))dx"
+     },
+     {
+      "name": "to",
+      "value": "3/4 \\le I \\le (5/4)\\ln 2"
+     },
+     {
+      "name": "accent",
+      "value": "(5/4)\\ln 2"
+     }
+    ],
+    "voice_ar": "نُكَامِلُ الحَدَّيْنِ فَنَجِدُ: التَّكَامُلُ بَيْنَ ثَلَاثَةِ أَرْبَاعٍ، وَخَمْسَةِ أَرْبَاعٍ فِي لُوغَارِيتْمِ اثْنَيْنِ.",
+    "voice_en": "We integrate both bounds and find: the integral is between 3/4 and 5/4 times ln 2.",
+    "caption_ar": "الحصر المطلوب",
+    "caption_en": "The required bound",
+    "source_ids": [
+     "tm/out/3015/chapter_06/practice.json#tp_08"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "f ≤ 0 ⇒ ∫ₐᵇ f ≥ 0"
+     },
+     {
+      "name": "right",
+      "value": "a ≤ b و f ≤ 0 ⇒ ∫ₐᵇ f ≤ 0"
+     },
+     {
+      "name": "cross_out",
+      "value": "∫ₐᵇ f ≥ 0"
+     },
+     {
+      "name": "fix",
+      "value": "∫ₐᵇ f ≤ 0"
+     }
+    ],
+    "voice_ar": "وَفَخٌّ آخَرُ: تَكَامُلُ دَالَّةٍ سَالِبَةٍ يَكُونُ سَالِبًا، بِشَرْطِ أَنْ يَكُونَ الحَدَّانِ مُرَتَّبَيْنِ.",
+    "voice_en": "Another trap: the integral of a negative function is negative, provided the bounds are in order.",
+    "caption_ar": "تكامل دالة سالبة سالب",
+    "caption_en": "The integral of a negative function is negative",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-193"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/tm_ch06.json#skill_cards/M-INT-05",
+   "tm/brain/misconceptions/math.json#MC-MATH-192",
+   "tm/brain/misconceptions/math.json#MC-MATH-193",
+   "tm/brain/math/bac_steps.json#3015/count/M-INT-05",
+   "tm/out/3015/chapter_06/practice.json#tp_08"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The derivative of ln(1 + x) is 1/(1 + x)",
+    "lhs": "diff(log(1 + x), x)",
+    "rhs": "1/(1 + x)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Lower bound: 1/(1 + 1) = 1/2 at the right end of [0;1]",
+    "lhs": "Rational(1, 1 + 1)",
+    "rhs": "Rational(1, 2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Lower bound times the length: (1/2) x (1 - 0) = 1/2",
+    "lhs": "Rational(1, 2)*(1 - 0)",
+    "rhs": "Rational(1, 2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Upper bound times the length: 1 x (1 - 0) = 1",
+    "lhs": "1*(1 - 0)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong version (without the length) is NOT equal to m(b - a)",
+    "lhs": "m",
+    "rhs": "m*(b - a)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "x^2/4 + x is a primitive of (1/2)x + 1",
+    "lhs": "diff(Rational(1, 4)*x**2 + x, x)",
+    "rhs": "Rational(1, 2)*x + 1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "[x^2/4 + x] from -1 to 0 equals 3/4",
+    "lhs": "0 - (Rational(1, 4)*(-1)**2 + (-1))",
+    "rhs": "Rational(3, 4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "-ln(1 - x) is a primitive of 1/(1 - x)",
+    "lhs": "diff(-log(1 - x), x)",
+    "rhs": "1/(1 - x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(5/4)[-ln(1 - x)] from -1 to 0 equals (5/4) ln 2",
+    "lhs": "Rational(5, 4)*(-log(1 - 0) + log(1 - (-1)))",
+    "rhs": "Rational(5, 4)*log(2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 5 bac_paper.exam_sheet.header 64 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 126,
+  "est_seconds": 55,
+  "declared_seconds": 69,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The derivative of ln(1 + x) is 1/(1 + x)",
+    "lhs": "diff(log(1 + x), x)",
+    "rhs": "1/(1 + x)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/(x + 1)",
+     "rhs": "1/(x + 1)"
+    }
+   },
+   {
+    "claim_en": "Lower bound: 1/(1 + 1) = 1/2 at the right end of [0;1]",
+    "lhs": "Rational(1, 1 + 1)",
+    "rhs": "Rational(1, 2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/2",
+     "rhs": "1/2"
+    }
+   },
+   {
+    "claim_en": "Lower bound times the length: (1/2) x (1 - 0) = 1/2",
+    "lhs": "Rational(1, 2)*(1 - 0)",
+    "rhs": "Rational(1, 2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/2",
+     "rhs": "1/2"
+    }
+   },
+   {
+    "claim_en": "Upper bound times the length: 1 x (1 - 0) = 1",
+    "lhs": "1*(1 - 0)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "The wrong version (without the length) is NOT equal to m(b - a)",
+    "lhs": "m",
+    "rhs": "m*(b - a)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "m",
+     "rhs": "m*(-a + b)"
+    }
+   },
+   {
+    "claim_en": "x^2/4 + x is a primitive of (1/2)x + 1",
+    "lhs": "diff(Rational(1, 4)*x**2 + x, x)",
+    "rhs": "Rational(1, 2)*x + 1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "x/2 + 1",
+     "rhs": "x/2 + 1"
+    }
+   },
+   {
+    "claim_en": "[x^2/4 + x] from -1 to 0 equals 3/4",
+    "lhs": "0 - (Rational(1, 4)*(-1)**2 + (-1))",
+    "rhs": "Rational(3, 4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3/4",
+     "rhs": "3/4"
+    }
+   },
+   {
+    "claim_en": "-ln(1 - x) is a primitive of 1/(1 - x)",
+    "lhs": "diff(-log(1 - x), x)",
+    "rhs": "1/(1 - x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/(1 - x)",
+     "rhs": "1/(1 - x)"
+    }
+   },
+   {
+    "claim_en": "(5/4)[-ln(1 - x)] from -1 to 0 equals (5/4) ln 2",
+    "lhs": "Rational(5, 4)*(-log(1 - 0) + log(1 - (-1)))",
+    "rhs": "Rational(5, 4)*log(2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5*log(2)/4",
+     "rhs": "5*log(2)/4"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4089,
+  "output_tokens": 15815,
+  "output_tokens_details": {
+   "thinking_tokens": 11137
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.083816,
+ "batch_price": true
+}

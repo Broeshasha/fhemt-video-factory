@@ -1,0 +1,392 @@
+{
+ "id": "MIST-3015-MC-MATH-334",
+ "job": {
+  "id": "MIST-3015-MC-MATH-334",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "tm/tm_ch07",
+  "module": "3015",
+  "chapter": "chapter_07",
+  "also_modules": [],
+  "misconception": "MC-MATH-334",
+  "quiz_options_using_it": 25,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: القوى في الموافقات",
+   "en": "Common mistake: powers in congruences"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "9^{n} \\equiv 2n \\; [7]"
+    },
+    {
+     "name": "to",
+     "value": "9^{n} \\equiv 2^{n} \\; [7]"
+    },
+    {
+     "name": "accent",
+     "value": "2^{n}"
+    }
+   ],
+   "voice_ar": "هَلْ نَضْرِبُ فِي الأُسِّ؟ هٰذَا فَخٌّ كَلَاسِيكِيٌّ!",
+   "voice_en": "Do we multiply by the exponent? This is a classic trap!",
+   "caption_ar": "فخ كلاسيكي مع القوى",
+   "caption_en": "A classic trap with powers",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-334"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "9ⁿ ≡ 2n [7]"
+     },
+     {
+      "name": "right",
+      "value": "9ⁿ ≡ 2ⁿ [7]"
+     },
+     {
+      "name": "cross_out",
+      "value": "2n"
+     },
+     {
+      "name": "fix",
+      "value": "2ⁿ"
+     }
+    ],
+    "voice_ar": "الخَطَأُ الشَّائِعُ: نَضْرِبُ البَاقِيَ فِي الأُسِّ. نَكْتُبُ اثْنَيْنِ فِي إِنْ، بَدَلَ اثْنَيْنِ أُسُّ إِنْ.",
+    "voice_en": "The common mistake: we multiply the remainder by the exponent. We write 2 times n instead of 2 to the power n.",
+    "caption_ar": "لا نضرب في الأس",
+    "caption_en": "Do not multiply by the exponent",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-334"
+    ]
+   },
+   {
+    "seconds": 3.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "اختزلوا || الأساس || أولا"
+     },
+     {
+      "name": "accent",
+      "value": "الأساس"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "الحَلُّ بَسِيطٌ: اِخْتَزِلُوا الأَسَاسَ أَوَّلًا.",
+    "voice_en": "The fix is simple: reduce the base first.",
+    "caption_ar": "اختزلوا الأساس أولا",
+    "caption_en": "Reduce the base first",
+    "source_ids": [
+     "tm/brain/tm_ch07.json#skill_cards/M-ARI-04"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "3^{2n}"
+     },
+     {
+      "name": "to",
+      "value": "9^{n}"
+     },
+     {
+      "name": "accent",
+      "value": "9^{n}"
+     }
+    ],
+    "voice_ar": "لِنَرَ المِثَالَ: ثَلَاثَةٌ أُسُّ اثْنَيْنِ إِنْ تُسَاوِي تِسْعَةً أُسُّ إِنْ.",
+    "voice_en": "Let's see the example: 3 to the power 2n equals 9 to the power n.",
+    "caption_ar": "نكتب القوة بأساس أبسط",
+    "caption_en": "Write the power with a simpler base",
+    "source_ids": [
+     "tm/brain/tm_ch07.json#skill_cards/M-ARI-04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "2^{n} - 2^{n}"
+     },
+     {
+      "name": "cancel",
+      "value": "2^{n} || 2^{n}"
+     },
+     {
+      "name": "result",
+      "value": "0 \\; [7]"
+     }
+    ],
+    "voice_ar": "تِسْعَةٌ تُوَافِقُ اثْنَيْنِ بِتَرْدِيدِ سَبْعَةٍ. إِذَنْ تِسْعَةٌ أُسُّ إِنْ تُوَافِقُ اثْنَيْنِ أُسُّ إِنْ، وَالفَرْقُ صِفْرٌ.",
+    "voice_en": "9 is congruent to 2 modulo 7. So 9 to the power n is congruent to 2 to the power n, and the difference is zero.",
+    "caption_ar": "الفرق يوافق صفرا",
+    "caption_en": "The difference is congruent to zero",
+    "source_ids": [
+     "tm/brain/tm_ch07.json#skill_cards/M-ARI-04"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "2021"
+     },
+     {
+      "name": "to",
+      "value": "2021 \\equiv -1 \\; [6]"
+     },
+     {
+      "name": "accent",
+      "value": "-1"
+     }
+    ],
+    "voice_ar": "وَمَعَ أَلْفَيْنِ وَوَاحِدٍ وَعِشْرِينَ، نَسْتَعْمِلُ مُمَثِّلًا سَالِبًا: يُوَافِقُ سَالِبَ وَاحِدٍ بِتَرْدِيدِ سِتَّةٍ.",
+    "voice_en": "And with 2021, we use a negative representative: it is congruent to −1 modulo 6.",
+    "caption_ar": "ممثل سالب يبسط القوى",
+    "caption_en": "A negative representative simplifies powers",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-334",
+     "tm/brain/tm_ch07.json#skill_cards/M-ARI-04"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِمَزِيدٍ مِنَ الأَخْطَاءِ الشَّائِعَةِ وَحُلُولِهَا.",
+   "voice_en": "Follow Fhemt for more common mistakes and their fixes.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/misconceptions/math.json#MC-MATH-334",
+   "tm/brain/tm_ch07.json#skill_cards/M-ARI-04"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "3^(2n) = 9^n",
+    "lhs": "3**(2*n)",
+    "rhs": "9**n",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "9 − 2 = 7, so 9 ≡ 2 [7]",
+    "lhs": "9-2",
+    "rhs": "7",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Right version, n=3: 9^3 − 2^3 is divisible by 7 (= 7·103)",
+    "lhs": "9**3-2**3",
+    "rhs": "7*103",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version, n=3: 9^3 − 2·3 = 723 is NOT divisible by 7, so 9^n ≡ 2n [7] fails",
+    "lhs": "Rational(723,7)",
+    "rhs": "Integer(103)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2021 + 1 = 6·337, so 2021 ≡ −1 [6]",
+    "lhs": "2021+1",
+    "rhs": "6*337",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2^n − 2^n = 0",
+    "lhs": "2**n-2**n",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The concrete wrong line 9ⁿ ≡ 2n [7] is our own illustration of 'multiplies by the exponent'; the pack gives no literal wrong line.",
+   "The bac count for M-ARI-04 was not used, to keep the video short."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 70,
+  "est_seconds": 30,
+  "declared_seconds": 39,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "3^(2n) = 9^n",
+    "lhs": "3**(2*n)",
+    "rhs": "9**n",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3**(2*n)",
+     "rhs": "9**n"
+    }
+   },
+   {
+    "claim_en": "9 − 2 = 7, so 9 ≡ 2 [7]",
+    "lhs": "9-2",
+    "rhs": "7",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "7",
+     "rhs": "7"
+    }
+   },
+   {
+    "claim_en": "Right version, n=3: 9^3 − 2^3 is divisible by 7 (= 7·103)",
+    "lhs": "9**3-2**3",
+    "rhs": "7*103",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "721",
+     "rhs": "721"
+    }
+   },
+   {
+    "claim_en": "Wrong version, n=3: 9^3 − 2·3 = 723 is NOT divisible by 7, so 9^n ≡ 2n [7] fails",
+    "lhs": "Rational(723,7)",
+    "rhs": "Integer(103)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0.286)",
+     "lhs": "723/7",
+     "rhs": "103"
+    }
+   },
+   {
+    "claim_en": "2021 + 1 = 6·337, so 2021 ≡ −1 [6]",
+    "lhs": "2021+1",
+    "rhs": "6*337",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2022",
+     "rhs": "2022"
+    }
+   },
+   {
+    "claim_en": "2^n − 2^n = 0",
+    "lhs": "2**n-2**n",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2629,
+  "output_tokens": 8057,
+  "output_tokens_details": {
+   "thinking_tokens": 5269
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.043566,
+ "batch_price": true,
+ "fails": []
+}

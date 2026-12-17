@@ -1,0 +1,575 @@
+{
+ "id": "KEY-3002-P-RC-05",
+ "job": {
+  "id": "KEY-3002-P-RC-05",
+  "kind": "key_idea",
+  "subject": "phy",
+  "batch": "v2/phy_ch02",
+  "module": "3002",
+  "chapter": "chapter_02",
+  "also_modules": [
+   "3012"
+  ],
+  "skill": "P-RC-05",
+  "bac_count": 22,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "kinetic"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "تفريغ المكثفة: عبارة تتناقص",
+   "en": "Discharging a capacitor: an expression that decreases"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "u_C = E\\left(1 - e^{-t/RC}\\right)"
+    },
+    {
+     "name": "to",
+     "value": "u_C = E\\,e^{-t/RC}"
+    },
+    {
+     "name": "accent",
+     "value": "e^{-t/RC}"
+    }
+   ],
+   "voice_ar": "هَلْ تَعْرِفُونَ مَاذَا يَحْدُثُ لِعِبَارَةِ الشَّحْنِ عِنْدَمَا تَتَفَرَّغُ المُكَثِّفَةُ؟",
+   "voice_en": "Do you know what happens to the charging expression when the capacitor discharges?",
+   "caption_ar": "ماذا يتغير عند التفريغ؟",
+   "caption_en": "What changes at discharge?",
+   "source_ids": [
+    "v2/brain/phy_ch02.json#skill_cards/P-RC-05",
+    "v2/brain/misconceptions/phy.json#MC-PHY-058"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "تفريغ المكثفة || دون مولد || الطرف الثاني = 0"
+     },
+     {
+      "name": "accent",
+      "value": "دون مولد"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "لِنَبْدَأْ بِفِكْرَةٍ بَسِيطَةٍ. فِي التَّفْرِيغِ لَا يُوجَدُ مُوَلِّدٌ. لِذَلِكَ الطَّرَفُ الثَّانِي لِلْمُعَادَلَةِ يُسَاوِي صِفْرًا.",
+    "voice_en": "Let's start with a simple idea. In discharge there is no generator. So the right-hand side of the equation equals zero.",
+    "caption_ar": "دون مولد، الطرف الثاني صفر",
+    "caption_en": "No generator, right-hand side is zero",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RC-05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.graph_draw",
+    "params": [
+     {
+      "name": "curve",
+      "value": "10\\,e^{-t/2}"
+     },
+     {
+      "name": "x_min",
+      "value": "0"
+     },
+     {
+      "name": "x_max",
+      "value": "8"
+     },
+     {
+      "name": "marks",
+      "value": "يبدأ من E || يتناقص نحو 0"
+     },
+     {
+      "name": "accent",
+      "value": "تفريغ المكثفة"
+     }
+    ],
+    "voice_ar": "العِبَارَةُ هِيَ: يُو سِي يُسَاوِي إِي ضَرْبَ إِ أُسِّ نَاقِصِ تِي عَلَى إِرْ سِي. تَبْدَأُ مِنْ إِي، وَتَتَنَاقَصُ نَحْوَ صِفْرٍ.",
+    "voice_en": "The expression is: u_C equals E times e to the power minus t over RC. It starts from E and decreases towards zero.",
+    "caption_ar": "تبدأ من E وتتناقص نحو 0",
+    "caption_en": "Starts at E and tends to 0",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RC-05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "للتفريغ: $u_C = E(1 - e^{-t/RC})$"
+     },
+     {
+      "name": "right",
+      "value": "للتفريغ: $u_C = E e^{-t/RC}$"
+     },
+     {
+      "name": "cross_out",
+      "value": "$u_C = E(1 - e^{-t/RC})$"
+     },
+     {
+      "name": "fix",
+      "value": "$u_C = E e^{-t/RC}$"
+     }
+    ],
+    "voice_ar": "هُنَا فَخٌّ كَلَاسِيكِيٌّ: اسْتِعْمَالُ عِبَارَةِ الشَّحْنِ فِي التَّفْرِيغِ. هَذَا خَطَأٌ. فِي التَّفْرِيغِ تَتَنَاقَصُ العِبَارَةُ مِنْ إِي نَحْوَ صِفْرٍ.",
+    "voice_en": "Here is a classic trap: using the charging expression for discharge. This is wrong. In discharge the expression decreases from E towards zero.",
+    "caption_ar": "لا تستعملوا عبارة الشحن",
+    "caption_en": "Don't use the charging expression",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-058"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "10\\,e^{-t/2} = 2"
+     },
+     {
+      "name": "term",
+      "value": "10"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "e^{-t/2} = \\frac{2}{10}"
+     }
+    ],
+    "voice_ar": "لِنُطَبِّقْ. مُكَثِّفَةٌ مَشْحُونَةٌ تَحْتَ عَشَرَةِ فُولْط، وَثَابِتُ الزَّمَنِ ثَانِيَتَانِ. مَتَى يُصْبِحُ التَّوَتُّرُ فُولْطَيْنِ؟ نَقْسِمُ عَلَى عَشَرَةٍ.",
+    "voice_en": "Let's apply it. A capacitor charged under 10 volts, time constant 2 seconds. When does the voltage become 2 volts? We divide by ten.",
+    "caption_ar": "نقسم على 10",
+    "caption_en": "We divide by 10",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RC-05"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "e^{-t/2} = 0{,}2"
+     },
+     {
+      "name": "to",
+      "value": "t = 2\\,\\ln 5"
+     },
+     {
+      "name": "accent",
+      "value": "\\ln 5"
+     }
+    ],
+    "voice_ar": "نَجِدُ: الأُسِّيَّةُ تُسَاوِي صِفْر فَاصِل اثْنَان. بِاسْتِعْمَالِ اللُّوغَارِيتْمِ، تِي يُسَاوِي ثَابِتَ الزَّمَنِ ضَرْبَ لُوغَارِيتْم خَمْسَةٍ.",
+    "voice_en": "We find: the exponential equals 0.2. Using the logarithm, t equals the time constant times ln 5.",
+    "caption_ar": "نستعمل اللوغاريتم",
+    "caption_en": "We use the logarithm",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RC-05"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "t = 2 × 1,61 || t ≈ 3,2 s"
+     },
+     {
+      "name": "accent",
+      "value": "t ≈ 3,2 s"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "ثُمَّ نَحْسِبُ: اثْنَانِ ضَرْبَ وَاحِد فَاصِل وَاحِد وَسِتُّونَ. فَالنَّتِيجَةُ تَقْرِيبًا ثَلَاثَة فَاصِل اثْنَان ثَانِيَةٍ.",
+    "voice_en": "Then we compute: 2 times 1.61. So the result is about 3.2 seconds.",
+    "caption_ar": "النتيجة: حوالي 3,2 ثانية",
+    "caption_en": "Result: about 3.2 seconds",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RC-05"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "$i > 0$ في التفريغ"
+     },
+     {
+      "name": "right",
+      "value": "q تتناقص، إذن $i < 0$"
+     },
+     {
+      "name": "cross_out",
+      "value": "$i > 0$"
+     },
+     {
+      "name": "fix",
+      "value": "$i < 0$"
+     }
+    ],
+    "voice_ar": "وَهُنَا فَخٌّ ثَانٍ: ظَنُّ أَنَّ تَيَّارَ التَّفْرِيغِ مُوجَبٌ بِتَوْجِيهِ الشَّحْنِ. لَكِنَّ الشِّحْنَةَ تَتَنَاقَصُ، إِذَنْ مُشْتَقَّتُهَا سَالِبَةٌ.",
+    "voice_en": "And here is a second trap: thinking the discharge current is positive with the charging orientation. But the charge decreases, so its derivative is negative.",
+    "caption_ar": "الشحنة تتناقص، إذن التيار سالب",
+    "caption_en": "Charge decreases, so current is negative",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-057"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "22 سؤالا منقطا || في 12 سنة مختلفة || 2011-2026"
+     },
+     {
+      "name": "accent",
+      "value": "22 سؤالا منقطا"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "فِي فَهْرَسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ: اثْنَانِ وَعِشْرُونَ سُؤَالًا مُنَقَّطًا يَخُصُّ هَذِهِ المَهَارَةَ، فِي اثْنَتَيْ عَشْرَةَ سَنَةً مُخْتَلِفَةً.",
+    "voice_en": "In our index of real bac papers: 22 scored questions use this skill, in 12 different years.",
+    "caption_ar": "22 سؤالا في فهرس البكالوريا",
+    "caption_en": "22 questions in our bac index",
+    "source_ids": [
+     "v2/brain/phy/bac_steps.json#3002/count/P-RC-05"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3002/chapter_02/source.json#chapter.title",
+   "v2/brain/phy_ch02.json#skill_cards/P-RC-05",
+   "v2/brain/misconceptions/phy.json#MC-PHY-057",
+   "v2/brain/misconceptions/phy.json#MC-PHY-058",
+   "v2/brain/phy/bac_steps.json#3002/count/P-RC-05"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "u_C = E e^{-t/RC} satisfies RC du_C/dt + u_C = 0",
+    "lhs": "R*C*diff(E*exp(-t/(R*C)), t) + E*exp(-t/(R*C))",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "At t = 0 the discharge voltage equals E",
+    "lhs": "E*exp(-0/(R*C))",
+    "rhs": "E",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The discharge voltage tends to 0 as t grows",
+    "lhs": "limit(E*exp(-t/(R*C)), t, oo)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The charging expression is NOT the discharge expression",
+    "lhs": "E*(1 - exp(-t/(R*C)))",
+    "rhs": "E*exp(-t/(R*C))",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Dividing 2 by 10 gives 0.2",
+    "lhs": "Rational(2,10)",
+    "rhs": "Float(0.2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "With tau = 2 s, e^{-t/2} = 0.2 gives t = 2 ln 5",
+    "lhs": "exp(-(2*log(5))/2)",
+    "rhs": "Rational(1,5)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "10 e^{-t/2} equals 2 V at t = 2 ln 5",
+    "lhs": "10*exp(-(2*log(5))/2)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2 x 1.61 is about 3.2",
+    "lhs": "2*Float(1.61)",
+    "rhs": "Float(3.2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.03
+   },
+   {
+    "claim_en": "2 ln 5 is about 3.2",
+    "lhs": "2*log(5)",
+    "rhs": "Float(3.2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.03
+   },
+   {
+    "claim_en": "The discharge current i = dq/dt is negative: dq/dt = -(Q/RC) e^{-t/RC}",
+    "lhs": "diff(Q*exp(-t/(R*C)), t)",
+    "rhs": "-Q/(R*C)*exp(-t/(R*C))",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "numbers: hook math_motion.equation_morph.from 1 is not in the pack but a passing sympy check verifies it",
+   "numbers: scene 3 wrong_right.split.wrong 1 is not in the pack but a passing sympy check verifies it"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 146,
+  "est_seconds": 63,
+  "declared_seconds": 66,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "u_C = E e^{-t/RC} satisfies RC du_C/dt + u_C = 0",
+    "lhs": "R*C*diff(E*exp(-t/(R*C)), t) + E*exp(-t/(R*C))",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "At t = 0 the discharge voltage equals E",
+    "lhs": "E*exp(-0/(R*C))",
+    "rhs": "E",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "E",
+     "rhs": "E"
+    }
+   },
+   {
+    "claim_en": "The discharge voltage tends to 0 as t grows",
+    "lhs": "limit(E*exp(-t/(R*C)), t, oo)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "The charging expression is NOT the discharge expression",
+    "lhs": "E*(1 - exp(-t/(R*C)))",
+    "rhs": "E*exp(-t/(R*C))",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "E*(1 - exp(-t/(C*R)))",
+     "rhs": "E*exp(-t/(C*R))"
+    }
+   },
+   {
+    "claim_en": "Dividing 2 by 10 gives 0.2",
+    "lhs": "Rational(2,10)",
+    "rhs": "Float(0.2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/5",
+     "rhs": "0.200000000000000"
+    }
+   },
+   {
+    "claim_en": "With tau = 2 s, e^{-t/2} = 0.2 gives t = 2 ln 5",
+    "lhs": "exp(-(2*log(5))/2)",
+    "rhs": "Rational(1,5)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/5",
+     "rhs": "1/5"
+    }
+   },
+   {
+    "claim_en": "10 e^{-t/2} equals 2 V at t = 2 ln 5",
+    "lhs": "10*exp(-(2*log(5))/2)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "2 x 1.61 is about 3.2",
+    "lhs": "2*Float(1.61)",
+    "rhs": "Float(3.2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.03,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.03 (|diff| = 0.02)",
+     "lhs": "3.22000000000000",
+     "rhs": "3.20000000000000"
+    }
+   },
+   {
+    "claim_en": "2 ln 5 is about 3.2",
+    "lhs": "2*log(5)",
+    "rhs": "Float(3.2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.03,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.03 (|diff| = 0.0189)",
+     "lhs": "2*log(5)",
+     "rhs": "3.20000000000000"
+    }
+   },
+   {
+    "claim_en": "The discharge current i = dq/dt is negative: dq/dt = -(Q/RC) e^{-t/RC}",
+    "lhs": "diff(Q*exp(-t/(R*C)), t)",
+    "rhs": "-Q/(R*C)*exp(-t/(R*C))",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-Q*exp(-t/(C*R))/(C*R)",
+     "rhs": "-Q*exp(-t/(C*R))/(C*R)"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2836,
+  "output_tokens": 13374,
+  "output_tokens_details": {
+   "thinking_tokens": 8582
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.070358,
+ "batch_price": true
+}

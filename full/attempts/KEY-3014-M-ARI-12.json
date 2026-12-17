@@ -1,0 +1,556 @@
+{
+ "id": "KEY-3014-M-ARI-12",
+ "job": {
+  "id": "KEY-3014-M-ARI-12",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ari2",
+  "module": "3014",
+  "chapter": "chapter_08",
+  "also_modules": [],
+  "skill": "M-ARI-12",
+  "bac_count": 5,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "المضاعف المشترك الأصغر",
+   "en": "The PPCM"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "المضاعف المشترك الأصغر = العوامل المشتركة فقط"
+    },
+    {
+     "name": "right",
+     "value": "المضاعف المشترك الأصغر = كل العوامل بالأس الأكبر"
+    },
+    {
+     "name": "cross_out",
+     "value": "العوامل المشتركة فقط"
+    },
+    {
+     "name": "fix",
+     "value": "كل العوامل بالأس الأكبر"
+    }
+   ],
+   "voice_ar": "هَلِ المُضَاعَفُ المُشْتَرَكُ الأَصْغَرُ هُوَ العَوَامِلُ المُشْتَرَكَةُ فَقَطْ؟ لَا، هَذَا فَخٌّ مَعْرُوفٌ.",
+   "voice_en": "Is the PPCM just the common factors? No, this is a well-known trap.",
+   "caption_ar": "فخ معروف في المضاعف المشترك",
+   "caption_en": "A well-known trap with the PPCM",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-360",
+    "v2/brain/math_ari2.json#skill_cards/M-ARI-12"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "d \\times m = ab"
+     },
+     {
+      "name": "to",
+      "value": "m = \\frac{ab}{d}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{ab}{d}"
+     }
+    ],
+    "voice_ar": "القَاسِمُ المُشْتَرَكُ الأَكْبَرُ ضَرْبَ المُضَاعَفِ المُشْتَرَكِ الأَصْغَرِ يُسَاوِي جُدَاءَ العَدَدَيْنِ. إِذَنِ المُضَاعَفُ يُسَاوِي الجُدَاءَ عَلَى القَاسِمِ.",
+    "voice_en": "The PGCD times the PPCM equals the product of the two numbers. So the PPCM equals the product divided by the PGCD.",
+    "caption_ar": "المضاعف = الجداء ÷ القاسم",
+    "caption_en": "PPCM = product ÷ PGCD",
+    "source_ids": [
+     "v2/brain/math_ari2.json#skill_cards/M-ARI-12"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "المضاعف = ab"
+     },
+     {
+      "name": "right",
+      "value": "المضاعف = ab ÷ d"
+     },
+     {
+      "name": "cross_out",
+      "value": "ab"
+     },
+     {
+      "name": "fix",
+      "value": "ab ÷ d"
+     }
+    ],
+    "voice_ar": "خَطَأٌ آخَرُ: أَخْذُ الجُدَاءِ كَمَا هُوَ. لَا بُدَّ مِنَ القِسْمَةِ عَلَى القَاسِمِ المُشْتَرَكِ الأَكْبَرِ.",
+    "voice_en": "Another mistake: taking the product as it is. You must divide by the PGCD.",
+    "caption_ar": "لا تنسوا القسمة على القاسم",
+    "caption_en": "Do not forget to divide by the PGCD",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-360"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "84 = 2^{2} \\times 3 \\times 7"
+     },
+     {
+      "name": "to",
+      "value": "120 = 2^{3} \\times 3 \\times 5"
+     },
+     {
+      "name": "accent",
+      "value": "2^{3}"
+     }
+    ],
+    "voice_ar": "نَحْسُبُ المُضَاعَفَ المُشْتَرَكَ الأَصْغَرَ لِأَرْبَعَةٍ وَثَمَانِينَ وَمِائَةٍ وَعِشْرِينَ. نُحَلِّلُ كُلَّ عَدَدٍ إِلَى عَوَامِلَ أَوَّلِيَّةٍ.",
+    "voice_en": "We compute the PPCM of 84 and 120. We factorise each number into prime factors.",
+    "caption_ar": "نحلل كل عدد إلى عوامل أولية",
+    "caption_en": "Factorise each number into primes",
+    "source_ids": [
+     "v2/brain/math_ari2.json#skill_cards/M-ARI-12"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "2^{2} \\times 3 \\times 7 \\ ,\\ 2^{3} \\times 3 \\times 5"
+     },
+     {
+      "name": "cancel",
+      "value": "2^{2}"
+     },
+     {
+      "name": "result",
+      "value": "2^{3} \\times 3 \\times 5 \\times 7"
+     }
+    ],
+    "voice_ar": "نَأْخُذُ كُلَّ العَوَامِلِ بِالأُسِّ الأَكْبَرِ: اثْنَانِ مُكَعَّبٌ ضَرْبَ ثَلَاثَةٍ ضَرْبَ خَمْسَةٍ ضَرْبَ سَبْعَةٍ.",
+    "voice_en": "We take all the factors with the greatest exponent: 2 cubed times 3 times 5 times 7.",
+    "caption_ar": "كل العوامل بالأس الأكبر",
+    "caption_en": "All factors, greatest exponent",
+    "source_ids": [
+     "v2/brain/math_ari2.json#skill_cards/M-ARI-12"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "m \\times 12 = 84 \\times 120"
+     },
+     {
+      "name": "term",
+      "value": "12"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "m = \\frac{84 \\times 120}{12} = 840"
+     }
+    ],
+    "voice_ar": "نَتَحَقَّقُ بِالقَاسِمِ المُشْتَرَكِ الأَكْبَرِ، وَهُوَ اثْنَا عَشَرَ: أَرْبَعَةٌ وَثَمَانُونَ ضَرْبَ مِائَةٍ وَعِشْرِينَ عَلَى اثْنَيْ عَشَرَ يُسَاوِي ثَمَانِمِائَةٍ وَأَرْبَعِينَ.",
+    "voice_en": "We check with the PGCD, which is 12: 84 times 120 divided by 12 equals 840.",
+    "caption_ar": "النتيجة: ثمانمائة وأربعون",
+    "caption_en": "Result: 840",
+    "source_ids": [
+     "v2/brain/math_ari2.json#skill_cards/M-ARI-12"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2024 - دورة جوان - شعبة الرياضيات - الموضوع الثاني - التمرين 3"
+     },
+     {
+      "name": "question",
+      "value": "المعادلة (E): 7x − 8y = 2 ذات المجهولين الصحيحين x و y. نضع d القاسم المشترك الأكبر و m المضاعف المشترك الأصغر للعددين x و y. عيّن الثنائيات (x ; y) بحيث d = 2 و m = 510"
+     }
+    ],
+    "voice_ar": "هَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، سَنَةَ أَلْفَيْنِ وَأَرْبَعَةٍ وَعِشْرِينَ، شُعْبَةُ الرِّيَاضِيَّاتِ.",
+    "voice_en": "This is a real bac question, year 2024, Maths stream.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "v2/out/3014/chapter_08/practice.json#p_05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "عيّن الثنائيات (x ; y) بحيث d = 2 و m = 510"
+     },
+     {
+      "name": "circle",
+      "value": "d = 2 و m = 510"
+     }
+    ],
+    "voice_ar": "المَطْلُوبُ: القَاسِمُ المُشْتَرَكُ الأَكْبَرُ يُسَاوِي اثْنَيْنِ، وَالمُضَاعَفُ المُشْتَرَكُ الأَصْغَرُ يُسَاوِي خَمْسَمِائَةٍ وَعَشَرَةً.",
+    "voice_en": "Required: the PGCD equals 2 and the PPCM equals 510.",
+    "caption_ar": "المعطيان: d = 2 و m = 510",
+    "caption_en": "Given: d = 2 and m = 510",
+    "source_ids": [
+     "v2/out/3014/chapter_08/practice.json#p_05"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "|xy| = d \\times m"
+     },
+     {
+      "name": "to",
+      "value": "|xy| = 2 \\times 510 = 1020"
+     },
+     {
+      "name": "accent",
+      "value": "1020"
+     }
+    ],
+    "voice_ar": "القِيمَةُ المُطْلَقَةُ لِجُدَاءِ العَدَدَيْنِ تُسَاوِي القَاسِمَ ضَرْبَ المُضَاعَفِ، أَيْ أَلْفًا وَعِشْرِينَ.",
+    "voice_en": "The absolute value of the product of the two numbers equals the PGCD times the PPCM, that is 1020.",
+    "caption_ar": "الجداء يساوي ألفا وعشرين",
+    "caption_en": "The product is 1020",
+    "source_ids": [
+     "v2/out/3014/chapter_08/practice.json#p_05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال 1ب"
+     },
+     {
+      "name": "points",
+      "value": "1"
+     }
+    ],
+    "voice_ar": "بَعْدَ الحَلِّ نَجِدُ الثُّنَائِيَّةَ سَالِبَ أَرْبَعَةٍ وَثَلَاثِينَ، سَالِبَ ثَلَاثِينَ. وَهَذَا الجُزْءُ بِعَلَامَةٍ وَاحِدَةٍ.",
+    "voice_en": "After solving we find the pair (−34 ; −30). This part is worth one mark.",
+    "caption_ar": "علامة واحدة",
+    "caption_en": "One mark",
+    "source_ids": [
+     "v2/out/3014/chapter_08/practice.json#p_05"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "v2/brain/math_ari2.json#skill_cards/M-ARI-12"
+   ]
+  },
+  "source_ids": [
+   "v2/brain/math_ari2.json#skill_cards/M-ARI-12",
+   "v2/brain/misconceptions/math.json#MC-MATH-360",
+   "v2/out/3014/chapter_08/practice.json#p_05"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "d times m = ab gives m = ab/d",
+    "lhs": "d*(a*b/d)",
+    "rhs": "a*b",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "84 = 2^2 x 3 x 7",
+    "lhs": "2**2*3*7",
+    "rhs": "84",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "120 = 2^3 x 3 x 5",
+    "lhs": "2**3*3*5",
+    "rhs": "120",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "PPCM = 2^3 x 3 x 5 x 7 = 840",
+    "lhs": "2**3*3*5*7",
+    "rhs": "840",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "84 x 120 / 12 = 840",
+    "lhs": "84*120/12",
+    "rhs": "840",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong move (the product 84 x 120 without dividing) does not give the PPCM 840",
+    "lhs": "84*120",
+    "rhs": "840",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "d x m = 2 x 510 = 1020",
+    "lhs": "2*510",
+    "rhs": "1020",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The pair (-34 ; -30) satisfies 7x - 8y = 2",
+    "lhs": "7*(-34)-8*(-30)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "For (34 ; 30) with PGCD 2: PPCM = 34 x 30 / 2 = 510",
+    "lhs": "34*30/2",
+    "rhs": "510",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 6 bac_paper.exam_sheet.header 73 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 141,
+  "est_seconds": 61,
+  "declared_seconds": 87,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "d times m = ab gives m = ab/d",
+    "lhs": "d*(a*b/d)",
+    "rhs": "a*b",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "a*b",
+     "rhs": "a*b"
+    }
+   },
+   {
+    "claim_en": "84 = 2^2 x 3 x 7",
+    "lhs": "2**2*3*7",
+    "rhs": "84",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "84",
+     "rhs": "84"
+    }
+   },
+   {
+    "claim_en": "120 = 2^3 x 3 x 5",
+    "lhs": "2**3*3*5",
+    "rhs": "120",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "120",
+     "rhs": "120"
+    }
+   },
+   {
+    "claim_en": "PPCM = 2^3 x 3 x 5 x 7 = 840",
+    "lhs": "2**3*3*5*7",
+    "rhs": "840",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "840",
+     "rhs": "840"
+    }
+   },
+   {
+    "claim_en": "84 x 120 / 12 = 840",
+    "lhs": "84*120/12",
+    "rhs": "840",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "840",
+     "rhs": "840"
+    }
+   },
+   {
+    "claim_en": "The wrong move (the product 84 x 120 without dividing) does not give the PPCM 840",
+    "lhs": "84*120",
+    "rhs": "840",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 9.24e+03)",
+     "lhs": "10080",
+     "rhs": "840"
+    }
+   },
+   {
+    "claim_en": "d x m = 2 x 510 = 1020",
+    "lhs": "2*510",
+    "rhs": "1020",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1020",
+     "rhs": "1020"
+    }
+   },
+   {
+    "claim_en": "The pair (-34 ; -30) satisfies 7x - 8y = 2",
+    "lhs": "7*(-34)-8*(-30)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "For (34 ; 30) with PGCD 2: PPCM = 34 x 30 / 2 = 510",
+    "lhs": "34*30/2",
+    "rhs": "510",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "510",
+     "rhs": "510"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3434,
+  "output_tokens": 17713,
+  "output_tokens_details": {
+   "thinking_tokens": 13004
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.092651,
+ "batch_price": true,
+ "fails": []
+}

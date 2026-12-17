@@ -1,0 +1,395 @@
+{
+ "id": "CH-3013-04",
+ "job": {
+  "id": "CH-3013-04",
+  "kind": "chapter",
+  "subject": "chem",
+  "batch": "v2/chem_ch04",
+  "module": "3013",
+  "chapter": "chapter_04",
+  "also_modules": [],
+  "example_skill": "C-CELL-01",
+  "styles": [
+   "math_motion",
+   "big_numbers",
+   "kinetic"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   120
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "الأعمدة والتحليل الكهربائي في دقيقتين",
+   "en": "Cells and electrolysis in two minutes"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "math_motion",
+   "big_numbers",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 4.5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\mathrm{Cu} + 2\\mathrm{Ag}^{+} = \\mathrm{Cu}^{2+} + 2\\mathrm{Ag}"
+    },
+    {
+     "name": "to",
+     "value": "\\mathrm{Q}_{r} = \\frac{[\\mathrm{Cu}^{2+}]}{[\\mathrm{Ag}^{+}]^{2}}"
+    },
+    {
+     "name": "accent",
+     "value": "\\mathrm{Q}_{r}"
+    }
+   ],
+   "voice_ar": "هَلْ تَعْرِفُونَ كَيْفَ نَعْرِفُ اتِّجَاهَ تَطَوُّرِ العَمُودِ؟ لِنَرَ ذَلِكَ مَعًا.",
+   "voice_en": "Do you know how we find the direction in which a cell evolves? Let's see it together.",
+   "caption_ar": "كيف نعرف اتجاه التطور؟",
+   "caption_en": "How do we know the direction of evolution?",
+   "source_ids": [
+    "v2/brain/chem_ch04.json#skill_cards/C-CELL-01",
+    "v2/brain/chem_ch04.json#skill_cards/C-CELL-02"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "big_numbers.growing_bars",
+    "params": [
+     {
+      "name": "bars",
+      "value": "كسر التفاعل=23 || القطبان والتفاعلات=19"
+     }
+    ],
+    "voice_ar": "فِي فِهْرِسِنَا لِأَسْئِلَةِ البَكَالُورْيَا الحَقِيقِيَّةِ: ثَلَاثَةٌ وَعِشْرُونَ سُؤَالًا مُنَقَّطًا عَنْ كَسْرِ التَّفَاعُلِ، وَتِسْعَةَ عَشَرَ سُؤَالًا عَنِ القُطْبَيْنِ.",
+    "voice_en": "In our index of real bac papers: twenty-three scored questions on the reaction quotient, and nineteen on the poles.",
+    "caption_ar": "أسئلة منقطة في فهرسنا",
+    "caption_en": "Scored questions in our index",
+    "source_ids": [
+     "v2/brain/chem/bac_steps.json#3013/count/C-CELL-01",
+     "v2/brain/chem/bac_steps.json#3013/count/C-CELL-04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\mathrm{Q}_{r,i} = \\frac{[\\mathrm{Cu}^{2+}]_{i}}{[\\mathrm{Ag}^{+}]_{i}^{2}}"
+     },
+     {
+      "name": "to",
+      "value": "\\mathrm{Q}_{r,i} = \\frac{0{,}10}{0{,}10^{2}} = 10"
+     },
+     {
+      "name": "accent",
+      "value": "10"
+     }
+    ],
+    "voice_ar": "نَكْتُبُ الذَّائِبَ فَقَطْ، وَالصُّلْبُ لَا يَظْهَرُ. النَّوَاتِجُ فِي البَسْطِ، وَالمُعَامِلُ أُسٌّ. التَّرْكِيزَانِ صِفْر فَاصِل عَشَرَة، فَالنَّاتِجُ عَشَرَة.",
+    "voice_en": "We write dissolved species only; solids do not appear. Products on top, the coefficient becomes a power. Both concentrations are 0.10, so the result is 10.",
+    "caption_ar": "كسر التفاعل الابتدائي يساوي 10",
+    "caption_en": "Initial reaction quotient equals 10",
+    "source_ids": [
+     "v2/brain/chem_ch04.json#skill_cards/C-CELL-01"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "Qr < K: مباشر || Qr > K: غير مباشر || Qr = K: لا تطور"
+     },
+     {
+      "name": "accent",
+      "value": "Qr < K: مباشر"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "نُقَارِنُ كَسْرَ التَّفَاعُلِ بِالثَّابِتِ كَا: إِنْ كَانَ أَصْغَرَ، فَالاتِّجَاهُ مُبَاشِرٌ. وَإِنْ كَانَ أَكْبَرَ، فَغَيْرُ مُبَاشِرٍ. وَإِنْ سَاوَاهُ، فَلَا تَطَوُّرَ.",
+    "voice_en": "We compare the reaction quotient with K: if smaller, the direct direction; if larger, the reverse; if equal, no evolution.",
+    "caption_ar": "نقارن كسر التفاعل بالثابت",
+    "caption_en": "Compare Qr with K",
+    "source_ids": [
+     "v2/brain/chem_ch04.json#skill_cards/C-CELL-02"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3013/chapter_04/svg/fig_daniell.svg"
+     },
+     {
+      "name": "labels",
+      "value": "جسر ملحي || سلك: الإلكترونات || القطب السالب: أكسدة || القطب الموجب: إرجاع"
+     },
+     {
+      "name": "accent_label",
+      "value": "القطب السالب: أكسدة"
+     }
+    ],
+    "voice_ar": "العَمُودُ نِصْفَا عَمُودٍ يَرْبِطُهُمَا جِسْرٌ مِلْحِيٌّ وَسِلْكٌ. فِي القُطْبِ السَّالِبِ أَكْسَدَةٌ، وَفِي القُطْبِ المُوجَبِ إِرْجَاعٌ، وَالشَّوَارِدُ فِي المَحَالِيلِ.",
+    "voice_en": "A cell is two half-cells joined by a salt bridge and a wire. Oxidation at the negative pole, reduction at the positive pole, ions in the solutions.",
+    "caption_ar": "نصفا عمود وجسر ملحي",
+    "caption_en": "Two half-cells and a salt bridge",
+    "source_ids": [
+     "v2/brain/chem_ch04.json#skill_cards/C-CELL-03",
+     "v2/brain/chem_ch04.json#skill_cards/C-CELL-04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "(-)\\ \\mathrm{M}_1|\\mathrm{M}_1^{n+}"
+     },
+     {
+      "name": "to",
+      "value": "(-)\\ \\mathrm{M}_1|\\mathrm{M}_1^{n+}||\\mathrm{M}_2^{p+}|\\mathrm{M}_2\\ (+)"
+     },
+     {
+      "name": "accent",
+      "value": "||"
+     }
+    ],
+    "voice_ar": "فِي الرَّمْزِ الاصْطِلَاحِيِّ، القُطْبُ السَّالِبُ عَلَى اليَسَارِ. الخَطُّ المُفْرَدُ يَفْصِلُ المَعْدِنَ عَنْ مَحْلُولِهِ، وَالخَطَّانِ هُمَا الجِسْرُ المِلْحِيُّ.",
+    "voice_en": "In the conventional notation the negative pole is on the left. The single line separates a metal from its solution; the double line is the salt bridge.",
+    "caption_ar": "الرمز الاصطلاحي للعمود",
+    "caption_en": "The cell's conventional notation",
+    "source_ids": [
+     "v2/brain/chem_ch04.json#skill_cards/C-CELL-05"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "big_numbers.count_up",
+    "params": [
+     {
+      "name": "value",
+      "value": "96500"
+     },
+     {
+      "name": "label",
+      "value": "ثابت F بوحدة C/mol"
+     }
+    ],
+    "voice_ar": "كَمِّيَّةُ الكَهْرَبَاءِ تُسَاوِي شِدَّةَ التَّيَّارِ ضَرْبَ المُدَّةِ، وَتُسَاوِي زِدْ إِكْس إِفْ. وَالسَّعَةُ العُظْمَى تَأْتِي مِنَ المُتَفَاعِلِ المُحِدِّ.",
+    "voice_en": "The quantity of electricity equals current times time, and equals z x F. The maximum capacity comes from the limiting reactant.",
+    "caption_ar": "كمية الكهرباء والسعة",
+    "caption_en": "Quantity of electricity and capacity",
+    "source_ids": [
+     "v2/brain/chem_ch04.json#skill_cards/C-CELL-06",
+     "v2/brain/chem_ch04.json#skill_cards/C-CELL-07"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "تحول قسري || مولد يفرض العكس || المصعد: الموجب || المهبط: السالب"
+     },
+     {
+      "name": "accent",
+      "value": "تحول قسري"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "التَّحْلِيلُ الكَهْرَبَائِيُّ تَحَوُّلٌ قَسْرِيٌّ: مُوَلِّدٌ يَفْرِضُ العَكْسَ. المَصْعَدُ عَلَى المُوجَبِ، وَالمَهْبِطُ عَلَى السَّالِبِ، وَالطَّاقَةُ الكَهْرَبَائِيَّةُ تَصِيرُ كِيمْيَائِيَّةً.",
+    "voice_en": "Electrolysis is a forced transformation: a generator imposes the reverse. Anode on the positive, cathode on the negative; electrical energy becomes chemical.",
+    "caption_ar": "التحليل الكهربائي تحول قسري",
+    "caption_en": "Electrolysis is a forced transformation",
+    "source_ids": [
+     "v2/brain/chem_ch04.json#skill_cards/C-CELL-08"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت لمزيد من الدروس"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِمَزِيدٍ مِنَ الدُّرُوسِ القَصِيرَةِ، وَلْنَتَعَلَّمْ مَعًا.",
+   "voice_en": "Follow Fhemt for more short lessons, and let's learn together.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": [
+    "v2/brain/chem_ch04.json#skill_cards/C-CELL-09"
+   ]
+  },
+  "source_ids": [
+   "v2/brain/chem_ch04.json#skill_cards/C-CELL-01",
+   "v2/brain/chem_ch04.json#skill_cards/C-CELL-02",
+   "v2/brain/chem_ch04.json#skill_cards/C-CELL-03",
+   "v2/brain/chem_ch04.json#skill_cards/C-CELL-04",
+   "v2/brain/chem_ch04.json#skill_cards/C-CELL-05",
+   "v2/brain/chem_ch04.json#skill_cards/C-CELL-06",
+   "v2/brain/chem_ch04.json#skill_cards/C-CELL-07",
+   "v2/brain/chem_ch04.json#skill_cards/C-CELL-08",
+   "v2/brain/chem_ch04.json#skill_cards/C-CELL-09",
+   "v2/brain/chem/bac_steps.json#3013/count/C-CELL-01",
+   "v2/brain/chem/bac_steps.json#3013/count/C-CELL-04"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Worked example: Qr,i = 0.10 / 0.10^2 = 10",
+    "lhs": "Rational(10,100)/Rational(10,100)**2",
+    "rhs": "10",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Q = z x F equals n(e-) F when n(e-) = z x",
+    "lhs": "(z*x)*F",
+    "rhs": "z*x*F",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Capacity and time: I times (Qmax/I) gives Qmax = z x_max F",
+    "lhs": "I*(z*x_max*F/I)",
+    "rhs": "z*x_max*F",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Electrolysis: m = M I dt /(z F) is consistent with dt = m z F/(M I)",
+    "lhs": "M*I*(m*z*F/(M*I))/(z*F)",
+    "rhs": "m",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The Arabic reading of K as «كَا» is not in the pronunciation file; it needs a native check.",
+   "Skill C-CELL-09 (electrolysis quantities) is not detailed in the video for lack of time; the final end card only cites it as a source.",
+   "The pack has no real bac item, so no bac question is quoted."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 140,
+  "est_seconds": 61,
+  "declared_seconds": 70,
+  "styles_used": [
+   "big_numbers",
+   "kinetic",
+   "math_motion"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Worked example: Qr,i = 0.10 / 0.10^2 = 10",
+    "lhs": "Rational(10,100)/Rational(10,100)**2",
+    "rhs": "10",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "10",
+     "rhs": "10"
+    }
+   },
+   {
+    "claim_en": "Q = z x F equals n(e-) F when n(e-) = z x",
+    "lhs": "(z*x)*F",
+    "rhs": "z*x*F",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "F*x*z",
+     "rhs": "F*x*z"
+    }
+   },
+   {
+    "claim_en": "Capacity and time: I times (Qmax/I) gives Qmax = z x_max F",
+    "lhs": "I*(z*x_max*F/I)",
+    "rhs": "z*x_max*F",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "F*x_max*z",
+     "rhs": "F*x_max*z"
+    }
+   },
+   {
+    "claim_en": "Electrolysis: m = M I dt /(z F) is consistent with dt = m z F/(M I)",
+    "lhs": "M*I*(m*z*F/(M*I))/(z*F)",
+    "rhs": "m",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "m",
+     "rhs": "m"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 7216,
+  "output_tokens": 21804,
+  "output_tokens_details": {
+   "thinking_tokens": 17193
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.116888,
+ "batch_price": true
+}

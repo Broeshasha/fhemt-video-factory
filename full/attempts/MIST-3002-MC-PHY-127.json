@@ -1,0 +1,378 @@
+{
+ "id": "MIST-3002-MC-PHY-127",
+ "job": {
+  "id": "MIST-3002-MC-PHY-127",
+  "kind": "mistake",
+  "subject": "phy",
+  "batch": "v2/phy_ch04",
+  "module": "3002",
+  "chapter": "chapter_04",
+  "also_modules": [
+   "3012"
+  ],
+  "misconception": "MC-PHY-127",
+  "quiz_options_using_it": 10,
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "kinetic"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: قلب النسبة في الدور الذاتي",
+   "en": "Common mistake: inverting the ratio in the natural period"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "\\(T_0 = 2\\pi\\sqrt{k/m}\\)"
+    },
+    {
+     "name": "right",
+     "value": "\\(T_0 = 2\\pi\\sqrt{m/k}\\)"
+    },
+    {
+     "name": "cross_out",
+     "value": "\\sqrt{k/m}"
+    },
+    {
+     "name": "fix",
+     "value": "\\sqrt{m/k}"
+    }
+   ],
+   "voice_ar": "هَلْ تَقْلِبُونَ النِّسْبَةَ فِي قَانُونِ الدَّوْرِ؟",
+   "voice_en": "Do you flip the ratio in the period formula?",
+   "caption_ar": "أين تقع الكتلة؟",
+   "caption_en": "Where does the mass go?",
+   "source_ids": [
+    "v2/brain/misconceptions/phy.json#MC-PHY-127"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3002/chapter_04/svg/ch04_spring_forces.svg"
+     },
+     {
+      "name": "caption",
+      "value": "نواس مرن: جسم ونابض"
+     }
+    ],
+    "voice_ar": "فِي النَّوَاسِ المَرِنِ جِسْمٌ مَرْبُوطٌ بِنَابِضٍ. الدَّوْرُ الذَّاتِيُّ يَعْتَمِدُ عَلَى كُتْلَتِهِ وَعَلَى ثَابِتِ المَرُونَةِ.",
+    "voice_en": "In a spring pendulum a body hangs on a spring. The natural period depends on its mass and on the stiffness constant.",
+    "caption_ar": "نواس مرن",
+    "caption_en": "Spring pendulum",
+    "source_ids": [
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-02",
+     "v2/out/3002/chapter_04/extras.json#q_001"
+    ]
+   },
+   {
+    "seconds": 3.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "الكتلة || في البسط || تحت الجذر"
+     },
+     {
+      "name": "accent",
+      "value": "في البسط"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: الكُتْلَةُ فِي البَسْطِ، تَحْتَ الجَذْرِ.",
+    "voice_en": "Remember: the mass is on top, under the root.",
+    "caption_ar": "الكتلة في البسط",
+    "caption_en": "Mass on top",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-127",
+     "v2/out/3002/chapter_04/extras.json#q_001"
+    ]
+   },
+   {
+    "seconds": 4.5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "الدور الذاتي: \\(T_0 = 2\\pi\\sqrt{m/k}\\)"
+     },
+     {
+      "name": "highlight",
+      "value": "m/k"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "الدَّوْرُ الذَّاتِيُّ: اِثْنَانِ بِي ضَرْبُ جَذْرِ إِمْ عَلَى كَا.",
+    "voice_en": "The natural period: 2π times the root of m over k.",
+    "caption_ar": "الكتلة فوق",
+    "caption_en": "Mass on top",
+    "source_ids": [
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-02"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "\\(\\omega_0 = \\sqrt{m/k}\\)"
+     },
+     {
+      "name": "right",
+      "value": "\\(\\omega_0 = \\sqrt{k/m}\\)"
+     },
+     {
+      "name": "cross_out",
+      "value": "\\sqrt{m/k}"
+     },
+     {
+      "name": "fix",
+      "value": "\\sqrt{k/m}"
+     }
+    ],
+    "voice_ar": "أَمَّا أُومِيغَا صِفْر فَتُسَاوِي جَذْرَ كَا عَلَى إِمْ، وَالعَكْسُ خَطَأٌ.",
+    "voice_en": "As for omega zero, it equals the root of k over m, and the opposite is wrong.",
+    "caption_ar": "انتبهوا للترتيب",
+    "caption_en": "Watch the order",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-127",
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-02"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "حوّلوا: 400 g = 0,4 kg"
+     },
+     {
+      "name": "highlight",
+      "value": "0,4 kg"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: أَرْبَعُمِائَةِ غْرَامٍ هِيَ صِفْر فَاصِل أَرْبَعَةٌ كِيلُوغْرَامٍ. حَوِّلُوا الوَحْدَةَ قَبْلَ الحِسَابِ.",
+    "voice_en": "Example: 400 grams is 0.4 kilograms. Convert the unit before computing.",
+    "caption_ar": "الكتلة بالكيلوغرام",
+    "caption_en": "Mass in kilograms",
+    "source_ids": [
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-02"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "كتلة × 4 || دور × 2"
+     },
+     {
+      "name": "accent",
+      "value": "دور × 2"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "وَإِذَا ضُرِبَتِ الكُتْلَةُ فِي أَرْبَعَةٍ، يَتَضَاعَفُ الدَّوْرُ.",
+    "voice_en": "And if the mass is multiplied by 4, the period doubles.",
+    "caption_ar": "كتلة ×4 ⇒ دور ×2",
+    "caption_en": "Mass ×4 ⇒ period ×2",
+    "source_ids": [
+     "v2/out/3002/chapter_04/extras.json#q_e02",
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-02"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 3.5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت لمزيد من الأخطاء الشائعة"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِمَزِيدٍ مِنَ الأَخْطَاءِ الشَّائِعَةِ.",
+   "voice_en": "Follow Fhemt for more common mistakes.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3002/chapter_04/source.json#chapter.title",
+   "v2/brain/misconceptions/phy.json#MC-PHY-127",
+   "v2/brain/phy_ch04.json#skill_cards/P-OSC-02",
+   "v2/out/3002/chapter_04/extras.json#q_001",
+   "v2/out/3002/chapter_04/extras.json#q_e02"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The wrong version sqrt(k/m) is not equal to the correct sqrt(m/k)",
+    "lhs": "sqrt(k/m)",
+    "rhs": "sqrt(m/k)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "omega0 = 2π/T0 = sqrt(k/m) when T0 = 2π sqrt(m/k)",
+    "lhs": "2*pi/(2*pi*sqrt(m/k))",
+    "rhs": "sqrt(k/m)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "For m = 0.4 kg and k = 40 N/m, sqrt(m/k) = 0.1",
+    "lhs": "sqrt(Rational(4,10)/40)",
+    "rhs": "Rational(1,10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Mass multiplied by 4 gives a period multiplied by 2",
+    "lhs": "2*pi*sqrt(4*m/k)",
+    "rhs": "2*(2*pi*sqrt(m/k))",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 70,
+  "est_seconds": 30,
+  "declared_seconds": 39,
+  "styles_used": [
+   "kinetic",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The wrong version sqrt(k/m) is not equal to the correct sqrt(m/k)",
+    "lhs": "sqrt(k/m)",
+    "rhs": "sqrt(m/k)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "sqrt(k)/sqrt(m)",
+     "rhs": "sqrt(m)/sqrt(k)"
+    }
+   },
+   {
+    "claim_en": "omega0 = 2π/T0 = sqrt(k/m) when T0 = 2π sqrt(m/k)",
+    "lhs": "2*pi/(2*pi*sqrt(m/k))",
+    "rhs": "sqrt(k/m)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "sqrt(k)/sqrt(m)",
+     "rhs": "sqrt(k)/sqrt(m)"
+    }
+   },
+   {
+    "claim_en": "For m = 0.4 kg and k = 40 N/m, sqrt(m/k) = 0.1",
+    "lhs": "sqrt(Rational(4,10)/40)",
+    "rhs": "Rational(1,10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/10",
+     "rhs": "1/10"
+    }
+   },
+   {
+    "claim_en": "Mass multiplied by 4 gives a period multiplied by 2",
+    "lhs": "2*pi*sqrt(4*m/k)",
+    "rhs": "2*(2*pi*sqrt(m/k))",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4*pi*sqrt(m)/sqrt(k)",
+     "rhs": "4*pi*sqrt(m)/sqrt(k)"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3225,
+  "output_tokens": 7016,
+  "output_tokens_details": {
+   "thinking_tokens": 3974
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.038957,
+ "batch_price": true,
+ "fails": []
+}

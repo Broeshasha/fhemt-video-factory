@@ -1,0 +1,562 @@
+{
+ "id": "CH-3004-02",
+ "job": {
+  "id": "CH-3004-02",
+  "kind": "chapter",
+  "subject": "math",
+  "batch": "v2/math_ch02",
+  "module": "3004",
+  "chapter": "chapter_02",
+  "also_modules": [
+   "3014"
+  ],
+  "example_skill": "M-EXP-07",
+  "styles": [
+   "big_numbers",
+   "whiteboard",
+   "math_motion"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   120
+  ]
+ },
+ "model": "claude-code (written in session, no API)",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "الدالتان الأسية واللوغاريتمية في دقيقتين",
+   "en": "Exponential and logarithm functions in 2 minutes"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "big_numbers",
+   "whiteboard",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "big_numbers.count_up",
+   "params": [
+    {
+     "name": "value",
+     "value": "48"
+    },
+    {
+     "name": "label",
+     "value": "سؤالا منقطا في مشتقة الأسية"
+    }
+   ],
+   "voice_ar": "ثَمَانِيَةٌ وَأَرْبَعُونَ سُؤَالًا مُنَقَّطًا فِي مُشْتَقَّةِ الأُسِّيَّةِ، فِي فَهْرَسِ البَكَالُورْيَا عِنْدَنَا.",
+   "voice_en": "Forty-eight scored questions on the derivative of the exponential, in our bac index.",
+   "caption_ar": "48 سؤالا منقطا عن المشتقة",
+   "caption_en": "48 scored questions on the derivative",
+   "source_ids": [
+    "v2/brain/math/bac_steps.json#3004/count/M-EXP-07"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "قواعد الأسية للجداء والقسمة والقوة فقط"
+     },
+     {
+      "name": "highlight",
+      "value": "فقط"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "قَوَاعِدُ الأُسِّيَّةِ لِلجُدَاءِ وَالقِسْمَةِ وَالقُوَّةِ فَقَطْ، وَلَيْسَتْ لِلمَجْمُوعِ.",
+    "voice_en": "The exponential rules are only for products, quotients and powers, not for sums.",
+    "caption_ar": "للجداء والقسمة والقوة فقط",
+    "caption_en": "Only for products, quotients, powers",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "e^{a} \\times e^{b}"
+     },
+     {
+      "name": "to",
+      "value": "e^{a+b}"
+     },
+     {
+      "name": "accent",
+      "value": "a+b"
+     }
+    ],
+    "voice_ar": "مَثَلًا: إِ أُسْ أَ ضَرْب إِ أُسْ بِي، يُسَاوِي إِ أُسْ أَ زَائِد بِي.",
+    "voice_en": "For example: e to the a times e to the b equals e to the a plus b.",
+    "caption_ar": "الجداء يصبح مجموع أسس",
+    "caption_en": "A product becomes a sum of exponents",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3004/chapter_02/svg/fig_01_exp_curve.svg"
+     },
+     {
+      "name": "caption",
+      "value": "منحنى الأسية فوق محور الفواصل"
+     }
+    ],
+    "voice_ar": "إِ أُسْ إِكْس مُتَزَايِدَةٌ تَمَامًا، وَمَنْحَنَاهَا فَوْقَ مِحْوَرِ الفَوَاصِلِ، وَنِهَايَتُهَا عِنْدَ نَاقِص مَا لَا نِهَايَةَ صِفْرٌ.",
+    "voice_en": "exp is strictly increasing, its curve is above the x-axis, and its limit at minus infinity is zero.",
+    "caption_ar": "متزايدة وفوق محور الفواصل",
+    "caption_en": "Increasing and above the x-axis",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-04",
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-03"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3004/chapter_02/svg/fig_03_exp_ln_symmetry.svg"
+     },
+     {
+      "name": "labels",
+      "value": "منحنى exp || منحنى ln || المستقيم y = x"
+     },
+     {
+      "name": "accent_label",
+      "value": "المستقيم y = x"
+     }
+    ],
+    "voice_ar": "مِنْ أَجْلِ أَ مُوجَبٍ، لُوغَارِيتْم أَ هُوَ الحَلُّ الوَحِيدُ لِلمُعَادَلَةِ إِ أُسْ إِكْس يُسَاوِي أَ.",
+    "voice_en": "For positive a, ln a is the only solution of e to the x equals a.",
+    "caption_ar": "ln a حل المعادلة e^x = a",
+    "caption_en": "ln a solves e^x = a",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-08"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\ln(ab)"
+     },
+     {
+      "name": "to",
+      "value": "\\ln a + \\ln b"
+     },
+     {
+      "name": "accent",
+      "value": "\\ln a + \\ln b"
+     }
+    ],
+    "voice_ar": "لُوغَارِيتْم أَ بِي يُسَاوِي لُوغَارِيتْم أَ زَائِد لُوغَارِيتْم بِي. أَمَّا لُوغَارِيتْم أَ زَائِد بِي فَفَخٌّ: لَا قَاعِدَةَ لَهَا.",
+    "voice_en": "ln(ab) equals ln a plus ln b. But ln(a+b) is a trap: it has no rule.",
+    "caption_ar": "فخ: ln(a+b) بلا قاعدة",
+    "caption_en": "Trap: ln(a+b) has no rule",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-09"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "big_numbers.pop_icons",
+    "params": [
+     {
+      "name": "icon",
+      "value": "check"
+     },
+     {
+      "name": "count",
+      "value": "3"
+     },
+     {
+      "name": "label",
+      "value": "ثلاث خطوات: الشرط ثم الحل ثم التحقق"
+     }
+    ],
+    "voice_ar": "لِحَلِّ مُعَادَلَةٍ فِيهَا لُوغَارِيتْم: شَرْطُ الوُجُودِ أَوَّلًا، ثُمَّ الحَلُّ، ثُمَّ نُبْقِي الحُلُولَ المُحَقِّقَةَ لِلشَّرْطِ.",
+    "voice_en": "To solve an equation with ln: existence condition first, then solve, then keep only the roots that satisfy the condition.",
+    "caption_ar": "الشرط ثم الحل ثم التحقق",
+    "caption_en": "Condition, solve, check",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-10"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "احسب f'(x) حيث f(x) = xe^{-x}"
+     },
+     {
+      "name": "highlight",
+      "value": "f'(x)"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: إِفْ إِكْس يُسَاوِي إِكْس ضَرْب إِ أُسْ نَاقِص إِكْس. مُشْتَقَّةُ إِ أُسْ نَاقِص إِكْس هِيَ نَاقِص إِ أُسْ نَاقِص إِكْس.",
+    "voice_en": "Example: f(x) = x times e to the minus x. The derivative of e to the minus x is minus e to the minus x.",
+    "caption_ar": "مثال: احسب المشتقة",
+    "caption_en": "Example: compute the derivative",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-07"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f'(x) = 1 \\times e^{-x} + x \\times (-e^{-x})"
+     },
+     {
+      "name": "to",
+      "value": "f'(x) = (1-x)e^{-x}"
+     },
+     {
+      "name": "accent",
+      "value": "(1-x)"
+     }
+    ],
+    "voice_ar": "إِذَنْ إِفْ بْرِيم إِكْس يُسَاوِي وَاحِدٌ ضَرْب الأُسِّيَّةِ، زَائِد إِكْس ضَرْب نَاقِص الأُسِّيَّةِ. نُخْرِجُ الأُسِّيَّةَ عَامِلًا مُشْتَرَكًا.",
+    "voice_en": "So f′(x) = 1 times the exponential plus x times minus the exponential. Factor out the exponential.",
+    "caption_ar": "نخرج الأسية عاملا مشتركا",
+    "caption_en": "Factor out the exponential",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-07"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "big_numbers.growing_bars",
+    "params": [
+     {
+      "name": "bars",
+      "value": "مشتقة الأسية=48 || الدالة ln∘u=30 || قواعد ln=3 || معادلات ln=3"
+     }
+    ],
+    "voice_ar": "فِي فَهْرَسِ البَكَالُورْيَا عِنْدَنَا، مِنْ أَلْفَيْنِ وَثَمَانِيَةٍ إِلَى أَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ: ثَمَانِيَةٌ وَأَرْبَعُونَ سُؤَالًا لِمُشْتَقَّةِ الأُسِّيَّةِ، وَثَلَاثُونَ لِلدَّالَّةِ لُوغَارِيتْم يُو.",
+    "voice_en": "In our bac index, 2008 to 2026: 48 scored questions on the derivative of the exponential and 30 on the function ln of u.",
+    "caption_ar": "أسئلة منقطة في فهرسنا",
+    "caption_en": "Scored questions in our index",
+    "source_ids": [
+     "v2/brain/math/bac_steps.json#3004/count/M-EXP-07",
+     "v2/brain/math/bac_steps.json#3004/count/M-EXP-11",
+     "v2/brain/math/bac_steps.json#3004/count/M-EXP-09",
+     "v2/brain/math/bac_steps.json#3004/count/M-EXP-10"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "y' = ay"
+     },
+     {
+      "name": "to",
+      "value": "y = C\\,e^{ax}"
+     },
+     {
+      "name": "accent",
+      "value": "e^{ax}"
+     }
+    ],
+    "voice_ar": "وَالمُعَادَلَةُ إِيغْرِيك بْرِيم يُسَاوِي أَ إِيغْرِيك، مَعَ أَ يُخَالِفُ صِفْرًا، حُلُولُهَا إِيغْرِيك يُسَاوِي سِي إِ أُسْ أَ إِكْس.",
+    "voice_en": "The equation y′ = ay, with a not zero, has solutions y = C e to the ax.",
+    "caption_ar": "حلول y' = ay",
+    "caption_en": "Solutions of y' = ay",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-14"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت لمراجعات قصيرة"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِلمَزِيدِ مِنَ المُرَاجَعَاتِ القَصِيرَةِ.",
+   "voice_en": "Follow Fhemt for more short reviews.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_02/source.json#chapter.title",
+   "v2/brain/math_ch02.json#skill_cards/M-EXP-01",
+   "v2/brain/math_ch02.json#skill_cards/M-EXP-03",
+   "v2/brain/math_ch02.json#skill_cards/M-EXP-04",
+   "v2/brain/math_ch02.json#skill_cards/M-EXP-07",
+   "v2/brain/math_ch02.json#skill_cards/M-EXP-08",
+   "v2/brain/math_ch02.json#skill_cards/M-EXP-09",
+   "v2/brain/math_ch02.json#skill_cards/M-EXP-10",
+   "v2/brain/math_ch02.json#skill_cards/M-EXP-14",
+   "v2/brain/math/bac_steps.json#3004/count/M-EXP-07",
+   "v2/brain/math/bac_steps.json#3004/count/M-EXP-11",
+   "v2/brain/math/bac_steps.json#3004/count/M-EXP-09",
+   "v2/brain/math/bac_steps.json#3004/count/M-EXP-10"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "e^a times e^b equals e^(a+b)",
+    "lhs": "exp(a)*exp(b)",
+    "rhs": "exp(a+b)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "limit of e^x at minus infinity is 0",
+    "lhs": "limit(exp(x), x, -oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "e^(ln a) = a for a > 0",
+    "lhs": "exp(log(a))",
+    "rhs": "a",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "ln(ab) = ln a + ln b for a, b > 0",
+    "lhs": "log(a*b)",
+    "rhs": "log(a)+log(b)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Trap: ln(a+b) is NOT ln a + ln b",
+    "lhs": "log(a+b)",
+    "rhs": "log(a)+log(b)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "derivative of e^(-x) is -e^(-x)",
+    "lhs": "diff(exp(-x), x)",
+    "rhs": "-exp(-x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "product rule step: 1*e^(-x) + x*(-e^(-x)) = (1-x)e^(-x)",
+    "lhs": "1*exp(-x) + x*(-exp(-x))",
+    "rhs": "(1-x)*exp(-x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "derivative of x e^(-x) is (1-x)e^(-x)",
+    "lhs": "diff(x*exp(-x), x)",
+    "rhs": "(1-x)*exp(-x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "y = C e^(ax) satisfies y' = a y",
+    "lhs": "diff(C*exp(a*x), x)",
+    "rhs": "a*(C*exp(a*x))",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "Skills M-EXP-02, 05, 06, 11, 12, 13 are not covered in detail (key ideas only in a 2-minute video).",
+   "The real bac item (2022 June, SE) from the pack was not used in this video.",
+   "Counts for skills with 0 scored questions were deliberately not shown."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 178,
+  "est_seconds": 77,
+  "declared_seconds": 81,
+  "styles_used": [
+   "big_numbers",
+   "math_motion",
+   "whiteboard"
+  ],
+  "sympy": [
+   {
+    "claim_en": "e^a times e^b equals e^(a+b)",
+    "lhs": "exp(a)*exp(b)",
+    "rhs": "exp(a+b)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "exp(a)*exp(b)",
+     "rhs": "exp(a + b)"
+    }
+   },
+   {
+    "claim_en": "limit of e^x at minus infinity is 0",
+    "lhs": "limit(exp(x), x, -oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "e^(ln a) = a for a > 0",
+    "lhs": "exp(log(a))",
+    "rhs": "a",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "a",
+     "rhs": "a"
+    }
+   },
+   {
+    "claim_en": "ln(ab) = ln a + ln b for a, b > 0",
+    "lhs": "log(a*b)",
+    "rhs": "log(a)+log(b)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "log(a*b)",
+     "rhs": "log(a) + log(b)"
+    }
+   },
+   {
+    "claim_en": "Trap: ln(a+b) is NOT ln a + ln b",
+    "lhs": "log(a+b)",
+    "rhs": "log(a)+log(b)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "log(a + b)",
+     "rhs": "log(a) + log(b)"
+    }
+   },
+   {
+    "claim_en": "derivative of e^(-x) is -e^(-x)",
+    "lhs": "diff(exp(-x), x)",
+    "rhs": "-exp(-x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-exp(-x)",
+     "rhs": "-exp(-x)"
+    }
+   },
+   {
+    "claim_en": "product rule step: 1*e^(-x) + x*(-e^(-x)) = (1-x)e^(-x)",
+    "lhs": "1*exp(-x) + x*(-exp(-x))",
+    "rhs": "(1-x)*exp(-x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-x*exp(-x) + exp(-x)",
+     "rhs": "(1 - x)*exp(-x)"
+    }
+   },
+   {
+    "claim_en": "derivative of x e^(-x) is (1-x)e^(-x)",
+    "lhs": "diff(x*exp(-x), x)",
+    "rhs": "(1-x)*exp(-x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-x*exp(-x) + exp(-x)",
+     "rhs": "(1 - x)*exp(-x)"
+    }
+   },
+   {
+    "claim_en": "y = C e^(ax) satisfies y' = a y",
+    "lhs": "diff(C*exp(a*x), x)",
+    "rhs": "a*(C*exp(a*x))",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "C*a*exp(a*x)",
+     "rhs": "C*a*exp(a*x)"
+    }
+   }
+  ]
+ },
+ "usage": {},
+ "cost_usd": 0.0,
+ "batch_price": false
+}

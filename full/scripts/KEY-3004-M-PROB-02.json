@@ -1,0 +1,603 @@
+{
+ "id": "KEY-3004-M-PROB-02",
+ "job": {
+  "id": "KEY-3004-M-PROB-02",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_prob",
+  "module": "3004",
+  "chapter": "chapter_07",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-PROB-02",
+  "bac_count": 21,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "قانون الاحتمال: ثلاث خطوات",
+   "en": "Probability law: three steps"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "نقبل قانونا مجموعه لا يساوي 1"
+    },
+    {
+     "name": "right",
+     "value": "في كل قانون: Σpᵢ = 1"
+    },
+    {
+     "name": "cross_out",
+     "value": "لا يساوي 1"
+    },
+    {
+     "name": "fix",
+     "value": "Σpᵢ = 1"
+    }
+   ],
+   "voice_ar": "هَلْ نَقْبَلُ قَانُونًا مَجْمُوعُ احْتِمَالَاتِهِ لَا يُسَاوِي وَاحِدًا؟ لَا، وَهَذَا فَخٌّ كَلَاسِيكِيٌّ!",
+   "voice_en": "Do we accept a law whose probabilities do not add up to one? No, and this is a classic trap!",
+   "caption_ar": "مجموع الاحتمالات يساوي 1",
+   "caption_en": "The probabilities add up to 1",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-211"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3004/chapter_07/svg/fig_01_law_table.svg"
+     },
+     {
+      "name": "labels",
+      "value": "قيم X || احتمال كل قيمة || المجموع يساوي 1"
+     },
+     {
+      "name": "accent_label",
+      "value": "المجموع يساوي 1"
+     }
+    ],
+    "voice_ar": "المُتَغَيِّرُ العَشْوَائِيُّ إِكْس يُرْفِقُ عَدَدًا بِكُلِّ نَتِيجَةٍ. نَكْتُبُ قِيَمَهُ، ثُمَّ نَحْسُبُ احْتِمَالَ كُلِّ قِيمَةٍ، ثُمَّ نَتَحَقَّقُ.",
+    "voice_en": "The random variable X gives a number to each outcome. We write its values, then compute the probability of each value, then check.",
+    "caption_ar": "ثلاث خطوات لقانون الاحتمال",
+    "caption_en": "Three steps for a probability law",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-02"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "X(\\Omega)=\\{0;1;2\\}"
+     },
+     {
+      "name": "to",
+      "value": "X(\\Omega)=\\{0;1;2\\},\\ C_5^2=10"
+     },
+     {
+      "name": "accent",
+      "value": "C_5^2=10"
+     }
+    ],
+    "voice_ar": "كِيسٌ فِيهِ ثَلَاثُ كُرِيَّاتٍ حَمْرَاءَ وَكُرِيَّتَانِ خَضْرَاوَانِ. نَسْحَبُ كُرِيَّتَيْنِ مَعًا، وَإِكْس عَدَدُ الحَمْرَاءِ. القِيَمُ: صِفْرٌ وَوَاحِدٌ وَاثْنَانِ، وَالحَالَاتُ عَشْرٌ.",
+    "voice_en": "A bag has three red balls and two green balls. We draw two balls at once, and X is the number of red balls. The values: zero, one and two, and there are ten cases.",
+    "caption_ar": "قيم X وعدد الحالات",
+    "caption_en": "The values of X and the number of cases",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "X(Ω) = {1 ; 2}"
+     },
+     {
+      "name": "right",
+      "value": "X(Ω) = {0 ; 1 ; 2}"
+     },
+     {
+      "name": "cross_out",
+      "value": "{1 ; 2}"
+     },
+     {
+      "name": "fix",
+      "value": "{0 ; 1 ; 2}"
+     }
+    ],
+    "voice_ar": "انْتَبِهُوا: لَا تَنْسَوْا قِيمَةً مُمْكِنَةً، مِثْلَ صِفْرٍ. نَمُرُّ عَلَى كُلِّ النَّتَائِجِ وَنَحْسُبُ قِيمَةَ إِكْس لِكُلٍّ مِنْهَا.",
+    "voice_en": "Careful: do not forget a possible value, such as zero. We go through every outcome and compute the value of X for each one.",
+    "caption_ar": "لا تنسوا قيمة ممكنة",
+    "caption_en": "Do not forget a possible value",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-212"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "P(X=1)=\\frac{3\\times 2}{10}"
+     },
+     {
+      "name": "to",
+      "value": "P(X=1)=\\frac{6}{10}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{6}{10}"
+     }
+    ],
+    "voice_ar": "نَحْسُبُ: احْتِمَالُ صِفْرٍ: وَاحِدٌ عَلَى عَشْرَةٍ، وَاحْتِمَالُ وَاحِدٍ: سِتَّةٌ عَلَى عَشْرَةٍ، وَاحْتِمَالُ اثْنَيْنِ: ثَلَاثَةٌ عَلَى عَشْرَةٍ.",
+    "voice_en": "We compute: the probability of zero is one over ten, of one is six over ten, of two is three over ten.",
+    "caption_ar": "نحسب احتمال كل قيمة",
+    "caption_en": "Compute the probability of each value",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\frac{1}{10}+\\frac{6}{10}+\\frac{3}{10}=\\frac{10}{10}"
+     },
+     {
+      "name": "cancel",
+      "value": "\\frac{10}{10}"
+     },
+     {
+      "name": "result",
+      "value": "\\frac{1}{10}+\\frac{6}{10}+\\frac{3}{10}=1"
+     }
+    ],
+    "voice_ar": "نَتَحَقَّقُ: وَاحِدٌ عَلَى عَشْرَةٍ زَائِدُ سِتَّةٍ عَلَى عَشْرَةٍ زَائِدُ ثَلَاثَةٍ عَلَى عَشْرَةٍ يُسَاوِي وَاحِدًا. القَانُونُ صَحِيحٌ.",
+    "voice_en": "We check: one tenth plus six tenths plus three tenths equals one. The law is correct.",
+    "caption_ar": "تحقق: المجموع يساوي 1",
+    "caption_en": "Check: the sum equals 1",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "بكالوريا 2026 - جوان - علوم تجريبية - الموضوع 2 - التمرين 1"
+     },
+     {
+      "name": "question",
+      "value": "كيس فيه كرية خضراء و3 حمراء و6 بيضاء، نسحب 3 كريات في آن واحد. X عدد الألوان المسحوبة. بيّن أن P(X = 2) = 27/40 وعيّن قانون X."
+     }
+    ],
+    "voice_ar": "هَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، سَنَةَ أَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ، شُعْبَةُ العُلُومِ التَّجْرِيبِيَّةِ. المَطْلُوبُ تَعْيِينُ قَانُونِ احْتِمَالِ إِكْس.",
+    "voice_en": "This is a real bac question, 2026, Experimental Sciences stream. We are asked to determine the probability law of X.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "v2/out/3004/chapter_07/practice.json#p_03"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "تعيين قانون X"
+     },
+     {
+      "name": "points",
+      "value": "1"
+     }
+    ],
+    "voice_ar": "هَذَا الجُزْءُ يُسَاوِي نُقْطَةً وَاحِدَةً، وَالقَانُونُ يُحْسَبُ بِالخُطُوَاتِ نَفْسِهَا.",
+    "voice_en": "This part is worth one point, and the law is computed with the same steps.",
+    "caption_ar": "نقطة واحدة",
+    "caption_en": "One point",
+    "source_ids": [
+     "v2/out/3004/chapter_07/practice.json#p_03"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "P(X=1)=\\frac{C_6^3+C_3^3}{120}"
+     },
+     {
+      "name": "to",
+      "value": "P(X=1)=\\frac{7}{40}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{7}{40}"
+     }
+    ],
+    "voice_ar": "احْتِمَالُ وَاحِدٍ: سَبْعَةٌ عَلَى أَرْبَعِينَ، وَاحْتِمَالُ اثْنَيْنِ: سَبْعَةٌ وَعِشْرُونَ عَلَى أَرْبَعِينَ، وَاحْتِمَالُ ثَلَاثَةٍ: سِتَّةٌ عَلَى أَرْبَعِينَ. وَالمَجْمُوعُ وَاحِدٌ.",
+    "voice_en": "The probability of one is seven over forty, of two is twenty-seven over forty, of three is six over forty. The sum is one.",
+    "caption_ar": "قانون X من الإجابة النموذجية",
+    "caption_en": "The law of X from the model answer",
+    "source_ids": [
+     "v2/out/3004/chapter_07/practice.json#p_03"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "v2/brain/math_prob.json#skill_cards/M-PROB-02"
+   ]
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_07/source.json#chapter.title",
+   "v2/brain/math_prob.json#skill_cards/M-PROB-02",
+   "v2/brain/misconceptions/math.json#MC-MATH-211",
+   "v2/brain/misconceptions/math.json#MC-MATH-212",
+   "v2/out/3004/chapter_07/practice.json#p_03"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "C(5,2) = 10 cases",
+    "lhs": "Integer(5)*4/Integer(2)",
+    "rhs": "10",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "P(X=0) = C(2,2)/10 = 1/10",
+    "lhs": "Integer(1)/10",
+    "rhs": "Rational(1,10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "P(X=1) = 3 x 2 / 10 = 6/10",
+    "lhs": "Integer(3)*2/10",
+    "rhs": "Rational(6,10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "6/10 simplifies to 3/5 (pack answer)",
+    "lhs": "Rational(6,10)",
+    "rhs": "Rational(3,5)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "P(X=2) = C(3,2)/10 = 3/10",
+    "lhs": "(Integer(3)*2/2)/10",
+    "rhs": "Rational(3,10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "1/10 + 6/10 + 3/10 = 1",
+    "lhs": "Rational(1,10)+Rational(6,10)+Rational(3,10)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The value 0 is reachable, so P(X=0) is not 0 (forgetting it is wrong)",
+    "lhs": "Rational(1,10)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Number of draws of 3 balls from 10 is C(10,3) = 120",
+    "lhs": "Integer(10)*9*8/6",
+    "rhs": "120",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "P(X=1) = (C(6,3)+C(3,3))/120 = 7/40",
+    "lhs": "(Integer(6)*5*4/6+1)/120",
+    "rhs": "Rational(7,40)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "P(X=3) = 1 x 3 x 6 / 120 = 6/40",
+    "lhs": "Integer(1)*3*6/120",
+    "rhs": "Rational(6,40)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "7/40 + 27/40 + 6/40 = 1",
+    "lhs": "Rational(7,40)+Rational(27,40)+Rational(6,40)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "E(X) = 1 x 7/40 + 2 x 27/40 + 3 x 6/40 = 79/40",
+    "lhs": "1*Rational(7,40)+2*Rational(27,40)+3*Rational(6,40)",
+    "rhs": "Rational(79,40)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The wrong example X(Ω) = {1 ; 2} is only an illustration of misconception MC-MATH-212 (forgetting the value 0); it is not quoted from the pack.",
+   "The bac-index count (21 scored questions) was not used in this video.",
+   "The expectation E(X) = 79/40 of the real bac question is not mentioned in the voice, only the law."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 6 bac_paper.exam_sheet.header 59 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 146,
+  "est_seconds": 63,
+  "declared_seconds": 70,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "C(5,2) = 10 cases",
+    "lhs": "Integer(5)*4/Integer(2)",
+    "rhs": "10",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "10",
+     "rhs": "10"
+    }
+   },
+   {
+    "claim_en": "P(X=0) = C(2,2)/10 = 1/10",
+    "lhs": "Integer(1)/10",
+    "rhs": "Rational(1,10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/10",
+     "rhs": "1/10"
+    }
+   },
+   {
+    "claim_en": "P(X=1) = 3 x 2 / 10 = 6/10",
+    "lhs": "Integer(3)*2/10",
+    "rhs": "Rational(6,10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3/5",
+     "rhs": "3/5"
+    }
+   },
+   {
+    "claim_en": "6/10 simplifies to 3/5 (pack answer)",
+    "lhs": "Rational(6,10)",
+    "rhs": "Rational(3,5)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3/5",
+     "rhs": "3/5"
+    }
+   },
+   {
+    "claim_en": "P(X=2) = C(3,2)/10 = 3/10",
+    "lhs": "(Integer(3)*2/2)/10",
+    "rhs": "Rational(3,10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3/10",
+     "rhs": "3/10"
+    }
+   },
+   {
+    "claim_en": "1/10 + 6/10 + 3/10 = 1",
+    "lhs": "Rational(1,10)+Rational(6,10)+Rational(3,10)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "The value 0 is reachable, so P(X=0) is not 0 (forgetting it is wrong)",
+    "lhs": "Rational(1,10)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0.1)",
+     "lhs": "1/10",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "Number of draws of 3 balls from 10 is C(10,3) = 120",
+    "lhs": "Integer(10)*9*8/6",
+    "rhs": "120",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "120",
+     "rhs": "120"
+    }
+   },
+   {
+    "claim_en": "P(X=1) = (C(6,3)+C(3,3))/120 = 7/40",
+    "lhs": "(Integer(6)*5*4/6+1)/120",
+    "rhs": "Rational(7,40)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "7/40",
+     "rhs": "7/40"
+    }
+   },
+   {
+    "claim_en": "P(X=3) = 1 x 3 x 6 / 120 = 6/40",
+    "lhs": "Integer(1)*3*6/120",
+    "rhs": "Rational(6,40)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3/20",
+     "rhs": "3/20"
+    }
+   },
+   {
+    "claim_en": "7/40 + 27/40 + 6/40 = 1",
+    "lhs": "Rational(7,40)+Rational(27,40)+Rational(6,40)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "E(X) = 1 x 7/40 + 2 x 27/40 + 3 x 6/40 = 79/40",
+    "lhs": "1*Rational(7,40)+2*Rational(27,40)+3*Rational(6,40)",
+    "rhs": "Rational(79,40)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "79/40",
+     "rhs": "79/40"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4724,
+  "output_tokens": 15281,
+  "output_tokens_details": {
+   "thinking_tokens": 10121
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.081781,
+ "batch_price": true
+}

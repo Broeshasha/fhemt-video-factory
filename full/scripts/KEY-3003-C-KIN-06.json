@@ -1,0 +1,513 @@
+{
+ "id": "KEY-3003-C-KIN-06",
+ "job": {
+  "id": "KEY-3003-C-KIN-06",
+  "kind": "key_idea",
+  "subject": "chem",
+  "batch": "v2/chem_ch01",
+  "module": "3003",
+  "chapter": "chapter_01",
+  "also_modules": [
+   "3013"
+  ],
+  "skill": "C-KIN-06",
+  "bac_count": 18,
+  "styles": [
+   "whiteboard",
+   "wrong_right",
+   "math_motion"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "المتابعة بالناقلية",
+   "en": "Monitoring by conductivity"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "whiteboard",
+   "wrong_right",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "whiteboard.marker_highlight",
+   "params": [
+    {
+     "name": "text",
+     "value": "التركيز بأي وحدة في الناقلية؟"
+    },
+    {
+     "name": "highlight",
+     "value": "وحدة"
+    },
+    {
+     "name": "mark",
+     "value": "circle"
+    }
+   ],
+   "voice_ar": "قَبْلَ أَنْ نَبْدَأَ: بِأَيِّ وَحْدَةٍ نَكْتُبُ التَّرْكِيزَ فِي النَّاقِلِيَّةِ؟",
+   "voice_en": "Before we start: in which unit do we write the concentration in conductivity?",
+   "caption_ar": "بأي وحدة نكتب التركيز؟",
+   "caption_en": "In which unit do we write the concentration?",
+   "source_ids": [
+    "v2/brain/chem_ch01.json#skill_cards/C-KIN-06"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\sigma = \\sum \\lambda_i [X_i]"
+     },
+     {
+      "name": "to",
+      "value": "\\sigma = \\lambda_1 [X_1] + \\lambda_2 [X_2] + \\cdots"
+     },
+     {
+      "name": "accent",
+      "value": "\\lambda [X]"
+     }
+    ],
+    "voice_ar": "قَانُونُ النَّاقِلِيَّةِ: سِيغْمَا تُسَاوِي مَجْمُوعَ لَامْدَا فِي التَّرْكِيزِ، لِكُلِّ شَارِدَةٍ.",
+    "voice_en": "The conductivity law: sigma equals the sum of lambda times concentration, for each ion.",
+    "caption_ar": "قانون الناقلية",
+    "caption_en": "The conductivity law",
+    "source_ids": [
+     "v2/brain/chem_ch01.json#skill_cards/C-KIN-06"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "التراكيز بـ mol/L"
+     },
+     {
+      "name": "right",
+      "value": "التراكيز بـ mol/m³"
+     },
+     {
+      "name": "cross_out",
+      "value": "mol/L"
+     },
+     {
+      "name": "fix",
+      "value": "mol/m³"
+     }
+    ],
+    "voice_ar": "اِنْتَبِهُوا: لَا نَضَعُ التَّرْكِيزَ بِوَحْدَةِ مُولٍ فِي اللِّتْرِ، بَلْ بِوَحْدَةِ مُولٍ فِي المِتْرِ المُكَعَّبِ.",
+    "voice_en": "Careful: we do not put the concentration in mol per litre, but in mol per cubic metre.",
+    "caption_ar": "خطأ شائع في الوحدة",
+    "caption_en": "A common mistake in the unit",
+    "source_ids": [
+     "v2/brain/misconceptions/chem.json#MC-CHEM-016"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "1\\,\\mathrm{mol/L}"
+     },
+     {
+      "name": "to",
+      "value": "1000\\,\\mathrm{mol/m^3}"
+     },
+     {
+      "name": "accent",
+      "value": "1000"
+     }
+    ],
+    "voice_ar": "وَاحِدُ مُولٍ فِي اللِّتْرِ يُسَاوِي أَلْفَ مُولٍ فِي المِتْرِ المُكَعَّبِ. حَوِّلُوا أَوَّلًا ثُمَّ اضْرِبُوا.",
+    "voice_en": "One mol per litre equals one thousand mol per cubic metre. Convert first, then multiply.",
+    "caption_ar": "حوّلوا ثم اضربوا",
+    "caption_en": "Convert, then multiply",
+    "source_ids": [
+     "v2/brain/misconceptions/chem.json#MC-CHEM-016",
+     "v2/brain/chem_ch01.json#skill_cards/C-KIN-06"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "الشوارد فقط تنقل التيار"
+     },
+     {
+      "name": "highlight",
+      "value": "الشوارد فقط"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "الشَّوَارِدُ فَقَطْ هِيَ الَّتِي تَنْقُلُ التَّيَّارَ فِي المَحْلُولِ.",
+    "voice_en": "Only ions carry the current in the solution.",
+    "caption_ar": "الشوارد فقط تنقل التيار",
+    "caption_en": "Only ions carry current",
+    "source_ids": [
+     "v2/brain/chem_ch01.json#skill_cards/C-KIN-06"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نحسب الجزيئات المتعادلة"
+     },
+     {
+      "name": "right",
+      "value": "الشوارد فقط، و H₃O⁺ لها أكبر \\(\\lambda\\)"
+     },
+     {
+      "name": "cross_out",
+      "value": "الجزيئات المتعادلة"
+     },
+     {
+      "name": "fix",
+      "value": "الشوارد فقط"
+     }
+    ],
+    "voice_ar": "لَا نَحْسُبُ الجُزَيْئَاتِ المُتَعَادِلَةَ. الشَّوَارِدُ فَقَطْ، وَلِشَارِدَةِ الهِيدْرُونْيُومِ أَكْبَرُ لَامْدَا.",
+    "voice_en": "We do not count neutral molecules. Only ions, and the hydronium ion has the largest lambda.",
+    "caption_ar": "فخ: الجزيئات المتعادلة",
+    "caption_en": "Trap: neutral molecules",
+    "source_ids": [
+     "v2/brain/misconceptions/chem.json#MC-CHEM-017"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\sigma = \\sum \\lambda_i [X_i]"
+     },
+     {
+      "name": "to",
+      "value": "\\sigma = a\\,x + b"
+     },
+     {
+      "name": "accent",
+      "value": "a\\,x + b"
+     }
+    ],
+    "voice_ar": "بِجَدْوَلِ التَّقَدُّمِ نَجِدُ: سِيغْمَا تُسَاوِي أَ فِي إِكْس زَائِد بِي.",
+    "voice_en": "With the progress table we get: sigma equals a times x plus b.",
+    "caption_ar": "بجدول التقدم",
+    "caption_en": "With the progress table",
+    "source_ids": [
+     "v2/brain/chem_ch01.json#skill_cards/C-KIN-06"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "تزداد \\(\\sigma\\) بتشكل شوارد، وتنقص باختفاء H₃O⁺"
+     },
+     {
+      "name": "highlight",
+      "value": "تنقص"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "تَزْدَادُ النَّاقِلِيَّةُ إِذَا تَشَكَّلَتْ شَوَارِدُ، وَتَنْقُصُ إِذَا اخْتَفَتْ شَوَارِدُ نَشِيطَةٌ كَشَارِدَةِ الهِيدْرُونْيُومِ.",
+    "voice_en": "Conductivity rises if ions form, and falls if very mobile ions such as hydronium disappear.",
+    "caption_ar": "متى تزداد؟ ومتى تنقص؟",
+    "caption_en": "When does it rise? When does it fall?",
+    "source_ids": [
+     "v2/brain/chem_ch01.json#skill_cards/C-KIN-06"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\sigma = -290x + 0{,}43"
+     },
+     {
+      "name": "to",
+      "value": "\\sigma_f = -290 \\times 10^{-3} + 0{,}43"
+     },
+     {
+      "name": "accent",
+      "value": "10^{-3}"
+     }
+    ],
+    "voice_ar": "مِثَالٌ مِنْ بَكَالُورْيَا أَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ: نُعَوِّضُ إِكْس بِعَشَرَةٍ أُسْ سَالِبِ ثَلَاثَةٍ.",
+    "voice_en": "An example from bac 2026: we substitute x by ten to the power minus three.",
+    "caption_ar": "مثال: نعوض x",
+    "caption_en": "Example: substitute x",
+    "source_ids": [
+     "v2/brain/chem_ch01.json#skill_cards/C-KIN-06"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\sigma_f = -0{,}29 + 0{,}43"
+     },
+     {
+      "name": "term",
+      "value": "-0{,}29"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "\\sigma_f = 0{,}14\\,\\mathrm{S/m}"
+     }
+    ],
+    "voice_ar": "فَنَجِدُ سَالِبَ صِفْر فَاصِل تِسْعَة وَعِشْرِينَ زَائِد صِفْر فَاصِل ثَلَاثَة وَأَرْبَعِينَ، أَيْ صِفْر فَاصِل أَرْبَعَة عَشَرَ سِيمِنْس فِي المِتْرِ.",
+    "voice_en": "So we get minus 0.29 plus 0.43, that is 0.14 S/m.",
+    "caption_ar": "النتيجة: 0,14 S/m",
+    "caption_en": "Result: 0.14 S/m",
+    "source_ids": [
+     "v2/brain/chem_ch01.json#skill_cards/C-KIN-06"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نأخذ القيمة الابتدائية \\(0{,}43\\)"
+     },
+     {
+      "name": "right",
+      "value": "نعوض \\(x_f\\) فنجد \\(0{,}14\\)"
+     },
+     {
+      "name": "cross_out",
+      "value": "\\(0{,}43\\)"
+     },
+     {
+      "name": "fix",
+      "value": "\\(0{,}14\\)"
+     }
+    ],
+    "voice_ar": "اِنْتَبِهُوا: لَا نَكْتَفِي بِالقِيمَةِ الِابْتِدَائِيَّةِ. نُعَوِّضُ إِكْس النِّهَائِيَّ بِإِشَارَتِهِ.",
+    "voice_en": "Careful: we do not stop at the initial value. We substitute the final x with its sign.",
+    "caption_ar": "عوضوا القيمة النهائية",
+    "caption_en": "Substitute the final value",
+    "source_ids": [
+     "v2/brain/misconceptions/chem.json#MC-CHEM-018"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/brain/chem_ch01.json#skill_cards/C-KIN-06",
+   "v2/brain/misconceptions/chem.json#MC-CHEM-016",
+   "v2/brain/misconceptions/chem.json#MC-CHEM-017",
+   "v2/brain/misconceptions/chem.json#MC-CHEM-018",
+   "v2/out/3003/chapter_01/source.json#chapter.title"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Substituting x = 10^-3 in -290x + 0.43 gives 0.14",
+    "lhs": "-290*Rational(1,1000) + Rational(43,100)",
+    "rhs": "Rational(14,100)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "-290 times 10^-3 equals -0.29",
+    "lhs": "-290*Rational(1,1000)",
+    "rhs": "-Rational(29,100)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "1 mol/L equals 1000 mol/m^3 (1 L = 10^-3 m^3)",
+    "lhs": "1/Rational(1,1000)",
+    "rhs": "1000",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "WRONG: taking the initial value 0.43 as the final sigma is not equal to 0.14",
+    "lhs": "Rational(43,100)",
+    "rhs": "Rational(14,100)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "WRONG: ignoring the sign of a (using +290 x) does not give 0.14",
+    "lhs": "290*Rational(1,1000) + Rational(43,100)",
+    "rhs": "Rational(14,100)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The pack does not explain why only ions conduct, so the video only states that they do.",
+   "No real bac item is quoted; the example is the pack's worked example.",
+   "The bac-index count for C-KIN-06 was left out to keep the video short.",
+   "The unit S/m has no entry in the pronunciation file, so it is read as «سِيمِنْس فِي المِتْرِ»."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 134,
+  "est_seconds": 58,
+  "declared_seconds": 70,
+  "styles_used": [
+   "math_motion",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Substituting x = 10^-3 in -290x + 0.43 gives 0.14",
+    "lhs": "-290*Rational(1,1000) + Rational(43,100)",
+    "rhs": "Rational(14,100)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "7/50",
+     "rhs": "7/50"
+    }
+   },
+   {
+    "claim_en": "-290 times 10^-3 equals -0.29",
+    "lhs": "-290*Rational(1,1000)",
+    "rhs": "-Rational(29,100)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-29/100",
+     "rhs": "-29/100"
+    }
+   },
+   {
+    "claim_en": "1 mol/L equals 1000 mol/m^3 (1 L = 10^-3 m^3)",
+    "lhs": "1/Rational(1,1000)",
+    "rhs": "1000",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1000",
+     "rhs": "1000"
+    }
+   },
+   {
+    "claim_en": "WRONG: taking the initial value 0.43 as the final sigma is not equal to 0.14",
+    "lhs": "Rational(43,100)",
+    "rhs": "Rational(14,100)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0.29)",
+     "lhs": "43/100",
+     "rhs": "7/50"
+    }
+   },
+   {
+    "claim_en": "WRONG: ignoring the sign of a (using +290 x) does not give 0.14",
+    "lhs": "290*Rational(1,1000) + Rational(43,100)",
+    "rhs": "Rational(14,100)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0.58)",
+     "lhs": "18/25",
+     "rhs": "7/50"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3725,
+  "output_tokens": 15812,
+  "output_tokens_details": {
+   "thinking_tokens": 11104
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.083437,
+ "batch_price": true
+}

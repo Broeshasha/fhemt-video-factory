@@ -1,0 +1,448 @@
+{
+ "id": "KEY-3015-M-CPLX-10",
+ "job": {
+  "id": "KEY-3015-M-CPLX-10",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch10",
+  "module": "3015",
+  "chapter": "chapter_10",
+  "also_modules": [],
+  "skill": "M-CPLX-10",
+  "bac_count": 2,
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "math_motion"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "المرجح في الأعداد المركبة",
+   "en": "Barycentre in complex numbers"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4.5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "نقسم على عدد النقط"
+    },
+    {
+     "name": "right",
+     "value": "نقسم على مجموع المعاملات"
+    },
+    {
+     "name": "cross_out",
+     "value": "عدد النقط"
+    },
+    {
+     "name": "fix",
+     "value": "مجموع المعاملات"
+    }
+   ],
+   "voice_ar": "هَلْ نَقْسِمُ عَلَى عَدَدِ النِّقَاطِ؟ لَا، بَلْ عَلَى مَجْمُوعِ المُعَامِلَاتِ.",
+   "voice_en": "Do we divide by the number of points? No, by the sum of the coefficients.",
+   "caption_ar": "نقسم على مجموع المعاملات",
+   "caption_en": "We divide by the sum of the coefficients",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-270"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6.5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "z_G = (αz_A + βz_B + γz_C)/(α + β + γ)"
+     },
+     {
+      "name": "highlight",
+      "value": "(α + β + γ)"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "لِنَتَذَكَّرْ قَاعِدَةَ المَرْجَحِ. لَاحِقَةُ جِي هِيَ مَجْمُوعُ المُعَامِلَاتِ مَضْرُوبَةً فِي اللَّوَاحِقِ، مَقْسُومًا عَلَى مَجْمُوعِ المُعَامِلَاتِ.",
+    "voice_en": "Let's recall the barycentre rule. The affix of G is the sum of the coefficients times the affixes, divided by the sum of the coefficients.",
+    "caption_ar": "قاعدة المرجح",
+    "caption_en": "The barycentre rule",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-10"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "z_G = \\frac{z_A + z_B + z_C}{3}"
+     },
+     {
+      "name": "to",
+      "value": "z_G = \\frac{\\alpha z_A + \\beta z_B + \\gamma z_C}{\\alpha + \\beta + \\gamma}"
+     },
+     {
+      "name": "accent",
+      "value": "\\alpha + \\beta + \\gamma"
+     }
+    ],
+    "voice_ar": "عِنْدَمَا تَكُونُ المُعَامِلَاتُ مُتَسَاوِيَةً، نَجِدُ مَرْكَزَ الثِّقَلِ وَنَقْسِمُ عَلَى ثَلَاثَةٍ. وَفِي الحَالَةِ العَامَّةِ نَقْسِمُ عَلَى مَجْمُوعِ المُعَامِلَاتِ.",
+    "voice_en": "When the coefficients are equal we get the centroid and divide by three. In the general case we divide by the sum of the coefficients.",
+    "caption_ar": "من مركز الثقل إلى الحالة العامة",
+    "caption_en": "From the centroid to the general case",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-10"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "A(2i) ، B(3) ، C(−1 − i) ، {(A;1),(B;1),(C;2)}"
+     },
+     {
+      "name": "highlight",
+      "value": "(C;2)"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "لَدَيْنَا ثَلَاثُ نُقَطٍ: أَ وَبِي وَسِي. نُرِيدُ لَاحِقَةَ جِي، مَرْجَحِ المُعَامِلَاتِ وَاحِدٍ وَاحِدٍ اثْنَيْنِ.",
+    "voice_en": "We have three points A, B and C. We want the affix of G, the barycentre with coefficients 1, 1, 2.",
+    "caption_ar": "مثال: عيّن لاحقة G",
+    "caption_en": "Example: find the affix of G",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-10"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "1 + 1 + 2"
+     },
+     {
+      "name": "to",
+      "value": "4 \\neq 0"
+     },
+     {
+      "name": "accent",
+      "value": "4"
+     }
+    ],
+    "voice_ar": "أَوَّلًا، نَتَحَقَّقُ أَنَّ مَجْمُوعَ المُعَامِلَاتِ غَيْرُ مَعْدُومٍ. وَاحِدٌ زَائِدُ وَاحِدٍ زَائِدُ اثْنَيْنِ يُسَاوِي أَرْبَعَةً، وَهُوَ لَيْسَ صِفْرًا.",
+    "voice_en": "First, check that the sum of the coefficients is not zero. One plus one plus two equals four, which is not zero.",
+    "caption_ar": "المجموع 4 ≠ 0",
+    "caption_en": "The sum 4 ≠ 0",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-10"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "z_G = (2i + 3 + 2(−1 − i))/4"
+     },
+     {
+      "name": "highlight",
+      "value": "2(−1 − i)"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "ثُمَّ نُعَوِّضُ اللَّوَاحِقَ. لَاحِقَةُ سِي مَضْرُوبَةٌ فِي اثْنَيْنِ، وَنَقْسِمُ عَلَى أَرْبَعَةٍ.",
+    "voice_en": "Then we substitute the affixes. The affix of C is multiplied by two, and we divide by four.",
+    "caption_ar": "نعوّض اللواحق",
+    "caption_en": "Substitute the affixes",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-10"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\frac{2i + 3 - 2 - 2i}{4}"
+     },
+     {
+      "name": "cancel",
+      "value": "2i || -2i"
+     },
+     {
+      "name": "result",
+      "value": "\\frac{1}{4}"
+     }
+    ],
+    "voice_ar": "نَنْشُرُ البَسْطَ، فَيَتَلَاشَى حَدَّانِ مُتَعَاكِسَانِ. يَبْقَى وَاحِدٌ، فَتَكُونُ لَاحِقَةُ جِي وَاحِدًا عَلَى أَرْبَعَةٍ.",
+    "voice_en": "We expand the numerator and two opposite terms vanish. One remains, so the affix of G is one over four.",
+    "caption_ar": "z_G = 1/4",
+    "caption_en": "z_G = 1/4",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-10"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نقسم على 3: z_G = 1/3"
+     },
+     {
+      "name": "right",
+      "value": "نقسم على 4: z_G = 1/4"
+     },
+     {
+      "name": "cross_out",
+      "value": "1/3"
+     },
+     {
+      "name": "fix",
+      "value": "1/4"
+     }
+    ],
+    "voice_ar": "انْتَبِهُوا: القِسْمَةُ عَلَى ثَلَاثَةٍ تُعْطِي نَتِيجَةً خَاطِئَةً. الصَّحِيحُ هُوَ القِسْمَةُ عَلَى أَرْبَعَةٍ.",
+    "voice_en": "Careful: dividing by three gives a wrong result. The right way is dividing by four.",
+    "caption_ar": "القسمة على المجموع لا على العدد",
+    "caption_en": "Divide by the sum, not the count",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-270",
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-10"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "نتحقق أن α + β + γ ≠ 0 ثم نقسم عليه"
+     },
+     {
+      "name": "highlight",
+      "value": "α + β + γ ≠ 0"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "لِنَحْفَظْ إِذًا الخُطُوَاتِ: أَوَّلًا نَتَحَقَّقُ أَنَّ المَجْمُوعَ غَيْرُ مَعْدُومٍ، ثُمَّ نَقْسِمُ عَلَيْهِ.",
+    "voice_en": "So let's keep the steps: first check that the sum is not zero, then divide by it.",
+    "caption_ar": "تحقق ثم اقسم",
+    "caption_en": "Check, then divide",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-10"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/tm_ch10.json#skill_cards/M-CPLX-10",
+   "tm/brain/misconceptions/math.json#MC-MATH-270"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Sum of coefficients 1 + 1 + 2 equals 4",
+    "lhs": "1 + 1 + 2",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Real part of z_G: (3 + 2*(-1))/4 = 1/4",
+    "lhs": "(3 + 2*(-1))/4",
+    "rhs": "Rational(1,4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Imaginary part of z_G: (2 + 2*(-1))/4 = 0",
+    "lhs": "(2 + 2*(-1))/4",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "With all coefficients equal to 1 the formula gives the centroid formula",
+    "lhs": "(za + zb + zc)/(1 + 1 + 1)",
+    "rhs": "(za + zb + zc)/3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong result 1/3 (dividing by 3) is not the right result 1/4",
+    "lhs": "Rational(1,3)",
+    "rhs": "Rational(1,4)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count for this skill (2 scored questions, 2019) was not used in this video.",
+   "No figure from the art library fits the barycentre, so no diagram scene was used."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 128,
+  "est_seconds": 56,
+  "declared_seconds": 64,
+  "styles_used": [
+   "math_motion",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Sum of coefficients 1 + 1 + 2 equals 4",
+    "lhs": "1 + 1 + 2",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4",
+     "rhs": "4"
+    }
+   },
+   {
+    "claim_en": "Real part of z_G: (3 + 2*(-1))/4 = 1/4",
+    "lhs": "(3 + 2*(-1))/4",
+    "rhs": "Rational(1,4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/4",
+     "rhs": "1/4"
+    }
+   },
+   {
+    "claim_en": "Imaginary part of z_G: (2 + 2*(-1))/4 = 0",
+    "lhs": "(2 + 2*(-1))/4",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "With all coefficients equal to 1 the formula gives the centroid formula",
+    "lhs": "(za + zb + zc)/(1 + 1 + 1)",
+    "rhs": "(za + zb + zc)/3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "za/3 + zb/3 + zc/3",
+     "rhs": "za/3 + zb/3 + zc/3"
+    }
+   },
+   {
+    "claim_en": "The wrong result 1/3 (dividing by 3) is not the right result 1/4",
+    "lhs": "Rational(1,3)",
+    "rhs": "Rational(1,4)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0.0833)",
+     "lhs": "1/3",
+     "rhs": "1/4"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2472,
+  "output_tokens": 11389,
+  "output_tokens_details": {
+   "thinking_tokens": 7294
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.060069,
+ "batch_price": true
+}

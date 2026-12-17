@@ -1,0 +1,523 @@
+{
+ "id": "KEY-3002-P-RL-03",
+ "job": {
+  "id": "KEY-3002-P-RL-03",
+  "kind": "key_idea",
+  "subject": "phy",
+  "batch": "v2/phy_ch02",
+  "module": "3002",
+  "chapter": "chapter_02",
+  "also_modules": [
+   "3012"
+  ],
+  "skill": "P-RL-03",
+  "bac_count": 24,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "whiteboard"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "ثابت الزمن τ في الدارة RL",
+   "en": "The time constant τ in the RL circuit"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "whiteboard"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\tau = RC"
+    },
+    {
+     "name": "to",
+     "value": "\\tau = \\frac{L}{R+r}"
+    },
+    {
+     "name": "accent",
+     "value": "\\frac{L}{R+r}"
+    }
+   ],
+   "voice_ar": "هَلْ تَزِيدُ إِرْ ثَابِتَ الزَّمَنِ فِي دَارَةِ إِرْ إِلْ؟",
+   "voice_en": "Does R increase the time constant in an RL circuit?",
+   "caption_ar": "هل تزيد R ثابت الزمن؟",
+   "caption_en": "Does R increase the time constant?",
+   "source_ids": [
+    "v2/brain/phy_ch02.json#skill_cards/P-RL-03"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3002/chapter_02/svg/ch02_rl_circuit.svg"
+     },
+     {
+      "name": "caption",
+      "value": "ثابت الزمن يقاس بالثانية"
+     }
+    ],
+    "voice_ar": "هَذِهِ دَارَةُ إِرْ إِلْ. ثَابِتُ الزَّمَنِ فِيهَا يُقَاسُ بِالثَّانِيَةِ.",
+    "voice_en": "This is an RL circuit. Its time constant is measured in seconds.",
+    "caption_ar": "ثابت الزمن يقاس بالثانية",
+    "caption_en": "The time constant is measured in seconds",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RL-03",
+     "v2/out/3002/chapter_02/svg/ch02_rl_circuit.svg"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "τ = L/(R + r) بالثانية"
+     },
+     {
+      "name": "highlight",
+      "value": "L/(R + r)"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "ثَابِتُ الزَّمَنِ يُسَاوِي إِلْ عَلَى إِرْ زَائِدِ إِرْ الصَّغِيرَةِ. نَوَاةٌ حَدِيدِيَّةٌ تَزِيدُ إِلْ، فَيَزِيدُ ثَابِتُ الزَّمَنِ.",
+    "voice_en": "The time constant equals L over R plus r. An iron core increases L, so the time constant grows.",
+    "caption_ar": "نواة حديدية: L تزيد فيزيد τ",
+    "caption_en": "Iron core: L grows, so τ grows",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RL-03"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\tau = \\frac{L}{R+r}"
+     },
+     {
+      "name": "term",
+      "value": "(R+r)"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "L = \\tau \\,(R+r)"
+     }
+    ],
+    "voice_ar": "وَإِذَا طُلِبَتْ إِلْ، نَنْقُلُ المَجْمُوعَ إِلَى الطَّرَفِ الآخَرِ. فَتَكُونُ إِلْ تُسَاوِي ثَابِتَ الزَّمَنِ ضَرْبَ المَجْمُوعِ.",
+    "voice_en": "If L is asked for, we move the sum to the other side. So L equals the time constant times the sum.",
+    "caption_ar": "ننقل المجموع إلى الطرف الآخر",
+    "caption_en": "Move the sum to the other side",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RL-03",
+     "v2/brain/misconceptions/phy.json#MC-PHY-069"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "τ = 100 ms ، R = 5 Ω ، r = 3 Ω . احسب L"
+     },
+     {
+      "name": "highlight",
+      "value": "100 ms"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: ثَابِتُ الزَّمَنِ مِئَةُ مِيلِي ثَانِيَةٍ، وَإِرْ خَمْسَةُ أُومْ، وَإِرْ الصَّغِيرَةُ ثَلَاثَةُ أُومْ. اِحْسُبُوا إِلْ.",
+    "voice_en": "Example: the time constant is 100 ms, R is 5 ohms, r is 3 ohms. Find L.",
+    "caption_ar": "مثال: احسبوا L",
+    "caption_en": "Example: find L",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RL-03"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "L = \\tau \\,(R+r)"
+     },
+     {
+      "name": "to",
+      "value": "L = 0{,}1 \\times 8 = 0{,}8\\ \\text{H}"
+     },
+     {
+      "name": "accent",
+      "value": "0{,}8\\ \\text{H}"
+     }
+    ],
+    "voice_ar": "مِئَةُ مِيلِي ثَانِيَةٍ تُسَاوِي صِفْرًا فَاصِل وَاحِدًا ثَانِيَةً. وَالمَجْمُوعُ ثَمَانِيَةٌ. إِذَنْ إِلْ تُسَاوِي صِفْرًا فَاصِل ثَمَانِيَةً هِنْرِي.",
+    "voice_en": "100 ms equals 0.1 s. The sum is 8. So L equals 0.8 H.",
+    "caption_ar": "L = 0,8 H",
+    "caption_en": "L = 0.8 H",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RL-03"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3002/chapter_02/svg/ch02_rl_rise.svg"
+     },
+     {
+      "name": "caption",
+      "value": "نقرأ τ على المنحنى"
+     }
+    ],
+    "voice_ar": "وَعَلَى المُنْحَنَى، نَقْرَأُ ثَابِتَ الزَّمَنِ عِنْدَمَا يُسَاوِي التَّيَّارُ صِفْرًا فَاصِل ثَلَاثَةً وَسِتِّينَ ضَرْبَ آيْ صِفْرٍ.",
+    "voice_en": "On the curve, we read the time constant where the current equals 0.63 times I0.",
+    "caption_ar": "نقرأ τ على المنحنى",
+    "caption_en": "Read τ on the curve",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RL-03",
+     "v2/out/3002/chapter_02/svg/ch02_rl_rise.svg"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "زيادة R تزيد τ"
+     },
+     {
+      "name": "right",
+      "value": "زيادة R تنقص τ"
+     },
+     {
+      "name": "cross_out",
+      "value": "تزيد τ"
+     },
+     {
+      "name": "fix",
+      "value": "تنقص τ"
+     }
+    ],
+    "voice_ar": "لَاحِظُوا الفَرْقَ. فَخٌّ كَلَاسِيكِيٌّ: تَطْبِيقُ قَاعِدَةِ إِرْ سِي هُنَا. فِي إِرْ إِلْ، إِرْ فِي المَقَامِ، فَزِيَادَتُهَا تُنْقِصُ ثَابِتَ الزَّمَنِ.",
+    "voice_en": "Notice the difference. A classic trap: applying the RC rule here. In RL, R is in the denominator, so increasing it decreases the time constant.",
+    "caption_ar": "R في المقام فتنقص τ",
+    "caption_en": "R is in the denominator, so τ decreases",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-068",
+     "v2/brain/phy_ch02.json#skill_cards/P-RL-03"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "24 سؤالًا في فهرس أسئلة البكالوريا 2008-2026"
+     },
+     {
+      "name": "highlight",
+      "value": "24"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "فِي فَهْرَسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ، أَرْبَعَةٌ وَعِشْرُونَ سُؤَالًا مُنَقَّطًا يَخْتَصُّ بِهَذِهِ المَهَارَةِ، بَيْنَ أَلْفَيْنِ وَثَمَانِيَةٍ وَأَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ.",
+    "voice_en": "In our index of real bac papers, 24 scored questions use this skill, between 2008 and 2026.",
+    "caption_ar": "24 سؤالًا منقطًا في فهرسنا",
+    "caption_en": "24 scored questions in our index",
+    "source_ids": [
+     "v2/brain/phy/bac_steps.json#3002/count/P-RL-03"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "v2/brain/phy_ch02.json#skill_cards/P-RL-03"
+   ]
+  },
+  "source_ids": [
+   "v2/out/3002/chapter_02/source.json#chapter.title",
+   "v2/brain/phy_ch02.json#skill_cards/P-RL-03",
+   "v2/brain/misconceptions/phy.json#MC-PHY-068",
+   "v2/brain/misconceptions/phy.json#MC-PHY-069",
+   "v2/brain/phy/bac_steps.json#3002/count/P-RL-03",
+   "v2/out/3002/chapter_02/svg/ch02_rl_circuit.svg",
+   "v2/out/3002/chapter_02/svg/ch02_rl_rise.svg"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "From tau = L/(R+r), L = tau*(R+r)",
+    "lhs": "(L/(R+r))*(R+r)",
+    "rhs": "L",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "100 ms = 0.1 s",
+    "lhs": "Rational(100,1000)",
+    "rhs": "Rational(1,10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "R + r = 5 + 3 = 8",
+    "lhs": "Integer(5)+Integer(3)",
+    "rhs": "Integer(8)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "L = 0.1 x 8 = 0.8 H",
+    "lhs": "Rational(1,10)*8",
+    "rhs": "Rational(4,5)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "tau decreases when R grows: derivative of L/(R+r) with respect to R is -L/(R+r)^2",
+    "lhs": "diff(L/(R+r), R)",
+    "rhs": "-L/(R+r)**2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong idea that tau increases with R (derivative equal to +L/(R+r)^2) is false",
+    "lhs": "diff(L/(R+r), R)",
+    "rhs": "L/(R+r)**2",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Inverted formula (R+r)/L is not tau",
+    "lhs": "(R+r)/L",
+    "rhs": "L/(R+r)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Multiplying L*(R+r) instead of dividing does not give tau",
+    "lhs": "L*(R+r)",
+    "rhs": "L/(R+r)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "What the small r physically represents (the pack gives only the formula, not the meaning of r)",
+   "That I0 is the maximum current (the pack only writes i = 0,63 I0)",
+   "The exact content of the figure ch02_rl_rise (assumed to show the rise of the current in the RL circuit from its title)",
+   "The Arabic reading of the unit H as هنري (not in the pronunciation file)"
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "numbers: scene 5 math_motion.equation_morph.to 1 is not in the pack but a passing sympy check verifies it"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 140,
+  "est_seconds": 61,
+  "declared_seconds": 64,
+  "styles_used": [
+   "math_motion",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "From tau = L/(R+r), L = tau*(R+r)",
+    "lhs": "(L/(R+r))*(R+r)",
+    "rhs": "L",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "L",
+     "rhs": "L"
+    }
+   },
+   {
+    "claim_en": "100 ms = 0.1 s",
+    "lhs": "Rational(100,1000)",
+    "rhs": "Rational(1,10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/10",
+     "rhs": "1/10"
+    }
+   },
+   {
+    "claim_en": "R + r = 5 + 3 = 8",
+    "lhs": "Integer(5)+Integer(3)",
+    "rhs": "Integer(8)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "8",
+     "rhs": "8"
+    }
+   },
+   {
+    "claim_en": "L = 0.1 x 8 = 0.8 H",
+    "lhs": "Rational(1,10)*8",
+    "rhs": "Rational(4,5)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4/5",
+     "rhs": "4/5"
+    }
+   },
+   {
+    "claim_en": "tau decreases when R grows: derivative of L/(R+r) with respect to R is -L/(R+r)^2",
+    "lhs": "diff(L/(R+r), R)",
+    "rhs": "-L/(R+r)**2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-L/(R + r)**2",
+     "rhs": "-L/(R + r)**2"
+    }
+   },
+   {
+    "claim_en": "The wrong idea that tau increases with R (derivative equal to +L/(R+r)^2) is false",
+    "lhs": "diff(L/(R+r), R)",
+    "rhs": "L/(R+r)**2",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "-L/(R + r)**2",
+     "rhs": "L/(R + r)**2"
+    }
+   },
+   {
+    "claim_en": "Inverted formula (R+r)/L is not tau",
+    "lhs": "(R+r)/L",
+    "rhs": "L/(R+r)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "(R + r)/L",
+     "rhs": "L/(R + r)"
+    }
+   },
+   {
+    "claim_en": "Multiplying L*(R+r) instead of dividing does not give tau",
+    "lhs": "L*(R+r)",
+    "rhs": "L/(R+r)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "L*(R + r)",
+     "rhs": "L/(R + r)"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2667,
+  "output_tokens": 15949,
+  "output_tokens_details": {
+   "thinking_tokens": 11343
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.083064,
+ "batch_price": true,
+ "fails": []
+}

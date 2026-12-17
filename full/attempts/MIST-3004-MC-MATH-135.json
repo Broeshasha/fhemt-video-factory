@@ -1,0 +1,306 @@
+{
+ "id": "MIST-3004-MC-MATH-135",
+ "job": {
+  "id": "MIST-3004-MC-MATH-135",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "v2/math_ch04",
+  "module": "3004",
+  "chapter": "chapter_04",
+  "also_modules": [
+   "3014"
+  ],
+  "misconception": "MC-MATH-135",
+  "quiz_options_using_it": 13,
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: ترك الحد الصعب في f(α)",
+   "en": "Common mistake: leaving the hard term in f(α)"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "نترك ln α كما هو"
+    },
+    {
+     "name": "right",
+     "value": "نعوّض ln α = α − 2"
+    },
+    {
+     "name": "cross_out",
+     "value": "ln α"
+    },
+    {
+     "name": "fix",
+     "value": "ln α = α − 2"
+    }
+   ],
+   "voice_ar": "خَطَأٌ شَائِعٌ: تَرْكُ الحَدِّ الصَّعْبِ كَمَا هُوَ.",
+   "voice_en": "A common mistake: leaving the hard term as it is.",
+   "caption_ar": "خطأ شائع في حساب f(α)",
+   "caption_en": "A common mistake when computing f(α)",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-135"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "استخرج || عوّض || بسّط"
+     },
+     {
+      "name": "accent",
+      "value": "عوّض"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "الحَلُّ فِي ثَلَاثِ خُطُوَاتٍ: نَسْتَخْرِجُ، ثُمَّ نُعَوِّضُ، ثُمَّ نُبَسِّطُ.",
+    "voice_en": "The fix is three steps: extract, then substitute, then simplify.",
+    "caption_ar": "استخرج ثم عوّض ثم بسّط",
+    "caption_en": "Extract, substitute, simplify",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-135",
+     "v2/brain/math_ch04.json#skill_cards/M-STU-04"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\alpha - 2 - \\ln \\alpha = 0"
+     },
+     {
+      "name": "term",
+      "value": "\\ln \\alpha"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "\\ln \\alpha = \\alpha - 2"
+     }
+    ],
+    "voice_ar": "لِنَأْخُذْ مِثَالًا: أَلْفَا يُحَقِّقُ أَلْفَا نَاقِصَ اثْنَيْنِ نَاقِصَ لُوغَارِيتْم أَلْفَا يُسَاوِي صِفْرًا.",
+    "voice_en": "Let's take an example: α satisfies α minus 2 minus ln α equals zero.",
+    "caption_ar": "نستخرج ln α من الشرط",
+    "caption_en": "Extract ln α from the condition",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-04"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f(\\alpha) = \\alpha \\ln \\alpha - \\alpha^{2}"
+     },
+     {
+      "name": "to",
+      "value": "f(\\alpha) = \\alpha(\\alpha - 2) - \\alpha^{2}"
+     },
+     {
+      "name": "accent",
+      "value": "\\alpha - 2"
+     }
+    ],
+    "voice_ar": "إِذَنْ لُوغَارِيتْم أَلْفَا يُسَاوِي أَلْفَا نَاقِصَ اثْنَيْنِ. نُعَوِّضُهُ فِي إِفْ أَلْفَا.",
+    "voice_en": "So ln α equals α minus 2. We substitute it in f(α).",
+    "caption_ar": "نعوّض ln α في f(α)",
+    "caption_en": "Substitute ln α in f(α)",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\alpha^{2} - 2\\alpha - \\alpha^{2}"
+     },
+     {
+      "name": "cancel",
+      "value": "\\alpha^{2} || -\\alpha^{2}"
+     },
+     {
+      "name": "result",
+      "value": "-2\\alpha"
+     }
+    ],
+    "voice_ar": "نَنْشُرُ وَنُبَسِّطُ: أَلْفَا تَرْبِيع يُلْغِي أَلْفَا تَرْبِيع. فَيَبْقَى سَالِبُ اثْنَيْنِ أَلْفَا. وَهَكَذَا يَخْتَفِي الحَدُّ الصَّعْبُ.",
+    "voice_en": "We expand and simplify: α squared cancels α squared. What remains is minus 2α. This is how the hard term disappears.",
+    "caption_ar": "f(α) = −2α",
+    "caption_en": "f(α) = −2α",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-04"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعونا لمزيد من الأخطاء الشائعة"
+    }
+   ],
+   "voice_ar": "تَذَكَّرُوا: اِسْتَخْرِجُوا ثُمَّ عَوِّضُوا. تَابِعُونَا لِمَزِيدٍ مِنَ الأَخْطَاءِ الشَّائِعَةِ فِي فْهِمْتْ.",
+   "voice_en": "Remember: extract, then substitute. Follow us for more common mistakes on Fhemt.",
+   "caption_ar": "تابعونا في فهمت",
+   "caption_en": "Follow us on Fhemt",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-135"
+   ]
+  },
+  "source_ids": [
+   "v2/brain/misconceptions/math.json#MC-MATH-135",
+   "v2/brain/math_ch04.json#skill_cards/M-STU-04"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "From alpha - 2 - ln(alpha) = 0 we get ln(alpha) = alpha - 2 (the two forms of the condition are equivalent)",
+    "lhs": "a - 2 - log(a)",
+    "rhs": "-(log(a) - (a - 2))",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Substituting ln(alpha) = alpha - 2 gives alpha(alpha - 2) - alpha^2 = -2 alpha",
+    "lhs": "a*(a - 2) - a**2",
+    "rhs": "-2*a",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Leaving ln(alpha) in f(alpha) = alpha ln(alpha) - alpha^2 is not the simplified value -2 alpha",
+    "lhs": "a*log(a) - a**2",
+    "rhs": "-2*a",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 65,
+  "est_seconds": 28,
+  "declared_seconds": 33,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "From alpha - 2 - ln(alpha) = 0 we get ln(alpha) = alpha - 2 (the two forms of the condition are equivalent)",
+    "lhs": "a - 2 - log(a)",
+    "rhs": "-(log(a) - (a - 2))",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "a - log(a) - 2",
+     "rhs": "a - log(a) - 2"
+    }
+   },
+   {
+    "claim_en": "Substituting ln(alpha) = alpha - 2 gives alpha(alpha - 2) - alpha^2 = -2 alpha",
+    "lhs": "a*(a - 2) - a**2",
+    "rhs": "-2*a",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-a**2 + a*(a - 2)",
+     "rhs": "-2*a"
+    }
+   },
+   {
+    "claim_en": "Leaving ln(alpha) in f(alpha) = alpha ln(alpha) - alpha^2 is not the simplified value -2 alpha",
+    "lhs": "a*log(a) - a**2",
+    "rhs": "-2*a",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "-a**2 + a*log(a)",
+     "rhs": "-2*a"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3681,
+  "output_tokens": 6838,
+  "output_tokens_details": {
+   "thinking_tokens": 4399
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.038523,
+ "batch_price": true,
+ "fails": []
+}

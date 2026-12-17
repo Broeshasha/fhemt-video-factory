@@ -1,0 +1,476 @@
+{
+ "id": "KEY-3015-M-SEQ-07",
+ "job": {
+  "id": "KEY-3015-M-SEQ-07",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch05",
+  "module": "3015",
+  "chapter": "chapter_05",
+  "also_modules": [],
+  "skill": "M-SEQ-07",
+  "bac_count": 2,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "الحصر والمقارنة: كيف نقرأ النهاية؟",
+   "en": "Squeeze and comparison: how to read the limit"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\left|u_n-\\ell\\right| \\le v_n"
+    },
+    {
+     "name": "to",
+     "value": "v_n \\to 0 \\Rightarrow u_n \\to \\ell"
+    },
+    {
+     "name": "accent",
+     "value": "u_n \\to \\ell"
+    }
+   ],
+   "voice_ar": "هَلْ نَسْتَطِيعُ مَعْرِفَةَ نِهَايَةِ مُتَتَالِيَةٍ مِنْ حَصْرٍ فَقَطْ؟ لِنَرَ.",
+   "voice_en": "Can we find the limit of a sequence from a squeeze alone? Let's see.",
+   "caption_ar": "نهاية من حصر فقط؟",
+   "caption_en": "A limit from a squeeze alone?",
+   "source_ids": [
+    "tm/brain/tm_ch05.json#skill_cards/M-SEQ-07"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\left|u_n-\\ell\\right| \\le v_n \\;,\\; v_n \\to 0"
+     },
+     {
+      "name": "term",
+      "value": "v_n \\to 0"
+     },
+     {
+      "name": "direction",
+      "value": "up"
+     },
+     {
+      "name": "result",
+      "value": "u_n \\to \\ell"
+     }
+    ],
+    "voice_ar": "لِنَفْهَمِ الفِكْرَةَ. إِذَا كَانَ الفَرْقُ، بِالقِيمَةِ المُطْلَقَةِ، لَا يَزِيدُ عَلَى حَدٍّ يَؤُولُ إِلَى صِفْرٍ، فَالمُتَتَالِيَةُ تَؤُولُ إِلَى نِهَايَتِهَا.",
+    "voice_en": "Let's understand the idea. If the gap, in absolute value, does not exceed a term that tends to zero, then the sequence tends to its limit.",
+    "caption_ar": "الحد الأكبر يؤول إلى 0",
+    "caption_en": "The bigger side tends to 0",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-07"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "0 \\le 3-u_n \\le 3\\left(\\frac{2}{3}\\right)^n"
+     },
+     {
+      "name": "to",
+      "value": "3\\left(\\frac{2}{3}\\right)^n \\to 0"
+     },
+     {
+      "name": "accent",
+      "value": "\\to 0"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: ثَلَاثَةٌ نَاقِصَ يُو إِنْ مَحْصُورٌ بَيْنَ صِفْرٍ وَثَلَاثَةٍ ضَرْبَ اثْنَيْنِ عَلَى ثَلَاثَةٍ أُسْ إِنْ.",
+    "voice_en": "Example: 3 minus u_n is squeezed between 0 and 3 times (2/3) to the power n.",
+    "caption_ar": "مثال: احسبوا النهاية",
+    "caption_en": "Example: compute the limit",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-07"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.graph_draw",
+    "params": [
+     {
+      "name": "curve",
+      "value": "3\\left(\\frac{2}{3}\\right)^{x}"
+     },
+     {
+      "name": "x_min",
+      "value": "0"
+     },
+     {
+      "name": "x_max",
+      "value": "10"
+     },
+     {
+      "name": "marks",
+      "value": "-1 < 2/3 < 1 || الحد الأكبر يتناقص"
+     },
+     {
+      "name": "accent",
+      "value": "يؤول إلى 0"
+     }
+    ],
+    "voice_ar": "لِأَنَّ اثْنَيْنِ عَلَى ثَلَاثَةٍ بَيْنَ سَالِبِ وَاحِدٍ وَوَاحِدٍ، فَالحَدُّ الكَبِيرُ يَؤُولُ إِلَى صِفْرٍ.",
+    "voice_en": "Because 2/3 is between -1 and 1, the big term tends to zero.",
+    "caption_ar": "الأساس بين -1 و 1",
+    "caption_en": "The ratio is between -1 and 1",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-07"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "3-u_n \\to 0"
+     },
+     {
+      "name": "term",
+      "value": "3"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "u_n \\to 3"
+     }
+    ],
+    "voice_ar": "بِالحَصْرِ، ثَلَاثَةٌ نَاقِصَ يُو إِنْ يَؤُولُ إِلَى صِفْرٍ. إِذَنْ يُو إِنْ يَؤُولُ إِلَى ثَلَاثَةٍ.",
+    "voice_en": "By the squeeze, 3 minus u_n tends to zero. So u_n tends to 3.",
+    "caption_ar": "إذن النهاية 3",
+    "caption_en": "So the limit is 3",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-07"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "خطأ: \\lim u_n = \\frac{2}{3}"
+     },
+     {
+      "name": "right",
+      "value": "صحيح: 3-u_n \\to 0 إذن u_n \\to 3"
+     },
+     {
+      "name": "cross_out",
+      "value": "\\frac{2}{3}"
+     },
+     {
+      "name": "fix",
+      "value": "u_n \\to 3"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: أَخْذُ الأَسَاسِ نِهَايَةً. لَيْسَتِ النِّهَايَةُ اثْنَيْنِ عَلَى ثَلَاثَةٍ.",
+    "voice_en": "A classic trap: taking the ratio as the limit. The limit is not 2/3.",
+    "caption_ar": "الأساس ليس النهاية",
+    "caption_en": "The ratio is not the limit",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-171"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "0 \\le u_n-\\ell \\le k\\,q^n"
+     },
+     {
+      "name": "to",
+      "value": "u_n \\to \\ell"
+     },
+     {
+      "name": "accent",
+      "value": "|q|<1"
+     }
+    ],
+    "voice_ar": "الحَلُّ: هَلِ الطَّرَفُ الكَبِيرُ يَؤُولُ إِلَى صِفْرٍ؟ إِذَنِ الفَرْقُ يَؤُولُ إِلَى صِفْرٍ، وَالمُتَتَالِيَةُ تَؤُولُ إِلَى نِهَايَتِهَا.",
+    "voice_en": "The fix: does the big side tend to zero? Then the gap tends to zero, and the sequence tends to its limit.",
+    "caption_ar": "الفرق يؤول إلى 0",
+    "caption_en": "The gap tends to 0",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-171",
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-07"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "بكالوريا 2024 - جوان - تقني رياضي - الموضوع 2 - التمرين 3"
+     },
+     {
+      "name": "question",
+      "value": "السؤال II4: 0 < u_n - 2 \\le \\left(\\frac{1}{4}\\right)^n . استنتج أن u_0+\\cdots+u_n \\le 2(n+1)+\\frac{4}{3}\\left(1-\\left(\\frac{1}{4}\\right)^{n+1}\\right)"
+     }
+    ],
+    "voice_ar": "هَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا سَنَةَ أَلْفَيْنِ وَأَرْبَعَةٍ وَعِشْرِينَ. نُرِيدُ جَمْعَ الحُدُودِ.",
+    "voice_en": "This is a real question from the bac 2024. We want to add the terms.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "tm/out/3015/chapter_05/practice.json#tp_10"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "من أجل كل k: u_k \\le 2+\\left(\\frac{1}{4}\\right)^k"
+     },
+     {
+      "name": "circle",
+      "value": "u_k \\le 2+\\left(\\frac{1}{4}\\right)^k"
+     }
+    ],
+    "voice_ar": "نَسْتَعْمِلُ الحَصْرَ: كُلُّ حَدٍّ لَا يَزِيدُ عَلَى اثْنَيْنِ زَائِدًا رُبْعٍ أُسْ رُتْبَتِهِ.",
+    "voice_en": "We use the squeeze: each term is at most 2 plus (1/4) to the power of its index.",
+    "caption_ar": "نحصر كل حد",
+    "caption_en": "Bound each term",
+    "source_ids": [
+     "tm/out/3015/chapter_05/practice.json#tp_10"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "جمع الحدود والمجموع الهندسي"
+     },
+     {
+      "name": "points",
+      "value": "0.5"
+     }
+    ],
+    "voice_ar": "ثُمَّ نَجْمَعُ الحُدُودَ الثَّابِتَةَ وَنَحْسُبُ المَجْمُوعَ الهَنْدَسِيَّ، فَنَصِلُ إِلَى المَطْلُوبِ، وَهَذَا الجُزْءُ بِنِصْفِ نُقْطَةٍ.",
+    "voice_en": "Then we add the constant terms and compute the geometric sum, and we reach the target. This part is worth half a point.",
+    "caption_ar": "نصف نقطة",
+    "caption_en": "Half a point",
+    "source_ids": [
+     "tm/out/3015/chapter_05/practice.json#tp_10"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/tm_ch05.json#skill_cards/M-SEQ-07",
+   "tm/brain/misconceptions/math.json#MC-MATH-171",
+   "tm/out/3015/chapter_05/practice.json#tp_10"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "3(2/3)^n tends to 0 as n tends to infinity",
+    "lhs": "limit(3*Rational(2,3)**n, n, oo)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The bounding sequence 3 - 3(2/3)^n tends to 3",
+    "lhs": "limit(3 - 3*Rational(2,3)**n, n, oo)",
+    "rhs": "3",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong move: the limit of 3(2/3)^n is NOT 2/3 (taking the ratio as the limit)",
+    "lhs": "limit(3*Rational(2,3)**n, n, oo)",
+    "rhs": "Rational(2,3)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "1/(1 - 1/4) = 4/3",
+    "lhs": "1/(1 - Rational(1,4))",
+    "rhs": "Rational(4,3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2(n+1) + (1-(1/4)^(n+1))/(1-1/4) = 2(n+1) + (4/3)(1-(1/4)^(n+1))",
+    "lhs": "2*(n+1) + (1 - Rational(1,4)**(n+1))/(1 - Rational(1,4))",
+    "rhs": "2*(n+1) + Rational(4,3)*(1 - Rational(1,4)**(n+1))",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count of skill M-SEQ-07 (2 scored questions, 2024) was left out to keep the scenes short and the text light."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 7 bac_paper.exam_sheet.header 57 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 140,
+  "est_seconds": 61,
+  "declared_seconds": 72,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "3(2/3)^n tends to 0 as n tends to infinity",
+    "lhs": "limit(3*Rational(2,3)**n, n, oo)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "The bounding sequence 3 - 3(2/3)^n tends to 3",
+    "lhs": "limit(3 - 3*Rational(2,3)**n, n, oo)",
+    "rhs": "3",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3",
+     "rhs": "3"
+    }
+   },
+   {
+    "claim_en": "Wrong move: the limit of 3(2/3)^n is NOT 2/3 (taking the ratio as the limit)",
+    "lhs": "limit(3*Rational(2,3)**n, n, oo)",
+    "rhs": "Rational(2,3)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0.667)",
+     "lhs": "0",
+     "rhs": "2/3"
+    }
+   },
+   {
+    "claim_en": "1/(1 - 1/4) = 4/3",
+    "lhs": "1/(1 - Rational(1,4))",
+    "rhs": "Rational(4,3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4/3",
+     "rhs": "4/3"
+    }
+   },
+   {
+    "claim_en": "2(n+1) + (1-(1/4)^(n+1))/(1-1/4) = 2(n+1) + (4/3)(1-(1/4)^(n+1))",
+    "lhs": "2*(n+1) + (1 - Rational(1,4)**(n+1))/(1 - Rational(1,4))",
+    "rhs": "2*(n+1) + Rational(4,3)*(1 - Rational(1,4)**(n+1))",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-4*4**(-n - 1)/3 + 2*n + 10/3",
+     "rhs": "-4*4**(-n - 1)/3 + 2*n + 10/3"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3902,
+  "output_tokens": 14997,
+  "output_tokens_details": {
+   "thinking_tokens": 10365
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.079539,
+ "batch_price": true,
+ "fails": []
+}

@@ -1,0 +1,557 @@
+{
+ "id": "KEY-3004-M-DER-03",
+ "job": {
+  "id": "KEY-3004-M-DER-03",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch01",
+  "module": "3004",
+  "chapter": "chapter_01",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-DER-03",
+  "bac_count": 38,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-code (written in session, no API)",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "قواعد الاشتقاق",
+   "en": "Derivative rules"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "(u/v)′ = u′/v′"
+    },
+    {
+     "name": "right",
+     "value": "(u/v)′ = (u′·v − u·v′)/v²"
+    },
+    {
+     "name": "cross_out",
+     "value": "u′/v′"
+    },
+    {
+     "name": "fix",
+     "value": "(u′·v − u·v′)/v²"
+    }
+   ],
+   "voice_ar": "مُشْتَقُّ القِسْمَةِ لَيْسَ يُو بْرِيم عَلَى فِي بْرِيم!",
+   "voice_en": "The derivative of a quotient is not u prime over v prime!",
+   "caption_ar": "مشتق القسمة ليس u′/v′",
+   "caption_en": "The quotient derivative is not u′/v′",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-080",
+    "v2/brain/math_ch01.json#skill_cards/M-DER-03"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\left(\\frac{u}{v}\\right)'"
+     },
+     {
+      "name": "to",
+      "value": "\\frac{u'v - uv'}{v^{2}}"
+     },
+     {
+      "name": "accent",
+      "value": "u'v - uv'"
+     }
+    ],
+    "voice_ar": "القَاعِدَةُ الصَّحِيحَةُ: مُشْتَقُّ يُو عَلَى فِي يُسَاوِي يُو بْرِيم فِي نَاقِص يُو فِي بْرِيم، كُلُّهُ عَلَى فِي تَرْبِيع.",
+    "voice_en": "The right rule: the derivative of u over v equals u prime v minus u v prime, all over v squared.",
+    "caption_ar": "قاعدة مشتق حاصل القسمة",
+    "caption_en": "The quotient rule",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-DER-03",
+     "v2/brain/misconceptions/math.json#MC-MATH-080"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "مثال من الدرس"
+     },
+     {
+      "name": "question",
+      "value": "احسب مشتق f(x) = (2x + 1)/(x − 3)."
+     }
+    ],
+    "voice_ar": "مِثَالٌ: احْسِبُوا مُشْتَقَّ إِفْ إِكْس يُسَاوِي اثْنَانِ إِكْس زَائِد وَاحِد، عَلَى إِكْس نَاقِص ثَلَاثَة.",
+    "voice_en": "Example: compute the derivative of f(x) = (2x + 1)/(x − 3).",
+    "caption_ar": "مثال: مشتق دالة كسرية",
+    "caption_en": "Example: derivative of a fraction function",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-DER-03"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\left(\\frac{ax+b}{cx+d}\\right)'"
+     },
+     {
+      "name": "to",
+      "value": "\\frac{ad-bc}{(cx+d)^{2}}"
+     },
+     {
+      "name": "accent",
+      "value": "ad-bc"
+     }
+    ],
+    "voice_ar": "لِلدَّالَّةِ أَ إِكْس زَائِد بِي عَلَى سِي إِكْس زَائِد دِي، المُشْتَقُّ: أَ دِي نَاقِص بِي سِي، عَلَى المَقَامِ تَرْبِيع.",
+    "voice_en": "For (ax + b)/(cx + d), the derivative is: ad minus bc, over the denominator squared.",
+    "caption_ar": "الشكل الخاص للدالة الكسرية",
+    "caption_en": "The special form for this fraction",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-DER-03",
+     "v2/brain/misconceptions/math.json#MC-MATH-081"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "المعاملات: a = 2، b = 1، c = 1، d = −3."
+     },
+     {
+      "name": "circle",
+      "value": "a = 2، b = 1، c = 1، d = −3"
+     }
+    ],
+    "voice_ar": "نُحَدِّدُ أَوَّلًا: أَ يُسَاوِي اثْنَيْنِ، بِي يُسَاوِي وَاحِدًا، سِي يُسَاوِي وَاحِدًا، وَدِي يُسَاوِي نَاقِص ثَلَاثَة.",
+    "voice_en": "First we identify: a = 2, b = 1, c = 1, and d = −3.",
+    "caption_ar": "نحدد المعاملات أولا",
+    "caption_en": "Identify the coefficients first",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-DER-03"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "ad - bc"
+     },
+     {
+      "name": "to",
+      "value": "2 \\times (-3) - 1 \\times 1 = -7"
+     },
+     {
+      "name": "accent",
+      "value": "-7"
+     }
+    ],
+    "voice_ar": "ثُمَّ نَحْسِبُ أَ دِي نَاقِص بِي سِي: اثْنَانِ ضَرْب نَاقِص ثَلَاثَة، نَاقِص وَاحِد ضَرْب وَاحِد، يُسَاوِي نَاقِص سَبْعَة.",
+    "voice_en": "Then we compute ad − bc: 2 times −3, minus 1 times 1, equals −7.",
+    "caption_ar": "نحسب ad − bc",
+    "caption_en": "Compute ad − bc",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-DER-03"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "الجواب: f′(x) = −7/(x − 3)²"
+     },
+     {
+      "name": "circle",
+      "value": "−7/(x − 3)²"
+     }
+    ],
+    "voice_ar": "إِذَنْ مُشْتَقُّ إِفْ إِكْس يُسَاوِي نَاقِص سَبْعَة عَلَى مُرَبَّعِ إِكْس نَاقِص ثَلَاثَة.",
+    "voice_en": "So the derivative of f(x) is −7 over (x − 3) squared.",
+    "caption_ar": "الجواب النهائي",
+    "caption_en": "The final answer",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-DER-03"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "المشتق (bc − ad)/(cx + d)²"
+     },
+     {
+      "name": "right",
+      "value": "المشتق (ad − bc)/(cx + d)²"
+     },
+     {
+      "name": "cross_out",
+      "value": "bc − ad"
+     },
+     {
+      "name": "fix",
+      "value": "ad − bc"
+     }
+    ],
+    "voice_ar": "انْتَبِهُوا لِلْإِشَارَةِ وَالتَّرْتِيبِ: أَ دِي أَوَّلًا ثُمَّ نَطْرَحُ بِي سِي، لَا العَكْسَ. وَهَذَا فَخٌّ كَلَاسِيكِيٌّ.",
+    "voice_en": "Watch the sign and the order: a·d first, then subtract b·c, not the reverse. This is a classic trap.",
+    "caption_ar": "فخ كلاسيكي: الترتيب والإشارة",
+    "caption_en": "Classic trap: order and sign",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-081"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2014 - علوم تجريبية"
+     },
+     {
+      "name": "question",
+      "value": "نعتبر الدالة f المعرّفة على ]0;+∞[ بـ f(x) = 1 + (2 ln x)/x. اكتب معادلة المماس (T) للمنحنى البياني في النقطة ذات الفاصلة 1."
+     }
+    ],
+    "voice_ar": "سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، دَوْرَةِ جُوَان أَلْفَيْنِ وَأَرْبَعَةَ عَشَرَ: اُكْتُبُوا مُعَادَلَةَ المُمَاسِّ عِنْدَ الفَاصِلَةِ وَاحِد.",
+    "voice_en": "A real Bac question, June 2014 session: write the equation of the tangent at abscissa 1.",
+    "caption_ar": "سؤال حقيقي من البكالوريا 2014",
+    "caption_en": "A real Bac 2014 question",
+    "source_ids": [
+     "v2/out/3004/chapter_01/practice.json#p_04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "y = 2(x-1) + 1"
+     },
+     {
+      "name": "to",
+      "value": "y = 2x - 1"
+     },
+     {
+      "name": "accent",
+      "value": "2x - 1"
+     }
+    ],
+    "voice_ar": "نَجِدُ إِفْ بْرِيم وَاحِد يُسَاوِي اثْنَيْنِ، وَإِفْ وَاحِد يُسَاوِي وَاحِدًا. إِذَنْ المُمَاسُّ: إِيغْرِيك يُسَاوِي اثْنَانِ إِكْس نَاقِص وَاحِد.",
+    "voice_en": "We find f′(1) = 2 and f(1) = 1. So the tangent is y = 2x − 1.",
+    "caption_ar": "المماس: y = 2x − 1",
+    "caption_en": "The tangent: y = 2x − 1",
+    "source_ids": [
+     "v2/out/3004/chapter_01/practice.json#p_04"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "v2/brain/math_ch01.json#skill_cards/M-DER-03"
+   ]
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_01/source.json#chapter.title",
+   "v2/brain/math_ch01.json#skill_cards/M-DER-03",
+   "v2/brain/misconceptions/math.json#MC-MATH-080",
+   "v2/brain/misconceptions/math.json#MC-MATH-081",
+   "v2/out/3004/chapter_01/practice.json#p_04"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Quotient rule: (u/v)' = (u'v - uv')/v^2",
+    "lhs": "diff(u(x)/v(x), x)",
+    "rhs": "(diff(u(x), x)*v(x) - u(x)*diff(v(x), x))/v(x)**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong version (u/v)' = u'/v' is false",
+    "lhs": "diff(u(x)/v(x), x)",
+    "rhs": "diff(u(x), x)/diff(v(x), x)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Derivative of (ax+b)/(cx+d) is (ad-bc)/(cx+d)^2",
+    "lhs": "diff((a*x + b)/(c*x + d), x)",
+    "rhs": "(a*d - b*c)/(c*x + d)**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The swapped order (bc-ad)/(cx+d)^2 is wrong",
+    "lhs": "diff((a*x + b)/(c*x + d), x)",
+    "rhs": "(b*c - a*d)/(c*x + d)**2",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "ad - bc = 2*(-3) - 1*1 = -7",
+    "lhs": "2*(-3) - 1*1",
+    "rhs": "-7",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Derivative of (2x+1)/(x-3) is -7/(x-3)^2",
+    "lhs": "diff((2*x + 1)/(x - 3), x)",
+    "rhs": "-7/(x - 3)**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Derivative of 1 + 2 ln x / x is 2(1 - ln x)/x^2",
+    "lhs": "diff(1 + 2*log(x)/x, x)",
+    "rhs": "2*(1 - log(x))/x**2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "f'(1) = 2",
+    "lhs": "2*(1 - log(1))/1**2",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "f(1) = 1",
+    "lhs": "1 + 2*log(1)/1",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Tangent: 2(x-1)+1 = 2x-1",
+    "lhs": "2*(x - 1) + 1",
+    "rhs": "2*x - 1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 159,
+  "est_seconds": 69,
+  "declared_seconds": 73,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Quotient rule: (u/v)' = (u'v - uv')/v^2",
+    "lhs": "diff(u(x)/v(x), x)",
+    "rhs": "(diff(u(x), x)*v(x) - u(x)*diff(v(x), x))/v(x)**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(2*x + 3)/(2*x + 5) - 2*(x**2 + 3*x + 1)/(2*x + 5)**2",
+     "rhs": "(-2*x**2 - 6*x + (2*x + 3)*(2*x + 5) - 2)/(2*x + 5)**2"
+    }
+   },
+   {
+    "claim_en": "The wrong version (u/v)' = u'/v' is false",
+    "lhs": "diff(u(x)/v(x), x)",
+    "rhs": "diff(u(x), x)/diff(v(x), x)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "(2*x + 3)/(2*x + 5) - 2*(x**2 + 3*x + 1)/(2*x + 5)**2",
+     "rhs": "x + 3/2"
+    }
+   },
+   {
+    "claim_en": "Derivative of (ax+b)/(cx+d) is (ad-bc)/(cx+d)^2",
+    "lhs": "diff((a*x + b)/(c*x + d), x)",
+    "rhs": "(a*d - b*c)/(c*x + d)**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "a/(c*x + d) - c*(a*x + b)/(c*x + d)**2",
+     "rhs": "(a*d - b*c)/(c*x + d)**2"
+    }
+   },
+   {
+    "claim_en": "The swapped order (bc-ad)/(cx+d)^2 is wrong",
+    "lhs": "diff((a*x + b)/(c*x + d), x)",
+    "rhs": "(b*c - a*d)/(c*x + d)**2",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "a/(c*x + d) - c*(a*x + b)/(c*x + d)**2",
+     "rhs": "(-a*d + b*c)/(c*x + d)**2"
+    }
+   },
+   {
+    "claim_en": "ad - bc = 2*(-3) - 1*1 = -7",
+    "lhs": "2*(-3) - 1*1",
+    "rhs": "-7",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-7",
+     "rhs": "-7"
+    }
+   },
+   {
+    "claim_en": "Derivative of (2x+1)/(x-3) is -7/(x-3)^2",
+    "lhs": "diff((2*x + 1)/(x - 3), x)",
+    "rhs": "-7/(x - 3)**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2/(x - 3) - (2*x + 1)/(x - 3)**2",
+     "rhs": "-7/(x - 3)**2"
+    }
+   },
+   {
+    "claim_en": "Derivative of 1 + 2 ln x / x is 2(1 - ln x)/x^2",
+    "lhs": "diff(1 + 2*log(x)/x, x)",
+    "rhs": "2*(1 - log(x))/x**2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-2*log(x)/x**2 + 2/x**2",
+     "rhs": "(2 - 2*log(x))/x**2"
+    }
+   },
+   {
+    "claim_en": "f'(1) = 2",
+    "lhs": "2*(1 - log(1))/1**2",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "f(1) = 1",
+    "lhs": "1 + 2*log(1)/1",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "Tangent: 2(x-1)+1 = 2x-1",
+    "lhs": "2*(x - 1) + 1",
+    "rhs": "2*x - 1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*x - 1",
+     "rhs": "2*x - 1"
+    }
+   }
+  ]
+ },
+ "usage": {},
+ "cost_usd": 0.0,
+ "batch_price": false
+}

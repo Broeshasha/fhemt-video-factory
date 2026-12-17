@@ -1,0 +1,513 @@
+{
+ "id": "KEY-3015-M-DER-01",
+ "job": {
+  "id": "KEY-3015-M-DER-01",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch01",
+  "module": "3015",
+  "chapter": "chapter_01",
+  "also_modules": [],
+  "skill": "M-DER-01",
+  "bac_count": 0,
+  "styles": [
+   "wrong_right",
+   "kinetic",
+   "math_motion"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "العدد المشتق: هل الاستمرار يكفي؟",
+   "en": "Derivative number: is continuity enough?"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "wrong_right",
+   "kinetic",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "مستمرة إذن قابلة للاشتقاق"
+    },
+    {
+     "name": "right",
+     "value": "قابلة للاشتقاق إذن مستمرة"
+    },
+    {
+     "name": "cross_out",
+     "value": "مستمرة إذن قابلة للاشتقاق"
+    },
+    {
+     "name": "fix",
+     "value": "قابلة للاشتقاق إذن مستمرة"
+    }
+   ],
+   "voice_ar": "هَلِ الِاسْتِمْرَارُ يَكْفِي لِلِاشْتِقَاقِ؟ لَا! لِنَرَ لِمَاذَا.",
+   "voice_en": "Is continuity enough for differentiability? No! Let's see why.",
+   "caption_ar": "هل الاستمرار يكفي؟",
+   "caption_en": "Is continuity enough?",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-075"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 4,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "العدد المشتق || نهاية المعدل"
+     },
+     {
+      "name": "accent",
+      "value": "نهاية المعدل"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "الْعَدَدُ الْمُشْتَقُّ عِنْدَ نُقْطَةٍ هُوَ نِهَايَةُ مُعَدَّلِ التَّغَيُّرِ.",
+    "voice_en": "The derivative number at a point is the limit of the rate of change.",
+    "caption_ar": "العدد المشتق = نهاية المعدل",
+    "caption_en": "Derivative number = limit of the rate",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\lim_{h \\to 0} \\frac{f(a+h)-f(a)}{h}"
+     },
+     {
+      "name": "to",
+      "value": "f'(a)"
+     },
+     {
+      "name": "accent",
+      "value": "f'(a)"
+     }
+    ],
+    "voice_ar": "إِذَا كَانَتْ هَذِهِ النِّهَايَةُ عَدَدًا حَقِيقِيًّا، فَالدَّالَّةُ تَقْبَلُ الِاشْتِقَاقَ، وَنَكْتُبُ إِفْ بْرِيم أَ.",
+    "voice_en": "If this limit is a real number, the function is differentiable, and we write f prime of a.",
+    "caption_ar": "نهاية حقيقية: تقبل الاشتقاق",
+    "caption_en": "Real limit: differentiable",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "مثال || هل f تقبل الاشتقاق عند 0؟"
+     },
+     {
+      "name": "accent",
+      "value": "مثال"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "لِنَدْرُسْ: إِفْ إِكْس يُسَاوِي الْقِيمَةُ الْمُطْلَقَةُ لِإِكْس، زَائِدٌ أَرْبَعَةٌ عَلَى إِكْس زَائِدٍ وَاحِدٍ. هَلْ تَقْبَلُ الِاشْتِقَاقَ عِنْدَ صِفْرٍ؟",
+    "voice_en": "Let's study: f(x) = |x| + 4/(x + 1). Is it differentiable at zero?",
+    "caption_ar": "هل تقبل الاشتقاق عند 0؟",
+    "caption_en": "Differentiable at 0?",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\frac{f(h)-f(0)}{h}"
+     },
+     {
+      "name": "to",
+      "value": "\\frac{|h|}{h}-\\frac{4}{h+1}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{|h|}{h}"
+     }
+    ],
+    "voice_ar": "نَحْسُبُ مُعَدَّلَ التَّغَيُّرِ، فَنَجِدُ: الْقِيمَةُ الْمُطْلَقَةُ لِآشْ عَلَى آشْ، نَاقِصُ أَرْبَعَةٍ عَلَى آشْ زَائِدِ وَاحِدٍ.",
+    "voice_en": "We compute the rate of change and find: |h|/h − 4/(h + 1).",
+    "caption_ar": "نحسب معدل التغير",
+    "caption_en": "Compute the rate of change",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-01"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "يمينا: −3 || يسارا: −5"
+     },
+     {
+      "name": "accent",
+      "value": "يسارا: −5"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "عِنْدَمَا تَقْتَرِبُ آشْ مِنْ صِفْرٍ يَمِينًا، النِّهَايَةُ سَالِبُ ثَلَاثَةٍ. وَيَسَارًا، سَالِبُ خَمْسَةٍ.",
+    "voice_en": "When h approaches zero from the right, the limit is −3. From the left, −5.",
+    "caption_ar": "يمينا −3 ويسارا −5",
+    "caption_en": "Right −3, left −5",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-01"
+    ]
+   },
+   {
+    "seconds": 4,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "-3 \\quad ? \\quad -5"
+     },
+     {
+      "name": "to",
+      "value": "-3 \\neq -5"
+     },
+     {
+      "name": "accent",
+      "value": "\\neq"
+     }
+    ],
+    "voice_ar": "نِهَايَتَانِ مُخْتَلِفَتَانِ، إِذَنْ لَا تَقْبَلُ الِاشْتِقَاقَ عِنْدَ صِفْرٍ.",
+    "voice_en": "Two different limits, so it is not differentiable at zero.",
+    "caption_ar": "نهايتان مختلفتان",
+    "caption_en": "Two different limits",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3015/chapter_01/svg/fig_08_corner_point.svg"
+     },
+     {
+      "name": "labels",
+      "value": "نقطة زاوية"
+     },
+     {
+      "name": "accent_label",
+      "value": "نقطة زاوية"
+     }
+    ],
+    "voice_ar": "نِهَايَتَانِ مُخْتَلِفَتَانِ يَمِينًا وَيَسَارًا تَعْنِي نُقْطَةً زَاوِيَةً. هُنَا النُّقْطَةُ صِفْرٌ وَأَرْبَعَةٌ.",
+    "voice_en": "Two different limits on the right and left mean a corner point. Here the point is (0; 4).",
+    "caption_ar": "نقطة زاوية",
+    "caption_en": "Corner point",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-01",
+     "tm/out/3015/chapter_01/svg/fig_08_corner_point.svg"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "f′(0) هو متوسط −3 و −5"
+     },
+     {
+      "name": "right",
+      "value": "نهايتان مختلفتان: f غير قابلة للاشتقاق"
+     },
+     {
+      "name": "cross_out",
+      "value": "متوسط −3 و −5"
+     },
+     {
+      "name": "fix",
+      "value": "غير قابلة للاشتقاق"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: أَخْذُ مُتَوَسِّطِ النِّهَايَتَيْنِ. لَا! نِهَايَتَانِ مُخْتَلِفَتَانِ تَعْنِي أَنَّ الدَّالَّةَ غَيْرُ قَابِلَةٍ لِلِاشْتِقَاقِ.",
+    "voice_en": "A classic trap: taking the average of the two limits. No! Two different limits mean the function is not differentiable.",
+    "caption_ar": "لا نأخذ المتوسط",
+    "caption_en": "Don't take the average",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-074"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "الاشتقاق يعني الاستمرار || العكس خطأ"
+     },
+     {
+      "name": "accent",
+      "value": "العكس خطأ"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: الِاشْتِقَاقُ يَعْنِي الِاسْتِمْرَارَ، لَكِنَّ الْعَكْسَ خَطَأٌ. فَالدَّالَّةُ هُنَا مُسْتَمِرَّةٌ عِنْدَ صِفْرٍ وَلَا تَقْبَلُ الِاشْتِقَاقَ.",
+    "voice_en": "Remember: differentiable means continuous, but the converse is false. Here the function is continuous at zero and not differentiable.",
+    "caption_ar": "الاشتقاق ⇒ الاستمرار، لا العكس",
+    "caption_en": "Differentiable ⇒ continuous, not the converse",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-075",
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.graph_draw",
+    "params": [
+     {
+      "name": "curve",
+      "value": "|x|"
+     },
+     {
+      "name": "x_min",
+      "value": "-2"
+     },
+     {
+      "name": "x_max",
+      "value": "2"
+     },
+     {
+      "name": "marks",
+      "value": "النهاية 0: مماس أفقي || لانهائية: مماس عمودي || نهايتان مختلفتان: نقطة زاوية"
+     },
+     {
+      "name": "accent",
+      "value": "نقطة زاوية عند 0"
+     }
+    ],
+    "voice_ar": "وَاحْفَظُوا التَّفْسِيرَ الْبَيَانِيَّ: نِهَايَةٌ تُسَاوِي صِفْرًا، مَمَاسٌ أُفُقِيٌّ. نِهَايَةٌ لَانِهَائِيَّةٌ، مَمَاسٌ عَمُودِيٌّ. نِهَايَتَانِ مُخْتَلِفَتَانِ، نُقْطَةٌ زَاوِيَةٌ.",
+    "voice_en": "Keep the graphical meaning: limit zero, horizontal tangent. Infinite limit, vertical tangent. Two different limits, corner point.",
+    "caption_ar": "التفسير البياني للنهاية",
+    "caption_en": "Graphical meaning of the limit",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-076",
+     "tm/brain/misconceptions/math.json#MC-MATH-075"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3015/chapter_01/source.json#chapter.title",
+   "tm/brain/tm_ch01.json#skill_cards/M-DER-01",
+   "tm/brain/misconceptions/math.json#MC-MATH-074",
+   "tm/brain/misconceptions/math.json#MC-MATH-075",
+   "tm/brain/misconceptions/math.json#MC-MATH-076",
+   "tm/out/3015/chapter_01/svg/fig_08_corner_point.svg"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "f(0) = |0| + 4/(0+1) = 4, the corner point is (0;4)",
+    "lhs": "4/(0+1)",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "For h>0 the rate (f(h)-f(0))/h with f(h)=h+4/(h+1) and f(0)=4 equals 1 - 4/(h+1)",
+    "lhs": "(h + 4/(h+1) - 4)/h",
+    "rhs": "1 - 4/(h+1)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Right limit: 1 - 4/(h+1) tends to -3 as h tends to 0",
+    "lhs": "limit(1 - 4/(h+1), h, 0)",
+    "rhs": "-3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Left limit: -1 - 4/(h+1) tends to -5 as h tends to 0",
+    "lhs": "limit(-1 - 4/(h+1), h, 0)",
+    "rhs": "-5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The two side limits are different: -3 is not equal to -5",
+    "lhs": "Integer(-3)",
+    "rhs": "Integer(-5)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The spoken name of the letter h («آشْ») is not listed in the pronunciation file (French reading assumed).",
+   "The exact content of figure fig_08_corner_point.svg is not described in the pack; the label «نقطة زاوية» is assumed from its title.",
+   "The graph of |x| in the last scene is only an illustration of the graphical meanings; the pack mentions |x| at 0 as the counter-example."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 144,
+  "est_seconds": 63,
+  "declared_seconds": 71,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "f(0) = |0| + 4/(0+1) = 4, the corner point is (0;4)",
+    "lhs": "4/(0+1)",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4",
+     "rhs": "4"
+    }
+   },
+   {
+    "claim_en": "For h>0 the rate (f(h)-f(0))/h with f(h)=h+4/(h+1) and f(0)=4 equals 1 - 4/(h+1)",
+    "lhs": "(h + 4/(h+1) - 4)/h",
+    "rhs": "1 - 4/(h+1)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(h - 4 + 4/(h + 1))/h",
+     "rhs": "1 - 4/(h + 1)"
+    }
+   },
+   {
+    "claim_en": "Right limit: 1 - 4/(h+1) tends to -3 as h tends to 0",
+    "lhs": "limit(1 - 4/(h+1), h, 0)",
+    "rhs": "-3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-3",
+     "rhs": "-3"
+    }
+   },
+   {
+    "claim_en": "Left limit: -1 - 4/(h+1) tends to -5 as h tends to 0",
+    "lhs": "limit(-1 - 4/(h+1), h, 0)",
+    "rhs": "-5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-5",
+     "rhs": "-5"
+    }
+   },
+   {
+    "claim_en": "The two side limits are different: -3 is not equal to -5",
+    "lhs": "Integer(-3)",
+    "rhs": "Integer(-5)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 2)",
+     "lhs": "-3",
+     "rhs": "-5"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3079,
+  "output_tokens": 15666,
+  "output_tokens_details": {
+   "thinking_tokens": 10645
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.082061,
+ "batch_price": true
+}

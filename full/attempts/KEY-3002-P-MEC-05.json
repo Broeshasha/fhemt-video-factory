@@ -1,0 +1,426 @@
+{
+ "id": "KEY-3002-P-MEC-05",
+ "job": {
+  "id": "KEY-3002-P-MEC-05",
+  "kind": "key_idea",
+  "subject": "phy",
+  "batch": "v2/phy_ch03",
+  "module": "3002",
+  "chapter": "chapter_03",
+  "also_modules": [
+   "3012"
+  ],
+  "skill": "P-MEC-05",
+  "bac_count": 15,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "whiteboard"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "العمل والطاقة على مستو مائل",
+   "en": "Work and energy on an incline"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "whiteboard"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "h = L"
+    },
+    {
+     "name": "to",
+     "value": "h = L \\sin \\alpha"
+    },
+    {
+     "name": "accent",
+     "value": "\\sin \\alpha"
+    }
+   ],
+   "voice_ar": "أَيُّهُمَا نَسْتَعْمِلُ فِي عَمَلِ الثِّقْلِ: طُولَ المُسْتَوِي أَمِ الِارْتِفَاعَ؟",
+   "voice_en": "Which do we use for the weight's work: the incline length or the height?",
+   "caption_ar": "الطول أم الارتفاع؟",
+   "caption_en": "Length or height?",
+   "source_ids": [
+    "v2/brain/phy_ch03.json#skill_cards/P-MEC-05",
+    "v2/brain/misconceptions/phy.json#MC-PHY-090"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3002/chapter_03/svg/ch03_incline.svg"
+     },
+     {
+      "name": "caption",
+      "value": "الارتفاع وليس طول المستوي"
+     }
+    ],
+    "voice_ar": "لِنَنْظُرْ إِلَى المُسْتَوِي المَائِلِ. الِارْتِفَاعُ هُوَ البُعْدُ العَمُودِيُّ، وَلَيْسَ طُولَ المُسْتَوِي. عَمَلُ الثِّقْلِ يَعْتَمِدُ عَلَى الِارْتِفَاعِ.",
+    "voice_en": "Let's look at the incline. The height is the vertical distance, not the incline length. The weight's work depends on the height.",
+    "caption_ar": "الارتفاع وليس الطول",
+    "caption_en": "Height, not length",
+    "source_ids": [
+     "v2/brain/phy_ch03.json#skill_cards/P-MEC-05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "h = L \\sin \\alpha"
+     },
+     {
+      "name": "to",
+      "value": "h = 2.5 \\times \\sin 30^\\circ = 1.25"
+     },
+     {
+      "name": "accent",
+      "value": "1.25"
+     }
+    ],
+    "voice_ar": "عَلَى مُسْتَوٍ مَائِلٍ: الِارْتِفَاعُ يُسَاوِي الطُّولَ ضَرْبَ جَيْبِ الزَّاوِيَةِ. هُنَا الطُّولُ اثْنَانِ فَاصِل خَمْسَةٌ مِتْرٍ، وَالزَّاوِيَةُ ثَلَاثُونَ دَرَجَةً.",
+    "voice_en": "On an incline: height = length times sine of the angle. Here the length is 2.5 m and the angle is 30 degrees.",
+    "caption_ar": "الارتفاع = الطول × جيب الزاوية",
+    "caption_en": "Height = length × sin of angle",
+    "source_ids": [
+     "v2/brain/phy_ch03.json#skill_cards/P-MEC-05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "h = L = 2.5 m"
+     },
+     {
+      "name": "right",
+      "value": "h = L sin α = 1.25 m"
+     },
+     {
+      "name": "cross_out",
+      "value": "L = 2.5 m"
+     },
+     {
+      "name": "fix",
+      "value": "1.25 m"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: اسْتِعْمَالُ طُولِ المُسْتَوِي بَدَلَ الِارْتِفَاعِ. الصَّحِيحُ هُوَ الِارْتِفَاعُ، أَيِ الطُّولُ ضَرْبَ جَيْبِ الزَّاوِيَةِ.",
+    "voice_en": "A classic trap: using the incline length instead of the height. The right value is the height, i.e. length times sine of the angle.",
+    "caption_ar": "فخ: استعمال الطول بدل الارتفاع",
+    "caption_en": "Trap: length instead of height",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-090",
+     "v2/brain/phy_ch03.json#skill_cards/P-MEC-05"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "E_c = m g h"
+     },
+     {
+      "name": "to",
+      "value": "\\frac{m v^{2}}{2} = m g h"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{m v^{2}}{2}"
+     }
+    ],
+    "voice_ar": "دُونَ احْتِكَاكٍ: الطَّاقَةُ الحَرَكِيَّةُ تُسَاوِي عَمَلَ الثِّقْلِ. نِصْفُ الكُتْلَةِ فِي مُرَبَّعِ السُّرْعَةِ يُسَاوِي الكُتْلَةَ ضَرْبَ جِي ضَرْبَ الِارْتِفَاعِ.",
+    "voice_en": "Without friction: the kinetic energy equals the weight's work. Half the mass times the speed squared equals mass times g times height.",
+    "caption_ar": "الطاقة الحركية = عمل الثقل",
+    "caption_en": "Kinetic energy = work of weight",
+    "source_ids": [
+     "v2/brain/phy_ch03.json#skill_cards/P-MEC-05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\frac{m v^{2}}{2} = m g h"
+     },
+     {
+      "name": "cancel",
+      "value": "m"
+     },
+     {
+      "name": "result",
+      "value": "v^{2} = 2 g h"
+     }
+    ],
+    "voice_ar": "نَحْذِفُ الكُتْلَةَ لِأَنَّهَا فِي الطَّرَفَيْنِ، ثُمَّ نَضْرِبُ فِي اثْنَيْنِ: مُرَبَّعُ السُّرْعَةِ يُسَاوِي اثْنَيْنِ ضَرْبَ جِي ضَرْبَ الِارْتِفَاعِ.",
+    "voice_en": "We cancel the mass since it is on both sides, then multiply by two: speed squared equals two times g times height.",
+    "caption_ar": "نحذف الكتلة من الطرفين",
+    "caption_en": "Cancel the mass on both sides",
+    "source_ids": [
+     "v2/brain/phy_ch03.json#skill_cards/P-MEC-05"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "v = √(2 × 10 × 1,25) = 5 m/s"
+     },
+     {
+      "name": "highlight",
+      "value": "5 m/s"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "نُعَوِّضُ: جَذْرُ اثْنَيْنِ ضَرْبَ عَشَرَةٍ ضَرْبَ وَاحِدٍ فَاصِل خَمْسَةٍ وَعِشْرِينَ. النَّاتِجُ: السُّرْعَةُ خَمْسَةُ أَمْتَارٍ فِي الثَّانِيَةِ.",
+    "voice_en": "We substitute: the square root of 2 times 10 times 1.25. Result: the speed is 5 metres per second.",
+    "caption_ar": "السرعة في الأسفل: 5 m/s",
+    "caption_en": "Speed at the bottom: 5 m/s",
+    "source_ids": [
+     "v2/brain/phy_ch03.json#skill_cards/P-MEC-05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "الطاقة الميكانيكية محفوظة مع الاحتكاك"
+     },
+     {
+      "name": "right",
+      "value": "مع الاحتكاك: الطاقة تتناقص (حرارة)"
+     },
+     {
+      "name": "cross_out",
+      "value": "محفوظة"
+     },
+     {
+      "name": "fix",
+      "value": "تتناقص"
+     }
+    ],
+    "voice_ar": "وَمَعَ الِاحْتِكَاكِ؟ لَا تَبْقَى الطَّاقَةُ المِيكَانِيكِيَّةُ مَحْفُوظَةً. عَمَلُ الِاحْتِكَاكِ سَالِبٌ، فَتَتَنَاقَصُ الطَّاقَةُ وَتَتَحَوَّلُ إِلَى حَرَارَةٍ.",
+    "voice_en": "And with friction? The mechanical energy is not conserved. Friction's work is negative, so the energy decreases (heat).",
+    "caption_ar": "مع الاحتكاك الطاقة تتناقص",
+    "caption_en": "With friction, energy decreases",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-093",
+     "v2/brain/phy_ch03.json#skill_cards/P-MEC-05"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "v2/brain/phy_ch03.json#skill_cards/P-MEC-05"
+   ]
+  },
+  "source_ids": [
+   "v2/brain/phy_ch03.json#skill_cards/P-MEC-05",
+   "v2/brain/misconceptions/phy.json#MC-PHY-090",
+   "v2/brain/misconceptions/phy.json#MC-PHY-093"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "h = L sin(30 deg) with L = 2.5 gives 1.25",
+    "lhs": "Rational(5,2)*sin(pi/6)",
+    "rhs": "Rational(5,4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Using the incline length 2.5 as the height is wrong (the height is 1.25)",
+    "lhs": "Rational(5,2)",
+    "rhs": "Rational(5,4)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Half m v squared equals m v squared over 2",
+    "lhs": "Rational(1,2)*m*v**2",
+    "rhs": "m*v**2/2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "From m v^2/2 = m g h, cancelling m and multiplying by 2 gives v^2 = 2 g h",
+    "lhs": "2*(m*g*h)/m",
+    "rhs": "2*g*h",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "v = sqrt(2 * 10 * 1.25) = 5",
+    "lhs": "sqrt(2*10*Rational(5,4))",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": false,
+  "fails": [
+   "sympy: Half m v squared equals m v squared over 2 -> ERROR: TypeError: unsupported operand type(s) for ** or pow(): 'UndefinedFunction' and 'Integer'"
+  ],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 131,
+  "est_seconds": 57,
+  "declared_seconds": 63,
+  "styles_used": [
+   "math_motion",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "h = L sin(30 deg) with L = 2.5 gives 1.25",
+    "lhs": "Rational(5,2)*sin(pi/6)",
+    "rhs": "Rational(5,4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5/4",
+     "rhs": "5/4"
+    }
+   },
+   {
+    "claim_en": "Using the incline length 2.5 as the height is wrong (the height is 1.25)",
+    "lhs": "Rational(5,2)",
+    "rhs": "Rational(5,4)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 1.25)",
+     "lhs": "5/2",
+     "rhs": "5/4"
+    }
+   },
+   {
+    "claim_en": "Half m v squared equals m v squared over 2",
+    "lhs": "Rational(1,2)*m*v**2",
+    "rhs": "m*v**2/2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": false,
+     "how": "ERROR: TypeError: unsupported operand type(s) for ** or pow(): 'UndefinedFunction' and 'Integer'"
+    }
+   },
+   {
+    "claim_en": "From m v^2/2 = m g h, cancelling m and multiplying by 2 gives v^2 = 2 g h",
+    "lhs": "2*(m*g*h)/m",
+    "rhs": "2*g*h",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*g*h",
+     "rhs": "2*g*h"
+    }
+   },
+   {
+    "claim_en": "v = sqrt(2 * 10 * 1.25) = 5",
+    "lhs": "sqrt(2*10*Rational(5,4))",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5",
+     "rhs": "5"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3327,
+  "output_tokens": 12131,
+  "output_tokens_details": {
+   "thinking_tokens": 8194
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.064634,
+ "batch_price": true,
+ "fails": [
+  "sympy: Half m v squared equals m v squared over 2 -> ERROR: TypeError: unsupported operand type(s) for ** or pow(): 'UndefinedFunction' and 'Integer'"
+ ]
+}

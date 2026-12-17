@@ -1,0 +1,481 @@
+{
+ "id": "KEY-3003-C-KIN-03",
+ "job": {
+  "id": "KEY-3003-C-KIN-03",
+  "kind": "key_idea",
+  "subject": "chem",
+  "batch": "v2/chem_ch01",
+  "module": "3003",
+  "chapter": "chapter_01",
+  "also_modules": [
+   "3013"
+  ],
+  "skill": "C-KIN-03",
+  "bac_count": 119,
+  "styles": [
+   "wrong_right",
+   "kinetic",
+   "whiteboard"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "جدول التقدم: المتفاعل المحد",
+   "en": "Advancement table: the limiting reactant"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "wrong_right",
+   "kinetic",
+   "whiteboard"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "نقارن \\(n_0\\) فقط"
+    },
+    {
+     "name": "right",
+     "value": "نقارن \\(n_0/a\\)"
+    },
+    {
+     "name": "cross_out",
+     "value": "\\(n_0\\) فقط"
+    },
+    {
+     "name": "fix",
+     "value": "\\(n_0/a\\)"
+    }
+   ],
+   "voice_ar": "أَيُّ مُتَفَاعِلٍ يَنْفَدُ أَوَّلًا؟ لَا تَنْسَوُا المُعَامِلَاتِ.",
+   "voice_en": "Which reactant runs out first? Do not forget the coefficients.",
+   "caption_ar": "لا تنسوا المعاملات",
+   "caption_en": "Do not forget the coefficients",
+   "source_ids": [
+    "v2/brain/misconceptions/chem.json#MC-CHEM-006"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "الكميات الابتدائية ثم \\(n(X) = n_0 - a\\,x\\)"
+     },
+     {
+      "name": "highlight",
+      "value": "\\(n(X) = n_0 - a\\,x\\)"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "نَحْسِبُ الكَمِّيَّاتِ الِابْتِدَائِيَّةَ لِكُلِّ مُتَفَاعِلٍ. ثُمَّ نَكْتُبُ فِي الجَدْوَلِ: إِنْ يُسَاوِي إِنْ صِفْرٍ نَاقِصَ أَ إِكْس.",
+    "voice_en": "We compute the initial amounts of each reactant. Then in the table we write: n = n0 minus a·x.",
+    "caption_ar": "الجدول: \\(n_0 - a\\,x\\)",
+    "caption_en": "The table: n0 − a·x",
+    "source_ids": [
+     "v2/brain/chem_ch01.json#skill_cards/C-KIN-03"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "اقسموا على المعامل || ثم اختاروا الأصغر"
+     },
+     {
+      "name": "accent",
+      "value": "ثم اختاروا الأصغر"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "اِقْسِمُوا كُلَّ كَمِّيَّةٍ عَلَى مُعَامِلِهَا، ثُمَّ اخْتَارُوا الأَصْغَرَ. هَذَا هُوَ إِكْس مَاكْس.",
+    "voice_en": "Divide each amount by its coefficient, then choose the smallest. This is x_max.",
+    "caption_ar": "اقسموا ثم اختاروا الأصغر",
+    "caption_en": "Divide, then choose the smallest",
+    "source_ids": [
+     "v2/brain/chem_ch01.json#skill_cards/C-KIN-03"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "H₂O₂ + 2I⁻ : n₀(H₂O₂) = 4,5 mmol ، n₀(I⁻) = 6,0 mmol"
+     },
+     {
+      "name": "highlight",
+      "value": "n₀(I⁻) = 6,0 mmol"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "لِنُطَبِّقْ: أَرْبَعَةٌ فَاصِل خَمْسَةٌ مِيلِي مُولٍ مِنَ المَاءِ الأُكْسِجِينِيِّ، وَسِتَّةٌ فَاصِل صِفْرٌ مِيلِي مُولٍ مِنْ شَارِدَةِ اليُودِ.",
+    "voice_en": "Let's apply it: 4.5 mmol of hydrogen peroxide and 6.0 mmol of iodide ion.",
+    "caption_ar": "مثال: \\(\\mathrm{H_2O_2} + 2\\mathrm{I^-}\\)",
+    "caption_en": "Example: H2O2 + 2I⁻",
+    "source_ids": [
+     "v2/brain/chem_ch01.json#skill_cards/C-KIN-03"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "4,5 / 1 = 4,5 || 6,0 / 2 = 3,0"
+     },
+     {
+      "name": "accent",
+      "value": "6,0 / 2 = 3,0"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "أَرْبَعَةٌ فَاصِل خَمْسَةٌ عَلَى وَاحِدٍ: أَرْبَعَةٌ فَاصِل خَمْسَةٌ. سِتَّةٌ فَاصِل صِفْرٌ عَلَى اِثْنَيْنِ: ثَلَاثَةٌ فَاصِل صِفْرٌ.",
+    "voice_en": "4.5 over 1: 4.5. 6.0 over 2: 3.0.",
+    "caption_ar": "نقسم على المعامل",
+    "caption_en": "We divide by the coefficient",
+    "source_ids": [
+     "v2/brain/chem_ch01.json#skill_cards/C-KIN-03"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "الأصغر 3,0 mmol: I⁻ محد"
+     },
+     {
+      "name": "highlight",
+      "value": "I⁻ محد"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "الأَصْغَرُ ثَلَاثَةٌ فَاصِل صِفْرٌ. إِذَنْ شَارِدَةُ اليُودِ هِيَ المُتَفَاعِلُ المُحِدُّ، وَإِكْس مَاكْس يُسَاوِي ثَلَاثَةً فَاصِل صِفْرًا مِيلِي مُولٍ.",
+    "voice_en": "The smallest is 3.0. So the iodide ion is the limiting reactant, and x_max equals 3.0 mmol.",
+    "caption_ar": "\\(x_{max} = 3{,}0\\,\\mathrm{mmol}\\)",
+    "caption_en": "x_max = 3.0 mmol",
+    "source_ids": [
+     "v2/brain/chem_ch01.json#skill_cards/C-KIN-03"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "يبقى 1,5 mmol من H₂O₂ || المحد نفد أولا"
+     },
+     {
+      "name": "accent",
+      "value": "المحد نفد أولا"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "وَيَبْقَى مِنَ المَاءِ الأُكْسِجِينِيِّ وَاحِدٌ فَاصِل خَمْسَةٌ مِيلِي مُولٍ، لِأَنَّ المُتَفَاعِلَ المُحِدَّ نَفِدَ أَوَّلًا.",
+    "voice_en": "1.5 mmol of hydrogen peroxide remains, because the limiting reactant ran out first.",
+    "caption_ar": "المحد ينفد أولا",
+    "caption_en": "The limiting one runs out first",
+    "source_ids": [
+     "v2/brain/chem_ch01.json#skill_cards/C-KIN-03",
+     "v2/brain/misconceptions/chem.json#MC-CHEM-008"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نأخذ أكبر \\(n_0/a\\)"
+     },
+     {
+      "name": "right",
+      "value": "نأخذ أصغر \\(n_0/a\\)"
+     },
+     {
+      "name": "cross_out",
+      "value": "أكبر"
+     },
+     {
+      "name": "fix",
+      "value": "أصغر"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: أَخْذُ أَكْبَرِ نِسْبَةٍ. التَّفَاعُلُ يَتَوَقَّفُ عِنْدَمَا يَنْفَدُ أَوَّلُ مُتَفَاعِلٍ، أَيْ عِنْدَ أَصْغَرِ نِسْبَةٍ.",
+    "voice_en": "A classic trap: taking the largest ratio. The reaction stops when the first reactant runs out, that is at the smallest ratio.",
+    "caption_ar": "الأصغر وليس الأكبر",
+    "caption_en": "The smallest, not the largest",
+    "source_ids": [
+     "v2/brain/misconceptions/chem.json#MC-CHEM-007"
+    ]
+   },
+   {
+    "seconds": 4,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "تساوي النسب: مزيج ستوكيومتري"
+     },
+     {
+      "name": "highlight",
+      "value": "مزيج ستوكيومتري"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "وَإِذَا تَسَاوَتِ النِّسَبُ، فَالمَزِيجُ سْتُوكْيُومِتْرِيٌّ.",
+    "voice_en": "If the ratios are equal, the mixture is stoichiometric.",
+    "caption_ar": "نسب متساوية: مزيج ستوكيومتري",
+    "caption_en": "Equal ratios: stoichiometric mixture",
+    "source_ids": [
+     "v2/brain/chem_ch01.json#skill_cards/C-KIN-03"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "تام || \\(x_f = x_{max}\\)"
+     },
+     {
+      "name": "accent",
+      "value": "\\(x_f = x_{max}\\)"
+     },
+     {
+      "name": "rhythm",
+      "value": "fast"
+     }
+    ],
+    "voice_ar": "وَإِذَا كَانَ التَّحَوُّلُ تَامًّا، فَإِكْس إِفْ يُسَاوِي إِكْس مَاكْس.",
+    "voice_en": "And if the transformation is complete, x_f equals x_max.",
+    "caption_ar": "تام: \\(x_f = x_{max}\\)",
+    "caption_en": "Complete: x_f = x_max",
+    "source_ids": [
+     "v2/brain/chem_ch01.json#skill_cards/C-KIN-03",
+     "v2/brain/misconceptions/chem.json#MC-CHEM-009"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3003/chapter_01/source.json#chapter.title",
+   "v2/brain/chem_ch01.json#skill_cards/C-KIN-03",
+   "v2/brain/misconceptions/chem.json#MC-CHEM-006",
+   "v2/brain/misconceptions/chem.json#MC-CHEM-007",
+   "v2/brain/misconceptions/chem.json#MC-CHEM-008",
+   "v2/brain/misconceptions/chem.json#MC-CHEM-009"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "4.5/1 = 4.5",
+    "lhs": "Rational(45,10)/1",
+    "rhs": "Rational(45,10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "6.0/2 = 3.0",
+    "lhs": "Rational(60,10)/2",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Iodide left at x = 3.0 mmol: 6.0 - 2*3.0 = 0",
+    "lhs": "Rational(60,10) - 2*3",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "H2O2 remaining: 4.5 - 1*3.0 = 1.5 mmol",
+    "lhs": "Rational(45,10) - 1*3",
+    "rhs": "Rational(15,10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong move: taking x_max = 4.5 (largest ratio) is not equal to the right x_max = 3.0",
+    "lhs": "Rational(45,10)",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "No explanation of what M (in n = m/M) stands for: the pack only gives the formula, so it is read as a formula only.",
+   "No figure from the library fits the advancement table, so no diagram template was used.",
+   "The bac-index count (119 scored questions, 18 years) was not used to keep the video focused on the idea, the example and the trap."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 136,
+  "est_seconds": 59,
+  "declared_seconds": 69,
+  "styles_used": [
+   "kinetic",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "4.5/1 = 4.5",
+    "lhs": "Rational(45,10)/1",
+    "rhs": "Rational(45,10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "9/2",
+     "rhs": "9/2"
+    }
+   },
+   {
+    "claim_en": "6.0/2 = 3.0",
+    "lhs": "Rational(60,10)/2",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3",
+     "rhs": "3"
+    }
+   },
+   {
+    "claim_en": "Iodide left at x = 3.0 mmol: 6.0 - 2*3.0 = 0",
+    "lhs": "Rational(60,10) - 2*3",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "H2O2 remaining: 4.5 - 1*3.0 = 1.5 mmol",
+    "lhs": "Rational(45,10) - 1*3",
+    "rhs": "Rational(15,10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3/2",
+     "rhs": "3/2"
+    }
+   },
+   {
+    "claim_en": "Wrong move: taking x_max = 4.5 (largest ratio) is not equal to the right x_max = 3.0",
+    "lhs": "Rational(45,10)",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 1.5)",
+     "lhs": "9/2",
+     "rhs": "3"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4006,
+  "output_tokens": 14583,
+  "output_tokens_details": {
+   "thinking_tokens": 9998
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.077573,
+ "batch_price": true
+}

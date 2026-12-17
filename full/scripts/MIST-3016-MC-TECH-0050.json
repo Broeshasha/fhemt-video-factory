@@ -1,0 +1,328 @@
+{
+ "id": "MIST-3016-MC-TECH-0050",
+ "job": {
+  "id": "MIST-3016-MC-TECH-0050",
+  "kind": "mistake",
+  "subject": "tech",
+  "batch": "tm/civ_ch01",
+  "module": "3016",
+  "chapter": "chapter_01",
+  "also_modules": [],
+  "misconception": "MC-TECH-0050",
+  "quiz_options_using_it": 8,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: كوس وسين في تحليل القوة",
+   "en": "Common mistake: cos and sin when resolving a force"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "F_x = F \\cdot \\sin \\alpha"
+    },
+    {
+     "name": "to",
+     "value": "F_x = F \\cdot \\cos \\alpha"
+    },
+    {
+     "name": "accent",
+     "value": "\\cos \\alpha"
+    }
+   ],
+   "voice_ar": "هَلْ تَقْلِبُونَ كُوسِينُوس وَسِينُوس عِنْدَ تَحْلِيلِ قُوَّةٍ؟",
+   "voice_en": "Do you swap cos and sin when resolving a force?",
+   "caption_ar": "هل تقلبون cos و sin؟",
+   "caption_en": "Do you swap cos and sin?",
+   "source_ids": [
+    "tm/brain/misconceptions/tech.json#MC-TECH-0050"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "Fx = F × sin α"
+     },
+     {
+      "name": "right",
+      "value": "Fx = F × cos α"
+     },
+     {
+      "name": "cross_out",
+      "value": "sin α"
+     },
+     {
+      "name": "fix",
+      "value": "cos α"
+     }
+    ],
+    "voice_ar": "هَذَا فَخٌّ كَلَاسِيكِيٌّ: أَنْ نَكْتُبَ سِينُوس بَدَلَ كُوسِينُوس فِي المُرَكِّبَةِ الأُفُقِيَّةِ.",
+    "voice_en": "This is a classic trap: writing sin instead of cos in the horizontal component.",
+    "caption_ar": "فخ كلاسيكي في المركبة الأفقية",
+    "caption_en": "A classic trap in the horizontal component",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0050",
+     "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "cos || الضلع المجاور || للزاوية || نضرب ولا نقسم"
+     },
+     {
+      "name": "accent",
+      "value": "الضلع المجاور"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: كُوسِينُوس مَعَ الضِّلْعِ المُجَاوِرِ لِلزَّاوِيَةِ. نَضْرِبُ، وَلَا نَقْسِمُ.",
+    "voice_en": "Remember: cos goes with the side next to the angle. We multiply, we do not divide.",
+    "caption_ar": "cos للضلع المجاور للزاوية",
+    "caption_en": "cos goes with the side next to the angle",
+    "source_ids": [
+     "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-01",
+     "tm/brain/misconceptions/tech.json#MC-TECH-0050"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "F_x = 10 \\times \\cos 30^\\circ"
+     },
+     {
+      "name": "to",
+      "value": "F_x \\approx 8.66 \\ \\mathrm{kN}"
+     },
+     {
+      "name": "accent",
+      "value": "8.66"
+     }
+    ],
+    "voice_ar": "لِنُجَرِّبْ: عَشَرَةُ كِيلُو نِيُوتِن بِزَاوِيَةِ ثَلَاثِينَ دَرَجَةً. المُرَكِّبَةُ الأُفُقِيَّةُ: عَشَرَةٌ ضَرْبَ كُوسِينُوس ثَلَاثِينَ، أَيْ تَقْرِيبًا ثَمَانِيَةٌ فَاصِل سِتَّةٌ وَسِتُّونَ.",
+    "voice_en": "Let's try: 10 kN at 30 degrees. The horizontal component: 10 times cos 30, about 8.66.",
+    "caption_ar": "Fx ≈ 8.66 kN",
+    "caption_en": "Fx ≈ 8.66 kN",
+    "source_ids": [
+     "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-01",
+     "tm/out/3016/chapter_01/extras.json#q_f03"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "Fy ≈ 8.66 kN"
+     },
+     {
+      "name": "right",
+      "value": "Fy = 10 × sin 30° = 5 kN"
+     },
+     {
+      "name": "cross_out",
+      "value": "8.66"
+     },
+     {
+      "name": "fix",
+      "value": "5 kN"
+     }
+    ],
+    "voice_ar": "وَالمُرَكِّبَةُ الشَّاقُولِيَّةُ: عَشَرَةٌ ضَرْبَ سِينُوس ثَلَاثِينَ، أَيْ خَمْسَةُ كِيلُو نِيُوتِن، لَا ثَمَانِيَةٌ فَاصِل سِتَّةٌ وَسِتُّونَ.",
+    "voice_en": "And the vertical component: 10 times sin 30, that is 5 kN, not 8.66.",
+    "caption_ar": "Fy = 5 kN",
+    "caption_en": "Fy = 5 kN",
+    "source_ids": [
+     "tm/out/3016/chapter_01/extras.json#q_f04",
+     "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-01"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِلْمَزِيدِ مِنَ الأَخْطَاءِ الشَّائِعَةِ.",
+   "voice_en": "Follow Fhemt for more common mistakes.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/misconceptions/tech.json#MC-TECH-0050",
+   "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-01",
+   "tm/out/3016/chapter_01/extras.json#q_f03",
+   "tm/out/3016/chapter_01/extras.json#q_f04"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Fx = 10 cos 30° is about 8.66 kN",
+    "lhs": "10*cos(pi/6)",
+    "rhs": "Float(8.66)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005
+   },
+   {
+    "claim_en": "Fy = 10 sin 30° = 5 kN",
+    "lhs": "10*sin(pi/6)",
+    "rhs": "Integer(5)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong version is false: 10 sin 30° is not equal to 10 cos 30° (Fx with sin is wrong)",
+    "lhs": "10*sin(pi/6)",
+    "rhs": "10*cos(pi/6)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong value 8.66 is not Fy",
+    "lhs": "10*sin(pi/6)",
+    "rhs": "Float(8.66)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0.005
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 67,
+  "est_seconds": 29,
+  "declared_seconds": 35,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Fx = 10 cos 30° is about 8.66 kN",
+    "lhs": "10*cos(pi/6)",
+    "rhs": "Float(8.66)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.005 (|diff| = 0.000254)",
+     "lhs": "5*sqrt(3)",
+     "rhs": "8.66000000000000"
+    }
+   },
+   {
+    "claim_en": "Fy = 10 sin 30° = 5 kN",
+    "lhs": "10*sin(pi/6)",
+    "rhs": "Integer(5)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5",
+     "rhs": "5"
+    }
+   },
+   {
+    "claim_en": "The wrong version is false: 10 sin 30° is not equal to 10 cos 30° (Fx with sin is wrong)",
+    "lhs": "10*sin(pi/6)",
+    "rhs": "10*cos(pi/6)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 3.66)",
+     "lhs": "5",
+     "rhs": "5*sqrt(3)"
+    }
+   },
+   {
+    "claim_en": "The wrong value 8.66 is not Fy",
+    "lhs": "10*sin(pi/6)",
+    "rhs": "Float(8.66)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0.005,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.005 (|diff| = 3.66)",
+     "lhs": "5",
+     "rhs": "8.66000000000000"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2880,
+  "output_tokens": 7197,
+  "output_tokens_details": {
+   "thinking_tokens": 4595
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.039517,
+ "batch_price": true
+}

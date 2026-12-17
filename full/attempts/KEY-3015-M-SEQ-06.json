@@ -1,0 +1,472 @@
+{
+ "id": "KEY-3015-M-SEQ-06",
+ "job": {
+  "id": "KEY-3015-M-SEQ-06",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch05",
+  "module": "3015",
+  "chapter": "chapter_05",
+  "also_modules": [],
+  "skill": "M-SEQ-06",
+  "bac_count": 10,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "whiteboard"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "نهاية qⁿ: أين يذهب الأساس؟",
+   "en": "Limit of qⁿ: where does the base lead?"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "whiteboard"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\left(\\frac{2}{5}\\right)^{n}"
+    },
+    {
+     "name": "to",
+     "value": "\\left(\\frac{2}{5}\\right)^{n} \\to 0"
+    },
+    {
+     "name": "accent",
+     "value": "0"
+    }
+   ],
+   "voice_ar": "مَاذَا يَحْدُثُ لِعَدَدٍ أَصْغَرَ مِنْ وَاحِدٍ، عِنْدَمَا نَرْفَعُهُ إِلَى قُوَّةٍ كَبِيرَةٍ؟",
+   "voice_en": "What happens to a number smaller than one when we raise it to a large power?",
+   "caption_ar": "ماذا يحدث لقوة عدد صغير؟",
+   "caption_en": "What happens to a power of a small number?",
+   "source_ids": [
+    "tm/brain/tm_ch05.json#skill_cards/M-SEQ-06"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3015/chapter_05/svg/fig_07_qn.svg"
+     },
+     {
+      "name": "caption",
+      "value": "حالات نهاية الأساس"
+     }
+    ],
+    "voice_ar": "لِنَفْهَمِ القَاعِدَةَ. أَوَّلًا، نُحَدِّدُ مَوْضِعَ الأَسَاسِ بِالنِّسْبَةِ إِلَى سَالِبِ وَاحِدٍ وَإِلَى وَاحِدٍ. هَذِهِ هِيَ الخُطْوَةُ الأُولَى.",
+    "voice_en": "Let's understand the rule. First, place the base with respect to minus one and one. This is the first step.",
+    "caption_ar": "حدد موضع الأساس أولا",
+    "caption_en": "Place the base first",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-06"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.graph_draw",
+    "params": [
+     {
+      "name": "curve",
+      "value": "\\left(\\frac{2}{5}\\right)^{x}"
+     },
+     {
+      "name": "x_min",
+      "value": "0"
+     },
+     {
+      "name": "x_max",
+      "value": "8"
+     },
+     {
+      "name": "marks",
+      "value": "-1 < q < 1"
+     },
+     {
+      "name": "accent",
+      "value": "يقترب من الصفر"
+     }
+    ],
+    "voice_ar": "إِذَا كَانَ الأَسَاسُ بَيْنَ سَالِبِ وَاحِدٍ وَوَاحِدٍ، فَإِنَّ القُوَّةَ تَقْتَرِبُ مِنَ الصِّفْرِ. وَهَذَا مَا يُوَضِّحُهُ المُنْحَنَى.",
+    "voice_en": "If the base is between minus one and one, the power approaches zero. The curve shows this.",
+    "caption_ar": "بين −1 و 1 تقترب من الصفر",
+    "caption_en": "Between −1 and 1 it approaches zero",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-06"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "إذا q > 1 فإن qⁿ → +∞"
+     },
+     {
+      "name": "highlight",
+      "value": "qⁿ → +∞"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "وَإِذَا كَانَ الأَسَاسُ أَكْبَرَ مِنْ وَاحِدٍ، فَالنِّهَايَةُ هِيَ زَائِدُ مَا لَا نِهَايَةَ. أَمَّا إِذَا كَانَ يُسَاوِي وَاحِدًا، فَالنِّهَايَةُ وَاحِدٌ.",
+    "voice_en": "If the base is greater than one, the limit is plus infinity. If it equals one, the limit is one.",
+    "caption_ar": "q > 1: النهاية +∞",
+    "caption_en": "q > 1: the limit is +∞",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-06"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "(−2)ⁿ لها نهاية"
+     },
+     {
+      "name": "right",
+      "value": "(−2)ⁿ لا نهاية لها"
+     },
+     {
+      "name": "cross_out",
+      "value": "لها نهاية"
+     },
+     {
+      "name": "fix",
+      "value": "لا نهاية لها"
+     }
+    ],
+    "voice_ar": "وَهُنَاكَ فَخٌّ كَلَاسِيكِيٌّ: أَنْ نَظُنَّ أَنَّ سَالِبَ اثْنَيْنِ أُسُّ إِنْ لَهُ نِهَايَةٌ. بَلْ لَا نِهَايَةَ لَهُ.",
+    "voice_en": "A classic trap: thinking that (−2)ⁿ has a limit. It has no limit.",
+    "caption_ar": "فخ: (−2)ⁿ بلا نهاية",
+    "caption_en": "Trap: (−2)ⁿ has no limit",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-169"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "uₙ = 4 − 3(2/5)ⁿ"
+     },
+     {
+      "name": "highlight",
+      "value": "(2/5)ⁿ"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "لِنُطَبِّقْ عَلَى المُتَتَالِيَةِ: يُو إِنْ يُسَاوِي أَرْبَعَةً نَاقِصَ ثَلَاثَةٍ فِي اثْنَيْنِ عَلَى خَمْسَةٍ أُسُّ إِنْ.",
+    "voice_en": "Let's apply it to the sequence: uₙ = 4 − 3(2/5)ⁿ.",
+    "caption_ar": "مثال: uₙ = 4 − 3(2/5)ⁿ",
+    "caption_en": "Example: uₙ = 4 − 3(2/5)ⁿ",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-06"
+    ]
+   },
+   {
+    "seconds": 5.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "-1 < \\frac{2}{5} < 1"
+     },
+     {
+      "name": "to",
+      "value": "\\left(\\frac{2}{5}\\right)^{n} \\to 0"
+     },
+     {
+      "name": "accent",
+      "value": "0"
+     }
+    ],
+    "voice_ar": "اثْنَانِ عَلَى خَمْسَةٍ بَيْنَ سَالِبِ وَاحِدٍ وَوَاحِدٍ. إِذَنْ قُوَّتُهُ تَقْتَرِبُ مِنَ الصِّفْرِ.",
+    "voice_en": "2/5 is between −1 and 1. So its power approaches zero.",
+    "caption_ar": "إذن (2/5)ⁿ → 0",
+    "caption_en": "So (2/5)ⁿ → 0",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-06"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "4 - 3\\left(\\frac{2}{5}\\right)^{n}"
+     },
+     {
+      "name": "cancel",
+      "value": "3\\left(\\frac{2}{5}\\right)^{n}"
+     },
+     {
+      "name": "result",
+      "value": "4"
+     }
+    ],
+    "voice_ar": "فَيَقْتَرِبُ يُو إِنْ مِنْ أَرْبَعَةٍ نَاقِصَ ثَلَاثَةٍ ضَرْبَ صِفْرٍ. أَيْ أَنَّ النِّهَايَةَ تُسَاوِي أَرْبَعَةً.",
+    "voice_en": "So uₙ approaches 4 − 3 × 0. The limit equals 4.",
+    "caption_ar": "النهاية تساوي 4",
+    "caption_en": "The limit equals 4",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-06"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "a < 0, q > 1: aqⁿ → +∞"
+     },
+     {
+      "name": "right",
+      "value": "a < 0, q > 1: aqⁿ → −∞"
+     },
+     {
+      "name": "cross_out",
+      "value": "+∞"
+     },
+     {
+      "name": "fix",
+      "value": "−∞"
+     }
+    ],
+    "voice_ar": "وَانْتَبِهُوا لِإِشَارَةِ المُعَامِلِ. إِذَا كَانَ المُعَامِلُ سَالِبًا وَالأَسَاسُ أَكْبَرَ مِنْ وَاحِدٍ، فَالنِّهَايَةُ سَالِبُ مَا لَا نِهَايَةَ.",
+    "voice_en": "Watch the sign of the factor. If the factor is negative and the base is greater than one, the limit is minus infinity.",
+    "caption_ar": "انتبهوا لإشارة المعامل",
+    "caption_en": "Watch the sign of the factor",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-170"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/tm_ch05.json#skill_cards/M-SEQ-06",
+   "tm/brain/misconceptions/math.json#MC-MATH-169",
+   "tm/brain/misconceptions/math.json#MC-MATH-170"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The limit of (2/5)^n as n tends to infinity is 0",
+    "lhs": "limit(Rational(2,5)**n, n, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The limit of u_n = 4 - 3(2/5)^n is 4",
+    "lhs": "limit(4 - 3*Rational(2,5)**n, n, oo)",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "4 - 3 x 0 = 4",
+    "lhs": "4 - 3*0",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong belief: (2/5)^n tends to q = 2/5 (must be false)",
+    "lhs": "limit(Rational(2,5)**n, n, oo)",
+    "rhs": "Rational(2,5)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong belief: (2/5)^n tends to 1 (must be false)",
+    "lhs": "limit(Rational(2,5)**n, n, oo)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "For q = 1, the limit of q^n is 1",
+    "lhs": "limit(Integer(1)**n, n, oo)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 142,
+  "est_seconds": 62,
+  "declared_seconds": 62,
+  "styles_used": [
+   "math_motion",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The limit of (2/5)^n as n tends to infinity is 0",
+    "lhs": "limit(Rational(2,5)**n, n, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "The limit of u_n = 4 - 3(2/5)^n is 4",
+    "lhs": "limit(4 - 3*Rational(2,5)**n, n, oo)",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4",
+     "rhs": "4"
+    }
+   },
+   {
+    "claim_en": "4 - 3 x 0 = 4",
+    "lhs": "4 - 3*0",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4",
+     "rhs": "4"
+    }
+   },
+   {
+    "claim_en": "Wrong belief: (2/5)^n tends to q = 2/5 (must be false)",
+    "lhs": "limit(Rational(2,5)**n, n, oo)",
+    "rhs": "Rational(2,5)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0.4)",
+     "lhs": "0",
+     "rhs": "2/5"
+    }
+   },
+   {
+    "claim_en": "Wrong belief: (2/5)^n tends to 1 (must be false)",
+    "lhs": "limit(Rational(2,5)**n, n, oo)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 1)",
+     "lhs": "0",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "For q = 1, the limit of q^n is 1",
+    "lhs": "limit(Integer(1)**n, n, oo)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2279,
+  "output_tokens": 13054,
+  "output_tokens_details": {
+   "thinking_tokens": 8878
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.068201,
+ "batch_price": true,
+ "fails": []
+}

@@ -1,0 +1,510 @@
+{
+ "id": "KEY-3015-M-ARI-07",
+ "job": {
+  "id": "KEY-3015-M-ARI-07",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch07",
+  "module": "3015",
+  "chapter": "chapter_07",
+  "also_modules": [],
+  "skill": "M-ARI-07",
+  "bac_count": 4,
+  "styles": [
+   "wrong_right",
+   "notebook",
+   "math_motion"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "أنظمة التعداد: من العشري إلى الأساس b",
+   "en": "Numeral systems: from decimal to base b"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "wrong_right",
+   "notebook",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "نقرأ البواقي من الأول"
+    },
+    {
+     "name": "right",
+     "value": "نقرأ البواقي من الأخير"
+    },
+    {
+     "name": "cross_out",
+     "value": "من الأول"
+    },
+    {
+     "name": "fix",
+     "value": "من الأخير"
+    }
+   ],
+   "voice_ar": "هَلْ نَقْرَأُ البَوَاقِيَ مِنَ الأَوَّلِ أَمْ مِنَ الأَخِيرِ؟ هٰذَا فَخٌّ كَلَاسِيكِيٌّ.",
+   "voice_en": "Do we read the remainders from the first or from the last? This is a classic trap.",
+   "caption_ar": "من الأول أم من الأخير؟",
+   "caption_en": "From the first or from the last?",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-342"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "اكتب العدد 100 في الأساس 3 || قسمات متتابعة على 3"
+     }
+    ],
+    "voice_ar": "المَطْلُوبُ: كِتَابَةُ العَدَدِ مِائَةٍ فِي الأَسَاسِ ثَلَاثَةٍ. سَنَصِلُ إِلَيْهِ بِقِسْمَاتٍ مُتَتَابِعَةٍ.",
+    "voice_en": "The task: write 100 in base 3. We get there with successive divisions.",
+    "caption_ar": "المطلوب: 100 في الأساس 3",
+    "caption_en": "Task: 100 in base 3",
+    "source_ids": [
+     "tm/brain/tm_ch07.json#skill_cards/M-ARI-07"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "(a_k \\dots a_1 a_0)_b"
+     },
+     {
+      "name": "to",
+      "value": "a_k b^k + \\dots + a_1 b + a_0"
+     },
+     {
+      "name": "accent",
+      "value": "a_0"
+     }
+    ],
+    "voice_ar": "العَدَدُ المَكْتُوبُ فِي الأَسَاسِ بِي يُنْشَرُ بِقُوَى بِي، وَكُلُّ رَقْمٍ أَصْغَرُ مِنَ الأَسَاسِ.",
+    "voice_en": "A number written in base b expands with powers of b, and every digit is smaller than the base.",
+    "caption_ar": "نشر العدد بقوى الأساس",
+    "caption_en": "Expanding with powers of the base",
+    "source_ids": [
+     "tm/brain/tm_ch07.json#skill_cards/M-ARI-07"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "100 = 3 × 33 + 1 || 33 = 3 × 11 + 0 || 11 = 3 × 3 + 2 || 3 = 3 × 1 + 0"
+     }
+    ],
+    "voice_ar": "نَقْسِمُ عَلَى ثَلَاثَةٍ مَرَّةً بَعْدَ مَرَّةٍ. البَوَاقِي: وَاحِدٌ، ثُمَّ صِفْرٌ، ثُمَّ اثْنَانِ، ثُمَّ صِفْرٌ.",
+    "voice_en": "We divide by 3 again and again. The remainders: 1, then 0, then 2, then 0.",
+    "caption_ar": "قسمات متتابعة على 3",
+    "caption_en": "Successive divisions by 3",
+    "source_ids": [
+     "tm/brain/tm_ch07.json#skill_cards/M-ARI-07"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "أول باق = رقم الآحاد"
+     },
+     {
+      "name": "color",
+      "value": "amber"
+     }
+    ],
+    "voice_ar": "وَالقِسْمَةُ الأَخِيرَةُ تُعْطِي البَاقِيَ وَاحِدًا. أَوَّلُ بَاقٍ هُوَ رَقْمُ الآحَادِ، فَنَقْرَأُ مِنَ الأَخِيرِ.",
+    "voice_en": "The last division gives remainder 1. The first remainder is the units digit, so we read from the last.",
+    "caption_ar": "أول باق هو الآحاد",
+    "caption_en": "The first remainder is the units digit",
+    "source_ids": [
+     "tm/brain/tm_ch07.json#skill_cards/M-ARI-07",
+     "tm/brain/misconceptions/math.json#MC-MATH-342"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "81 + 0 + 18 + 0 + 1"
+     },
+     {
+      "name": "to",
+      "value": "100"
+     },
+     {
+      "name": "accent",
+      "value": "100"
+     }
+    ],
+    "voice_ar": "لِلتَّحَقُّقِ: وَاحِدٌ وَثَمَانُونَ زَائِدَ ثَمَانِيَةَ عَشَرَ زَائِدَ وَاحِدٍ يُسَاوِي مِائَةً. وَالصِّفْرَانِ لَا يُغَيِّرَانِ شَيْئًا.",
+    "voice_en": "To check: 81 plus 18 plus 1 equals 100. The two zeros change nothing.",
+    "caption_ar": "التحقق: المجموع 100",
+    "caption_en": "Check: the sum is 100",
+    "source_ids": [
+     "tm/brain/tm_ch07.json#skill_cards/M-ARI-07"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "100 = (10201)₃ || نقرأ البواقي من الأخير"
+     }
+    ],
+    "voice_ar": "إِذَنْ: مِائَةٌ تُكْتَبُ وَاحِدٌ، صِفْرٌ، اثْنَانِ، صِفْرٌ، وَاحِدٌ، فِي الأَسَاسِ ثَلَاثَةٍ.",
+    "voice_en": "So: 100 is written 1, 0, 2, 0, 1 in base 3.",
+    "caption_ar": "الجواب: (10201)₃",
+    "caption_en": "Answer: (10201)₃",
+    "source_ids": [
+     "tm/brain/tm_ch07.json#skill_cards/M-ARI-07"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "a_0 \\times b^{0}"
+     },
+     {
+      "name": "to",
+      "value": "a_0 \\times 1"
+     },
+     {
+      "name": "accent",
+      "value": "b^{0} = 1"
+     }
+    ],
+    "voice_ar": "وَعِنْدَ النَّشْرِ، رَقْمُ الآحَادِ يُضْرَبُ فِي بِي أُسْ صِفْرٍ، وَهُوَ يُسَاوِي وَاحِدًا.",
+    "voice_en": "When expanding, the units digit is multiplied by b to the power 0, which equals 1.",
+    "caption_ar": "الآحاد × b⁰ = الآحاد",
+    "caption_en": "Units digit × b⁰ = units digit",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-341"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "رقم يساوي الأساس مقبول"
+     },
+     {
+      "name": "right",
+      "value": "كل رقم أصغر من الأساس"
+     },
+     {
+      "name": "cross_out",
+      "value": "رقم يساوي الأساس"
+     },
+     {
+      "name": "fix",
+      "value": "أصغر من الأساس"
+     }
+    ],
+    "voice_ar": "فَخٌّ آخَرُ: لَا يُقْبَلُ رَقْمٌ يُسَاوِي الأَسَاسَ أَوْ يَفُوقُهُ. كُلُّ رَقْمٍ أَصْغَرُ مِنَ الأَسَاسِ.",
+    "voice_en": "Another trap: a digit equal to or above the base is not accepted. Every digit is smaller than the base.",
+    "caption_ar": "الرقم أصغر من الأساس",
+    "caption_en": "The digit is smaller than the base",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-343"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "4 أسئلة منقطة في فهرسنا لأوراق البكالوريا، من 2020 إلى 2026"
+     },
+     {
+      "name": "color",
+      "value": "soft"
+     }
+    ],
+    "voice_ar": "فِي فِهْرِسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ: أَرْبَعَةُ أَسْئِلَةٍ مُنَقَّطَةٍ تَخُصُّ هٰذِهِ المَهَارَةَ، بَيْنَ أَلْفَيْنِ وَعِشْرِينَ وَأَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ.",
+    "voice_en": "In our index of real bac papers: four scored questions use this skill, between 2020 and 2026.",
+    "caption_ar": "4 أسئلة منقطة، 2020-2026",
+    "caption_en": "4 scored questions, 2020-2026",
+    "source_ids": [
+     "tm/brain/math/bac_steps.json#3015/count/M-ARI-07"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/tm_ch07.json#skill_cards/M-ARI-07",
+   "tm/brain/misconceptions/math.json#MC-MATH-341",
+   "tm/brain/misconceptions/math.json#MC-MATH-342",
+   "tm/brain/misconceptions/math.json#MC-MATH-343",
+   "tm/brain/math/bac_steps.json#3015/count/M-ARI-07"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "100 = 3 × 33 + 1",
+    "lhs": "100",
+    "rhs": "3*33+1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "33 = 3 × 11 + 0",
+    "lhs": "33",
+    "rhs": "3*11+0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "11 = 3 × 3 + 2",
+    "lhs": "11",
+    "rhs": "3*3+2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "3 = 3 × 1 + 0",
+    "lhs": "3",
+    "rhs": "3*1+0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "1 = 3 × 0 + 1",
+    "lhs": "1",
+    "rhs": "3*0+1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "81 + 0 + 18 + 0 + 1 = 100",
+    "lhs": "81+0+18+0+1",
+    "rhs": "100",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(10201) in base 3 expands to 100",
+    "lhs": "1*3**4+0*3**3+2*3**2+0*3+1",
+    "rhs": "100",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "b to the power 0 equals 1",
+    "lhs": "b**0",
+    "rhs": "1",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "No example of the wrong remainder order giving a different number: the remainders of 100 in base 3 (1, 0, 2, 0, 1) read the same in both directions, so the example cannot show the error."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 137,
+  "est_seconds": 60,
+  "declared_seconds": 63,
+  "styles_used": [
+   "math_motion",
+   "notebook",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "100 = 3 × 33 + 1",
+    "lhs": "100",
+    "rhs": "3*33+1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "100",
+     "rhs": "100"
+    }
+   },
+   {
+    "claim_en": "33 = 3 × 11 + 0",
+    "lhs": "33",
+    "rhs": "3*11+0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "33",
+     "rhs": "33"
+    }
+   },
+   {
+    "claim_en": "11 = 3 × 3 + 2",
+    "lhs": "11",
+    "rhs": "3*3+2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "11",
+     "rhs": "11"
+    }
+   },
+   {
+    "claim_en": "3 = 3 × 1 + 0",
+    "lhs": "3",
+    "rhs": "3*1+0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3",
+     "rhs": "3"
+    }
+   },
+   {
+    "claim_en": "1 = 3 × 0 + 1",
+    "lhs": "1",
+    "rhs": "3*0+1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "81 + 0 + 18 + 0 + 1 = 100",
+    "lhs": "81+0+18+0+1",
+    "rhs": "100",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "100",
+     "rhs": "100"
+    }
+   },
+   {
+    "claim_en": "(10201) in base 3 expands to 100",
+    "lhs": "1*3**4+0*3**3+2*3**2+0*3+1",
+    "rhs": "100",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "100",
+     "rhs": "100"
+    }
+   },
+   {
+    "claim_en": "b to the power 0 equals 1",
+    "lhs": "b**0",
+    "rhs": "1",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2500,
+  "output_tokens": 14494,
+  "output_tokens_details": {
+   "thinking_tokens": 10195
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.075622,
+ "batch_price": true,
+ "fails": []
+}

@@ -1,0 +1,672 @@
+{
+ "id": "KEY-3015-M-ARI-12",
+ "job": {
+  "id": "KEY-3015-M-ARI-12",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch08",
+  "module": "3015",
+  "chapter": "chapter_08",
+  "also_modules": [],
+  "skill": "M-ARI-12",
+  "bac_count": 4,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "المضاعف المشترك الأصغر",
+   "en": "The PPCM"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "المضاعف = a × b"
+    },
+    {
+     "name": "right",
+     "value": "المضاعف = ab ÷ القاسم المشترك الأكبر"
+    },
+    {
+     "name": "cross_out",
+     "value": "a × b"
+    },
+    {
+     "name": "fix",
+     "value": "ab ÷ القاسم المشترك الأكبر"
+    }
+   ],
+   "voice_ar": "هَلِ المُضَاعَفُ المُشْتَرَكُ الأَصْغَرُ هُوَ جُدَاءُ العَدَدَيْنِ؟ لَا، لِنَرَ لِمَاذَا.",
+   "voice_en": "Is the PPCM just the product of the two numbers? No, let's see why.",
+   "caption_ar": "هل المضاعف هو الجداء؟",
+   "caption_en": "Is the PPCM just the product?",
+   "source_ids": [
+    "tm/brain/tm_ch08.json#skill_cards/M-ARI-12",
+    "tm/brain/misconceptions/math.json#MC-MATH-360"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "84 \\;,\\; 120"
+     },
+     {
+      "name": "to",
+      "value": "2^{2} \\times 3 \\times 7 \\;,\\; 2^{3} \\times 3 \\times 5"
+     },
+     {
+      "name": "accent",
+      "value": "2^{3}"
+     }
+    ],
+    "voice_ar": "نُحَلِّلُ: أَرْبَعَةٌ وَثَمَانُونَ يُسَاوِي اثْنَيْنِ تَرْبِيعٍ فِي ثَلَاثَةٍ فِي سَبْعَةٍ، وَمِئَةٌ وَعِشْرُونَ يُسَاوِي اثْنَيْنِ مُكَعَّبٍ فِي ثَلَاثَةٍ فِي خَمْسَةٍ.",
+    "voice_en": "We factorise: 84 = 2² × 3 × 7, and 120 = 2³ × 3 × 5.",
+    "caption_ar": "المضاعف المشترك الأصغر لـ 84 و 120",
+    "caption_en": "The PPCM of 84 and 120",
+    "source_ids": [
+     "tm/brain/tm_ch08.json#skill_cards/M-ARI-12"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "العوامل المشتركة فقط: 2² × 3 = 12"
+     },
+     {
+      "name": "right",
+      "value": "كل العوامل بالأس الأكبر: 2³ × 3 × 5 × 7"
+     },
+     {
+      "name": "cross_out",
+      "value": "العوامل المشتركة فقط"
+     },
+     {
+      "name": "fix",
+      "value": "كل العوامل بالأس الأكبر"
+     }
+    ],
+    "voice_ar": "خَطَأٌ كَلَاسِيكِيٌّ: أَخْذُ العَوَامِلِ المُشْتَرَكَةِ فَقَطْ. الصَّحِيحُ: كُلُّ العَوَامِلِ، كُلٌّ بِأَكْبَرِ أَسٍّ.",
+    "voice_en": "A classic mistake: taking only the common factors. The right way: all the factors, each with its greatest exponent.",
+    "caption_ar": "كل العوامل بالأس الأكبر",
+    "caption_en": "All factors, greatest exponent",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-360",
+     "tm/brain/tm_ch08.json#skill_cards/M-ARI-12"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "2^{3} \\times 3 \\times 5 \\times 7"
+     },
+     {
+      "name": "to",
+      "value": "840"
+     },
+     {
+      "name": "accent",
+      "value": "840"
+     }
+    ],
+    "voice_ar": "نَضْرِبُ: اثْنَانِ مُكَعَّبٌ فِي ثَلَاثَةٍ فِي خَمْسَةٍ فِي سَبْعَةٍ يُسَاوِي ثَمَانِمِائَةٍ وَأَرْبَعِينَ.",
+    "voice_en": "We multiply: 2³ × 3 × 5 × 7 = 840.",
+    "caption_ar": "المضاعف المشترك الأصغر = 840",
+    "caption_en": "PPCM = 840",
+    "source_ids": [
+     "tm/brain/tm_ch08.json#skill_cards/M-ARI-12"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "12 \\times x = 84 \\times 120"
+     },
+     {
+      "name": "term",
+      "value": "12"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "x = \\frac{84 \\times 120}{12}"
+     }
+    ],
+    "voice_ar": "وَنَتَأَكَّدُ بِالقَاعِدَةِ: جُدَاءُ القَاسِمِ المُشْتَرَكِ الأَكْبَرِ وَالمُضَاعَفِ المُشْتَرَكِ الأَصْغَرِ يُسَاوِي جُدَاءَ العَدَدَيْنِ. هُنَا القَاسِمُ اثْنَا عَشَرَ.",
+    "voice_en": "We check with the rule: PGCD × PPCM = the product of the two numbers. Here the PGCD is 12.",
+    "caption_ar": "القاسم × المضاعف = جداء العددين",
+    "caption_en": "PGCD × PPCM = ab",
+    "source_ids": [
+     "tm/brain/tm_ch08.json#skill_cards/M-ARI-12"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "ab = d·a′b′"
+     },
+     {
+      "name": "right",
+      "value": "ab = d²a′b′ (القاسم مرتين)"
+     },
+     {
+      "name": "cross_out",
+      "value": "d·a′b′"
+     },
+     {
+      "name": "fix",
+      "value": "d²a′b′"
+     }
+    ],
+    "voice_ar": "إِذَا كَتَبْنَا العَدَدَيْنِ بِدَلَالَةِ قَاسِمِهِمَا المُشْتَرَكِ الأَكْبَرِ، فَإِنَّ القَاسِمَ يَظْهَرُ فِي جُدَائِهِمَا مَرَّتَيْنِ، أَيْ بِمُرَبَّعِهِ.",
+    "voice_en": "If we write the two numbers using their PGCD, the PGCD appears twice in their product, i.e. squared.",
+    "caption_ar": "القاسم يظهر مرتين",
+    "caption_en": "The PGCD appears twice",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-T005"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2024 · جوان · تقني رياضي · الموضوع 2 · التمرين 2"
+     },
+     {
+      "name": "question",
+      "value": "المعادلة (E): 3179x − 1156y = 1445 ، وحلولها (4k + 3 ; 11k + 7). جد كل الثنائيات (x ; y) من الحلول التي فيها القاسم المشترك الأكبر لـ x و y يساوي 5"
+     }
+    ],
+    "voice_ar": "هَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا أَلْفَيْنِ وَأَرْبَعَةٍ وَعِشْرِينَ، شُعْبَةِ التِّقْنِيِّ الرِّيَاضِيِّ. المَطْلُوبُ: كُلُّ الثُّنَائِيَّاتِ الَّتِي قَاسِمُهَا المُشْتَرَكُ الأَكْبَرُ خَمْسَةٌ.",
+    "voice_en": "This is a real question from the 2024 bac, Technical Maths stream. We need all the pairs whose PGCD is 5.",
+    "caption_ar": "سؤال حقيقي من البكالوريا 2024",
+    "caption_en": "A real Bac 2024 question",
+    "source_ids": [
+     "tm/out/3015/chapter_08/practice.json#tp_08"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "x = 5x' \\;,\\; y = 5y'"
+     },
+     {
+      "name": "to",
+      "value": "11x' - 4y' = 1"
+     },
+     {
+      "name": "accent",
+      "value": "11x' - 4y' = 1"
+     }
+    ],
+    "voice_ar": "فِي السُّؤَالِ نَفْسِهِ، نَكْتُبُ كُلَّ عَدَدٍ عَلَى شَكْلِ خَمْسَةٍ فِي عَدَدٍ جَدِيدٍ، فَتَصِيرُ المُعَادَلَةُ أَبْسَطَ.",
+    "voice_en": "In the same question, we write each number as 5 times a new number, and the equation becomes simpler.",
+    "caption_ar": "نكتب x = 5x′ و y = 5y′",
+    "caption_en": "Write x = 5x′ and y = 5y′",
+    "source_ids": [
+     "tm/out/3015/chapter_08/practice.json#tp_08"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال 2ب"
+     },
+     {
+      "name": "points",
+      "value": "0.75"
+     }
+    ],
+    "voice_ar": "هَذَا الجُزْءُ قِيمَتُهُ صِفْر فَاصِل خَمْسَةٌ وَسَبْعُونَ نُقْطَةً. وَالفَهْمُ الهَادِئُ لِلْفِكْرَةِ يُسَاعِدُ فِي أَسْئِلَةٍ كَهَذِهِ.",
+    "voice_en": "This part is worth 0.75 points. Calm understanding of the idea helps with questions like this.",
+    "caption_ar": "0.75 نقطة",
+    "caption_en": "0.75 points",
+    "source_ids": [
+     "tm/out/3015/chapter_08/practice.json#tp_08"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "tm/brain/tm_ch08.json#skill_cards/M-ARI-12"
+   ]
+  },
+  "source_ids": [
+   "tm/brain/tm_ch08.json#skill_cards/M-ARI-12",
+   "tm/brain/misconceptions/math.json#MC-MATH-360",
+   "tm/brain/misconceptions/math.json#MC-MATH-T005",
+   "tm/out/3015/chapter_08/practice.json#tp_08"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "84 = 2^2 * 3 * 7",
+    "lhs": "84",
+    "rhs": "2**2*3*7",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "120 = 2^3 * 3 * 5",
+    "lhs": "120",
+    "rhs": "2**3*3*5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "PPCM = 2^3 * 3 * 5 * 7 = 840",
+    "lhs": "2**3*3*5*7",
+    "rhs": "840",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "84 * 120 / 12 = 840",
+    "lhs": "84*120/12",
+    "rhs": "840",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "PGCD * PPCM = ab: 12 * 840 = 84 * 120",
+    "lhs": "12*840",
+    "rhs": "84*120",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong: common factors only (2^2*3 = 12) is NOT the PPCM 840",
+    "lhs": "2**2*3",
+    "rhs": "840",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong: the product 84 * 120 without dividing by the PGCD is NOT the PPCM 840",
+    "lhs": "84*120",
+    "rhs": "840",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(d a')(d b') = d^2 a' b'",
+    "lhs": "(d*a1)*(d*b1)",
+    "rhs": "d**2*a1*b1",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong: (d a')(d b') is NOT d a' b'",
+    "lhs": "(d*a1)*(d*b1)",
+    "rhs": "d*a1*b1",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "With x = 5x', y = 5y': 11x - 4y = 5(11x' - 4y')",
+    "lhs": "11*(5*xp) - 4*(5*yp)",
+    "rhs": "5*(11*xp - 4*yp)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(4k+3, 11k+7) solves 3179x - 1156y = 1445",
+    "lhs": "3179*(4*k+3) - 1156*(11*k+7)",
+    "rhs": "1445",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(4k'+3, 11k'+8) solves 11x' - 4y' = 1",
+    "lhs": "11*(4*k+3) - 4*(11*k+8)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "x = 5(4k'+3) = 20k'+15",
+    "lhs": "5*(4*k+3)",
+    "rhs": "20*k+15",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "y = 5(11k'+8) = 55k'+40",
+    "lhs": "5*(11*k+8)",
+    "rhs": "55*k+40",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(20k'+15, 55k'+40) satisfies 11x - 4y = 5",
+    "lhs": "11*(20*k+15) - 4*(55*k+40)",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 6 bac_paper.exam_sheet.header 59 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 140,
+  "est_seconds": 61,
+  "declared_seconds": 72,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "84 = 2^2 * 3 * 7",
+    "lhs": "84",
+    "rhs": "2**2*3*7",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "84",
+     "rhs": "84"
+    }
+   },
+   {
+    "claim_en": "120 = 2^3 * 3 * 5",
+    "lhs": "120",
+    "rhs": "2**3*3*5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "120",
+     "rhs": "120"
+    }
+   },
+   {
+    "claim_en": "PPCM = 2^3 * 3 * 5 * 7 = 840",
+    "lhs": "2**3*3*5*7",
+    "rhs": "840",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "840",
+     "rhs": "840"
+    }
+   },
+   {
+    "claim_en": "84 * 120 / 12 = 840",
+    "lhs": "84*120/12",
+    "rhs": "840",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "840",
+     "rhs": "840"
+    }
+   },
+   {
+    "claim_en": "PGCD * PPCM = ab: 12 * 840 = 84 * 120",
+    "lhs": "12*840",
+    "rhs": "84*120",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "10080",
+     "rhs": "10080"
+    }
+   },
+   {
+    "claim_en": "Wrong: common factors only (2^2*3 = 12) is NOT the PPCM 840",
+    "lhs": "2**2*3",
+    "rhs": "840",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 828)",
+     "lhs": "12",
+     "rhs": "840"
+    }
+   },
+   {
+    "claim_en": "Wrong: the product 84 * 120 without dividing by the PGCD is NOT the PPCM 840",
+    "lhs": "84*120",
+    "rhs": "840",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 9.24e+03)",
+     "lhs": "10080",
+     "rhs": "840"
+    }
+   },
+   {
+    "claim_en": "(d a')(d b') = d^2 a' b'",
+    "lhs": "(d*a1)*(d*b1)",
+    "rhs": "d**2*a1*b1",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "a1*b1*d**2",
+     "rhs": "a1*b1*d**2"
+    }
+   },
+   {
+    "claim_en": "Wrong: (d a')(d b') is NOT d a' b'",
+    "lhs": "(d*a1)*(d*b1)",
+    "rhs": "d*a1*b1",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "a1*b1*d**2",
+     "rhs": "a1*b1*d"
+    }
+   },
+   {
+    "claim_en": "With x = 5x', y = 5y': 11x - 4y = 5(11x' - 4y')",
+    "lhs": "11*(5*xp) - 4*(5*yp)",
+    "rhs": "5*(11*xp - 4*yp)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "55*xp - 20*yp",
+     "rhs": "55*xp - 20*yp"
+    }
+   },
+   {
+    "claim_en": "(4k+3, 11k+7) solves 3179x - 1156y = 1445",
+    "lhs": "3179*(4*k+3) - 1156*(11*k+7)",
+    "rhs": "1445",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1445",
+     "rhs": "1445"
+    }
+   },
+   {
+    "claim_en": "(4k'+3, 11k'+8) solves 11x' - 4y' = 1",
+    "lhs": "11*(4*k+3) - 4*(11*k+8)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "x = 5(4k'+3) = 20k'+15",
+    "lhs": "5*(4*k+3)",
+    "rhs": "20*k+15",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "20*k + 15",
+     "rhs": "20*k + 15"
+    }
+   },
+   {
+    "claim_en": "y = 5(11k'+8) = 55k'+40",
+    "lhs": "5*(11*k+8)",
+    "rhs": "55*k+40",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "55*k + 40",
+     "rhs": "55*k + 40"
+    }
+   },
+   {
+    "claim_en": "(20k'+15, 55k'+40) satisfies 11x - 4y = 5",
+    "lhs": "11*(20*k+15) - 4*(55*k+40)",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5",
+     "rhs": "5"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3786,
+  "output_tokens": 21888,
+  "output_tokens_details": {
+   "thinking_tokens": 16737
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.113878,
+ "batch_price": true
+}

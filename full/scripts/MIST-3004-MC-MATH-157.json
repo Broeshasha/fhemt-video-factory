@@ -1,0 +1,338 @@
+{
+ "id": "MIST-3004-MC-MATH-157",
+ "job": {
+  "id": "MIST-3004-MC-MATH-157",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "v2/math_ch05",
+  "module": "3004",
+  "chapter": "chapter_05",
+  "also_modules": [
+   "3014"
+  ],
+  "misconception": "MC-MATH-157",
+  "quiz_options_using_it": 18,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-code (written in session, no API)",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: الجمع بدل الضرب في المتتالية الهندسية",
+   "en": "Common mistake: adding instead of multiplying in a geometric sequence"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "u_5 = 3 + 5 \\times 2"
+    },
+    {
+     "name": "to",
+     "value": "u_5 = 3 \\times 2^{5}"
+    },
+    {
+     "name": "accent",
+     "value": "2^{5}"
+    }
+   ],
+   "voice_ar": "مُتَتَالِيَةٌ هَنْدَسِيَّةٌ حَدُّهَا الْأَوَّلُ ثَلَاثَةٌ وَأَسَاسُهَا اثْنَانِ: نَجْمَعُ أَمْ نَضْرِبُ؟",
+   "voice_en": "A geometric sequence with first term three and ratio two: do we add or multiply?",
+   "caption_ar": "نجمع أم نضرب؟",
+   "caption_en": "Add or multiply?",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-157",
+    "v2/out/3004/chapter_05/extras.json#q_004"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نجمع: 3 + 5 × 2 = 13"
+     },
+     {
+      "name": "right",
+      "value": "نضرب: 3 × 2⁵ = 96"
+     },
+     {
+      "name": "cross_out",
+      "value": "3 + 5 × 2 = 13"
+     },
+     {
+      "name": "fix",
+      "value": "3 × 2⁵ = 96"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: نَجْمَعُ فَنَجِدُ ثَلَاثَةً زَائِدَ خَمْسَةٍ ضَرْبِ اثْنَيْنِ، أَيْ ثَلَاثَةَ عَشَرَ. هَذَا خَطَأٌ.",
+    "voice_en": "A classic trap: we add and get three plus five times two, which is thirteen. This is wrong.",
+    "caption_ar": "الجمع هنا خطأ",
+    "caption_en": "Adding here is wrong",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-157",
+     "v2/out/3004/chapter_05/extras.json#q_004"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "حسابية: نجمع || هندسية: نضرب"
+     },
+     {
+      "name": "accent",
+      "value": "هندسية: نضرب"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "فِي الْحِسَابِيَّةِ نُضِيفُ الْأَسَاسَ فِي كُلِّ خُطْوَةٍ. وَفِي الْهَنْدَسِيَّةِ نَضْرِبُ فِي الْأَسَاسِ.",
+    "voice_en": "In the arithmetic one we add the ratio at each step. In the geometric one we multiply by the ratio.",
+    "caption_ar": "حسابية نجمع، هندسية نضرب",
+    "caption_en": "Arithmetic adds, geometric multiplies",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-157"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "u_n = u_0 + nr"
+     },
+     {
+      "name": "to",
+      "value": "u_n = u_0 q^{n}"
+     },
+     {
+      "name": "accent",
+      "value": "q^{n}"
+     }
+    ],
+    "voice_ar": "فِي الحِسَابِيَّةِ نُضِيفُ إِرْ عَدَدَ إِنْ مَرَّةً. وَفِي الهَنْدَسِيَّةِ نَضْرِبُ فِي كْيُو عَدَدَ إِنْ مَرَّةً، فَيَظْهَرُ الأُسُّ إِنْ.",
+    "voice_en": "In the arithmetic one we add r, n times. In the geometric one we multiply by q, n times, so the exponent n appears.",
+    "caption_ar": "الأس يساوي عدد الخطوات",
+    "caption_en": "The exponent equals the number of steps",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-157",
+     "v2/brain/math_ch05.json#skill_cards/M-SEQ-02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "خطوة ناقصة: 48"
+     },
+     {
+      "name": "right",
+      "value": "الأس 5: 3 × 2⁵ = 96"
+     },
+     {
+      "name": "cross_out",
+      "value": "48"
+     },
+     {
+      "name": "fix",
+      "value": "3 × 2⁵ = 96"
+     }
+    ],
+    "voice_ar": "وَانْتَبِهُوا لِعَدَدِ الْخُطُوَاتِ: لِلْحَدِّ الْخَامِسِ نَكْتُبُ ثَلَاثَةً ضَرْبُ اثْنَيْنِ أُسُّ خَمْسَةٍ، يُسَاوِي سِتَّةً وَتِسْعِينَ.",
+    "voice_en": "And watch the number of steps: for u five we write three times two to the power five, which equals ninety-six.",
+    "caption_ar": "الصحيح: 96",
+    "caption_en": "The right answer: 96",
+    "source_ids": [
+     "v2/out/3004/chapter_05/extras.json#q_004",
+     "v2/brain/misconceptions/math.json#MC-MATH-157"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت لأخطاء شائعة أخرى"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِتَتَعَلَّمُوا أَخْطَاءً شَائِعَةً أُخْرَى.",
+   "voice_en": "Follow Fhemt to learn about more common mistakes.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_05/source.json#chapter.title",
+   "v2/brain/misconceptions/math.json#MC-MATH-157",
+   "v2/brain/math_ch05.json#skill_cards/M-SEQ-02",
+   "v2/out/3004/chapter_05/extras.json#q_004"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "3 + 5 times 2 equals 13 (the wrong additive calculation)",
+    "lhs": "3 + 5*2",
+    "rhs": "13",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The additive result 13 is not the value of u5",
+    "lhs": "3 + 5*2",
+    "rhs": "96",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "3 times 2 to the power 5 equals 96",
+    "lhs": "3*2**5",
+    "rhs": "96",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "3 times 2 to the power 4 equals 48",
+    "lhs": "3*2**4",
+    "rhs": "48",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "48 (wrong number of steps) is not u5",
+    "lhs": "3*2**4",
+    "rhs": "96",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "Bac-index count of M-SEQ-02 (40 questions, 19 years) was left out for lack of a suitable template in the assigned styles"
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 74,
+  "est_seconds": 32,
+  "declared_seconds": 40,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "3 + 5 times 2 equals 13 (the wrong additive calculation)",
+    "lhs": "3 + 5*2",
+    "rhs": "13",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "13",
+     "rhs": "13"
+    }
+   },
+   {
+    "claim_en": "The additive result 13 is not the value of u5",
+    "lhs": "3 + 5*2",
+    "rhs": "96",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 83)",
+     "lhs": "13",
+     "rhs": "96"
+    }
+   },
+   {
+    "claim_en": "3 times 2 to the power 5 equals 96",
+    "lhs": "3*2**5",
+    "rhs": "96",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "96",
+     "rhs": "96"
+    }
+   },
+   {
+    "claim_en": "3 times 2 to the power 4 equals 48",
+    "lhs": "3*2**4",
+    "rhs": "48",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "48",
+     "rhs": "48"
+    }
+   },
+   {
+    "claim_en": "48 (wrong number of steps) is not u5",
+    "lhs": "3*2**4",
+    "rhs": "96",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 48)",
+     "lhs": "48",
+     "rhs": "96"
+    }
+   }
+  ]
+ },
+ "usage": {},
+ "cost_usd": 0.0,
+ "batch_price": false
+}

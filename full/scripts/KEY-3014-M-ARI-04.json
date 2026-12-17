@@ -1,0 +1,574 @@
+{
+ "id": "KEY-3014-M-ARI-04",
+ "job": {
+  "id": "KEY-3014-M-ARI-04",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ari1",
+  "module": "3014",
+  "chapter": "chapter_07",
+  "also_modules": [],
+  "skill": "M-ARI-04",
+  "bac_count": 33,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "الموافقات: ماذا نفعل وماذا نتجنب؟",
+   "en": "Congruences: what we do and what we avoid"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "$2x \\equiv 2y \\; [4]$ ثم $x \\equiv y \\; [4]$"
+    },
+    {
+     "name": "right",
+     "value": "الجمع والضرب والقوة فقط"
+    },
+    {
+     "name": "cross_out",
+     "value": "$x \\equiv y \\; [4]$"
+    },
+    {
+     "name": "fix",
+     "value": "الجمع والضرب والقوة"
+    }
+   ],
+   "voice_ar": "هَلْ نَقْسِمُ طَرَفَيِ المُوَافَقَةِ عَلَى عَدَدٍ؟ لَا! لِنَرَ لِمَاذَا.",
+   "voice_en": "Can we divide both sides of a congruence by a number? No! Let's see why.",
+   "caption_ar": "هل نقسم طرفي الموافقة؟",
+   "caption_en": "Do we divide both sides of a congruence?",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-333"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "a \\equiv b \\; [n]"
+     },
+     {
+      "name": "to",
+      "value": "n \\mid a - b"
+     },
+     {
+      "name": "accent",
+      "value": "n \\mid a - b"
+     }
+    ],
+    "voice_ar": "أَوَّلًا: أَ تُوَافِقُ بِي بِتَرْدِيدِ إِنْ، يَعْنِي أَنَّ إِنْ يَقْسِمُ أَ نَاقِصْ بِي. وَلَهُمَا نَفْسُ البَاقِي.",
+    "voice_en": "First: a is congruent to b modulo n means n divides a minus b. They also have the same remainder.",
+    "caption_ar": "الموافقة تعني: n يقسم a − b",
+    "caption_en": "Congruence means: n divides a − b",
+    "source_ids": [
+     "v2/brain/math_ari1.json#skill_cards/M-ARI-04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "بيّن أنه من أجل كل عدد طبيعي n ، 7 يقسم $3^{2n} - 2^n$"
+     },
+     {
+      "name": "circle",
+      "value": "7 يقسم"
+     }
+    ],
+    "voice_ar": "لِنُبَيِّنْ أَنَّ سَبْعَةً تَقْسِمُ ثَلَاثَةً أُسْ اِثْنَيْنِ إِنْ نَاقِصْ اِثْنَيْنِ أُسْ إِنْ، مِنْ أَجْلِ كُلِّ عَدَدٍ طَبِيعِيٍّ إِنْ.",
+    "voice_en": "Let's show that 7 divides 3 to the 2n minus 2 to the n, for every natural number n.",
+    "caption_ar": "مثال: 7 يقسم الفرق",
+    "caption_en": "Example: 7 divides the difference",
+    "source_ids": [
+     "v2/brain/math_ari1.json#skill_cards/M-ARI-04"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "3^{2n}"
+     },
+     {
+      "name": "to",
+      "value": "9^n"
+     },
+     {
+      "name": "accent",
+      "value": "9 \\equiv 2 \\; [7]"
+     }
+    ],
+    "voice_ar": "نَكْتُبُ ثَلَاثَةً أُسْ اِثْنَيْنِ إِنْ عَلَى الشَّكْلِ تِسْعَةٍ أُسْ إِنْ. وَتِسْعَةٌ تُوَافِقُ اِثْنَيْنِ بِتَرْدِيدِ سَبْعَةٍ.",
+    "voice_en": "We write 3 to the 2n as 9 to the n. And 9 is congruent to 2 modulo 7.",
+    "caption_ar": "نختزل الأساس أولا",
+    "caption_en": "Reduce the base first",
+    "source_ids": [
+     "v2/brain/math_ari1.json#skill_cards/M-ARI-04"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "9^n - 2^n \\equiv 2^n - 2^n \\; [7]"
+     },
+     {
+      "name": "cancel",
+      "value": "2^n || 2^n"
+     },
+     {
+      "name": "result",
+      "value": "0 \\; [7]"
+     }
+    ],
+    "voice_ar": "نَرْفَعُ إِلَى القُوَّةِ إِنْ: تِسْعَةٌ أُسْ إِنْ تُوَافِقُ اِثْنَيْنِ أُسْ إِنْ. فَالفَرْقُ يُوَافِقُ صِفْرًا بِتَرْدِيدِ سَبْعَةٍ.",
+    "voice_en": "We raise to the power n: 9 to the n is congruent to 2 to the n. So the difference is congruent to zero modulo 7.",
+    "caption_ar": "الفرق يوافق 0 [7]",
+    "caption_en": "The difference is congruent to 0 [7]",
+    "source_ids": [
+     "v2/brain/math_ari1.json#skill_cards/M-ARI-04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "بكالوريا 2010 - دورة جوان - رياضيات - الموضوع الأول - التمرين 1"
+     },
+     {
+      "name": "question",
+      "value": "نضع من أجل كل عدد طبيعي n ، $u_n = 2^{6n} - 1$. تحقق أنّ $u_n$ يقبل القسمة على 9."
+     }
+    ],
+    "voice_ar": "هَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، سَنَةَ أَلْفَيْنِ وَعَشَرَةٍ. وَنُرِيدُ التَّحَقُّقَ أَنَّ يُو إِنْ يَقْبَلُ القِسْمَةَ عَلَى تِسْعَةٍ.",
+    "voice_en": "This is a real bac question, from the year 2010. We want to check that u_n is divisible by 9.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "v2/out/3014/chapter_07/practice.json#p_02"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "2^6 = 64 = 9 \\times 7 + 1"
+     },
+     {
+      "name": "to",
+      "value": "2^6 \\equiv 1 \\; [9]"
+     },
+     {
+      "name": "accent",
+      "value": "1 \\; [9]"
+     }
+    ],
+    "voice_ar": "اِثْنَانِ أُسْ سِتَّةٍ يُسَاوِي أَرْبَعَةً وَسِتِّينَ، وَهُوَ تِسْعَةٌ فِي سَبْعَةٍ زَائِدْ وَاحِدٍ. إِذَنْ يُوَافِقُ وَاحِدًا بِتَرْدِيدِ تِسْعَةٍ.",
+    "voice_en": "2 to the 6 equals 64, which is 9 times 7 plus 1. So it is congruent to 1 modulo 9.",
+    "caption_ar": "64 = 9 × 7 + 1",
+    "caption_en": "64 = 9 × 7 + 1",
+    "source_ids": [
+     "v2/out/3014/chapter_07/practice.json#p_02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "2^{6n} - 1 \\equiv 1 - 1 \\; [9]"
+     },
+     {
+      "name": "cancel",
+      "value": "1 || 1"
+     },
+     {
+      "name": "result",
+      "value": "0 \\; [9]"
+     }
+    ],
+    "voice_ar": "ثُمَّ اِثْنَانِ أُسْ سِتَّةِ إِنْ يُوَافِقُ وَاحِدًا. فَيُو إِنْ يُوَافِقُ صِفْرًا بِتَرْدِيدِ تِسْعَةٍ، أَيْ يَقْبَلُ القِسْمَةَ عَلَى تِسْعَةٍ.",
+    "voice_en": "Then 2 to the 6n is congruent to 1. So u_n is congruent to 0 modulo 9, that is, it is divisible by 9.",
+    "caption_ar": "u_n ≡ 0 [9]",
+    "caption_en": "u_n ≡ 0 [9]",
+    "source_ids": [
+     "v2/out/3014/chapter_07/practice.json#p_02"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال 4أ - التمرين 1"
+     },
+     {
+      "name": "points",
+      "value": "0.25"
+     }
+    ],
+    "voice_ar": "وَقَدْ نُقِّطَ هَذَا الجُزْءُ بِرُبْعِ نُقْطَةٍ فِي السُّؤَالِ أَرْبَعَةٍ أَ.",
+    "voice_en": "This part was marked a quarter of a point, in question 4.a.",
+    "caption_ar": "ربع نقطة",
+    "caption_en": "A quarter of a point",
+    "source_ids": [
+     "v2/out/3014/chapter_07/practice.json#p_02"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "$2 \\equiv 6 \\; [4]$ إذن $1 \\equiv 3 \\; [4]$"
+     },
+     {
+      "name": "right",
+      "value": "مسموح: الجمع والضرب والقوة. ممنوع: القسمة"
+     },
+     {
+      "name": "cross_out",
+      "value": "$1 \\equiv 3 \\; [4]$"
+     },
+     {
+      "name": "fix",
+      "value": "ممنوع: القسمة"
+     }
+    ],
+    "voice_ar": "وَانْتَبِهُوا لِخَطَأٍ شَائِعٍ: اِثْنَانِ يُوَافِقُ سِتَّةً بِتَرْدِيدِ أَرْبَعَةٍ، لَكِنَّ وَاحِدًا لَا يُوَافِقُ ثَلَاثَةً. نَجْمَعُ وَنَضْرِبُ وَنَرْفَعُ إِلَى قُوَّةٍ، وَلَا نَقْسِمُ.",
+    "voice_en": "Watch out for a common mistake: 2 is congruent to 6 modulo 4, but 1 is not congruent to 3. We add, multiply and raise to a power, and we do not divide.",
+    "caption_ar": "لا نقسم طرفي الموافقة",
+    "caption_en": "We never divide both sides",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-333"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "v2/brain/math_ari1.json#skill_cards/M-ARI-04"
+   ]
+  },
+  "source_ids": [
+   "v2/brain/math_ari1.json#skill_cards/M-ARI-04",
+   "v2/brain/misconceptions/math.json#MC-MATH-333",
+   "v2/out/3014/chapter_07/practice.json#p_02"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "3^(2n) = 9^n",
+    "lhs": "3**(2*n)",
+    "rhs": "9**n",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "9 ≡ 2 [7]: (9 − 2)/7 = 1 is an integer",
+    "lhs": "(9-2)/7",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2^6 = 64",
+    "lhs": "2**6",
+    "rhs": "64",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "9 × 7 + 1 = 64",
+    "lhs": "9*7+1",
+    "rhs": "64",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(64 − 1)/9 = 7, so 64 ≡ 1 [9]",
+    "lhs": "(64-1)/9",
+    "rhs": "7",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2^(6n) = (2^6)^n",
+    "lhs": "2**(6*n)",
+    "rhs": "(2**6)**n",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "1^n = 1",
+    "lhs": "1**n",
+    "rhs": "1",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2 ≡ 6 [4]: (6 − 2)/4 = 1 is an integer",
+    "lhs": "(6-2)/4",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "1 ≡ 3 [4] is false: (3 − 1)/4 is not 1",
+    "lhs": "(3-1)/4",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "1 ≡ 3 [4] is false: (3 − 1)/4 is not 0",
+    "lhs": "(3-1)/4",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac index count (33 scored questions, 14 years, 2008-2026) was left out to keep the video short."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 5 bac_paper.exam_sheet.header 63 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 163,
+  "est_seconds": 71,
+  "declared_seconds": 76,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "3^(2n) = 9^n",
+    "lhs": "3**(2*n)",
+    "rhs": "9**n",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3**(2*n)",
+     "rhs": "9**n"
+    }
+   },
+   {
+    "claim_en": "9 ≡ 2 [7]: (9 − 2)/7 = 1 is an integer",
+    "lhs": "(9-2)/7",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "2^6 = 64",
+    "lhs": "2**6",
+    "rhs": "64",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "64",
+     "rhs": "64"
+    }
+   },
+   {
+    "claim_en": "9 × 7 + 1 = 64",
+    "lhs": "9*7+1",
+    "rhs": "64",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "64",
+     "rhs": "64"
+    }
+   },
+   {
+    "claim_en": "(64 − 1)/9 = 7, so 64 ≡ 1 [9]",
+    "lhs": "(64-1)/9",
+    "rhs": "7",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "7",
+     "rhs": "7"
+    }
+   },
+   {
+    "claim_en": "2^(6n) = (2^6)^n",
+    "lhs": "2**(6*n)",
+    "rhs": "(2**6)**n",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2**(6*n)",
+     "rhs": "64**n"
+    }
+   },
+   {
+    "claim_en": "1^n = 1",
+    "lhs": "1**n",
+    "rhs": "1",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "2 ≡ 6 [4]: (6 − 2)/4 = 1 is an integer",
+    "lhs": "(6-2)/4",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "1 ≡ 3 [4] is false: (3 − 1)/4 is not 1",
+    "lhs": "(3-1)/4",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0.5)",
+     "lhs": "1/2",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "1 ≡ 3 [4] is false: (3 − 1)/4 is not 0",
+    "lhs": "(3-1)/4",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0.5)",
+     "lhs": "1/2",
+     "rhs": "0"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3877,
+  "output_tokens": 15412,
+  "output_tokens_details": {
+   "thinking_tokens": 10532
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.081589,
+ "batch_price": true
+}

@@ -1,0 +1,459 @@
+{
+ "id": "KEY-3015-M-EXP-05",
+ "job": {
+  "id": "KEY-3015-M-EXP-05",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch02",
+  "module": "3015",
+  "chapter": "chapter_02",
+  "also_modules": [],
+  "skill": "M-EXP-05",
+  "bac_count": 2,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "notebook"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "حل المعادلات والمتراجحات الأسية",
+   "en": "Solving exponential equations and inequalities"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "notebook"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "e^{A} = e^{B}"
+    },
+    {
+     "name": "to",
+     "value": "A = B"
+    },
+    {
+     "name": "accent",
+     "value": "A = B"
+    }
+   ],
+   "voice_ar": "لِنَرَ كَيْفَ نَحُلُّ المُعَادَلَاتِ وَالمُتَرَاجِحَاتِ الأُسِّيَّةَ خُطْوَةً خُطْوَةً.",
+   "voice_en": "Let's see how to solve exponential equations and inequalities, step by step.",
+   "caption_ar": "معادلات ومتراجحات أسية",
+   "caption_en": "Exponential equations and inequalities",
+   "source_ids": [
+    "tm/brain/tm_ch02.json#skill_cards/M-EXP-05"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7.5,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "exp متزايدة تماما || e^{A} = e^{B} ⇔ A = B"
+     }
+    ],
+    "voice_ar": "الفِكْرَةُ: الدَّالَّةُ الأُسِّيَّةُ مُتَزَايِدَةٌ تَمَامًا. إِذَنْ إِ أُسْ أَ يُسَاوِي إِ أُسْ بِي، يُكَافِئُ أَ يُسَاوِي بِي.",
+    "voice_en": "The idea: the exponential function is strictly increasing. So e^A = e^B is equivalent to A = B.",
+    "caption_ar": "الأسّان يتساويان",
+    "caption_en": "The exponents are equal",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-05"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "notebook.highlighter",
+    "params": [
+     {
+      "name": "text",
+      "value": "حل في ℝ: e^{x+1} > e^{2−x}"
+     },
+     {
+      "name": "highlight",
+      "value": "e^{x+1} > e^{2−x}"
+     }
+    ],
+    "voice_ar": "لِنَحُلَّ فِي مَجْمُوعَةِ الأَعْدَادِ الحَقِيقِيَّةِ المُتَرَاجِحَةَ: إِ أُسْ إِكْس زَائِد وَاحِد، أَكْبَرُ تَمَامًا مِنْ إِ أُسْ اثْنَيْنِ نَاقِص إِكْس.",
+    "voice_en": "Let's solve in the real numbers the inequality: e^{x+1} is strictly greater than e^{2−x}.",
+    "caption_ar": "المثال: متراجحة أسية",
+    "caption_en": "Example: an exponential inequality",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-05"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "e^{x+1} > e^{2-x}"
+     },
+     {
+      "name": "to",
+      "value": "x+1 > 2-x"
+     },
+     {
+      "name": "accent",
+      "value": "x+1 > 2-x"
+     }
+    ],
+    "voice_ar": "الدَّالَّةُ الأُسِّيَّةُ مُتَزَايِدَةٌ تَمَامًا، فَيَبْقَى الِاتِّجَاهُ كَمَا هُوَ: إِكْس زَائِد وَاحِد أَكْبَرُ تَمَامًا مِنْ اثْنَيْنِ نَاقِص إِكْس.",
+    "voice_en": "The exponential is strictly increasing, so the direction stays: x + 1 is strictly greater than 2 − x.",
+    "caption_ar": "الاتجاه يبقى كما هو",
+    "caption_en": "The direction stays the same",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-05"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "x+1 > 2-x"
+     },
+     {
+      "name": "term",
+      "value": "-x"
+     },
+     {
+      "name": "direction",
+      "value": "left"
+     },
+     {
+      "name": "result",
+      "value": "2x > 1"
+     }
+    ],
+    "voice_ar": "نَنْقُلُ الحُدُودَ، فَنَجِدُ اثْنَيْنِ إِكْس أَكْبَرَ تَمَامًا مِنْ وَاحِدٍ، أَيْ إِكْس أَكْبَرُ تَمَامًا مِنْ نِصْفٍ.",
+    "voice_en": "We move the terms and get 2x > 1, that is x > 1/2.",
+    "caption_ar": "2x > 1 أي x > 1/2",
+    "caption_en": "2x > 1, so x > 1/2",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-05"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "S = ]1/2;+∞["
+     },
+     {
+      "name": "color",
+      "value": "amber"
+     }
+    ],
+    "voice_ar": "إِذَنْ مَجْمُوعَةُ الحُلُولِ هِيَ المَجَالُ المَفْتُوحُ مِنْ نِصْفٍ إِلَى زَائِدِ مَا لَا نِهَايَةِ.",
+    "voice_en": "So the solution set is the open interval from 1/2 to plus infinity.",
+    "caption_ar": "مجموعة الحلول",
+    "caption_en": "The solution set",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-05"
+    ]
+   },
+   {
+    "seconds": 5.5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "e^{x+1} > e^{2−x} ⇒ x+1 < 2−x"
+     },
+     {
+      "name": "right",
+      "value": "e^{x+1} > e^{2−x} ⇒ x+1 > 2−x"
+     },
+     {
+      "name": "cross_out",
+      "value": "x+1 < 2−x"
+     },
+     {
+      "name": "fix",
+      "value": "x+1 > 2−x"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: عَكْسُ اتِّجَاهِ المُتَرَاجِحَةِ. لَا نَعْكِسُهُ، فَالدَّالَّةُ الأُسِّيَّةُ مُتَزَايِدَةٌ وَالِاتِّجَاهُ نَفْسُهُ.",
+    "voice_en": "A classic trap: reversing the inequality direction. We don't reverse it, because exp is increasing and the direction stays the same.",
+    "caption_ar": "لا نعكس الاتجاه",
+    "caption_en": "Don't reverse the direction",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-023"
+    ]
+   },
+   {
+    "seconds": 5.5,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3015/chapter_02/svg/fig_01_exp_curve.svg"
+     },
+     {
+      "name": "labels",
+      "value": "منحنى الدالة الأسية || e^x > 0 دائما"
+     },
+     {
+      "name": "accent_label",
+      "value": "e^x > 0 دائما"
+     }
+    ],
+    "voice_ar": "وَفَخٌّ آخَرُ: إِ أُسْ إِكْس مُوجَبٌ تَمَامًا دَائِمًا. تَذَكَّرُوا هَذِهِ الحَقِيقَةَ.",
+    "voice_en": "And another trap: e^x is always strictly positive. Remember this fact.",
+    "caption_ar": "e^x موجب دائما",
+    "caption_en": "e^x is always positive",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-021",
+     "tm/out/3015/chapter_02/svg/fig_01_exp_curve.svg"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "e^x = k, k ≤ 0 ⇒ x = ln|k|"
+     },
+     {
+      "name": "right",
+      "value": "e^x = k, k ≤ 0 ⇒ لا حل"
+     },
+     {
+      "name": "cross_out",
+      "value": "x = ln|k|"
+     },
+     {
+      "name": "fix",
+      "value": "لا حل"
+     }
+    ],
+    "voice_ar": "المُعَادَلَةُ إِ أُسْ إِكْس يُسَاوِي كَا: إِذَا كَانَ كَا أَصْغَرَ مِنْ صِفْرٍ أَوْ يُسَاوِيهِ، فَلَا حَلَّ.",
+    "voice_en": "The equation e^x = k: if k is less than or equal to zero, there is no solution.",
+    "caption_ar": "إذا k ≤ 0 فلا حل",
+    "caption_en": "If k ≤ 0, no solution",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-021"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "e^{x} = k"
+     },
+     {
+      "name": "to",
+      "value": "x = \\ln k"
+     },
+     {
+      "name": "accent",
+      "value": "k > 0"
+     }
+    ],
+    "voice_ar": "أَمَّا إِذَا كَانَ كَا أَكْبَرَ تَمَامًا مِنْ صِفْرٍ، فَالحَلُّ إِكْس يُسَاوِي لُوغَارِيتْم كَا.",
+    "voice_en": "But if k is strictly greater than zero, the solution is x = ln k.",
+    "caption_ar": "إذا k > 0 فإن x = ln k",
+    "caption_en": "If k > 0 then x = ln k",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-05"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "سؤالان في فهرسنا للبكالوريا الحقيقية || من 2021 إلى 2022"
+     }
+    ],
+    "voice_ar": "فِي فِهْرِسِنَا لِأَسْئِلَةِ البَكَالُورْيَا الحَقِيقِيَّةِ، سُؤَالَانِ مُنَقَّطَانِ يَسْتَعْمِلَانِ هَذِهِ المَهَارَةَ، بَيْنَ أَلْفَيْنِ وَوَاحِدٍ وَعِشْرِينَ وَأَلْفَيْنِ وَاثْنَيْنِ وَعِشْرِينَ.",
+    "voice_en": "In our index of real bac questions, two scored questions use this skill, between 2021 and 2022.",
+    "caption_ar": "سؤالان في فهرس البكالوريا",
+    "caption_en": "Two questions in the bac index",
+    "source_ids": [
+     "tm/brain/math/bac_steps.json#3015/count/M-EXP-05"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3015/chapter_02/source.json#chapter.title",
+   "tm/brain/tm_ch02.json#skill_cards/M-EXP-05",
+   "tm/brain/misconceptions/math.json#MC-MATH-021",
+   "tm/brain/misconceptions/math.json#MC-MATH-023",
+   "tm/brain/math/bac_steps.json#3015/count/M-EXP-05",
+   "tm/out/3015/chapter_02/svg/fig_01_exp_curve.svg"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "x+1 > 2-x becomes 2x > 1: the difference (x+1)-(2-x) equals 2x-1",
+    "lhs": "(x+1)-(2-x)",
+    "rhs": "2*x-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2x-1 > 0 is the same as x > 1/2: 2x-1 = 2(x-1/2)",
+    "lhs": "2*x-1",
+    "rhs": "2*(x-Rational(1,2))",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version: reversing the direction gives the opposite sign for 2x-1, which is not the same expression",
+    "lhs": "2*x-1",
+    "rhs": "-(2*x-1)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "For k > 0, e^(ln k) = k, so x = ln k solves e^x = k",
+    "lhs": "exp(log(k))",
+    "rhs": "k",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "No statistics on how many students make these mistakes (not in the pack)."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 165,
+  "est_seconds": 72,
+  "declared_seconds": 78,
+  "styles_used": [
+   "math_motion",
+   "notebook",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "x+1 > 2-x becomes 2x > 1: the difference (x+1)-(2-x) equals 2x-1",
+    "lhs": "(x+1)-(2-x)",
+    "rhs": "2*x-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*x - 1",
+     "rhs": "2*x - 1"
+    }
+   },
+   {
+    "claim_en": "2x-1 > 0 is the same as x > 1/2: 2x-1 = 2(x-1/2)",
+    "lhs": "2*x-1",
+    "rhs": "2*(x-Rational(1,2))",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*x - 1",
+     "rhs": "2*x - 1"
+    }
+   },
+   {
+    "claim_en": "Wrong version: reversing the direction gives the opposite sign for 2x-1, which is not the same expression",
+    "lhs": "2*x-1",
+    "rhs": "-(2*x-1)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "2*x - 1",
+     "rhs": "1 - 2*x"
+    }
+   },
+   {
+    "claim_en": "For k > 0, e^(ln k) = k, so x = ln k solves e^x = k",
+    "lhs": "exp(log(k))",
+    "rhs": "k",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "k",
+     "rhs": "k"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2728,
+  "output_tokens": 14025,
+  "output_tokens_details": {
+   "thinking_tokens": 9452
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.073505,
+ "batch_price": true
+}

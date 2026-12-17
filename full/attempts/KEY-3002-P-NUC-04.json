@@ -1,0 +1,469 @@
+{
+ "id": "KEY-3002-P-NUC-04",
+ "job": {
+  "id": "KEY-3002-P-NUC-04",
+  "kind": "key_idea",
+  "subject": "phy",
+  "batch": "v2/phy_ch01",
+  "module": "3002",
+  "chapter": "chapter_01",
+  "also_modules": [
+   "3012"
+  ],
+  "skill": "P-NUC-04",
+  "bac_count": 57,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "kinetic"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "قانون التناقص N(t): هل تصل العينة إلى الصفر؟",
+   "en": "The decay law N(t): does the sample reach zero?"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.graph_draw",
+   "params": [
+    {
+     "name": "curve",
+     "value": "N_0 e^{-\\lambda t}"
+    },
+    {
+     "name": "x_min",
+     "value": "0"
+    },
+    {
+     "name": "x_max",
+     "value": "5"
+    },
+    {
+     "name": "marks",
+     "value": "N_0"
+    },
+    {
+     "name": "accent",
+     "value": "لا ينعدم أبدا"
+    }
+   ],
+   "voice_ar": "هَلْ تَصِلُ العَيِّنَةُ المُشِعَّةُ إِلَى الصِّفْرِ؟ لِنَرَ مَعًا.",
+   "voice_en": "Does the radioactive sample reach zero? Let's see together.",
+   "caption_ar": "هل تصل العينة إلى الصفر؟",
+   "caption_en": "Does the sample reach zero?",
+   "source_ids": [
+    "v2/brain/phy_ch01.json#skill_cards/P-NUC-04",
+    "v2/brain/misconceptions/phy.json#MC-PHY-013"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "تلقائي || عشوائي || لا يتأثر بالحرارة"
+     },
+     {
+      "name": "accent",
+      "value": "عشوائي"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "لِنَبْدَأْ بِثَلَاثِ أَفْكَارٍ: التَّفَكُّكُ النَّوَوِيُّ تِلْقَائِيٌّ، وَعَشْوَائِيٌّ، وَلَا يَتَأَثَّرُ بِالحَرَارَةِ وَلَا بِالضَّغْطِ.",
+    "voice_en": "Let's start with three ideas: nuclear decay is spontaneous, random, and not affected by temperature or pressure.",
+    "caption_ar": "تلقائي وعشوائي",
+    "caption_en": "Spontaneous and random",
+    "source_ids": [
+     "v2/brain/phy_ch01.json#skill_cards/P-NUC-04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "N(t) = N_0 e^{-\\lambda t}"
+     },
+     {
+      "name": "to",
+      "value": "N(t) = N_0 e^{-t/\\tau}"
+     },
+     {
+      "name": "accent",
+      "value": "\\tau = \\frac{1}{\\lambda}"
+     }
+    ],
+    "voice_ar": "لِعَدَدٍ كَبِيرٍ مِنَ الأَنْوِيَةِ، قَانُونُ التَّنَاقُصِ هُوَ: إِنْ تِي يُسَاوِي إِنْ صِفْرٍ فِي إِ أُسْ سَالِبِ لَامْدَا تِي.",
+    "voice_en": "For a large number of nuclei, the decay law is: N of t equals N zero times e to the minus lambda t.",
+    "caption_ar": "قانون التناقص",
+    "caption_en": "The decay law",
+    "source_ids": [
+     "v2/brain/phy_ch01.json#skill_cards/P-NUC-04"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\tau = \\frac{1}{2 \\times 10^{-3}}"
+     },
+     {
+      "name": "term",
+      "value": "2 \\times 10^{-3}"
+     },
+     {
+      "name": "direction",
+      "value": "down"
+     },
+     {
+      "name": "result",
+      "value": "\\tau = 500 \\, s"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: لَامْدَا يُسَاوِي اثْنَيْنِ فِي عَشَرَةٍ أُسْ سَالِبِ ثَلَاثَةٍ لِكُلِّ ثَانِيَةٍ. تُو يُسَاوِي وَاحِدًا عَلَى لَامْدَا، أَيْ خَمْسِمِائَةِ ثَانِيَةٍ.",
+    "voice_en": "Example: lambda equals 2 times 10 to the minus 3 per second. Tau equals 1 over lambda, that is 500 seconds.",
+    "caption_ar": "ثابت الزمن: 500 s",
+    "caption_en": "Time constant: 500 s",
+    "source_ids": [
+     "v2/brain/phy_ch01.json#skill_cards/P-NUC-04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\frac{N(\\tau)}{N_0} = e^{-1}"
+     },
+     {
+      "name": "to",
+      "value": "\\frac{N(\\tau)}{N_0} \\approx 0{,}37"
+     },
+     {
+      "name": "accent",
+      "value": "37 \\%"
+     }
+    ],
+    "voice_ar": "ثُمَّ عِنْدَ تُو: إِنْ تُو عَلَى إِنْ صِفْرٍ يُسَاوِي إِ أُسْ سَالِبِ وَاحِدٍ، أَيْ تَقْرِيبًا صِفْر فَاصِل سَبْعَةٌ وَثَلَاثُونَ.",
+    "voice_en": "Then at tau: N of tau over N zero equals e to the minus 1, that is about 0.37.",
+    "caption_ar": "عند ثابت الزمن يبقى 37 %",
+    "caption_en": "At the time constant, 37 % remains",
+    "source_ids": [
+     "v2/brain/phy_ch01.json#skill_cards/P-NUC-04"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "العينة تصل إلى الصفر"
+     },
+     {
+      "name": "right",
+      "value": "N(t) يتناقص دون أن ينعدم"
+     },
+     {
+      "name": "cross_out",
+      "value": "تصل إلى الصفر"
+     },
+     {
+      "name": "fix",
+      "value": "دون أن ينعدم"
+     }
+    ],
+    "voice_ar": "فِكْرَةٌ خَاطِئَةٌ: العَيِّنَةُ تَصِلُ إِلَى الصِّفْرِ. الصَّحِيحُ: إِنْ تِي يَتَنَاقَصُ دُونَ أَنْ يَنْعَدِمَ، فَالدَّالَّةُ أُسِّيَّةٌ.",
+    "voice_en": "Wrong idea: the sample reaches zero. Right: N of t decreases without ever vanishing, because the function is exponential.",
+    "caption_ar": "يتناقص دون أن ينعدم",
+    "caption_en": "It decreases without vanishing",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-013",
+     "v2/brain/phy_ch01.json#skill_cards/P-NUC-04"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "لحظة تفكك نواة || لا يمكن توقعها || التفكك عشوائي"
+     },
+     {
+      "name": "accent",
+      "value": "التفكك عشوائي"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "لَا يُمْكِنُ تَوَقُّعُ لَحْظَةِ تَفَكُّكِ نَوَاةٍ وَاحِدَةٍ، لِأَنَّ التَّفَكُّكَ عَشْوَائِيٌّ.",
+    "voice_en": "The moment one nucleus decays cannot be predicted, because decay is random.",
+    "caption_ar": "التفكك عشوائي",
+    "caption_en": "Decay is random",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-013"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "الحرارة أو الضغط يغيران النشاط الإشعاعي"
+     },
+     {
+      "name": "right",
+      "value": "النشاط الإشعاعي تلقائي ولا يتأثر بالعوامل الخارجية"
+     },
+     {
+      "name": "cross_out",
+      "value": "الحرارة أو الضغط يغيران"
+     },
+     {
+      "name": "fix",
+      "value": "ولا يتأثر بالعوامل الخارجية"
+     }
+    ],
+    "voice_ar": "فِكْرَةٌ خَاطِئَةٌ: الحَرَارَةُ أَوِ الضَّغْطُ يُغَيِّرَانِ النَّشَاطَ الإِشْعَاعِيَّ. الصَّحِيحُ: لَا يَتَأَثَّرُ بِالعَوَامِلِ الخَارِجِيَّةِ.",
+    "voice_en": "Wrong idea: heat or pressure change radioactivity. Right: it is not affected by outside factors.",
+    "caption_ar": "لا يتأثر بالعوامل الخارجية",
+    "caption_en": "Not affected by outside factors",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-012"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "57 سؤالا منقطا || 17 سنة مختلفة || 2008-2026"
+     },
+     {
+      "name": "accent",
+      "value": "57 سؤالا منقطا"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "فِي فِهْرِسِنَا لِأَسْئِلَةِ البَكَالُورْيَا الحَقِيقِيَّةِ، سَبْعَةٌ وَخَمْسُونَ سُؤَالًا مُنَقَّطًا تَسْتَعْمِلُ هَذِهِ المَهَارَةَ فِي سَبْعَةَ عَشَرَ عَامًا مُخْتَلِفًا.",
+    "voice_en": "In our index of real bac papers, 57 scored questions use this skill, in 17 different years.",
+    "caption_ar": "57 سؤالا في فهرسنا",
+    "caption_en": "57 questions in our index",
+    "source_ids": [
+     "v2/brain/phy/bac_steps.json#3002/count/P-NUC-04"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "v2/brain/phy_ch01.json#skill_cards/P-NUC-04"
+   ]
+  },
+  "source_ids": [
+   "v2/out/3002/chapter_01/source.json#chapter.title",
+   "v2/brain/phy_ch01.json#skill_cards/P-NUC-04",
+   "v2/brain/misconceptions/phy.json#MC-PHY-012",
+   "v2/brain/misconceptions/phy.json#MC-PHY-013",
+   "v2/brain/phy/bac_steps.json#3002/count/P-NUC-04"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "With tau = 1/lambda, e^{-t/tau} equals e^{-lambda t}",
+    "lhs": "exp(-lam*t)",
+    "rhs": "exp(-t/(1/lam))",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "tau = 1/(2 x 10^-3) = 500 s",
+    "lhs": "Integer(1)/(2*Rational(1,1000))",
+    "rhs": "Integer(500)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "At t = tau, N(tau)/N0 = e^{-1}",
+    "lhs": "exp(-lam*(1/lam))",
+    "rhs": "exp(-1)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "e^{-1} is about 0.37",
+    "lhs": "exp(-1)",
+    "rhs": "Float(0.37)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005
+   },
+   {
+    "claim_en": "The wrong idea: N(t) = N0 e^{-lambda t} is NOT zero at a finite time",
+    "lhs": "N0*exp(-lam*t)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The tangent at t = 0 cutting the time axis at tau is in the pack but was left out of the video for time.",
+   "The form N(t) = N0 e^{-t/tau} on screen is only the pack's law rewritten with tau = 1/lambda."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 138,
+  "est_seconds": 60,
+  "declared_seconds": 66,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "With tau = 1/lambda, e^{-t/tau} equals e^{-lambda t}",
+    "lhs": "exp(-lam*t)",
+    "rhs": "exp(-t/(1/lam))",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "exp(-lam*t)",
+     "rhs": "exp(-lam*t)"
+    }
+   },
+   {
+    "claim_en": "tau = 1/(2 x 10^-3) = 500 s",
+    "lhs": "Integer(1)/(2*Rational(1,1000))",
+    "rhs": "Integer(500)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "500",
+     "rhs": "500"
+    }
+   },
+   {
+    "claim_en": "At t = tau, N(tau)/N0 = e^{-1}",
+    "lhs": "exp(-lam*(1/lam))",
+    "rhs": "exp(-1)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "exp(-1)",
+     "rhs": "exp(-1)"
+    }
+   },
+   {
+    "claim_en": "e^{-1} is about 0.37",
+    "lhs": "exp(-1)",
+    "rhs": "Float(0.37)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.005 (|diff| = 0.00212)",
+     "lhs": "exp(-1)",
+     "rhs": "0.370000000000000"
+    }
+   },
+   {
+    "claim_en": "The wrong idea: N(t) = N0 e^{-lambda t} is NOT zero at a finite time",
+    "lhs": "N0*exp(-lam*t)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "N0*exp(-lam*t)",
+     "rhs": "0"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2703,
+  "output_tokens": 19503,
+  "output_tokens_details": {
+   "thinking_tokens": 15116
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.10087,
+ "batch_price": true,
+ "fails": []
+}

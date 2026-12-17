@@ -1,0 +1,481 @@
+{
+ "id": "KEY-3014-M-ARI-02",
+ "job": {
+  "id": "KEY-3014-M-ARI-02",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ari1",
+  "module": "3014",
+  "chapter": "chapter_07",
+  "also_modules": [],
+  "skill": "M-ARI-02",
+  "bac_count": 34,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "whiteboard"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "القسمة الإقليدية: الباقي لا يكون سالبا",
+   "en": "Euclidean division: the remainder is never negative"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "whiteboard"
+  ],
+  "hook": {
+   "seconds": 4.5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "-23 = 4 \\times (-5) - 3"
+    },
+    {
+     "name": "to",
+     "value": "-23 = 4 \\times (-6) + 1"
+    },
+    {
+     "name": "accent",
+     "value": "4 \\times (-6) + 1"
+    }
+   ],
+   "voice_ar": "هَلْ يُمْكِنُ أَنْ يَكُونَ البَاقِي سَالِبًا فِي القِسْمَةِ؟ لِنَرَ مَعًا.",
+   "voice_en": "Can the remainder be negative in a division? Let's see together.",
+   "caption_ar": "هل الباقي سالب؟",
+   "caption_en": "Can the remainder be negative?",
+   "source_ids": [
+    "v2/brain/math_ari1.json#skill_cards/M-ARI-02"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "a = bq + r ، 0 ≤ r < b"
+     },
+     {
+      "name": "highlight",
+      "value": "0 ≤ r < b"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "فِي القِسْمَةِ الإِقْلِيدِيَّةِ: المَقْسُومُ يُسَاوِي المَقْسُومَ عَلَيْهِ ضَرْبَ حَاصِلِ القِسْمَةِ زَائِدَ البَاقِي. وَالبَاقِي لَا يَكُونُ سَالِبًا.",
+    "voice_en": "In Euclidean division: the dividend equals the divisor times the quotient plus the remainder. And the remainder is never negative.",
+    "caption_ar": "القسمة الإقليدية",
+    "caption_en": "Euclidean division",
+    "source_ids": [
+     "v2/brain/math_ari1.json#skill_cards/M-ARI-02"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "a = bq + r"
+     },
+     {
+      "name": "term",
+      "value": "bq"
+     },
+     {
+      "name": "direction",
+      "value": "left"
+     },
+     {
+      "name": "result",
+      "value": "r = a - bq"
+     }
+    ],
+    "voice_ar": "لِنَجِدَ البَاقِي: نَنْقُلُ جُدَاءَ المَقْسُومِ عَلَيْهِ فِي حَاصِلِ القِسْمَةِ إِلَى الطَّرَفِ الآخَرِ.",
+    "voice_en": "To find the remainder: we move the product of the divisor and the quotient to the other side.",
+    "caption_ar": "نجد الباقي",
+    "caption_en": "Finding the remainder",
+    "source_ids": [
+     "v2/brain/math_ari1.json#skill_cards/M-ARI-02"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "−23 = 4 × (−5) − 3"
+     },
+     {
+      "name": "right",
+      "value": "الباقي: 0 ≤ r < 4"
+     },
+     {
+      "name": "cross_out",
+      "value": "− 3"
+     },
+     {
+      "name": "fix",
+      "value": "0 ≤ r < 4"
+     }
+    ],
+    "voice_ar": "لِنُجْرِ القِسْمَةَ الإِقْلِيدِيَّةَ لِلْعَدَدِ نَاقِصِ ثَلَاثَةٍ وَعِشْرِينَ عَلَى أَرْبَعَةٍ. المُحَاوَلَةُ الأُولَى تُعْطِي بَاقِيًا سَالِبًا، فَهِيَ مَرْفُوضَةٌ.",
+    "voice_en": "Let's do the Euclidean division of minus 23 by 4. The first attempt gives a negative remainder, so it is refused.",
+    "caption_ar": "باقٍ سالب: مرفوض",
+    "caption_en": "Negative remainder: refused",
+    "source_ids": [
+     "v2/brain/math_ari1.json#skill_cards/M-ARI-02"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "−23 = 4 × (−6) + 1 ، 0 ≤ 1 < 4"
+     },
+     {
+      "name": "highlight",
+      "value": "0 ≤ 1 < 4"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "نَأْخُذُ حَاصِلًا أَصْغَرَ: نَاقِصَ سِتَّةٍ. فَيَصِيرُ البَاقِي وَاحِدًا، وَهُوَ مَقْبُولٌ لِأَنَّهُ بَيْنَ صِفْرٍ وَأَرْبَعَةٍ.",
+    "voice_en": "We take a smaller quotient: minus 6. The remainder becomes 1, and it is accepted because it is between 0 and 4.",
+    "caption_ar": "نأخذ حاصلا أصغر",
+    "caption_en": "Take a smaller quotient",
+    "source_ids": [
+     "v2/brain/math_ari1.json#skill_cards/M-ARI-02"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "−17 على 5: الباقي −2 أو 2"
+     },
+     {
+      "name": "right",
+      "value": "−17 = 5 × (−4) + 3"
+     },
+     {
+      "name": "cross_out",
+      "value": "−2 أو 2"
+     },
+     {
+      "name": "fix",
+      "value": "+ 3"
+     }
+    ],
+    "voice_ar": "هُنَاكَ فَخٌّ كَلَاسِيكِيٌّ: نَاقِصُ سَبْعَةَ عَشَرَ عَلَى خَمْسَةٍ. البَاقِي لَيْسَ نَاقِصَ اثْنَيْنِ وَلَا اثْنَيْنِ، بَلْ ثَلَاثَةٌ.",
+    "voice_en": "A classic trap: minus 17 by 5. The remainder is not minus 2 and not 2, but 3.",
+    "caption_ar": "فخ كلاسيكي",
+    "caption_en": "A classic trap",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-322"
+    ]
+   },
+   {
+    "seconds": 5.5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "q = −6 ، r = 1"
+     },
+     {
+      "name": "highlight",
+      "value": "r = 1"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "فِي مَسْأَلَتِنَا: حَاصِلُ القِسْمَةِ نَاقِصُ سِتَّةٍ، وَالبَاقِي وَاحِدٌ. لَا نَخْلِطُ بَيْنَ الحَاصِلِ وَالبَاقِي.",
+    "voice_en": "In our problem: the quotient is minus 6 and the remainder is 1. We don't mix up the quotient and the remainder.",
+    "caption_ar": "الحاصل غير الباقي",
+    "caption_en": "Quotient is not remainder",
+    "source_ids": [
+     "v2/brain/math_ari1.json#skill_cards/M-ARI-02",
+     "v2/brain/misconceptions/math.json#MC-MATH-324"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "38 = 5 × 6 + 8"
+     },
+     {
+      "name": "right",
+      "value": "الباقي: 0 ≤ r < b"
+     },
+     {
+      "name": "cross_out",
+      "value": "+ 8"
+     },
+     {
+      "name": "fix",
+      "value": "0 ≤ r < b"
+     }
+    ],
+    "voice_ar": "لَا نَقْبَلُ بَاقِيًا أَكْبَرَ مِنَ المَقْسُومِ عَلَيْهِ أَوْ مُسَاوِيًا لَهُ. ثَمَانِيَةٌ وَثَلَاثُونَ يُسَاوِي خَمْسَةً ضَرْبَ سِتَّةٍ زَائِدَ ثَمَانِيَةٍ: خَطَأٌ.",
+    "voice_en": "We don't accept a remainder greater than or equal to the divisor. 38 = 5 × 6 + 8 is a mistake.",
+    "caption_ar": "الباقي أصغر من القاسم",
+    "caption_en": "Remainder smaller than divisor",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-323"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "r = -3"
+     },
+     {
+      "name": "to",
+      "value": "r = 1"
+     },
+     {
+      "name": "accent",
+      "value": "r = 1"
+     }
+    ],
+    "voice_ar": "نَتَذَكَّرُ: إِذَا ظَهَرَ بَاقٍ سَالِبٌ، نُصَغِّرُ حَاصِلَ القِسْمَةِ حَتَّى يَصِيرَ البَاقِي غَيْرَ سَالِبٍ. وَنَتَحَقَّقُ مِنَ الشَّرْطِ دَائِمًا.",
+    "voice_en": "Remember: if a negative remainder appears, we make the quotient smaller until the remainder is not negative. And we always check the condition.",
+    "caption_ar": "نصغر الحاصل",
+    "caption_en": "Make the quotient smaller",
+    "source_ids": [
+     "v2/brain/math_ari1.json#skill_cards/M-ARI-02"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/brain/math_ari1.json#skill_cards/M-ARI-02",
+   "v2/brain/misconceptions/math.json#MC-MATH-322",
+   "v2/brain/misconceptions/math.json#MC-MATH-323",
+   "v2/brain/misconceptions/math.json#MC-MATH-324"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "From a = bq + r, subtracting bq leaves r",
+    "lhs": "(b*q + r) - b*q",
+    "rhs": "r",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "-23 = 4 x (-5) - 3 holds numerically (but the remainder -3 is refused)",
+    "lhs": "Integer(-23)",
+    "rhs": "4*Integer(-5) - 3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "-23 = 4 x (-6) + 1",
+    "lhs": "Integer(-23)",
+    "rhs": "4*Integer(-6) + 1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "-17 = 5 x (-4) + 3",
+    "lhs": "Integer(-17)",
+    "rhs": "5*Integer(-4) + 3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "38 = 5 x 6 + 8 holds numerically (but the remainder 8 >= 5 is refused)",
+    "lhs": "Integer(38)",
+    "rhs": "5*6 + 8",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong remainder -2 is not the right remainder 3 for -17 by 5",
+    "lhs": "Integer(-2)",
+    "rhs": "Integer(3)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The rearrangement r = a - bq is plain algebra from the pack's a = bq + r, not a separate pack fact.",
+   "The bac-index count for M-ARI-02 (34 scored questions, 2008-2026) was not used in this video."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 140,
+  "est_seconds": 61,
+  "declared_seconds": 64,
+  "styles_used": [
+   "math_motion",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "From a = bq + r, subtracting bq leaves r",
+    "lhs": "(b*q + r) - b*q",
+    "rhs": "r",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "r",
+     "rhs": "r"
+    }
+   },
+   {
+    "claim_en": "-23 = 4 x (-5) - 3 holds numerically (but the remainder -3 is refused)",
+    "lhs": "Integer(-23)",
+    "rhs": "4*Integer(-5) - 3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-23",
+     "rhs": "-23"
+    }
+   },
+   {
+    "claim_en": "-23 = 4 x (-6) + 1",
+    "lhs": "Integer(-23)",
+    "rhs": "4*Integer(-6) + 1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-23",
+     "rhs": "-23"
+    }
+   },
+   {
+    "claim_en": "-17 = 5 x (-4) + 3",
+    "lhs": "Integer(-17)",
+    "rhs": "5*Integer(-4) + 3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-17",
+     "rhs": "-17"
+    }
+   },
+   {
+    "claim_en": "38 = 5 x 6 + 8 holds numerically (but the remainder 8 >= 5 is refused)",
+    "lhs": "Integer(38)",
+    "rhs": "5*6 + 8",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "38",
+     "rhs": "38"
+    }
+   },
+   {
+    "claim_en": "The wrong remainder -2 is not the right remainder 3 for -17 by 5",
+    "lhs": "Integer(-2)",
+    "rhs": "Integer(3)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 5)",
+     "lhs": "-2",
+     "rhs": "3"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2442,
+  "output_tokens": 20793,
+  "output_tokens_details": {
+   "thinking_tokens": 16582
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.107059,
+ "batch_price": true,
+ "fails": []
+}

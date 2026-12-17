@@ -1,0 +1,311 @@
+{
+ "id": "MIST-3015-MC-MATH-137",
+ "job": {
+  "id": "MIST-3015-MC-MATH-137",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "tm/tm_ch04",
+  "module": "3015",
+  "chapter": "chapter_04",
+  "also_modules": [],
+  "misconception": "MC-MATH-137",
+  "quiz_options_using_it": 13,
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: قراءة إشارة المشتقة من العامل الخاطئ",
+   "en": "Common mistake: reading the sign of the derivative from the wrong factor"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "إشارة f′(x) من (x − 1)²"
+    },
+    {
+     "name": "right",
+     "value": "إشارة f′(x) من g(x)"
+    },
+    {
+     "name": "cross_out",
+     "value": "(x − 1)²"
+    },
+    {
+     "name": "fix",
+     "value": "g(x)"
+    }
+   ],
+   "voice_ar": "هَلْ تَقْرَؤُونَ إِشَارَةَ المُشْتَقَّةِ مِنَ العَامِلِ الخَاطِئِ؟",
+   "voice_en": "Do you read the sign of the derivative from the wrong factor?",
+   "caption_ar": "أي عامل نقرأ؟",
+   "caption_en": "Which factor do we read?",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-137",
+    "tm/out/3015/chapter_04/extras.json#q_019"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6.5,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "f'(x)=\\frac{g(x)}{(x-1)^2}"
+     },
+     {
+      "name": "cancel",
+      "value": "(x-1)^2"
+     },
+     {
+      "name": "result",
+      "value": "g(x)"
+     }
+    ],
+    "voice_ar": "لِنَرَ مِثَالًا: المُشْتَقَّةُ حَاصِلُ قِسْمَةٍ، مَقَامُهُ مُرَبَّعٌ. المُرَبَّعُ مُوجَبٌ تَمَامًا، فَلَا يُغَيِّرُ الإِشَارَةَ.",
+    "voice_en": "Let's see an example: the derivative is a quotient whose denominator is a square. The square is strictly positive, so it does not change the sign.",
+    "caption_ar": "المربع موجب تماما",
+    "caption_en": "The square is strictly positive",
+    "source_ids": [
+     "tm/out/3015/chapter_04/extras.json#q_019",
+     "tm/brain/tm_ch04.json#skill_cards/M-STU-05"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "احذفوا || الموجب تماما || فقط"
+     },
+     {
+      "name": "accent",
+      "value": "فقط"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "نَحْذِفُ فَقَطِ العَوَامِلَ المُوجَبَةَ تَمَامًا، كَالمُرَبَّعِ وَالأُسِّيَّةِ. البَاقِي يَدْخُلُ فِي جَدْوَلِ الإِشَارَةِ.",
+    "voice_en": "We drop only the strictly positive factors, like a square or an exponential. The rest goes into the sign table.",
+    "caption_ar": "نحذف الموجب تماما فقط",
+    "caption_en": "Drop only the strictly positive",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-137",
+     "tm/brain/tm_ch04.json#skill_cards/M-STU-05"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f'(x)=\\frac{(x-3)(x+1)}{(x-1)^2}"
+     },
+     {
+      "name": "to",
+      "value": "(x-3)(x+1)"
+     },
+     {
+      "name": "accent",
+      "value": "(x-3)(x+1)"
+     }
+    ],
+    "voice_ar": "فِي مِثَالِنَا: المُشْتَقَّةُ هِيَ إِكْس نَاقِص ثَلَاثَةٍ فِي إِكْس زَائِد وَاحِدٍ، عَلَى مُرَبَّعِ إِكْس نَاقِص وَاحِدٍ.",
+    "voice_en": "In our example: the derivative is (x − 3)(x + 1) over the square of (x − 1).",
+    "caption_ar": "يبقى البسط فقط",
+    "caption_en": "Only the numerator stays",
+    "source_ids": [
+     "tm/brain/tm_ch04.json#skill_cards/M-STU-05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "إشارة f′ من إشارة x − 1"
+     },
+     {
+      "name": "right",
+      "value": "إشارة f′ من (x − 3)(x + 1)"
+     },
+     {
+      "name": "cross_out",
+      "value": "x − 1"
+     },
+     {
+      "name": "fix",
+      "value": "(x − 3)(x + 1)"
+     }
+    ],
+    "voice_ar": "إِذَنْ إِشَارَةُ المُشْتَقَّةِ مِنْ إِشَارَةِ إِكْس نَاقِص ثَلَاثَةٍ فِي إِكْس زَائِد وَاحِدٍ: زَائِد، ثُمَّ نَاقِص، ثُمَّ زَائِد.",
+    "voice_en": "So the sign of the derivative is the sign of (x − 3)(x + 1): plus, then minus, then plus.",
+    "caption_ar": "زائد ثم ناقص ثم زائد",
+    "caption_en": "Plus, then minus, then plus",
+    "source_ids": [
+     "tm/brain/tm_ch04.json#skill_cards/M-STU-05",
+     "tm/brain/misconceptions/math.json#MC-MATH-137"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4.5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَذَكَّرُوا: نَحْذِفُ المُوجَبَ تَمَامًا فَقَطْ. تَابِعُوا فْهِمْتْ لِلْمَزِيدِ.",
+   "voice_en": "Remember: we drop only the strictly positive. Follow Fhemt for more.",
+   "caption_ar": "احذفوا الموجب تماما فقط",
+   "caption_en": "Drop only the strictly positive",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-137"
+   ]
+  },
+  "source_ids": [
+   "tm/brain/misconceptions/math.json#MC-MATH-137",
+   "tm/brain/tm_ch04.json#skill_cards/M-STU-05",
+   "tm/out/3015/chapter_04/extras.json#q_019"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Derivative of (x^2+3)/(x-1) equals (x-3)(x+1)/(x-1)^2",
+    "lhs": "diff((x**2+3)/(x-1), x)",
+    "rhs": "(x-3)*(x+1)/(x-1)**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2x(x-1) - (x^2+3) = x^2 - 2x - 3",
+    "lhs": "2*x*(x-1) - (x**2+3)",
+    "rhs": "x**2 - 2*x - 3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "x^2 - 2x - 3 = (x-3)(x+1)",
+    "lhs": "x**2 - 2*x - 3",
+    "rhs": "(x-3)*(x+1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "Statements about how many students make this mistake are not in the pack and were left out.",
+   "The number of bac questions (24) was not used in this short video."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 73,
+  "est_seconds": 32,
+  "declared_seconds": 36,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Derivative of (x^2+3)/(x-1) equals (x-3)(x+1)/(x-1)^2",
+    "lhs": "diff((x**2+3)/(x-1), x)",
+    "rhs": "(x-3)*(x+1)/(x-1)**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*x/(x - 1) - (x**2 + 3)/(x - 1)**2",
+     "rhs": "(x - 3)*(x + 1)/(x - 1)**2"
+    }
+   },
+   {
+    "claim_en": "2x(x-1) - (x^2+3) = x^2 - 2x - 3",
+    "lhs": "2*x*(x-1) - (x**2+3)",
+    "rhs": "x**2 - 2*x - 3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-x**2 + 2*x*(x - 1) - 3",
+     "rhs": "x**2 - 2*x - 3"
+    }
+   },
+   {
+    "claim_en": "x^2 - 2x - 3 = (x-3)(x+1)",
+    "lhs": "x**2 - 2*x - 3",
+    "rhs": "(x-3)*(x+1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "x**2 - 2*x - 3",
+     "rhs": "(x - 3)*(x + 1)"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3087,
+  "output_tokens": 5776,
+  "output_tokens_details": {
+   "thinking_tokens": 3176
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.032619,
+ "batch_price": true,
+ "fails": []
+}

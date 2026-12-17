@@ -1,0 +1,517 @@
+{
+ "id": "KEY-3004-M-STU-03",
+ "job": {
+  "id": "KEY-3004-M-STU-03",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch04",
+  "module": "3004",
+  "chapter": "chapter_04",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-STU-03",
+  "bac_count": 47,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-code (written in session, no API)",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "الدالة المساعدة g: كيف نقرأ إشارتها",
+   "en": "The auxiliary function g: how to read its sign"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "g متزايدة و g(α) = 0: g > 0 قبل α"
+    },
+    {
+     "name": "right",
+     "value": "g متزايدة و g(α) = 0: g < 0 قبل α"
+    },
+    {
+     "name": "cross_out",
+     "value": "g > 0 قبل α"
+    },
+    {
+     "name": "fix",
+     "value": "g < 0 قبل α"
+    }
+   ],
+   "voice_ar": "اِنْتَبِهُوا إِلَى فَخٍّ كَلَاسِيكِيٍّ: دَالَّةٌ مُتَزَايِدَةٌ لَا تَعْنِي أَنَّهَا مُوجَبَةٌ دَائِمًا.",
+   "voice_en": "Watch out for a classic trap: an increasing function does not mean it is always positive.",
+   "caption_ar": "فخ كلاسيكي في إشارة g",
+   "caption_en": "A classic trap in the sign of g",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-132"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "بكالوريا 2026 (جوان) - علوم تجريبية - التمرين 4"
+     },
+     {
+      "name": "question",
+      "value": "g(x) = 2x − 2 − 4ln x على ]0;+∞[. ادرس اتجاه تغير g وشكل جدول تغيراتها."
+     }
+    ],
+    "voice_ar": "هَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا: جِي إِكْس يُسَاوِي اثْنَيْنِ إِكْس نَاقِصْ اثْنَيْنِ نَاقِصْ أَرْبَعَةِ لُوغَارِيتْم إِكْس.",
+    "voice_en": "This is a real question from the bac: g of x equals 2x minus 2 minus 4 ln x.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "v2/out/3004/chapter_04/practice.json#p_01"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "g(x)=2x-2-4\\ln x"
+     },
+     {
+      "name": "to",
+      "value": "g'(x)=\\frac{2x-4}{x}"
+     },
+     {
+      "name": "accent",
+      "value": "2x-4"
+     }
+    ],
+    "voice_ar": "نَشْتَقُّ: جِي بْرِيم إِكْس يُسَاوِي اثْنَيْنِ إِكْس نَاقِصْ أَرْبَعَةٍ، عَلَى إِكْس.",
+    "voice_en": "We differentiate: g prime of x equals (2x minus 4) over x.",
+    "caption_ar": "نشتق الدالة g",
+    "caption_en": "We differentiate g",
+    "source_ids": [
+     "v2/out/3004/chapter_04/practice.json#p_01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "g متناقصة تماما على ]0;2] ومتزايدة تماما على [2;+∞["
+     },
+     {
+      "name": "circle",
+      "value": "متزايدة تماما على [2;+∞["
+     }
+    ],
+    "voice_ar": "إِشَارَةُ المُشْتَقَّةِ مِنْ إِشَارَةِ اثْنَيْنِ إِكْس نَاقِصْ أَرْبَعَةٍ. جِي مُتَنَاقِصَةٌ ثُمَّ مُتَزَايِدَةٌ بَعْدَ العَدَدِ اثْنَيْنِ.",
+    "voice_en": "The sign of the derivative comes from the sign of 2x minus 4. g decreases, then increases after the number 2.",
+    "caption_ar": "تناقص ثم تزايد",
+    "caption_en": "Decreasing, then increasing",
+    "source_ids": [
+     "v2/out/3004/chapter_04/practice.json#p_01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "g(x)=x-2-\\ln x"
+     },
+     {
+      "name": "to",
+      "value": "g'(x)=1-\\frac{1}{x}"
+     },
+     {
+      "name": "accent",
+      "value": "1-\\frac{1}{x}"
+     }
+    ],
+    "voice_ar": "مِثَالُنَا: جِي إِكْس يُسَاوِي إِكْس نَاقِصْ اثْنَيْنِ نَاقِصْ لُوغَارِيتْم إِكْس. نَشْتَقُّ: جِي بْرِيم إِكْس يُسَاوِي وَاحِدًا نَاقِصْ وَاحِدٍ عَلَى إِكْس.",
+    "voice_en": "Our example: g of x equals x minus 2 minus ln x. We differentiate: g prime of x equals 1 minus 1 over x.",
+    "caption_ar": "مثال: ندرس g ونشتق",
+    "caption_en": "Example: we study g and differentiate",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-03"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "g(1)=1-2-\\ln 1"
+     },
+     {
+      "name": "cancel",
+      "value": "\\ln 1"
+     },
+     {
+      "name": "result",
+      "value": "g(1)=-1"
+     }
+    ],
+    "voice_ar": "جِي مُتَنَاقِصَةٌ عَلَى المَجَالِ مِنْ صِفْرٍ إِلَى وَاحِدٍ، وَمُتَزَايِدَةٌ بَعْدَهُ. وَجِي وَاحِدٍ يُسَاوِي سَالِبَ وَاحِدٍ.",
+    "voice_en": "g decreases on the interval from 0 to 1, and increases after it. And g of 1 equals minus 1.",
+    "caption_ar": "g(1) = −1",
+    "caption_en": "g(1) = −1",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-03"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "g → +∞ عند 0⁺ وعند +∞ ، و g(1) = −1 < 0"
+     },
+     {
+      "name": "circle",
+      "value": "g(1) = −1 < 0"
+     }
+    ],
+    "voice_ar": "جِي تَؤُولُ إِلَى زَائِدِ مَا لَا نِهَايَةَ عِنْدَ صِفْرٍ مِنَ اليَمِينِ، وَعِنْدَ زَائِدِ مَا لَا نِهَايَةَ. وَالصُّغْرَى سَالِبَةٌ.",
+    "voice_en": "g tends to plus infinity at 0 from the right, and at plus infinity. And the minimum is negative.",
+    "caption_ar": "النهايات والصغرى السالبة",
+    "caption_en": "The limits and the negative minimum",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-03"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "math_motion.graph_draw",
+    "params": [
+     {
+      "name": "curve",
+      "value": "x-2-\\ln x"
+     },
+     {
+      "name": "x_min",
+      "value": "0"
+     },
+     {
+      "name": "x_max",
+      "value": "5"
+     },
+     {
+      "name": "marks",
+      "value": "β ∈ ]0,1;0,2[ || α ∈ ]3,1;3,2["
+     },
+     {
+      "name": "accent",
+      "value": "صفران: β و α"
+     }
+    ],
+    "voice_ar": "صِفْرَانِ: بِيتَا بَيْنَ صِفْرٍ فَاصِل وَاحِدٍ وَصِفْرٍ فَاصِل اثْنَيْنِ، وَأَلْفَا بَيْنَ ثَلَاثَةٍ فَاصِل وَاحِدٍ وَثَلَاثَةٍ فَاصِل اثْنَيْنِ.",
+    "voice_en": "Two zeros: beta between 0.1 and 0.2, and alpha between 3.1 and 3.2.",
+    "caption_ar": "صفر وحيد على كل جزء رتيب",
+    "caption_en": "One zero on each monotonic part",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-03"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "g متناقصة: g < 0 قبل β"
+     },
+     {
+      "name": "right",
+      "value": "g متناقصة: g > 0 قبل β و g < 0 بعده"
+     },
+     {
+      "name": "cross_out",
+      "value": "g < 0 قبل β"
+     },
+     {
+      "name": "fix",
+      "value": "g > 0 قبل β"
+     }
+    ],
+    "voice_ar": "وَالآنَ نَقْرَأُ الإِشَارَةَ. جِي مُتَنَاقِصَةٌ: مُوجَبَةٌ قَبْلَ بِيتَا وَسَالِبَةٌ بَعْدَهُ. وَالمُتَزَايِدَةُ: العَكْسُ.",
+    "voice_en": "Now we read the sign. g is decreasing: positive before beta and negative after it. An increasing one: the other way round.",
+    "caption_ar": "المتناقصة: موجبة ثم سالبة",
+    "caption_en": "Decreasing: positive, then negative",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-132"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "الجواب"
+     },
+     {
+      "name": "question",
+      "value": "g(x) > 0 على ]0;β[ ∪ ]α;+∞[ و g(x) < 0 على ]β;α["
+     }
+    ],
+    "voice_ar": "الجَوَابُ: جِي مُوجَبَةٌ عَلَى المَجَالِ مِنْ صِفْرٍ إِلَى بِيتَا، وَمِنْ أَلْفَا إِلَى زَائِدِ مَا لَا نِهَايَةَ. وَسَالِبَةٌ بَيْنَ بِيتَا وَأَلْفَا.",
+    "voice_en": "The answer: g is positive from 0 to beta, and from alpha to plus infinity. And negative between beta and alpha.",
+    "caption_ar": "إشارة g كاملة",
+    "caption_en": "The full sign of g",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-03"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة في فهمت"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_04/source.json#chapter.title",
+   "v2/brain/math_ch04.json#skill_cards/M-STU-03",
+   "v2/brain/misconceptions/math.json#MC-MATH-132",
+   "v2/out/3004/chapter_04/practice.json#p_01"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Derivative of 2x - 2 - 4 ln x is (2x - 4)/x",
+    "lhs": "diff(2*x-2-4*log(x),x)",
+    "rhs": "(2*x-4)/x",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2x - 4 vanishes at x = 2",
+    "lhs": "2*2-4",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Derivative of x - 2 - ln x is 1 - 1/x",
+    "lhs": "diff(x-2-log(x),x)",
+    "rhs": "1-1/x",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "g(1) = 1 - 2 - ln 1 = -1",
+    "lhs": "1-2-log(1)",
+    "rhs": "-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "g(0.1) is positive (about 0.4026)",
+    "lhs": "0.1-2-log(0.1)",
+    "rhs": "0.4026",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005
+   },
+   {
+    "claim_en": "g(0.2) is negative (about -0.1906), so beta is in ]0.1;0.2[",
+    "lhs": "0.2-2-log(0.2)",
+    "rhs": "-0.1906",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005
+   },
+   {
+    "claim_en": "g(3.1) is negative (about -0.0314)",
+    "lhs": "3.1-2-log(3.1)",
+    "rhs": "-0.0314",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005
+   },
+   {
+    "claim_en": "g(3.2) is positive (about 0.0368), so alpha is in ]3.1;3.2[",
+    "lhs": "3.2-2-log(3.2)",
+    "rhs": "0.0368",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 1 bac_paper.exam_sheet.header 47 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 162,
+  "est_seconds": 70,
+  "declared_seconds": 73,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Derivative of 2x - 2 - 4 ln x is (2x - 4)/x",
+    "lhs": "diff(2*x-2-4*log(x),x)",
+    "rhs": "(2*x-4)/x",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2 - 4/x",
+     "rhs": "(2*x - 4)/x"
+    }
+   },
+   {
+    "claim_en": "2x - 4 vanishes at x = 2",
+    "lhs": "2*2-4",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "Derivative of x - 2 - ln x is 1 - 1/x",
+    "lhs": "diff(x-2-log(x),x)",
+    "rhs": "1-1/x",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1 - 1/x",
+     "rhs": "1 - 1/x"
+    }
+   },
+   {
+    "claim_en": "g(1) = 1 - 2 - ln 1 = -1",
+    "lhs": "1-2-log(1)",
+    "rhs": "-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-1",
+     "rhs": "-1"
+    }
+   },
+   {
+    "claim_en": "g(0.1) is positive (about 0.4026)",
+    "lhs": "0.1-2-log(0.1)",
+    "rhs": "0.4026",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.005 (|diff| = 1.49e-05)",
+     "lhs": "0.402585092994046",
+     "rhs": "0.402600000000000"
+    }
+   },
+   {
+    "claim_en": "g(0.2) is negative (about -0.1906), so beta is in ]0.1;0.2[",
+    "lhs": "0.2-2-log(0.2)",
+    "rhs": "-0.1906",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.005 (|diff| = 3.79e-05)",
+     "lhs": "-0.190562087565900",
+     "rhs": "-0.190600000000000"
+    }
+   },
+   {
+    "claim_en": "g(3.1) is negative (about -0.0314)",
+    "lhs": "3.1-2-log(3.1)",
+    "rhs": "-0.0314",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.005 (|diff| = 2.11e-06)",
+     "lhs": "-0.0314021114911005",
+     "rhs": "-0.0314000000000000"
+    }
+   },
+   {
+    "claim_en": "g(3.2) is positive (about 0.0368), so alpha is in ]3.1;3.2[",
+    "lhs": "3.2-2-log(3.2)",
+    "rhs": "0.0368",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.005 (|diff| = 4.92e-05)",
+     "lhs": "0.0368491901943193",
+     "rhs": "0.0368000000000000"
+    }
+   }
+  ]
+ },
+ "usage": {},
+ "cost_usd": 0.0,
+ "batch_price": false
+}

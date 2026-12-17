@@ -1,0 +1,493 @@
+{
+ "id": "KEY-3015-M-ARI-11",
+ "job": {
+  "id": "KEY-3015-M-ARI-11",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch08",
+  "module": "3015",
+  "chapter": "chapter_08",
+  "also_modules": [],
+  "skill": "M-ARI-11",
+  "bac_count": 4,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "مبرهنة غوص: متى نستعملها؟",
+   "en": "Gauss's theorem: when can we use it?"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "4x = 9y"
+    },
+    {
+     "name": "to",
+     "value": "x = 9k"
+    },
+    {
+     "name": "accent",
+     "value": "9k"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَحُلُّ المُعَادَلَةَ: أَرْبَعَةُ إِكْس يُسَاوِي تِسْعَةُ إِيغْرِيك؟ بِفِكْرَةٍ وَاحِدَةٍ.",
+   "voice_en": "How do we solve the equation 4x = 9y? With one idea.",
+   "caption_ar": "كيف نحل 4x = 9y؟",
+   "caption_en": "How do we solve 4x = 9y?",
+   "source_ids": [
+    "tm/brain/tm_ch08.json#skill_cards/M-ARI-11"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "a \\mid bc"
+     },
+     {
+      "name": "cancel",
+      "value": "b"
+     },
+     {
+      "name": "result",
+      "value": "a \\mid c"
+     }
+    ],
+    "voice_ar": "إِذَا كَانَ أَ يَقْسِمُ بِي سِي، وَكَانَ القَاسِمُ المُشْتَرَكُ الأَكْبَرُ لِأَ وَبِي يُسَاوِي وَاحِدًا، فَإِنَّ أَ يَقْسِمُ سِي.",
+    "voice_en": "If a divides bc, and the greatest common divisor of a and b equals 1, then a divides c.",
+    "caption_ar": "مبرهنة غوص",
+    "caption_en": "Gauss's theorem",
+    "source_ids": [
+     "tm/brain/tm_ch08.json#skill_cards/M-ARI-11"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "6 | 4 × 3 إذن 6 | 3"
+     },
+     {
+      "name": "right",
+      "value": "لا نطبق غوص: القاسم المشترك الأكبر ليس 1"
+     },
+     {
+      "name": "cross_out",
+      "value": "6 | 3"
+     },
+     {
+      "name": "fix",
+      "value": "ليس 1"
+     }
+    ],
+    "voice_ar": "اِنْتَبِهُوا! سِتَّةٌ تَقْسِمُ أَرْبَعَةً ضَرْبَ ثَلَاثَةٍ، وَلَكِنَّهَا لَا تَقْسِمُ ثَلَاثَةً. القَاسِمُ المُشْتَرَكُ الأَكْبَرُ لِسِتَّةٍ وَأَرْبَعَةٍ لَيْسَ وَاحِدًا.",
+    "voice_en": "Careful! 6 divides 4 × 3, but it does not divide 3. The greatest common divisor of 6 and 4 is not 1.",
+    "caption_ar": "لا غوص دون الشرط",
+    "caption_en": "No Gauss without the condition",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-356",
+     "tm/brain/tm_ch08.json#skill_cards/M-ARI-11"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "9 \\mid 4x"
+     },
+     {
+      "name": "to",
+      "value": "9 \\mid x"
+     },
+     {
+      "name": "accent",
+      "value": "x = 9k"
+     }
+    ],
+    "voice_ar": "تِسْعَةٌ تَقْسِمُ أَرْبَعَةً ضَرْبَ إِكْس، وَالقَاسِمُ المُشْتَرَكُ الأَكْبَرُ لِتِسْعَةٍ وَأَرْبَعَةٍ يُسَاوِي وَاحِدًا. إِذَنْ تِسْعَةٌ تَقْسِمُ إِكْس.",
+    "voice_en": "9 divides 4x, and the greatest common divisor of 9 and 4 equals 1. So 9 divides x.",
+    "caption_ar": "9 يقسم x",
+    "caption_en": "9 divides x",
+    "source_ids": [
+     "tm/brain/tm_ch08.json#skill_cards/M-ARI-11"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "4 \\times 9k = 9y"
+     },
+     {
+      "name": "cancel",
+      "value": "9 || 9"
+     },
+     {
+      "name": "result",
+      "value": "y = 4k"
+     }
+    ],
+    "voice_ar": "إِكْس يُسَاوِي تِسْعَةَ كَا. نُعَوِّضُ، ثُمَّ نَحْذِفُ تِسْعَةً مِنَ الطَّرَفَيْنِ، فَإِيغْرِيك يُسَاوِي أَرْبَعَةَ كَا.",
+    "voice_en": "x = 9k. We substitute, then cancel 9 from both sides, so y = 4k.",
+    "caption_ar": "y = 4k",
+    "caption_en": "y = 4k",
+    "source_ids": [
+     "tm/brain/tm_ch08.json#skill_cards/M-ARI-11"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "4x = 9y إذن 4 | x"
+     },
+     {
+      "name": "right",
+      "value": "4x = 9y إذن 9 | x"
+     },
+     {
+      "name": "cross_out",
+      "value": "4 | x"
+     },
+     {
+      "name": "fix",
+      "value": "9 | x"
+     }
+    ],
+    "voice_ar": "وَهُنَا فَخٌّ كَلَاسِيكِيٌّ: أَنْ نَقُولَ إِنَّ أَرْبَعَةً تَقْسِمُ إِكْس. وَالصَّحِيحُ أَنَّ تِسْعَةً هِيَ الَّتِي تَقْسِمُ إِكْس.",
+    "voice_en": "Here is a classic trap: saying that 4 divides x. The right statement is that 9 divides x.",
+    "caption_ar": "أي عدد يقسم x؟",
+    "caption_en": "Which number divides x?",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-357"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2021 - دورة جوان - تقني رياضي - الموضوع الثاني"
+     },
+     {
+      "name": "question",
+      "value": "نعتبر المعادلة: 13x − 9y = 1 (E). معطى: إذا كانت (x;y) حلا لـ (E) فإن x ≡ 7 [9]. استنتج حلول المعادلة (E)."
+     }
+    ],
+    "voice_ar": "وَهَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا: سَنَةَ أَلْفَيْنِ وَوَاحِدٍ وَعِشْرِينَ، دَوْرَةُ جُوَان، تِقْنِيٌّ رِيَاضِيٌّ.",
+    "voice_en": "And here is a real bac question: 2021, June session, Technical Maths stream.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "tm/out/3015/chapter_08/practice.json#tp_04"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "9y = 13(9k+7) - 1"
+     },
+     {
+      "name": "to",
+      "value": "y = 13k+10"
+     },
+     {
+      "name": "accent",
+      "value": "13k+10"
+     }
+    ],
+    "voice_ar": "مِنَ المُعْطَى نَكْتُبُ: إِكْس يُسَاوِي تِسْعَةَ كَا زَائِدَ سَبْعَةٍ. ثُمَّ نَجِدُ: إِيغْرِيك يُسَاوِي ثَلَاثَةَ عَشَرَ كَا زَائِدَ عَشَرَةٍ.",
+    "voice_en": "From the given we write x = 9k + 7. Then we find y = 13k + 10.",
+    "caption_ar": "x = 9k + 7",
+    "caption_en": "x = 9k + 7",
+    "source_ids": [
+     "tm/out/3015/chapter_08/practice.json#tp_04"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال 1ب"
+     },
+     {
+      "name": "points",
+      "value": "0.75"
+     }
+    ],
+    "voice_ar": "ثُمَّ نُعَوِّضُ لِلتَّأَكُّدِ، فَيَظْهَرُ وَاحِدٌ. وَهَذَا الجُزْءُ بِصِفْر فَاصِل خَمْسَة وَسَبْعُون نُقْطَةٍ.",
+    "voice_en": "Then we substitute back to check, and we get 1. This part is worth 0.75 points.",
+    "caption_ar": "نتحقق بالتعويض",
+    "caption_en": "We check by substituting",
+    "source_ids": [
+     "tm/out/3015/chapter_08/practice.json#tp_04",
+     "tm/brain/misconceptions/math.json#MC-MATH-358"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "4 أسئلة منقطة في فهرس أوراق البكالوريا الحقيقية، 2021-2025"
+     },
+     {
+      "name": "circle",
+      "value": "4 أسئلة منقطة"
+     }
+    ],
+    "voice_ar": "فِي فَهْرَسِ أَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ أَرْبَعَةُ أَسْئِلَةٍ مُنَقَّطَةٍ تَسْتَعْمِلُ غَاوْس، مِنْ أَلْفَيْنِ وَوَاحِدٍ وَعِشْرِينَ إِلَى أَلْفَيْنِ وَخَمْسَةٍ وَعِشْرِينَ.",
+    "voice_en": "In our index of real bac papers, 4 scored questions use Gauss, from 2021 to 2025.",
+    "caption_ar": "4 أسئلة منقطة، 2021-2025",
+    "caption_en": "4 scored questions, 2021-2025",
+    "source_ids": [
+     "tm/brain/math/bac_steps.json#3015/count/M-ARI-11"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 6,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة في فهمت"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "tm/brain/tm_ch08.json#skill_cards/M-ARI-11"
+   ]
+  },
+  "source_ids": [
+   "tm/brain/tm_ch08.json#skill_cards/M-ARI-11",
+   "tm/brain/misconceptions/math.json#MC-MATH-356",
+   "tm/brain/misconceptions/math.json#MC-MATH-357",
+   "tm/brain/misconceptions/math.json#MC-MATH-358",
+   "tm/out/3015/chapter_08/practice.json#tp_04",
+   "tm/brain/math/bac_steps.json#3015/count/M-ARI-11"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Worked example: 4 times 9k equals 9 times 4k, so y = 4k is consistent",
+    "lhs": "4*(9*k)",
+    "rhs": "9*(4*k)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "13(9k+7) - 1 = 117k + 90",
+    "lhs": "13*(9*k+7)-1",
+    "rhs": "117*k+90",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(117k + 90)/9 = 13k + 10",
+    "lhs": "(117*k+90)/9",
+    "rhs": "13*k+10",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Check: 13(9k+7) - 9(13k+10) = 1",
+    "lhs": "13*(9*k+7)-9*(13*k+10)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "6 divides 4 x 3: 12/6 = 2",
+    "lhs": "4*3/6",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "6 does not divide 3: 3/6 = 1/2, not an integer",
+    "lhs": "Rational(3,6)",
+    "rhs": "Rational(1,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The value of the greatest common divisor of 6 and 4 is not stated in the pack, so the script only says it is not 1.",
+   "The pack gives no reading of the letter k; it is read «كَا» by convention."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 6 bac_paper.exam_sheet.header 57 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 159,
+  "est_seconds": 69,
+  "declared_seconds": 71,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Worked example: 4 times 9k equals 9 times 4k, so y = 4k is consistent",
+    "lhs": "4*(9*k)",
+    "rhs": "9*(4*k)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "36*k",
+     "rhs": "36*k"
+    }
+   },
+   {
+    "claim_en": "13(9k+7) - 1 = 117k + 90",
+    "lhs": "13*(9*k+7)-1",
+    "rhs": "117*k+90",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "117*k + 90",
+     "rhs": "117*k + 90"
+    }
+   },
+   {
+    "claim_en": "(117k + 90)/9 = 13k + 10",
+    "lhs": "(117*k+90)/9",
+    "rhs": "13*k+10",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "13*k + 10",
+     "rhs": "13*k + 10"
+    }
+   },
+   {
+    "claim_en": "Check: 13(9k+7) - 9(13k+10) = 1",
+    "lhs": "13*(9*k+7)-9*(13*k+10)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "6 divides 4 x 3: 12/6 = 2",
+    "lhs": "4*3/6",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "6 does not divide 3: 3/6 = 1/2, not an integer",
+    "lhs": "Rational(3,6)",
+    "rhs": "Rational(1,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/2",
+     "rhs": "1/2"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3834,
+  "output_tokens": 16783,
+  "output_tokens_details": {
+   "thinking_tokens": 12180
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.088401,
+ "batch_price": true,
+ "fails": []
+}

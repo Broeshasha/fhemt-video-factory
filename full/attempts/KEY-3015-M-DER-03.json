@@ -1,0 +1,486 @@
+{
+ "id": "KEY-3015-M-DER-03",
+ "job": {
+  "id": "KEY-3015-M-DER-03",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch01",
+  "module": "3015",
+  "chapter": "chapter_01",
+  "also_modules": [],
+  "skill": "M-DER-03",
+  "bac_count": 10,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "notebook"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "قواعد الاشتقاق",
+   "en": "Derivative rules"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "notebook"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\frac{u}{v}"
+    },
+    {
+     "name": "to",
+     "value": "\\left(\\frac{u}{v}\\right)'"
+    },
+    {
+     "name": "accent",
+     "value": "\\left(\\frac{u}{v}\\right)'"
+    }
+   ],
+   "voice_ar": "هَلْ تَعْرِفُونَ كَيْفَ نَشْتَقُّ حَاصِلَ القِسْمَةِ؟",
+   "voice_en": "Do you know how we differentiate a quotient?",
+   "caption_ar": "كيف نشتق حاصل القسمة؟",
+   "caption_en": "How do we differentiate a quotient?",
+   "source_ids": [
+    "tm/brain/tm_ch01.json#skill_cards/M-DER-03"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 9,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "(xⁿ)′ = nxⁿ⁻¹ || (u + v)′ = u′ + v′"
+     }
+    ],
+    "voice_ar": "لِنَبْدَأْ بِقَوَاعِدَ أَسَاسِيَّةٍ. مُشْتَقُّ إِكْس أُسْ إِنْ هُوَ إِنْ ضَرْبَ إِكْس أُسْ إِنْ نَاقِصَ وَاحِدٍ. وَمُشْتَقُّ المَجْمُوعِ هُوَ مَجْمُوعُ المُشْتَقَّيْنِ.",
+    "voice_en": "Let's start with basic rules. The derivative of x to the n is n times x to the n minus one. The derivative of a sum is the sum of the derivatives.",
+    "caption_ar": "قواعد أساسية",
+    "caption_en": "Basic rules",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-03"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\left(\\frac{u}{v}\\right)'"
+     },
+     {
+      "name": "to",
+      "value": "\\frac{u'v - uv'}{v^2}"
+     },
+     {
+      "name": "accent",
+      "value": "u'v - uv'"
+     }
+    ],
+    "voice_ar": "وَالآنَ مُشْتَقُّ حَاصِلِ القِسْمَةِ. البَسْطُ: يُو بْرِيم فِي نَاقِصَ يُو فِي بْرِيم. وَالمَقَامُ فِي تَرْبِيع.",
+    "voice_en": "Now the derivative of a quotient. The numerator: u′v minus uv′. And the denominator is v squared.",
+    "caption_ar": "مشتق حاصل القسمة",
+    "caption_en": "Derivative of a quotient",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-03"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "notebook.highlighter",
+    "params": [
+     {
+      "name": "text",
+      "value": "حدّدوا u و v ومشتقيهما قبل التعويض"
+     },
+     {
+      "name": "highlight",
+      "value": "u و v"
+     }
+    ],
+    "voice_ar": "نَصِيحَةٌ: حَدِّدُوا يُو وَفِي وَمُشْتَقَّيْهِمَا، قَبْلَ التَّعْوِيضِ فِي القَاعِدَةِ.",
+    "voice_en": "Tip: identify u and v and their derivatives before substituting into the rule.",
+    "caption_ar": "حدّدوا u و v أولًا",
+    "caption_en": "Identify u and v first",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-03"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\left(\\frac{ax+b}{cx+d}\\right)'"
+     },
+     {
+      "name": "to",
+      "value": "\\frac{ad-bc}{(cx+d)^2}"
+     },
+     {
+      "name": "accent",
+      "value": "ad-bc"
+     }
+    ],
+    "voice_ar": "وَلِلدَّالَّةِ أَ إِكْس زَائِدَ بِي عَلَى سِي إِكْس زَائِدَ دِي: البَسْطُ أَ دِي نَاقِصَ بِي سِي، وَالمَقَامُ يَصِيرُ مُرَبَّعًا.",
+    "voice_en": "For the function (ax + b)/(cx + d): the numerator is ad minus bc, and the denominator becomes squared.",
+    "caption_ar": "حالة (ax + b)/(cx + d)",
+    "caption_en": "The case (ax + b)/(cx + d)",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-03"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "f(x) = (2x + 1)/(x − 3) || a = 2، b = 1، c = 1، d = −3"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: إِفْ إِكْس يُسَاوِي اثْنَيْنِ إِكْس زَائِدَ وَاحِدٍ عَلَى إِكْس نَاقِصَ ثَلَاثَةٍ.",
+    "voice_en": "Example: f(x) equals (2x + 1) over (x − 3).",
+    "caption_ar": "مثال",
+    "caption_en": "Example",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-03"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "ad-bc"
+     },
+     {
+      "name": "to",
+      "value": "2\\times(-3)-1\\times 1=-7"
+     },
+     {
+      "name": "accent",
+      "value": "-7"
+     }
+    ],
+    "voice_ar": "إِذَنْ أَ اثْنَانِ، وَبِي وَاحِدٌ، وَسِي وَاحِدٌ، وَدِي نَاقِصُ ثَلَاثَةٍ. وَأَ دِي نَاقِصَ بِي سِي يُسَاوِي نَاقِصَ سَبْعَةٍ.",
+    "voice_en": "So a is 2, b is 1, c is 1, d is −3. And ad minus bc equals −7.",
+    "caption_ar": "نحسب ad − bc",
+    "caption_en": "We compute ad − bc",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-03"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "notebook.highlighter",
+    "params": [
+     {
+      "name": "text",
+      "value": "f′(x) = −7/(x − 3)²"
+     },
+     {
+      "name": "highlight",
+      "value": "−7"
+     }
+    ],
+    "voice_ar": "وَالنَّتِيجَةُ: إِفْ بْرِيم إِكْس يُسَاوِي نَاقِصَ سَبْعَةٍ عَلَى مُرَبَّعِ إِكْس نَاقِصَ ثَلَاثَةٍ.",
+    "voice_en": "The result: f′(x) equals −7 over the square of (x − 3).",
+    "caption_ar": "المشتق النهائي",
+    "caption_en": "The final derivative",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-03"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "(u/v)′ = u′/v′"
+     },
+     {
+      "name": "right",
+      "value": "(u/v)′ = (u′v − uv′)/v²"
+     },
+     {
+      "name": "cross_out",
+      "value": "u′/v′"
+     },
+     {
+      "name": "fix",
+      "value": "(u′v − uv′)/v²"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ شَائِعٌ: اشْتِقَاقُ حَاصِلِ القِسْمَةِ بِقِسْمَةِ المُشْتَقَّيْنِ. هَذَا خَطَأٌ. القَاعِدَةُ الصَّحِيحَةُ فِيهَا نَاقِصٌ وَمَقَامٌ مُرَبَّعٌ.",
+    "voice_en": "A classic, common trap: differentiating a quotient by dividing the derivatives. This is wrong. The correct rule has a minus and a squared denominator.",
+    "caption_ar": "فخ شائع في القسمة",
+    "caption_en": "A common trap with quotients",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-080"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "10 أسئلة منقطة في فهرسنا، في 7 سنوات مختلفة (2018-2026)"
+     },
+     {
+      "name": "color",
+      "value": "amber"
+     }
+    ],
+    "voice_ar": "فِي فَهْرَسِنَا لِأَسْئِلَةِ البَكَالُورْيَا الحَقِيقِيَّةِ، عَشَرَةُ أَسْئِلَةٍ مُنَقَّطَةٍ تَسْتَعْمِلُ هَذِهِ المَهَارَةَ، فِي سَبْعِ سَنَوَاتٍ مُخْتَلِفَةٍ.",
+    "voice_en": "In our index of real bac questions, ten scored questions use this skill, in seven different years.",
+    "caption_ar": "في أسئلة البكالوريا الحقيقية",
+    "caption_en": "In real bac questions",
+    "source_ids": [
+     "tm/brain/math/bac_steps.json#3015/count/M-DER-03"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/tm_ch01.json#skill_cards/M-DER-03",
+   "tm/brain/misconceptions/math.json#MC-MATH-080",
+   "tm/brain/math/bac_steps.json#3015/count/M-DER-03"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Power rule: (x^n)' = n x^(n-1)",
+    "lhs": "diff(x**n, x)",
+    "rhs": "n*x**(n-1)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Sum rule: (u+v)' = u' + v'",
+    "lhs": "diff(u(x)+v(x), x)",
+    "rhs": "diff(u(x), x)+diff(v(x), x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Quotient rule: (u/v)' = (u'v - uv')/v^2",
+    "lhs": "diff(u(x)/v(x), x)",
+    "rhs": "(diff(u(x), x)*v(x)-u(x)*diff(v(x), x))/v(x)**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Derivative of (ax+b)/(cx+d) is (ad-bc)/(cx+d)^2",
+    "lhs": "diff((a*x+b)/(c*x+d), x)",
+    "rhs": "(a*d-b*c)/(c*x+d)**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "ad - bc = 2*(-3) - 1*1 = -7 for the worked example",
+    "lhs": "2*(-3)-1*1",
+    "rhs": "-7",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Derivative of (2x+1)/(x-3) is -7/(x-3)^2",
+    "lhs": "diff((2*x+1)/(x-3), x)",
+    "rhs": "-7/(x-3)**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "WRONG version: (u/v)' is NOT u'/v'",
+    "lhs": "diff(u(x)/v(x), x)",
+    "rhs": "diff(u(x), x)/diff(v(x), x)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "Product rule (uv)' = u'v + uv' is in the pack but left out of this video for time.",
+   "Voice reading of u as «يو» and v as «في» is marked uncertain in the pronunciation file and needs a native check."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 149,
+  "est_seconds": 65,
+  "declared_seconds": 74,
+  "styles_used": [
+   "math_motion",
+   "notebook",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Power rule: (x^n)' = n x^(n-1)",
+    "lhs": "diff(x**n, x)",
+    "rhs": "n*x**(n-1)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "n*x**n/x",
+     "rhs": "n*x**(n - 1)"
+    }
+   },
+   {
+    "claim_en": "Sum rule: (u+v)' = u' + v'",
+    "lhs": "diff(u(x)+v(x), x)",
+    "rhs": "diff(u(x), x)+diff(v(x), x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*x + 5",
+     "rhs": "2*x + 5"
+    }
+   },
+   {
+    "claim_en": "Quotient rule: (u/v)' = (u'v - uv')/v^2",
+    "lhs": "diff(u(x)/v(x), x)",
+    "rhs": "(diff(u(x), x)*v(x)-u(x)*diff(v(x), x))/v(x)**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(2*x + 3)/(2*x + 5) - 2*(x**2 + 3*x + 1)/(2*x + 5)**2",
+     "rhs": "(-2*x**2 - 6*x + (2*x + 3)*(2*x + 5) - 2)/(2*x + 5)**2"
+    }
+   },
+   {
+    "claim_en": "Derivative of (ax+b)/(cx+d) is (ad-bc)/(cx+d)^2",
+    "lhs": "diff((a*x+b)/(c*x+d), x)",
+    "rhs": "(a*d-b*c)/(c*x+d)**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "a/(c*x + d) - c*(a*x + b)/(c*x + d)**2",
+     "rhs": "(a*d - b*c)/(c*x + d)**2"
+    }
+   },
+   {
+    "claim_en": "ad - bc = 2*(-3) - 1*1 = -7 for the worked example",
+    "lhs": "2*(-3)-1*1",
+    "rhs": "-7",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-7",
+     "rhs": "-7"
+    }
+   },
+   {
+    "claim_en": "Derivative of (2x+1)/(x-3) is -7/(x-3)^2",
+    "lhs": "diff((2*x+1)/(x-3), x)",
+    "rhs": "-7/(x-3)**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2/(x - 3) - (2*x + 1)/(x - 3)**2",
+     "rhs": "-7/(x - 3)**2"
+    }
+   },
+   {
+    "claim_en": "WRONG version: (u/v)' is NOT u'/v'",
+    "lhs": "diff(u(x)/v(x), x)",
+    "rhs": "diff(u(x), x)/diff(v(x), x)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "(2*x + 3)/(2*x + 5) - 2*(x**2 + 3*x + 1)/(2*x + 5)**2",
+     "rhs": "x + 3/2"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2818,
+  "output_tokens": 14850,
+  "output_tokens_details": {
+   "thinking_tokens": 10429
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.07772,
+ "batch_price": true,
+ "fails": []
+}

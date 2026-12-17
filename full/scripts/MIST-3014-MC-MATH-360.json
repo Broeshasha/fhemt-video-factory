@@ -1,0 +1,390 @@
+{
+ "id": "MIST-3014-MC-MATH-360",
+ "job": {
+  "id": "MIST-3014-MC-MATH-360",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "v2/math_ari2",
+  "module": "3014",
+  "chapter": "chapter_08",
+  "also_modules": [],
+  "misconception": "MC-MATH-360",
+  "quiz_options_using_it": 9,
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: المضاعف المشترك الأصغر",
+   "en": "Common mistake: the least common multiple (PPCM)"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "المضاعف = 432 × 6 = 2592"
+    },
+    {
+     "name": "right",
+     "value": "المضاعف = 432 ÷ 6 = 72"
+    },
+    {
+     "name": "cross_out",
+     "value": "432 × 6 = 2592"
+    },
+    {
+     "name": "fix",
+     "value": "432 ÷ 6 = 72"
+    }
+   ],
+   "voice_ar": "هَذَا فَخٌّ كَلَاسِيكِيٌّ فِي المُضَاعَفِ المُشْتَرَكِ الأَصْغَرِ.",
+   "voice_en": "This is a classic trap in the least common multiple.",
+   "caption_ar": "فخ كلاسيكي",
+   "caption_en": "A classic trap",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-360",
+    "v2/out/3014/chapter_08/extras.json#q_023"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "لا ضرب في القاسم || اقسموا عليه"
+     },
+     {
+      "name": "accent",
+      "value": "اقسموا عليه"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "مِنَ الأَخْطَاءِ الشَّائِعَةِ: الضَّرْبُ فِي القَاسِمِ المُشْتَرَكِ الأَكْبَرِ، أَوْ نِسْيَانُ القِسْمَةِ.",
+    "voice_en": "A common mistake: multiplying by the greatest common divisor, or forgetting to divide.",
+    "caption_ar": "الخطأ: الضرب بدل القسمة",
+    "caption_en": "The mistake: multiplying instead of dividing",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-360"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "432 \\times 6 = 2592"
+     },
+     {
+      "name": "to",
+      "value": "432 \\div 6 = 72"
+     },
+     {
+      "name": "accent",
+      "value": "\\div 6 = 72"
+     }
+    ],
+    "voice_ar": "الجُدَاءُ أَرْبَعُمِائَةٍ وَاثْنَانِ وَثَلَاثُونَ، وَالقَاسِمُ سِتَّةٌ. نَقْسِمُ، فَنَجِدُ اثْنَيْنِ وَسَبْعِينَ.",
+    "voice_en": "The product is 432 and the divisor is 6. We divide, and we get 72.",
+    "caption_ar": "الجداء ÷ القاسم",
+    "caption_en": "Product ÷ divisor",
+    "source_ids": [
+     "v2/out/3014/chapter_08/extras.json#q_023",
+     "v2/brain/math_ari2.json#skill_cards/M-ARI-12"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "كل العوامل || بالأس الأكبر"
+     },
+     {
+      "name": "accent",
+      "value": "بالأس الأكبر"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "وَطَرِيقَةٌ أُخْرَى: نَأْخُذُ كُلَّ العَوَامِلِ بِالأُسِّ الأَكْبَرِ.",
+    "voice_en": "Another way: take all the factors with the greatest exponent.",
+    "caption_ar": "كل العوامل بالأس الأكبر",
+    "caption_en": "All factors, greatest exponent",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-360",
+     "v2/brain/math_ari2.json#skill_cards/M-ARI-12"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "2^{3} \\times 3 \\times 5 \\times 7"
+     },
+     {
+      "name": "to",
+      "value": "840"
+     },
+     {
+      "name": "accent",
+      "value": "840"
+     }
+    ],
+    "voice_ar": "لِلْعَدَدَيْنِ أَرْبَعَةٍ وَثَمَانِينَ وَمِائَةٍ وَعِشْرِينَ: اثْنَانِ أُسُّ ثَلَاثَةٍ، فِي ثَلَاثَةٍ، فِي خَمْسَةٍ، فِي سَبْعَةٍ، يُسَاوِي ثَمَانِمِائَةٍ وَأَرْبَعِينَ.",
+    "voice_en": "For 84 and 120: 2 to the power 3, times 3, times 5, times 7, equals 840.",
+    "caption_ar": "المضاعف المشترك الأصغر = 840",
+    "caption_en": "The PPCM = 840",
+    "source_ids": [
+     "v2/brain/math_ari2.json#skill_cards/M-ARI-12"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "الجداء ÷ القاسم المشترك الأكبر"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِلْمَزِيدِ مِنَ الأَخْطَاءِ الشَّائِعَةِ.",
+   "voice_en": "Follow Fhemt for more common mistakes.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-360"
+   ]
+  },
+  "source_ids": [
+   "v2/brain/misconceptions/math.json#MC-MATH-360",
+   "v2/brain/math_ari2.json#skill_cards/M-ARI-12",
+   "v2/out/3014/chapter_08/extras.json#q_023"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "432 divided by 6 equals 72",
+    "lhs": "Rational(432,6)",
+    "rhs": "Integer(72)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "432 times 6 equals 2592 (the wrong option's value)",
+    "lhs": "Integer(432)*Integer(6)",
+    "rhs": "Integer(2592)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong move 432 times 6 does NOT give the PPCM 72",
+    "lhs": "Integer(432)*Integer(6)",
+    "rhs": "Integer(72)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "84 = 2^2 x 3 x 7",
+    "lhs": "Integer(84)",
+    "rhs": "2**2*3*7",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "120 = 2^3 x 3 x 5",
+    "lhs": "Integer(120)",
+    "rhs": "2**3*3*5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2^3 x 3 x 5 x 7 = 840",
+    "lhs": "2**3*3*5*7",
+    "rhs": "Integer(840)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "84 x 120 / 12 = 840",
+    "lhs": "Rational(84*120,12)",
+    "rhs": "Integer(840)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 58,
+  "est_seconds": 25,
+  "declared_seconds": 34,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "432 divided by 6 equals 72",
+    "lhs": "Rational(432,6)",
+    "rhs": "Integer(72)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "72",
+     "rhs": "72"
+    }
+   },
+   {
+    "claim_en": "432 times 6 equals 2592 (the wrong option's value)",
+    "lhs": "Integer(432)*Integer(6)",
+    "rhs": "Integer(2592)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2592",
+     "rhs": "2592"
+    }
+   },
+   {
+    "claim_en": "The wrong move 432 times 6 does NOT give the PPCM 72",
+    "lhs": "Integer(432)*Integer(6)",
+    "rhs": "Integer(72)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 2.52e+03)",
+     "lhs": "2592",
+     "rhs": "72"
+    }
+   },
+   {
+    "claim_en": "84 = 2^2 x 3 x 7",
+    "lhs": "Integer(84)",
+    "rhs": "2**2*3*7",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "84",
+     "rhs": "84"
+    }
+   },
+   {
+    "claim_en": "120 = 2^3 x 3 x 5",
+    "lhs": "Integer(120)",
+    "rhs": "2**3*3*5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "120",
+     "rhs": "120"
+    }
+   },
+   {
+    "claim_en": "2^3 x 3 x 5 x 7 = 840",
+    "lhs": "2**3*3*5*7",
+    "rhs": "Integer(840)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "840",
+     "rhs": "840"
+    }
+   },
+   {
+    "claim_en": "84 x 120 / 12 = 840",
+    "lhs": "Rational(84*120,12)",
+    "rhs": "Integer(840)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "840",
+     "rhs": "840"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2639,
+  "output_tokens": 6871,
+  "output_tokens_details": {
+   "thinking_tokens": 4257
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.037646,
+ "batch_price": true
+}

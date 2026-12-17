@@ -1,0 +1,594 @@
+{
+ "id": "KEY-3004-M-INT-11",
+ "job": {
+  "id": "KEY-3004-M-INT-11",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch06",
+  "module": "3004",
+  "chapter": "chapter_06",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-INT-11",
+  "bac_count": 0,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "whiteboard"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-code (written in session, no API)",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "المعادلة y″ + ω²y = 0 في دقيقة",
+   "en": "The equation y″ + ω²y = 0 in one minute"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "whiteboard"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "y'' + 16y = 0"
+    },
+    {
+     "name": "to",
+     "value": "y = a\\cos 4x + b\\sin 4x"
+    },
+    {
+     "name": "accent",
+     "value": "a\\cos 4x + b\\sin 4x"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَحُلُّ مُعَادَلَةً فِيهَا الْمُشْتَقَّةُ الثَّانِيَةُ؟",
+   "voice_en": "How do we solve an equation that has the second derivative in it?",
+   "caption_ar": "معادلة فيها المشتقة الثانية",
+   "caption_en": "An equation with the second derivative",
+   "source_ids": [
+    "v2/brain/math_ch06.json#skill_cards/M-INT-11"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "الحلول: $y = a\\cos \\omega x + b\\sin \\omega x$"
+     },
+     {
+      "name": "highlight",
+      "value": "$y = a\\cos \\omega x + b\\sin \\omega x$"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "حُلُولُ الْمُعَادَلَةِ هِيَ: إِيغْرِيك يُسَاوِي أَ جَيْبُ التَّمَامِ أُومِيغَا إِكْس، زَائِدًا بِي جَيْبُ أُومِيغَا إِكْس.",
+    "voice_en": "The solutions of the equation are: y equals a cos ωx, plus b sin ωx.",
+    "caption_ar": "الحلول بدلالة جيب التمام والجيب",
+    "caption_en": "Solutions with cosine and sine",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-11"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\omega^2 = 16"
+     },
+     {
+      "name": "to",
+      "value": "\\omega = 4"
+     },
+     {
+      "name": "accent",
+      "value": "\\omega = \\sqrt{16} = 4"
+     }
+    ],
+    "voice_ar": "الْمُعَادَلَةُ إِيغْرِيك الْمُشْتَقَّةُ الثَّانِيَةُ زَائِدَ سِتَّةَ عَشَرَ إِيغْرِيك تُسَاوِي صِفْرًا. أُومِيغَا تَرْبِيع يُسَاوِي سِتَّةَ عَشَرَ، إِذَنْ أُومِيغَا يُسَاوِي أَرْبَعَةً.",
+    "voice_en": "The equation y″ + 16y = 0. ω² equals 16, so ω equals 4.",
+    "caption_ar": "نقرأ ω² أولا",
+    "caption_en": "Read ω² first",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-11"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "$y'' + ky = 0$ ، $\\omega = k$"
+     },
+     {
+      "name": "right",
+      "value": "$y'' + ky = 0$ ، $\\omega = \\sqrt{k}$"
+     },
+     {
+      "name": "cross_out",
+      "value": "$\\omega = k$"
+     },
+     {
+      "name": "fix",
+      "value": "$\\omega = \\sqrt{k}$"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: أَنْ نَأْخُذَ أُومِيغَا يُسَاوِي كَا. الصَّحِيحُ: أُومِيغَا تَرْبِيع يُسَاوِي كَا، إِذَنْ أُومِيغَا جَذْرُ كَا.",
+    "voice_en": "A classic trap: taking ω equal to k. The right way: ω² equals k, so ω is the square root of k.",
+    "caption_ar": "ω = √k وليس ω = k",
+    "caption_en": "ω = √k, not ω = k",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-205"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "4b = 8"
+     },
+     {
+      "name": "term",
+      "value": "4"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "b = 2"
+     }
+    ],
+    "voice_ar": "آشْ صِفْرٌ يُسَاوِي أَ، إِذَنْ أَ يُسَاوِي سَالِبَ وَاحِدٍ. وَأَرْبَعَةُ بِي تُسَاوِي ثَمَانِيَةً، إِذَنْ بِي يُسَاوِي اثْنَيْنِ.",
+    "voice_en": "h(0) equals a, so a equals −1. And 4b equals 8, so b equals 2.",
+    "caption_ar": "الشرطان يعيّنان a و b",
+    "caption_en": "The two conditions fix a and b",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-11"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "$y'(0) = \\omega b$ وليس $y'(0) = b$"
+     },
+     {
+      "name": "highlight",
+      "value": "$y'(0) = \\omega b$"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "تَنْبِيهٌ: الْمُشْتَقَّةُ عِنْدَ الصِّفْرِ تُسَاوِي أُومِيغَا بِي، وَلَيْسَتْ بِي فَقَطْ.",
+    "voice_en": "Note: the derivative at zero equals ωb, not just b.",
+    "caption_ar": "y′(0) = ωb",
+    "caption_en": "y′(0) = ωb",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-206"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "h(\\frac{\\pi}{8}) = -\\cos\\frac{\\pi}{2} + 2\\sin\\frac{\\pi}{2}"
+     },
+     {
+      "name": "to",
+      "value": "h(\\frac{\\pi}{8}) = 2"
+     },
+     {
+      "name": "accent",
+      "value": "2"
+     }
+    ],
+    "voice_ar": "جَيْبُ التَّمَامِ لِبِي عَلَى اثْنَيْنِ صِفْرٌ، وَالْجَيْبُ وَاحِدٌ. إِذَنْ آشْ عِنْدَ بِي عَلَى ثَمَانِيَةٍ يُسَاوِي اثْنَيْنِ.",
+    "voice_en": "cos(π/2) is zero and sin(π/2) is one. So h(π/8) equals 2.",
+    "caption_ar": "h(π/8) = 2",
+    "caption_en": "h(π/8) = 2",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-11"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "الحل: $\\cos x$ و $\\sin x$"
+     },
+     {
+      "name": "right",
+      "value": "الحل: $\\cos \\omega x$ و $\\sin \\omega x$"
+     },
+     {
+      "name": "cross_out",
+      "value": "$\\cos x$"
+     },
+     {
+      "name": "fix",
+      "value": "$\\cos \\omega x$"
+     }
+    ],
+    "voice_ar": "وَلَا نَكْتُبْ جَيْبَ التَّمَامِ إِكْس فَقَطْ. يَجِبُ أَنْ يَظْهَرَ أُومِيغَا: جَيْبُ التَّمَامِ أُومِيغَا إِكْس.",
+    "voice_en": "And let's not write just cos x. ω must appear: cos ωx.",
+    "caption_ar": "لا ننسى ω داخل الدالة",
+    "caption_en": "Don't forget ω inside the function",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-204"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "الدور: $\\frac{2\\pi}{\\omega}$"
+     },
+     {
+      "name": "highlight",
+      "value": "$\\frac{2\\pi}{\\omega}$"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "وَلْنَتَذَكَّرْ: الدَّوْرُ يُسَاوِي اثْنَيْنِ بِي عَلَى أُومِيغَا.",
+    "voice_en": "And let's remember: the period equals 2π over ω.",
+    "caption_ar": "الدور 2π/ω",
+    "caption_en": "Period 2π/ω",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-11"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالْآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_06/source.json#chapter.title",
+   "v2/brain/math_ch06.json#skill_cards/M-INT-11",
+   "v2/brain/misconceptions/math.json#MC-MATH-204",
+   "v2/brain/misconceptions/math.json#MC-MATH-205",
+   "v2/brain/misconceptions/math.json#MC-MATH-206"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "sqrt(16) = 4, so omega = 4",
+    "lhs": "sqrt(16)",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Second derivative of cos(wx) equals -w^2 cos(wx)",
+    "lhs": "diff(cos(w*x), x, 2)",
+    "rhs": "-w**2*cos(w*x)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "y(0) = a for y = a cos wx + b sin wx",
+    "lhs": "limit(a*cos(w*x) + b*sin(w*x), x, 0)",
+    "rhs": "a",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "y'(0) = w*b for y = a cos wx + b sin wx",
+    "lhs": "limit(diff(a*cos(w*x) + b*sin(w*x), x), x, 0)",
+    "rhs": "w*b",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong: reading omega = k is not the same as omega = sqrt(k)",
+    "lhs": "k",
+    "rhs": "sqrt(k)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong: y'(0) = b is not the same as w*b",
+    "lhs": "b",
+    "rhs": "w*b",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "4b = 8 gives b = 2",
+    "lhs": "Rational(8,4)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "h(0) = -1 for h = -cos 4x + 2 sin 4x",
+    "lhs": "limit(-cos(4*x) + 2*sin(4*x), x, 0)",
+    "rhs": "-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "h'(0) = 8 for h = -cos 4x + 2 sin 4x",
+    "lhs": "limit(diff(-cos(4*x) + 2*sin(4*x), x), x, 0)",
+    "rhs": "8",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "h'' + 16h = 0 for h = -cos 4x + 2 sin 4x",
+    "lhs": "diff(-cos(4*x) + 2*sin(4*x), x, 2) + 16*(-cos(4*x) + 2*sin(4*x))",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "h(pi/8) = -cos(pi/2) + 2 sin(pi/2) = 2",
+    "lhs": "-cos(pi/2) + 2*sin(pi/2)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2*pi/w is a period of cos(wx)",
+    "lhs": "cos(w*(x + 2*pi/w))",
+    "rhs": "cos(w*x)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count for this skill is 0 scored questions, so no count claim is made in the video.",
+   "The period for the worked example (2π/4) is not stated in the pack, so it is not given."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 127,
+  "est_seconds": 55,
+  "declared_seconds": 72,
+  "styles_used": [
+   "math_motion",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "sqrt(16) = 4, so omega = 4",
+    "lhs": "sqrt(16)",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4",
+     "rhs": "4"
+    }
+   },
+   {
+    "claim_en": "Second derivative of cos(wx) equals -w^2 cos(wx)",
+    "lhs": "diff(cos(w*x), x, 2)",
+    "rhs": "-w**2*cos(w*x)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-w**2*cos(w*x)",
+     "rhs": "-w**2*cos(w*x)"
+    }
+   },
+   {
+    "claim_en": "y(0) = a for y = a cos wx + b sin wx",
+    "lhs": "limit(a*cos(w*x) + b*sin(w*x), x, 0)",
+    "rhs": "a",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "a",
+     "rhs": "a"
+    }
+   },
+   {
+    "claim_en": "y'(0) = w*b for y = a cos wx + b sin wx",
+    "lhs": "limit(diff(a*cos(w*x) + b*sin(w*x), x), x, 0)",
+    "rhs": "w*b",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "b*w",
+     "rhs": "b*w"
+    }
+   },
+   {
+    "claim_en": "Wrong: reading omega = k is not the same as omega = sqrt(k)",
+    "lhs": "k",
+    "rhs": "sqrt(k)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "k",
+     "rhs": "sqrt(k)"
+    }
+   },
+   {
+    "claim_en": "Wrong: y'(0) = b is not the same as w*b",
+    "lhs": "b",
+    "rhs": "w*b",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "b",
+     "rhs": "b*w"
+    }
+   },
+   {
+    "claim_en": "4b = 8 gives b = 2",
+    "lhs": "Rational(8,4)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "h(0) = -1 for h = -cos 4x + 2 sin 4x",
+    "lhs": "limit(-cos(4*x) + 2*sin(4*x), x, 0)",
+    "rhs": "-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-1",
+     "rhs": "-1"
+    }
+   },
+   {
+    "claim_en": "h'(0) = 8 for h = -cos 4x + 2 sin 4x",
+    "lhs": "limit(diff(-cos(4*x) + 2*sin(4*x), x), x, 0)",
+    "rhs": "8",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "8",
+     "rhs": "8"
+    }
+   },
+   {
+    "claim_en": "h'' + 16h = 0 for h = -cos 4x + 2 sin 4x",
+    "lhs": "diff(-cos(4*x) + 2*sin(4*x), x, 2) + 16*(-cos(4*x) + 2*sin(4*x))",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "h(pi/8) = -cos(pi/2) + 2 sin(pi/2) = 2",
+    "lhs": "-cos(pi/2) + 2*sin(pi/2)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "2*pi/w is a period of cos(wx)",
+    "lhs": "cos(w*(x + 2*pi/w))",
+    "rhs": "cos(w*x)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "cos(w*(x + 2*pi/w))",
+     "rhs": "cos(w*x)"
+    }
+   }
+  ]
+ },
+ "usage": {},
+ "cost_usd": 0.0,
+ "batch_price": false
+}

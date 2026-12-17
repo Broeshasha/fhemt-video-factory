@@ -1,0 +1,305 @@
+{
+ "id": "MIST-3015-MC-MATH-078",
+ "job": {
+  "id": "MIST-3015-MC-MATH-078",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "tm/tm_ch01",
+  "module": "3015",
+  "chapter": "chapter_01",
+  "also_modules": [],
+  "misconception": "MC-MATH-078",
+  "quiz_options_using_it": 8,
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: المماس الموازي لمستقيم",
+   "en": "Common mistake: a tangent parallel to a line"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "نكتفي بحل واحد فقط"
+    },
+    {
+     "name": "right",
+     "value": "نحتفظ بكل الحلول"
+    },
+    {
+     "name": "cross_out",
+     "value": "حل واحد فقط"
+    },
+    {
+     "name": "fix",
+     "value": "كل الحلول"
+    }
+   ],
+   "voice_ar": "هَلْ تَكْتَفُونَ بِحَلٍّ وَاحِدٍ عِنْدَمَا يَكُونُ هُنَاكَ حَلَّانِ؟",
+   "voice_en": "Do you settle for one solution when there are two?",
+   "caption_ar": "حل واحد فقط؟",
+   "caption_en": "Only one solution?",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-078"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "المماس يوازي مستقيما || المشتقة تساوي الميل"
+     },
+     {
+      "name": "accent",
+      "value": "المشتقة تساوي الميل"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "مُمَاسٌّ يُوَازِي مُسْتَقِيمًا مَعْلُومَ الْمَيْلِ. نَحُلُّ مُعَادَلَةً: الْمُشْتَقَّةُ تُسَاوِي الْمَيْلَ.",
+    "voice_en": "A tangent parallel to a line of known slope. We solve an equation: the derivative equals the slope.",
+    "caption_ar": "نحل: المشتقة = الميل",
+    "caption_en": "Solve: derivative = slope",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f^{\\prime}(x) = -1"
+     },
+     {
+      "name": "to",
+      "value": "(6 - x)\\ln x = 0"
+     },
+     {
+      "name": "accent",
+      "value": "(6 - x)\\ln x"
+     }
+    ],
+    "voice_ar": "نَكْتُبُ: إِفْ بْرِيم إِكْس يُسَاوِي نَاقِصَ وَاحِدٍ. فَتَصِيرُ الْمُعَادَلَةُ: سِتَّةٌ نَاقِصُ إِكْس ضَرْبَ لُوغَارِيتْم إِكْس يُسَاوِي صِفْرًا.",
+    "voice_en": "We write: f prime of x equals minus one. The equation becomes: (six minus x) times ln x equals zero.",
+    "caption_ar": "نحوّل المعادلة",
+    "caption_en": "We transform the equation",
+    "source_ids": [
+     "tm/out/3015/chapter_01/extras.json#q_011"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "حلان || x = 1 || x = 6"
+     },
+     {
+      "name": "accent",
+      "value": "حلان"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "حَلَّانِ: إِكْس يُسَاوِي وَاحِدًا، أَوْ إِكْس يُسَاوِي سِتَّةً. كِلَاهُمَا مَوْجُودٌ فِي مَجَالِ التَّعْرِيفِ.",
+    "voice_en": "Two solutions: x equals one, or x equals six. Both are in the domain.",
+    "caption_ar": "x = 1 أو x = 6",
+    "caption_en": "x = 1 or x = 6",
+    "source_ids": [
+     "tm/out/3015/chapter_01/extras.json#q_011"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "x = 1 فقط"
+     },
+     {
+      "name": "right",
+      "value": "x = 1 و x = 6"
+     },
+     {
+      "name": "cross_out",
+      "value": "فقط"
+     },
+     {
+      "name": "fix",
+      "value": "x = 6"
+     }
+    ],
+    "voice_ar": "الْخَطَأُ: أَنْ نَحْتَفِظَ بِحَلٍّ وَاحِدٍ فَقَطْ. الصَّحِيحُ: نَحُلُّ الْمُشْتَقَّةُ تُسَاوِي الْمَيْلَ، وَنَحْتَفِظُ بِكُلِّ الْحُلُولِ فِي مَجَالِ التَّعْرِيفِ.",
+    "voice_en": "The mistake: keeping only one solution. The right way: solve derivative = slope, and keep every solution in the domain.",
+    "caption_ar": "احتفظوا بكل الحلول",
+    "caption_en": "Keep every solution",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-078",
+     "tm/out/3015/chapter_01/extras.json#q_011"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا للمزيد من الأخطاء الشائعة"
+    }
+   ],
+   "voice_ar": "تَذَكَّرُوا: كُلُّ الْحُلُولِ تُحْسَبُ. تَابِعُوا فْهِمْتْ لِمَزِيدٍ مِنَ الْأَخْطَاءِ الشَّائِعَةِ.",
+   "voice_en": "Remember: every solution counts. Follow Fhemt for more common mistakes.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-078"
+   ]
+  },
+  "source_ids": [
+   "tm/brain/misconceptions/math.json#MC-MATH-078",
+   "tm/brain/tm_ch01.json#skill_cards/M-DER-02",
+   "tm/out/3015/chapter_01/extras.json#q_011"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "For f(x) = (-x + 3 ln x) ln x, f'(x) = -1 + (6 - x) ln x / x",
+    "lhs": "diff((-x+3*log(x))*log(x), x)",
+    "rhs": "-1+(6-x)*log(x)/x",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "At x = 1, f'(x) equals -1",
+    "lhs": "-1+(6-1)*log(1)/1",
+    "rhs": "-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "At x = 6, f'(x) equals -1",
+    "lhs": "-1+(6-6)*log(6)/6",
+    "rhs": "-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 75,
+  "est_seconds": 33,
+  "declared_seconds": 37,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "For f(x) = (-x + 3 ln x) ln x, f'(x) = -1 + (6 - x) ln x / x",
+    "lhs": "diff((-x+3*log(x))*log(x), x)",
+    "rhs": "-1+(6-x)*log(x)/x",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(-1 + 3/x)*log(x) + (-x + 3*log(x))/x",
+     "rhs": "-1 + (6 - x)*log(x)/x"
+    }
+   },
+   {
+    "claim_en": "At x = 1, f'(x) equals -1",
+    "lhs": "-1+(6-1)*log(1)/1",
+    "rhs": "-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-1",
+     "rhs": "-1"
+    }
+   },
+   {
+    "claim_en": "At x = 6, f'(x) equals -1",
+    "lhs": "-1+(6-6)*log(6)/6",
+    "rhs": "-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-1",
+     "rhs": "-1"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3261,
+  "output_tokens": 7207,
+  "output_tokens_details": {
+   "thinking_tokens": 4809
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.039948,
+ "batch_price": true,
+ "fails": []
+}

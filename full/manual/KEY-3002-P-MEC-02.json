@@ -1,0 +1,310 @@
+{
+ "title": {
+  "ar": "شعاعا السرعة والتسارع",
+  "en": "Velocity and acceleration"
+ },
+ "skin": "chalkboard",
+ "styles": [
+  "math_motion",
+  "wrong_right",
+  "kinetic"
+ ],
+ "hook": {
+  "seconds": 4,
+  "template": "math_motion.equation_morph",
+  "params": [
+   {
+    "name": "from",
+    "value": "\\overrightarrow{v} = \\frac{d\\overrightarrow{OM}}{dt}"
+   },
+   {
+    "name": "to",
+    "value": "\\overrightarrow{a} = \\frac{d\\overrightarrow{v}}{dt}"
+   },
+   {
+    "name": "accent",
+    "value": "\\overrightarrow{a}"
+   }
+  ],
+  "voice_ar": "كَيْفَ نَحْسُبُ السُّرْعَةَ وَالتَّسَارُعَ؟ لِنَرَ ذَلِكَ بِخُطُوَاتٍ بَسِيطَةٍ.",
+  "voice_en": "How do we find velocity and acceleration? Let's see it in simple steps.",
+  "caption_ar": "السرعة ثم التسارع",
+  "caption_en": "Velocity, then acceleration",
+  "source_ids": [
+   "v2/brain/phy_ch03.json#skill_cards/P-MEC-02"
+  ]
+ },
+ "scenes": [
+  {
+   "seconds": 6,
+   "template": "kinetic.words",
+   "params": [
+    {
+     "name": "words",
+     "value": "السرعة: مشتقة الموضع || التسارع: مشتقة السرعة"
+    },
+    {
+     "name": "accent",
+     "value": "التسارع: مشتقة السرعة"
+    },
+    {
+     "name": "rhythm",
+     "value": "medium"
+    }
+   ],
+   "voice_ar": "السُّرْعَةُ هِيَ مُشْتَقَّةُ المَوْضِعِ بِالنِّسْبَةِ لِلزَّمَنِ. وَالتَّسَارُعُ هُوَ مُشْتَقَّةُ السُّرْعَةِ.",
+   "voice_en": "Velocity is the derivative of position with respect to time. Acceleration is the derivative of velocity.",
+   "caption_ar": "مشتقتان متتاليتان",
+   "caption_en": "Two derivatives in a row",
+   "source_ids": [
+    "v2/brain/phy_ch03.json#skill_cards/P-MEC-02"
+   ]
+  },
+  {
+   "seconds": 7,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "v_i"
+    },
+    {
+     "name": "to",
+     "value": "v_i = \\frac{M_{i-1}M_{i+1}}{2\\tau}"
+    },
+    {
+     "name": "accent",
+     "value": "2\\tau"
+    }
+   ],
+   "voice_ar": "مِنْ تَسْجِيلٍ، نَأْخُذُ المَوْضِعَيْنِ المُجَاوِرَيْنِ، وَنَقْسِمُ عَلَى ضِعْفِ الفَتْرَةِ بَيْنَ تَسْجِيلَيْنِ.",
+   "voice_en": "From a record, we take the two neighbouring positions and divide by twice the interval between two recordings.",
+   "caption_ar": "الموضعان المجاوران",
+   "caption_en": "The two neighbouring positions",
+   "source_ids": [
+    "v2/brain/phy_ch03.json#skill_cards/P-MEC-02"
+   ]
+  },
+  {
+   "seconds": 8,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "خطأ: $v_i = \\frac{M_iM_{i+1}}{\\tau}$"
+    },
+    {
+     "name": "right",
+     "value": "صحيح: $v_i = \\frac{M_{i-1}M_{i+1}}{2\\tau}$"
+    },
+    {
+     "name": "cross_out",
+     "value": "\\frac{M_iM_{i+1}}{\\tau}"
+    },
+    {
+     "name": "fix",
+     "value": "\\frac{M_{i-1}M_{i+1}}{2\\tau}"
+    }
+   ],
+   "voice_ar": "خَطَأٌ شَائِعٌ: أَخْذُ مَجَالٍ وَاحِدٍ، أَوْ نِسْيَانُ ضِعْفِ الفَتْرَةِ. الصَّحِيحُ: المَوْضِعَانِ المُجَاوِرَانِ خِلَالَ ضِعْفِ الفَتْرَةِ.",
+   "voice_en": "A common mistake: using one interval, or forgetting twice the interval. Correct: the two neighbouring positions over twice the interval.",
+   "caption_ar": "لا تنسوا الضعف",
+   "caption_en": "Don't forget the double",
+   "source_ids": [
+    "v2/brain/misconceptions/phy.json#MC-PHY-078"
+   ]
+  },
+  {
+   "seconds": 8,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "v_2 = \\frac{M_1M_3}{2\\tau}"
+    },
+    {
+     "name": "to",
+     "value": "v_2 = \\frac{0,040}{0,080}"
+    },
+    {
+     "name": "accent",
+     "value": "\\frac{0,040}{0,080}"
+    }
+   ],
+   "voice_ar": "فِي المِثَالِ، التَّسْجِيلُ كُلَّ أَرْبَعِينَ مِيلِي ثَانِيَةً، وَالمَسَافَةُ بَيْنَ المَوْضِعِ الأَوَّلِ وَالثَّالِثِ أَرْبَعَةُ سَنْتِيمِتْرَاتٍ. نَحْسُبُ السُّرْعَةَ عِنْدَ المَوْضِعِ الثَّانِي.",
+   "voice_en": "In the example, a recording every 40 ms, and the distance from the first to the third position is 4 cm. We find the speed at the second position.",
+   "caption_ar": "مثال: السرعة عند الموضع الثاني",
+   "caption_en": "Example: speed at position two",
+   "source_ids": [
+    "v2/brain/phy_ch03.json#skill_cards/P-MEC-02"
+   ]
+  },
+  {
+   "seconds": 7,
+   "template": "kinetic.words",
+   "params": [
+    {
+     "name": "words",
+     "value": "المسافة 0,040 m || المدة 0,080 s || v2 = 0,5 m/s"
+    },
+    {
+     "name": "accent",
+     "value": "v2 = 0,5 m/s"
+    },
+    {
+     "name": "rhythm",
+     "value": "slow"
+    }
+   ],
+   "voice_ar": "نُحَوِّلُ إِلَى المِتْرِ وَالثَّانِيَةِ، فَنَجِدُ السُّرْعَةَ تُسَاوِي صِفْرًا فَاصِلَ خَمْسَةً مِتْرٍ فِي الثَّانِيَةِ.",
+   "voice_en": "We convert to metres and seconds, and find the speed equals 0.5 metres per second.",
+   "caption_ar": "الجواب النهائي",
+   "caption_en": "The final answer",
+   "source_ids": [
+    "v2/brain/phy_ch03.json#skill_cards/P-MEC-02"
+   ]
+  },
+  {
+   "seconds": 8,
+   "template": "universal.labelled_diagram",
+   "params": [
+    {
+     "name": "figure",
+     "value": "v2/out/3002/chapter_03/svg/ch03_frenet.svg"
+    },
+    {
+     "name": "labels",
+     "value": "التسارع المماسي || التسارع الناظمي"
+    },
+    {
+     "name": "accent_label",
+     "value": "التسارع الناظمي"
+    }
+   ],
+   "voice_ar": "فِي مَعْلَمِ فْرِينِي: التَّسَارُعُ لَهُ مُرَكِّبَةٌ مَمَاسِيَّةٌ وَأُخْرَى نَاظِمِيَّةٌ نَحْوَ المَرْكَزِ. فِي الحَرَكَةِ الدَّائِرِيَّةِ المُنْتَظِمَةِ، التَّسَارُعُ نَاظِمِيٌّ.",
+   "voice_en": "In the Frenet frame, acceleration has a tangential part and a normal part towards the centre. In uniform circular motion, the acceleration is normal.",
+   "caption_ar": "مماسي وناظمي",
+   "caption_en": "Tangent and normal",
+   "source_ids": [
+    "v2/brain/phy_ch03.json#skill_cards/P-MEC-02",
+    "v2/brain/misconceptions/phy.json#MC-PHY-079"
+   ]
+  },
+  {
+   "seconds": 8,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "خطأ: $a_n = \\frac{v}{r}$"
+    },
+    {
+     "name": "right",
+     "value": "صحيح: $a_n = \\frac{v^2}{r}$"
+    },
+    {
+     "name": "cross_out",
+     "value": "\\frac{v}{r}"
+    },
+    {
+     "name": "fix",
+     "value": "\\frac{v^2}{r}"
+    }
+   ],
+   "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: كِتَابَةُ التَّسَارُعِ النَّاظِمِيِّ سُرْعَةً عَلَى إِرْ فَقَطْ. الصَّحِيحُ: السُّرْعَةُ تُرَبَّعُ ثُمَّ تُقْسَمُ عَلَى إِرْ.",
+   "voice_en": "A classic trap: writing the normal acceleration as speed over r only. Correct: the speed is squared, then divided by r.",
+   "caption_ar": "السرعة تُربَّع",
+   "caption_en": "The speed is squared",
+   "source_ids": [
+    "v2/brain/misconceptions/phy.json#MC-PHY-080"
+   ]
+  },
+  {
+   "seconds": 8,
+   "template": "kinetic.words",
+   "params": [
+    {
+     "name": "words",
+     "value": "27 سؤالا منقطا || 15 سنة مختلفة || 2011-2026"
+    },
+    {
+     "name": "accent",
+     "value": "27 سؤالا منقطا"
+    },
+    {
+     "name": "rhythm",
+     "value": "medium"
+    }
+   ],
+   "voice_ar": "فِي فِهْرِسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ: سَبْعَةٌ وَعِشْرُونَ سُؤَالًا مُنَقَّطًا يَسْتَعْمِلُ هَذِهِ المَهَارَةَ، فِي خَمْسَ عَشْرَةَ سَنَةً مُخْتَلِفَةً.",
+   "voice_en": "In our index of real bac papers: 27 scored questions use this skill, in 15 different years.",
+   "caption_ar": "في فهرس أسئلة البكالوريا",
+   "caption_en": "In our bac question index",
+   "source_ids": [
+    "v2/brain/phy/bac_steps.json#3002/count/P-MEC-02"
+   ]
+  }
+ ],
+ "end_card": {
+  "seconds": 5,
+  "template": "universal.end_card",
+  "params": [
+   {
+    "name": "cta",
+    "value": "try_3_questions"
+   },
+   {
+    "name": "line",
+    "value": "جرّبوا ثلاثة أسئلة"
+   }
+  ],
+  "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+  "voice_en": "Now try three questions in the Fhemt app.",
+  "caption_ar": "جرّبوا ثلاثة أسئلة",
+  "caption_en": "Try three questions",
+  "source_ids": []
+ },
+ "source_ids": [
+  "v2/brain/phy_ch03.json#skill_cards/P-MEC-02",
+  "v2/brain/misconceptions/phy.json#MC-PHY-078",
+  "v2/brain/misconceptions/phy.json#MC-PHY-079",
+  "v2/brain/misconceptions/phy.json#MC-PHY-080",
+  "v2/brain/phy/bac_steps.json#3002/count/P-MEC-02"
+ ],
+ "math_checks": [
+  {
+   "claim_en": "Twice tau = 2 x 40 ms = 80 ms = 0.080 s",
+   "lhs": "Rational(40,1000)*2",
+   "rhs": "Rational(8,100)",
+   "assume_positive": false,
+   "expect": "equal",
+   "tolerance": 0
+  },
+  {
+   "claim_en": "v2 = 0.040 / 0.080 = 0.5 m/s",
+   "lhs": "Rational(40,1000)/Rational(80,1000)",
+   "rhs": "Rational(1,2)",
+   "assume_positive": false,
+   "expect": "equal",
+   "tolerance": 0
+  },
+  {
+   "claim_en": "The wrong version (one interval, forgetting the 2) d/tau is not equal to d/(2 tau)",
+   "lhs": "d/tau",
+   "rhs": "d/(2*tau)",
+   "assume_positive": true,
+   "expect": "not_equal",
+   "tolerance": 0
+  },
+  {
+   "claim_en": "The wrong version a_n = v/r is not the same as v^2/r",
+   "lhs": "w/r",
+   "rhs": "w**2/r",
+   "assume_positive": true,
+   "expect": "not_equal",
+   "tolerance": 0
+  }
+ ],
+ "not_sourced": [],
+ "job_id": "KEY-3002-P-MEC-02"
+}

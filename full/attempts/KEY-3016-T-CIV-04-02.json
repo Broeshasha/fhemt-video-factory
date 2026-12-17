@@ -1,0 +1,474 @@
+{
+ "id": "KEY-3016-T-CIV-04-02",
+ "job": {
+  "id": "KEY-3016-T-CIV-04-02",
+  "kind": "key_idea",
+  "subject": "tech",
+  "batch": "tm/civ_ch04",
+  "module": "3016",
+  "chapter": "chapter_04",
+  "also_modules": [],
+  "skill": "T-CIV-04-02",
+  "bac_count": 0,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "معادلات T(x) و Mf(x) في الانحناء البسيط",
+   "en": "T(x) and Mf(x) equations in simple bending"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "T(x) = ?"
+    },
+    {
+     "name": "to",
+     "value": "T(x) = 20 - 10x"
+    },
+    {
+     "name": "accent",
+     "value": "-10x"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَكْتُبُ مُعَادَلَةَ الجُهْدِ القَاطِعِ لِرَافِدَةٍ؟",
+   "voice_en": "How do we write the shear force equation of a beam?",
+   "caption_ar": "كيف نكتب T(x)؟",
+   "caption_en": "How do we write T(x)?",
+   "source_ids": [
+    "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-02"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3016/chapter_04/svg/civ_ch04_cut.svg"
+     },
+     {
+      "name": "labels",
+      "value": "المقطع || قوى اليسار"
+     },
+     {
+      "name": "accent_label",
+      "value": "قوى اليسار"
+     }
+    ],
+    "voice_ar": "قَسِّمُوا الرَّافِدَةَ إِلَى مَقَاطِعَ عِنْدَ كُلِّ تَغَيُّرٍ فِي الحُمُولَةِ. ثُمَّ اِقْطَعُوا، وَانْظُرُوا إِلَى قُوَى اليَسَارِ.",
+    "voice_en": "Split the beam into segments at each change of loading. Then cut, and look at the forces on the left.",
+    "caption_ar": "مقطع جديد عند كل تغير",
+    "caption_en": "A new segment at each change",
+    "source_ids": [
+     "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-02",
+     "tm/brain/misconceptions/tech.json#MC-TECH-0010"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "مثال محلول"
+     },
+     {
+      "name": "question",
+      "value": "رافدة 4 m على مسندين، q = 10 kN/m على كامل الطول. اكتب T(x) و Mf(x)."
+     }
+    ],
+    "voice_ar": "لِنَأْخُذْ مِثَالًا: رَافِدَةٌ طُولُهَا أَرْبَعَةُ أَمْتَارٍ عَلَى مُسْنَدَيْنِ، وَحُمُولَتُهَا عَشَرَةُ كِيلُو نِيُوتِنٍ لِكُلِّ مِتْرٍ عَلَى كَامِلِ الطُّولِ.",
+    "voice_en": "Let's take an example: a beam 4 metres long on two supports, with a load of 10 kilonewtons per metre over the whole length.",
+    "caption_ar": "رافدة 4 m و q = 10 kN/m",
+    "caption_en": "4 m beam, q = 10 kN/m",
+    "source_ids": [
+     "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-02"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "V_A = V_B"
+     },
+     {
+      "name": "to",
+      "value": "V_A = V_B = 20 \\ \\mathrm{kN}"
+     },
+     {
+      "name": "accent",
+      "value": "20 \\ \\mathrm{kN}"
+     }
+    ],
+    "voice_ar": "رَدَّا الفِعْلِ عِنْدَ المُسْنَدَيْنِ مُتَسَاوِيَانِ، وَكُلٌّ مِنْهُمَا يُسَاوِي عِشْرِينَ كِيلُو نِيُوتِنٍ.",
+    "voice_en": "The two support reactions are equal, and each equals twenty kilonewtons.",
+    "caption_ar": "ردا الفعل متساويان",
+    "caption_en": "The reactions are equal",
+    "source_ids": [
+     "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-02"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "T(x) = 20 - 10x"
+     },
+     {
+      "name": "term",
+      "value": "10x"
+     },
+     {
+      "name": "direction",
+      "value": "down"
+     },
+     {
+      "name": "result",
+      "value": "T(x) = 20 - 10x"
+     }
+    ],
+    "voice_ar": "ثُمَّ نَكْتُبُ الجُهْدَ القَاطِعَ: عِشْرُونَ نَاقِصُ عَشَرَةٍ فِي إِكْس. القُوَّةُ الصَّاعِدَةُ مُوجَبَةٌ وَالنَّازِلَةُ سَالِبَةٌ.",
+    "voice_en": "Then we write the shear force: twenty minus ten x. An upward force is positive and a downward one is negative.",
+    "caption_ar": "T(x) = 20 − 10x",
+    "caption_en": "T(x) = 20 − 10x",
+    "source_ids": [
+     "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-02"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "النازلة موجبة: T(x) = 20 + 10x"
+     },
+     {
+      "name": "right",
+      "value": "النازلة سالبة: T(x) = 20 - 10x"
+     },
+     {
+      "name": "cross_out",
+      "value": "T(x) = 20 + 10x"
+     },
+     {
+      "name": "fix",
+      "value": "T(x) = 20 - 10x"
+     }
+    ],
+    "voice_ar": "اِنْتَبِهُوا لِفَخٍّ كَلَاسِيكِيٍّ: عَدُّ القُوَّةِ النَّازِلَةِ مُوجَبَةً. الصَّحِيحُ أَنَّ النَّازِلَةَ سَالِبَةٌ.",
+    "voice_en": "Watch out for a classic trap: counting the downward force as positive. The correct way is that the downward force is negative.",
+    "caption_ar": "النازلة سالبة",
+    "caption_en": "Downward is negative",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0008"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "M_f(x) = 20x - 10 \\cdot x \\cdot \\frac{x}{2}"
+     },
+     {
+      "name": "to",
+      "value": "M_f(x) = 20x - 5x^{2}"
+     },
+     {
+      "name": "accent",
+      "value": "5x^{2}"
+     }
+    ],
+    "voice_ar": "وَالآنَ العَزْمُ: مُحَصِّلَةُ الحُمُولَةِ المُوَزَّعَةِ عَشَرَةٌ فِي إِكْس، وَذِرَاعُهَا إِكْس عَلَى اثْنَيْنِ. فَنَجِدُ عِشْرِينَ إِكْس نَاقِصَ خَمْسَةِ إِكْس تَرْبِيع.",
+    "voice_en": "Now the moment: the resultant of the distributed load is ten x, and its arm is x over two. So we get twenty x minus five x squared.",
+    "caption_ar": "Mf(x) = 20x − 5x²",
+    "caption_en": "Mf(x) = 20x − 5x²",
+    "source_ids": [
+     "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "الذراع = x"
+     },
+     {
+      "name": "right",
+      "value": "الذراع = x/2"
+     },
+     {
+      "name": "cross_out",
+      "value": "الذراع = x"
+     },
+     {
+      "name": "fix",
+      "value": "x/2"
+     }
+    ],
+    "voice_ar": "وَفَخٌّ آخَرُ: أَخْذُ الذِّرَاعِ إِكْس. المُحَصِّلَةُ تُطَبَّقُ فِي مُنْتَصَفِ الطُّولِ، فَالذِّرَاعُ إِكْس عَلَى اثْنَيْنِ.",
+    "voice_en": "Another trap: taking the arm as x. The resultant acts at mid-length, so the arm is x over two.",
+    "caption_ar": "الذراع x/2 وليس x",
+    "caption_en": "Arm is x/2, not x",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0009"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "بكالوريا 2022 - تقني رياضي (هندسة مدنية) - الموضوع الأول"
+     },
+     {
+      "name": "question",
+      "value": "اكتب معادلات الجهد القاطع T(x) وعزم الانحناء Mf(x) على طول الرّافدة."
+     }
+    ],
+    "voice_ar": "هَذَا هُوَ السُّؤَالُ الثَّانِي مِنَ النَّشَاطِ الأَوَّلِ فِي البَكَالُورْيَا لِسَنَةِ أَلْفَيْنِ وَاثْنَتَيْنِ وَعِشْرِينَ.",
+    "voice_en": "This is the second question of activity one in the 2022 Baccalaureate.",
+    "caption_ar": "بكالوريا 2022، النشاط الأول",
+    "caption_en": "Bac 2022, activity 1",
+    "source_ids": [
+     "tm/out/3016/chapter_04/practice.json#p_r01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "كتابة T(x) و Mf(x)"
+     },
+     {
+      "name": "points",
+      "value": "3"
+     }
+    ],
+    "voice_ar": "خُصِّصَتْ لِهَذَا الجُزْءِ ثَلَاثُ نِقَاطٍ. وَالتَّصْحِيحُ الرَّسْمِيُّ يَفْتَحُ مَقْطَعًا جَدِيدًا عِنْدَ كُلِّ تَغَيُّرٍ فِي الحُمُولَةِ.",
+    "voice_en": "Three points are given to this part. The official key opens a new segment at each change of loading.",
+    "caption_ar": "ثلاث نقاط في هذا الجزء",
+    "caption_en": "Three points for this part",
+    "source_ids": [
+     "tm/out/3016/chapter_04/practice.json#p_r01",
+     "tm/brain/misconceptions/tech.json#MC-TECH-0010"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3016/chapter_04/source.json#chapter.title",
+   "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-02",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0008",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0009",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0010",
+   "tm/out/3016/chapter_04/practice.json#p_r01"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Each reaction is half of the total load 10 kN/m x 4 m, i.e. 20 kN",
+    "lhs": "Rational(10*4,2)",
+    "rhs": "20",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "T(x) = 20 - 10x (resultant q·x = 10x downward)",
+    "lhs": "20 - 10*x",
+    "rhs": "Integer(20) - 10*x",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Counting the downward load as positive (20 + 10x) is NOT the same as the correct T(x)",
+    "lhs": "20 + 10*x",
+    "rhs": "20 - 10*x",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Mf(x) = 20x - 10·x·x/2 = 20x - 5x²",
+    "lhs": "20*x - 10*x*(x/2)",
+    "rhs": "20*x - 5*x**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Using arm x instead of x/2 (20x - 10x·x) is NOT the correct Mf(x)",
+    "lhs": "20*x - 10*x*x",
+    "rhs": "20*x - 5*x**2",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The reactions 20 kN = 10 x 4 / 2 derivation is arithmetic only; the pack just states VA = VB = 20 kN.",
+   "The wrong version T(x) = 20 + 10x is an illustration built from the registry mistake MC-TECH-0008, not a quoted student answer.",
+   "The labels of the cut figure (المقطع، قوى اليسار) are generic; the figure content itself is not described in the pack."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 8 bac_paper.exam_sheet.header 56 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 142,
+  "est_seconds": 62,
+  "declared_seconds": 73,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Each reaction is half of the total load 10 kN/m x 4 m, i.e. 20 kN",
+    "lhs": "Rational(10*4,2)",
+    "rhs": "20",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "20",
+     "rhs": "20"
+    }
+   },
+   {
+    "claim_en": "T(x) = 20 - 10x (resultant q·x = 10x downward)",
+    "lhs": "20 - 10*x",
+    "rhs": "Integer(20) - 10*x",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "20 - 10*x",
+     "rhs": "20 - 10*x"
+    }
+   },
+   {
+    "claim_en": "Counting the downward load as positive (20 + 10x) is NOT the same as the correct T(x)",
+    "lhs": "20 + 10*x",
+    "rhs": "20 - 10*x",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "10*x + 20",
+     "rhs": "20 - 10*x"
+    }
+   },
+   {
+    "claim_en": "Mf(x) = 20x - 10·x·x/2 = 20x - 5x²",
+    "lhs": "20*x - 10*x*(x/2)",
+    "rhs": "20*x - 5*x**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-5*x**2 + 20*x",
+     "rhs": "-5*x**2 + 20*x"
+    }
+   },
+   {
+    "claim_en": "Using arm x instead of x/2 (20x - 10x·x) is NOT the correct Mf(x)",
+    "lhs": "20*x - 10*x*x",
+    "rhs": "20*x - 5*x**2",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "-10*x**2 + 20*x",
+     "rhs": "-5*x**2 + 20*x"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 8691,
+  "output_tokens": 12472,
+  "output_tokens_details": {
+   "thinking_tokens": 7825
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.071703,
+ "batch_price": true,
+ "fails": []
+}

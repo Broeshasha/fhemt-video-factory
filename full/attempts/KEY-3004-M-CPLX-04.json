@@ -1,0 +1,603 @@
+{
+ "id": "KEY-3004-M-CPLX-04",
+ "job": {
+  "id": "KEY-3004-M-CPLX-04",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_cplx",
+  "module": "3004",
+  "chapter": "chapter_08",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-CPLX-04",
+  "bac_count": 29,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "المعادلات في ℂ عندما يكون Δ سالبا",
+   "en": "Equations in ℂ when Δ is negative"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "z^2 - 4z + 13 = 0"
+    },
+    {
+     "name": "to",
+     "value": "z = 2 \\pm 3i"
+    },
+    {
+     "name": "accent",
+     "value": "2 \\pm 3i"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَحُلُّ مُعَادَلَةً دِلْتَاهَا سَالِبَةٌ؟",
+   "voice_en": "How do we solve an equation whose delta is negative?",
+   "caption_ar": "كيف نحل معادلة Δ سالب؟",
+   "caption_en": "How do we solve an equation with negative Δ?",
+   "source_ids": [
+    "v2/brain/math_cplx.json#skill_cards/M-CPLX-04"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3004/chapter_08/svg/fig_02_conjugate.svg"
+     },
+     {
+      "name": "labels",
+      "value": "حل || الحل المرافق"
+     },
+     {
+      "name": "accent_label",
+      "value": "الحل المرافق"
+     }
+    ],
+    "voice_ar": "إِذَا كَانَتِ المُعَامِلَاتُ حَقِيقِيَّةً وَكَانَ دِلْتَا سَالِبًا، فَلِلْمُعَادَلَةِ حَلَّانِ مُتَرَافِقَانِ.",
+    "voice_en": "If the coefficients are real and delta is negative, the equation has two conjugate solutions.",
+    "caption_ar": "حلان مترافقان",
+    "caption_en": "Two conjugate solutions",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-04",
+     "v2/brain/misconceptions/math.json#MC-MATH-251"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\Delta < 0"
+     },
+     {
+      "name": "to",
+      "value": "z = \\frac{-b \\pm i\\sqrt{-\\Delta}}{2a}"
+     },
+     {
+      "name": "accent",
+      "value": "i\\sqrt{-\\Delta}"
+     }
+    ],
+    "voice_ar": "الحَلَّانِ: سَالِبُ بِي زَائِدًا أَوْ نَاقِصًا إِي جَذْرِ سَالِبِ دِلْتَا، عَلَى اثْنَيْنِ أَ.",
+    "voice_en": "The two solutions: minus b plus or minus i times the square root of minus delta, over two a.",
+    "caption_ar": "الصيغة عندما Δ < 0",
+    "caption_en": "The formula when Δ < 0",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-04"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\Delta = 16 - 52"
+     },
+     {
+      "name": "cancel",
+      "value": "16 || 52"
+     },
+     {
+      "name": "result",
+      "value": "\\Delta = -36 = (6i)^2"
+     }
+    ],
+    "voice_ar": "فِي مِثَالِنَا، دِلْتَا يُسَاوِي سِتَّةَ عَشَرَ نَاقِصَ اثْنَيْنِ وَخَمْسِينَ، أَيْ سَالِبَ سِتَّةٍ وَثَلَاثِينَ، وَهُوَ تَرْبِيعُ سِتَّةِ إِي.",
+    "voice_en": "In our example, delta equals sixteen minus fifty-two, that is minus thirty-six, which is the square of six i.",
+    "caption_ar": "Δ = −36 = (6i)²",
+    "caption_en": "Δ = −36 = (6i)²",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "z = \\frac{4 \\pm 6i}{2}"
+     },
+     {
+      "name": "to",
+      "value": "z = 2 \\pm 3i"
+     },
+     {
+      "name": "accent",
+      "value": "2 \\pm 3i"
+     }
+    ],
+    "voice_ar": "إِذَنْ زِدْ يُسَاوِي أَرْبَعَةً زَائِدًا أَوْ نَاقِصًا سِتَّةَ إِي، عَلَى اثْنَيْنِ. أَيِ اثْنَانِ زَائِدًا أَوْ نَاقِصًا ثَلَاثَةَ إِي.",
+    "voice_en": "So z equals four plus or minus six i, over two. That is two plus or minus three i.",
+    "caption_ar": "الحلان: 2 + 3i و 2 − 3i",
+    "caption_en": "Solutions: 2 + 3i and 2 − 3i",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نأخذ √Δ وننسى i"
+     },
+     {
+      "name": "right",
+      "value": "نأخذ i√(−Δ)"
+     },
+     {
+      "name": "cross_out",
+      "value": "√Δ"
+     },
+     {
+      "name": "fix",
+      "value": "i√(−Δ)"
+     }
+    ],
+    "voice_ar": "لَاحِظُوا خَطَأً شَائِعًا: أَخْذَ جَذْرِ دِلْتَا بَدَلَ جَذْرِ سَالِبِ دِلْتَا، وَنِسْيَانَ إِي. الصَّحِيحُ: إِي جَذْرُ سَالِبِ دِلْتَا.",
+    "voice_en": "Notice a common mistake: taking the root of delta instead of the root of minus delta, and forgetting i. The right way: i times the root of minus delta.",
+    "caption_ar": "خطأ شائع: نسيان i",
+    "caption_en": "Common mistake: forgetting i",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-248"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2016 - علوم تجريبية - الموضوع الأول"
+     },
+     {
+      "name": "question",
+      "value": "حل في ℂ المعادلة P(z) = 0 حيث P(z) = z³ − 24√3 ."
+     }
+    ],
+    "voice_ar": "هَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، العُلُومُ التَّجْرِيبِيَّةُ، سَنَةَ أَلْفَيْنِ وَسِتَّةَ عَشَرَ، التَّمْرِينُ الأَوَّلُ، السُّؤَالُ: وَاحِدٌ، جِيمْ.",
+    "voice_en": "This is a real bac question, Experimental Sciences, 2016, Exercise 1, Question 1c.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "v2/out/3004/chapter_08/practice.json#p_02"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "z^2 + 2\\sqrt{3}z + 12 = 0"
+     },
+     {
+      "name": "to",
+      "value": "\\Delta = 12 - 48 = -36 = (6i)^2"
+     },
+     {
+      "name": "accent",
+      "value": "(6i)^2"
+     }
+    ],
+    "voice_ar": "فِي الحَلِّ نَصِلُ إِلَى مُعَادَلَةٍ دِلْتَاهَا: اثْنَا عَشَرَ نَاقِصَ ثَمَانِيَةً وَأَرْبَعِينَ، أَيْ سَالِبُ سِتَّةٍ وَثَلَاثِينَ.",
+    "voice_en": "In the solution we reach an equation whose delta is twelve minus forty-eight, that is minus thirty-six.",
+    "caption_ar": "Δ = 12 − 48 = −36",
+    "caption_en": "Δ = 12 − 48 = −36",
+    "source_ids": [
+     "v2/out/3004/chapter_08/practice.json#p_02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "z = \\frac{-2\\sqrt{3} \\pm 6i}{2}"
+     },
+     {
+      "name": "cancel",
+      "value": "\\frac{-2\\sqrt{3} \\pm 6i}{2}"
+     },
+     {
+      "name": "result",
+      "value": "z = -\\sqrt{3} \\pm 3i"
+     }
+    ],
+    "voice_ar": "ثُمَّ زِدْ يُسَاوِي سَالِبَ جَذْرِ ثَلَاثَةٍ زَائِدًا أَوْ نَاقِصًا ثَلَاثَةَ إِي. فَتَكُونُ الحُلُولُ ثَلَاثَةً مَعَ اثْنَيْنِ جَذْرِ ثَلَاثَةٍ.",
+    "voice_en": "Then z equals minus root three plus or minus three i. So there are three solutions, together with two root three.",
+    "caption_ar": "S = {2√3 ; −√3 ± 3i}",
+    "caption_en": "S = {2√3 ; −√3 ± 3i}",
+    "source_ids": [
+     "v2/out/3004/chapter_08/practice.json#p_02"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال 1جـ"
+     },
+     {
+      "name": "points",
+      "value": "0.75"
+     }
+    ],
+    "voice_ar": "هَذَا الجُزْءُ قِيمَتُهُ صِفْرٌ فَاصِلٌ خَمْسَةٌ وَسَبْعُونَ نُقْطَةً.",
+    "voice_en": "This part is worth zero point seventy-five points.",
+    "caption_ar": "0.75 نقطة",
+    "caption_en": "0.75 points",
+    "source_ids": [
+     "v2/out/3004/chapter_08/practice.json#p_02"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "v2/brain/math_cplx.json#skill_cards/M-CPLX-04"
+   ]
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_08/source.json#chapter.title",
+   "v2/brain/math_cplx.json#skill_cards/M-CPLX-04",
+   "v2/brain/misconceptions/math.json#MC-MATH-248",
+   "v2/brain/misconceptions/math.json#MC-MATH-251",
+   "v2/out/3004/chapter_08/practice.json#p_02"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Delta of z^2 - 4z + 13: 16 - 52 = -36",
+    "lhs": "16 - 52",
+    "rhs": "-36",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Delta = b^2 - 4ac for z^2 - 4z + 13 equals -36",
+    "lhs": "(-4)**2 - 4*1*13",
+    "rhs": "-36",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "z^2 - 4z + 13 = (z-2)^2 + 9, so the roots are 2 plus or minus 3i",
+    "lhs": "(x-2)**2 + 9",
+    "rhs": "x**2 - 4*x + 13",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Real part 4/2 = 2",
+    "lhs": "4/2",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Imaginary part 6/2 = 3",
+    "lhs": "6/2",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Delta for z^2 + 2 sqrt(3) z + 12 equals 12 - 48 = -36",
+    "lhs": "(2*sqrt(3))**2 - 4*1*12",
+    "rhs": "-36",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "12 - 48 = -36",
+    "lhs": "12 - 48",
+    "rhs": "-36",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Real part of (-2 sqrt(3) +- 6i)/2 is -sqrt(3)",
+    "lhs": "-2*sqrt(3)/2",
+    "rhs": "-sqrt(3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Imaginary part 6/2 = 3 in the bac solution",
+    "lhs": "6/2",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "z^2 + 2 sqrt(3) z + 12 = (z + sqrt(3))^2 + 9",
+    "lhs": "(x + sqrt(3))**2 + 9",
+    "rhs": "x**2 + 2*sqrt(3)*x + 12",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "z^3 - 24 sqrt(3) = (z - 2 sqrt(3))(z^2 + 2 sqrt(3) z + 12)",
+    "lhs": "(x - 2*sqrt(3))*(x**2 + 2*sqrt(3)*x + 12)",
+    "rhs": "x**3 - 24*sqrt(3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The labels on the conjugate figure (fig_02_conjugate) are generic and not taken from the pack's figure description.",
+   "The bac-index count (29 scored questions, 16 years) was left out to keep the video within the target length."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 6 bac_paper.exam_sheet.header 46 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 144,
+  "est_seconds": 63,
+  "declared_seconds": 69,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Delta of z^2 - 4z + 13: 16 - 52 = -36",
+    "lhs": "16 - 52",
+    "rhs": "-36",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-36",
+     "rhs": "-36"
+    }
+   },
+   {
+    "claim_en": "Delta = b^2 - 4ac for z^2 - 4z + 13 equals -36",
+    "lhs": "(-4)**2 - 4*1*13",
+    "rhs": "-36",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-36",
+     "rhs": "-36"
+    }
+   },
+   {
+    "claim_en": "z^2 - 4z + 13 = (z-2)^2 + 9, so the roots are 2 plus or minus 3i",
+    "lhs": "(x-2)**2 + 9",
+    "rhs": "x**2 - 4*x + 13",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(x - 2)**2 + 9",
+     "rhs": "x**2 - 4*x + 13"
+    }
+   },
+   {
+    "claim_en": "Real part 4/2 = 2",
+    "lhs": "4/2",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "Imaginary part 6/2 = 3",
+    "lhs": "6/2",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3",
+     "rhs": "3"
+    }
+   },
+   {
+    "claim_en": "Delta for z^2 + 2 sqrt(3) z + 12 equals 12 - 48 = -36",
+    "lhs": "(2*sqrt(3))**2 - 4*1*12",
+    "rhs": "-36",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-36",
+     "rhs": "-36"
+    }
+   },
+   {
+    "claim_en": "12 - 48 = -36",
+    "lhs": "12 - 48",
+    "rhs": "-36",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-36",
+     "rhs": "-36"
+    }
+   },
+   {
+    "claim_en": "Real part of (-2 sqrt(3) +- 6i)/2 is -sqrt(3)",
+    "lhs": "-2*sqrt(3)/2",
+    "rhs": "-sqrt(3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-sqrt(3)",
+     "rhs": "-sqrt(3)"
+    }
+   },
+   {
+    "claim_en": "Imaginary part 6/2 = 3 in the bac solution",
+    "lhs": "6/2",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3",
+     "rhs": "3"
+    }
+   },
+   {
+    "claim_en": "z^2 + 2 sqrt(3) z + 12 = (z + sqrt(3))^2 + 9",
+    "lhs": "(x + sqrt(3))**2 + 9",
+    "rhs": "x**2 + 2*sqrt(3)*x + 12",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(x + sqrt(3))**2 + 9",
+     "rhs": "x**2 + 2*sqrt(3)*x + 12"
+    }
+   },
+   {
+    "claim_en": "z^3 - 24 sqrt(3) = (z - 2 sqrt(3))(z^2 + 2 sqrt(3) z + 12)",
+    "lhs": "(x - 2*sqrt(3))*(x**2 + 2*sqrt(3)*x + 12)",
+    "rhs": "x**3 - 24*sqrt(3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(x - 2*sqrt(3))*(x**2 + 2*sqrt(3)*x + 12)",
+     "rhs": "x**3 - 24*sqrt(3)"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4098,
+  "output_tokens": 21173,
+  "output_tokens_details": {
+   "thinking_tokens": 16186
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.110615,
+ "batch_price": true,
+ "fails": []
+}

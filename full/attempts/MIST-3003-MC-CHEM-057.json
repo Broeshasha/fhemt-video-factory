@@ -1,0 +1,327 @@
+{
+ "id": "MIST-3003-MC-CHEM-057",
+ "job": {
+  "id": "MIST-3003-MC-CHEM-057",
+  "kind": "mistake",
+  "subject": "chem",
+  "batch": "v2/chem_ch02",
+  "module": "3003",
+  "chapter": "chapter_02",
+  "also_modules": [
+   "3013"
+  ],
+  "misconception": "MC-CHEM-057",
+  "quiz_options_using_it": 9,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: اختيار الكاشف الملون",
+   "en": "Common mistake: choosing the coloured indicator"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\mathrm{pH}_E = 8{,}7"
+    },
+    {
+     "name": "to",
+     "value": "\\mathrm{pH}_E = 8{,}7 \\;\\; ?"
+    },
+    {
+     "name": "accent",
+     "value": "?"
+    }
+   ],
+   "voice_ar": "بِي إِتْش التَّكَافُؤِ ثَمَانِيَةٌ فَاصِل سَبْعَةٌ. أَيُّ كَاشِفٍ يُنَاسِبُ؟",
+   "voice_en": "The pH at equivalence is 8.7. Which indicator suits?",
+   "caption_ar": "أي كاشف يناسب؟",
+   "caption_en": "Which indicator suits?",
+   "source_ids": [
+    "v2/out/3003/chapter_02/extras.json#q_016"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "حمض ضعيف || أساس ضعيف || لونان مختلفان"
+     },
+     {
+      "name": "accent",
+      "value": "لونان مختلفان"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "الكَاشِفُ المُلَوَّنُ ثُنَائِيَّةُ حَمْضٍ ضَعِيفٍ وَأَسَاسٍ ضَعِيفٍ، لِفَرْدَيْهَا لَوْنَانِ مُخْتَلِفَانِ.",
+    "voice_en": "A coloured indicator is a weak acid / weak base couple; its two forms have two different colours.",
+    "caption_ar": "الكاشف: ثنائية بلونين",
+    "caption_en": "Indicator: a couple with two colours",
+    "source_ids": [
+     "v2/brain/chem_ch02.json#skill_cards/C-EQ-11"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "اختيار أحمر الميثيل (4,2-6,2)"
+     },
+     {
+      "name": "right",
+      "value": "اختيار الفينول فتاليين (8,2-10)"
+     },
+     {
+      "name": "cross_out",
+      "value": "أحمر الميثيل (4,2-6,2)"
+     },
+     {
+      "name": "fix",
+      "value": "الفينول فتاليين (8,2-10)"
+     }
+    ],
+    "voice_ar": "الخَطَأُ الشَّائِعُ: اخْتِيَارُ كَاشِفٍ لَا يَحْوِي مَجَالُهُ بِي إِتْش نُقْطَةِ التَّكَافُؤِ، كَأَحْمَرِ المِيثِيلِ هُنَا.",
+    "voice_en": "The common mistake: choosing an indicator whose range does not contain the pH at equivalence, like methyl red here.",
+    "caption_ar": "خطأ شائع في اختيار الكاشف",
+    "caption_en": "A common mistake when choosing the indicator",
+    "source_ids": [
+     "v2/brain/misconceptions/chem.json#MC-CHEM-057",
+     "v2/out/3003/chapter_02/extras.json#q_016"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\mathrm{pH}_E = 8{,}7"
+     },
+     {
+      "name": "to",
+      "value": "8{,}2 \\le 8{,}7 \\le 10"
+     },
+     {
+      "name": "accent",
+      "value": "8{,}7"
+     }
+    ],
+    "voice_ar": "القَاعِدَةُ: مَجَالُ الكَاشِفِ يَحْوِي بِي إِتْش نُقْطَةِ التَّكَافُؤِ. ثَمَانِيَةٌ فَاصِل سَبْعَةٌ بَيْنَ ثَمَانِيَةٍ فَاصِل اثْنَيْنِ وَعَشَرَةٍ.",
+    "voice_en": "The rule: the indicator's range contains the pH at equivalence. 8.7 lies between 8.2 and 10.",
+    "caption_ar": "المجال يحوي pH التكافؤ",
+    "caption_en": "The range contains the equivalence pH",
+    "source_ids": [
+     "v2/brain/chem_ch02.json#skill_cards/C-EQ-11",
+     "v2/out/3003/chapter_02/extras.json#q_016"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "أحمر الميثيل: 4,2 - 6,2 || 8,7 خارج المجال || الفينول فتاليين"
+     },
+     {
+      "name": "accent",
+      "value": "الفينول فتاليين"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "أَحْمَرُ المِيثِيلِ مَجَالُهُ مِنْ أَرْبَعَةٍ فَاصِل اثْنَيْنِ إِلَى سِتَّةٍ فَاصِل اثْنَيْنِ، وَثَمَانِيَةٌ فَاصِل سَبْعَةٌ خَارِجَهُ. إِذًا الجَوَابُ: الفِينُولْ فْتَالِيين.",
+    "voice_en": "Methyl red's range is 4.2 to 6.2, and 8.7 is outside it. So the answer: phenolphthalein.",
+    "caption_ar": "الجواب: الفينول فتاليين",
+    "caption_en": "Answer: phenolphthalein",
+    "source_ids": [
+     "v2/brain/chem_ch02.json#skill_cards/C-EQ-11"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت لأخطاء أخرى"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِمَزِيدٍ مِنَ الأَخْطَاءِ الشَّائِعَةِ.",
+   "voice_en": "Follow Fhemt for more common mistakes.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3003/chapter_02/source.json#chapter.title",
+   "v2/brain/misconceptions/chem.json#MC-CHEM-057",
+   "v2/brain/chem_ch02.json#skill_cards/C-EQ-11",
+   "v2/out/3003/chapter_02/extras.json#q_016"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "pH_E = 8,7 equals the decimal 8.7",
+    "lhs": "Rational(87,10)",
+    "rhs": "Float(8.7)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.0001
+   },
+   {
+    "claim_en": "8.7 is 0.5 above the lower bound 8.2 (so 8.2 < 8.7)",
+    "lhs": "Rational(87,10)-Rational(82,10)",
+    "rhs": "Rational(1,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "10 is 1.3 above 8.7 (so 8.7 < 10)",
+    "lhs": "Integer(10)-Rational(87,10)",
+    "rhs": "Rational(13,10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "8.7 is not the upper bound 6.2 of methyl red, so it is outside 4.2-6.2",
+    "lhs": "Rational(87,10)",
+    "rhs": "Rational(62,10)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The spoken reading of pH as «بِي إِتْش» is not in the pronunciation file; needs native check."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 74,
+  "est_seconds": 32,
+  "declared_seconds": 36,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "pH_E = 8,7 equals the decimal 8.7",
+    "lhs": "Rational(87,10)",
+    "rhs": "Float(8.7)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.0001,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.0001 (|diff| = 0)",
+     "lhs": "87/10",
+     "rhs": "8.70000000000000"
+    }
+   },
+   {
+    "claim_en": "8.7 is 0.5 above the lower bound 8.2 (so 8.2 < 8.7)",
+    "lhs": "Rational(87,10)-Rational(82,10)",
+    "rhs": "Rational(1,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/2",
+     "rhs": "1/2"
+    }
+   },
+   {
+    "claim_en": "10 is 1.3 above 8.7 (so 8.7 < 10)",
+    "lhs": "Integer(10)-Rational(87,10)",
+    "rhs": "Rational(13,10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "13/10",
+     "rhs": "13/10"
+    }
+   },
+   {
+    "claim_en": "8.7 is not the upper bound 6.2 of methyl red, so it is outside 4.2-6.2",
+    "lhs": "Rational(87,10)",
+    "rhs": "Rational(62,10)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 2.5)",
+     "lhs": "87/10",
+     "rhs": "31/5"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3691,
+  "output_tokens": 8935,
+  "output_tokens_details": {
+   "thinking_tokens": 6231
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.049018,
+ "batch_price": true,
+ "fails": []
+}

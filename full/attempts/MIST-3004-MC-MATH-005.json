@@ -1,0 +1,418 @@
+{
+ "id": "MIST-3004-MC-MATH-005",
+ "job": {
+  "id": "MIST-3004-MC-MATH-005",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "v2/math_ch02",
+  "module": "3004",
+  "chapter": "chapter_02",
+  "also_modules": [
+   "3014"
+  ],
+  "misconception": "MC-MATH-005",
+  "quiz_options_using_it": 10,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع في الدالة الأسية",
+   "en": "A common mistake with the exponential function"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "e^{0}"
+    },
+    {
+     "name": "to",
+     "value": "1"
+    },
+    {
+     "name": "accent",
+     "value": "1"
+    }
+   ],
+   "voice_ar": "هَلْ إِ أُسْ صِفْرٍ يُسَاوِي صِفْرًا؟",
+   "voice_en": "Does e to the power zero equal zero?",
+   "caption_ar": "كم يساوي e⁰؟",
+   "caption_en": "What does e⁰ equal?",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-005"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "e⁰ = 0"
+     },
+     {
+      "name": "right",
+      "value": "e⁰ = 1"
+     },
+     {
+      "name": "cross_out",
+      "value": "= 0"
+     },
+     {
+      "name": "fix",
+      "value": "= 1"
+     }
+    ],
+    "voice_ar": "هَذَا خَطَأٌ شَائِعٌ: ظَنُّ أَنَّ إِ أُسْ صِفْرٍ يُسَاوِي صِفْرًا، أَوْ يُسَاوِي إِ.",
+    "voice_en": "This is a common mistake: thinking that e to the power zero equals zero, or equals e.",
+    "caption_ar": "خطأ شائع",
+    "caption_en": "A common mistake",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-005"
+    ]
+   },
+   {
+    "seconds": 4,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "e⁰ = 1 || دائما"
+     },
+     {
+      "name": "accent",
+      "value": "e⁰ = 1"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "الصَّحِيحُ: إِ أُسْ صِفْرٍ يُسَاوِي وَاحِدًا دَائِمًا.",
+    "voice_en": "The right answer: e to the power zero always equals one.",
+    "caption_ar": "e⁰ = 1 دائما",
+    "caption_en": "e⁰ = 1 always",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-005",
+     "v2/out/3004/chapter_02/extras.json#q_e01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "e^{-a} \\times e^{a}"
+     },
+     {
+      "name": "to",
+      "value": "e^{-a+a} = e^{0} = 1"
+     },
+     {
+      "name": "accent",
+      "value": "e^{0} = 1"
+     }
+    ],
+    "voice_ar": "لِنَتَأَكَّدْ: إِ أُسْ نَاقِصِ أَ ضَرْبُ إِ أُسْ أَ، نَجْمَعُ الأُسُسَ فَنَجِدُ إِ أُسْ صِفْرٍ، أَيْ وَاحِدًا.",
+    "voice_en": "Let's check: e to the minus a times e to the a. We add the exponents and get e to the zero, which is one.",
+    "caption_ar": "نجمع الأسس فنجد 1",
+    "caption_en": "Add the exponents and get 1",
+    "source_ids": [
+     "v2/out/3004/chapter_02/extras.json#q_001",
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-01"
+    ]
+   },
+   {
+    "seconds": 4,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "e¹ = e || e⁰ = 1"
+     },
+     {
+      "name": "accent",
+      "value": "e¹ = e"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "وَتَذَكَّرُوا أَيْضًا: إِ أُسْ وَاحِدٍ يُسَاوِي إِ.",
+    "voice_en": "And remember also: e to the power one equals e.",
+    "caption_ar": "e¹ = e",
+    "caption_en": "e¹ = e",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-005"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\frac{e^{x+1}}{e^{x}}"
+     },
+     {
+      "name": "to",
+      "value": "e^{x+1-x} = e^{1} = e"
+     },
+     {
+      "name": "accent",
+      "value": "e^{1} = e"
+     }
+    ],
+    "voice_ar": "فِي مِثَالِنَا: نَطْرَحُ الأُسُسَ، إِكْس زَائِدُ وَاحِدٍ نَاقِصُ إِكْس، فَالنَّاتِجُ إِ أُسْ وَاحِدٍ، أَيْ إِ.",
+    "voice_en": "In our example: we subtract the exponents, x plus one minus x, so the result is e to the power one, that is e.",
+    "caption_ar": "نطرح الأسس فنجد e",
+    "caption_en": "Subtract the exponents and get e",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-01"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِتَتَعَلَّمُوا أَكْثَرَ.",
+   "voice_en": "Follow Fhemt to learn more.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/brain/misconceptions/math.json#MC-MATH-005",
+   "v2/brain/math_ch02.json#skill_cards/M-EXP-01",
+   "v2/out/3004/chapter_02/extras.json#q_e01",
+   "v2/out/3004/chapter_02/extras.json#q_001"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "e^0 = 1",
+    "lhs": "exp(0)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong claim e^0 = 0 is false",
+    "lhs": "exp(0)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong claim e^0 = e is false",
+    "lhs": "exp(0)",
+    "rhs": "E",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "e^1 = e",
+    "lhs": "exp(1)",
+    "rhs": "E",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "e^{-a} times e^{a} = 1",
+    "lhs": "exp(-a)*exp(a)",
+    "rhs": "1",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "e^{x+1} / e^{x} = e",
+    "lhs": "exp(x+1)/exp(x)",
+    "rhs": "E",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(e^{2x} times e^{1-x}) / e^{x} = e",
+    "lhs": "exp(2*x)*exp(1-x)/exp(x)",
+    "rhs": "E",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count for M-EXP-01 (only 1 question) was left out on purpose."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 69,
+  "est_seconds": 30,
+  "declared_seconds": 39,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "e^0 = 1",
+    "lhs": "exp(0)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "The wrong claim e^0 = 0 is false",
+    "lhs": "exp(0)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 1)",
+     "lhs": "1",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "The wrong claim e^0 = e is false",
+    "lhs": "exp(0)",
+    "rhs": "E",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 1.72)",
+     "lhs": "1",
+     "rhs": "E"
+    }
+   },
+   {
+    "claim_en": "e^1 = e",
+    "lhs": "exp(1)",
+    "rhs": "E",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "E",
+     "rhs": "E"
+    }
+   },
+   {
+    "claim_en": "e^{-a} times e^{a} = 1",
+    "lhs": "exp(-a)*exp(a)",
+    "rhs": "1",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "e^{x+1} / e^{x} = e",
+    "lhs": "exp(x+1)/exp(x)",
+    "rhs": "E",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "exp(-x)*exp(x + 1)",
+     "rhs": "E"
+    }
+   },
+   {
+    "claim_en": "(e^{2x} times e^{1-x}) / e^{x} = e",
+    "lhs": "exp(2*x)*exp(1-x)/exp(x)",
+    "rhs": "E",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "exp(x)*exp(1 - x)",
+     "rhs": "E"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3197,
+  "output_tokens": 6645,
+  "output_tokens_details": {
+   "thinking_tokens": 4058
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.037074,
+ "batch_price": true,
+ "fails": []
+}

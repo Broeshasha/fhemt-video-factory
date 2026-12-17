@@ -1,0 +1,452 @@
+{
+ "id": "KEY-3015-M-EXP-12",
+ "job": {
+  "id": "KEY-3015-M-EXP-12",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch02",
+  "module": "3015",
+  "chapter": "chapter_02",
+  "also_modules": [],
+  "skill": "M-EXP-12",
+  "bac_count": 0,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "whiteboard"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "اللوغاريتم العشري في دقيقة",
+   "en": "The decimal logarithm in a minute"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "whiteboard"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\log 10^{n} = \\;?"
+    },
+    {
+     "name": "to",
+     "value": "\\log 10^{n} = n"
+    },
+    {
+     "name": "accent",
+     "value": "n"
+    }
+   ],
+   "voice_ar": "مَا هُوَ لُوغَارِيتْمُ عَشَرَةٍ أُسْ إِنْ؟",
+   "voice_en": "What is the log of ten to the power n?",
+   "caption_ar": "كم يساوي لوغاريتم 10 أس n؟",
+   "caption_en": "What does log of 10 to the n equal?",
+   "source_ids": [
+    "tm/brain/tm_ch02.json#skill_cards/M-EXP-12"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "log x = ln x / ln 10"
+     },
+     {
+      "name": "highlight",
+      "value": "ln x / ln 10"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "نُعَرِّفُ اللُّوغَارِيتْمَ العَشْرِيَّ هَكَذَا: لُوغَارِيتْمُ إِكْس يُسَاوِي إِلْ إِنْ إِكْس عَلَى إِلْ إِنْ عَشَرَةٍ.",
+    "voice_en": "We define the decimal logarithm like this: log x equals ln x over ln 10.",
+    "caption_ar": "تعريف اللوغاريتم العشري",
+    "caption_en": "Definition of the decimal logarithm",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-12"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\log 10^{n} = \\frac{\\ln 10^{n}}{\\ln 10}"
+     },
+     {
+      "name": "to",
+      "value": "\\log 10^{n} = \\frac{n \\ln 10}{\\ln 10}"
+     },
+     {
+      "name": "accent",
+      "value": "n \\ln 10"
+     }
+    ],
+    "voice_ar": "لُوغَارِيتْمُ عَشَرَةٍ أُسْ إِنْ يُسَاوِي إِلْ إِنْ عَشَرَةٍ أُسْ إِنْ عَلَى إِلْ إِنْ عَشَرَةٍ. نُنْزِلُ الأُسَّ أَمَامَ إِلْ إِنْ.",
+    "voice_en": "The log of 10 to the n equals ln of 10 to the n over ln 10. We bring the exponent down in front of ln.",
+    "caption_ar": "ننزل الأس أمام ln",
+    "caption_en": "Bring the exponent down in front of ln",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-12"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\frac{n \\ln 10}{\\ln 10}"
+     },
+     {
+      "name": "cancel",
+      "value": "\\ln 10 || \\ln 10"
+     },
+     {
+      "name": "result",
+      "value": "n"
+     }
+    ],
+    "voice_ar": "نَخْتَصِرُ إِلْ إِنْ عَشَرَةٍ مِنَ البَسْطِ وَالمَقَامِ، فَيَبْقَى إِنْ. إِذَنْ لُوغَارِيتْمُ عَشَرَةٍ أُسْ إِنْ يُسَاوِي إِنْ.",
+    "voice_en": "We cancel ln 10 from the numerator and the denominator, so n remains. So the log of 10 to the n equals n.",
+    "caption_ar": "log(10ⁿ) = n",
+    "caption_en": "log(10ⁿ) = n",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-12"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "log(10ⁿ) = n ln 10"
+     },
+     {
+      "name": "right",
+      "value": "log(10ⁿ) = n"
+     },
+     {
+      "name": "cross_out",
+      "value": "n ln 10"
+     },
+     {
+      "name": "fix",
+      "value": "= n"
+     }
+    ],
+    "voice_ar": "هَذَا فَخٌّ كَلَاسِيكِيٌّ: تَجَنَّبُوا خَلْطَ اللُّوغَارِيتْمِ العَشْرِيِّ بِإِلْ إِنْ. الجَوَابُ الصَّحِيحُ إِنْ، وَلَيْسَ إِنْ ضَرْبَ إِلْ إِنْ عَشَرَةٍ.",
+    "voice_en": "This is a classic trap: avoid mixing up log and ln. The correct answer is n, not n times ln 10.",
+    "caption_ar": "لا تخلطوا log و ln",
+    "caption_en": "Don't mix up log and ln",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-050"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "[H₃O⁺] = 10⁻⁴ mol/L"
+     },
+     {
+      "name": "highlight",
+      "value": "10⁻⁴"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: مَحْلُولٌ تَرْكِيزُ شَوَارِدِ الهِيدْرُونْيُومْ فِيهِ عَشَرَةٌ أُسْ سَالِبِ أَرْبَعَةٍ مُولْ فِي اللِّتْرِ. مَا رَقْمُهُ الهَيْدْرُوجِينِيُّ؟",
+    "voice_en": "Example: a solution where the hydronium concentration is ten to the power minus four mol per litre. What is its pH?",
+    "caption_ar": "مثال: احسبوا الرقم الهيدروجيني",
+    "caption_en": "Example: find the pH",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-12"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\mathrm{pH} = -\\log\\left(10^{-4}\\right)"
+     },
+     {
+      "name": "to",
+      "value": "\\mathrm{pH} = -(-4) = 4"
+     },
+     {
+      "name": "accent",
+      "value": "4"
+     }
+    ],
+    "voice_ar": "الرَّقْمُ الهَيْدْرُوجِينِيُّ نَاقِصُ لُوغَارِيتْمِ عَشَرَةٍ أُسْ سَالِبِ أَرْبَعَةٍ، أَيْ نَاقِصُ سَالِبِ أَرْبَعَةٍ، فَيُسَاوِي أَرْبَعَةً.",
+    "voice_en": "The pH is minus the log of ten to the minus four, that is minus minus four, so it equals four.",
+    "caption_ar": "الناتج: 4",
+    "caption_en": "Answer: 4",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-12"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "[H₃O⁺] = 10^{pH}"
+     },
+     {
+      "name": "right",
+      "value": "[H₃O⁺] = 10^{−pH}"
+     },
+     {
+      "name": "cross_out",
+      "value": "10^{pH}"
+     },
+     {
+      "name": "fix",
+      "value": "10^{−pH}"
+     }
+    ],
+    "voice_ar": "وَهُنَا فَخٌّ آخَرُ: نِسْيَانُ إِشَارَةِ السَّالِبِ. الصَّحِيحُ أَنَّ تَرْكِيزَ شَوَارِدِ الهِيدْرُونْيُومْ يُسَاوِي عَشَرَةً أُسْ سَالِبِ الرَّقْمِ الهَيْدْرُوجِينِيِّ.",
+    "voice_en": "And here is another trap: forgetting the minus sign. The correct statement: the hydronium concentration equals ten to the power minus pH.",
+    "caption_ar": "انتبهوا لإشارة الأس",
+    "caption_en": "Watch the sign of the exponent",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-051"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "log x = n ⇔ x = 10ⁿ"
+     },
+     {
+      "name": "highlight",
+      "value": "x = 10ⁿ"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "وَلِلْعَكْسِ: إِذَا كَانَ لُوغَارِيتْمُ إِكْس يُسَاوِي إِنْ، فَإِكْس يُسَاوِي عَشَرَةً أُسْ إِنْ. النَّاتِجُ هُوَ الأُسُّ.",
+    "voice_en": "And the reverse: if log x equals n, then x equals ten to the n. The answer is the exponent.",
+    "caption_ar": "الناتج هو الأس",
+    "caption_en": "The answer is the exponent",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-12",
+     "tm/brain/misconceptions/math.json#MC-MATH-052"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/tm_ch02.json#skill_cards/M-EXP-12",
+   "tm/brain/misconceptions/math.json#MC-MATH-050",
+   "tm/brain/misconceptions/math.json#MC-MATH-051",
+   "tm/brain/misconceptions/math.json#MC-MATH-052"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "log(10^n) = n, i.e. ln(10^n)/ln(10) = n",
+    "lhs": "log(10**n)/log(10)",
+    "rhs": "n",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "log 10 = 1, i.e. ln 10 / ln 10 = 1",
+    "lhs": "log(10)/log(10)",
+    "rhs": "1",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version: log(10^n) = n ln 10 is false",
+    "lhs": "log(10**n)/log(10)",
+    "rhs": "n*log(10)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "log(10^-4) = -4",
+    "lhs": "log(10**(-4))/log(10)",
+    "rhs": "-4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "pH = -log(10^-4) = 4",
+    "lhs": "-log(10**(-4))/log(10)",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "Reading ln aloud as «إل إن» (pronunciation file marks it uncertain).",
+   "The Arabic names «الهيدرونيوم» and «الرقم الهيدروجيني» used in the voice to read H₃O⁺ and pH aloud are not in the pack.",
+   "The step ln(10^n) = n ln 10 (the exponent comes down in front of ln) is a standard rule not stated in the pack's text.",
+   "The bac-index count for this skill is 0 scored questions; deliberately not mentioned in the video."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 142,
+  "est_seconds": 62,
+  "declared_seconds": 64,
+  "styles_used": [
+   "math_motion",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "log(10^n) = n, i.e. ln(10^n)/ln(10) = n",
+    "lhs": "log(10**n)/log(10)",
+    "rhs": "n",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "log(10**n)/log(10)",
+     "rhs": "n"
+    }
+   },
+   {
+    "claim_en": "log 10 = 1, i.e. ln 10 / ln 10 = 1",
+    "lhs": "log(10)/log(10)",
+    "rhs": "1",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "Wrong version: log(10^n) = n ln 10 is false",
+    "lhs": "log(10**n)/log(10)",
+    "rhs": "n*log(10)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "log(10**n)/log(10)",
+     "rhs": "n*log(10)"
+    }
+   },
+   {
+    "claim_en": "log(10^-4) = -4",
+    "lhs": "log(10**(-4))/log(10)",
+    "rhs": "-4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-log(10000)/log(10)",
+     "rhs": "-4"
+    }
+   },
+   {
+    "claim_en": "pH = -log(10^-4) = 4",
+    "lhs": "-log(10**(-4))/log(10)",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "log(10000)/log(10)",
+     "rhs": "4"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2541,
+  "output_tokens": 16734,
+  "output_tokens_details": {
+   "thinking_tokens": 12536
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.086863,
+ "batch_price": true
+}

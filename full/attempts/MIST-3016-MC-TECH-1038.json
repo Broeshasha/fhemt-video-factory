@@ -1,0 +1,335 @@
+{
+ "id": "MIST-3016-MC-TECH-1038",
+ "job": {
+  "id": "MIST-3016-MC-TECH-1038",
+  "kind": "mistake",
+  "subject": "tech",
+  "batch": "tm/civ_ch06",
+  "module": "3016",
+  "chapter": "chapter_06",
+  "also_modules": [],
+  "misconception": "MC-TECH-1038",
+  "quiz_options_using_it": 16,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: قراءة المناسيب",
+   "en": "Common mistake: reading levels"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "h = 5.44 + (-0.50)"
+    },
+    {
+     "name": "to",
+     "value": "h = 5.44 - (-0.50)"
+    },
+    {
+     "name": "accent",
+     "value": "-"
+    }
+   ],
+   "voice_ar": "هَلْ تَجْمَعُونَ المَنَاسِيبَ أَمْ تَطْرَحُونَهَا؟",
+   "voice_en": "Do you add the levels or subtract them?",
+   "caption_ar": "نجمع أم نطرح؟",
+   "caption_en": "Add or subtract?",
+   "source_ids": [
+    "tm/brain/misconceptions/tech.json#MC-TECH-1038"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "الارتفاع = جمع المنسوبين"
+     },
+     {
+      "name": "right",
+      "value": "الارتفاع = الأعلى − الأسفل"
+     },
+     {
+      "name": "cross_out",
+      "value": "جمع المنسوبين"
+     },
+     {
+      "name": "fix",
+      "value": "الأعلى − الأسفل"
+     }
+    ],
+    "voice_ar": "خَطَأٌ شَائِعٌ: جَمْعُ المَنْسُوبَيْنِ. وَالصَّحِيحُ: مَنْسُوبُ الأَعْلَى نَاقِصُ مَنْسُوبِ الأَسْفَلِ.",
+    "voice_en": "A common mistake: adding the two levels. The right way: the upper level minus the lower level.",
+    "caption_ar": "اطرح المناسيب ولا تجمعها",
+    "caption_en": "Subtract the levels, don't add them",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-1038",
+     "tm/brain/civ_ch06.json#skill_cards/T-CIV-06-04"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "الارتفاع || منسوب أعلى || ناقص || منسوب أسفل"
+     },
+     {
+      "name": "accent",
+      "value": "ناقص"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "الِارْتِفَاعُ هُوَ فَرْقٌ بَيْنَ مَنْسُوبَيْنِ. أَعْلَى نَاقِصُ أَسْفَلَ.",
+    "voice_en": "A height is the difference between two levels. Upper minus lower.",
+    "caption_ar": "الارتفاع = فرق منسوبين",
+    "caption_en": "Height = difference of two levels",
+    "source_ids": [
+     "tm/brain/civ_ch06.json#skill_cards/T-CIV-06-04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "h = 5.44 - (-0.50)"
+     },
+     {
+      "name": "term",
+      "value": "-(-0.50)"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "h = 5.94"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: طَرِيقٌ عِنْدَ سَالِبِ صِفْرٍ فَاصِل خَمْسِينَ، وَسَطْحُ جِسْرٍ عِنْدَ زَائِدِ خَمْسَةٍ فَاصِل أَرْبَعَةٍ وَأَرْبَعِينَ.",
+    "voice_en": "Example: a road at minus 0.50 and a bridge deck at plus 5.44.",
+    "caption_ar": "طريق عند −0,50 وجسر عند +5,44",
+    "caption_en": "Road at −0.50, deck at +5.44",
+    "source_ids": [
+     "tm/brain/civ_ch06.json#skill_cards/T-CIV-06-04"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "h = 5.44 - (-0.50)"
+     },
+     {
+      "name": "to",
+      "value": "h = 5.94 \\text{ m}"
+     },
+     {
+      "name": "accent",
+      "value": "5.94"
+     }
+    ],
+    "voice_ar": "الِارْتِفَاعُ: خَمْسَةٌ فَاصِل أَرْبَعَةٌ وَأَرْبَعُونَ نَاقِصُ سَالِبِ صِفْرٍ فَاصِل خَمْسِينَ. النَّاتِجُ خَمْسَةٌ فَاصِل أَرْبَعَةٌ وَتِسْعُونَ مِتْرًا.",
+    "voice_en": "The height: 5.44 minus minus 0.50. The result is 5.94 metres.",
+    "caption_ar": "الناتج: 5.94 m",
+    "caption_en": "Result: 5.94 m",
+    "source_ids": [
+     "tm/brain/civ_ch06.json#skill_cards/T-CIV-06-04"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نُهمل الإشارة: 5.44 − 0.50"
+     },
+     {
+      "name": "right",
+      "value": "نحافظ عليها: 5.44 − (−0.50)"
+     },
+     {
+      "name": "cross_out",
+      "value": "5.44 − 0.50"
+     },
+     {
+      "name": "fix",
+      "value": "(−0.50)"
+     }
+    ],
+    "voice_ar": "انْتَبِهُوا لِلْإِشَارَةِ السَّالِبَةِ، وَلَا نُهْمِلْهَا.",
+    "voice_en": "Watch the minus sign, and do not ignore it.",
+    "caption_ar": "انتبهوا للإشارة السالبة",
+    "caption_en": "Watch the minus sign",
+    "source_ids": [
+     "tm/brain/civ_ch06.json#skill_cards/T-CIV-06-04",
+     "tm/brain/misconceptions/tech.json#MC-TECH-1038"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِتَتَعَلَّمُوا خُطْوَةً بِخُطْوَةٍ.",
+   "voice_en": "Follow Fhemt to learn step by step.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/misconceptions/tech.json#MC-TECH-1038",
+   "tm/brain/civ_ch06.json#skill_cards/T-CIV-06-04",
+   "tm/out/3016/chapter_06/source.json#chapter.title"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "5.44 − (−0.50) = 5.94",
+    "lhs": "Rational(544,100) - (-Rational(50,100))",
+    "rhs": "Rational(594,100)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong move: adding the levels 5.44 + (−0.50) does not give 5.94",
+    "lhs": "Rational(544,100) + (-Rational(50,100))",
+    "rhs": "Rational(594,100)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong move: ignoring the minus sign, 5.44 − 0.50 does not give 5.94",
+    "lhs": "Rational(544,100) - Rational(50,100)",
+    "rhs": "Rational(594,100)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "Putting the negative level between brackets is shown by the worked example's notation, not stated as a rule in the pack"
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 64,
+  "est_seconds": 28,
+  "declared_seconds": 38,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "5.44 − (−0.50) = 5.94",
+    "lhs": "Rational(544,100) - (-Rational(50,100))",
+    "rhs": "Rational(594,100)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "297/50",
+     "rhs": "297/50"
+    }
+   },
+   {
+    "claim_en": "Wrong move: adding the levels 5.44 + (−0.50) does not give 5.94",
+    "lhs": "Rational(544,100) + (-Rational(50,100))",
+    "rhs": "Rational(594,100)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 1)",
+     "lhs": "247/50",
+     "rhs": "297/50"
+    }
+   },
+   {
+    "claim_en": "Wrong move: ignoring the minus sign, 5.44 − 0.50 does not give 5.94",
+    "lhs": "Rational(544,100) - Rational(50,100)",
+    "rhs": "Rational(594,100)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 1)",
+     "lhs": "247/50",
+     "rhs": "297/50"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2737,
+  "output_tokens": 6429,
+  "output_tokens_details": {
+   "thinking_tokens": 3759
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.035534,
+ "batch_price": true,
+ "fails": []
+}

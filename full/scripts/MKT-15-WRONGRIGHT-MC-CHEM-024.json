@@ -1,0 +1,263 @@
+{
+ "id": "MKT-15-WRONGRIGHT-MC-CHEM-024",
+ "job": {
+  "id": "MKT-15-WRONGRIGHT-MC-CHEM-024",
+  "kind": "mkt_wrong_right",
+  "subject": "chem",
+  "batch": "v2/chem_ch01",
+  "module": "3003",
+  "chapter": "chapter_01",
+  "misconception": "MC-CHEM-024",
+  "styles": [
+   "wrong_right",
+   "kinetic",
+   "big_numbers"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   15,
+   45
+  ]
+ },
+ "model": "claude-code (written in session, no API)",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "زمن نصف التفاعل ليس نصف المدة",
+   "en": "Half-reaction time is not half the duration"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "wrong_right",
+   "kinetic",
+   "big_numbers"
+  ],
+  "hook": {
+   "seconds": 5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "t_{1/2}: نصف المدة الكلية"
+    },
+    {
+     "name": "right",
+     "value": "t_{1/2}: التقدم يبلغ x_f/2"
+    },
+    {
+     "name": "cross_out",
+     "value": "نصف المدة الكلية"
+    },
+    {
+     "name": "fix",
+     "value": "x_f/2"
+    }
+   ],
+   "voice_ar": "تَنْظُرُونَ إِلَى المُنْحَنَى، وَتَسْأَلُونَ: زَمَنُ نِصْفِ التَّفَاعُلِ، هَلْ هُوَ نِصْفُ المُدَّةِ؟",
+   "voice_en": "You look at the curve and ask: the half-reaction time, is it half the duration?",
+   "caption_ar": "نصف المدة؟",
+   "caption_en": "Half the duration?",
+   "source_ids": [
+    "v2/out/3003/chapter_01/extras.json#q_014",
+    "v2/brain/misconceptions/chem.json#MC-CHEM-024"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "التقدم || يبلغ نصف || قيمته النهائية"
+     },
+     {
+      "name": "accent",
+      "value": "قيمته النهائية"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "لَا، هَذَا فَخٌّ مَشْهُورٌ. هُوَ الزَّمَنُ اللَّازِمُ لِيَبْلُغَ التَّقَدُّمُ نِصْفَ قِيمَتِهِ النِّهَائِيَّةِ.",
+    "voice_en": "No, this is a classic trap. It is the time needed for the progress to reach half its final value.",
+    "caption_ar": "نصف القيمة النهائية للتقدم",
+    "caption_en": "Half the final progress",
+    "source_ids": [
+     "v2/out/3003/chapter_01/extras.json#q_014",
+     "v2/brain/chem_ch01.json#skill_cards/C-KIN-09"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نقرأ عند σ0/2"
+     },
+     {
+      "name": "right",
+      "value": "σ = (0,43 + 0,14)/2 = 0,285 S/m"
+     },
+     {
+      "name": "cross_out",
+      "value": "σ0/2"
+     },
+     {
+      "name": "fix",
+      "value": "0,285 S/m"
+     }
+    ],
+    "voice_ar": "لَا نَقْرَأُ عِنْدَ نِصْفِ القِيمَةِ الاِبْتِدَائِيَّةِ، بَلْ عِنْدَ مُنْتَصَفِ القِيمَتَيْنِ: صِفْر فَاصِل مِائَتَيْنِ وَخَمْسَةٍ وَثَمَانِينَ سِيمَنْز عَلَى المِتْرِ.",
+    "voice_en": "We do not read at half the initial value, but at the middle of the two values: 0.285 siemens per metre.",
+    "caption_ar": "منتصف القيمتين",
+    "caption_en": "The middle of the two values",
+    "source_ids": [
+     "v2/brain/misconceptions/chem.json#MC-CHEM-024",
+     "v2/brain/chem_ch01.json#skill_cards/C-KIN-09"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "big_numbers.count_up",
+    "params": [
+     {
+      "name": "value",
+      "value": "23"
+     },
+     {
+      "name": "label",
+      "value": "سؤالا منقطا في فهرسنا 2008-2024"
+     }
+    ],
+    "voice_ar": "فِي فِهْرِسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ، ثَلَاثَةٌ وَعِشْرُونَ سُؤَالًا مُنَقَّطًا تَسْتَعْمِلُ زَمَنَ نِصْفِ التَّفَاعُلِ.",
+    "voice_en": "In our index of real bac papers, 23 scored questions use the half-reaction time.",
+    "caption_ar": "23 سؤالا في فهرسنا",
+    "caption_en": "23 questions in our index",
+    "source_ids": [
+     "v2/brain/chem/bac_steps.json#3003/count/C-KIN-09"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "احسبوا المنتصف || ثم محور الزمن"
+     },
+     {
+      "name": "accent",
+      "value": "احسبوا المنتصف"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "احْسُبُوا المُنْتَصَفَ، ثُمَّ أَسْقِطُوا عَلَى مِحْوَرِ الزَّمَنِ. وَتِلْكَ لَحْظَةُ الفَهْمِ.",
+    "voice_en": "Compute the middle, then project onto the time axis. And that is the moment of understanding.",
+    "caption_ar": "المنتصف ثم محور الزمن",
+    "caption_en": "Middle, then the time axis",
+    "source_ids": [
+     "v2/brain/chem_ch01.json#skill_cards/C-KIN-09"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "google_play"
+    },
+    {
+     "name": "line",
+     "value": "حمّلوا فهمت"
+    }
+   ],
+   "voice_ar": "تَدَرَّبُوا عَلَى هَذَا الفَخِّ مَعَ فْهِمْتْ، عَلَى جُوجُل بْلَاي.",
+   "voice_en": "Practise this trap with Fhemt, on Google Play.",
+   "caption_ar": "حمّلوا فهمت",
+   "caption_en": "Get Fhemt",
+   "source_ids": [
+    "v2/brain/chem_ch01.json#skill_cards/C-KIN-09"
+   ]
+  },
+  "source_ids": [
+   "v2/brain/chem_ch01.json#skill_cards/C-KIN-09",
+   "v2/brain/misconceptions/chem.json#MC-CHEM-024",
+   "v2/brain/chem/bac_steps.json#3003/count/C-KIN-09",
+   "v2/out/3003/chapter_01/extras.json#q_014"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "(0.43 + 0.14)/2 = 0.285",
+    "lhs": "(Rational(43,100)+Rational(14,100))/2",
+    "rhs": "Rational(285,1000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong: half the initial value 0.43/2 is not 0.285",
+    "lhs": "Rational(43,100)/2",
+    "rhs": "Rational(285,1000)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 73,
+  "est_seconds": 32,
+  "declared_seconds": 38,
+  "styles_used": [
+   "big_numbers",
+   "kinetic",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "(0.43 + 0.14)/2 = 0.285",
+    "lhs": "(Rational(43,100)+Rational(14,100))/2",
+    "rhs": "Rational(285,1000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "57/200",
+     "rhs": "57/200"
+    }
+   },
+   {
+    "claim_en": "Wrong: half the initial value 0.43/2 is not 0.285",
+    "lhs": "Rational(43,100)/2",
+    "rhs": "Rational(285,1000)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0.07)",
+     "lhs": "43/200",
+     "rhs": "57/200"
+    }
+   }
+  ]
+ },
+ "usage": {},
+ "cost_usd": 0.0,
+ "batch_price": false
+}

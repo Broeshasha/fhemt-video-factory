@@ -1,0 +1,629 @@
+{
+ "id": "KEY-3004-M-SPC-05",
+ "job": {
+  "id": "KEY-3004-M-SPC-05",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_space",
+  "module": "3004",
+  "chapter": "chapter_10",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-SPC-05",
+  "bac_count": 33,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "المسافة بين نقطة ومستو والمسقط العمودي",
+   "en": "Distance from a point to a plane and the orthogonal projection"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "المقام: a² + b² + c²"
+    },
+    {
+     "name": "right",
+     "value": "المقام: √(a² + b² + c²)"
+    },
+    {
+     "name": "cross_out",
+     "value": "a² + b² + c²"
+    },
+    {
+     "name": "fix",
+     "value": "√(a² + b² + c²)"
+    }
+   ],
+   "voice_ar": "مَسَافَةُ نُقْطَةٍ عَنْ مُسْتَوٍ: أَيْنَ الجَذْرُ فِي القَانُونِ؟ لِنَرَ ذَلِكَ.",
+   "voice_en": "Distance from a point to a plane: where is the root in the formula? Let's see.",
+   "caption_ar": "أين الجذر في القانون؟",
+   "caption_en": "Where is the root in the formula?",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-300"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "d=\\frac{|ax_M+by_M+cz_M+d|}{a^2+b^2+c^2}"
+     },
+     {
+      "name": "to",
+      "value": "d=\\frac{|ax_M+by_M+cz_M+d|}{\\sqrt{a^2+b^2+c^2}}"
+     },
+     {
+      "name": "accent",
+      "value": "\\sqrt{a^2+b^2+c^2}"
+     }
+    ],
+    "voice_ar": "القَانُونُ الصَّحِيحُ: القِيمَةُ المُطْلَقَةُ فِي البَسْطِ، وَالجَذْرُ فِي المَقَامِ، وَلَيْسَ المَقَامُ مَجْمُوعَ المُرَبَّعَاتِ.",
+    "voice_en": "The correct formula: the absolute value in the numerator, the root in the denominator, and the denominator is not just the sum of squares.",
+    "caption_ar": "الجذر في المقام",
+    "caption_en": "The root goes in the denominator",
+    "source_ids": [
+     "v2/brain/math_space.json#skill_cards/M-SPC-05",
+     "v2/brain/misconceptions/math.json#MC-MATH-300"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\frac{\\sqrt{3}\\times\\sqrt{3}}{\\sqrt{3}}"
+     },
+     {
+      "name": "cancel",
+      "value": "\\sqrt{3}"
+     },
+     {
+      "name": "result",
+      "value": "\\sqrt{3}"
+     }
+    ],
+    "voice_ar": "نُطَبِّقُ القَانُونَ. فِي المِثَالِ، إِمْ بِإِحْدَاثِيَّاتٍ وَاحِدٍ وَاثْنَيْنِ وَثَلَاثَةٍ. البَسْطُ ثَلَاثَةٌ، وَالمَقَامُ جَذْرُ ثَلَاثَةٍ، فَالمَسَافَةُ جَذْرُ ثَلَاثَةٍ.",
+    "voice_en": "We apply the formula. In the example, M has coordinates one, two, three. The numerator is three, the denominator is root three, so the distance is root three.",
+    "caption_ar": "المسافة d = √3",
+    "caption_en": "The distance d = root 3",
+    "source_ids": [
+     "v2/brain/math_space.json#skill_cards/M-SPC-05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "3+3t=0"
+     },
+     {
+      "name": "term",
+      "value": "3"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "3t=-3"
+     }
+    ],
+    "voice_ar": "لِلْمُسْقَطِ نَكْتُبُ: إِتْش يُسَاوِي إِمْ زَائِد تِي فِي الشِّعَاعِ النَّاظِمِيِّ، وَنُعَوِّضُ فِي المُسْتَوِي، فَنَجِدُ تِي يُسَاوِي سَالِبَ وَاحِدٍ.",
+    "voice_en": "For the projection we write H = M + t times the normal vector, substitute in the plane, and find t = -1.",
+    "caption_ar": "H = M + tn⃗ و H ∈ (P)",
+    "caption_en": "H = M + tn and H in (P)",
+    "source_ids": [
+     "v2/brain/math_space.json#skill_cards/M-SPC-05"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "H(1+t;2+t;3+t),\\quad t=-1"
+     },
+     {
+      "name": "to",
+      "value": "H(0;1;2)"
+     },
+     {
+      "name": "accent",
+      "value": "H(0;1;2)"
+     }
+    ],
+    "voice_ar": "فَالمُسْقَطُ العَمُودِيُّ هُوَ النُّقْطَةُ إِتْش: صِفْرٌ، وَاحِدٌ، اثْنَانِ. وَالمَسَافَةُ هِيَ الطُّولُ إِمْ إِتْش.",
+    "voice_en": "So the orthogonal projection is the point H: zero, one, two. And the distance is the length MH.",
+    "caption_ar": "H(0 ; 1 ; 2)",
+    "caption_en": "H(0 ; 1 ; 2)",
+    "source_ids": [
+     "v2/brain/math_space.json#skill_cards/M-SPC-05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2010 · جوان · علوم تجريبية · الموضوع 2 · التمرين 3"
+     },
+     {
+      "name": "question",
+      "value": "في الفضاء، (𝒫): x − 2y + z + 3 = 0 و C(−1 ; −4 ; 2). احسب المسافة بين النقطة C والمستوي (𝒫)."
+     }
+    ],
+    "voice_ar": "اِقْرَؤُوا السُّؤَالَ: سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، سَنَةَ أَلْفَيْنِ وَعَشْرَةٍ، شُعْبَةِ العُلُومِ التَّجْرِيبِيَّةِ. اِحْسُبُوا المَسَافَةَ بَيْنَ النُّقْطَةِ سِي وَالمُسْتَوِي.",
+    "voice_en": "Read the question: a real bac question, 2010, Experimental Sciences. Compute the distance between the point C and the plane.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "v2/out/3004/chapter_10/practice.json#p_05"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "d=\\frac{|-1-2(-4)+2+3|}{\\sqrt{1+4+1}}"
+     },
+     {
+      "name": "to",
+      "value": "d=\\frac{12}{\\sqrt{6}}=2\\sqrt{6}"
+     },
+     {
+      "name": "accent",
+      "value": "2\\sqrt{6}"
+     }
+    ],
+    "voice_ar": "فِي السُّؤَالِ: البَسْطُ يُسَاوِي اثْنَيْ عَشَرَ، وَالمَقَامُ جَذْرُ سِتَّةٍ.",
+    "voice_en": "In the question: the numerator equals twelve and the denominator is root six.",
+    "caption_ar": "البسط 12 والمقام √6",
+    "caption_en": "Numerator 12, denominator root 6",
+    "source_ids": [
+     "v2/out/3004/chapter_10/practice.json#p_05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "المسافة بين النقطة والمستوي"
+     },
+     {
+      "name": "points",
+      "value": "0.75"
+     }
+    ],
+    "voice_ar": "فَالمَسَافَةُ اثْنَانِ جَذْرُ سِتَّةٍ، وَهَذَا مُوَافِقٌ لِلْإِجَابَةِ النَّمُوذَجِيَّةِ الرَّسْمِيَّةِ. عَلَامَةُ هَذَا الجُزْءِ: صِفْرٌ فَاصِل خَمْسَةٌ وَسَبْعُونَ.",
+    "voice_en": "So the distance is 2 root 6, matching the official model answer. The mark for this part: 0.75.",
+    "caption_ar": "عَلامة هذا الجزء: 0.75",
+    "caption_en": "Mark for this part: 0.75",
+    "source_ids": [
+     "v2/out/3004/chapter_10/practice.json#p_05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "H = M + t·(اتجاه غير n⃗)"
+     },
+     {
+      "name": "right",
+      "value": "H = M + tn⃗ و H ∈ (P)"
+     },
+     {
+      "name": "cross_out",
+      "value": "اتجاه غير n⃗"
+     },
+     {
+      "name": "fix",
+      "value": "tn⃗"
+     }
+    ],
+    "voice_ar": "فَخٌّ آخَرُ فِي المُسْقَطِ: لَا نَسْتَعْمِلُ أَيَّ اتِّجَاهٍ، بَلِ الشِّعَاعَ النَّاظِمِيَّ، وَنَشْتَرِطُ أَنَّ إِتْش فِي المُسْتَوِي.",
+    "voice_en": "Another trap in the projection: we do not use just any direction but the normal vector, and we require H to lie in the plane.",
+    "caption_ar": "المسقط: الاتجاه هو n⃗",
+    "caption_en": "Projection: the direction is n",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-301"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_10/source.json#chapter.title",
+   "v2/brain/math_space.json#skill_cards/M-SPC-05",
+   "v2/brain/misconceptions/math.json#MC-MATH-300",
+   "v2/brain/misconceptions/math.json#MC-MATH-301",
+   "v2/out/3004/chapter_10/practice.json#p_05"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "3/sqrt(3) = sqrt(3) (worked example distance)",
+    "lhs": "3/sqrt(3)",
+    "rhs": "sqrt(3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version: dividing by a²+b²+c² = 3 instead of the root gives 1, which is not the distance sqrt(3)",
+    "lhs": "Integer(3)/Integer(3)",
+    "rhs": "sqrt(3)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Numerator of the worked example: |1+2+3-3| = 3",
+    "lhs": "Abs(1+2+3-3)",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "6+3t-3 = 0 at t = -1",
+    "lhs": "6+3*(-1)-3",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "3t = -3 at t = -1",
+    "lhs": "3*(-1)",
+    "rhs": "-3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "H x-coordinate: 1 + t = 0 at t = -1",
+    "lhs": "1+(-1)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "H y-coordinate: 2 + t = 1 at t = -1",
+    "lhs": "2+(-1)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "H z-coordinate: 3 + t = 2 at t = -1",
+    "lhs": "3+(-1)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "H(0;1;2) lies in the plane x+y+z-3=0",
+    "lhs": "0+1+2-3",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "MH = sqrt(3) for M(1;2;3), H(0;1;2)",
+    "lhs": "sqrt((1-0)**2+(2-1)**2+(3-2)**2)",
+    "rhs": "sqrt(3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2010 numerator: |-1-2(-4)+2+3| = 12",
+    "lhs": "Abs(-1-2*(-4)+2+3)",
+    "rhs": "12",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2010 denominator: sqrt(1+4+1) = sqrt(6)",
+    "lhs": "sqrt(1+4+1)",
+    "rhs": "sqrt(6)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2010 result: 12/sqrt(6) = 2 sqrt(6)",
+    "lhs": "12/sqrt(6)",
+    "rhs": "2*sqrt(6)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The cancel animation of sqrt(3)*sqrt(3)/sqrt(3) is only a visual illustration of 3/sqrt(3) = sqrt(3), not stated in the pack.",
+   "The bac-index count (33 questions, 10 years) was not used in this video.",
+   "Tetrahedron volume and sphere-plane intersection are in the skill card but were left out to keep the video focused on distance and projection."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 5 bac_paper.exam_sheet.header 61 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 137,
+  "est_seconds": 60,
+  "declared_seconds": 69,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "3/sqrt(3) = sqrt(3) (worked example distance)",
+    "lhs": "3/sqrt(3)",
+    "rhs": "sqrt(3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "sqrt(3)",
+     "rhs": "sqrt(3)"
+    }
+   },
+   {
+    "claim_en": "Wrong version: dividing by a²+b²+c² = 3 instead of the root gives 1, which is not the distance sqrt(3)",
+    "lhs": "Integer(3)/Integer(3)",
+    "rhs": "sqrt(3)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0.732)",
+     "lhs": "1",
+     "rhs": "sqrt(3)"
+    }
+   },
+   {
+    "claim_en": "Numerator of the worked example: |1+2+3-3| = 3",
+    "lhs": "Abs(1+2+3-3)",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3",
+     "rhs": "3"
+    }
+   },
+   {
+    "claim_en": "6+3t-3 = 0 at t = -1",
+    "lhs": "6+3*(-1)-3",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "3t = -3 at t = -1",
+    "lhs": "3*(-1)",
+    "rhs": "-3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-3",
+     "rhs": "-3"
+    }
+   },
+   {
+    "claim_en": "H x-coordinate: 1 + t = 0 at t = -1",
+    "lhs": "1+(-1)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "H y-coordinate: 2 + t = 1 at t = -1",
+    "lhs": "2+(-1)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "H z-coordinate: 3 + t = 2 at t = -1",
+    "lhs": "3+(-1)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "H(0;1;2) lies in the plane x+y+z-3=0",
+    "lhs": "0+1+2-3",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "MH = sqrt(3) for M(1;2;3), H(0;1;2)",
+    "lhs": "sqrt((1-0)**2+(2-1)**2+(3-2)**2)",
+    "rhs": "sqrt(3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "sqrt(3)",
+     "rhs": "sqrt(3)"
+    }
+   },
+   {
+    "claim_en": "Bac 2010 numerator: |-1-2(-4)+2+3| = 12",
+    "lhs": "Abs(-1-2*(-4)+2+3)",
+    "rhs": "12",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "12",
+     "rhs": "12"
+    }
+   },
+   {
+    "claim_en": "Bac 2010 denominator: sqrt(1+4+1) = sqrt(6)",
+    "lhs": "sqrt(1+4+1)",
+    "rhs": "sqrt(6)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "sqrt(6)",
+     "rhs": "sqrt(6)"
+    }
+   },
+   {
+    "claim_en": "Bac 2010 result: 12/sqrt(6) = 2 sqrt(6)",
+    "lhs": "12/sqrt(6)",
+    "rhs": "2*sqrt(6)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*sqrt(6)",
+     "rhs": "2*sqrt(6)"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4357,
+  "output_tokens": 19331,
+  "output_tokens_details": {
+   "thinking_tokens": 14296
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.101664,
+ "batch_price": true,
+ "fails": []
+}

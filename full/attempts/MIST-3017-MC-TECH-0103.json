@@ -1,0 +1,287 @@
+{
+ "id": "MIST-3017-MC-TECH-0103",
+ "job": {
+  "id": "MIST-3017-MC-TECH-0103",
+  "kind": "mistake",
+  "subject": "tech",
+  "batch": "tm/ele_ch09",
+  "module": "3017",
+  "chapter": "chapter_09",
+  "also_modules": [],
+  "misconception": "MC-TECH-0103",
+  "quiz_options_using_it": 7,
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: تجربة الفراغ وتجربة القصر",
+   "en": "Common mistake: the no-load test and the short-circuit test"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "فراغ ⟹ Pj"
+    },
+    {
+     "name": "right",
+     "value": "فراغ ⟹ Pf"
+    },
+    {
+     "name": "cross_out",
+     "value": "Pj"
+    },
+    {
+     "name": "fix",
+     "value": "Pf"
+    }
+   ],
+   "voice_ar": "تَجْرِبَةُ الفَرَاغِ: أَيُّ ضَيَاعٍ تَقِيسُ؟",
+   "voice_en": "The no-load test: which losses does it measure?",
+   "caption_ar": "الفراغ: أي ضياع؟",
+   "caption_en": "No load: which losses?",
+   "source_ids": [
+    "tm/brain/misconceptions/tech.json#MC-TECH-0103"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "تجربتان || الفراغ || القصر"
+     },
+     {
+      "name": "accent",
+      "value": "تجربتان"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "لِلْمُحَوِّلِ تَجْرِبَتَانِ: تَجْرِبَةُ الفَرَاغِ، وَتَجْرِبَةُ القَصْرِ. وَقَدْ نَخْلِطُ بَيْنَهُمَا.",
+    "voice_en": "The transformer has two tests: the no-load test and the short-circuit test. And we may mix them up.",
+    "caption_ar": "تجربتان قد نخلط بينهما",
+    "caption_en": "Two tests we may mix up",
+    "source_ids": [
+     "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-01",
+     "tm/brain/misconceptions/tech.json#MC-TECH-0103"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "قصر ⟹ Pf"
+     },
+     {
+      "name": "right",
+      "value": "قصر ⟹ Pj"
+     },
+     {
+      "name": "cross_out",
+      "value": "Pf"
+     },
+     {
+      "name": "fix",
+      "value": "Pj"
+     }
+    ],
+    "voice_ar": "الخَطَأُ الشَّائِعُ: أَنْ نَظُنَّ أَنَّ القَصْرَ يَقِيسُ ضَيَاعَ الحَدِيدِ. بَلْ هُوَ يُعْطِي ضَيَاعَ جُولْ.",
+    "voice_en": "The classic mistake: thinking the short-circuit test measures the iron losses. In fact it gives the Joule losses.",
+    "caption_ar": "القصر يعطي ضياع جول",
+    "caption_en": "Short circuit gives Joule losses",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0103",
+     "tm/out/3017/chapter_09/extras.json#q_105"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "I_2 = 0"
+     },
+     {
+      "name": "to",
+      "value": "P_{10} = P_f"
+     },
+     {
+      "name": "accent",
+      "value": "P_f"
+     }
+    ],
+    "voice_ar": "فِي الفَرَاغِ الثَّانَوِيُّ مَفْتُوحٌ، وَالتَّيَّارُ صِفْرٌ. فَالوَاطْمِتْرُ يَقِيسُ ضَيَاعَ الحَدِيدِ تَقْرِيبًا.",
+    "voice_en": "At no load the secondary is open and the current is zero. So the wattmeter reads about the iron losses.",
+    "caption_ar": "الفراغ: ضياع الحديد",
+    "caption_en": "No load: iron losses",
+    "source_ids": [
+     "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-01",
+     "tm/out/3017/chapter_09/extras.json#q_104"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "ثانوي مفتوح: الحديد || ثانوي مقصور: النحاس"
+     },
+     {
+      "name": "accent",
+      "value": "ثانوي مقصور: النحاس"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: ثَانَوِيٌّ مَفْتُوحٌ، الحَدِيدُ. ثَانَوِيٌّ مَقْصُورٌ، النُّحَاسُ.",
+    "voice_en": "Remember: open secondary, iron. Shorted secondary, copper.",
+    "caption_ar": "مفتوح: حديد. مقصور: نحاس",
+    "caption_en": "Open: iron. Shorted: copper",
+    "source_ids": [
+     "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-01"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "I_{2N} = \\frac{63}{24}"
+     },
+     {
+      "name": "to",
+      "value": "I_{2N} = 2.625\\,A"
+     },
+     {
+      "name": "accent",
+      "value": "2.625"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: مُحَوِّلٌ ثَلَاثَةٌ وَسِتُّونَ فُولْط أَمْبِير، وَتَوَتُّرُ ثَانَوِيِّهِ أَرْبَعَةٌ وَعِشْرُونَ فُولْط. التَّيَّارُ الاسْمِيُّ اِثْنَانِ فَاصِل سِتُّمِائَةٍ وَخَمْسَةٌ وَعِشْرُونَ أَمْبِير.",
+    "voice_en": "Example: a 63 VA transformer whose secondary voltage is 24 V. The nominal current is 2.625 A.",
+    "caption_ar": "مثال: التيار الاسمي للثانوي",
+    "caption_en": "Example: nominal secondary current",
+    "source_ids": [
+     "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-01"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِمَزِيدٍ مِنَ الأَخْطَاءِ الشَّائِعَةِ.",
+   "voice_en": "Follow Fhemt for more common mistakes.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/misconceptions/tech.json#MC-TECH-0103",
+   "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-01",
+   "tm/out/3017/chapter_09/extras.json#q_104",
+   "tm/out/3017/chapter_09/extras.json#q_105"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "I2N = 63/24 = 2.625 A",
+    "lhs": "Rational(63,24)",
+    "rhs": "Float(2.625)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 71,
+  "est_seconds": 31,
+  "declared_seconds": 40,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "I2N = 63/24 = 2.625 A",
+    "lhs": "Rational(63,24)",
+    "rhs": "Float(2.625)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "21/8",
+     "rhs": "2.62500000000000"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3611,
+  "output_tokens": 7739,
+  "output_tokens_details": {
+   "thinking_tokens": 5213
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.042958,
+ "batch_price": true,
+ "fails": []
+}

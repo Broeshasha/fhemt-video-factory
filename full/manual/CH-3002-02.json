@@ -1,0 +1,329 @@
+{
+ "title": {
+  "ar": "الظواهر الكهربائية: الدارتان RC و RL في دقيقتين",
+  "en": "Electrical phenomena: RC and RL circuits in 2 minutes"
+ },
+ "skin": "dark_board",
+ "styles": [
+  "math_motion",
+  "big_numbers",
+  "whiteboard"
+ ],
+ "hook": {
+  "seconds": 3,
+  "template": "math_motion.graph_draw",
+  "params": [
+   {
+    "name": "curve",
+    "value": "1 - e^{-t}"
+   },
+   {
+    "name": "x_min",
+    "value": "0"
+   },
+   {
+    "name": "x_max",
+    "value": "5"
+   },
+   {
+    "name": "marks",
+    "value": "t = \\tau || u_C = 0,63\\,E"
+   },
+   {
+    "name": "accent",
+    "value": "التوتر يقترب من E"
+   }
+  ],
+  "voice_ar": "كَيْفَ تَمْتَلِئُ المُكَثِّفَةُ بِالشِّحْنَةِ؟ لِنَرَ ذَلِكَ.",
+  "voice_en": "How does the capacitor fill up with charge? Let's see.",
+  "caption_ar": "كيف تمتلئ المكثفة؟",
+  "caption_en": "How does the capacitor fill up?",
+  "source_ids": [
+   "v2/brain/phy_ch02.json#skill_cards/P-RC-03",
+   "v2/brain/phy_ch02.json#skill_cards/P-RC-04"
+  ]
+ },
+ "scenes": [
+  {
+   "seconds": 7,
+   "template": "whiteboard.diagram_draw",
+   "params": [
+    {
+     "name": "figure",
+     "value": "v2/out/3002/chapter_02/svg/ch02_capacitor.svg"
+    },
+    {
+     "name": "caption",
+     "value": "المكثفة: لبوسان وشحنتان"
+    }
+   ],
+   "voice_ar": "لِلْمُكَثِّفَةِ لَبُوسَانِ، يَحْمِلَانِ شِحْنَتَيْنِ مُتَعَاكِسَتَيْنِ. وَالشِّحْنَةُ تُسَاوِي سِي ضَرْبَ التَّوَتُّرِ بَيْنَ اللَّبُوسَيْنِ.",
+   "voice_en": "The capacitor has two plates carrying opposite charges. The charge equals C times the voltage across the plates.",
+   "caption_ar": "لبوسان بشحنتين متعاكستين",
+   "caption_en": "Two plates, opposite charges",
+   "source_ids": [
+    "v2/brain/phy_ch02.json#skill_cards/P-RC-01"
+   ]
+  },
+  {
+   "seconds": 7,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "R C \\frac{d u_C}{d t} + u_C = E"
+    },
+    {
+     "name": "to",
+     "value": "\\frac{d u_C}{d t} + \\frac{u_C}{R C} = \\frac{E}{R C}"
+    },
+    {
+     "name": "accent",
+     "value": "\\frac{u_C}{R C}"
+    }
+   ],
+   "voice_ar": "قَانُونُ جَمْعِ التَّوَتُّرَاتِ يُعْطِي مُعَادَلَةَ الشَّحْنِ. ثُمَّ نَقْسِمُ كُلَّ الحُدُودِ عَلَى آرْ سِي.",
+   "voice_en": "The voltage law gives the charging equation. Then we divide every term by RC.",
+   "caption_ar": "نقسم كل الحدود",
+   "caption_en": "We divide every term",
+   "source_ids": [
+    "v2/brain/phy_ch02.json#skill_cards/P-RC-02"
+   ]
+  },
+  {
+   "seconds": 9,
+   "template": "whiteboard.marker_highlight",
+   "params": [
+    {
+     "name": "text",
+     "value": "RC = 10³ × 10⁻⁴ = 0,1 s"
+    },
+    {
+     "name": "highlight",
+     "value": "0,1 s"
+    },
+    {
+     "name": "mark",
+     "value": "box"
+    }
+   ],
+   "voice_ar": "مُكَثِّفَةٌ سَعَتُهَا مِائَةُ مِيكْرُو فَارَاد، تُشْحَنُ عَبْرَ مُقَاوَمَةٍ قَدْرُهَا كِيلُو أُوم. نَحْسُبُ آرْ سِي: يُسَاوِي صِفْر فَاصِل وَاحِد ثَانِيَة.",
+   "voice_en": "A capacitor of 100 microfarads charges through a resistance of 1 kilo-ohm. We compute RC: it equals 0.1 seconds.",
+   "caption_ar": "مثال: نحسب RC",
+   "caption_en": "Example: we compute RC",
+   "source_ids": [
+    "v2/brain/phy_ch02.json#skill_cards/P-RC-02"
+   ]
+  },
+  {
+   "seconds": 7,
+   "template": "big_numbers.growing_bars",
+   "params": [
+    {
+     "name": "bars",
+     "value": "α=10 || β=60"
+    }
+   ],
+   "voice_ar": "ثُمَّ، وَالمَوْلِدُ سِتَّةُ فُولْط، نَجِدُ أَلْفَا يُسَاوِي عَشَرَةً، وَبِيتَا يُسَاوِي سِتِّينَ.",
+   "voice_en": "Then, with a 6 volt generator, we find alpha = 10 and beta = 60.",
+   "caption_ar": "α = 10 و β = 60",
+   "caption_en": "alpha = 10 and beta = 60",
+   "source_ids": [
+    "v2/brain/phy_ch02.json#skill_cards/P-RC-02"
+   ]
+  },
+  {
+   "seconds": 9,
+   "template": "big_numbers.count_up",
+   "params": [
+    {
+     "name": "value",
+     "value": "0,63"
+    },
+    {
+     "name": "label",
+     "value": "من E عند t = τ أثناء الشحن"
+    }
+   ],
+   "voice_ar": "ثَابِتُ الزَّمَنِ تُو يُسَاوِي آرْ سِي. عِنْدَ تُو، يَبْلُغُ التَّوَتُّرُ أَثْنَاءَ الشَّحْنِ صِفْر فَاصِل ثَلَاثَة وَسِتُّونَ مِنْ قِيمَةِ المَوْلِدِ.",
+   "voice_en": "The time constant tau equals RC. At tau, during charging, the voltage reaches 0.63 of the generator value.",
+   "caption_ar": "ثابت الزمن τ = RC",
+   "caption_en": "Time constant tau = RC",
+   "source_ids": [
+    "v2/brain/phy_ch02.json#skill_cards/P-RC-04"
+   ]
+  },
+  {
+   "seconds": 8,
+   "template": "whiteboard.diagram_draw",
+   "params": [
+    {
+     "name": "figure",
+     "value": "v2/out/3002/chapter_02/svg/ch02_discharge.svg"
+    },
+    {
+     "name": "caption",
+     "value": "التفريغ: التوتر يتناقص"
+    }
+   ],
+   "voice_ar": "فِي التَّفْرِيغِ يَنْطَلِقُ التَّوَتُّرُ مِنْ قِيمَةِ المَوْلِدِ وَيَتَنَاقَصُ نَحْوَ الصِّفْرِ. وَالطَّاقَةُ تَتَحَوَّلُ إِلَى حَرَارَةٍ.",
+   "voice_en": "In the discharge, the voltage starts from the generator value and falls towards zero. The energy becomes heat.",
+   "caption_ar": "التوتر يتناقص نحو الصفر",
+   "caption_en": "The voltage falls towards zero",
+   "source_ids": [
+    "v2/brain/phy_ch02.json#skill_cards/P-RC-05",
+    "v2/brain/phy_ch02.json#skill_cards/P-RC-06"
+   ]
+  },
+  {
+   "seconds": 7,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\frac{d i}{d t} + \\frac{R + r}{L}\\, i = \\frac{E}{L}"
+    },
+    {
+     "name": "to",
+     "value": "\\tau = \\frac{L}{R + r}"
+    },
+    {
+     "name": "accent",
+     "value": "\\frac{L}{R + r}"
+    }
+   ],
+   "voice_ar": "وَفِي دَارَةِ الوَشِيعَةِ، التَّيَّارُ مُسْتَمِرٌّ. ثَابِتُ الزَّمَنِ هُوَ إِلْ عَلَى مَجْمُوعِ المُقَاوَمَتَيْنِ.",
+   "voice_en": "In the coil circuit, the current is continuous. The time constant is L over the sum of the two resistances.",
+   "caption_ar": "ثابت زمن الوشيعة",
+   "caption_en": "The coil's time constant",
+   "source_ids": [
+    "v2/brain/phy_ch02.json#skill_cards/P-RL-01",
+    "v2/brain/phy_ch02.json#skill_cards/P-RL-02",
+    "v2/brain/phy_ch02.json#skill_cards/P-RL-03"
+   ]
+  },
+  {
+   "seconds": 9,
+   "template": "big_numbers.count_up",
+   "params": [
+    {
+     "name": "value",
+     "value": "71"
+    },
+    {
+     "name": "label",
+     "value": "سؤالا منقطا في معادلة الشحن"
+    }
+   ],
+   "voice_ar": "فِي فِهْرِسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ، مِنْ أَلْفَيْنِ وَثَمَانِيَةٍ إِلَى أَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ، وَاحِدٌ وَسَبْعُونَ سُؤَالًا مُنَقَّطًا يَخُصُّ مُعَادَلَةَ الشَّحْنِ.",
+   "voice_en": "In our index of real bac papers, 2008-2026, 71 scored questions concern the charging equation.",
+   "caption_ar": "71 سؤالا منقطا، 2008-2026",
+   "caption_en": "71 scored questions, 2008-2026",
+   "source_ids": [
+    "v2/brain/phy/bac_steps.json#3002/count/P-RC-02"
+   ]
+  }
+ ],
+ "end_card": {
+  "seconds": 4,
+  "template": "universal.end_card",
+  "params": [
+   {
+    "name": "cta",
+    "value": "follow"
+   },
+   {
+    "name": "line",
+    "value": "تابعوا فهمت"
+   }
+  ],
+  "voice_ar": "تَابِعُوا فْهِمْتْ لِمَزِيدٍ مِنَ الفُصُولِ فِي دَقِيقَتَيْنِ.",
+  "voice_en": "Follow Fhemt for more chapters in two minutes.",
+  "caption_ar": "تابعوا فهمت",
+  "caption_en": "Follow Fhemt",
+  "source_ids": []
+ },
+ "source_ids": [
+  "v2/out/3002/chapter_02/source.json#chapter.title",
+  "v2/brain/phy_ch02.json#skill_cards/P-RC-01",
+  "v2/brain/phy_ch02.json#skill_cards/P-RC-02",
+  "v2/brain/phy_ch02.json#skill_cards/P-RC-03",
+  "v2/brain/phy_ch02.json#skill_cards/P-RC-04",
+  "v2/brain/phy_ch02.json#skill_cards/P-RC-05",
+  "v2/brain/phy_ch02.json#skill_cards/P-RC-06",
+  "v2/brain/phy_ch02.json#skill_cards/P-RL-01",
+  "v2/brain/phy_ch02.json#skill_cards/P-RL-02",
+  "v2/brain/phy_ch02.json#skill_cards/P-RL-03",
+  "v2/brain/phy/bac_steps.json#3002/count/P-RC-02"
+ ],
+ "math_checks": [
+  {
+   "claim_en": "Dividing RC·du/dt + u = E by RC gives du/dt + u/RC = E/RC",
+   "lhs": "(R*C*diff(u(x),x) + u(x) - E)/(R*C)",
+   "rhs": "diff(u(x),x) + u(x)/(R*C) - E/(R*C)",
+   "assume_positive": true,
+   "expect": "equal",
+   "tolerance": 0
+  },
+  {
+   "claim_en": "u_C = E(1 - e^{-t/RC}) satisfies RC·du_C/dt + u_C = E",
+   "lhs": "R*C*diff(E*(1 - exp(-t/(R*C))), t) + E*(1 - exp(-t/(R*C)))",
+   "rhs": "E",
+   "assume_positive": true,
+   "expect": "equal",
+   "tolerance": 0
+  },
+  {
+   "claim_en": "At t = tau the charging voltage is about 0.63 E (1 - e^-1 ≈ 0.63)",
+   "lhs": "1 - exp(-1)",
+   "rhs": "Float(0.63)",
+   "assume_positive": false,
+   "expect": "equal",
+   "tolerance": 0.005
+  },
+  {
+   "claim_en": "RC = 10^3 × 10^-4 = 0.1 s",
+   "lhs": "Integer(1000)*Rational(1,10000)",
+   "rhs": "Rational(1,10)",
+   "assume_positive": false,
+   "expect": "equal",
+   "tolerance": 0
+  },
+  {
+   "claim_en": "alpha = 1/RC = 10",
+   "lhs": "1/Rational(1,10)",
+   "rhs": "Integer(10)",
+   "assume_positive": false,
+   "expect": "equal",
+   "tolerance": 0
+  },
+  {
+   "claim_en": "beta = E/RC = 6/0.1 = 60",
+   "lhs": "Integer(6)/Rational(1,10)",
+   "rhs": "Integer(60)",
+   "assume_positive": false,
+   "expect": "equal",
+   "tolerance": 0
+  },
+  {
+   "claim_en": "Dividing L·di/dt + (R + r)·i = E by L gives di/dt + ((R + r)/L)·i = E/L",
+   "lhs": "(L*diff(u(x),x) + (R + r)*u(x) - E)/L",
+   "rhs": "diff(u(x),x) + ((R + r)/L)*u(x) - E/L",
+   "assume_positive": true,
+   "expect": "equal",
+   "tolerance": 0
+  },
+  {
+   "claim_en": "The time constant is the inverse of the coefficient (R + r)/L, i.e. L/(R + r)",
+   "lhs": "1/((R + r)/L)",
+   "rhs": "L/(R + r)",
+   "assume_positive": true,
+   "expect": "equal",
+   "tolerance": 0
+  }
+ ],
+ "not_sourced": [
+  "Coil energy (P-RL-04) and the continuity of the coil current were mentioned only briefly; capacitor energy appears only as heat in the discharge."
+ ],
+ "job_id": "CH-3002-02"
+}

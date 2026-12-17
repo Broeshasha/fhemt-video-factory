@@ -1,0 +1,418 @@
+{
+ "id": "MIST-3015-MC-MATH-307",
+ "job": {
+  "id": "MIST-3015-MC-MATH-307",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "tm/tm_ch12",
+  "module": "3015",
+  "chapter": "chapter_12",
+  "also_modules": [],
+  "misconception": "MC-MATH-307",
+  "quiz_options_using_it": 8,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: قراءة التمثيل الوسيطي",
+   "en": "Common mistake: reading a parametric representation"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "hook": {
+   "seconds": 4.5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "x = 2 - t"
+    },
+    {
+     "name": "to",
+     "value": "x = 2 + (-1)t"
+    },
+    {
+     "name": "accent",
+     "value": "(-1)t"
+    }
+   ],
+   "voice_ar": "هَلْ تَعْرِفُونَ أَيْنَ يَخْتَبِئُ شُعَاعُ التَّوْجِيهِ فِي التَّمْثِيلِ الوَسِيطِيِّ؟",
+   "voice_en": "Do you know where the direction vector hides in a parametric representation?",
+   "caption_ar": "أين يختبئ شعاع التوجيه؟",
+   "caption_en": "Where does the direction vector hide?",
+   "source_ids": [
+    "tm/brain/tm_ch12.json#skill_cards/M-SPC-07",
+    "tm/out/3015/chapter_12/extras.json#q_037"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "الشعاع (2 ; 0 ; 1) من الثوابت"
+     },
+     {
+      "name": "right",
+      "value": "الشعاع من معاملات t"
+     },
+     {
+      "name": "cross_out",
+      "value": "(2 ; 0 ; 1)"
+     },
+     {
+      "name": "fix",
+      "value": "معاملات t"
+     }
+    ],
+    "voice_ar": "هَذَا فَخٌّ كَلَاسِيكِيٌّ: نَأْخُذُ الثَّوَابِتَ شُعَاعًا لِلتَّوْجِيهِ، فَنَكْتُبُ: اثْنَانِ، صِفْرٌ، وَاحِدٌ.",
+    "voice_en": "This is a classic trap: we take the constants as the direction vector, so we write: two, zero, one.",
+    "caption_ar": "فخ كلاسيكي: الثوابت ليست الشعاع",
+    "caption_en": "A classic trap: the constants are not the vector",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-307",
+     "tm/out/3015/chapter_12/extras.json#q_037"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "الثوابت || تعطي النقطة || معاملات t || تعطي الشعاع"
+     },
+     {
+      "name": "accent",
+      "value": "معاملات t"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: الثَّوَابِتُ تُعْطِينَا النُّقْطَةَ. أَمَّا مُعَامِلَاتُ تِي، فَتُعْطِينَا الشُّعَاعَ.",
+    "voice_en": "Remember: the constants give us the point. The coefficients of t give us the vector.",
+    "caption_ar": "معاملات t تعطي الشعاع",
+    "caption_en": "The coefficients of t give the vector",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-307",
+     "tm/brain/tm_ch12.json#skill_cards/M-SPC-07"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "x = 2 - t,\\ y = 3t,\\ z = 1 + 4t"
+     },
+     {
+      "name": "to",
+      "value": "\\overrightarrow{u}(-1 ; 3 ; 4)"
+     },
+     {
+      "name": "accent",
+      "value": "(-1 ; 3 ; 4)"
+     }
+    ],
+    "voice_ar": "فِي هَذَا المِثَالِ: إِكْس يُسَاوِي اثْنَانِ نَاقِصُ تِي، وَإِيغْرِيك يُسَاوِي ثَلَاثَةُ تِي، وَزِدْ يُسَاوِي وَاحِدٌ زَائِدُ أَرْبَعَةِ تِي.",
+    "voice_en": "In this example: x equals two minus t, y equals three t, and z equals one plus four t.",
+    "caption_ar": "نقرأ معاملات t",
+    "caption_en": "We read the coefficients of t",
+    "source_ids": [
+     "tm/out/3015/chapter_12/extras.json#q_037"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "الشعاع (2 ; 0 ; 1) والنقطة (−1 ; 3 ; 4)"
+     },
+     {
+      "name": "right",
+      "value": "الشعاع (−1 ; 3 ; 4) والنقطة (2 ; 0 ; 1)"
+     },
+     {
+      "name": "cross_out",
+      "value": "الشعاع (2 ; 0 ; 1) والنقطة (−1 ; 3 ; 4)"
+     },
+     {
+      "name": "fix",
+      "value": "الشعاع (−1 ; 3 ; 4)"
+     }
+    ],
+    "voice_ar": "الشُّعَاعُ هُوَ سَالِبُ وَاحِدٍ، ثَلَاثَةٌ، أَرْبَعَةٌ. وَالنُّقْطَةُ هِيَ اثْنَانِ، صِفْرٌ، وَاحِدٌ. لَا نُبَدِّلُ الدَّوْرَيْنِ.",
+    "voice_en": "The vector is minus one, three, four. The point is two, zero, one. We do not swap the two roles.",
+    "caption_ar": "لا نبدل دور الشعاع والنقطة",
+    "caption_en": "Do not swap the roles of vector and point",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-307",
+     "tm/out/3015/chapter_12/extras.json#q_037"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت وتعلموا خطوة خطوة"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِنَتَعَلَّمَ مَعًا خُطْوَةً بِخُطْوَةٍ.",
+   "voice_en": "Follow Fhemt so we can learn together, step by step.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/misconceptions/math.json#MC-MATH-307",
+   "tm/brain/tm_ch12.json#skill_cards/M-SPC-07",
+   "tm/out/3015/chapter_12/extras.json#q_037"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "x = 2 - t can be written as 2 + (-1)t",
+    "lhs": "2 - t",
+    "rhs": "2 + (-1)*t",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The coefficient of t in x = 2 - t is -1",
+    "lhs": "diff(2 - t, t)",
+    "rhs": "-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The coefficient of t in y = 3t is 3",
+    "lhs": "diff(3*t, t)",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The coefficient of t in z = 1 + 4t is 4",
+    "lhs": "diff(1 + 4*t, t)",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "At t = 0, x = 2 (the point A has x-coordinate 2)",
+    "lhs": "limit(2 - t, t, 0)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "At t = 0, y = 0 (the point A has y-coordinate 0)",
+    "lhs": "limit(3*t, t, 0)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "At t = 0, z = 1 (the point A has z-coordinate 1)",
+    "lhs": "limit(1 + 4*t, t, 0)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong move: the x-component of the direction vector is NOT the constant 2",
+    "lhs": "diff(2 - t, t)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count (1 scored question, 2018) was not used because it is too small to make a meaningful statement in a mistake video."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 67,
+  "est_seconds": 29,
+  "declared_seconds": 34,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "x = 2 - t can be written as 2 + (-1)t",
+    "lhs": "2 - t",
+    "rhs": "2 + (-1)*t",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2 - t",
+     "rhs": "2 - t"
+    }
+   },
+   {
+    "claim_en": "The coefficient of t in x = 2 - t is -1",
+    "lhs": "diff(2 - t, t)",
+    "rhs": "-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-1",
+     "rhs": "-1"
+    }
+   },
+   {
+    "claim_en": "The coefficient of t in y = 3t is 3",
+    "lhs": "diff(3*t, t)",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3",
+     "rhs": "3"
+    }
+   },
+   {
+    "claim_en": "The coefficient of t in z = 1 + 4t is 4",
+    "lhs": "diff(1 + 4*t, t)",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4",
+     "rhs": "4"
+    }
+   },
+   {
+    "claim_en": "At t = 0, x = 2 (the point A has x-coordinate 2)",
+    "lhs": "limit(2 - t, t, 0)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "At t = 0, y = 0 (the point A has y-coordinate 0)",
+    "lhs": "limit(3*t, t, 0)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "At t = 0, z = 1 (the point A has z-coordinate 1)",
+    "lhs": "limit(1 + 4*t, t, 0)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "The wrong move: the x-component of the direction vector is NOT the constant 2",
+    "lhs": "diff(2 - t, t)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 3)",
+     "lhs": "-1",
+     "rhs": "2"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3018,
+  "output_tokens": 9592,
+  "output_tokens_details": {
+   "thinking_tokens": 6612
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.05163,
+ "batch_price": true,
+ "fails": []
+}

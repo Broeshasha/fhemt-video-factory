@@ -1,0 +1,460 @@
+{
+ "id": "KEY-3004-M-DER-02",
+ "job": {
+  "id": "KEY-3004-M-DER-02",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch01",
+  "module": "3004",
+  "chapter": "chapter_01",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-DER-02",
+  "bac_count": 32,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "المماس في دقيقة: معادلة المماس خطوة بخطوة",
+   "en": "The tangent in one minute: the tangent equation step by step"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "f'(a)"
+    },
+    {
+     "name": "to",
+     "value": "y = f'(a)(x - a) + f(a)"
+    },
+    {
+     "name": "accent",
+     "value": "f'(a)"
+    }
+   ],
+   "voice_ar": "مُعَادَلَةُ المُمَاسِّ فِي سَطْرٍ وَاحِدٍ. هَيَّا نَرَاهَا خُطْوَةً خُطْوَةً.",
+   "voice_en": "The tangent equation in one line. Let's see it step by step.",
+   "caption_ar": "معادلة المماس في سطر",
+   "caption_en": "The tangent equation in one line",
+   "source_ids": [
+    "v2/brain/math_ch01.json#skill_cards/M-DER-02"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3004/chapter_01/svg/card_01_tangent_x2.svg"
+     },
+     {
+      "name": "labels",
+      "value": "المنحنى || المماس"
+     },
+     {
+      "name": "accent_label",
+      "value": "المماس"
+     }
+    ],
+    "voice_ar": "المُمَاسُّ مُسْتَقِيمٌ يَلْمَسُ المُنْحَنَى فِي نُقْطَةٍ فَاصِلَتُهَا أَ.",
+    "voice_en": "The tangent is a line that touches the curve at a point of abscissa a.",
+    "caption_ar": "المماس يلمس المنحنى",
+    "caption_en": "The tangent touches the curve",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-DER-02"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "y = f′(a)(x − a) + f(a)"
+     },
+     {
+      "name": "circle",
+      "value": "f′(a)"
+     }
+    ],
+    "voice_ar": "المَيْلُ هُوَ إِفْ بْرِيم أَ. أَمَّا إِفْ أَ فَهِيَ تَرْتِيبَةُ النُّقْطَةِ.",
+    "voice_en": "The slope is f prime of a. As for f of a, it is the ordinate of the point.",
+    "caption_ar": "الميل هو f′(a)",
+    "caption_en": "The slope is f′(a)",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-DER-02",
+     "v2/brain/misconceptions/math.json#MC-MATH-077"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2014 · جوان · علوم تجريبية · التمرين 4 · السؤال 2ب"
+     },
+     {
+      "name": "question",
+      "value": "f(x) = 1 + 2 ln x / x على ]0;+∞[ . اكتب معادلة المماس (T) للمنحنى (C_f) في النقطة ذات الفاصلة 1."
+     }
+    ],
+    "voice_ar": "سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، سَنَةَ أَلْفَيْنِ وَأَرْبَعَةَ عَشَرَ: مُعَادَلَةُ المُمَاسِّ فِي النُّقْطَةِ ذَاتِ الفَاصِلَةِ وَاحِدٍ.",
+    "voice_en": "A real bac question, year 2014: the tangent equation at the point of abscissa 1.",
+    "caption_ar": "سؤال حقيقي من البكالوريا 2014",
+    "caption_en": "A real bac question, 2014",
+    "source_ids": [
+     "v2/out/3004/chapter_01/practice.json#p_04"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "1 + \\frac{2\\ln 1}{1}"
+     },
+     {
+      "name": "cancel",
+      "value": "\\frac{2\\ln 1}{1}"
+     },
+     {
+      "name": "result",
+      "value": "f(1) = 1"
+     }
+    ],
+    "voice_ar": "أَوَّلًا: لُوغَارِيتْم وَاحِدٍ يُسَاوِي صِفْرًا. إِذَنْ إِفْ وَاحِدٍ يُسَاوِي وَاحِدًا.",
+    "voice_en": "First: the log of 1 equals zero. So f(1) equals 1.",
+    "caption_ar": "f(1) = 1",
+    "caption_en": "f(1) = 1",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-DER-02",
+     "v2/out/3004/chapter_01/practice.json#p_04"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f'(x) = \\frac{2(1 - \\ln x)}{x^{2}}"
+     },
+     {
+      "name": "to",
+      "value": "f'(1) = 2"
+     },
+     {
+      "name": "accent",
+      "value": "2"
+     }
+    ],
+    "voice_ar": "ثَانِيًا: المُشْتَقَّةُ تُعْطِي إِفْ بْرِيم وَاحِدٍ يُسَاوِي اِثْنَيْنِ. هَذَا هُوَ المَيْلُ.",
+    "voice_en": "Second: the derivative gives f prime of 1 equals 2. This is the slope.",
+    "caption_ar": "الميل f′(1) = 2",
+    "caption_en": "Slope f′(1) = 2",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-DER-02",
+     "v2/out/3004/chapter_01/practice.json#p_04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "الميل = f(1) = 1"
+     },
+     {
+      "name": "right",
+      "value": "الميل = f′(1) = 2"
+     },
+     {
+      "name": "cross_out",
+      "value": "f(1) = 1"
+     },
+     {
+      "name": "fix",
+      "value": "f′(1) = 2"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: أَنْ نَخْلِطَ المَيْلَ بِالتَّرْتِيبَةِ. المَيْلُ هُوَ إِفْ بْرِيم، لَا إِفْ.",
+    "voice_en": "A classic trap: mixing up the slope with the ordinate. The slope is f prime, not f.",
+    "caption_ar": "لا تخلطوا الميل بالترتيبة",
+    "caption_en": "Don't mix up slope and ordinate",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-077"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "y = 2(x - 1) + 1"
+     },
+     {
+      "name": "to",
+      "value": "y = 2x - 1"
+     },
+     {
+      "name": "accent",
+      "value": "2x - 1"
+     }
+    ],
+    "voice_ar": "نُعَوِّضُ: إِيغْرِيك يُسَاوِي اِثْنَيْنِ فِي إِكْس نَاقِص وَاحِدٍ، زَائِد وَاحِدٍ. إِذَنْ إِيغْرِيك يُسَاوِي اِثْنَيْنِ إِكْس نَاقِص وَاحِدٍ.",
+    "voice_en": "We substitute: y equals 2 times (x minus 1), plus 1. So y equals 2x minus 1.",
+    "caption_ar": "y = 2x − 1",
+    "caption_en": "y = 2x − 1",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-DER-02",
+     "v2/out/3004/chapter_01/practice.json#p_04"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "معادلة المماس (T)"
+     },
+     {
+      "name": "points",
+      "value": "0.25"
+     }
+    ],
+    "voice_ar": "هَذَا نَفْسُ الجَوَابِ النَّمُوذَجِيِّ الرَّسْمِيِّ: إِيغْرِيك يُسَاوِي اِثْنَيْنِ إِكْس نَاقِص وَاحِدٍ. وَقِيمَةُ هَذَا الجُزْءِ رُبْعُ نُقْطَةٍ.",
+    "voice_en": "This is the same as the official model answer: y equals 2x minus 1. This part is worth a quarter of a point.",
+    "caption_ar": "الجواب النموذجي الرسمي",
+    "caption_en": "The official model answer",
+    "source_ids": [
+     "v2/out/3004/chapter_01/practice.json#p_04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "32 سؤالا منقطا في فهرسنا للبكالوريا، 2008-2026"
+     },
+     {
+      "name": "circle",
+      "value": "32 سؤالا"
+     }
+    ],
+    "voice_ar": "فِي فِهْرِسِنَا لِأَسْئِلَةِ البَكَالُورْيَا الحَقِيقِيَّةِ، اِثْنَانِ وَثَلَاثُونَ سُؤَالًا مُنَقَّطًا يَخُصُّ المُمَاسَّ، مِنْ أَلْفَيْنِ وَثَمَانِيَةٍ إِلَى أَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ.",
+    "voice_en": "In our index of real bac questions, 32 scored questions are about the tangent, from 2008 to 2026.",
+    "caption_ar": "32 سؤالا منقطا عن المماس",
+    "caption_en": "32 scored questions on the tangent",
+    "source_ids": [
+     "v2/brain/math/bac_steps.json#3004/count/M-DER-02"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 6,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_01/source.json#chapter.title",
+   "v2/brain/math_ch01.json#skill_cards/M-DER-02",
+   "v2/brain/misconceptions/math.json#MC-MATH-077",
+   "v2/brain/math/bac_steps.json#3004/count/M-DER-02",
+   "v2/out/3004/chapter_01/practice.json#p_04"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "f(1) = 1 + 2 ln(1)/1 = 1",
+    "lhs": "1+2*log(1)/1",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The derivative of 1 + 2 ln x / x is 2(1 - ln x)/x^2",
+    "lhs": "diff(1+2*log(x)/x, x)",
+    "rhs": "2*(1-log(x))/x**2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "f'(1) = 2",
+    "lhs": "2*(1-log(1))/1**2",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2(x - 1) + 1 = 2x - 1",
+    "lhs": "2*(x-1)+1",
+    "rhs": "2*x-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong move: taking the slope as f(1) = 1 is not the same as f'(1) = 2",
+    "lhs": "1+2*log(1)/1",
+    "rhs": "2*(1-log(1))/1**2",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 3 bac_paper.exam_sheet.header 61 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 134,
+  "est_seconds": 58,
+  "declared_seconds": 72,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "f(1) = 1 + 2 ln(1)/1 = 1",
+    "lhs": "1+2*log(1)/1",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "The derivative of 1 + 2 ln x / x is 2(1 - ln x)/x^2",
+    "lhs": "diff(1+2*log(x)/x, x)",
+    "rhs": "2*(1-log(x))/x**2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-2*log(x)/x**2 + 2/x**2",
+     "rhs": "(2 - 2*log(x))/x**2"
+    }
+   },
+   {
+    "claim_en": "f'(1) = 2",
+    "lhs": "2*(1-log(1))/1**2",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "2(x - 1) + 1 = 2x - 1",
+    "lhs": "2*(x-1)+1",
+    "rhs": "2*x-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*x - 1",
+     "rhs": "2*x - 1"
+    }
+   },
+   {
+    "claim_en": "Wrong move: taking the slope as f(1) = 1 is not the same as f'(1) = 2",
+    "lhs": "1+2*log(1)/1",
+    "rhs": "2*(1-log(1))/1**2",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 1)",
+     "lhs": "1",
+     "rhs": "2"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3868,
+  "output_tokens": 12333,
+  "output_tokens_details": {
+   "thinking_tokens": 8122
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.066185,
+ "batch_price": true
+}

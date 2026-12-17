@@ -1,0 +1,400 @@
+{
+ "id": "KEY-3015-M-INT-04",
+ "job": {
+  "id": "KEY-3015-M-INT-04",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch06",
+  "module": "3015",
+  "chapter": "chapter_06",
+  "also_modules": [],
+  "skill": "M-INT-04",
+  "bac_count": 2,
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "math_motion"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "حساب تكامل: أصلية أولا، ثم العلوي ناقص السفلي",
+   "en": "Computing an integral: a primitive first, then upper minus lower"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4.5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "$F(a) - F(b)$"
+    },
+    {
+     "name": "right",
+     "value": "$F(b) - F(a)$"
+    },
+    {
+     "name": "cross_out",
+     "value": "$F(a) - F(b)$"
+    },
+    {
+     "name": "fix",
+     "value": "$F(b) - F(a)$"
+    }
+   ],
+   "voice_ar": "قَبْلَ أَنْ نَبْدَأَ، أَيُّ الطَّرِيقَتَيْنِ صَحِيحَةٌ فِي حِسَابِ التَّكَامُلِ؟",
+   "voice_en": "Before we start, which of the two ways is correct for computing an integral?",
+   "caption_ar": "أيهما الصحيح؟",
+   "caption_en": "Which one is right?",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-189"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7.5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "أصلية أولا، ثم العلوي ناقص السفلي"
+     },
+     {
+      "name": "highlight",
+      "value": "العلوي ناقص السفلي"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: التَّكَامُلُ مِنْ أَ إِلَى بِي عَدَدٌ حَقِيقِيٌّ. نَبْدَأُ بِإِيجَادِ أَصْلِيَّةٍ لِلدَّالَّةِ، ثُمَّ نَقُولُ: العُلْوِيُّ نَاقِصُ السُّفْلِيِّ.",
+    "voice_en": "Remember: the integral from a to b is a real number. We start by finding a primitive of the function, then we say: upper minus lower.",
+    "caption_ar": "أصلية أولا، ثم العلوي ناقص السفلي",
+    "caption_en": "Primitive first, then upper minus lower",
+    "source_ids": [
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-04"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\int_0^1 (2x + e^{x})\\,dx"
+     },
+     {
+      "name": "to",
+      "value": "\\left[ x^{2} + e^{x} \\right]_0^1"
+     },
+     {
+      "name": "accent",
+      "value": "x^{2} + e^{x}"
+     }
+    ],
+    "voice_ar": "لِنَحْسُبْ تَكَامُلَ الدَّالَّةِ اثْنَيْنِ إِكْس زَائِدَ إِ أُسْ إِكْس، مِنْ صِفْرٍ إِلَى وَاحِدٍ. أَصْلِيَّتُهَا إِكْس تَرْبِيعٌ زَائِدٌ إِ أُسْ إِكْس.",
+    "voice_en": "Let's compute the integral of 2x + e^x from 0 to 1. Its primitive is x squared plus e to the x.",
+    "caption_ar": "نجد الأصلية أولا",
+    "caption_en": "Find the primitive first",
+    "source_ids": [
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "عوضوا الحدين في الأصلية F"
+     },
+     {
+      "name": "highlight",
+      "value": "الأصلية F"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "ثُمَّ نُعَوِّضُ الحَدَّيْنِ فِي الأَصْلِيَّةِ، لَا فِي الدَّالَّةِ المُعْطَاةِ. هَذَا فَخٌّ كَلَاسِيكِيٌّ، فَلَاحِظُوا جَيِّدًا، وَلَا نَسْتَعْمِلُ أَصْلِيَّةً خَاطِئَةً.",
+    "voice_en": "Then we put the bounds into the primitive, not into the given function. This is a classic trap, so look carefully, and don't use a wrong primitive.",
+    "caption_ar": "عوضوا في الأصلية لا في الدالة",
+    "caption_en": "Plug into the primitive, not the function",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-188"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "1 + e - 1"
+     },
+     {
+      "name": "cancel",
+      "value": "1 || - 1"
+     },
+     {
+      "name": "result",
+      "value": "e"
+     }
+    ],
+    "voice_ar": "نَحْسُبُ إِفْ وَاحِدٍ نَاقِصَ إِفْ صِفْرٍ: وَاحِدٌ زَائِدُ إِ، نَاقِصُ صِفْرٍ زَائِدِ وَاحِدٍ. الوَاحِدُ يُحْذَفُ مَعَ الوَاحِدِ، فَيَبْقَى إِ.",
+    "voice_en": "We compute F(1) minus F(0): one plus e, minus zero plus one. The one cancels with the one, so e remains.",
+    "caption_ar": "الواحد يحذف مع الواحد",
+    "caption_en": "The one cancels the one",
+    "source_ids": [
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "السفلي ناقص العلوي"
+     },
+     {
+      "name": "right",
+      "value": "العلوي ناقص السفلي"
+     },
+     {
+      "name": "cross_out",
+      "value": "السفلي ناقص العلوي"
+     },
+     {
+      "name": "fix",
+      "value": "العلوي ناقص السفلي"
+     }
+    ],
+    "voice_ar": "وَانْتَبِهُوا لِلتَّرْتِيبِ، فَالعَكْسُ يُغَيِّرُ الإِشَارَةَ. السُّفْلِيُّ نَاقِصُ العُلْوِيِّ خَطَأٌ. الصَّحِيحُ هُوَ العُلْوِيُّ نَاقِصُ السُّفْلِيِّ. لِذَلِكَ نَكْتُبُ الحَدَّيْنِ بِعِنَايَةٍ.",
+    "voice_en": "Watch the order, because reversing it changes the sign. Lower minus upper is wrong. The right way is upper minus lower. So we write the bounds carefully.",
+    "caption_ar": "الترتيب مهم: العلوي ناقص السفلي",
+    "caption_en": "Order matters: upper minus lower",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-189"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "التكامل عدد حقيقي وليس دالة"
+     },
+     {
+      "name": "highlight",
+      "value": "عدد حقيقي"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "وَتَذَكَّرُوا أَنَّ نَاتِجَ التَّكَامُلِ عَدَدٌ حَقِيقِيٌّ، وَلَيْسَ دَالَّةً. إِكْس هُنَا مُتَغَيِّرٌ صَامِتٌ، فَلَا نَخْلِطُهُ بِالأَصْلِيَّةِ، وَهِيَ دَالَّةٌ.",
+    "voice_en": "And remember that the result of an integral is a real number, not a function. Here x is a dummy variable, so we don't confuse it with the primitive, which is a function.",
+    "caption_ar": "التكامل عدد حقيقي",
+    "caption_en": "An integral is a real number",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-191"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\int_0^1 (2x + e^{x})\\,dx"
+     },
+     {
+      "name": "to",
+      "value": "e"
+     },
+     {
+      "name": "accent",
+      "value": "e"
+     }
+    ],
+    "voice_ar": "تَكَامُلُ اثْنَيْنِ إِكْس زَائِدٍ إِ أُسْ إِكْس، مِنْ صِفْرٍ إِلَى وَاحِدٍ، يُسَاوِي إِ. أَصْلِيَّةٌ أَوَّلًا، ثُمَّ العُلْوِيُّ نَاقِصُ السُّفْلِيِّ.",
+    "voice_en": "The integral of 2x + e^x from 0 to 1 equals e. A primitive first, then upper minus lower.",
+    "caption_ar": "النتيجة: عدد حقيقي يساوي e",
+    "caption_en": "Result: a real number equal to e",
+    "source_ids": [
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-04"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4.5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/tm_ch06.json#skill_cards/M-INT-04",
+   "tm/brain/misconceptions/math.json#MC-MATH-188",
+   "tm/brain/misconceptions/math.json#MC-MATH-189",
+   "tm/brain/misconceptions/math.json#MC-MATH-191"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "x^2 + e^x is a primitive of 2x + e^x",
+    "lhs": "diff(x**2 + exp(x), x)",
+    "rhs": "2*x + exp(x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "F(1) - F(0) = e for F(x) = x^2 + e^x",
+    "lhs": "(1**2 + exp(1)) - (0**2 + exp(0))",
+    "rhs": "E",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(1 + e) - (0 + 1) simplifies to e",
+    "lhs": "(1 + E) - (0 + 1)",
+    "rhs": "E",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong order F(0) - F(1) does NOT give e",
+    "lhs": "(0**2 + exp(0)) - (1**2 + exp(1))",
+    "rhs": "E",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 144,
+  "est_seconds": 63,
+  "declared_seconds": 66,
+  "styles_used": [
+   "math_motion",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "x^2 + e^x is a primitive of 2x + e^x",
+    "lhs": "diff(x**2 + exp(x), x)",
+    "rhs": "2*x + exp(x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*x + exp(x)",
+     "rhs": "2*x + exp(x)"
+    }
+   },
+   {
+    "claim_en": "F(1) - F(0) = e for F(x) = x^2 + e^x",
+    "lhs": "(1**2 + exp(1)) - (0**2 + exp(0))",
+    "rhs": "E",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "E",
+     "rhs": "E"
+    }
+   },
+   {
+    "claim_en": "(1 + e) - (0 + 1) simplifies to e",
+    "lhs": "(1 + E) - (0 + 1)",
+    "rhs": "E",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "E",
+     "rhs": "E"
+    }
+   },
+   {
+    "claim_en": "Wrong order F(0) - F(1) does NOT give e",
+    "lhs": "(0**2 + exp(0)) - (1**2 + exp(1))",
+    "rhs": "E",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 5.44)",
+     "lhs": "-E",
+     "rhs": "E"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2769,
+  "output_tokens": 11756,
+  "output_tokens_details": {
+   "thinking_tokens": 7899
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.062201,
+ "batch_price": true,
+ "fails": []
+}

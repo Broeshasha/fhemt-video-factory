@@ -1,0 +1,437 @@
+{
+ "id": "CH-3015-05",
+ "job": {
+  "id": "CH-3015-05",
+  "kind": "chapter",
+  "subject": "math",
+  "batch": "tm/tm_ch05",
+  "module": "3015",
+  "chapter": "chapter_05",
+  "also_modules": [],
+  "example_skill": "M-SEQ-09",
+  "styles": [
+   "math_motion",
+   "big_numbers",
+   "whiteboard"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   120
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "المتتاليات العددية في دقيقتين",
+   "en": "Numerical sequences in 2 minutes"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "big_numbers",
+   "whiteboard"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "u_{n+1} = a u_n + b"
+    },
+    {
+     "name": "to",
+     "value": "v_{n+1} = a v_n"
+    },
+    {
+     "name": "accent",
+     "value": "v_n = u_n - \\ell"
+    }
+   ],
+   "voice_ar": "كَيْفَ نُحَوِّلُ مُتَتَالِيَةً صَعْبَةً إِلَى مُتَتَالِيَةٍ هَنْدَسِيَّةٍ؟",
+   "voice_en": "How do we turn a hard sequence into a geometric sequence?",
+   "caption_ar": "متتالية صعبة؟ لنحوّلها",
+   "caption_en": "A hard sequence? Let's transform it",
+   "source_ids": [
+    "tm/brain/tm_ch05.json#skill_cards/M-SEQ-08"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 9,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3015/chapter_05/svg/fig_01_cobweb_2023.svg"
+     },
+     {
+      "name": "caption",
+      "value": "الحدود والتمثيل البياني"
+     }
+    ],
+    "voice_ar": "نَبْدَأُ بِالحُدُودِ وَالتَّمْثِيلِ البَيَانِيِّ. مِنْ حَدٍّ نَصْعَدُ إِلَى المُنْحَنَى، ثُمَّ نَذْهَبُ أُفُقِيًّا إِلَى المُسْتَقِيمِ، ثُمَّ نَنْزِلُ إِلَى الحَدِّ التَّالِي.",
+    "voice_en": "We start with the terms and the graph. From a term we go up to the curve, then across to the line, then down to the next term.",
+    "caption_ar": "من حد إلى الحد التالي",
+    "caption_en": "From one term to the next",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-01"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "الفرق أو النسبة: عدد ثابت"
+     },
+     {
+      "name": "highlight",
+      "value": "عدد ثابت"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "المُتَتَالِيَةُ حِسَابِيَّةٌ أَوْ هَنْدَسِيَّةٌ؟ نَحْسُبُ الفَرْقَ أَوِ النِّسْبَةَ. إِذَا وَجَدْنَا عَدَدًا ثَابِتًا لَا يَتَعَلَّقُ بِإِنْ، فَقَدْ عَرَفْنَا النَّوْعَ.",
+    "voice_en": "Arithmetic or geometric? We compute the difference or the ratio. If we find a constant number that does not depend on n, we know the type.",
+    "caption_ar": "حسابية أم هندسية؟",
+    "caption_en": "Arithmetic or geometric?",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "p(n)"
+     },
+     {
+      "name": "to",
+      "value": "p(n+1)"
+     },
+     {
+      "name": "accent",
+      "value": "p(n+1)"
+     }
+    ],
+    "voice_ar": "التَّرَاجُعُ خُطْوَتَانِ: التَّحَقُّقُ، ثُمَّ الوِرَاثَةُ. بَعْدَهَا نَدْرُسُ إِشَارَةَ الفَرْقِ بَيْنَ حَدٍّ وَالحَدِّ السَّابِقِ.",
+    "voice_en": "Induction is two steps: the check, then heredity. After that we study the sign of the difference between a term and the previous term.",
+    "caption_ar": "التراجع: تحقق ثم وراثة",
+    "caption_en": "Induction: check, then heredity",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-03",
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-04"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3015/chapter_05/svg/fig_07_qn.svg"
+     },
+     {
+      "name": "caption",
+      "value": "متزايدة ومحدودة: متقاربة"
+     }
+    ],
+    "voice_ar": "مُتَزَايِدَةٌ وَمَحْدُودَةٌ مِنَ الأَعْلَى تَعْنِي مُتَقَارِبَةً. وَقُوَى الأَسَاسِ تَقْتَرِبُ مِنْ صِفْرٍ لَمَّا يَكُونُ بَيْنَ سَالِبِ وَاحِدٍ وَوَاحِدٍ.",
+    "voice_en": "Increasing and bounded above means convergent. And the powers of the base approach zero when the base is between minus one and one.",
+    "caption_ar": "التقارب ونهاية qⁿ",
+    "caption_en": "Convergence and the limit of qⁿ",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-05",
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-06"
+    ]
+   },
+   {
+    "seconds": 10,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\ell = a\\ell + b"
+     },
+     {
+      "name": "term",
+      "value": "a\\ell"
+     },
+     {
+      "name": "direction",
+      "value": "left"
+     },
+     {
+      "name": "result",
+      "value": "\\ell = \\frac{b}{1-a}"
+     }
+    ],
+    "voice_ar": "لَمَّا يُسَاوِي الحَدُّ التَّالِي أَ ضَرْبُ الحَدِّ زَائِدَ بِي، نَحْسُبُ بِي عَلَى وَاحِدٍ نَاقِصِ أَ، وَنَطْرَحُهُ مِنَ الحَدِّ، فَنَجِدُ هَنْدَسِيَّةً.",
+    "voice_en": "When the next term equals a times the term plus b, we compute b over one minus a and subtract it from the term, and we find a geometric sequence.",
+    "caption_ar": "المتتالية المساعدة",
+    "caption_en": "The auxiliary sequence",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-08"
+    ]
+   },
+   {
+    "seconds": 10,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "S = 2 \\times \\frac{1-3^{6}}{1-3}"
+     },
+     {
+      "name": "to",
+      "value": "S = 3^{6} - 1"
+     },
+     {
+      "name": "accent",
+      "value": "3^{6} - 1"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: اِثْنَانِ زَائِدَ سِتَّةٍ زَائِدَ ثَمَانِيَةَ عَشَرَ وَهَكَذَا. هَنْدَسِيَّةٌ أَسَاسُهَا ثَلَاثَةٌ، وَسِتَّةُ حُدُودٍ. المَجْمُوعُ ثَلَاثَةٌ أُسُّ سِتَّةٍ نَاقِصُ وَاحِدٍ.",
+    "voice_en": "Example: two plus six plus eighteen and so on. Geometric with ratio three, and six terms. The sum is three to the power six minus one.",
+    "caption_ar": "مجموع هندسي: 6 حدود",
+    "caption_en": "Geometric sum: 6 terms",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-09"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "big_numbers.count_up",
+    "params": [
+     {
+      "name": "value",
+      "value": "21"
+     },
+     {
+      "name": "label",
+      "value": "سؤالا منقطا عن المجاميع والجداءات"
+     }
+    ],
+    "voice_ar": "وَفِي فَهْرَسِنَا لِأَسْئِلَةِ البَكَالُورْيَا الحَقِيقِيَّةِ، مِنْ أَلْفَيْنِ وَثَمَانِيَةَ عَشَرَ إِلَى أَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ: وَاحِدٌ وَعِشْرُونَ سُؤَالًا مُنَقَّطًا عَنِ المَجَامِيعِ وَالجُدَاءَاتِ.",
+    "voice_en": "In our index of real bac papers, from 2018 to 2026: 21 scored questions on sums and products.",
+    "caption_ar": "21 سؤالا في فهرس البكالوريا",
+    "caption_en": "21 questions in our bac index",
+    "source_ids": [
+     "tm/brain/math/bac_steps.json#3015/count/M-SEQ-09"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "فصلا بعد فصل نفهم"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ، وَلْنَفْهَمْ فَصْلًا بَعْدَ فَصْلٍ.",
+   "voice_en": "Follow Fhemt, and let's understand chapter after chapter.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3015/chapter_05/source.json#chapter.title",
+   "tm/brain/tm_ch05.json#skill_cards/M-SEQ-01",
+   "tm/brain/tm_ch05.json#skill_cards/M-SEQ-02",
+   "tm/brain/tm_ch05.json#skill_cards/M-SEQ-03",
+   "tm/brain/tm_ch05.json#skill_cards/M-SEQ-04",
+   "tm/brain/tm_ch05.json#skill_cards/M-SEQ-05",
+   "tm/brain/tm_ch05.json#skill_cards/M-SEQ-06",
+   "tm/brain/tm_ch05.json#skill_cards/M-SEQ-08",
+   "tm/brain/tm_ch05.json#skill_cards/M-SEQ-09",
+   "tm/brain/math/bac_steps.json#3015/count/M-SEQ-09"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "With l = b/(1-a), (a*u + b) - l equals a*(u - l), so the auxiliary sequence is geometric with ratio a",
+    "lhs": "(a*un + b) - b/(1 - a)",
+    "rhs": "a*(un - b/(1 - a))",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "l = b/(1-a) solves l = a*l + b",
+    "lhs": "b/(1 - a)",
+    "rhs": "a*(b/(1 - a)) + b",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Geometric sum 2*(1-3^6)/(1-3) equals 3^6 - 1",
+    "lhs": "2*(1 - 3**6)/(1 - 3)",
+    "rhs": "3**6 - 1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "3^6 - 1 equals 728",
+    "lhs": "3**6 - 1",
+    "rhs": "728",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Number of terms from exponent 0 to 5 is last - first + 1 = 6",
+    "lhs": "5 - 0 + 1",
+    "rhs": "6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The terms 2 + 6 + 18 + 54 + 162 + 486 add up to 728",
+    "lhs": "2 + 6 + 18 + 54 + 162 + 486",
+    "rhs": "728",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "Skills M-SEQ-07 (squeeze and comparison) and M-SEQ-10 (adjacent sequences) are not covered, to keep the video within the scene limit and the target length; the bac index shows 2 and 0 scored questions for them.",
+   "The real bac item (2025 June, exercise 2, question 3.b) was not used; the chapter video uses the worked example from the pack instead."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 139,
+  "est_seconds": 60,
+  "declared_seconds": 71,
+  "styles_used": [
+   "big_numbers",
+   "math_motion",
+   "whiteboard"
+  ],
+  "sympy": [
+   {
+    "claim_en": "With l = b/(1-a), (a*u + b) - l equals a*(u - l), so the auxiliary sequence is geometric with ratio a",
+    "lhs": "(a*un + b) - b/(1 - a)",
+    "rhs": "a*(un - b/(1 - a))",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "a*un + b - b/(1 - a)",
+     "rhs": "a*(-b/(1 - a) + un)"
+    }
+   },
+   {
+    "claim_en": "l = b/(1-a) solves l = a*l + b",
+    "lhs": "b/(1 - a)",
+    "rhs": "a*(b/(1 - a)) + b",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "b/(1 - a)",
+     "rhs": "a*b/(1 - a) + b"
+    }
+   },
+   {
+    "claim_en": "Geometric sum 2*(1-3^6)/(1-3) equals 3^6 - 1",
+    "lhs": "2*(1 - 3**6)/(1 - 3)",
+    "rhs": "3**6 - 1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "728",
+     "rhs": "728"
+    }
+   },
+   {
+    "claim_en": "3^6 - 1 equals 728",
+    "lhs": "3**6 - 1",
+    "rhs": "728",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "728",
+     "rhs": "728"
+    }
+   },
+   {
+    "claim_en": "Number of terms from exponent 0 to 5 is last - first + 1 = 6",
+    "lhs": "5 - 0 + 1",
+    "rhs": "6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "6",
+     "rhs": "6"
+    }
+   },
+   {
+    "claim_en": "The terms 2 + 6 + 18 + 54 + 162 + 486 add up to 728",
+    "lhs": "2 + 6 + 18 + 54 + 162 + 486",
+    "rhs": "728",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "728",
+     "rhs": "728"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 8490,
+  "output_tokens": 17276,
+  "output_tokens_details": {
+   "thinking_tokens": 12935
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.095522,
+ "batch_price": true
+}

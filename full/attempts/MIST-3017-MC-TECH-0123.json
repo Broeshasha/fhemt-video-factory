@@ -1,0 +1,254 @@
+{
+ "id": "MIST-3017-MC-TECH-0123",
+ "job": {
+  "id": "MIST-3017-MC-TECH-0123",
+  "kind": "mistake",
+  "subject": "tech",
+  "batch": "tm/ele_ch09",
+  "module": "3017",
+  "chapter": "chapter_09",
+  "also_modules": [],
+  "misconception": "MC-TECH-0123",
+  "quiz_options_using_it": 9,
+  "styles": [
+   "whiteboard",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: وظائف عناصر دارة التغذية",
+   "en": "Common mistake: the functions of the supply elements"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "whiteboard",
+   "kinetic",
+   "wrong_right"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "whiteboard.diagram_draw",
+   "params": [
+    {
+     "name": "figure",
+     "value": "tm/out/3017/chapter_09/svg/ele_ch09_chain.svg"
+    },
+    {
+     "name": "caption",
+     "value": "لكل عنصر وظيفة واحدة"
+    }
+   ],
+   "voice_ar": "لِكُلِّ عُنْصُرٍ فِي دَارَةِ التَّغْذِيَةِ وَظِيفَةٌ وَاحِدَةٌ.",
+   "voice_en": "Each element in the supply circuit has one function.",
+   "caption_ar": "لكل عنصر وظيفة واحدة",
+   "caption_en": "One function per element",
+   "source_ids": [
+    "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-05"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "الجسر يقوم بالترشيح"
+     },
+     {
+      "name": "right",
+      "value": "الجسر يقوم بالتقويم"
+     },
+     {
+      "name": "cross_out",
+      "value": "بالترشيح"
+     },
+     {
+      "name": "fix",
+      "value": "بالتقويم"
+     }
+    ],
+    "voice_ar": "خَطَأٌ شَائِعٌ: خَلْطُ وَظَائِفِ العَنَاصِرِ. كَأَنْ نَقُولَ إِنَّ الجِسْرَ يَقُومُ بِالتَّرْشِيحِ.",
+    "voice_en": "A common mistake: mixing up the functions of the elements. For example, saying the bridge does the filtering.",
+    "caption_ar": "خلط الوظائف خطأ شائع",
+    "caption_en": "Mixing up functions is a common mistake",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0123",
+     "tm/out/3017/chapter_09/extras.json#q_501"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "محول: تخفيض || جسر: تقويم || مكثفة: ترشيح || منظم: تثبيت"
+     },
+     {
+      "name": "accent",
+      "value": "مكثفة: ترشيح"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "المُحَوِّلُ لِلتَّخْفِيضِ، وَالجِسْرُ لِلتَّقْوِيمِ، وَالمُكَثِّفَةُ لِلتَّرْشِيحِ، وَالمُنَظِّمُ لِلتَّثْبِيتِ.",
+    "voice_en": "The transformer steps down, the bridge rectifies, the capacitor filters, the regulator regulates.",
+    "caption_ar": "الإصلاح: وظيفة لكل عنصر",
+    "caption_en": "The fix: one function per element",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0123"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "الجسر يجعل النوبتين موجبتين: تقويم ثنائي النوبة"
+     },
+     {
+      "name": "highlight",
+      "value": "تقويم ثنائي النوبة"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "الجِسْرُ يَجْعَلُ النَّوْبَتَيْنِ مُوجَبَتَيْنِ. إِذَنْ هُوَ تَقْوِيمٌ ثُنَائِيُّ النَّوْبَةِ.",
+    "voice_en": "The bridge makes both half-waves positive. So it is full-wave rectification.",
+    "caption_ar": "الجسر = تقويم",
+    "caption_en": "Bridge = rectification",
+    "source_ids": [
+     "tm/out/3017/chapter_09/extras.json#q_502"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3017/chapter_09/svg/ele_ch09_chain.svg"
+     },
+     {
+      "name": "labels",
+      "value": "تخفيض || تقويم || ترشيح || تثبيت"
+     },
+     {
+      "name": "accent_label",
+      "value": "ترشيح"
+     }
+    ],
+    "voice_ar": "وَهَكَذَا تَتَرَتَّبُ العَنَاصِرُ فِي الدَّارَةِ، وَلِكُلٍّ مِنْهَا دَوْرُهُ.",
+    "voice_en": "This is how the elements are arranged in the circuit, each with its own role.",
+    "caption_ar": "ترتيب العناصر ووظائفها",
+    "caption_en": "The order of the elements and their functions",
+    "source_ids": [
+     "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-05"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "وظيفة واحدة || لكل عنصر"
+     },
+     {
+      "name": "accent",
+      "value": "وظيفة واحدة"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: لِكُلِّ عُنْصُرٍ وَظِيفَةٌ وَاحِدَةٌ، وَلَا يَقُومُ عُنْصُرٌ بِعَمَلِ غَيْرِهِ.",
+    "voice_en": "Remember: each element has one function, and no element does another's job.",
+    "caption_ar": "وظيفة واحدة لكل عنصر",
+    "caption_en": "One function per element",
+    "source_ids": [
+     "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-05"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا لمزيد من الأخطاء الشائعة"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِمَزِيدٍ مِنَ الأَخْطَاءِ الشَّائِعَةِ.",
+   "voice_en": "Follow Fhemt for more common mistakes.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3017/chapter_09/source.json#chapter.title",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0123",
+   "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-05",
+   "tm/out/3017/chapter_09/extras.json#q_501",
+   "tm/out/3017/chapter_09/extras.json#q_502"
+  ],
+  "math_checks": [],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 59,
+  "est_seconds": 26,
+  "declared_seconds": 38,
+  "styles_used": [
+   "kinetic",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": []
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3459,
+  "output_tokens": 5376,
+  "output_tokens_details": {
+   "thinking_tokens": 3022
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.030991,
+ "batch_price": true,
+ "fails": []
+}

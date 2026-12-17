@@ -1,0 +1,449 @@
+{
+ "id": "KEY-3004-M-STU-11",
+ "job": {
+  "id": "KEY-3004-M-STU-11",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch04",
+  "module": "3004",
+  "chapter": "chapter_04",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-STU-11",
+  "bac_count": 0,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "عائلات الدوال: النقطة الثابتة",
+   "en": "Families of functions: the fixed point"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4.5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "نقطة تتعلق بـ m"
+    },
+    {
+     "name": "right",
+     "value": "نقطة ثابتة: B(x) = 0"
+    },
+    {
+     "name": "cross_out",
+     "value": "تتعلق بـ m"
+    },
+    {
+     "name": "fix",
+     "value": "B(x) = 0"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَجِدُ نُقْطَةً مُشْتَرَكَةً بَيْنَ كُلِّ المُنْحَنَيَاتِ؟ لِنَرَ.",
+   "voice_en": "How do we find a point common to all the curves? Let's see.",
+   "caption_ar": "نقطة مشتركة بين كل المنحنيات",
+   "caption_en": "A point common to all the curves",
+   "source_ids": [
+    "v2/brain/math_ch04.json#skill_cards/M-STU-11",
+    "v2/brain/misconceptions/math.json#MC-MATH-150"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f_m(x)=x^{2}+m(x-2)"
+     },
+     {
+      "name": "to",
+      "value": "f_m(x)=A(x)+mB(x)"
+     },
+     {
+      "name": "accent",
+      "value": "mB(x)"
+     }
+    ],
+    "voice_ar": "لَدَيْنَا إِفْ إِمْ مِنْ إِكْس يُسَاوِي إِكْس تَرْبِيع زَائِدَ إِمْ ضَرْبَ إِكْس نَاقِص اِثْنَيْنِ. نَجْمَعُ الحُدُودَ الَّتِي فِيهَا إِمْ.",
+    "voice_en": "We have f_m(x) = x² + m times (x − 2). We group the terms that contain m.",
+    "caption_ar": "اجمعوا الحدود التي فيها m",
+    "caption_en": "Group the terms that contain m",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-11"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "قيمة x تبقي m في الجواب"
+     },
+     {
+      "name": "right",
+      "value": "نحل B(x) = 0 ثم y = A(x)"
+     },
+     {
+      "name": "cross_out",
+      "value": "تبقي m في الجواب"
+     },
+     {
+      "name": "fix",
+      "value": "B(x) = 0"
+     }
+    ],
+    "voice_ar": "خَطَأٌ شَائِعٌ: إِيجَادُ نُقْطَةٍ تَتَعَلَّقُ بِإِمْ. النُّقْطَةُ الثَّابِتَةُ تَحْتَاجُ بِي مِنْ إِكْس يُسَاوِي صِفْرًا.",
+    "voice_en": "A common mistake: finding a point that depends on m. A fixed point needs B(x) = 0.",
+    "caption_ar": "فخ شائع: نقطة تتعلق بـ m",
+    "caption_en": "A classic trap: a point that depends on m",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-150"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "x-2=0"
+     },
+     {
+      "name": "term",
+      "value": "-2"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "x=2"
+     }
+    ],
+    "voice_ar": "هُنَا أَ مِنْ إِكْس يُسَاوِي إِكْس تَرْبِيع، وَبِي مِنْ إِكْس يُسَاوِي إِكْس نَاقِص اِثْنَيْنِ. نَحُلُّ: إِكْس يُسَاوِي اِثْنَانِ.",
+    "voice_en": "Here A(x) = x² and B(x) = x − 2. We solve: x = 2.",
+    "caption_ar": "B(x) = 0 تعطي x = 2",
+    "caption_en": "B(x) = 0 gives x = 2",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-11"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "f_m(2)=2^{2}+m(2-2)"
+     },
+     {
+      "name": "cancel",
+      "value": "m(2-2)"
+     },
+     {
+      "name": "result",
+      "value": "f_m(2)=4"
+     }
+    ],
+    "voice_ar": "نُعَوِّضُ إِكْس بِاثْنَيْنِ: يَخْتَفِي الحَدُّ الَّذِي فِيهِ إِمْ، فَنَجِدُ أَرْبَعَةً. النُّقْطَةُ: اثْنَانِ، أَرْبَعَةٌ.",
+    "voice_en": "We replace x by 2: the term with m disappears and we get 4. The point: (2;4).",
+    "caption_ar": "النقطة (2;4)",
+    "caption_en": "The point (2;4)",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-11"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "بكالوريا 2019 - جوان - رياضيات - الموضوع الثاني - التمرين 4"
+     },
+     {
+      "name": "question",
+      "value": "f_k(x) = (x + 1)²e^{−kx} حيث k وسيط حقيقي. احسب f′_k(x)، ثم حدّد حسب قيم الوسيط k اتجاه تغير f_k."
+     }
+    ],
+    "voice_ar": "سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، جُوَان أَلْفَيْنِ وَتِسْعَةَ عَشَرَ، شُعْبَةُ الرِّيَاضِيَّاتِ، التَّمْرِينُ الرَّابِعُ.",
+    "voice_en": "A real question from the bac, June 2019, Mathematics stream, Exercise 4.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "v2/out/3014/chapter_04/practice.json#p_06"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "حدّد حسب قيم الوسيط الحقيقي k اتجاه تغير الدالة f_k"
+     },
+     {
+      "name": "circle",
+      "value": "حسب قيم الوسيط الحقيقي k"
+     }
+    ],
+    "voice_ar": "لَاحِظُوا: الوَسِيطُ كَا يَتَغَيَّرُ، وَالسُّؤَالُ يَطْلُبُ اتِّجَاهَ التَّغَيُّرِ حَسَبَ قِيَمِهِ.",
+    "voice_en": "Notice: the parameter k changes, and the question asks for the direction of variation according to its values.",
+    "caption_ar": "الوسيط k يغيّر الحالات",
+    "caption_en": "The parameter k changes the cases",
+    "source_ids": [
+     "v2/out/3014/chapter_04/practice.json#p_06"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f'_k(x)=2(x+1)e^{-kx}-k(x+1)^{2}e^{-kx}"
+     },
+     {
+      "name": "to",
+      "value": "f'_k(x)=(x+1)(-kx+2-k)e^{-kx}"
+     },
+     {
+      "name": "accent",
+      "value": "(-kx+2-k)"
+     }
+    ],
+    "voice_ar": "الجَوَابُ الرَّسْمِيُّ يَبْدَأُ بِالمُشْتَقَّةِ، ثُمَّ نَضَعُ العَامِلَ المُشْتَرَكَ، قَوْسَ إِكْس زَائِدَ وَاحِدٍ.",
+    "voice_en": "The official answer starts with the derivative, then factors out the common factor (x + 1).",
+    "caption_ar": "المشتقة ثم العامل المشترك",
+    "caption_en": "The derivative, then the common factor",
+    "source_ids": [
+     "v2/out/3014/chapter_04/practice.json#p_06"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "المشتقة ثم الحالات الثلاث"
+     },
+     {
+      "name": "points",
+      "value": "1.5"
+     }
+    ],
+    "voice_ar": "ثَلَاثُ حَالَاتٍ: كَا يُسَاوِي صِفْرًا، أَوْ أَكْبَرُ تَمَامًا مِنْ صِفْرٍ، أَوْ أَصْغَرُ تَمَامًا مِنْ صِفْرٍ.",
+    "voice_en": "Three cases: k = 0, or k greater than 0, or k less than 0.",
+    "caption_ar": "ثلاث حالات: 1.5 نقطة",
+    "caption_en": "Three cases: 1.5 points",
+    "source_ids": [
+     "v2/out/3014/chapter_04/practice.json#p_06"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالْآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "v2/brain/math_ch04.json#skill_cards/M-STU-11"
+   ]
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_04/source.json#chapter.title",
+   "v2/brain/math_ch04.json#skill_cards/M-STU-11",
+   "v2/brain/misconceptions/math.json#MC-MATH-150",
+   "v2/out/3014/chapter_04/practice.json#p_06"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Rewriting f_m(x) = x^2 + m(x-2) in the form A(x) + mB(x) with A = x^2 and B = x-2",
+    "lhs": "x**2+m*(x-2)",
+    "rhs": "x**2+m*x-2*m",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "B(2) = 0 for B(x) = x - 2",
+    "lhs": "2-2",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "f_m(2) = 4 for every m",
+    "lhs": "2**2+m*(2-2)",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Derivative of (x+1)^2 e^{-kx} equals 2(x+1)e^{-kx} - k(x+1)^2 e^{-kx}",
+    "lhs": "diff((x+1)**2*exp(-k*x), x)",
+    "rhs": "2*(x+1)*exp(-k*x)-k*(x+1)**2*exp(-k*x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Factored form of the derivative (x+1)(-kx+2-k)e^{-kx}",
+    "lhs": "2*(x+1)*exp(-k*x)-k*(x+1)**2*exp(-k*x)",
+    "rhs": "(x+1)*(-k*x+2-k)*exp(-k*x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count for M-STU-11 is 0 scored questions, so no count is stated in the video.",
+   "The real bac item comes from the module 3014 practice file (same chapter), used here as an example of a parameter family; it is not a fixed-point question."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 5 bac_paper.exam_sheet.header 59 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 128,
+  "est_seconds": 56,
+  "declared_seconds": 67,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Rewriting f_m(x) = x^2 + m(x-2) in the form A(x) + mB(x) with A = x^2 and B = x-2",
+    "lhs": "x**2+m*(x-2)",
+    "rhs": "x**2+m*x-2*m",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "m*(x - 2) + x**2",
+     "rhs": "m*x - 2*m + x**2"
+    }
+   },
+   {
+    "claim_en": "B(2) = 0 for B(x) = x - 2",
+    "lhs": "2-2",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "f_m(2) = 4 for every m",
+    "lhs": "2**2+m*(2-2)",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4",
+     "rhs": "4"
+    }
+   },
+   {
+    "claim_en": "Derivative of (x+1)^2 e^{-kx} equals 2(x+1)e^{-kx} - k(x+1)^2 e^{-kx}",
+    "lhs": "diff((x+1)**2*exp(-k*x), x)",
+    "rhs": "2*(x+1)*exp(-k*x)-k*(x+1)**2*exp(-k*x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-k*(x + 1)**2*exp(-k*x) + (2*x + 2)*exp(-k*x)",
+     "rhs": "-k*(x + 1)**2*exp(-k*x) + (2*x + 2)*exp(-k*x)"
+    }
+   },
+   {
+    "claim_en": "Factored form of the derivative (x+1)(-kx+2-k)e^{-kx}",
+    "lhs": "2*(x+1)*exp(-k*x)-k*(x+1)**2*exp(-k*x)",
+    "rhs": "(x+1)*(-k*x+2-k)*exp(-k*x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-k*(x + 1)**2*exp(-k*x) + (2*x + 2)*exp(-k*x)",
+     "rhs": "(x + 1)*(-k*x - k + 2)*exp(-k*x)"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 5296,
+  "output_tokens": 14471,
+  "output_tokens_details": {
+   "thinking_tokens": 10308
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.078303,
+ "batch_price": true,
+ "fails": []
+}

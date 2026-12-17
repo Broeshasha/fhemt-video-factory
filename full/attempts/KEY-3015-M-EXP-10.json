@@ -1,0 +1,565 @@
+{
+ "id": "KEY-3015-M-EXP-10",
+ "job": {
+  "id": "KEY-3015-M-EXP-10",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch02",
+  "module": "3015",
+  "chapter": "chapter_02",
+  "also_modules": [],
+  "skill": "M-EXP-10",
+  "bac_count": 5,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "معادلات لوغاريتمية وإشارة ln: الشرط أولا",
+   "en": "ln equations and sign: condition first"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\ln x + \\ln(x-2) = \\ln 3"
+    },
+    {
+     "name": "to",
+     "value": "x = 3 \\quad x = -1"
+    },
+    {
+     "name": "accent",
+     "value": "x = -1"
+    }
+   ],
+   "voice_ar": "وَجَدْنَا حَلَّيْنِ لِمُعَادَلَةٍ فِيهَا لُوغَارِيتْم. فَهَلْ كِلَاهُمَا مَقْبُولٌ؟",
+   "voice_en": "We found two roots for an equation with a logarithm. Are both of them acceptable?",
+   "caption_ar": "هل الحلان مقبولان؟",
+   "caption_en": "Are both roots valid?",
+   "source_ids": [
+    "tm/brain/tm_ch02.json#skill_cards/M-EXP-10"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "math_motion.graph_draw",
+    "params": [
+     {
+      "name": "curve",
+      "value": "\\ln x"
+     },
+     {
+      "name": "x_min",
+      "value": "0"
+     },
+     {
+      "name": "x_max",
+      "value": "4"
+     },
+     {
+      "name": "marks",
+      "value": "ln x < 0 على ]0;1[ || ln 1 = 0 || ln x > 0 على ]1;+∞["
+     },
+     {
+      "name": "accent",
+      "value": "ln 1 = 0"
+     }
+    ],
+    "voice_ar": "أَوَّلًا: إِشَارَةُ لُوغَارِيتْم إِكْس. هِيَ سَالِبَةٌ عَلَى المَجَالِ مِنْ صِفْرٍ إِلَى وَاحِدٍ، وَتَنْعَدِمُ عِنْدَ وَاحِدٍ، وَمُوجَبَةٌ بَعْدَهُ.",
+    "voice_en": "First: the sign of ln x. It is negative on the interval from zero to one, it is zero at one, and positive after it.",
+    "caption_ar": "إشارة ln x",
+    "caption_en": "The sign of ln x",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-10"
+    ]
+   },
+   {
+    "seconds": 5.5,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2022 · جوان · تقني رياضي · التمرين 4"
+     },
+     {
+      "name": "question",
+      "value": "أدرس حسب قيم العدد الحقيقي x الموجب تماما إشارة كل من (x − 1)/x و ln x"
+     }
+    ],
+    "voice_ar": "هَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، دَوْرَةِ جُوَانَ سَنَةَ أَلْفَيْنِ وَاثْنَتَيْنِ وَعِشْرِينَ.",
+    "voice_en": "This is a real question from the Bac, the June session of the year 2022.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real Bac question",
+    "source_ids": [
+     "tm/out/3015/chapter_02/practice.json#tp_01"
+    ]
+   },
+   {
+    "seconds": 4.5,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "أدرس إشارة كل من (x − 1)/x و ln x"
+     },
+     {
+      "name": "circle",
+      "value": "إشارة"
+     }
+    ],
+    "voice_ar": "لَاحِظُوا: المَطْلُوبُ دِرَاسَةُ إِشَارَةِ عِبَارَتَيْنِ، مِنْهُمَا لُوغَارِيتْم إِكْس.",
+    "voice_en": "Notice: the task is to study the sign of two expressions, one of them is ln x.",
+    "caption_ar": "المطلوب: الإشارة",
+    "caption_en": "The task: the sign",
+    "source_ids": [
+     "tm/out/3015/chapter_02/practice.json#tp_01"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال 1أ"
+     },
+     {
+      "name": "points",
+      "value": "0.75"
+     }
+    ],
+    "voice_ar": "عَلَامَةُ هَذَا السُّؤَالِ: صِفْرٌ فَاصِلٌ خَمْسَةٌ وَسَبْعُونَ. وَجَوَابُهُ: سَالِبٌ، ثُمَّ صِفْرٌ، ثُمَّ مُوجَبٌ.",
+    "voice_en": "The mark of this question: 0.75. Its answer: negative, then zero, then positive.",
+    "caption_ar": "0,75 ن",
+    "caption_en": "0.75 pt",
+    "source_ids": [
+     "tm/out/3015/chapter_02/practice.json#tp_01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\ln A"
+     },
+     {
+      "name": "to",
+      "value": "A > 0"
+     },
+     {
+      "name": "accent",
+      "value": "A > 0"
+     }
+    ],
+    "voice_ar": "ثَلَاثُ خُطُوَاتٍ لِلْحَلِّ. أَوَّلًا شَرْطُ الوُجُودِ: مَا دَاخِلَ كُلِّ لُوغَارِيتْم مُوجَبٌ تَمَامًا.",
+    "voice_en": "Three steps to solve. First the existence condition: what is inside every ln is strictly positive.",
+    "caption_ar": "أولا: شرط الوجود",
+    "caption_en": "First: the existence condition",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-10"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "x - 2 > 0"
+     },
+     {
+      "name": "term",
+      "value": "2"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "x > 2"
+     }
+    ],
+    "voice_ar": "لِنَحُلَّ: لُوغَارِيتْم إِكْس زَائِدُ لُوغَارِيتْم إِكْس نَاقِصُ اثْنَيْنِ يُسَاوِي لُوغَارِيتْم ثَلَاثَةٍ. الشَّرْطُ: إِكْس أَكْبَرُ تَمَامًا مِنِ اثْنَيْنِ.",
+    "voice_en": "Let's solve: ln x + ln(x − 2) = ln 3. The condition: x is strictly greater than 2.",
+    "caption_ar": "الشرط: x > 2",
+    "caption_en": "Condition: x > 2",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-10"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\ln x + \\ln(x-2) = \\ln 3"
+     },
+     {
+      "name": "to",
+      "value": "x^2 - 2x - 3 = 0"
+     },
+     {
+      "name": "accent",
+      "value": "x^2 - 2x - 3 = 0"
+     }
+    ],
+    "voice_ar": "نَجْمَعُ اللُّوغَارِيتْمَيْنِ ثُمَّ نَسْتَعْمِلُ: لُوغَارِيتْم أَ يُسَاوِي لُوغَارِيتْم بِي تُكَافِئُ أَ يُسَاوِي بِي. فَنَجِدُ مُعَادَلَةً مِنَ الدَّرَجَةِ الثَّانِيَةِ.",
+    "voice_en": "We combine the two logarithms, then use: ln A = ln B is equivalent to A = B. So we get a second-degree equation.",
+    "caption_ar": "ln A = ln B ⇔ A = B",
+    "caption_en": "ln A = ln B ⇔ A = B",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-10"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "x = 3 أو x = −1 : الحلان مقبولان"
+     },
+     {
+      "name": "right",
+      "value": "x = 3 فقط، لأن x > 2"
+     },
+     {
+      "name": "cross_out",
+      "value": "x = −1"
+     },
+     {
+      "name": "fix",
+      "value": "x = 3"
+     }
+    ],
+    "voice_ar": "نَجِدُ ثَلَاثَةً وَسَالِبَ وَاحِدٍ. فَخٌّ كَلَاسِيكِيٌّ: قَبُولُهُمَا مَعًا. سَالِبُ وَاحِدٍ لَا يُحَقِّقُ الشَّرْطَ، فَنَرْفُضُهُ.",
+    "voice_en": "We find 3 and −1. A classic trap: accepting both. −1 does not satisfy the condition, so we reject it.",
+    "caption_ar": "فخ كلاسيكي: قبول الحلين",
+    "caption_en": "Classic trap: accepting both roots",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-10",
+     "tm/brain/misconceptions/math.json#MC-MATH-042"
+    ]
+   },
+   {
+    "seconds": 5.5,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "S = \\{3 ,\\ -1\\}"
+     },
+     {
+      "name": "cancel",
+      "value": "-1"
+     },
+     {
+      "name": "result",
+      "value": "S = \\{3\\}"
+     }
+    ],
+    "voice_ar": "إِذَنِ الحَلُّ ثَلَاثَةٌ فَقَطْ. تَذَكَّرُوا: الشَّرْطُ أَوَّلًا، وَالحَلُّ ثَانِيًا، وَالتَّحَقُّقُ أَخِيرًا.",
+    "voice_en": "So the answer is 3 only. Remember: condition first, solve second, check last.",
+    "caption_ar": "الشرط ثم الحل ثم التحقق",
+    "caption_en": "Condition, solve, check",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-10"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\ln u = c"
+     },
+     {
+      "name": "to",
+      "value": "u = e^{c}"
+     },
+     {
+      "name": "accent",
+      "value": "e^{c}"
+     }
+    ],
+    "voice_ar": "قَاعِدَةٌ أُخْرَى: لُوغَارِيتْم يُو يُسَاوِي سِي، تُكَافِئُ يُو يُسَاوِي إِي أُسْ سِي. فَلُوغَارِيتْم يُو يُسَاوِي صِفْرًا تُكَافِئُ يُو يُسَاوِي وَاحِدًا.",
+    "voice_en": "Another rule: ln u = c is equivalent to u = e to the power c. So ln u = 0 is equivalent to u = 1.",
+    "caption_ar": "ln u = c ⇔ u = eᶜ",
+    "caption_en": "ln u = c ⇔ u = eᶜ",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-043"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة في فهمت"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/tm_ch02.json#skill_cards/M-EXP-10",
+   "tm/brain/misconceptions/math.json#MC-MATH-042",
+   "tm/brain/misconceptions/math.json#MC-MATH-043",
+   "tm/out/3015/chapter_02/practice.json#tp_01"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "x(x-2) = 3 gives x^2 - 2x - 3 = 0 (moving 3 to the left)",
+    "lhs": "x*(x-2)-3",
+    "rhs": "x**2-2*x-3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "x^2 - 2x - 3 factors as (x-3)(x+1), so the roots are 3 and -1",
+    "lhs": "(x-3)*(x+1)",
+    "rhs": "x**2-2*x-3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "x = 3 is a root of x^2 - 2x - 3 = 0",
+    "lhs": "3**2-2*3-3",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "x = -1 is a root of x^2 - 2x - 3 = 0",
+    "lhs": "(-1)**2-2*(-1)-3",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "x = 3 satisfies the original equation: ln 3 + ln(3-2) = ln 3",
+    "lhs": "log(3)+log(3-2)",
+    "rhs": "log(3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "ln 1 = 0",
+    "lhs": "log(1)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "ln e = 1, so ln u = 1 gives u = e",
+    "lhs": "log(E)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "ln(e^c) = c, so ln u = c gives u = e^c",
+    "lhs": "log(exp(c))",
+    "rhs": "c",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "Pronunciation of the letters u as «يُو», c as «سِي» and the number e as «إِي» follows the pronunciation file and is marked uncertain (needs native check).",
+   "The bac-index count (5 scored questions, 3 years) was left out to keep the video short."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 2 bac_paper.exam_sheet.header 47 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 156,
+  "est_seconds": 68,
+  "declared_seconds": 76,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "x(x-2) = 3 gives x^2 - 2x - 3 = 0 (moving 3 to the left)",
+    "lhs": "x*(x-2)-3",
+    "rhs": "x**2-2*x-3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "x*(x - 2) - 3",
+     "rhs": "x**2 - 2*x - 3"
+    }
+   },
+   {
+    "claim_en": "x^2 - 2x - 3 factors as (x-3)(x+1), so the roots are 3 and -1",
+    "lhs": "(x-3)*(x+1)",
+    "rhs": "x**2-2*x-3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(x - 3)*(x + 1)",
+     "rhs": "x**2 - 2*x - 3"
+    }
+   },
+   {
+    "claim_en": "x = 3 is a root of x^2 - 2x - 3 = 0",
+    "lhs": "3**2-2*3-3",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "x = -1 is a root of x^2 - 2x - 3 = 0",
+    "lhs": "(-1)**2-2*(-1)-3",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "x = 3 satisfies the original equation: ln 3 + ln(3-2) = ln 3",
+    "lhs": "log(3)+log(3-2)",
+    "rhs": "log(3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "log(3)",
+     "rhs": "log(3)"
+    }
+   },
+   {
+    "claim_en": "ln 1 = 0",
+    "lhs": "log(1)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "ln e = 1, so ln u = 1 gives u = e",
+    "lhs": "log(E)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "ln(e^c) = c, so ln u = c gives u = e^c",
+    "lhs": "log(exp(c))",
+    "rhs": "c",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "c",
+     "rhs": "c"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4085,
+  "output_tokens": 27357,
+  "output_tokens_details": {
+   "thinking_tokens": 22410
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.141522,
+ "batch_price": true,
+ "fails": []
+}

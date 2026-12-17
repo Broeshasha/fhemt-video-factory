@@ -1,0 +1,285 @@
+{
+ "id": "MIST-3003-MC-CHEM-002",
+ "job": {
+  "id": "MIST-3003-MC-CHEM-002",
+  "kind": "mistake",
+  "subject": "chem",
+  "batch": "v2/chem_ch01",
+  "module": "3003",
+  "chapter": "chapter_01",
+  "also_modules": [
+   "3013"
+  ],
+  "misconception": "MC-CHEM-002",
+  "quiz_options_using_it": 11,
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "kinetic"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: المؤكسد والمرجع",
+   "en": "Common mistake: oxidant vs reducer"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "المرجع يكتسب إلكترونات"
+    },
+    {
+     "name": "right",
+     "value": "المرجع يفقد إلكترونات"
+    },
+    {
+     "name": "cross_out",
+     "value": "يكتسب"
+    },
+    {
+     "name": "fix",
+     "value": "يفقد"
+    }
+   ],
+   "voice_ar": "هَلْ يَخْتَلِطُ عَلَيْكُمُ المُؤَكْسِدُ وَالمُرْجِعُ؟ إِنَّهُ فَخٌّ شَائِعٌ.",
+   "voice_en": "Do the oxidant and the reducer get mixed up for you? It is a common trap.",
+   "caption_ar": "فخ شائع في الكيمياء",
+   "caption_en": "A common trap in chemistry",
+   "source_ids": [
+    "v2/brain/misconceptions/chem.json#MC-CHEM-002"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "المرجع || يفقد || إلكترونات"
+     },
+     {
+      "name": "accent",
+      "value": "يفقد"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "المُرْجِعُ لَا يَكْتَسِبُ الإِلِكْتْرُونَاتِ، بَلْ يَفْقِدُهَا. وَفَقْدُهَا يُسَمَّى أَكْسَدَةً.",
+    "voice_en": "The reducer does not gain electrons, it loses them. Losing them is called oxidation.",
+    "caption_ar": "المرجع يفقد الإلكترونات",
+    "caption_en": "The reducer loses electrons",
+    "source_ids": [
+     "v2/brain/misconceptions/chem.json#MC-CHEM-002",
+     "v2/brain/chem_ch01.json#skill_cards/C-KIN-02"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "المؤكسد يكتسب إلكترونات (إرجاع)، والمرجع يفقدها (أكسدة)"
+     },
+     {
+      "name": "highlight",
+      "value": "والمرجع يفقدها (أكسدة)"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "لِنَحْفَظْ: المُؤَكْسِدُ يَكْتَسِبُ الإِلِكْتْرُونَاتِ، وَهَذَا إِرْجَاعٌ. وَالمُرْجِعُ يَفْقِدُهَا، وَهَذَا أَكْسَدَةٌ.",
+    "voice_en": "Let's remember: the oxidant gains electrons, and this is reduction. The reducer loses them, and this is oxidation.",
+    "caption_ar": "الأكسدة فقدان والإرجاع اكتساب",
+    "caption_en": "Oxidation is losing, reduction is gaining",
+    "source_ids": [
+     "v2/brain/misconceptions/chem.json#MC-CHEM-002"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "\\(\\mathrm{Al}^{3+}\\) هو المرجع"
+     },
+     {
+      "name": "right",
+      "value": "\\(\\mathrm{Al}\\) هو المرجع"
+     },
+     {
+      "name": "cross_out",
+      "value": "\\(\\mathrm{Al}^{3+}\\)"
+     },
+     {
+      "name": "fix",
+      "value": "\\(\\mathrm{Al}\\)"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: الأَلُومِنْيُومُ يَفْقِدُ ثَلَاثَةَ إِلِكْتْرُونَاتٍ، فَهُوَ المُرْجِعُ.",
+    "voice_en": "Example: aluminium loses three electrons, so it is the reducer.",
+    "caption_ar": "Al يفقد 3 إلكترونات",
+    "caption_en": "Al loses 3 electrons",
+    "source_ids": [
+     "v2/out/3003/chapter_01/extras.json#q_001"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3003/chapter_01/svg/fig_redox.svg"
+     },
+     {
+      "name": "caption",
+      "value": "الأكسدة والإرجاع"
+     }
+    ],
+    "voice_ar": "فِي فِهْرِسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ، اثْنَانِ وَعِشْرُونَ سُؤَالًا مُنَقَّطًا يَسْتَعْمِلُ مَهَارَةَ الأَكْسَدَةِ وَالإِرْجَاعِ.",
+    "voice_en": "In our index of real bac papers, 22 scored questions use the oxidation-reduction skill.",
+    "caption_ar": "مهارة تظهر في أسئلة البكالوريا",
+    "caption_en": "A skill that appears in bac questions",
+    "source_ids": [
+     "v2/brain/chem/bac_steps.json#3003/count/C-KIN-02",
+     "v2/out/3003/chapter_01/svg/fig_redox.svg"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "المؤكسد يكتسب || المرجع يفقد"
+     },
+     {
+      "name": "accent",
+      "value": "المرجع يفقد"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا دَائِمًا: المُؤَكْسِدُ يَكْتَسِبُ الإِلِكْتْرُونَاتِ، وَالمُرْجِعُ يَفْقِدُهَا.",
+    "voice_en": "Always remember: the oxidant gains electrons, the reducer loses them.",
+    "caption_ar": "المؤكسد يكتسب والمرجع يفقد",
+    "caption_en": "The oxidant gains, the reducer loses",
+    "source_ids": [
+     "v2/brain/misconceptions/chem.json#MC-CHEM-002",
+     "v2/brain/chem_ch01.json#skill_cards/C-KIN-02"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ، وَلْنَفْهَمِ الكِيمْيَاءَ خُطْوَةً خُطْوَةً.",
+   "voice_en": "Follow Fhemt, and let's understand chemistry step by step.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3003/chapter_01/source.json#chapter.title",
+   "v2/brain/misconceptions/chem.json#MC-CHEM-002",
+   "v2/brain/chem_ch01.json#skill_cards/C-KIN-02",
+   "v2/out/3003/chapter_01/extras.json#q_001",
+   "v2/brain/chem/bac_steps.json#3003/count/C-KIN-02"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "In Al = Al3+ + 3e-, the total charge is equal on both sides (0 = +3 - 3)",
+    "lhs": "0",
+    "rhs": "3 + 3*(-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 60,
+  "est_seconds": 26,
+  "declared_seconds": 38,
+  "styles_used": [
+   "kinetic",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "In Al = Al3+ + 3e-, the total charge is equal on both sides (0 = +3 - 3)",
+    "lhs": "0",
+    "rhs": "3 + 3*(-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3969,
+  "output_tokens": 8120,
+  "output_tokens_details": {
+   "thinking_tokens": 5489
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.045221,
+ "batch_price": true
+}

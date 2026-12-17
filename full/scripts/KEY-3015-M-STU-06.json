@@ -1,0 +1,493 @@
+{
+ "id": "KEY-3015-M-STU-06",
+ "job": {
+  "id": "KEY-3015-M-STU-06",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch04",
+  "module": "3015",
+  "chapter": "chapter_04",
+  "also_modules": [],
+  "skill": "M-STU-06",
+  "bac_count": 10,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "الوضع النسبي لمنحنيين: إشارة الفرق",
+   "en": "Relative position of two curves: the sign of the difference"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4.5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "ندرس الإشارة على جزء فقط"
+    },
+    {
+     "name": "right",
+     "value": "ندرس إشارة الفرق على كل المجال"
+    },
+    {
+     "name": "cross_out",
+     "value": "جزء فقط"
+    },
+    {
+     "name": "fix",
+     "value": "كل المجال"
+    }
+   ],
+   "voice_ar": "كَيْفَ نُقَارِنُ مَنْحَنَيَيْنِ؟ نَدْرُسُ إِشَارَةَ الفَرْقِ عَلَى كُلِّ المَجَالِ.",
+   "voice_en": "How do we compare two curves? We study the sign of the difference on the whole domain.",
+   "caption_ar": "إشارة الفرق على كل المجال",
+   "caption_en": "Sign of the difference on the whole domain",
+   "source_ids": [
+    "tm/brain/tm_ch04.json#skill_cards/M-STU-06"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f(x)-g(x)>0"
+     },
+     {
+      "name": "to",
+      "value": "f(x)>g(x)"
+     },
+     {
+      "name": "accent",
+      "value": "f(x)>g(x)"
+     }
+    ],
+    "voice_ar": "نَدْرُسُ إِشَارَةَ الفَرْقِ إِفْ إِكْس نَاقِصُ جِي إِكْس. مُوجَبٌ يَعْنِي فَوْقَ، وَسَالِبٌ يَعْنِي تَحْتَ.",
+    "voice_en": "We study the sign of the difference f(x) − g(x). Positive means above, negative means below.",
+    "caption_ar": "موجب ← فوق، سالب ← تحت",
+    "caption_en": "Positive → above, negative → below",
+    "source_ids": [
+     "tm/brain/tm_ch04.json#skill_cards/M-STU-06"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "(x-1)e^{-x}"
+     },
+     {
+      "name": "cancel",
+      "value": "e^{-x}"
+     },
+     {
+      "name": "result",
+      "value": "x-1"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: الفَرْقُ إِكْس نَاقِصُ وَاحِدٍ ضَرْبَ إِ أُسْ نَاقِصِ إِكْس. هَذَا العَامِلُ مُوجَبٌ، فَلَا يُغَيِّرُ الإِشَارَةَ.",
+    "voice_en": "Example: the difference is (x − 1) times e to the minus x. This factor is positive, so it does not change the sign.",
+    "caption_ar": "العامل الموجب لا يغيّر الإشارة",
+    "caption_en": "A positive factor does not change the sign",
+    "source_ids": [
+     "tm/brain/tm_ch04.json#skill_cards/M-STU-06"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.graph_draw",
+    "params": [
+     {
+      "name": "curve",
+      "value": "(x-1)e^{-x}"
+     },
+     {
+      "name": "x_min",
+      "value": "-1"
+     },
+     {
+      "name": "x_max",
+      "value": "5"
+     },
+     {
+      "name": "marks",
+      "value": "x < 1: سالب || x > 1: موجب || x = 1: معدوم"
+     },
+     {
+      "name": "accent",
+      "value": "الفرق ينعدم عند x = 1"
+     }
+    ],
+    "voice_ar": "إِذَنِ الإِشَارَةُ هِيَ إِشَارَةُ إِكْس نَاقِصُ وَاحِدٍ: سَالِبَةٌ قَبْلَ وَاحِدٍ، مُوجَبَةٌ بَعْدَهُ، وَمَعْدُومَةٌ عِنْدَهُ.",
+    "voice_en": "So the sign is that of x − 1: negative before 1, positive after it, and zero at it.",
+    "caption_ar": "إشارة x − 1",
+    "caption_en": "The sign of x − 1",
+    "source_ids": [
+     "tm/brain/tm_ch04.json#skill_cards/M-STU-06"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "تحت على ]−∞;1[ ، فوق على ]1;+∞[ ، تقاطع عند x = 1"
+     },
+     {
+      "name": "circle",
+      "value": "x = 1"
+     }
+    ],
+    "voice_ar": "الجَوَابُ: تَحْتَ قَبْلَ وَاحِدٍ، وَفَوْقَ بَعْدَ وَاحِدٍ، وَيَتَقَاطَعَانِ عِنْدَ إِكْس يُسَاوِي وَاحِدًا.",
+    "voice_en": "The answer: below before 1, above after 1, and they cross at x = 1.",
+    "caption_ar": "الجواب: تحت، فوق، تقاطع",
+    "caption_en": "Answer: below, above, crossing",
+    "source_ids": [
+     "tm/brain/tm_ch04.json#skill_cards/M-STU-06"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2022 - تقني رياضي - الموضوع الثاني - التمرين 4"
+     },
+     {
+      "name": "question",
+      "value": "f(x) = e^{−x} − (x + 1)/(x² + 1) . (Γ) تمثيل x ↦ e^{−x} . أُدرس الوضعية النسبية للمنحنيين (C_f) و (Γ)"
+     }
+    ],
+    "voice_ar": "هَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا: دَوْرَةُ جُوَانَ أَلْفَيْنِ وَاثْنَيْنِ وَعِشْرِينَ، تِقْنِيٌّ رِيَاضِيٌّ، المَوْضُوعُ الثَّانِي، التَّمْرِينُ الرَّابِعُ.",
+    "voice_en": "This is a real bac question: June 2022 session, Technical Maths stream, Subject 2, Exercise 4.",
+    "caption_ar": "سؤال حقيقي من البكالوريا 2022",
+    "caption_en": "A real bac 2022 question",
+    "source_ids": [
+     "tm/out/3015/chapter_04/practice.json#tp_08"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f(x)-e^{-x}=-\\frac{x+1}{x^{2}+1}"
+     },
+     {
+      "name": "to",
+      "value": "-x-1"
+     },
+     {
+      "name": "accent",
+      "value": "-x-1"
+     }
+    ],
+    "voice_ar": "الفَرْقُ يُسَاوِي نَاقِصَ إِكْس زَائِدِ وَاحِدٍ عَلَى إِكْس تَرْبِيع زَائِدِ وَاحِدٍ. المَقَامُ مُوجَبٌ، فَالإِشَارَةُ إِشَارَةُ نَاقِصِ إِكْس نَاقِصِ وَاحِدٍ.",
+    "voice_en": "The difference equals minus (x + 1) over (x squared plus 1). The denominator is positive, so the sign is that of −x − 1.",
+    "caption_ar": "المقام موجب، فالإشارة إشارة −x − 1",
+    "caption_en": "Denominator positive, so the sign is that of −x − 1",
+    "source_ids": [
+     "tm/out/3015/chapter_04/practice.json#tp_08"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "II3ب الوضعية النسبية"
+     },
+     {
+      "name": "points",
+      "value": "0.5"
+     }
+    ],
+    "voice_ar": "فَوْقَ قَبْلَ نَاقِصِ وَاحِدٍ، وَتَحْتَ بَعْدَهُ، وَالتَّقَاطُعُ فِي النُّقْطَةِ أَ. هَذَا الجُزْءُ بِنِصْفِ نُقْطَةٍ.",
+    "voice_en": "Above before −1, below after it, and they meet at point A. This part is worth half a point.",
+    "caption_ar": "الجزء بنصف نقطة",
+    "caption_en": "This part is worth half a point",
+    "source_ids": [
+     "tm/out/3015/chapter_04/practice.json#tp_08"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "فاصلة التقاطع خارج مجموعة التعريف"
+     },
+     {
+      "name": "right",
+      "value": "فاصلة التقاطع في مجموعة التعريف"
+     },
+     {
+      "name": "cross_out",
+      "value": "خارج مجموعة التعريف"
+     },
+     {
+      "name": "fix",
+      "value": "في مجموعة التعريف"
+     }
+    ],
+    "voice_ar": "وَانْتَبِهُوا: فَاصِلَةُ نُقْطَةِ التَّقَاطُعِ تَكُونُ فِي مَجْمُوعَةِ التَّعْرِيفِ. وَنَدْرُسُ الإِشَارَةَ عَلَى كُلِّهَا.",
+    "voice_en": "Watch out: the abscissa of the crossing point must be in the domain. And we study the sign on the whole of it.",
+    "caption_ar": "الفاصلة في مجموعة التعريف",
+    "caption_en": "The abscissa is in the domain",
+    "source_ids": [
+     "tm/brain/tm_ch04.json#skill_cards/M-STU-06"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "tm/brain/tm_ch04.json#skill_cards/M-STU-06"
+   ]
+  },
+  "source_ids": [
+   "tm/out/3015/chapter_04/source.json#chapter.title",
+   "tm/brain/tm_ch04.json#skill_cards/M-STU-06",
+   "tm/out/3015/chapter_04/practice.json#tp_08"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Worked example: the factor e^{-x} cancels from the sign study, leaving x-1",
+    "lhs": "(x-1)*exp(-x)/exp(-x)",
+    "rhs": "x-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Worked example: the difference is zero at x = 1",
+    "lhs": "(1-1)*exp(-1)",
+    "rhs": "Integer(0)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Worked example: the difference is negative at x = 0 (value -1)",
+    "lhs": "(0-1)*exp(0)",
+    "rhs": "Integer(-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Worked example: the difference is positive at x = 2 (value e^{-2})",
+    "lhs": "(2-1)*exp(-2)",
+    "rhs": "exp(-2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2022: f(x) - e^{-x} = -(x+1)/(x^2+1)",
+    "lhs": "exp(-x) - (x+1)/(x**2+1) - exp(-x)",
+    "rhs": "-(x+1)/(x**2+1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2022: the sign is that of -x-1, since -(x+1) = -x-1",
+    "lhs": "-(x+1)",
+    "rhs": "-x-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2022: the curves meet at x = -1 where e^{-(-1)} = e",
+    "lhs": "exp(-(-1))",
+    "rhs": "E",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The pack has no misconceptions for this skill (misconceptions_of_this_skill is empty), so the trap scene comes only from the key idea's wording (the crossing abscissa must be in the domain, study on the whole domain). It is not presented as a mistake that many students make.",
+   "The bac-index count (10 scored questions in 7 years) is not voiced here, to avoid mismatching it with the single 0.5-point question shown.",
+   "No figure from the art library is used because the pack does not describe what the figures show."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 5 bac_paper.exam_sheet.header 57 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 133,
+  "est_seconds": 58,
+  "declared_seconds": 68,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Worked example: the factor e^{-x} cancels from the sign study, leaving x-1",
+    "lhs": "(x-1)*exp(-x)/exp(-x)",
+    "rhs": "x-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "x - 1",
+     "rhs": "x - 1"
+    }
+   },
+   {
+    "claim_en": "Worked example: the difference is zero at x = 1",
+    "lhs": "(1-1)*exp(-1)",
+    "rhs": "Integer(0)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "Worked example: the difference is negative at x = 0 (value -1)",
+    "lhs": "(0-1)*exp(0)",
+    "rhs": "Integer(-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-1",
+     "rhs": "-1"
+    }
+   },
+   {
+    "claim_en": "Worked example: the difference is positive at x = 2 (value e^{-2})",
+    "lhs": "(2-1)*exp(-2)",
+    "rhs": "exp(-2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "exp(-2)",
+     "rhs": "exp(-2)"
+    }
+   },
+   {
+    "claim_en": "Bac 2022: f(x) - e^{-x} = -(x+1)/(x^2+1)",
+    "lhs": "exp(-x) - (x+1)/(x**2+1) - exp(-x)",
+    "rhs": "-(x+1)/(x**2+1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-(x + 1)/(x**2 + 1)",
+     "rhs": "(-x - 1)/(x**2 + 1)"
+    }
+   },
+   {
+    "claim_en": "Bac 2022: the sign is that of -x-1, since -(x+1) = -x-1",
+    "lhs": "-(x+1)",
+    "rhs": "-x-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-x - 1",
+     "rhs": "-x - 1"
+    }
+   },
+   {
+    "claim_en": "Bac 2022: the curves meet at x = -1 where e^{-(-1)} = e",
+    "lhs": "exp(-(-1))",
+    "rhs": "E",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "E",
+     "rhs": "E"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3156,
+  "output_tokens": 16042,
+  "output_tokens_details": {
+   "thinking_tokens": 11583
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.084018,
+ "batch_price": true
+}

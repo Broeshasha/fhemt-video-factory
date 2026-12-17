@@ -1,0 +1,394 @@
+{
+ "id": "KEY-3015-M-CONT-01",
+ "job": {
+  "id": "KEY-3015-M-CONT-01",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch01",
+  "module": "3015",
+  "chapter": "chapter_01",
+  "also_modules": [],
+  "skill": "M-CONT-01",
+  "bac_count": 0,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "notebook"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "الاستمرارية: متى تكون الدالة مستمرة؟",
+   "en": "Continuity: when is a function continuous?"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "notebook"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\lim_{x \\to a} f(x)"
+    },
+    {
+     "name": "to",
+     "value": "\\lim_{x \\to a} f(x) = f(a)"
+    },
+    {
+     "name": "accent",
+     "value": "= f(a)"
+    }
+   ],
+   "voice_ar": "مَتَى تَكُونُ الدَّالَّةُ مُسْتَمِرَّةً عِنْدَ نُقْطَةٍ؟",
+   "voice_en": "When is a function continuous at a point?",
+   "caption_ar": "متى تكون الدالة مستمرة؟",
+   "caption_en": "When is a function continuous?",
+   "source_ids": [
+    "tm/brain/tm_ch01.json#skill_cards/M-CONT-01"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "f مستمرة عند a || lim f(x) = f(a)"
+     }
+    ],
+    "voice_ar": "الدَّالَّةُ إِفْ مُسْتَمِرَّةٌ عِنْدَ أَ، إِذَا كَانَتْ نِهَايَةُ إِفْ إِكْس عِنْدَ أَ تُسَاوِي إِفْ أَ.",
+    "voice_en": "The function f is continuous at a if the limit of f(x) at a equals f(a).",
+    "caption_ar": "النهاية تساوي f(a)",
+    "caption_en": "The limit equals f(a)",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-CONT-01",
+     "tm/brain/misconceptions/math.json#MC-MATH-061"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "notebook.highlighter",
+    "params": [
+     {
+      "name": "text",
+      "value": "من اليمين: x > a ، من اليسار: x < a"
+     },
+     {
+      "name": "highlight",
+      "value": "x > a"
+     }
+    ],
+    "voice_ar": "مِنَ اليَمِينِ تَعْنِي إِكْس أَكْبَرُ تَمَامًا مِنْ أَ، وَمِنَ اليَسَارِ تَعْنِي إِكْس أَصْغَرُ تَمَامًا مِنْ أَ.",
+    "voice_en": "From the right means x is strictly greater than a, and from the left means x is strictly smaller than a.",
+    "caption_ar": "اليمين يعني x > a",
+    "caption_en": "Right means x > a",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-CONT-01",
+     "tm/brain/misconceptions/math.json#MC-MATH-063"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "الدوال المألوفة مستمرة على مجالات تعريفها"
+     },
+     {
+      "name": "color",
+      "value": "amber"
+     }
+    ],
+    "voice_ar": "الدَّوَالُّ المَأْلُوفَةُ مُسْتَمِرَّةٌ عَلَى مَجَالَاتِ تَعْرِيفِهَا. لَا نَشُكُّ فِيهَا.",
+    "voice_en": "Usual functions are continuous on their domains. We do not doubt them.",
+    "caption_ar": "الدوال المألوفة مستمرة",
+    "caption_en": "Usual functions are continuous",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-CONT-01",
+     "tm/brain/misconceptions/math.json#MC-MATH-062"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "f(0) = 1 || f(x) = 1 - x^2 ln x ، x > 0 || هل f مستمرة عند 0 من اليمين؟"
+     }
+    ],
+    "voice_ar": "إِفْ صِفْر يُسَاوِي وَاحِدًا، وَإِفْ إِكْس يُسَاوِي وَاحِدًا نَاقِصَ إِكْس تَرْبِيع لُوغَارِيتْم إِكْس، حِينَ إِكْس أَكْبَرُ تَمَامًا مِنْ صِفْر.",
+    "voice_en": "f of 0 equals 1, and f of x equals 1 minus x squared ln x, when x is strictly greater than 0.",
+    "caption_ar": "هل f مستمرة عند 0 من اليمين؟",
+    "caption_en": "Is f continuous at 0 from the right?",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-CONT-01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\lim_{x \\to 0^+} x^2 \\ln x"
+     },
+     {
+      "name": "to",
+      "value": "0"
+     },
+     {
+      "name": "accent",
+      "value": "0"
+     }
+    ],
+    "voice_ar": "لِنَحْسُبْ: نِهَايَةُ إِكْس تَرْبِيع لُوغَارِيتْم إِكْس عِنْدَ صِفْر مِنَ اليَمِينِ تُسَاوِي صِفْرًا.",
+    "voice_en": "Let's compute: the limit of x squared ln x at 0 from the right equals 0.",
+    "caption_ar": "نهاية مرجعية تساوي 0",
+    "caption_en": "A reference limit equal to 0",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-CONT-01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\lim_{x \\to 0^+} f(x) = 1 - 0"
+     },
+     {
+      "name": "cancel",
+      "value": "- 0"
+     },
+     {
+      "name": "result",
+      "value": "\\lim_{x \\to 0^+} f(x) = 1 = f(0)"
+     }
+    ],
+    "voice_ar": "إِذَنْ نِهَايَةُ إِفْ إِكْس تُسَاوِي وَاحِدًا نَاقِصَ صِفْر، أَيْ وَاحِدًا، وَهَذَا يُسَاوِي إِفْ صِفْر.",
+    "voice_en": "So the limit of f(x) equals 1 minus 0, that is 1, and this equals f of 0.",
+    "caption_ar": "النهاية = 1 = f(0)",
+    "caption_en": "The limit = 1 = f(0)",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-CONT-01"
+    ]
+   },
+   {
+    "seconds": 4,
+    "template": "notebook.highlighter",
+    "params": [
+     {
+      "name": "text",
+      "value": "نعم، f مستمرة عند 0 من اليمين"
+     },
+     {
+      "name": "highlight",
+      "value": "نعم"
+     }
+    ],
+    "voice_ar": "نَعَمْ، إِفْ مُسْتَمِرَّةٌ عِنْدَ صِفْر مِنَ اليَمِينِ.",
+    "voice_en": "Yes, f is continuous at 0 from the right.",
+    "caption_ar": "نعم، f مستمرة",
+    "caption_en": "Yes, f is continuous",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-CONT-01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "النهاية ℓ موجودة و f غير معرفة عند a || نمدّد f بوضع f(a) = ℓ"
+     }
+    ],
+    "voice_ar": "وَإِذَا كَانَتِ النِّهَايَةُ مَوْجُودَةً، وَإِفْ غَيْرُ مُعَرَّفَةٍ عِنْدَ أَ، نُمَدِّدُ الدَّالَّةَ بِوَضْعِ إِفْ أَ يُسَاوِي هَذِهِ النِّهَايَةَ.",
+    "voice_en": "And if the limit exists and f is not defined at a, we extend the function by setting f(a) equal to this limit.",
+    "caption_ar": "نمدّد الدالة بوضع f(a) = ℓ",
+    "caption_en": "Extend by setting f(a) = ℓ",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-CONT-01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نعوّض 0 في ln x مباشرة"
+     },
+     {
+      "name": "right",
+      "value": "نحسب النهاية ثم نقارنها بـ f(a)"
+     },
+     {
+      "name": "cross_out",
+      "value": "نعوّض 0 في ln x"
+     },
+     {
+      "name": "fix",
+      "value": "نحسب النهاية"
+     }
+    ],
+    "voice_ar": "خَطَأٌ شَائِعٌ: تَعْوِيضُ صِفْر فِي لُوغَارِيتْم إِكْس، وَهُوَ غَيْرُ مُعَرَّفٍ. الصَّوَابُ: نَحْسُبُ النِّهَايَةَ ثُمَّ نُقَارِنُهَا بِإِفْ أَ.",
+    "voice_en": "A common mistake: plugging 0 into ln x, which is not defined there. The right way: compute the limit, then compare it with f(a).",
+    "caption_ar": "لا نعوّض، بل نحسب النهاية",
+    "caption_en": "Don't plug in, compute the limit",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-064"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/tm_ch01.json#skill_cards/M-CONT-01",
+   "tm/brain/misconceptions/math.json#MC-MATH-061",
+   "tm/brain/misconceptions/math.json#MC-MATH-062",
+   "tm/brain/misconceptions/math.json#MC-MATH-063",
+   "tm/brain/misconceptions/math.json#MC-MATH-064"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The limit of x^2 ln x as x tends to 0 from the right is 0",
+    "lhs": "limit(x**2*log(x), x, 0)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The limit of 1 - x^2 ln x as x tends to 0 from the right is 1 = f(0)",
+    "lhs": "limit(1 - x**2*log(x), x, 0)",
+    "rhs": "1",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "1 - 0 equals 1",
+    "lhs": "Integer(1) - Integer(0)",
+    "rhs": "Integer(1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The index count for M-CONT-01 is 0 scored questions, so it was left out of this video."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 139,
+  "est_seconds": 60,
+  "declared_seconds": 69,
+  "styles_used": [
+   "math_motion",
+   "notebook",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The limit of x^2 ln x as x tends to 0 from the right is 0",
+    "lhs": "limit(x**2*log(x), x, 0)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "The limit of 1 - x^2 ln x as x tends to 0 from the right is 1 = f(0)",
+    "lhs": "limit(1 - x**2*log(x), x, 0)",
+    "rhs": "1",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "1 - 0 equals 1",
+    "lhs": "Integer(1) - Integer(0)",
+    "rhs": "Integer(1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3226,
+  "output_tokens": 11197,
+  "output_tokens_details": {
+   "thinking_tokens": 7255
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.059863,
+ "batch_price": true,
+ "fails": []
+}

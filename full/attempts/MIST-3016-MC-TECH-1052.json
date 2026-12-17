@@ -1,0 +1,349 @@
+{
+ "id": "MIST-3016-MC-TECH-1052",
+ "job": {
+  "id": "MIST-3016-MC-TECH-1052",
+  "kind": "mistake",
+  "subject": "tech",
+  "batch": "tm/civ_ch07",
+  "module": "3016",
+  "chapter": "chapter_07",
+  "also_modules": [],
+  "misconception": "MC-TECH-1052",
+  "quiz_options_using_it": 9,
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "kinetic"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: المساحة القطبية",
+   "en": "Common mistake: the polar area"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "S = L1·L2·sin(G2 − G1)"
+    },
+    {
+     "name": "right",
+     "value": "S = ½·L1·L2·sin(G2 − G1)"
+    },
+    {
+     "name": "cross_out",
+     "value": "L1·L2·sin(G2 − G1)"
+    },
+    {
+     "name": "fix",
+     "value": "½"
+    }
+   ],
+   "voice_ar": "اِنْتَبِهُوا، فِي المِسَاحَةِ القُطْبِيَّةِ فَخٌّ كَلَاسِيكِيٌّ.",
+   "voice_en": "Watch out, there is a classic trap in the polar area.",
+   "caption_ar": "فخ كلاسيكي",
+   "caption_en": "A classic trap",
+   "source_ids": [
+    "tm/brain/misconceptions/tech.json#MC-TECH-1052"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3016/chapter_07/svg/civ_ch07_polar.svg"
+     },
+     {
+      "name": "caption",
+      "value": "المساحة القطبية"
+     }
+    ],
+    "voice_ar": "مِنْ مَحَطَّةٍ، لِكُلِّ رَأْسٍ طُولٌ وَسَمْتٌ. نَأْخُذُ كُلَّ شُعَاعَيْنِ مُتَتَالِيَيْنِ.",
+    "voice_en": "From a station, each vertex has a length and a bearing. We take every two successive rays.",
+    "caption_ar": "طول وسمت لكل رأس",
+    "caption_en": "A length and a bearing for each vertex",
+    "source_ids": [
+     "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-04"
+    ]
+   },
+   {
+    "seconds": 4.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "½ || L1 · L2 || sin(G2 − G1)"
+     },
+     {
+      "name": "accent",
+      "value": "½"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "القَاعِدَةُ: نِصْفٌ، ثُمَّ جَيْبُ فَرْقِ السَّمْتَيْنِ، لَا مَجْمُوعِهِمَا.",
+    "voice_en": "The rule: a half, then the sine of the difference of the bearings, not their sum.",
+    "caption_ar": "النصف وفرق السمتين",
+    "caption_en": "The half and the bearing difference",
+    "source_ids": [
+     "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-04"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "ننسى ½ أو نأخذ G1 + G2"
+     },
+     {
+      "name": "right",
+      "value": "½ · sin(G2 − G1)"
+     },
+     {
+      "name": "cross_out",
+      "value": "G1 + G2"
+     },
+     {
+      "name": "fix",
+      "value": "G2 − G1"
+     }
+    ],
+    "voice_ar": "خَطَأٌ كَلَاسِيكِيٌّ: نَنْسَى النِّصْفَ، أَوْ نَأْخُذُ سَمْتًا وَاحِدًا، أَوْ مَجْمُوعَ السَّمْتَيْنِ.",
+    "voice_en": "A classic mistake: forgetting the half, or taking one bearing, or the sum of the two bearings.",
+    "caption_ar": "لا تنسوا النصف ولا تجمعوا",
+    "caption_en": "Do not forget the half or add the bearings",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-1052",
+     "tm/out/3016/chapter_07/extras.json#q_d02"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "100 − 60 = 40 gr"
+     },
+     {
+      "name": "highlight",
+      "value": "40 gr"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: سَمْتُ الأَوَّلِ سِتُّونَ غْرَادْ، وَسَمْتُ الثَّانِي مِائَةُ غْرَادْ. الفَرْقُ: أَرْبَعُونَ.",
+    "voice_en": "Example: the first bearing is sixty gr, the second is one hundred gr. The difference: forty.",
+    "caption_ar": "الفرق: 40 gr",
+    "caption_en": "The difference: 40 gr",
+    "source_ids": [
+     "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-04"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "½ × 50 × 70 × sin 40 || 1028.62 m²"
+     },
+     {
+      "name": "accent",
+      "value": "1028.62 m²"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "نِصْفُ خَمْسِينَ فِي سَبْعِينَ فِي جَيْبِ أَرْبَعِينَ: أَلْفٌ وَثَمَانِيَةٌ وَعِشْرُونَ فَاصِل اِثْنَانِ وَسِتُّونَ مِتْرًا مُرَبَّعًا.",
+    "voice_en": "Half of fifty times seventy times the sine of forty: 1028.62 square metres.",
+    "caption_ar": "المساحة 1028.62 m²",
+    "caption_en": "Area 1028.62 m²",
+    "source_ids": [
+     "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-04"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعونا لمزيد من الأخطاء الشائعة"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِمَزِيدٍ مِنَ الأَخْطَاءِ الشَّائِعَةِ.",
+   "voice_en": "Follow Fhemt for more common mistakes.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3016/chapter_07/source.json#chapter.title",
+   "tm/brain/misconceptions/tech.json#MC-TECH-1052",
+   "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-04",
+   "tm/out/3016/chapter_07/extras.json#q_d02"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The difference of bearings 100 - 60 equals 40 gr",
+    "lhs": "Integer(100) - Integer(60)",
+    "rhs": "Integer(40)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Half times 50 times 70 times sin(40 gr) is about 1028.62",
+    "lhs": "Rational(1,2)*50*70*sin(40*pi/200)",
+    "rhs": "Float(1028.62)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.01
+   },
+   {
+    "claim_en": "Forgetting the half gives a different, wrong result",
+    "lhs": "L1*L2*sin(G2 - G1)",
+    "rhs": "Rational(1,2)*L1*L2*sin(G2 - G1)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The sine of the sum of bearings is not the sine of their difference",
+    "lhs": "sin(G1 + G2)",
+    "rhs": "sin(G2 - G1)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The pack has no bac-index count for this skill, so no count is quoted."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 67,
+  "est_seconds": 29,
+  "declared_seconds": 37,
+  "styles_used": [
+   "kinetic",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The difference of bearings 100 - 60 equals 40 gr",
+    "lhs": "Integer(100) - Integer(60)",
+    "rhs": "Integer(40)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "40",
+     "rhs": "40"
+    }
+   },
+   {
+    "claim_en": "Half times 50 times 70 times sin(40 gr) is about 1028.62",
+    "lhs": "Rational(1,2)*50*70*sin(40*pi/200)",
+    "rhs": "Float(1028.62)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.01,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.01 (|diff| = 0.00419)",
+     "lhs": "1750*sqrt(5/8 - sqrt(5)/8)",
+     "rhs": "1028.62000000000"
+    }
+   },
+   {
+    "claim_en": "Forgetting the half gives a different, wrong result",
+    "lhs": "L1*L2*sin(G2 - G1)",
+    "rhs": "Rational(1,2)*L1*L2*sin(G2 - G1)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "-L1*L2*sin(G1 - G2)",
+     "rhs": "-L1*L2*sin(G1 - G2)/2"
+    }
+   },
+   {
+    "claim_en": "The sine of the sum of bearings is not the sine of their difference",
+    "lhs": "sin(G1 + G2)",
+    "rhs": "sin(G2 - G1)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "sin(G1 + G2)",
+     "rhs": "-sin(G1 - G2)"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3226,
+  "output_tokens": 6998,
+  "output_tokens_details": {
+   "thinking_tokens": 4274
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.038868,
+ "batch_price": true,
+ "fails": []
+}

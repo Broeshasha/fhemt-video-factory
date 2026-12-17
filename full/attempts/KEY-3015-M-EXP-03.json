@@ -1,0 +1,501 @@
+{
+ "id": "KEY-3015-M-EXP-03",
+ "job": {
+  "id": "KEY-3015-M-EXP-03",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch02",
+  "module": "3015",
+  "chapter": "chapter_02",
+  "also_modules": [],
+  "skill": "M-EXP-03",
+  "bac_count": 0,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "kinetic"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "نهايات الدالة الأسية في دقيقة",
+   "en": "Limits of the exponential function in one minute"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\lim_{x \\to -\\infty} e^{x}"
+    },
+    {
+     "name": "to",
+     "value": "0"
+    },
+    {
+     "name": "accent",
+     "value": "0"
+    }
+   ],
+   "voice_ar": "إِلَى أَيْنَ تَؤُولُ الدَّالَّةُ الأُسِّيَّةُ عِنْدَ نَاقِصِ مَا لَا نِهَايَةٍ؟ هَلْ تَعْرِفُونَ؟ لِنَرَ مَعًا.",
+   "voice_en": "Where does the exponential function go at minus infinity? Do you know? Let's see together.",
+   "caption_ar": "إلى أين تؤول eˣ عند −∞؟",
+   "caption_en": "Where does eˣ go at −∞?",
+   "source_ids": [
+    "tm/brain/tm_ch02.json#skill_cards/M-EXP-03"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "أولا: الأس || إلى أين يؤول؟ || ثم النتيجتان"
+     },
+     {
+      "name": "accent",
+      "value": "إلى أين يؤول؟"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: الفِكْرَةُ فِي خُطْوَةٍ وَاحِدَةٍ. نَسْأَلُ أَوَّلًا، إِلَى أَيْنَ يَؤُولُ الأُسُّ؟ ثُمَّ نَسْتَعْمِلُ نَتِيجَتَيْنِ فَقَطْ.",
+    "voice_en": "Remember: the idea is one step. First we ask: where does the exponent go? Then we use only two results.",
+    "caption_ar": "اسألوا: إلى أين يؤول الأس؟",
+    "caption_en": "Ask: where does the exponent go?",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-03"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.graph_draw",
+    "params": [
+     {
+      "name": "curve",
+      "value": "e^{x}"
+     },
+     {
+      "name": "x_min",
+      "value": "-4"
+     },
+     {
+      "name": "x_max",
+      "value": "2"
+     },
+     {
+      "name": "marks",
+      "value": "x \\to +\\infty : e^{x} \\to +\\infty || x \\to -\\infty : e^{x} \\to 0"
+     },
+     {
+      "name": "accent",
+      "value": "المستقيم y = 0 مقارب عند −∞"
+     }
+    ],
+    "voice_ar": "عِنْدَ زَائِدِ مَا لَا نِهَايَةٍ تَكْبُرُ بِلَا حَدٍّ. وَعِنْدَ نَاقِصِ مَا لَا نِهَايَةٍ تَقْتَرِبُ مِنْ صِفْرٍ.",
+    "voice_en": "At plus infinity it grows without bound. At minus infinity it gets close to zero.",
+    "caption_ar": "النتيجتان: +∞ و 0",
+    "caption_en": "The two results: +∞ and 0",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-03"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "eˣ → −∞ عندما x → −∞"
+     },
+     {
+      "name": "right",
+      "value": "eˣ → 0⁺ عندما x → −∞"
+     },
+     {
+      "name": "cross_out",
+      "value": "eˣ → −∞"
+     },
+     {
+      "name": "fix",
+      "value": "0⁺"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: الظَّنُّ أَنَّ الأُسِّيَّةَ تَؤُولُ إِلَى نَاقِصِ مَا لَا نِهَايَةٍ. بَلْ تَقْتَرِبُ مِنْ صِفْرٍ مِنْ أَعْلَى.",
+    "voice_en": "A classic trap: thinking the exponential goes to minus infinity. In fact it gets close to zero from above.",
+    "caption_ar": "فخ: eˣ لا يؤول إلى −∞",
+    "caption_en": "Trap: eˣ does not go to −∞",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-013"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "x \\to +\\infty"
+     },
+     {
+      "name": "to",
+      "value": "-x \\to -\\infty"
+     },
+     {
+      "name": "accent",
+      "value": "-x \\to -\\infty"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: نَهَايَةُ ثَلَاثَةٍ زَائِدِ اثْنَيْنِ أُسِّيَّةِ نَاقِصِ إِكْس، عِنْدَمَا يَؤُولُ إِكْس إِلَى زَائِدِ مَا لَا نِهَايَةٍ.",
+    "voice_en": "Example: the limit of 3 plus 2 times e to the minus x, when x tends to plus infinity.",
+    "caption_ar": "أولا: نهاية الأس −x",
+    "caption_en": "First: the limit of the exponent −x",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-03"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "3 + 2e^{-x}"
+     },
+     {
+      "name": "cancel",
+      "value": "2e^{-x}"
+     },
+     {
+      "name": "result",
+      "value": "3"
+     }
+    ],
+    "voice_ar": "هَكَذَا: أُسِّيَّةُ نَاقِصِ إِكْس تَؤُولُ إِلَى صِفْرٍ، وَالنِّهَايَةُ ثَلَاثَةٌ. المُسْتَقِيمُ إِيغْرِيكْ يُسَاوِي ثَلَاثَةً مُقَارِبٌ أُفُقِيٌّ.",
+    "voice_en": "So: e to the minus x tends to zero, and the limit is 3. The line y = 3 is a horizontal asymptote.",
+    "caption_ar": "النهاية 3، و y = 3 مقارب أفقي",
+    "caption_en": "Limit 3; y = 3 is a horizontal asymptote",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-03"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نعوّض x = 0 فنجد e⁰ = 1"
+     },
+     {
+      "name": "right",
+      "value": "نحسب أولا نهاية الأس"
+     },
+     {
+      "name": "cross_out",
+      "value": "e⁰ = 1"
+     },
+     {
+      "name": "fix",
+      "value": "نهاية الأس"
+     }
+    ],
+    "voice_ar": "انْتَبِهُوا إِلَى فَخٍّ آخَرَ: التَّعْوِيضُ بِصِفْرٍ. عِنْدَ مَا لَا نِهَايَةٍ لَا نُعَوِّضُ، بَلْ نَسْتَعْمِلُ النَّتِيجَتَيْنِ.",
+    "voice_en": "Watch out for another trap: putting in zero. At infinity we do not substitute, we use the two results.",
+    "caption_ar": "عند ∞ لا نعوّض بـ 0",
+    "caption_en": "At ∞ we do not substitute 0",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-015"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "عند −∞ || xⁿeˣ → 0 || الأسية هي الغالبة"
+     },
+     {
+      "name": "accent",
+      "value": "الأسية هي الغالبة"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: عِنْدَ نَاقِصِ مَا لَا نِهَايَةٍ، حَاصِلُ ضَرْبِ إِكْس أُسْ إِنْ فِي الأُسِّيَّةِ يَؤُولُ إِلَى صِفْرٍ. الأُسِّيَّةُ هِيَ الغَالِبَةُ.",
+    "voice_en": "Remember: at minus infinity, x to the n times the exponential tends to zero. The exponential wins.",
+    "caption_ar": "الأسية هي الغالبة عند −∞",
+    "caption_en": "The exponential wins at −∞",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-03",
+     "tm/brain/misconceptions/math.json#MC-MATH-016"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "tm/brain/tm_ch02.json#skill_cards/M-EXP-03"
+   ]
+  },
+  "source_ids": [
+   "tm/brain/tm_ch02.json#skill_cards/M-EXP-03",
+   "tm/brain/misconceptions/math.json#MC-MATH-013",
+   "tm/brain/misconceptions/math.json#MC-MATH-015",
+   "tm/brain/misconceptions/math.json#MC-MATH-016"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The limit of e^x as x tends to -infinity is 0",
+    "lhs": "limit(exp(x), x, -oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The limit of e^(-x) as x tends to +infinity is 0 (the exponent goes to -infinity)",
+    "lhs": "limit(exp(-x), x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The limit of 1/e^x as x tends to +infinity is 0 (e^x grows without bound)",
+    "lhs": "limit(1/exp(x), x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The limit of 3 + 2e^(-x) as x tends to +infinity is 3",
+    "lhs": "limit(3 + 2*exp(-x), x, oo)",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "3 + 2 * 0 = 3",
+    "lhs": "3 + 2*0",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "At -infinity x^2 e^x tends to 0 (example of x^n e^x)",
+    "lhs": "limit(x**2*exp(x), x, -oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "e^0 = 1 is true, but it is not the limit of e^x at -infinity (the wrong substitution)",
+    "lhs": "limit(exp(x), x, -oo)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "e^0 = 1",
+    "lhs": "exp(0)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count for this skill is 0 scored questions, so no bac count was mentioned in the video."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 134,
+  "est_seconds": 58,
+  "declared_seconds": 65,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The limit of e^x as x tends to -infinity is 0",
+    "lhs": "limit(exp(x), x, -oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "The limit of e^(-x) as x tends to +infinity is 0 (the exponent goes to -infinity)",
+    "lhs": "limit(exp(-x), x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "The limit of 1/e^x as x tends to +infinity is 0 (e^x grows without bound)",
+    "lhs": "limit(1/exp(x), x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "The limit of 3 + 2e^(-x) as x tends to +infinity is 3",
+    "lhs": "limit(3 + 2*exp(-x), x, oo)",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3",
+     "rhs": "3"
+    }
+   },
+   {
+    "claim_en": "3 + 2 * 0 = 3",
+    "lhs": "3 + 2*0",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3",
+     "rhs": "3"
+    }
+   },
+   {
+    "claim_en": "At -infinity x^2 e^x tends to 0 (example of x^n e^x)",
+    "lhs": "limit(x**2*exp(x), x, -oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "e^0 = 1 is true, but it is not the limit of e^x at -infinity (the wrong substitution)",
+    "lhs": "limit(exp(x), x, -oo)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 1)",
+     "lhs": "0",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "e^0 = 1",
+    "lhs": "exp(0)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2964,
+  "output_tokens": 13382,
+  "output_tokens_details": {
+   "thinking_tokens": 9235
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.070526,
+ "batch_price": true,
+ "fails": []
+}

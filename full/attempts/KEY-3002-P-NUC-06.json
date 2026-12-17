@@ -1,0 +1,543 @@
+{
+ "id": "KEY-3002-P-NUC-06",
+ "job": {
+  "id": "KEY-3002-P-NUC-06",
+  "kind": "key_idea",
+  "subject": "phy",
+  "batch": "v2/phy_ch01",
+  "module": "3002",
+  "chapter": "chapter_01",
+  "also_modules": [
+   "3012"
+  ],
+  "skill": "P-NUC-06",
+  "bac_count": 52,
+  "styles": [
+   "whiteboard",
+   "wrong_right",
+   "math_motion"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "النشاط A = λN",
+   "en": "Activity A = λN"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "whiteboard",
+   "wrong_right",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "whiteboard.marker_highlight",
+   "params": [
+    {
+     "name": "text",
+     "value": "النشاط A = λN"
+    },
+    {
+     "name": "highlight",
+     "value": "A = λN"
+    },
+    {
+     "name": "mark",
+     "value": "circle"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَحْسِبُ النَّشَاطَ الإِشْعَاعِيَّ دُونَ أَنْ نُخْطِئَ؟",
+   "voice_en": "How do we compute the activity without making mistakes?",
+   "caption_ar": "كيف نحسب النشاط؟",
+   "caption_en": "How do we compute the activity?",
+   "source_ids": [
+    "v2/brain/phy_ch01.json#skill_cards/P-NUC-06"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5.5,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3002/chapter_01/svg/ch01_decay.svg"
+     },
+     {
+      "name": "caption",
+      "value": "تفككات النوى في الثانية"
+     }
+    ],
+    "voice_ar": "النَّشَاطُ هُوَ عَدَدُ التَّفَكُّكَاتِ فِي الثَّانِيَةِ. وَوَحْدَتُهُ البِيكْرِيلُ: تَفَكُّكٌ وَاحِدٌ فِي الثَّانِيَةِ.",
+    "voice_en": "Activity is the number of decays per second. Its unit is the becquerel: one decay per second.",
+    "caption_ar": "النشاط: تفككات في الثانية",
+    "caption_en": "Activity: decays per second",
+    "source_ids": [
+     "v2/brain/phy_ch01.json#skill_cards/P-NUC-06",
+     "v2/brain/misconceptions/phy.json#MC-PHY-018"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "A = -\\frac{dN}{dt}"
+     },
+     {
+      "name": "to",
+      "value": "A = \\lambda N"
+     },
+     {
+      "name": "accent",
+      "value": "\\lambda N"
+     }
+    ],
+    "voice_ar": "النَّشَاطُ أَ يُسَاوِي نَاقِصَ دِي إِنْ عَلَى دِي تِي. وَهُوَ يُسَاوِي لَامْدَا ضَرْبَ إِنْ.",
+    "voice_en": "Activity A equals minus dN over dt. And it equals lambda times N.",
+    "caption_ar": "النشاط يساوي λ ضرب N",
+    "caption_en": "Activity equals lambda times N",
+    "source_ids": [
+     "v2/brain/phy_ch01.json#skill_cards/P-NUC-06"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "خطأ: A = N/λ"
+     },
+     {
+      "name": "right",
+      "value": "صواب: A = λN"
+     },
+     {
+      "name": "cross_out",
+      "value": "A = N/λ"
+     },
+     {
+      "name": "fix",
+      "value": "A = λN"
+     }
+    ],
+    "voice_ar": "خَطَأٌ شَائِعٌ: كِتَابَةُ أَ يُسَاوِي إِنْ عَلَى لَامْدَا. الصَّحِيحُ أَنَّهُ جُدَاءٌ: لَامْدَا ضَرْبَ إِنْ.",
+    "voice_en": "A common mistake: writing A equals N over lambda. The correct form is a product: lambda times N.",
+    "caption_ar": "الصحيح: جداء وليس قسمة",
+    "caption_en": "Correct: a product, not a division",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-017"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "N = 4 × 10²⁰ نواة و t½ = 8 أيام. احسب A."
+     },
+     {
+      "name": "highlight",
+      "value": "t½ = 8 أيام"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "لِنَأْخُذْ مِثَالًا: عَدَدُ النَّوَى أَرْبَعَةٌ ضَرْبَ عَشَرَةٍ أُسْ عِشْرِينَ، وَزَمَنُ نِصْفِ العُمُرِ ثَمَانِيَةُ أَيَّامٍ. نَحْسِبُ النَّشَاطَ.",
+    "voice_en": "Let's take an example: the number of nuclei is 4 times 10 to the 20, and the half-life is 8 days. We compute the activity.",
+    "caption_ar": "مثال: احسب A",
+    "caption_en": "Example: find A",
+    "source_ids": [
+     "v2/brain/phy_ch01.json#skill_cards/P-NUC-06"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "t½ = 8 أيام"
+     },
+     {
+      "name": "right",
+      "value": "t½ = 8 × 86400 s"
+     },
+     {
+      "name": "cross_out",
+      "value": "8 أيام"
+     },
+     {
+      "name": "fix",
+      "value": "8 × 86400 s"
+     }
+    ],
+    "voice_ar": "نُحَوِّلُ الأَيَّامَ إِلَى ثَوَانٍ: ثَمَانِيَةٌ ضَرْبَ سِتَّةٍ وَثَمَانِينَ أَلْفًا وَأَرْبَعِمِائَةٍ. فَلَامْدَا تُقَاسُ بِوَحْدَةِ ثَانِيَةٍ أُسْ سَالِبِ وَاحِدٍ.",
+    "voice_en": "We convert days to seconds: eight times eighty-six thousand four hundred. So lambda is measured in s⁻¹.",
+    "caption_ar": "حوّلوا الأيام إلى ثوان",
+    "caption_en": "Convert days to seconds",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-018",
+     "v2/brain/phy_ch01.json#skill_cards/P-NUC-06"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "λ ≈ 1,0 × 10⁻⁶ s⁻¹ ثم A ≈ 4,0 × 10¹⁴ Bq"
+     },
+     {
+      "name": "highlight",
+      "value": "A ≈ 4,0 × 10¹⁴ Bq"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "نَجِدُ لَامْدَا تَقْرِيبًا وَاحِدًا ضَرْبَ عَشَرَةٍ أُسْ سَالِبِ سِتَّةٍ. ثُمَّ النَّشَاطُ أَرْبَعَةٌ ضَرْبَ عَشَرَةٍ أُسْ أَرْبَعَةَ عَشَرَ بِيكْرِيلٍ.",
+    "voice_en": "We find lambda is about 1 times 10 to the minus 6. Then the activity is 4 times 10 to the 14 becquerel.",
+    "caption_ar": "النشاط بالبكريل",
+    "caption_en": "The activity in becquerel",
+    "source_ids": [
+     "v2/brain/phy_ch01.json#skill_cards/P-NUC-06"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "A = A_0 e^{-\\lambda t}"
+     },
+     {
+      "name": "to",
+      "value": "\\ln A = -\\lambda t + \\ln A_0"
+     },
+     {
+      "name": "accent",
+      "value": "-\\lambda t"
+     }
+    ],
+    "voice_ar": "الآنَ قَانُونُ التَّنَاقُصِ: أَ يُسَاوِي أَ صِفْرٍ ضَرْبَ إِ أُسْ نَاقِصِ لَامْدَا تِي. بِاللُّوغَارِيتْمِ نَحْصُلُ عَلَى خَطٍّ مُسْتَقِيمٍ.",
+    "voice_en": "Now the decay law: A equals A zero times e to the minus lambda t. With the logarithm we get a straight line.",
+    "caption_ar": "اللوغاريتم يعطي خطا مستقيما",
+    "caption_en": "The logarithm gives a straight line",
+    "source_ids": [
+     "v2/brain/phy_ch01.json#skill_cards/P-NUC-06"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "ln A = λt + ln A₀"
+     },
+     {
+      "name": "right",
+      "value": "ln A = −λt + ln A₀"
+     },
+     {
+      "name": "cross_out",
+      "value": "λt"
+     },
+     {
+      "name": "fix",
+      "value": "−λt"
+     }
+    ],
+    "voice_ar": "وَهُنَا خَطَأٌ آخَرُ: كِتَابَةُ زَائِدِ لَامْدَا تِي. الصَّحِيحُ: لُوغَارِيتْمُ أَ يُسَاوِي نَاقِصَ لَامْدَا تِي زَائِدَ لُوغَارِيتْمِ أَ صِفْرٍ.",
+    "voice_en": "Here is another mistake: writing plus lambda t. The correct form: ln A equals minus lambda t plus ln A zero.",
+    "caption_ar": "الإشارة سالبة: −λt",
+    "caption_en": "The sign is negative: −λt",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-019"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3002/chapter_01/svg/ch01_lnA.svg"
+     },
+     {
+      "name": "caption",
+      "value": "خط مستقيم"
+     }
+    ],
+    "voice_ar": "المَيْلُ هُوَ نَاقِصُ لَامْدَا. تَذَكَّرُوا: أَوَّلًا الوَحْدَةُ، ثُمَّ الجُدَاءُ، ثُمَّ الإِشَارَةُ.",
+    "voice_en": "The slope is minus lambda. Remember: first the unit, then the product, then the sign.",
+    "caption_ar": "الميل يساوي −λ",
+    "caption_en": "The slope is −λ",
+    "source_ids": [
+     "v2/brain/phy_ch01.json#skill_cards/P-NUC-06",
+     "v2/brain/misconceptions/phy.json#MC-PHY-019"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3002/chapter_01/source.json#chapter.title",
+   "v2/brain/phy_ch01.json#skill_cards/P-NUC-06",
+   "v2/brain/misconceptions/phy.json#MC-PHY-017",
+   "v2/brain/misconceptions/phy.json#MC-PHY-018",
+   "v2/brain/misconceptions/phy.json#MC-PHY-019"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "A = -dN/dt = lambda N for N = N0 e^{-lambda t}",
+    "lhs": "-diff(N0*exp(-lam*t), t)",
+    "rhs": "lam*N0*exp(-lam*t)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong form A = N/lambda is not equal to lambda N",
+    "lhs": "N/lam",
+    "rhs": "lam*N",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "8 days in seconds is about 6.91e5 s",
+    "lhs": "8*86400",
+    "rhs": "691000",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 500
+   },
+   {
+    "claim_en": "lambda = 0.693 / 6.91e5 is about 1.0e-6 s^-1",
+    "lhs": "Float(0.693)/691000",
+    "rhs": "Rational(1,1000000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 1e-08
+   },
+   {
+    "claim_en": "A = lambda N = 1e-6 * 4e20 = 4e14 Bq",
+    "lhs": "Rational(1,1000000)*4*10**20",
+    "rhs": "4*10**14",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "ln A = ln A0 - lambda t",
+    "lhs": "log(A0) + log(exp(-lam*t))",
+    "rhs": "log(A0) - lam*t",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong version ln A = ln A0 + lambda t is not correct",
+    "lhs": "log(A0) + log(exp(-lam*t))",
+    "rhs": "log(A0) + lam*t",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The slope of ln A against t is -lambda",
+    "lhs": "diff(log(A0) - lam*t, t)",
+    "rhs": "-lam",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "numbers: scene 4 voice_en 20 is not in the pack but a passing sympy check verifies it",
+   "numbers: scene 6 voice_en 14 is not in the pack but a passing sympy check verifies it"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 152,
+  "est_seconds": 66,
+  "declared_seconds": 68,
+  "styles_used": [
+   "math_motion",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "A = -dN/dt = lambda N for N = N0 e^{-lambda t}",
+    "lhs": "-diff(N0*exp(-lam*t), t)",
+    "rhs": "lam*N0*exp(-lam*t)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "N0*lam*exp(-lam*t)",
+     "rhs": "N0*lam*exp(-lam*t)"
+    }
+   },
+   {
+    "claim_en": "The wrong form A = N/lambda is not equal to lambda N",
+    "lhs": "N/lam",
+    "rhs": "lam*N",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "N/lam",
+     "rhs": "N*lam"
+    }
+   },
+   {
+    "claim_en": "8 days in seconds is about 6.91e5 s",
+    "lhs": "8*86400",
+    "rhs": "691000",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 500,
+    "result": {
+     "ok": true,
+     "how": "tolerance 500.0 (|diff| = 200)",
+     "lhs": "691200",
+     "rhs": "691000"
+    }
+   },
+   {
+    "claim_en": "lambda = 0.693 / 6.91e5 is about 1.0e-6 s^-1",
+    "lhs": "Float(0.693)/691000",
+    "rhs": "Rational(1,1000000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 1e-08,
+    "result": {
+     "ok": true,
+     "how": "tolerance 1e-08 (|diff| = 2.89e-09)",
+     "lhs": "1.00289435600579e-6",
+     "rhs": "1/1000000"
+    }
+   },
+   {
+    "claim_en": "A = lambda N = 1e-6 * 4e20 = 4e14 Bq",
+    "lhs": "Rational(1,1000000)*4*10**20",
+    "rhs": "4*10**14",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "400000000000000",
+     "rhs": "400000000000000"
+    }
+   },
+   {
+    "claim_en": "ln A = ln A0 - lambda t",
+    "lhs": "log(A0) + log(exp(-lam*t))",
+    "rhs": "log(A0) - lam*t",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-lam*t + log(A0)",
+     "rhs": "-lam*t + log(A0)"
+    }
+   },
+   {
+    "claim_en": "The wrong version ln A = ln A0 + lambda t is not correct",
+    "lhs": "log(A0) + log(exp(-lam*t))",
+    "rhs": "log(A0) + lam*t",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "-lam*t + log(A0)",
+     "rhs": "lam*t + log(A0)"
+    }
+   },
+   {
+    "claim_en": "The slope of ln A against t is -lambda",
+    "lhs": "diff(log(A0) - lam*t, t)",
+    "rhs": "-lam",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-lam",
+     "rhs": "-lam"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3385,
+  "output_tokens": 20411,
+  "output_tokens_details": {
+   "thinking_tokens": 15729
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.106092,
+ "batch_price": true,
+ "fails": []
+}

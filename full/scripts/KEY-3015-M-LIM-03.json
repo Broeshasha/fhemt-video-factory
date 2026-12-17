@@ -1,0 +1,446 @@
+{
+ "id": "KEY-3015-M-LIM-03",
+ "job": {
+  "id": "KEY-3015-M-LIM-03",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch03",
+  "module": "3015",
+  "chapter": "chapter_03",
+  "also_modules": [],
+  "skill": "M-LIM-03",
+  "bac_count": 0,
+  "styles": [
+   "wrong_right",
+   "notebook",
+   "math_motion"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "العمليات على النهايات",
+   "en": "Operations on limits"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "wrong_right",
+   "notebook",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "∞ − ∞ = 0"
+    },
+    {
+     "name": "right",
+     "value": "∞ − ∞ : حالة غير معيّنة"
+    },
+    {
+     "name": "cross_out",
+     "value": "= 0"
+    },
+    {
+     "name": "fix",
+     "value": "غير معيّنة"
+    }
+   ],
+   "voice_ar": "هَلِ اللَّانِهَايَةُ نَاقِصَ اللَّانِهَايَةِ تُسَاوِي صِفْرًا؟ لَا!",
+   "voice_en": "Is infinity minus infinity equal to zero? No!",
+   "caption_ar": "هل ∞ − ∞ تساوي صفرا؟",
+   "caption_en": "Is ∞ − ∞ equal to zero?",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-107"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "قاعدة المجموع || قاعدة الجداء || قاعدة حاصل القسمة || قاعدة الإشارات"
+     }
+    ],
+    "voice_ar": "فِي النِّهَايَاتِ، نُطَبِّقُ قَوَاعِدَ المَجْمُوعِ وَالجُدَاءِ وَحَاصِلِ القِسْمَةِ، مَعَ قَاعِدَةِ الإِشَارَاتِ.",
+    "voice_en": "With limits, we apply the sum, product and quotient rules, with the sign rule.",
+    "caption_ar": "قواعد النهايات والإشارات",
+    "caption_en": "Limit rules and signs",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-03"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "notebook.highlighter",
+    "params": [
+     {
+      "name": "text",
+      "value": "أربع حالات فقط غير معيّنة"
+     },
+     {
+      "name": "highlight",
+      "value": "أربع حالات فقط"
+     }
+    ],
+    "voice_ar": "أَرْبَعُ حَالَاتٍ فَقَطْ تُسَمَّى غَيْرَ مُعَيَّنَةٍ. فِيهَا نُحَوِّلُ العِبَارَةَ.",
+    "voice_en": "Only four cases are called indeterminate. In them, we transform the expression.",
+    "caption_ar": "أربع حالات فقط",
+    "caption_en": "Only four cases",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-03"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "∞ − ∞ || 0 × ∞ || ∞/∞ || 0/0"
+     }
+    ],
+    "voice_ar": "اللَّانِهَايَةُ نَاقِصَ اللَّانِهَايَةِ، صِفْرٌ ضَرْبَ اللَّانِهَايَةِ، اللَّانِهَايَةُ عَلَى اللَّانِهَايَةِ، وَصِفْرٌ عَلَى صِفْرٍ.",
+    "voice_en": "Infinity minus infinity, zero times infinity, infinity over infinity, and zero over zero.",
+    "caption_ar": "حالات عدم التعيين الأربع",
+    "caption_en": "The four indeterminate forms",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-03"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "0 × ∞ = 0"
+     },
+     {
+      "name": "right",
+      "value": "0 × ∞ : نحوّل العبارة"
+     },
+     {
+      "name": "cross_out",
+      "value": "= 0"
+     },
+     {
+      "name": "fix",
+      "value": "نحوّل العبارة"
+     }
+    ],
+    "voice_ar": "لَا نَكْتُبُ نَتِيجَةً جَاهِزَةً لَهَا، مِثْلَ صِفْرٍ ضَرْبَ اللَّانِهَايَةِ يُسَاوِي صِفْرًا. بَلْ نُحَوِّلُ العِبَارَةَ.",
+    "voice_en": "We do not write a ready result for them, like zero times infinity equals zero. Instead, we transform the expression.",
+    "caption_ar": "لا نعطي نتيجة جاهزة",
+    "caption_en": "No ready-made result",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-107"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "∞ + ∞ و ℓ × ∞ (ℓ ≠ 0) معيّنة"
+     },
+     {
+      "name": "color",
+      "value": "amber"
+     }
+    ],
+    "voice_ar": "أَمَّا اللَّانِهَايَةُ زَائِدَ اللَّانِهَايَةِ، وَعَدَدٌ لَا يُسَاوِي صِفْرًا ضَرْبَ اللَّانِهَايَةِ، فَهُمَا حَالَتَانِ مُعَيَّنَتَانِ.",
+    "voice_en": "But infinity plus infinity, and a nonzero number times infinity, are determined forms.",
+    "caption_ar": "هاتان الحالتان معيّنتان",
+    "caption_en": "These two are determined",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-03",
+     "tm/brain/misconceptions/math.json#MC-MATH-107"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "x → +∞ : (x² + 1)(1/x − 2)"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: نِهَايَةُ إِكْس تَرْبِيع زَائِدَ وَاحِدٍ، فِي وَاحِدٍ عَلَى إِكْس نَاقِصَ اثْنَيْنِ، عِنْدَمَا يَؤُولُ إِكْس إِلَى زَائِدِ اللَّانِهَايَةِ.",
+    "voice_en": "Example: the limit of (x squared plus one) times (one over x minus two), as x tends to plus infinity.",
+    "caption_ar": "مثال من الدرس",
+    "caption_en": "An example from the lesson",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-03"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\lim_{x \\to +\\infty} (x^2+1)\\left(\\frac{1}{x}-2\\right)"
+     },
+     {
+      "name": "to",
+      "value": "(+\\infty)\\times\\left(\\frac{1}{x}-2\\right)"
+     },
+     {
+      "name": "accent",
+      "value": "+\\infty"
+     }
+    ],
+    "voice_ar": "نَحْسِبُ نِهَايَةَ كُلِّ جُزْءٍ أَوَّلًا. إِكْس تَرْبِيع زَائِدَ وَاحِدٍ يَؤُولُ إِلَى زَائِدِ اللَّانِهَايَةِ.",
+    "voice_en": "We first find the limit of each part. x squared plus one tends to plus infinity.",
+    "caption_ar": "نهاية كل جزء أولا",
+    "caption_en": "Limit of each part first",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-03"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\frac{1}{x}-2"
+     },
+     {
+      "name": "cancel",
+      "value": "\\frac{1}{x}"
+     },
+     {
+      "name": "result",
+      "value": "-2"
+     }
+    ],
+    "voice_ar": "وَاحِدٌ عَلَى إِكْس يَؤُولُ إِلَى صِفْرٍ. فَيَبْقَى سَالِبُ اثْنَيْنِ.",
+    "voice_en": "One over x tends to zero. So minus two remains.",
+    "caption_ar": "1/x يؤول إلى 0",
+    "caption_en": "1/x tends to 0",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-03"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "notebook.highlighter",
+    "params": [
+     {
+      "name": "text",
+      "value": "(+∞) × (−2) = −∞"
+     },
+     {
+      "name": "highlight",
+      "value": "−∞"
+     }
+    ],
+    "voice_ar": "زَائِدُ اللَّانِهَايَةِ ضَرْبَ سَالِبِ اثْنَيْنِ يُسَاوِي سَالِبَ اللَّانِهَايَةِ. لَيْسَتْ حَالَةَ عَدَمِ تَعْيِينٍ.",
+    "voice_en": "Plus infinity times minus two equals minus infinity. It is not an indeterminate form.",
+    "caption_ar": "الجواب: −∞",
+    "caption_en": "Answer: −∞",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-03"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "(−∞)(−∞) = −∞"
+     },
+     {
+      "name": "right",
+      "value": "(−∞)(−∞) = +∞"
+     },
+     {
+      "name": "cross_out",
+      "value": "= −∞"
+     },
+     {
+      "name": "fix",
+      "value": "+∞"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ فِي الإِشَارَةِ: سَالِبٌ فِي سَالِبٍ يُعْطِي مُوجَبًا. إِذَنِ الجُدَاءُ هُنَا يُسَاوِي زَائِدَ اللَّانِهَايَةِ.",
+    "voice_en": "A classic trap with the sign: minus times minus gives plus. So the product here equals plus infinity.",
+    "caption_ar": "(−)(−) = +",
+    "caption_en": "(−)(−) = +",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-108"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3015/chapter_03/source.json#chapter.title",
+   "tm/brain/tm_ch03.json#skill_cards/M-LIM-03",
+   "tm/brain/misconceptions/math.json#MC-MATH-107",
+   "tm/brain/misconceptions/math.json#MC-MATH-108"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "1/x tends to 0 as x tends to +infinity",
+    "lhs": "limit(1/x, x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "1/x - 2 tends to -2 as x tends to +infinity",
+    "lhs": "limit(1/x - 2, x, oo)",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Sign rule: (minus)(minus) = plus, i.e. (-1)*(-1) = 1",
+    "lhs": "(-1)*(-1)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong sign claim (minus)(minus) = minus is false: (-1)*(-1) is not -1",
+    "lhs": "(-1)*(-1)",
+    "rhs": "-1",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The pack's bac count for this skill is 0 scored questions, so no bac count is mentioned in the video.",
+   "The infinity limit claims (x^2+1 tends to +infinity, (+infinity)x(-2) = -infinity, (-infinity)(-infinity) = +infinity) come from the pack and are not checked with sympy because it cannot compare infinities."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 140,
+  "est_seconds": 61,
+  "declared_seconds": 76,
+  "styles_used": [
+   "math_motion",
+   "notebook",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "1/x tends to 0 as x tends to +infinity",
+    "lhs": "limit(1/x, x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "1/x - 2 tends to -2 as x tends to +infinity",
+    "lhs": "limit(1/x - 2, x, oo)",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-2",
+     "rhs": "-2"
+    }
+   },
+   {
+    "claim_en": "Sign rule: (minus)(minus) = plus, i.e. (-1)*(-1) = 1",
+    "lhs": "(-1)*(-1)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "The wrong sign claim (minus)(minus) = minus is false: (-1)*(-1) is not -1",
+    "lhs": "(-1)*(-1)",
+    "rhs": "-1",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 2)",
+     "lhs": "1",
+     "rhs": "-1"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2651,
+  "output_tokens": 12010,
+  "output_tokens_details": {
+   "thinking_tokens": 7691
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.063353,
+ "batch_price": true
+}

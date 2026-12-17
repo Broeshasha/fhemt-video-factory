@@ -1,0 +1,501 @@
+{
+ "id": "KEY-3002-P-OSC-09",
+ "job": {
+  "id": "KEY-3002-P-OSC-09",
+  "kind": "key_idea",
+  "subject": "phy",
+  "batch": "v2/phy_ch04",
+  "module": "3002",
+  "chapter": "chapter_04",
+  "also_modules": [
+   "3012"
+  ],
+  "skill": "P-OSC-09",
+  "bac_count": 8,
+  "styles": [
+   "whiteboard",
+   "wrong_right",
+   "kinetic"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "الطاقة في الدارة LC",
+   "en": "Energy in the LC circuit"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "whiteboard",
+   "wrong_right",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "whiteboard.diagram_draw",
+   "params": [
+    {
+     "name": "figure",
+     "value": "v2/out/3002/chapter_04/svg/ch04_energy.svg"
+    },
+    {
+     "name": "caption",
+     "value": "أين تكون الطاقة؟"
+    }
+   ],
+   "voice_ar": "أَيْنَ تَكُونُ الطَّاقَةُ فِي الدَّارَةِ إِلْ سِي عِنْدَ البِدَايَةِ؟",
+   "voice_en": "Where is the energy in the LC circuit at the start?",
+   "caption_ar": "أين الطاقة عند البداية؟",
+   "caption_en": "Where is the energy at the start?",
+   "source_ids": [
+    "v2/brain/phy_ch04.json#skill_cards/P-OSC-09"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5.5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "الطاقة الكلية ثابتة"
+     },
+     {
+      "name": "highlight",
+      "value": "ثابتة"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "فِي الدَّارَةِ المِثَالِيَّةِ، الطَّاقَةُ الكُلِّيَّةُ ثَابِتَةٌ. هِيَ طَاقَةُ المُكَثِّفَةِ زَائِدًا طَاقَةُ الوَشِيعَةِ.",
+    "voice_en": "In the ideal circuit the total energy is constant. It is the capacitor's energy plus the coil's energy.",
+    "caption_ar": "الطاقة الكلية ثابتة",
+    "caption_en": "The total energy is constant",
+    "source_ids": [
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-09"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "المكثفة مشحونة || التيار منعدم || الطاقة كلها في المكثفة"
+     },
+     {
+      "name": "accent",
+      "value": "الطاقة كلها في المكثفة"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "عِنْدَ البِدَايَةِ، المُكَثِّفَةُ مَشْحُونَةٌ وَالتَّيَّارُ مُنْعَدِمٌ. إِذَنِ الطَّاقَةُ كُلُّهَا فِي المُكَثِّفَةِ.",
+    "voice_en": "At the start the capacitor is charged and the current is zero. So all the energy is in the capacitor.",
+    "caption_ar": "في البداية: الطاقة في المكثفة",
+    "caption_en": "At the start: the energy is in the capacitor",
+    "source_ids": [
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-09",
+     "v2/brain/misconceptions/phy.json#MC-PHY-143"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "الطاقة الابتدائية في الوشيعة"
+     },
+     {
+      "name": "right",
+      "value": "الطاقة الابتدائية في المكثفة"
+     },
+     {
+      "name": "cross_out",
+      "value": "الوشيعة"
+     },
+     {
+      "name": "fix",
+      "value": "المكثفة"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: ظَنُّ أَنَّ الطَّاقَةَ الِابْتِدَائِيَّةَ فِي الوَشِيعَةِ. هَذَا خَطَأٌ. هِيَ فِي المُكَثِّفَةِ.",
+    "voice_en": "A classic trap: thinking the initial energy is in the coil. That is wrong. It is in the capacitor.",
+    "caption_ar": "فخ كلاسيكي",
+    "caption_en": "A classic trap",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-143"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3002/chapter_04/svg/ch04_energy.svg"
+     },
+     {
+      "name": "labels",
+      "value": "الطاقة في المكثفة || الطاقة في الوشيعة || الطاقة الكلية"
+     },
+     {
+      "name": "accent_label",
+      "value": "الطاقة الكلية"
+     }
+    ],
+    "voice_ar": "الطَّاقَةُ تَنْتَقِلُ بَيْنَ المُكَثِّفَةِ وَالوَشِيعَةِ، وَالمَجْمُوعُ يَبْقَى ثَابِتًا.",
+    "voice_en": "The energy moves between the capacitor and the coil, and the sum stays constant.",
+    "caption_ar": "المجموع يبقى ثابتا",
+    "caption_en": "The sum stays constant",
+    "source_ids": [
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-09",
+     "v2/out/3002/chapter_04/svg/ch04_energy.svg"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "C = 4,7 µF ، E = 10 V ، L = 0,2 H"
+     },
+     {
+      "name": "highlight",
+      "value": "C = 4,7 µF"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "مُكَثِّفَةٌ سَعَتُهَا أَرْبَعَةٌ فَاصِل سَبْعَةٌ مِيكْرُو فَارَاد، مَشْحُونَةٌ تَحْتَ عَشَرَةِ فُولْط، تَتَفَرَّغُ فِي وَشِيعَةٍ مِثَالِيَّةٍ: صِفْر فَاصِل اثْنَانِ هِنْرِي.",
+    "voice_en": "A capacitor of 4.7 microfarad, charged under 10 volts, discharges through an ideal coil: 0.2 henry.",
+    "caption_ar": "مثال: مكثفة تتفرغ في وشيعة",
+    "caption_en": "Example: a capacitor discharges through a coil",
+    "source_ids": [
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-09"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "الطاقة الكلية || 2,35 × 10⁻⁴ J"
+     },
+     {
+      "name": "accent",
+      "value": "2,35 × 10⁻⁴ J"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "الطَّاقَةُ الكُلِّيَّةُ: نِصْفٌ ضَرْبَ السَّعَةِ ضَرْبَ مُرَبَّعِ التَّوَتُّرِ. تُسَاوِي اِثْنَانِ فَاصِل خَمْسَةٌ وَثَلَاثُونَ ضَرْبَ عَشَرَةٍ أُسْ سَالِبِ أَرْبَعَةٍ جُول.",
+    "voice_en": "The total energy: half times the capacitance times the voltage squared. It equals 2.35 times ten to the minus four joules.",
+    "caption_ar": "الطاقة الكلية بالجول",
+    "caption_en": "The total energy in joules",
+    "source_ids": [
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-09"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "I_max ≈ 0,0485 A = 48,5 mA"
+     },
+     {
+      "name": "highlight",
+      "value": "48,5 mA"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "نُسَاوِي طَاقَةَ الوَشِيعَةِ العُظْمَى بِالطَّاقَةِ الكُلِّيَّةِ، فَنَجِدُ الشِّدَّةَ العُظْمَى حَوَالَيْ ثَمَانِيَةٍ وَأَرْبَعِينَ فَاصِل خَمْسَةٍ مِيلِي أَمْبِير.",
+    "voice_en": "We equate the coil's maximum energy with the total energy, and find the maximum current is about 48.5 milliamps.",
+    "caption_ar": "الشدة العظمى ≈ 48,5 mA",
+    "caption_en": "Maximum current ≈ 48.5 mA",
+    "source_ids": [
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-09"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "دور الطاقة = T₀"
+     },
+     {
+      "name": "right",
+      "value": "دور الطاقة = T₀/2"
+     },
+     {
+      "name": "cross_out",
+      "value": "T₀"
+     },
+     {
+      "name": "fix",
+      "value": "T₀/2"
+     }
+    ],
+    "voice_ar": "وَفَخٌّ آخَرُ: أَخْذُ دَوْرِ الطَّاقَةِ عَلَى أَنَّهُ الدَّوْرُ الذَّاتِيُّ. دَوْرُ الطَّاقَةِ هُوَ نِصْفُ الدَّوْرِ الذَّاتِيِّ.",
+    "voice_en": "Another trap: taking the energy's period as the natural period. The energy's period is half the natural period.",
+    "caption_ar": "دور الطاقة نصف الدور الذاتي",
+    "caption_en": "The energy's period is half the natural period",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-144",
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-09"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "عند T₀/4 || كل الطاقة في الوشيعة || مع المقاومة || الطاقة تتناقص"
+     },
+     {
+      "name": "accent",
+      "value": "كل الطاقة في الوشيعة"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "لِنَتَذَكَّرْ: عِنْدَ رُبْعِ الدَّوْرِ الذَّاتِيِّ، كُلُّ الطَّاقَةِ فِي الوَشِيعَةِ. وَمَعَ المُقَاوَمَةِ، تَتَنَاقَصُ الطَّاقَةُ الكُلِّيَّةُ بِسَبَبِ الحَرَارَةِ.",
+    "voice_en": "Let's remember: at a quarter of the natural period, all the energy is in the coil. With resistance, the total energy decreases because of heat.",
+    "caption_ar": "عند ربع الدور: الطاقة في الوشيعة",
+    "caption_en": "At a quarter period: the energy is in the coil",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-145",
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-09"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/brain/phy_ch04.json#skill_cards/P-OSC-09",
+   "v2/brain/misconceptions/phy.json#MC-PHY-143",
+   "v2/brain/misconceptions/phy.json#MC-PHY-144",
+   "v2/brain/misconceptions/phy.json#MC-PHY-145",
+   "v2/out/3002/chapter_04/svg/ch04_energy.svg"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "E = 1/2 * 4.7e-6 * 10^2 = 2.35e-4 J",
+    "lhs": "Rational(1,2)*Rational(47,10)*Rational(1,1000000)*100",
+    "rhs": "Rational(235,1000000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "I_max = sqrt(2E/L) with E = 2.35e-4 and L = 0.2 is about 0.0485 A",
+    "lhs": "sqrt(2*Rational(235,1000000)/Rational(1,5))",
+    "rhs": "Float(0.0485)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.0001
+   },
+   {
+    "claim_en": "0.0485 A = 48.5 mA",
+    "lhs": "Float(0.0485)*1000",
+    "rhs": "Float(48.5)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.001
+   },
+   {
+    "claim_en": "cos^2 has period T0/2: shifting t by half the period (pi/w) leaves cos^2(w t) unchanged",
+    "lhs": "cos(w*t + pi)**2",
+    "rhs": "cos(w*t)**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong version: the energy period T0 is NOT equal to T0/2",
+    "lhs": "T0",
+    "rhs": "T0/2",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "At T0/4, u_C = E cos(pi/2) = 0, so all the energy is in the coil",
+    "lhs": "cos(pi/2)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The content of figure ch04_energy is not described in the pack, so the diagram labels stay general (capacitor energy, coil energy, total energy).",
+   "The bac-index count (8 scored questions, only in 2017) was left out of this video; it is not needed for the idea.",
+   "The unit names «جُول» and «هِنْرِي» are not in the pronunciation file; they are read in the usual Arabic way."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 145,
+  "est_seconds": 63,
+  "declared_seconds": 66,
+  "styles_used": [
+   "kinetic",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "E = 1/2 * 4.7e-6 * 10^2 = 2.35e-4 J",
+    "lhs": "Rational(1,2)*Rational(47,10)*Rational(1,1000000)*100",
+    "rhs": "Rational(235,1000000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "47/200000",
+     "rhs": "47/200000"
+    }
+   },
+   {
+    "claim_en": "I_max = sqrt(2E/L) with E = 2.35e-4 and L = 0.2 is about 0.0485 A",
+    "lhs": "sqrt(2*Rational(235,1000000)/Rational(1,5))",
+    "rhs": "Float(0.0485)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.0001,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.0001 (|diff| = 2.32e-05)",
+     "lhs": "sqrt(94)/200",
+     "rhs": "0.0485000000000000"
+    }
+   },
+   {
+    "claim_en": "0.0485 A = 48.5 mA",
+    "lhs": "Float(0.0485)*1000",
+    "rhs": "Float(48.5)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.001,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.001 (|diff| = 0)",
+     "lhs": "48.5000000000000",
+     "rhs": "48.5000000000000"
+    }
+   },
+   {
+    "claim_en": "cos^2 has period T0/2: shifting t by half the period (pi/w) leaves cos^2(w t) unchanged",
+    "lhs": "cos(w*t + pi)**2",
+    "rhs": "cos(w*t)**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "cos(t*w)**2",
+     "rhs": "cos(t*w)**2"
+    }
+   },
+   {
+    "claim_en": "The wrong version: the energy period T0 is NOT equal to T0/2",
+    "lhs": "T0",
+    "rhs": "T0/2",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "T0",
+     "rhs": "T0/2"
+    }
+   },
+   {
+    "claim_en": "At T0/4, u_C = E cos(pi/2) = 0, so all the energy is in the coil",
+    "lhs": "cos(pi/2)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2857,
+  "output_tokens": 15016,
+  "output_tokens_details": {
+   "thinking_tokens": 10121
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.078589,
+ "batch_price": true,
+ "fails": []
+}

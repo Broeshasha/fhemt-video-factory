@@ -1,0 +1,442 @@
+{
+ "id": "KEY-3016-T-CIV-03-02",
+ "job": {
+  "id": "KEY-3016-T-CIV-03-02",
+  "kind": "key_idea",
+  "subject": "tech",
+  "batch": "tm/civ_ch03",
+  "module": "3016",
+  "chapter": "chapter_03",
+  "also_modules": [],
+  "skill": "T-CIV-03-02",
+  "bac_count": 0,
+  "styles": [
+   "whiteboard",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "ردود أفعال المساند في الأنظمة المثلثة",
+   "en": "Support reactions in trusses"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "whiteboard",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "whiteboard.diagram_draw",
+   "params": [
+    {
+     "name": "figure",
+     "value": "tm/out/3016/chapter_03/svg/civ_ch03_reac.svg"
+    },
+    {
+     "name": "caption",
+     "value": "ردود أفعال المساند"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَحْسُبُ رُدُودَ أَفْعَالِ المَسَانِدِ فِي نِظَامٍ مُثَلَّثِيٍّ؟",
+   "voice_en": "How do we calculate the support reactions in a truss?",
+   "caption_ar": "كيف نحسب ردود أفعال المساند؟",
+   "caption_en": "How do we calculate support reactions?",
+   "source_ids": [
+    "tm/brain/civ_ch03.json#skill_cards/T-CIV-03-02",
+    "tm/out/3016/chapter_03/source.json#chapter.title"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "الحمولات وردود الأفعال فقط"
+     },
+     {
+      "name": "highlight",
+      "value": "الحمولات وردود الأفعال فقط"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "أَوَّلًا، نَعْزِلُ النِّظَامَ كُلَّهُ. نَأْخُذُ الحُمُولَاتِ وَرُدُودَ الأَفْعَالِ فَقَطْ.",
+    "voice_en": "First, we isolate the whole truss. We take only the loads and the reactions.",
+    "caption_ar": "نعزل النظام كله",
+    "caption_en": "Isolate the whole truss",
+    "source_ids": [
+     "tm/brain/civ_ch03.json#skill_cards/T-CIV-03-02"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3016/chapter_03/svg/civ_ch03_reac.svg"
+     },
+     {
+      "name": "labels",
+      "value": "المسند المزدوج: H و V || المسند البسيط: V"
+     },
+     {
+      "name": "accent_label",
+      "value": "المسند المزدوج: H و V"
+     }
+    ],
+    "voice_ar": "لَاحِظُوا: المَسْنَدُ المُزْدَوَجُ يُعْطِي أَشْ وَفِي. وَالمَسْنَدُ البَسِيطُ يُعْطِي فِي فَقَطْ.",
+    "voice_en": "Notice: the pin support gives H and V. The roller support gives only V.",
+    "caption_ar": "مزدوج: H و V — بسيط: V",
+    "caption_en": "Pin: H and V. Roller: V",
+    "source_ids": [
+     "tm/brain/civ_ch03.json#skill_cards/T-CIV-03-02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "∑F/x = 0 ، ∑M/A = 0 ، ∑F/y = 0"
+     },
+     {
+      "name": "highlight",
+      "value": "∑M/A = 0"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "لِنَكْتُبْ ثَلَاثَ مُعَادَلَاتٍ: مَجْمُوعُ القُوَى عَلَى إِكْس صِفْرٌ، وَمَجْمُوعُ العُزُومِ حَوْلَ أَ صِفْرٌ، وَمَجْمُوعُ القُوَى عَلَى إِيغْرِيك صِفْرٌ.",
+    "voice_en": "Let's write three equations: the sum of forces on x is zero, the sum of moments about A is zero, and the sum of forces on y is zero.",
+    "caption_ar": "ثلاث معادلات توازن",
+    "caption_en": "Three equilibrium equations",
+    "source_ids": [
+     "tm/brain/civ_ch03.json#skill_cards/T-CIV-03-02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "إدخال جهود القضبان الداخلية"
+     },
+     {
+      "name": "right",
+      "value": "الحمولات وردود الأفعال فقط"
+     },
+     {
+      "name": "cross_out",
+      "value": "جهود القضبان الداخلية"
+     },
+     {
+      "name": "fix",
+      "value": "الحمولات وردود الأفعال فقط"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: إِدْخَالُ جُهُودِ القُضْبَانِ الدَّاخِلِيَّةِ فِي تَوَازُنِ النِّظَامِ كُلِّهِ. هَذَا خَطَأٌ. الصَّحِيحُ: الحُمُولَاتُ وَرُدُودُ الأَفْعَالِ فَقَطْ.",
+    "voice_en": "A classic trap: putting the internal bar forces into the equilibrium of the whole truss. This is wrong. The right way: only loads and reactions.",
+    "caption_ar": "فخ كلاسيكي وتصحيحه",
+    "caption_en": "A classic trap and its fix",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0410"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "60×4 + 20×4 + 12×3 − 8V_B = 0"
+     },
+     {
+      "name": "highlight",
+      "value": "− 8V_B"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: أَبْ ثَمَانِيَةُ أَمْتَارٍ. نَطْلُبُ رَدَّ الفِعْلِ فِي بِي. نَكْتُبُ العُزُومَ، فَنَجِدُ أَرْبَعَةً وَأَرْبَعِينَ فَاصِل خَمْسَةً كِيلُو نِيُوتِن.",
+    "voice_en": "Example: AB is eight metres. We want the reaction V_B. We write the moments and find forty-four point five kN.",
+    "caption_ar": "V_B = 44.5 kN",
+    "caption_en": "V_B = 44.5 kN",
+    "source_ids": [
+     "tm/brain/civ_ch03.json#skill_cards/T-CIV-03-02"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "بكالوريا 2018 جوان · تقني رياضي (هندسة مدنية)"
+     },
+     {
+      "name": "question",
+      "value": "الموضوع الثاني، النشاط الثاني: أحسب ردود الأفعال في المسندين A و B."
+     }
+    ],
+    "voice_ar": "لِنَرَ سُؤَالًا حَقِيقِيًّا مِنَ البَكَالُورْيَا، دَوْرَةِ جُوَانَ، أَلْفَيْنِ وَثَمَانِيَةَ عَشَرَ: احْسُبُوا رُدُودَ الأَفْعَالِ فِي المَسْنَدَيْنِ.",
+    "voice_en": "Let's see a real Bac question, June session 2018: calculate the reactions at the two supports.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real Bac question",
+    "source_ids": [
+     "tm/out/3016/chapter_03/practice.json#p_r01"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "ردود الأفعال في المسندين"
+     },
+     {
+      "name": "points",
+      "value": "0.75"
+     }
+    ],
+    "voice_ar": "فِي التَّصْحِيحِ الرَّسْمِيِّ، هَذَا الجُزْءُ لَهُ صِفْر فَاصِل خَمْسَةٌ وَسَبْعُونَ نُقْطَةً.",
+    "voice_en": "In the official key, this part is worth 0.75 points.",
+    "caption_ar": "0.75 نقطة",
+    "caption_en": "0.75 points",
+    "source_ids": [
+     "tm/out/3016/chapter_03/practice.json#p_r01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "رد فعل سالب = خطأ في الحساب"
+     },
+     {
+      "name": "right",
+      "value": "رد فعل سالب صحيح: V_A = −10 kN نحو الأسفل"
+     },
+     {
+      "name": "cross_out",
+      "value": "خطأ في الحساب"
+     },
+     {
+      "name": "fix",
+      "value": "صحيح"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: رَدُّ الفِعْلِ فِي أَ سَالِبُ عَشَرَةٍ كِيلُو نِيُوتِن، أَيْ نَحْوَ الأَسْفَلِ. هَذَا صَحِيحٌ، وَاتِّجَاهُهُ عَكْسُ المَفْرُوضِ.",
+    "voice_en": "Remember: the reaction at A is minus ten kN, i.e. downward. This is correct, and its direction is opposite to the assumed one.",
+    "caption_ar": "السالب صحيح، والاتجاه معكوس",
+    "caption_en": "Negative is correct; direction reversed",
+    "source_ids": [
+     "tm/brain/civ_ch03.json#skill_cards/T-CIV-03-02",
+     "tm/out/3016/chapter_03/practice.json#p_r01"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة في فهمت"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3016/chapter_03/source.json#chapter.title",
+   "tm/brain/civ_ch03.json#skill_cards/T-CIV-03-02",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0410",
+   "tm/out/3016/chapter_03/practice.json#p_r01"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Sum of moment terms of the worked example is 356",
+    "lhs": "60*4 + 20*4 + 12*3",
+    "rhs": "356",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "V_B = 356/8 = 44.5 kN",
+    "lhs": "Rational(356,8)",
+    "rhs": "Rational(89,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "With V_B = 44.5 the moment equation 60*4 + 20*4 + 12*3 - 8 V_B = 0 holds",
+    "lhs": "60*4 + 20*4 + 12*3 - 8*Rational(89,2)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2018: 6 V_B = 9 F3 + 3 F2 + 2 F1 gives V_B = 60 kN",
+    "lhs": "(9*30 + 3*20 + 2*15)/6",
+    "rhs": "60",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2018: 6 V_A = -2 F1 + 3 F2 - 3 F3 gives V_A = -10 kN",
+    "lhs": "(-2*15 + 3*20 - 3*30)/6",
+    "rhs": "-10",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The pronunciation of the letters H and V (أَشْ, فِي) and of kN (كِيلُو نِيُوتِن) follows the general French-style reading, not a pack entry.",
+   "The left side of the last split screen (negative reaction = calculation error) is illustrative only; it is not in the misconception registry and we have no data on how many students think it.",
+   "The statement that A is the pin support in the worked example is not made; the example is only used for the moment equation."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 6 bac_paper.exam_sheet.header 45 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 131,
+  "est_seconds": 57,
+  "declared_seconds": 64,
+  "styles_used": [
+   "bac_paper",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Sum of moment terms of the worked example is 356",
+    "lhs": "60*4 + 20*4 + 12*3",
+    "rhs": "356",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "356",
+     "rhs": "356"
+    }
+   },
+   {
+    "claim_en": "V_B = 356/8 = 44.5 kN",
+    "lhs": "Rational(356,8)",
+    "rhs": "Rational(89,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "89/2",
+     "rhs": "89/2"
+    }
+   },
+   {
+    "claim_en": "With V_B = 44.5 the moment equation 60*4 + 20*4 + 12*3 - 8 V_B = 0 holds",
+    "lhs": "60*4 + 20*4 + 12*3 - 8*Rational(89,2)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "Bac 2018: 6 V_B = 9 F3 + 3 F2 + 2 F1 gives V_B = 60 kN",
+    "lhs": "(9*30 + 3*20 + 2*15)/6",
+    "rhs": "60",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "60",
+     "rhs": "60"
+    }
+   },
+   {
+    "claim_en": "Bac 2018: 6 V_A = -2 F1 + 3 F2 - 3 F3 gives V_A = -10 kN",
+    "lhs": "(-2*15 + 3*20 - 3*30)/6",
+    "rhs": "-10",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-10",
+     "rhs": "-10"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 7143,
+  "output_tokens": 20592,
+  "output_tokens_details": {
+   "thinking_tokens": 16323
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.110755,
+ "batch_price": true
+}

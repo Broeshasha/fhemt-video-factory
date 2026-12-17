@@ -1,0 +1,338 @@
+{
+ "title": {
+  "ar": "المتتاليتان المتجاورتان",
+  "en": "Adjacent sequences"
+ },
+ "skin": "soft_gradient",
+ "styles": [
+  "math_motion",
+  "wrong_right",
+  "notebook"
+ ],
+ "hook": {
+  "seconds": 3.5,
+  "template": "math_motion.equation_morph",
+  "params": [
+   {
+    "name": "from",
+    "value": "u_n - v_n"
+   },
+   {
+    "name": "to",
+    "value": "\\lim (u_n - v_n) = 0"
+   },
+   {
+    "name": "accent",
+    "value": "0"
+   }
+  ],
+  "voice_ar": "هَلْ تَلْتَقِي مُتَتَالِيَتَانِ عِنْدَ نِهَايَةٍ وَاحِدَةٍ؟ لِنَرَ كَيْفَ.",
+  "voice_en": "Can two sequences meet at one single limit? Let's see how.",
+  "caption_ar": "متى تلتقي متتاليتان؟",
+  "caption_en": "When do two sequences meet?",
+  "source_ids": [
+   "v2/brain/math_ch05.json#skill_cards/M-SEQ-10"
+  ]
+ },
+ "scenes": [
+  {
+   "seconds": 6,
+   "template": "notebook.sticky_note",
+   "params": [
+    {
+     "name": "text",
+     "value": "ثلاثة شروط: متزايدة، متناقصة، والفرق → 0"
+    },
+    {
+     "name": "color",
+     "value": "amber"
+    }
+   ],
+   "voice_ar": "المُتَتَالِيَتَانِ مُتَجَاوِرَتَانِ إِذَا كَانَتْ إِحْدَاهُمَا مُتَزَايِدَةً، وَالأُخْرَى مُتَنَاقِصَةً، وَنِهَايَةُ الفَرْقِ بَيْنَهُمَا صِفْرًا.",
+   "voice_en": "Two sequences are adjacent if one is increasing, the other decreasing, and the limit of the difference between them is zero.",
+   "caption_ar": "ثلاثة شروط للتجاور",
+   "caption_en": "Three conditions for adjacency",
+   "source_ids": [
+    "v2/brain/math_ch05.json#skill_cards/M-SEQ-10"
+   ]
+  },
+  {
+   "seconds": 4.5,
+   "template": "universal.labelled_diagram",
+   "params": [
+    {
+     "name": "figure",
+     "value": "v2/out/3004/chapter_05/svg/fig_08_adjacent.svg"
+    },
+    {
+     "name": "labels",
+     "value": "متزايدة || متناقصة || النهاية المشتركة"
+    },
+    {
+     "name": "accent_label",
+     "value": "النهاية المشتركة"
+    }
+   ],
+   "voice_ar": "إِحْدَاهُمَا تَصْعَدُ، وَالأُخْرَى تَنْزِلُ، وَتَلْتَقِيَانِ عِنْدَ نِهَايَةٍ مُشْتَرَكَةٍ.",
+   "voice_en": "One goes up, the other goes down, and they meet at a common limit.",
+   "caption_ar": "تلتقيان عند نهاية مشتركة",
+   "caption_en": "They meet at a common limit",
+   "source_ids": [
+    "v2/brain/math_ch05.json#skill_cards/M-SEQ-10"
+   ]
+  },
+  {
+   "seconds": 7.5,
+   "template": "notebook.handwritten_note",
+   "params": [
+    {
+     "name": "lines",
+     "value": "u₀ = 0 ، v₀ = 4 || كل حد = نصف السابق + 1 || (uₙ) متزايدة || (vₙ) متناقصة"
+    }
+   ],
+   "voice_ar": "فِي المِثَالِ: الأُولَى مُتَزَايِدَةٌ مِنْ صِفْرٍ، وَالثَّانِيَةُ مُتَنَاقِصَةٌ مِنْ أَرْبَعَةٍ. وَكُلُّ حَدٍّ نِصْفُ السَّابِقِ زَائِدُ وَاحِدٍ.",
+   "voice_en": "In the example: the first is increasing from zero, the second decreasing from four. Each term is half the previous one plus one.",
+   "caption_ar": "مثال من الدرس",
+   "caption_en": "An example from the lesson",
+   "source_ids": [
+    "v2/brain/math_ch05.json#skill_cards/M-SEQ-10"
+   ]
+  },
+  {
+   "seconds": 7,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "v_{n+1} - u_{n+1} = \\frac{1}{2}(v_n - u_n)"
+    },
+    {
+     "name": "to",
+     "value": "v_n - u_n = 4\\left(\\frac{1}{2}\\right)^n"
+    },
+    {
+     "name": "accent",
+     "value": "4\\left(\\frac{1}{2}\\right)^n"
+    }
+   ],
+   "voice_ar": "أَوَّلًا نَحْسُبُ الفَرْقَ. هُوَ يُضْرَبُ فِي نِصْفٍ كُلَّ مَرَّةٍ، فَيُصْبِحُ أَرْبَعَةً فِي نِصْفٍ أُسُّ إِنْ.",
+   "voice_en": "First we compute the difference. It is multiplied by one half each time, so it becomes four times one half to the power n.",
+   "caption_ar": "نحسب الفرق أولا",
+   "caption_en": "First, compute the difference",
+   "source_ids": [
+    "v2/brain/math_ch05.json#skill_cards/M-SEQ-10"
+   ]
+  },
+  {
+   "seconds": 7.5,
+   "template": "notebook.highlighter",
+   "params": [
+    {
+     "name": "text",
+     "value": "vₙ − uₙ = 4(1/2)ⁿ → 0"
+    },
+    {
+     "name": "highlight",
+     "value": "→ 0"
+    }
+   ],
+   "voice_ar": "وَلِأَنَّ نِصْفًا أُسُّ إِنْ يَؤُولُ إِلَى صِفْرٍ، فَالفَرْقُ يَؤُولُ إِلَى صِفْرٍ. الشُّرُوطُ الثَّلَاثَةُ تَحَقَّقَتْ، فَهُمَا مُتَجَاوِرَتَانِ.",
+   "voice_en": "Since one half to the power n tends to zero, the difference tends to zero. The three conditions hold, so they are adjacent.",
+   "caption_ar": "الفرق يؤول إلى صفر",
+   "caption_en": "The difference tends to zero",
+   "source_ids": [
+    "v2/brain/math_ch05.json#skill_cards/M-SEQ-10"
+   ]
+  },
+  {
+   "seconds": 7,
+   "template": "math_motion.term_slide",
+   "params": [
+    {
+     "name": "expr",
+     "value": "\\ell = \\frac{1}{2}\\ell + 1"
+    },
+    {
+     "name": "term",
+     "value": "\\frac{1}{2}\\ell"
+    },
+    {
+     "name": "direction",
+     "value": "left"
+    },
+    {
+     "name": "result",
+     "value": "\\ell = 2"
+    }
+   ],
+   "voice_ar": "الآنَ نُمَرِّرُ العَلَاقَةَ إِلَى النِّهَايَةِ: النِّهَايَةُ المُشْتَرَكَةُ تُسَاوِي نِصْفَهَا زَائِدًا وَاحِدًا. وَبِالحَلِّ نَجِدُهَا تُسَاوِي اثْنَيْنِ.",
+   "voice_en": "Now we pass the relation to the limit: the common limit equals half of itself plus one. Solving, we find it equals two.",
+   "caption_ar": "نمرر العلاقة إلى النهاية",
+   "caption_en": "Pass the relation to the limit",
+   "source_ids": [
+    "v2/brain/math_ch05.json#skill_cards/M-SEQ-10"
+   ]
+  },
+  {
+   "seconds": 4.5,
+   "template": "notebook.sticky_note",
+   "params": [
+    {
+     "name": "text",
+     "value": "متجاورتان ونهايتهما المشتركة 2"
+    },
+    {
+     "name": "color",
+     "value": "amber"
+    }
+   ],
+   "voice_ar": "إِذَنِ المُتَتَالِيَتَانِ مُتَجَاوِرَتَانِ، وَنِهَايَتُهُمَا المُشْتَرَكَةُ تُسَاوِي اثْنَيْنِ.",
+   "voice_en": "So the sequences are adjacent, and their common limit equals two.",
+   "caption_ar": "الجواب: النهاية 2",
+   "caption_en": "Answer: the limit is 2",
+   "source_ids": [
+    "v2/brain/math_ch05.json#skill_cards/M-SEQ-10"
+   ]
+  },
+  {
+   "seconds": 6.5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\ell + k\\ell = c"
+    },
+    {
+     "name": "to",
+     "value": "\\ell = \\frac{c}{1+k}"
+    },
+    {
+     "name": "accent",
+     "value": "\\frac{c}{1+k}"
+    }
+   ],
+   "voice_ar": "وَإِذَا أُعْطِينَا عَلَاقَةً بَيْنَ المُتَتَالِيَتَيْنِ، نُمَرِّرُهَا إِلَى النِّهَايَةِ ثُمَّ نَحُلُّ مُعَادَلَةً فِي النِّهَايَةِ المُشْتَرَكَةِ.",
+   "voice_en": "If we are given a relation between the sequences, we pass it to the limit and then solve an equation in the common limit.",
+   "caption_ar": "نمرر ثم نحل",
+   "caption_en": "Pass it to the limit, then solve",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-181"
+   ]
+  },
+  {
+   "seconds": 6,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "uₙ ≥ λ ≥ vₙ"
+    },
+    {
+     "name": "right",
+     "value": "uₙ ≤ λ ≤ vₙ"
+    },
+    {
+     "name": "cross_out",
+     "value": "uₙ ≥ λ ≥ vₙ"
+    },
+    {
+     "name": "fix",
+     "value": "uₙ ≤ λ ≤ vₙ"
+    }
+   ],
+   "voice_ar": "هُنَا فَخٌّ كَلَاسِيكِيٌّ: وَضْعُ المُتَزَايِدَةِ فَوْقَ لَامْدَا. الصَّحِيحُ أَنَّهَا تَبْقَى تَحْتَهَا، وَالمُتَنَاقِصَةُ فَوْقَهَا.",
+   "voice_en": "Here is a classic trap: putting the increasing sequence above lambda. The right way: it stays below it, and the decreasing one stays above.",
+   "caption_ar": "المتزايدة تحت النهاية",
+   "caption_en": "The increasing one stays below the limit",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-180"
+   ]
+  },
+  {
+   "seconds": 5,
+   "template": "notebook.handwritten_note",
+   "params": [
+    {
+     "name": "lines",
+     "value": "تحقق من الشروط الثلاثة || ثم مرّر علاقة إلى النهاية"
+    }
+   ],
+   "voice_ar": "لِنَتَذَكَّرْ: نَتَحَقَّقُ مِنَ الشُّرُوطِ الثَّلَاثَةِ، ثُمَّ نُمَرِّرُ عَلَاقَةً إِلَى النِّهَايَةِ.",
+   "voice_en": "Let's remember: check the three conditions, then pass a relation to the limit.",
+   "caption_ar": "تحقق ثم مرّر",
+   "caption_en": "Check, then pass to the limit",
+   "source_ids": [
+    "v2/brain/math_ch05.json#skill_cards/M-SEQ-10"
+   ]
+  }
+ ],
+ "end_card": {
+  "seconds": 4,
+  "template": "universal.end_card",
+  "params": [
+   {
+    "name": "cta",
+    "value": "try_3_questions"
+   },
+   {
+    "name": "line",
+    "value": "جربوا ثلاثة أسئلة"
+   }
+  ],
+  "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+  "voice_en": "And now try three questions in the Fhemt app.",
+  "caption_ar": "جربوا ثلاثة أسئلة",
+  "caption_en": "Try three questions",
+  "source_ids": []
+ },
+ "source_ids": [
+  "v2/out/3004/chapter_05/source.json#chapter.title",
+  "v2/brain/math_ch05.json#skill_cards/M-SEQ-10",
+  "v2/brain/misconceptions/math.json#MC-MATH-180",
+  "v2/brain/misconceptions/math.json#MC-MATH-181"
+ ],
+ "math_checks": [
+  {
+   "claim_en": "The difference of the two recurrence relations equals one half of the previous difference",
+   "lhs": "(Rational(1,2)*w+1)-(Rational(1,2)*s+1)",
+   "rhs": "Rational(1,2)*(w-s)",
+   "assume_positive": false,
+   "expect": "equal",
+   "tolerance": 0
+  },
+  {
+   "claim_en": "At n = 0 the difference formula gives v0 - u0 = 4",
+   "lhs": "4*Rational(1,2)**0",
+   "rhs": "4-0",
+   "assume_positive": false,
+   "expect": "equal",
+   "tolerance": 0
+  },
+  {
+   "claim_en": "The limit of 4(1/2)^n as n tends to infinity is 0",
+   "lhs": "limit(4*Rational(1,2)**n, n, oo)",
+   "rhs": "0",
+   "assume_positive": false,
+   "expect": "equal",
+   "tolerance": 0
+  },
+  {
+   "claim_en": "The value l = 2 satisfies l = (1/2)l + 1",
+   "lhs": "Rational(1,2)*2+1",
+   "rhs": "2",
+   "assume_positive": false,
+   "expect": "equal",
+   "tolerance": 0
+  },
+  {
+   "claim_en": "l = c/(1+k) satisfies l + k l = c",
+   "lhs": "c/(1+k)+k*c/(1+k)",
+   "rhs": "c",
+   "assume_positive": true,
+   "expect": "equal",
+   "tolerance": 0
+  }
+ ],
+ "not_sourced": [],
+ "job_id": "KEY-3004-M-SEQ-10"
+}

@@ -1,0 +1,585 @@
+{
+ "id": "KEY-3014-M-ARI-13",
+ "job": {
+  "id": "KEY-3014-M-ARI-13",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ari2",
+  "module": "3014",
+  "chapter": "chapter_08",
+  "also_modules": [],
+  "skill": "M-ARI-13",
+  "bac_count": 38,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "حل المعادلة ax + by = c في الأعداد الصحيحة",
+   "en": "Solving ax + by = c in the integers"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "5x - 3y = 2"
+    },
+    {
+     "name": "to",
+     "value": "(x \\, ; \\, y) = (3k+1 \\, ; \\, 5k+1)"
+    },
+    {
+     "name": "accent",
+     "value": "3k+1"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَحُلُّ مُعَادَلَةً بِمَجْهُولَيْنِ فِي الأَعْدَادِ الصَّحِيحَةِ؟",
+   "voice_en": "How do we solve an equation with two unknowns in the integers?",
+   "caption_ar": "معادلة بمجهولين، حلول صحيحة",
+   "caption_en": "An equation with two unknowns, integer solutions",
+   "source_ids": [
+    "v2/brain/math_ari2.json#skill_cards/M-ARI-13"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "توجد حلول ⇔ القاسم المشترك الأكبر لـ a و b يقسم c"
+     },
+     {
+      "name": "circle",
+      "value": "يقسم c"
+     }
+    ],
+    "voice_ar": "أَوَّلًا: لِلْمُعَادَلَةِ حُلُولٌ إِذَا كَانَ القَاسِمُ المُشْتَرَكُ الأَكْبَرُ لِلْعَدَدَيْنِ أَ وَبِي يَقْسِمُ سِي. وَإِلَّا فَلَا حَلَّ.",
+    "voice_en": "First: the equation has solutions if the greatest common divisor of a and b divides c. Otherwise there is no solution.",
+    "caption_ar": "شرط وجود الحلول",
+    "caption_en": "The condition for solutions to exist",
+    "source_ids": [
+     "v2/brain/math_ari2.json#skill_cards/M-ARI-13",
+     "v2/brain/misconceptions/math.json#MC-MATH-361"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "5x - 3y = 2"
+     },
+     {
+      "name": "to",
+      "value": "5 \\times 1 - 3 \\times 1 = 2"
+     },
+     {
+      "name": "accent",
+      "value": "(1 \\, ; \\, 1)"
+     }
+    ],
+    "voice_ar": "خَمْسَةُ إِكْس نَاقِصُ ثَلَاثَةِ إِيغْرِيك يُسَاوِي اثْنَيْنِ. حَلٌّ خَاصٌّ: وَاحِدٌ وَاحِدٌ، لِأَنَّ خَمْسَةً نَاقِصَ ثَلَاثَةٍ يُسَاوِي اثْنَيْنِ.",
+    "voice_en": "5x minus 3y equals 2. A particular solution: 1, 1, because 5 minus 3 equals 2.",
+    "caption_ar": "حل خاص: (1 ; 1)",
+    "caption_en": "A particular solution: (1 ; 1)",
+    "source_ids": [
+     "v2/brain/math_ari2.json#skill_cards/M-ARI-13"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "5(x-1) - 3(y-1) = 0"
+     },
+     {
+      "name": "term",
+      "value": "3(y-1)"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "5(x-1) = 3(y-1)"
+     }
+    ],
+    "voice_ar": "نَطْرَحُ فَنَحْصُلُ عَلَى: خَمْسَةٌ فِي إِكْس نَاقِصِ وَاحِدٍ تُسَاوِي ثَلَاثَةً فِي إِيغْرِيك نَاقِصِ وَاحِدٍ.",
+    "voice_en": "We subtract and get: 5 times (x minus 1) equals 3 times (y minus 1).",
+    "caption_ar": "نطرح الحل الخاص",
+    "caption_en": "We subtract the particular solution",
+    "source_ids": [
+     "v2/brain/math_ari2.json#skill_cards/M-ARI-13"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "5(x-1) = 3(y-1)"
+     },
+     {
+      "name": "to",
+      "value": "x-1 = 3k \\quad y-1 = 5k"
+     },
+     {
+      "name": "accent",
+      "value": "x-1 = 3k"
+     }
+    ],
+    "voice_ar": "بِمُبَرْهَنَةِ غَوْص، وَلِأَنَّ القَاسِمَ المُشْتَرَكَ الأَكْبَرَ وَاحِدٌ: إِكْس نَاقِصُ وَاحِدٍ يُسَاوِي ثَلَاثَةَ كَا، وَإِيغْرِيك نَاقِصُ وَاحِدٍ يُسَاوِي خَمْسَةَ كَا.",
+    "voice_en": "By Gauss's theorem, and because the greatest common divisor is 1: x minus 1 equals 3k, and y minus 1 equals 5k.",
+    "caption_ar": "مبرهنة غوص",
+    "caption_en": "Gauss's theorem",
+    "source_ids": [
+     "v2/brain/math_ari2.json#skill_cards/M-ARI-13"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "x = 5k + 1 و y = 3k + 1"
+     },
+     {
+      "name": "right",
+      "value": "x = 3k + 1 و y = 5k + 1"
+     },
+     {
+      "name": "cross_out",
+      "value": "x = 5k + 1"
+     },
+     {
+      "name": "fix",
+      "value": "x = 3k + 1"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: تَبْدِيلُ المُعَامِلَيْنِ. فِي إِكْس نَكْتُبُ ثَلَاثَةَ كَا زَائِدَ وَاحِدٍ، لَا خَمْسَةَ كَا.",
+    "voice_en": "A classic trap: swapping the coefficients. For x we write 3k plus 1, not 5k.",
+    "caption_ar": "لا تبدلوا المعاملين",
+    "caption_en": "Do not swap the coefficients",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-362"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "5(3k+1) - 3(5k+1) = 15k + 5 - 15k - 3"
+     },
+     {
+      "name": "cancel",
+      "value": "15k || -15k"
+     },
+     {
+      "name": "result",
+      "value": "5 - 3 = 2"
+     }
+    ],
+    "voice_ar": "وَنَتَحَقَّقُ بِالتَّعْوِيضِ: خَمْسَةٌ فِي ثَلَاثَةِ كَا زَائِدِ وَاحِدٍ، نَاقِصُ ثَلَاثَةٍ فِي خَمْسَةِ كَا زَائِدِ وَاحِدٍ، يُسَاوِي اثْنَيْنِ.",
+    "voice_en": "And we check by substituting: 5 times (3k plus 1), minus 3 times (5k plus 1), equals 2.",
+    "caption_ar": "نتحقق بالتعويض",
+    "caption_en": "We check by substituting",
+    "source_ids": [
+     "v2/brain/math_ari2.json#skill_cards/M-ARI-13",
+     "v2/brain/misconceptions/math.json#MC-MATH-362"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "بكالوريا 2010 (جوان) - رياضيات - الموضوع 1 - التمرين 1"
+     },
+     {
+      "name": "question",
+      "value": "نعتبر المعادلة (1): 7x + 65y = 2009 ، حيث x و y عددان صحيحان. بيّن أنه إذا كانت الثنائية (x , y) حلا للمعادلة (1) فإن y مضاعف للعدد 7. حل المعادلة (1)."
+     }
+    ],
+    "voice_ar": "سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، سَنَةَ أَلْفَيْنِ وَعَشَرَةٍ، دَوْرَةِ جُوَانَ.",
+    "voice_en": "A real question from the Baccalaureate, year 2010, June session.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real Baccalaureate question",
+    "source_ids": [
+     "v2/out/3014/chapter_08/practice.json#p_07"
+    ]
+   },
+   {
+    "seconds": 4.5,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال 1ب"
+     },
+     {
+      "name": "points",
+      "value": "0.5"
+     }
+    ],
+    "voice_ar": "المَطْلُوبُ: حَلُّ المُعَادَلَةِ، وَهُوَ سُؤَالٌ بِنِصْفِ نُقْطَةٍ.",
+    "voice_en": "What is asked: solve the equation, a question worth half a point.",
+    "caption_ar": "السؤال 1ب: نصف نقطة",
+    "caption_en": "Question 1.b: half a point",
+    "source_ids": [
+     "v2/out/3014/chapter_08/practice.json#p_07"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "7x + 455k = 2009"
+     },
+     {
+      "name": "term",
+      "value": "455k"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "x = 287 - 65k"
+     }
+    ],
+    "voice_ar": "بِمَا أَنَّ إِيغْرِيك مُضَاعَفٌ لِسَبْعَةٍ، نَكْتُبُ إِيغْرِيك يُسَاوِي سَبْعَةَ كَا، فَإِكْس يُسَاوِي مِائَتَيْنِ وَسَبْعَةً وَثَمَانِينَ نَاقِصَ خَمْسَةٍ وَسِتِّينَ كَا.",
+    "voice_en": "Since y is a multiple of 7, we write y = 7k, so x = 287 minus 65k.",
+    "caption_ar": "نعوض y = 7k",
+    "caption_en": "We substitute y = 7k",
+    "source_ids": [
+     "v2/out/3014/chapter_08/practice.json#p_07"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "الحلول: (x , y) = (287 − 65k , 7k) ، k ∈ ℤ"
+     },
+     {
+      "name": "circle",
+      "value": "k ∈ ℤ"
+     }
+    ],
+    "voice_ar": "إِذَنِ الحُلُولُ: إِكْس يُسَاوِي مِائَتَيْنِ وَسَبْعَةً وَثَمَانِينَ نَاقِصَ خَمْسَةٍ وَسِتِّينَ كَا، وَإِيغْرِيك يُسَاوِي سَبْعَةَ كَا، وَكَا عَدَدٌ صَحِيحٌ.",
+    "voice_en": "So the solutions: x = 287 minus 65k and y = 7k, with k an integer.",
+    "caption_ar": "الوسيط k عدد صحيح",
+    "caption_en": "The parameter k is an integer",
+    "source_ids": [
+     "v2/out/3014/chapter_08/practice.json#p_07",
+     "v2/brain/misconceptions/math.json#MC-MATH-363"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "And now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "v2/brain/math_ari2.json#skill_cards/M-ARI-13"
+   ]
+  },
+  "source_ids": [
+   "v2/brain/math_ari2.json#skill_cards/M-ARI-13",
+   "v2/brain/misconceptions/math.json#MC-MATH-361",
+   "v2/brain/misconceptions/math.json#MC-MATH-362",
+   "v2/brain/misconceptions/math.json#MC-MATH-363",
+   "v2/out/3014/chapter_08/practice.json#p_07"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "(1, 1) is a particular solution of 5x - 3y = 2",
+    "lhs": "5*1-3*1",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Given 5x-3y=2, subtracting 5*1-3*1=2 gives 5(x-1)-3(y-1) = 5x-3y-2 (which is 0)",
+    "lhs": "5*(x-1)-3*(y-1)",
+    "rhs": "5*x-3*y-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "x = 3k+1, y = 5k+1 satisfies 5(x-1) = 3(y-1)",
+    "lhs": "5*(3*k)",
+    "rhs": "3*(5*k)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Substituting x = 3k+1, y = 5k+1 into 5x - 3y gives 2",
+    "lhs": "5*(3*k+1)-3*(5*k+1)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The swapped (wrong) form x = 5k+1, y = 3k+1 does NOT give 5x - 3y = 2 for all k",
+    "lhs": "5*(5*k+1)-3*(3*k+1)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "65 times 7 equals 455",
+    "lhs": "65*7",
+    "rhs": "455",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "7 times 287 equals 2009",
+    "lhs": "7*287",
+    "rhs": "2009",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "From 7x + 455k = 2009 we get x = 287 - 65k",
+    "lhs": "(2009-455*k)/7",
+    "rhs": "287-65*k",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Conversely 7(287-65k) + 65*7k = 2009",
+    "lhs": "7*(287-65*k)+65*7*k",
+    "rhs": "2009",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count (38 scored questions out of 1174) is not used in this video because the assigned styles contain no count template."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 7 bac_paper.exam_sheet.header 54 chars (max 40)",
+   "numbers: scene 6 math_motion.term_cancel.expr 15 is not in the pack but a passing sympy check verifies it",
+   "numbers: scene 6 math_motion.term_cancel.cancel 15 is not in the pack but a passing sympy check verifies it"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 164,
+  "est_seconds": 71,
+  "declared_seconds": 76,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "(1, 1) is a particular solution of 5x - 3y = 2",
+    "lhs": "5*1-3*1",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "Given 5x-3y=2, subtracting 5*1-3*1=2 gives 5(x-1)-3(y-1) = 5x-3y-2 (which is 0)",
+    "lhs": "5*(x-1)-3*(y-1)",
+    "rhs": "5*x-3*y-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5*x - 3*y - 2",
+     "rhs": "5*x - 3*y - 2"
+    }
+   },
+   {
+    "claim_en": "x = 3k+1, y = 5k+1 satisfies 5(x-1) = 3(y-1)",
+    "lhs": "5*(3*k)",
+    "rhs": "3*(5*k)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "15*k",
+     "rhs": "15*k"
+    }
+   },
+   {
+    "claim_en": "Substituting x = 3k+1, y = 5k+1 into 5x - 3y gives 2",
+    "lhs": "5*(3*k+1)-3*(5*k+1)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "The swapped (wrong) form x = 5k+1, y = 3k+1 does NOT give 5x - 3y = 2 for all k",
+    "lhs": "5*(5*k+1)-3*(3*k+1)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "16*k + 2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "65 times 7 equals 455",
+    "lhs": "65*7",
+    "rhs": "455",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "455",
+     "rhs": "455"
+    }
+   },
+   {
+    "claim_en": "7 times 287 equals 2009",
+    "lhs": "7*287",
+    "rhs": "2009",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2009",
+     "rhs": "2009"
+    }
+   },
+   {
+    "claim_en": "From 7x + 455k = 2009 we get x = 287 - 65k",
+    "lhs": "(2009-455*k)/7",
+    "rhs": "287-65*k",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "287 - 65*k",
+     "rhs": "287 - 65*k"
+    }
+   },
+   {
+    "claim_en": "Conversely 7(287-65k) + 65*7k = 2009",
+    "lhs": "7*(287-65*k)+65*7*k",
+    "rhs": "2009",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2009",
+     "rhs": "2009"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3965,
+  "output_tokens": 20249,
+  "output_tokens_details": {
+   "thinking_tokens": 14992
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.105862,
+ "batch_price": true,
+ "fails": []
+}

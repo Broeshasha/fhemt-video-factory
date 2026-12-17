@@ -1,0 +1,409 @@
+{
+ "id": "KEY-3002-P-NUC-09",
+ "job": {
+  "id": "KEY-3002-P-NUC-09",
+  "kind": "key_idea",
+  "subject": "phy",
+  "batch": "v2/phy_ch01",
+  "module": "3002",
+  "chapter": "chapter_01",
+  "also_modules": [
+   "3012"
+  ],
+  "skill": "P-NUC-09",
+  "bac_count": 10,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "notebook"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "طاقة الربط لكل نوية ومنحنى أستون",
+   "en": "Binding energy per nucleon and the Aston curve"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "notebook"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "E_{\\ell}"
+    },
+    {
+     "name": "to",
+     "value": "\\frac{E_{\\ell}}{A}"
+    },
+    {
+     "name": "accent",
+     "value": "\\frac{E_{\\ell}}{A}"
+    }
+   ],
+   "voice_ar": "أَيُّ نَوَاةٍ أَكْثَرُ اسْتِقْرَارًا؟ طَاقَةُ الرَّبْطِ وَحْدَهَا لَا تَكْفِي.",
+   "voice_en": "Which nucleus is more stable? The binding energy alone is not enough.",
+   "caption_ar": "ماذا نقارن؟",
+   "caption_en": "What do we compare?",
+   "source_ids": [
+    "v2/brain/phy_ch01.json#skill_cards/P-NUC-09"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "الاستقرار: نقارن E_ℓ/A || لا نقارن E_ℓ وحدها"
+     }
+    ],
+    "voice_ar": "الفِكْرَةُ: نُقَارِنُ الِاسْتِقْرَارَ بِطَاقَةِ الرَّبْطِ لِكُلِّ نُوَيَّةٍ، لَا بِطَاقَةِ الرَّبْطِ الكُلِّيَّةِ.",
+    "voice_en": "The idea: we compare stability with the binding energy per nucleon, not the total binding energy.",
+    "caption_ar": "نقارن E_ℓ/A",
+    "caption_en": "We compare E_ℓ/A",
+    "source_ids": [
+     "v2/brain/phy_ch01.json#skill_cards/P-NUC-09",
+     "v2/brain/misconceptions/phy.json#MC-PHY-027"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3002/chapter_01/svg/ch01_aston.svg"
+     },
+     {
+      "name": "labels",
+      "value": "الأنوية الخفيفة || A ≈ 56 (الحديد) || الأنوية الثقيلة"
+     },
+     {
+      "name": "accent_label",
+      "value": "A ≈ 56 (الحديد)"
+     }
+    ],
+    "voice_ar": "فِي مُنْحَنَى أَسْتُونَ، أَكْبَرُ قِيمَةٍ تَكُونُ قُرْبَ العَدَدِ الكُتْلِيِّ سِتَّةٍ وَخَمْسِينَ، أَيْ عِنْدَ الحَدِيدِ.",
+    "voice_en": "On the Aston curve, the largest value is near mass number 56, that is, at iron.",
+    "caption_ar": "منحنى أستون",
+    "caption_en": "The Aston curve",
+    "source_ids": [
+     "v2/brain/phy_ch01.json#skill_cards/P-NUC-09"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "الخفيفة تنشطر والثقيلة تندمج"
+     },
+     {
+      "name": "right",
+      "value": "الخفيفة تندمج والثقيلة (A > 190) تنشطر"
+     },
+     {
+      "name": "cross_out",
+      "value": "الخفيفة تنشطر والثقيلة تندمج"
+     },
+     {
+      "name": "fix",
+      "value": "تندمج"
+     }
+    ],
+    "voice_ar": "وَاحْذَرُوا مِنَ العَكْسِ: الخَفِيفَةُ تَسْتَقِرُّ بِالِانْدِمَاجِ، وَالثَّقِيلَةُ، فَوْقَ مِائَةٍ وَتِسْعِينَ، تَسْتَقِرُّ بِالِانْشِطَارِ.",
+    "voice_en": "Beware of the reverse: light nuclei gain stability by fusion, and heavy ones, above 190, by fission.",
+    "caption_ar": "الخفيفة تندمج والثقيلة تنشطر",
+    "caption_en": "Light fuse, heavy split",
+    "source_ids": [
+     "v2/brain/phy_ch01.json#skill_cards/P-NUC-09",
+     "v2/brain/misconceptions/phy.json#MC-PHY-029"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "قسّموا كل E_ℓ على A قبل المقارنة"
+     },
+     {
+      "name": "color",
+      "value": "amber"
+     }
+    ],
+    "voice_ar": "نَصِيحَةٌ: قَسِّمُوا كُلَّ طَاقَةِ رَبْطٍ عَلَى العَدَدِ الكُتْلِيِّ قَبْلَ المُقَارَنَةِ.",
+    "voice_en": "Tip: divide each binding energy by the mass number before comparing.",
+    "caption_ar": "قسّموا على A",
+    "caption_en": "Divide by A",
+    "source_ids": [
+     "v2/brain/phy_ch01.json#skill_cards/P-NUC-09"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "E_ℓ(235U) = 1784 MeV || E_ℓ(94Sr) = 807 MeV || أيهما أكثر استقرارا؟"
+     }
+    ],
+    "voice_ar": "لِنُطَبِّقْ عَلَى نَوَاتَيْنِ: اليُورَانْيُومِ مِائَتَيْنِ وَخَمْسَةٍ وَثَلَاثِينَ، وَالسْتْرُونْسْيُومِ أَرْبَعَةٍ وَتِسْعِينَ. أَيُّهُمَا أَكْثَرُ اسْتِقْرَارًا؟",
+    "voice_en": "Let's apply it to two nuclei: uranium 235 and strontium 94. Which is more stable?",
+    "caption_ar": "مثال: أيهما أكثر استقرارا؟",
+    "caption_en": "Example: which is more stable?",
+    "source_ids": [
+     "v2/brain/phy_ch01.json#skill_cards/P-NUC-09"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\frac{E_{\\ell}}{A}"
+     },
+     {
+      "name": "to",
+      "value": "\\frac{1784}{235}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{1784}{235}"
+     }
+    ],
+    "voice_ar": "نَقْسِمُ طَاقَةَ الرَّبْطِ عَلَى عَدَدِ النُّوَيَّاتِ. اليُورَانْيُومُ: أَلْفٌ وَسَبْعُمِائَةٍ وَأَرْبَعَةٌ وَثَمَانُونَ عَلَى مِائَتَيْنِ وَخَمْسَةٍ وَثَلَاثِينَ.",
+    "voice_en": "We divide the binding energy by the number of nucleons. Uranium: 1784 over 235.",
+    "caption_ar": "نقسم على A",
+    "caption_en": "Divide by A",
+    "source_ids": [
+     "v2/brain/phy_ch01.json#skill_cards/P-NUC-09",
+     "v2/brain/misconceptions/phy.json#MC-PHY-028"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "U: 1784 / 235 || Sr: 807 / 94"
+     }
+    ],
+    "voice_ar": "الحَاصِلُ لِلْيُورَانْيُومِ: سَبْعَةٌ فَاصِل تِسْعَةٌ وَخَمْسُونَ. ثُمَّ السْتْرُونْسْيُومُ: ثَمَانِمِائَةٍ وَسَبْعَةٌ عَلَى أَرْبَعَةٍ وَتِسْعِينَ، نَحْوُ ثَمَانِيَةٍ فَاصِل تِسْعَةٌ وَخَمْسُونَ.",
+    "voice_en": "The result for uranium: about 7.59. Then strontium: 807 over 94, about 8.59.",
+    "caption_ar": "نحسب النسبتين",
+    "caption_en": "We compute both ratios",
+    "source_ids": [
+     "v2/brain/phy_ch01.json#skill_cards/P-NUC-09"
+    ]
+   },
+   {
+    "seconds": 5.5,
+    "template": "notebook.highlighter",
+    "params": [
+     {
+      "name": "text",
+      "value": "الجواب: السترونسيوم 94 أكثر استقرارا"
+     },
+     {
+      "name": "highlight",
+      "value": "السترونسيوم 94"
+     }
+    ],
+    "voice_ar": "القِيمَةُ الأَكْبَرُ لِلسْتْرُونْسْيُومِ أَرْبَعَةٍ وَتِسْعِينَ. إِذَنْ هُوَ الأَكْثَرُ اسْتِقْرَارًا.",
+    "voice_en": "The larger value belongs to strontium 94. So it is the more stable.",
+    "caption_ar": "الأكبر هو الأكثر استقرارا",
+    "caption_en": "The larger is the more stable",
+    "source_ids": [
+     "v2/brain/phy_ch01.json#skill_cards/P-NUC-09",
+     "v2/brain/misconceptions/phy.json#MC-PHY-038"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "اليورانيوم أكبر E_ℓ، إذن أكثر استقرارا"
+     },
+     {
+      "name": "right",
+      "value": "نقارن E_ℓ/A: الأكبر هو الأكثر استقرارا"
+     },
+     {
+      "name": "cross_out",
+      "value": "إذن أكثر استقرارا"
+     },
+     {
+      "name": "fix",
+      "value": "الأكبر هو الأكثر استقرارا"
+     }
+    ],
+    "voice_ar": "خَطَأٌ شَائِعٌ: أَنْ نَقُولَ إِنَّ الأَكْبَرَ طَاقَةَ رَبْطٍ هُوَ الأَكْثَرُ اسْتِقْرَارًا. الصَّحِيحُ: الأَكْبَرُ طَاقَةَ رَبْطٍ لِكُلِّ نُوَيَّةٍ.",
+    "voice_en": "A common mistake: saying the one with the larger binding energy is the more stable. Correct: the one with the larger binding energy per nucleon.",
+    "caption_ar": "خطأ شائع: مقارنة E_ℓ وحدها",
+    "caption_en": "Common mistake: comparing E_ℓ alone",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-027",
+     "v2/brain/phy_ch01.json#skill_cards/P-NUC-09"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "v2/brain/phy_ch01.json#skill_cards/P-NUC-09"
+   ]
+  },
+  "source_ids": [
+   "v2/out/3002/chapter_01/source.json#chapter.title",
+   "v2/brain/phy_ch01.json#skill_cards/P-NUC-09",
+   "v2/brain/misconceptions/phy.json#MC-PHY-027",
+   "v2/brain/misconceptions/phy.json#MC-PHY-028",
+   "v2/brain/misconceptions/phy.json#MC-PHY-029",
+   "v2/brain/misconceptions/phy.json#MC-PHY-038"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "1784/235 is about 7.59 MeV per nucleon",
+    "lhs": "Rational(1784,235)",
+    "rhs": "Float(7.59)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005
+   },
+   {
+    "claim_en": "807/94 is about 8.59 MeV per nucleon",
+    "lhs": "Rational(807,94)",
+    "rhs": "Float(8.59)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.006
+   },
+   {
+    "claim_en": "The ratio for Sr-94 is not equal to (it is larger than) the ratio for U-235",
+    "lhs": "Rational(807,94)",
+    "rhs": "Rational(1784,235)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The names 'uranium' for U and 'strontium' for Sr are read from the symbols (the pack gives the answer name strontium 94 only).",
+   "No bac-index count used in this video (not needed for the key idea)."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 135,
+  "est_seconds": 59,
+  "declared_seconds": 66,
+  "styles_used": [
+   "math_motion",
+   "notebook",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "1784/235 is about 7.59 MeV per nucleon",
+    "lhs": "Rational(1784,235)",
+    "rhs": "Float(7.59)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.005 (|diff| = 0.00149)",
+     "lhs": "1784/235",
+     "rhs": "7.59000000000000"
+    }
+   },
+   {
+    "claim_en": "807/94 is about 8.59 MeV per nucleon",
+    "lhs": "Rational(807,94)",
+    "rhs": "Float(8.59)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.006,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.006 (|diff| = 0.00489)",
+     "lhs": "807/94",
+     "rhs": "8.59000000000000"
+    }
+   },
+   {
+    "claim_en": "The ratio for Sr-94 is not equal to (it is larger than) the ratio for U-235",
+    "lhs": "Rational(807,94)",
+    "rhs": "Rational(1784,235)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0.994)",
+     "lhs": "807/94",
+     "rhs": "1784/235"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3480,
+  "output_tokens": 18015,
+  "output_tokens_details": {
+   "thinking_tokens": 13518
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.094207,
+ "batch_price": true
+}

@@ -1,0 +1,454 @@
+{
+ "id": "KEY-3004-M-SPC-03",
+ "job": {
+  "id": "KEY-3004-M-SPC-03",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_space",
+  "module": "3004",
+  "chapter": "chapter_10",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-SPC-03",
+  "bac_count": 5,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "الجداء السلمي والناظم",
+   "en": "Scalar product and the normal vector"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 4.5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\overrightarrow{n}\\cdot\\overrightarrow{AB}=0"
+    },
+    {
+     "name": "to",
+     "value": "\\overrightarrow{n}\\cdot\\overrightarrow{AB}=0 \\;,\\; \\overrightarrow{n}\\cdot\\overrightarrow{AC}=0"
+    },
+    {
+     "name": "accent",
+     "value": "\\overrightarrow{n}\\cdot\\overrightarrow{AC}=0"
+    }
+   ],
+   "voice_ar": "هَلْ يَكْفِي جِدَاءٌ سُلَّمِيٌّ مَعْدُومٌ وَاحِدٌ لِيَكُونَ الشُّعَاعُ نَاظِمِيًّا؟",
+   "voice_en": "Is one zero scalar product enough for a vector to be normal?",
+   "caption_ar": "هل يكفي جداء واحد؟",
+   "caption_en": "Is one product enough?",
+   "source_ids": [
+    "v2/brain/math_space.json#skill_cards/M-SPC-03",
+    "v2/brain/misconceptions/math.json#MC-MATH-292"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "جداء واحد معدوم يكفي"
+     },
+     {
+      "name": "right",
+      "value": "جداءان معدومان لشعاعين من المستوي"
+     },
+     {
+      "name": "cross_out",
+      "value": "جداء واحد"
+     },
+     {
+      "name": "fix",
+      "value": "جداءان معدومان"
+     }
+    ],
+    "voice_ar": "لَا! هَذَا فَخٌّ كَلَاسِيكِيٌّ. لِيَكُونَ الشُّعَاعُ نَاظِمِيًّا لِمُسْتَوٍ، يَجِبُ أَنْ يُعَامِدَ شُعَاعَيْنِ غَيْرَ مُرْتَبِطَيْنِ خَطِّيًّا مِنْهُ.",
+    "voice_en": "No! This is a classic trap. For a vector to be normal to a plane, it must be orthogonal to two non-collinear vectors of it.",
+    "caption_ar": "جداءان معدومان، وليس واحدا",
+    "caption_en": "Two zero products, not one",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-292",
+     "v2/brain/math_space.json#skill_cards/M-SPC-03"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\overrightarrow{u}\\cdot\\overrightarrow{v}"
+     },
+     {
+      "name": "to",
+      "value": "xx'+yy'+zz'"
+     },
+     {
+      "name": "accent",
+      "value": "xx'+yy'+zz'"
+     }
+    ],
+    "voice_ar": "وَلِحِسَابِ الجِدَاءِ السُّلَّمِيِّ فِي الفَضَاءِ، نَضْرِبُ الإِحْدَاثِيَّاتِ المُتَنَاظِرَةَ ثُمَّ نَجْمَعُ. النَّاتِجُ عَدَدٌ حَقِيقِيٌّ، وَلَيْسَ شُعَاعًا.",
+    "voice_en": "To compute the scalar product in space, we multiply matching coordinates, then add. The result is a real number, not a vector.",
+    "caption_ar": "الناتج عدد حقيقي",
+    "caption_en": "The result is a real number",
+    "source_ids": [
+     "v2/brain/math_space.json#skill_cards/M-SPC-03",
+     "v2/brain/misconceptions/math.json#MC-MATH-291"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "2\\alpha-\\beta=0"
+     },
+     {
+      "name": "term",
+      "value": "-\\beta"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "2\\alpha=\\beta"
+     }
+    ],
+    "voice_ar": "نُرِيدُ تَعْيِينَ أَلْفَا وَبِيتَا لِيَكُونَ الشُّعَاعُ نَاظِمِيًّا لِلْمُسْتَوِي. الجِدَاءُ الأَوَّلُ: اِثْنَانِ فِي أَلْفَا نَاقِصَ بِيتَا يُسَاوِي صِفْرًا.",
+    "voice_en": "We want to find alpha and beta so that the vector is normal to the plane. First product: 2 times alpha minus beta equals zero.",
+    "caption_ar": "الجداء الأول",
+    "caption_en": "The first product",
+    "source_ids": [
+     "v2/brain/math_space.json#skill_cards/M-SPC-03"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "-2+\\beta=0"
+     },
+     {
+      "name": "to",
+      "value": "\\beta=2"
+     },
+     {
+      "name": "accent",
+      "value": "\\beta=2"
+     }
+    ],
+    "voice_ar": "هَذَا هُوَ الشَّرْطُ الثَّانِي. وَالجِدَاءُ الثَّانِي: نَاقِصُ اِثْنَيْنِ زَائِدَ بِيتَا يُسَاوِي صِفْرًا. إِذَنْ بِيتَا يُسَاوِي اِثْنَيْنِ.",
+    "voice_en": "This is the second condition. Second product: minus 2 plus beta equals zero. So beta equals 2.",
+    "caption_ar": "الجداء الثاني",
+    "caption_en": "The second product",
+    "source_ids": [
+     "v2/brain/math_space.json#skill_cards/M-SPC-03"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "2\\alpha-2=0"
+     },
+     {
+      "name": "term",
+      "value": "-2"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "2\\alpha=2"
+     }
+    ],
+    "voice_ar": "نُعَوِّضُ بِيتَا بِاثْنَيْنِ فِي الجِدَاءِ الأَوَّلِ، فَنَجِدُ أَلْفَا يُسَاوِي وَاحِدًا. إِذَنِ الشُّعَاعُ النَّاظِمِيُّ: اِثْنَانِ، وَاحِدٌ، نَاقِصُ اِثْنَيْنِ.",
+    "voice_en": "We replace beta by 2 in the first product and find alpha equals 1. So the normal vector is (2; 1; -2).",
+    "caption_ar": "α = 1 و β = 2",
+    "caption_en": "alpha = 1 and beta = 2",
+    "source_ids": [
+     "v2/brain/math_space.json#skill_cards/M-SPC-03"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2011 - جوان - علوم تجريبية - الموضوع 1 - التمرين 2 - السؤال 3ب"
+     },
+     {
+      "name": "question",
+      "value": "(𝒫) يشمل A(1;−2;1) وn⃗(−2;1;5) ناظمي له، و(𝒬): x + 2y − 7 = 0. أثبت أن (𝒫) و(𝒬) متعامدان."
+     }
+    ],
+    "voice_ar": "وَالآنَ سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، دَوْرَةُ جُوَان أَلْفَيْنِ وَأَحَدَ عَشَرَ، شُعْبَةُ العُلُومِ التَّجْرِيبِيَّةِ. أَثْبِتُوا أَنَّ المُسْتَوِيَيْنِ مُتَعَامِدَانِ.",
+    "voice_en": "Now a real bac question, June 2011 session, Experimental Sciences stream. Prove that the two planes are perpendicular.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "v2/out/3004/chapter_10/practice.json#p_03"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "-2+2+0=0"
+     },
+     {
+      "name": "cancel",
+      "value": "-2 || 2"
+     },
+     {
+      "name": "result",
+      "value": "0"
+     }
+    ],
+    "voice_ar": "الشُّعَاعُ النَّاظِمِيُّ لِلْمُسْتَوِي الأَوَّلِ: نَاقِصُ اِثْنَيْنِ، وَاحِدٌ، خَمْسَةٌ. وَلِلثَّانِي: وَاحِدٌ، اِثْنَانِ، صِفْرٌ. جِدَاؤُهُمَا يُسَاوِي صِفْرًا، فَالمُسْتَوِيَانِ مُتَعَامِدَانِ.",
+    "voice_en": "Normal of the first plane: (-2; 1; 5). Of the second: (1; 2; 0). Their product equals zero, so the planes are perpendicular.",
+    "caption_ar": "الجداء يساوي صفرا",
+    "caption_en": "The product equals zero",
+    "source_ids": [
+     "v2/out/3004/chapter_10/practice.json#p_03"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال 3ب"
+     },
+     {
+      "name": "points",
+      "value": "1"
+     }
+    ],
+    "voice_ar": "نُقْطَةٌ وَاحِدَةٌ فِي البَكَالُورْيَا. وَتَذَكَّرُوا: جِدَاءٌ سُلَّمِيٌّ مَعْدُومٌ يَعْنِي تَعَامُدًا، لَا تَوَازِيًا.",
+    "voice_en": "One mark in the bac. And remember: a zero scalar product means perpendicular, not parallel.",
+    "caption_ar": "صفر يعني تعامدا",
+    "caption_en": "Zero means perpendicular",
+    "source_ids": [
+     "v2/out/3004/chapter_10/practice.json#p_03",
+     "v2/brain/misconceptions/math.json#MC-MATH-293"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "v2/brain/math_space.json#skill_cards/M-SPC-03"
+   ]
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_10/source.json#chapter.title",
+   "v2/brain/math_space.json#skill_cards/M-SPC-03",
+   "v2/brain/misconceptions/math.json#MC-MATH-291",
+   "v2/brain/misconceptions/math.json#MC-MATH-292",
+   "v2/brain/misconceptions/math.json#MC-MATH-293",
+   "v2/out/3004/chapter_10/practice.json#p_03"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "n(2;a;-b) . AB(0;2;1) = 2a - b",
+    "lhs": "2*0+a*2+(-b)*1",
+    "rhs": "2*a-b",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "n(2;a;-b) . AC(-1;0;-1) = -2 + b",
+    "lhs": "2*(-1)+a*0+(-b)*(-1)",
+    "rhs": "-2+b",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "With b = 2 the second product -2 + b equals 0",
+    "lhs": "-2+2",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "With a = 1 and b = 2 the first product 2a - b equals 0",
+    "lhs": "2*1-2",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2011: n(-2;1;5) . n'(1;2;0) = -2 + 2 + 0 = 0",
+    "lhs": "(-2)*1+1*2+5*0",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 6 bac_paper.exam_sheet.header 73 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 143,
+  "est_seconds": 62,
+  "declared_seconds": 74,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "n(2;a;-b) . AB(0;2;1) = 2a - b",
+    "lhs": "2*0+a*2+(-b)*1",
+    "rhs": "2*a-b",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*a - b",
+     "rhs": "2*a - b"
+    }
+   },
+   {
+    "claim_en": "n(2;a;-b) . AC(-1;0;-1) = -2 + b",
+    "lhs": "2*(-1)+a*0+(-b)*(-1)",
+    "rhs": "-2+b",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "b - 2",
+     "rhs": "b - 2"
+    }
+   },
+   {
+    "claim_en": "With b = 2 the second product -2 + b equals 0",
+    "lhs": "-2+2",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "With a = 1 and b = 2 the first product 2a - b equals 0",
+    "lhs": "2*1-2",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "Bac 2011: n(-2;1;5) . n'(1;2;0) = -2 + 2 + 0 = 0",
+    "lhs": "(-2)*1+1*2+5*0",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4706,
+  "output_tokens": 15636,
+  "output_tokens_details": {
+   "thinking_tokens": 11221
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.083538,
+ "batch_price": true
+}

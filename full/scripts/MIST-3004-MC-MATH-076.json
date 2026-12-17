@@ -1,0 +1,379 @@
+{
+ "id": "MIST-3004-MC-MATH-076",
+ "job": {
+  "id": "MIST-3004-MC-MATH-076",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "v2/math_ch01",
+  "module": "3004",
+  "chapter": "chapter_01",
+  "also_modules": [
+   "3014"
+  ],
+  "misconception": "MC-MATH-076",
+  "quiz_options_using_it": 14,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: تفسير نهاية المعدل بيانيا",
+   "en": "Common mistake: graphical meaning of the rate's limit"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\lim_{x \\to \\alpha} \\frac{f(x)-f(\\alpha)}{x-\\alpha} = 0"
+    },
+    {
+     "name": "to",
+     "value": "f'(\\alpha)=0"
+    },
+    {
+     "name": "accent",
+     "value": "f'(\\alpha)=0"
+    }
+   ],
+   "voice_ar": "النِّهَايَةُ تُسَاوِي صِفْرًا. مَاذَا يَعْنِي هَذَا بَيَانِيًّا؟",
+   "voice_en": "The limit equals zero. What does this mean graphically?",
+   "caption_ar": "ماذا تعني النهاية صفر؟",
+   "caption_en": "What does a limit of zero mean?",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-076",
+    "v2/out/3004/chapter_01/extras.json#q_008"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 4,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "ثلاث نهايات || ثلاثة تفسيرات || لا تخلطوا بينها"
+     },
+     {
+      "name": "accent",
+      "value": "لا تخلطوا بينها"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "هَذَا فَخٌّ مَعْرُوفٌ: الخَلْطُ بَيْنَ التَّفْسِيرَاتِ البَيَانِيَّةِ.",
+    "voice_en": "This is a known trap: mixing up the graphical meanings.",
+    "caption_ar": "فخ معروف: خلط التفسيرات",
+    "caption_en": "A known trap: mixing up the meanings",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-076"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نهاية المعدل 0 ← مماس عمودي"
+     },
+     {
+      "name": "right",
+      "value": "نهاية المعدل 0 ← مماس أفقي"
+     },
+     {
+      "name": "cross_out",
+      "value": "مماس عمودي"
+     },
+     {
+      "name": "fix",
+      "value": "مماس أفقي"
+     }
+    ],
+    "voice_ar": "إِذَا كَانَتْ نِهَايَةُ المُعَدَّلِ صِفْرًا، فَالمُمَاسُ أُفُقِيٌّ، لَا عَمُودِيٌّ. لِأَنَّ المَيْلَ يُسَاوِي صِفْرًا.",
+    "voice_en": "If the limit of the rate is zero, the tangent is horizontal, not vertical. Because the slope equals zero.",
+    "caption_ar": "الصفر يعني مماسا أفقيا",
+    "caption_en": "Zero means a horizontal tangent",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-076",
+     "v2/out/3004/chapter_01/extras.json#q_e11"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f(x)=|x|+\\frac{4}{x+1}"
+     },
+     {
+      "name": "to",
+      "value": "\\frac{f(h)-f(0)}{h}=\\frac{|h|}{h}-\\frac{4}{h+1}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{|h|}{h}"
+     }
+    ],
+    "voice_ar": "لِنَرَ مِثَالًا: إِفْ مِنْ إِكْس يُسَاوِي القِيمَةُ المُطْلَقَةُ لِإِكْس زَائِد أَرْبَعَةٌ عَلَى إِكْس زَائِد وَاحِدٍ، عِنْدَ صِفْرٍ.",
+    "voice_en": "Let's see an example: f of x equals the absolute value of x plus four over x plus one, at zero.",
+    "caption_ar": "مثال: الاشتقاق عند 0",
+    "caption_en": "Example: differentiability at 0",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-DER-01"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "يمينا: −3 || يسارا: −5"
+     },
+     {
+      "name": "accent",
+      "value": "يسارا: −5"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "مِنَ اليَمِينِ تَكُونُ النِّهَايَةُ سَالِبَ ثَلَاثَةٍ. وَمِنَ اليَسَارِ تَكُونُ سَالِبَ خَمْسَةٍ.",
+    "voice_en": "From the right the limit is minus three. From the left it is minus five.",
+    "caption_ar": "يمينا −3، يسارا −5",
+    "caption_en": "Right −3, left −5",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-DER-01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نهايتان مختلفتان ← مماس عمودي"
+     },
+     {
+      "name": "right",
+      "value": "نهايتان مختلفتان ← نقطة زاوية"
+     },
+     {
+      "name": "cross_out",
+      "value": "مماس عمودي"
+     },
+     {
+      "name": "fix",
+      "value": "نقطة زاوية"
+     }
+    ],
+    "voice_ar": "إِذَنْ سَالِبُ ثَلَاثَةٍ لَا يُسَاوِي سَالِبَ خَمْسَةٍ. نِهَايَتَانِ مُخْتَلِفَتَانِ تَعْنِي نُقْطَةً زَاوِيَةً، لَا مُمَاسًا عَمُودِيًّا.",
+    "voice_en": "So minus three does not equal minus five. Two different limits mean a corner point, not a vertical tangent.",
+    "caption_ar": "نهايتان مختلفتان: نقطة زاوية",
+    "caption_en": "Two different limits: corner point",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-076",
+     "v2/brain/math_ch01.json#skill_cards/M-DER-01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "0 ← مماس أفقي || لانهائية ← مماس عمودي || مختلفتان ← نقطة زاوية"
+     },
+     {
+      "name": "accent",
+      "value": "مختلفتان ← نقطة زاوية"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: صِفْرٌ يَعْنِي أُفُقِيًّا، وَنِهَايَةٌ لَانِهَائِيَّةٌ تَعْنِي عَمُودِيًّا، وَنِهَايَتَانِ مُخْتَلِفَتَانِ تَعْنِي زَاوِيَةً.",
+    "voice_en": "Remember: zero means horizontal, an infinite limit means vertical, and two different limits mean a corner.",
+    "caption_ar": "ثلاث حالات للتذكر",
+    "caption_en": "Three cases to remember",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-076"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِلْمَزِيدِ مِنَ الأَخْطَاءِ الشَّائِعَةِ.",
+   "voice_en": "Follow Fhemt for more common mistakes.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/brain/misconceptions/math.json#MC-MATH-076",
+   "v2/brain/math_ch01.json#skill_cards/M-DER-01",
+   "v2/out/3004/chapter_01/extras.json#q_008",
+   "v2/out/3004/chapter_01/extras.json#q_e11"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The rate (f(h)-f(0))/h for f(x)=|x|+4/(x+1) equals |h|/h - 4/(h+1)",
+    "lhs": "(Abs(h)+4/(h+1)-4)/h",
+    "rhs": "Abs(h)/h - 4/(h+1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Right-hand limit as h tends to 0 of 1 - 4/(h+1) is -3",
+    "lhs": "limit(1 - 4/(h+1), h, 0)",
+    "rhs": "Integer(-3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Left-hand limit as h tends to 0 of -1 - 4/(h+1) is -5",
+    "lhs": "limit(-1 - 4/(h+1), h, 0)",
+    "rhs": "Integer(-5)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The two side limits -3 and -5 are different (corner point)",
+    "lhs": "Integer(-3)",
+    "rhs": "Integer(-5)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 88,
+  "est_seconds": 38,
+  "declared_seconds": 43,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The rate (f(h)-f(0))/h for f(x)=|x|+4/(x+1) equals |h|/h - 4/(h+1)",
+    "lhs": "(Abs(h)+4/(h+1)-4)/h",
+    "rhs": "Abs(h)/h - 4/(h+1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(Abs(h) - 4 + 4/(h + 1))/h",
+     "rhs": "-4/(h + 1) + Abs(h)/h"
+    }
+   },
+   {
+    "claim_en": "Right-hand limit as h tends to 0 of 1 - 4/(h+1) is -3",
+    "lhs": "limit(1 - 4/(h+1), h, 0)",
+    "rhs": "Integer(-3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-3",
+     "rhs": "-3"
+    }
+   },
+   {
+    "claim_en": "Left-hand limit as h tends to 0 of -1 - 4/(h+1) is -5",
+    "lhs": "limit(-1 - 4/(h+1), h, 0)",
+    "rhs": "Integer(-5)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-5",
+     "rhs": "-5"
+    }
+   },
+   {
+    "claim_en": "The two side limits -3 and -5 are different (corner point)",
+    "lhs": "Integer(-3)",
+    "rhs": "Integer(-5)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 2)",
+     "lhs": "-3",
+     "rhs": "-5"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3525,
+  "output_tokens": 9581,
+  "output_tokens_details": {
+   "thinking_tokens": 6291
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.052082,
+ "batch_price": true
+}

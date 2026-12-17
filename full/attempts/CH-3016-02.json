@@ -1,0 +1,384 @@
+{
+ "id": "CH-3016-02",
+ "job": {
+  "id": "CH-3016-02",
+  "kind": "chapter",
+  "subject": "tech",
+  "batch": "tm/civ_ch02",
+  "module": "3016",
+  "chapter": "chapter_02",
+  "also_modules": [],
+  "example_skill": "T-CIV-02-01",
+  "styles": [
+   "math_motion",
+   "whiteboard",
+   "notebook"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   120
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "التحريضات البسيطة في دقيقتين",
+   "en": "Simple loadings in two minutes"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "math_motion",
+   "whiteboard",
+   "notebook"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\sigma = \\frac{N}{S}"
+    },
+    {
+     "name": "to",
+     "value": "\\tau = \\frac{T}{S}"
+    },
+    {
+     "name": "accent",
+     "value": "\\tau"
+    }
+   ],
+   "voice_ar": "شَدٌّ أَمْ قَصٌّ؟ لِنَفْهَمِ التَّحْرِيضَاتِ البَسِيطَةَ.",
+   "voice_en": "Tension or shear? Let's understand simple loadings.",
+   "caption_ar": "شد أم قص؟",
+   "caption_en": "Tension or shear?",
+   "source_ids": [
+    "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-01"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3016/chapter_02/svg/civ_ch02_cut.svg"
+     },
+     {
+      "name": "caption",
+      "value": "نقطع ثم نعزل جزءا"
+     }
+    ],
+    "voice_ar": "أَوَّلًا: نَقْطَعُ القِطْعَةَ وَنَعْزِلُ جُزْءًا مِنْهَا، لِنَكْشِفَ الجُهُودَ الدَّاخِلِيَّةَ.",
+    "voice_en": "First: we cut the member and isolate a part of it, to reveal the internal forces.",
+    "caption_ar": "نقطع ونعزل جزءا",
+    "caption_en": "Cut and isolate a part",
+    "source_ids": [
+     "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "شد وانضغاط: σ = N/S || قص: τ = T/S || 1 MPa = 1 N/mm² = 10 daN/cm²"
+     }
+    ],
+    "voice_ar": "فِي الشَّدِّ وَالِانْضِغَاطِ: الإِجْهَادُ سِيغْمَا يُسَاوِي إِنْ عَلَى إِسْ. وَفِي القَصِّ: تَاو يُسَاوِي تِي عَلَى إِسْ.",
+    "voice_en": "In tension and compression: the stress sigma equals N over S. In shear: tau equals T over S.",
+    "caption_ar": "الإجهاد في الشد والقص",
+    "caption_en": "Stress in tension and shear",
+    "source_ids": [
+     "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-01"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\sigma = \\frac{N}{S} = \\frac{25\\times 10^{3}}{200}"
+     },
+     {
+      "name": "to",
+      "value": "\\sigma = 125\\ \\mathrm{MPa}"
+     },
+     {
+      "name": "accent",
+      "value": "125"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: المِسَاحَةُ مِئَتَا مِلِّيمِتْرٍ مُرَبَّعٍ، وَالجُهْدُ خَمْسَةٌ وَعِشْرُونَ كِيلُو نِيُوتِن شَدًّا. إِذَنْ سِيغْمَا يُسَاوِي مِائَةً وَخَمْسَةً وَعِشْرِينَ مِيغَاباسْكَال.",
+    "voice_en": "Example: the area is 200 square millimetres and the force is 25 kilonewtons in tension. So sigma equals 125 megapascals.",
+    "caption_ar": "مثال: حساب σ",
+    "caption_en": "Example: computing sigma",
+    "source_ids": [
+     "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "N > 0 شد ، N < 0 انضغاط"
+     },
+     {
+      "name": "highlight",
+      "value": "N > 0 شد"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "فِي كُلِّ جُزْءٍ نَرْسُمُ إِنْ خَارِجًا مِنَ المَقْطَعِ. مُوجَبٌ يَعْنِي شَدًّا، وَسَالِبٌ يَعْنِي انْضِغَاطًا.",
+    "voice_en": "In each part we draw N out of the section. Positive means tension, negative means compression.",
+    "caption_ar": "إشارة N",
+    "caption_en": "The sign of N",
+    "source_ids": [
+     "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3016/chapter_02/svg/civ_ch02_tensile.svg"
+     },
+     {
+      "name": "caption",
+      "value": "تجربة الشد"
+     }
+    ],
+    "voice_ar": "فِي تَجْرِبَةِ الشَّدِّ، المَجَالُ المَرِنُ مُسْتَقِيمٌ حَتَّى سِيغْمَا إِي. وَمِنْهُ نَحْسُبُ إِي: سِيغْمَا إِي عَلَى إِبْسِيلُون إِي.",
+    "voice_en": "In the tensile test, the elastic zone is straight up to sigma e. From it we compute E: sigma e over epsilon e.",
+    "caption_ar": "المجال المرن و E",
+    "caption_en": "The elastic zone and E",
+    "source_ids": [
+     "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-03"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\Delta L = \\frac{N \\cdot L}{E \\cdot S}"
+     },
+     {
+      "name": "to",
+      "value": "\\Delta L = \\frac{\\sigma \\cdot L}{E}"
+     },
+     {
+      "name": "accent",
+      "value": "\\sigma"
+     }
+    ],
+    "voice_ar": "لِحِسَابِ الِاسْتِطَالَةِ: دِلْتَا إِلْ يُسَاوِي إِنْ ضَرْبَ إِلْ عَلَى إِي ضَرْبَ إِسْ. مُوجَبَةٌ تَعْنِي اسْتِطَالَةً، وَسَالِبَةٌ تَعْنِي تَقَاصُرًا.",
+    "voice_en": "To compute the elongation: delta L equals N times L over E times S. Positive means lengthening, negative means shortening.",
+    "caption_ar": "استطالة القضيب ΔL",
+    "caption_en": "Elongation of the bar, delta L",
+    "source_ids": [
+     "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-04"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\frac{|N|}{S} \\le \\overline{\\sigma}"
+     },
+     {
+      "name": "term",
+      "value": "S"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "S \\ge \\frac{|N|}{\\overline{\\sigma}}"
+     }
+    ],
+    "voice_ar": "شَرْطُ المُقَاوَمَةِ: القِيمَةُ المُطْلَقَةُ لِإِنْ عَلَى إِسْ أَصْغَرُ مِنْ أَوْ يُسَاوِي سِيغْمَا بَار. وَمِنْهُ نَحْسُبُ المِسَاحَةَ وَنَأْخُذُ القِيمَةَ التِّجَارِيَّةَ الأَكْبَرَ.",
+    "voice_en": "Strength condition: the absolute value of N over S is less than or equal to sigma bar. From it we compute the area and take the next larger standard value.",
+    "caption_ar": "شرط المقاومة",
+    "caption_en": "The strength condition",
+    "source_ids": [
+     "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "notebook.highlighter",
+    "params": [
+     {
+      "name": "text",
+      "value": "وصلة بسيطة: m = 1 ، شوكة: m = 2"
+     },
+     {
+      "name": "highlight",
+      "value": "شوكة: m = 2"
+     }
+    ],
+    "voice_ar": "فِي القَصِّ: وَصْلَةٌ بَسِيطَةٌ فِيهَا مُسْتَوَى قَصٍّ وَاحِدٌ، وَالشُّوكَةُ فِيهَا مُسْتَوَيَانِ. وَبِهِ نَحْسُبُ قُطْرَ البَرَاغِي.",
+    "voice_en": "In shear: a lap joint has one shear plane, a fork has two. With it we compute the bolt diameter.",
+    "caption_ar": "القص وحساب البراغي",
+    "caption_en": "Shear and bolts",
+    "source_ids": [
+     "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-06"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت لدروس قصيرة"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِمَزِيدٍ مِنَ الدُّرُوسِ القَصِيرَةِ.",
+   "voice_en": "Follow Fhemt for more short lessons.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3016/chapter_02/source.json#chapter.title",
+   "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-01",
+   "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-02",
+   "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-03",
+   "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-04",
+   "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-05",
+   "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-06"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "25×10^3 / 200 = 125 (sigma in N/mm², i.e. MPa)",
+    "lhs": "Integer(25000)/200",
+    "rhs": "125",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "N·L/(E·S) equals (N/S)·L/E, i.e. sigma·L/E with sigma = N/S",
+    "lhs": "N*L/(E*S)",
+    "rhs": "(N/S)*L/E",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "1 N/mm² = 100 N/cm² = 10 daN/cm²",
+    "lhs": "Integer(100)/10",
+    "rhs": "10",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "No bac count or real bac item in the pack, so none is shown.",
+   "Name of E (modulus) is not in the pack, so it is only called E in the voice."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 139,
+  "est_seconds": 60,
+  "declared_seconds": 73,
+  "styles_used": [
+   "math_motion",
+   "notebook",
+   "whiteboard"
+  ],
+  "sympy": [
+   {
+    "claim_en": "25×10^3 / 200 = 125 (sigma in N/mm², i.e. MPa)",
+    "lhs": "Integer(25000)/200",
+    "rhs": "125",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "125",
+     "rhs": "125"
+    }
+   },
+   {
+    "claim_en": "N·L/(E·S) equals (N/S)·L/E, i.e. sigma·L/E with sigma = N/S",
+    "lhs": "N*L/(E*S)",
+    "rhs": "(N/S)*L/E",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "L*N*exp(-1)/S",
+     "rhs": "L*N*exp(-1)/S"
+    }
+   },
+   {
+    "claim_en": "1 N/mm² = 100 N/cm² = 10 daN/cm²",
+    "lhs": "Integer(100)/10",
+    "rhs": "10",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "10",
+     "rhs": "10"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4221,
+  "output_tokens": 14561,
+  "output_tokens_details": {
+   "thinking_tokens": 10614
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.077678,
+ "batch_price": true,
+ "fails": []
+}

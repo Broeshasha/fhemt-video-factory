@@ -1,0 +1,329 @@
+{
+ "id": "MIST-3003-MC-CHEM-006",
+ "job": {
+  "id": "MIST-3003-MC-CHEM-006",
+  "kind": "mistake",
+  "subject": "chem",
+  "batch": "v2/chem_ch01",
+  "module": "3003",
+  "chapter": "chapter_01",
+  "also_modules": [
+   "3013"
+  ],
+  "misconception": "MC-CHEM-006",
+  "quiz_options_using_it": 13,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: نسيان المعاملات الستوكيومترية",
+   "en": "Common mistake: forgetting the stoichiometric coefficients"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "hook": {
+   "seconds": 4.5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "x_{max}=n_0"
+    },
+    {
+     "name": "to",
+     "value": "x_{max}=\\frac{n_0}{a}"
+    },
+    {
+     "name": "accent",
+     "value": "\\frac{n_0}{a}"
+    }
+   ],
+   "voice_ar": "هَلْ نُقَارِنُ الكَمِّيَّاتِ الِابْتِدَائِيَّةَ مُبَاشَرَةً؟ هُنَاكَ فَخٌّ كَلَاسِيكِيٌّ فِي جَدْوَلِ التَّقَدُّمِ.",
+   "voice_en": "Do we compare the initial amounts directly? There is a classic trap in the advancement table.",
+   "caption_ar": "هل نقارن مباشرة؟",
+   "caption_en": "Do we compare directly?",
+   "source_ids": [
+    "v2/brain/misconceptions/chem.json#MC-CHEM-006",
+    "v2/brain/chem_ch01.json#skill_cards/C-KIN-03"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 4.5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نقارن \\(n_0\\) مباشرة"
+     },
+     {
+      "name": "right",
+      "value": "نقارن \\(n_0/a\\)"
+     },
+     {
+      "name": "cross_out",
+      "value": "\\(n_0\\)"
+     },
+     {
+      "name": "fix",
+      "value": "\\(n_0/a\\)"
+     }
+    ],
+    "voice_ar": "الخَطَأُ: نُقَارِنُ الكَمِّيَّاتِ الِابْتِدَائِيَّةَ دُونَ أَنْ نَنْتَبِهَ لِلْمُعَامِلَاتِ السِّتُوكْيُومِتْرِيَّةِ.",
+    "voice_en": "The mistake: we compare the initial amounts without paying attention to the stoichiometric coefficients.",
+    "caption_ar": "الخطأ: نسيان المعاملات",
+    "caption_en": "The mistake: forgetting the coefficients",
+    "source_ids": [
+     "v2/brain/misconceptions/chem.json#MC-CHEM-006"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "اقسم || ثم قارن || خذ الأصغر"
+     },
+     {
+      "name": "accent",
+      "value": "اقسم"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "اِقْسِمُوا كُلَّ كَمِّيَّةٍ ابْتِدَائِيَّةٍ عَلَى مُعَامِلِهَا، ثُمَّ قَارِنُوا. أَصْغَرُ قِيمَةٍ هِيَ التَّقَدُّمُ الأَعْظَمِيُّ.",
+    "voice_en": "Divide each initial amount by its coefficient, then compare. The smallest value is the maximum progress.",
+    "caption_ar": "اقسم ثم قارن",
+    "caption_en": "Divide, then compare",
+    "source_ids": [
+     "v2/brain/chem_ch01.json#skill_cards/C-KIN-03",
+     "v2/brain/misconceptions/chem.json#MC-CHEM-006"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\frac{50}{2}=25\\;,\\;\\frac{60}{3}=20"
+     },
+     {
+      "name": "to",
+      "value": "x_{max}=20\\,\\mathrm{mmol}"
+     },
+     {
+      "name": "accent",
+      "value": "20\\,\\mathrm{mmol}"
+     }
+    ],
+    "voice_ar": "لِنَرَ مِثَالًا: خَمْسُونَ عَلَى اثْنَيْنِ يُسَاوِي خَمْسَةً وَعِشْرِينَ، وَسِتُّونَ عَلَى ثَلَاثَةٍ يُسَاوِي عِشْرِينَ.",
+    "voice_en": "Let's see an example: fifty over two equals twenty-five, and sixty over three equals twenty.",
+    "caption_ar": "2A+3B: الأصغر 20",
+    "caption_en": "2A+3B: the smallest is 20",
+    "source_ids": [
+     "v2/out/3003/chapter_01/extras.json#q_004"
+    ]
+   },
+   {
+    "seconds": 4.5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "\\(x_{max}=50\\,\\mathrm{mmol}\\)"
+     },
+     {
+      "name": "right",
+      "value": "\\(x_{max}=20\\,\\mathrm{mmol}\\)"
+     },
+     {
+      "name": "cross_out",
+      "value": "\\(x_{max}=50\\,\\mathrm{mmol}\\)"
+     },
+     {
+      "name": "fix",
+      "value": "\\(x_{max}=20\\,\\mathrm{mmol}\\)"
+     }
+    ],
+    "voice_ar": "إِذَنْ التَّقَدُّمُ الأَعْظَمِيُّ يُسَاوِي عِشْرِينَ مِيلِي مُولٍ، لَا خَمْسِينَ.",
+    "voice_en": "So the maximum progress equals twenty mmol, not fifty.",
+    "caption_ar": "20 وليس 50",
+    "caption_en": "20, not 50",
+    "source_ids": [
+     "v2/out/3003/chapter_01/extras.json#q_004"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 6.5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "اقسم قبل أن تقارن"
+    }
+   ],
+   "voice_ar": "تَذَكَّرُوا: اِقْسِمُوا عَلَى المُعَامِلِ قَبْلَ أَنْ تُقَارِنُوا. تَابِعُونَا فِي فْهِمْتْ لِمَزِيدٍ مِنَ الأَخْطَاءِ الشَّائِعَةِ.",
+   "voice_en": "Remember: divide by the coefficient before you compare. Follow us on Fhemt for more common mistakes.",
+   "caption_ar": "اقسم قبل أن تقارن",
+   "caption_en": "Divide before you compare",
+   "source_ids": [
+    "v2/brain/misconceptions/chem.json#MC-CHEM-006"
+   ]
+  },
+  "source_ids": [
+   "v2/brain/misconceptions/chem.json#MC-CHEM-006",
+   "v2/brain/chem_ch01.json#skill_cards/C-KIN-03",
+   "v2/out/3003/chapter_01/extras.json#q_004"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "50 divided by 2 equals 25",
+    "lhs": "Rational(50,2)",
+    "rhs": "25",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "60 divided by 3 equals 20",
+    "lhs": "Rational(60,3)",
+    "rhs": "20",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong version x_max = n0 is not the same as n0/a",
+    "lhs": "n0",
+    "rhs": "n0/a",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong answer 50 mmol is not the correct x_max of 20 mmol",
+    "lhs": "50",
+    "rhs": "Rational(60,3)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 69,
+  "est_seconds": 30,
+  "declared_seconds": 34,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "50 divided by 2 equals 25",
+    "lhs": "Rational(50,2)",
+    "rhs": "25",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "25",
+     "rhs": "25"
+    }
+   },
+   {
+    "claim_en": "60 divided by 3 equals 20",
+    "lhs": "Rational(60,3)",
+    "rhs": "20",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "20",
+     "rhs": "20"
+    }
+   },
+   {
+    "claim_en": "The wrong version x_max = n0 is not the same as n0/a",
+    "lhs": "n0",
+    "rhs": "n0/a",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "n0",
+     "rhs": "n0/a"
+    }
+   },
+   {
+    "claim_en": "The wrong answer 50 mmol is not the correct x_max of 20 mmol",
+    "lhs": "50",
+    "rhs": "Rational(60,3)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 30)",
+     "lhs": "50",
+     "rhs": "20"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4885,
+  "output_tokens": 8047,
+  "output_tokens_details": {
+   "thinking_tokens": 5434
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.045772,
+ "batch_price": true
+}

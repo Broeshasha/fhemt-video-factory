@@ -1,0 +1,349 @@
+{
+ "id": "MIST-3004-MC-MATH-217",
+ "job": {
+  "id": "MIST-3004-MC-MATH-217",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "v2/math_prob",
+  "module": "3004",
+  "chapter": "chapter_07",
+  "also_modules": [
+   "3014"
+  ],
+  "misconception": "MC-MATH-217",
+  "quiz_options_using_it": 22,
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: اختيار نموذج العد",
+   "en": "Common mistake: choosing the counting model"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "في آن واحد ← A₁₀³ = 720"
+    },
+    {
+     "name": "right",
+     "value": "في آن واحد ← C₁₀³ = 120"
+    },
+    {
+     "name": "cross_out",
+     "value": "A₁₀³ = 720"
+    },
+    {
+     "name": "fix",
+     "value": "C₁₀³ = 120"
+    }
+   ],
+   "voice_ar": "سَحْبُ ثَلَاثِ كُرَاتٍ فِي آنٍ وَاحِدٍ. أَيُّ قَانُونٍ نَخْتَارُ؟",
+   "voice_en": "Drawing three balls at once. Which formula do we choose?",
+   "caption_ar": "في آن واحد: أي قانون؟",
+   "caption_en": "At once: which formula?",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-217",
+    "v2/out/3004/chapter_07/extras.json#q_001"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "الترتيب مهم؟ || التكرار ممكن؟"
+     },
+     {
+      "name": "accent",
+      "value": "التكرار ممكن؟"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "اِسْأَلُوا أَنْفُسَكُمْ: هَلِ التَّرْتِيبُ مُهِمٌّ؟ وَهَلِ التَّكْرَارُ مُمْكِنٌ؟",
+    "voice_en": "Ask yourselves: does order matter? Is repetition possible?",
+    "caption_ar": "هل الترتيب مهم؟ هل التكرار ممكن؟",
+    "caption_en": "Does order matter? Is repetition possible?",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-04"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "A_{10}^{3}=720"
+     },
+     {
+      "name": "to",
+      "value": "C_{10}^{3}=120"
+     },
+     {
+      "name": "accent",
+      "value": "C_{10}^{3}"
+     }
+    ],
+    "voice_ar": "فِي آنٍ وَاحِدٍ، نَسْتَعْمِلُ التَّوْفِيقَاتِ. إِذَنْ عَدَدُ الحَالَاتِ مِئَةٌ وَعِشْرُونَ، وَلَيْسَ سَبْعَمِائَةٍ وَعِشْرِينَ.",
+    "voice_en": "At once, we use combinations. So the number of cases is 120, not 720.",
+    "caption_ar": "في آن واحد ← توفيقات",
+    "caption_en": "At once → combinations",
+    "source_ids": [
+     "v2/out/3004/chapter_07/extras.json#q_001",
+     "v2/brain/misconceptions/math.json#MC-MATH-217"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "آن واحد ← Cₙᵖ || دون إرجاع ← Aₙᵖ || مع الإرجاع ← nᵖ"
+     },
+     {
+      "name": "accent",
+      "value": "آن واحد ← Cₙᵖ"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: فِي آنٍ وَاحِدٍ، التَّوْفِيقَاتُ. عَلَى التَّوَالِي دُونَ إِرْجَاعٍ، التَّرْتِيبَاتُ. وَمَعَ الإِرْجَاعِ: إِنْ أُسْ بِي.",
+    "voice_en": "Remember: at once, combinations. Successively without replacement, arrangements. With replacement: n to the power p.",
+    "caption_ar": "ثلاث حالات، ثلاثة قوانين",
+    "caption_en": "Three cases, three formulas",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-217"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "10^{4}=10000"
+     },
+     {
+      "name": "to",
+      "value": "A_{10}^{4}=5040"
+     },
+     {
+      "name": "accent",
+      "value": "A_{10}^{4}"
+     }
+    ],
+    "voice_ar": "رَمْزٌ مِنْ أَرْبَعَةِ أَرْقَامٍ. مَعَ التَّكْرَارِ: عَشَرَةُ آلَافٍ. دُونَ تَكْرَارٍ: خَمْسَةُ آلَافٍ وَأَرْبَعُونَ.",
+    "voice_en": "A code of four digits. With repetition: 10000. Without repetition: 5040.",
+    "caption_ar": "مع التكرار وبدونه",
+    "caption_en": "With and without repetition",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-04"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت لأخطاء شائعة أخرى"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِتَتَعَلَّمُوا أَخْطَاءً شَائِعَةً أُخْرَى.",
+   "voice_en": "Follow Fhemt to learn about more common mistakes.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/brain/misconceptions/math.json#MC-MATH-217",
+   "v2/brain/math_prob.json#skill_cards/M-PROB-04",
+   "v2/out/3004/chapter_07/extras.json#q_001"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "A(10,3) = 10 x 9 x 8 = 720",
+    "lhs": "10*9*8",
+    "rhs": "720",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "C(10,3) = (10 x 9 x 8)/(3 x 2 x 1) = 120",
+    "lhs": "Rational(10*9*8, 3*2*1)",
+    "rhs": "120",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong answer 720 is not the right count 120 for a draw at once",
+    "lhs": "720",
+    "rhs": "120",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "With repetition: 10^4 = 10000",
+    "lhs": "10**4",
+    "rhs": "10000",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Without repetition: A(10,4) = 10 x 9 x 8 x 7 = 5040",
+    "lhs": "10*9*8*7",
+    "rhs": "5040",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "Why combinations divide the arrangements by the number of orders of the chosen elements: not in the pack, so left out.",
+   "The bac-index count for M-PROB-04 was not used to keep the video short."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 64,
+  "est_seconds": 28,
+  "declared_seconds": 36,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "A(10,3) = 10 x 9 x 8 = 720",
+    "lhs": "10*9*8",
+    "rhs": "720",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "720",
+     "rhs": "720"
+    }
+   },
+   {
+    "claim_en": "C(10,3) = (10 x 9 x 8)/(3 x 2 x 1) = 120",
+    "lhs": "Rational(10*9*8, 3*2*1)",
+    "rhs": "120",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "120",
+     "rhs": "120"
+    }
+   },
+   {
+    "claim_en": "The wrong answer 720 is not the right count 120 for a draw at once",
+    "lhs": "720",
+    "rhs": "120",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 600)",
+     "lhs": "720",
+     "rhs": "120"
+    }
+   },
+   {
+    "claim_en": "With repetition: 10^4 = 10000",
+    "lhs": "10**4",
+    "rhs": "10000",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "10000",
+     "rhs": "10000"
+    }
+   },
+   {
+    "claim_en": "Without repetition: A(10,4) = 10 x 9 x 8 x 7 = 5040",
+    "lhs": "10*9*8*7",
+    "rhs": "5040",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5040",
+     "rhs": "5040"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3388,
+  "output_tokens": 7529,
+  "output_tokens_details": {
+   "thinking_tokens": 5004
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.041685,
+ "batch_price": true,
+ "fails": []
+}

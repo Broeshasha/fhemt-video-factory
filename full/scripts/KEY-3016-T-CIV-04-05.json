@@ -1,0 +1,426 @@
+{
+ "id": "KEY-3016-T-CIV-04-05",
+ "job": {
+  "id": "KEY-3016-T-CIV-04-05",
+  "kind": "key_idea",
+  "subject": "tech",
+  "batch": "tm/civ_ch04",
+  "module": "3016",
+  "chapter": "chapter_04",
+  "also_modules": [],
+  "skill": "T-CIV-04-05",
+  "bac_count": 0,
+  "styles": [
+   "whiteboard",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-code (written in session, no API)",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "شرط المقاومة واختيار المقطع",
+   "en": "Strength condition and choosing the profile"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "whiteboard",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "whiteboard.marker_highlight",
+   "params": [
+    {
+     "name": "text",
+     "value": "كيف نختار المجنب المناسب؟"
+    },
+    {
+     "name": "highlight",
+     "value": "المجنب"
+    },
+    {
+     "name": "mark",
+     "value": "circle"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَخْتَارُ المُجَنِّبَ المُنَاسِبَ لِلرَّافِدَةِ؟ لِنَرَ ذَلِكَ خُطْوَةً خُطْوَةً.",
+   "voice_en": "How do we choose the right profile for the beam? Let's see it step by step.",
+   "caption_ar": "كيف نختار المجنب؟",
+   "caption_en": "How do we choose the profile?",
+   "source_ids": [
+    "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-05"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3016/chapter_04/svg/civ_ch04_stress.svg"
+     },
+     {
+      "name": "caption",
+      "value": "شرط المقاومة"
+     }
+    ],
+    "voice_ar": "شَرْطُ المُقَاوَمَةِ: الإِجْهَادُ الأَقْصَى يَجِبُ أَلَّا يَزِيدَ عَلَى الإِجْهَادِ المَسْمُوحِ بِهِ.",
+    "voice_en": "The strength condition: the maximum stress must not exceed the allowable stress.",
+    "caption_ar": "الإجهاد الأقصى ≤ المسموح",
+    "caption_en": "Maximum stress ≤ allowable",
+    "source_ids": [
+     "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-05"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "W ≥ العزم الأقصى ÷ الإجهاد المسموح"
+     },
+     {
+      "name": "highlight",
+      "value": "W"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "يُصْبِحُ الشَّرْطُ: دُوبْلْ فِي أَكْبَرُ مِنْ أَوْ يُسَاوِي العَزْمَ الأَقْصَى مَقْسُومًا عَلَى الإِجْهَادِ المَسْمُوحِ.",
+    "voice_en": "The condition becomes: W is greater than or equal to the maximum moment divided by the allowable stress.",
+    "caption_ar": "نحسب W المطلوب",
+    "caption_en": "We compute the required W",
+    "source_ids": [
+     "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-05"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نقسم 20 kN.m مباشرة"
+     },
+     {
+      "name": "right",
+      "value": "1 kN.m = 10⁴ daN.cm"
+     },
+     {
+      "name": "cross_out",
+      "value": "20 kN.m"
+     },
+     {
+      "name": "fix",
+      "value": "10⁴ daN.cm"
+     }
+    ],
+    "voice_ar": "فَخٌّ مَعْرُوفٌ: نَقْسِمُ دُونَ تَحْوِيلِ الوَحَدَاتِ. الصَّوَابُ: وَاحِدُ كِيلُو نِيُوتِن مِتْر يُسَاوِي عَشَرَةَ آلَافِ دِيكَا نِيُوتِن سَنْتِيمِتْر.",
+    "voice_en": "A classic trap: dividing without converting the units. The right way: 1 kN.m equals 10,000 daN.cm.",
+    "caption_ar": "حوّلوا الوحدات أولًا",
+    "caption_en": "Convert the units first",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0021",
+     "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "W ≥ 20×10⁴ / 1600 = 125 cm³"
+     },
+     {
+      "name": "highlight",
+      "value": "125 cm³"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: العَزْمُ عِشْرُونَ كِيلُو نِيُوتِن مِتْر. نَحْسُبُ عِشْرِينَ ضَرْبِ عَشَرَةِ آلَافٍ، مَقْسُومًا عَلَى أَلْفٍ وَسِتِّمِائَةٍ، فَنَجِدُ مِائَةً وَخَمْسَةً وَعِشْرِينَ.",
+    "voice_en": "Example: the moment is 20 kN.m. We compute 20 times 10,000, divided by 1600, and get 125.",
+    "caption_ar": "W المطلوب = 125",
+    "caption_en": "Required W = 125",
+    "source_ids": [
+     "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نختار 109 cm³ لأنه الأقرب"
+     },
+     {
+      "name": "right",
+      "value": "نختار 146 cm³: أصغر قيمة فوق 125"
+     },
+     {
+      "name": "cross_out",
+      "value": "109 cm³"
+     },
+     {
+      "name": "fix",
+      "value": "146 cm³"
+     }
+    ],
+    "voice_ar": "مِائَةٌ وَتِسْعَةٌ أَصْغَرُ مِنَ المَطْلُوبِ. نَخْتَارُ مِائَةً وَسِتَّةً وَأَرْبَعِينَ، أَصْغَرَ قِيمَةٍ فَوْقَهُ، وَهُوَ آيْ بِي إِي مِائَةٌ وَثَمَانُونَ.",
+    "voice_en": "109 is smaller than required. We choose 146, the smallest value above it, which is IPE 180.",
+    "caption_ar": "أصغر قيمة فوق المطلوب",
+    "caption_en": "The smallest value above the required one",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0022",
+     "tm/brain/misconceptions/tech.json#MC-TECH-0023",
+     "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-05"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2022 - جوان - تقني رياضي (هندسة مدنية)"
+     },
+     {
+      "name": "question",
+      "value": "حدد المجنب اللازم والكافي لشرط المقاومة. العزم الأقصى 28.33 kN.m والإجهاد المسموح 1600 daN/cm²"
+     }
+    ],
+    "voice_ar": "وَالآنَ سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، دَوْرَةِ جُوَانَ أَلْفَيْنِ وَاثْنَيْنِ وَعِشْرِينَ.",
+    "voice_en": "Now a real question from the Bac, June session 2022.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real Bac question",
+    "source_ids": [
+     "tm/out/3016/chapter_04/practice.json#p_r01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "28.33×10⁴ / 1600 = 177.06 cm³"
+     },
+     {
+      "name": "highlight",
+      "value": "177.06 cm³"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "ثَمَانِيَةٌ وَعِشْرُونَ فَاصِل ثَلَاثَةٌ وَثَلَاثُونَ ضَرْبِ عَشَرَةِ آلَافٍ، عَلَى أَلْفٍ وَسِتِّمِائَةٍ، يُعْطِي مِائَةً وَسَبْعَةً وَسَبْعِينَ فَاصِل صِفْر سِتَّةً.",
+    "voice_en": "28.33 times 10,000, over 1600, gives 177.06.",
+    "caption_ar": "W المطلوب = 177.06",
+    "caption_en": "Required W = 177.06",
+    "source_ids": [
+     "tm/out/3016/chapter_04/practice.json#p_r01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال الرابع"
+     },
+     {
+      "name": "points",
+      "value": "1"
+     }
+    ],
+    "voice_ar": "فِي الجَدْوَلِ نَخْتَارُ مِائَةً وَأَرْبَعَةً وَثَمَانِينَ، أَيْ آيْ بِي إِي مِائَتَيْنِ. وَهَذَا الجُزْءُ بِنُقْطَةٍ وَاحِدَةٍ.",
+    "voice_en": "In the table we choose 184, which is IPE 200. This part is worth one point.",
+    "caption_ar": "نختار 184 cm³",
+    "caption_en": "We choose 184 cm³",
+    "source_ids": [
+     "tm/out/3016/chapter_04/practice.json#p_r01"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-05"
+   ]
+  },
+  "source_ids": [
+   "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-05",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0021",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0022",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0023",
+   "tm/out/3016/chapter_04/practice.json#p_r01"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "20×10^4 / 1600 = 125",
+    "lhs": "20*10**4/1600",
+    "rhs": "125",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version: dividing 20 by 1600 without converting does not give 125",
+    "lhs": "Rational(20,1600)",
+    "rhs": "125",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "1 kN = 100 daN and 1 m = 100 cm, so 1 kN.m = 10^4 daN.cm",
+    "lhs": "100*100",
+    "rhs": "10**4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "28.33×10^4 / 1600 ≈ 177.06",
+    "lhs": "28.33*10**4/1600",
+    "rhs": "177.06",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005
+   },
+   {
+    "claim_en": "109 is not equal to the required 125 (it is smaller, so it fails)",
+    "lhs": "109",
+    "rhs": "125",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 6 bac_paper.exam_sheet.header 49 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 138,
+  "est_seconds": 60,
+  "declared_seconds": 64,
+  "styles_used": [
+   "bac_paper",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "20×10^4 / 1600 = 125",
+    "lhs": "20*10**4/1600",
+    "rhs": "125",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "125",
+     "rhs": "125"
+    }
+   },
+   {
+    "claim_en": "Wrong version: dividing 20 by 1600 without converting does not give 125",
+    "lhs": "Rational(20,1600)",
+    "rhs": "125",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 125)",
+     "lhs": "1/80",
+     "rhs": "125"
+    }
+   },
+   {
+    "claim_en": "1 kN = 100 daN and 1 m = 100 cm, so 1 kN.m = 10^4 daN.cm",
+    "lhs": "100*100",
+    "rhs": "10**4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "10000",
+     "rhs": "10000"
+    }
+   },
+   {
+    "claim_en": "28.33×10^4 / 1600 ≈ 177.06",
+    "lhs": "28.33*10**4/1600",
+    "rhs": "177.06",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.005 (|diff| = 0.0025)",
+     "lhs": "177.062500000000",
+     "rhs": "177.060000000000"
+    }
+   },
+   {
+    "claim_en": "109 is not equal to the required 125 (it is smaller, so it fails)",
+    "lhs": "109",
+    "rhs": "125",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 16)",
+     "lhs": "109",
+     "rhs": "125"
+    }
+   }
+  ]
+ },
+ "usage": {},
+ "cost_usd": 0.0,
+ "batch_price": false
+}

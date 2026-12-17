@@ -1,0 +1,264 @@
+{
+ "id": "MIST-3001-MC-SVT-142",
+ "job": {
+  "id": "MIST-3001-MC-SVT-142",
+  "kind": "mistake",
+  "subject": "svt",
+  "batch": "v2/svt_se06",
+  "module": "3001",
+  "chapter": "chapter_06",
+  "also_modules": [],
+  "misconception": "MC-SVT-142",
+  "quiz_options_using_it": 8,
+  "styles": [
+   "whiteboard",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: أين توجد الأصبغة في الصانعة؟",
+   "en": "Common mistake: where are the pigments in the chloroplast?"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "whiteboard",
+   "kinetic",
+   "wrong_right"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "whiteboard.diagram_draw",
+   "params": [
+    {
+     "name": "figure",
+     "value": "v2/out/3001/chapter_06/svg/fig_6_1_chloroplast.svg"
+    },
+    {
+     "name": "caption",
+     "value": "أين توجد الأصبغة؟"
+    }
+   ],
+   "voice_ar": "أَيْنَ تُوجَدُ الأَصْبِغَةُ فِي الصَّانِعَةِ؟ هَلْ تَذْكُرُونَ؟",
+   "voice_en": "Where are the pigments in the chloroplast? Do you remember?",
+   "caption_ar": "أين توجد الأصبغة؟",
+   "caption_en": "Where are the pigments?",
+   "source_ids": [
+    "v2/brain/misconceptions/svt.json#MC-SVT-142",
+    "v2/out/3001/chapter_06/svg/fig_6_1_chloroplast.svg"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "الأصبغة في الحشوة"
+     },
+     {
+      "name": "right",
+      "value": "الأصبغة في غشاء التيلاكوئيد"
+     },
+     {
+      "name": "cross_out",
+      "value": "في الحشوة"
+     },
+     {
+      "name": "fix",
+      "value": "في غشاء التيلاكوئيد"
+     }
+    ],
+    "voice_ar": "خَطَأٌ شَائِعٌ: وَضْعُ الأَصْبِغَةِ فِي الحَشْوَةِ. هَذَا غَيْرُ صَحِيحٍ. الصَّحِيحُ: الأَصْبِغَةُ فِي غِشَاءِ التِّيلَاكُوئِيدِ.",
+    "voice_en": "A common mistake: putting the pigments in the stroma. This is not correct. Right: the pigments are in the thylakoid membrane.",
+    "caption_ar": "الأصبغة في غشاء التيلاكوئيد",
+    "caption_en": "Pigments are in the thylakoid membrane",
+    "source_ids": [
+     "v2/brain/misconceptions/svt.json#MC-SVT-142",
+     "v2/out/3001/chapter_06/extras.json#q_005"
+    ]
+   },
+   {
+    "seconds": 4,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "التيلاكوئيد: الضوء || الحشوة: CO₂"
+     },
+     {
+      "name": "accent",
+      "value": "التيلاكوئيد: الضوء"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: التِّيلَاكُوئِيدُ لِلضَّوْءِ، وَالحَشْوَةُ لِثَانِي أُكْسِيدِ الكَرْبُونِ.",
+    "voice_en": "Remember: the thylakoid is for light, and the stroma is for carbon dioxide.",
+    "caption_ar": "التيلاكوئيد للضوء والحشوة للغاز",
+    "caption_en": "Thylakoid for light, stroma for the gas",
+    "source_ids": [
+     "v2/brain/svt_se06.json#skill_cards/S-PHOT-01"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "الصانعة: غلاف من غشاءين"
+     },
+     {
+      "name": "highlight",
+      "value": "غشاءين"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "وَلِلصَّانِعَةِ غِلَافٌ مِنْ غِشَاءَيْنِ، لَيْسَ غِشَاءً وَاحِدًا.",
+    "voice_en": "The chloroplast has an envelope of two membranes, not one membrane.",
+    "caption_ar": "غلاف من غشاءين",
+    "caption_en": "An envelope of two membranes",
+    "source_ids": [
+     "v2/brain/misconceptions/svt.json#MC-SVT-142",
+     "v2/brain/svt_se06.json#skill_cards/S-PHOT-01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3001/chapter_06/svg/fig_6_1_chloroplast.svg"
+     },
+     {
+      "name": "labels",
+      "value": "غلاف من غشاءين || التيلاكوئيد: الأصبغة || الحشوة: أنزيمات CO₂"
+     },
+     {
+      "name": "accent_label",
+      "value": "التيلاكوئيد: الأصبغة"
+     }
+    ],
+    "voice_ar": "فِي التِّيلَاكُوئِيدِ تُوجَدُ الأَصْبِغَةُ. وَفِي الحَشْوَةِ أَنْزِيمَاتُ تَثْبِيتِ ثَانِي أُكْسِيدِ الكَرْبُونِ.",
+    "voice_en": "In the thylakoid are the pigments. In the stroma are the enzymes that fix carbon dioxide.",
+    "caption_ar": "كل شيء في مكانه",
+    "caption_en": "Everything in its place",
+    "source_ids": [
+     "v2/brain/misconceptions/svt.json#MC-SVT-142",
+     "v2/out/3001/chapter_06/svg/fig_6_1_chloroplast.svg"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "أنزيمات تثبيت CO₂ في غشاء التيلاكوئيد"
+     },
+     {
+      "name": "right",
+      "value": "أنزيمات تثبيت CO₂ في الحشوة"
+     },
+     {
+      "name": "cross_out",
+      "value": "في غشاء التيلاكوئيد"
+     },
+     {
+      "name": "fix",
+      "value": "في الحشوة"
+     }
+    ],
+    "voice_ar": "لِنَرَ مِثَالًا: أَنْزِيمَاتُ تَثْبِيتِ ثَانِي أُكْسِيدِ الكَرْبُونِ لَيْسَتْ فِي التِّيلَاكُوئِيدِ. إِنَّهَا فِي الحَشْوَةِ.",
+    "voice_en": "Let's see an example: the enzymes that fix carbon dioxide are not in the thylakoid. They are in the stroma.",
+    "caption_ar": "أنزيمات التثبيت في الحشوة",
+    "caption_en": "Fixing enzymes are in the stroma",
+    "source_ids": [
+     "v2/out/3001/chapter_06/extras.json#q_001",
+     "v2/brain/misconceptions/svt.json#MC-SVT-142"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِنَفْهَمَ الدَّرْسَ خُطْوَةً خُطْوَةً.",
+   "voice_en": "Follow Fhemt to understand the lesson step by step.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/brain/misconceptions/svt.json#MC-SVT-142",
+   "v2/brain/svt_se06.json#skill_cards/S-PHOT-01",
+   "v2/out/3001/chapter_06/extras.json#q_001",
+   "v2/out/3001/chapter_06/extras.json#q_005",
+   "v2/out/3001/chapter_06/svg/fig_6_1_chloroplast.svg"
+  ],
+  "math_checks": [],
+  "not_sourced": [
+   "ATP synthase and Rubisco are not named in the voice lines because the pronunciation file has no agreed Arabic reading for them; the voice says 'the pigments' and 'the CO2-fixing enzymes' instead.",
+   "The bac-index count (42 questions) was left out to keep the video short."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 65,
+  "est_seconds": 28,
+  "declared_seconds": 36,
+  "styles_used": [
+   "kinetic",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": []
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3659,
+  "output_tokens": 5792,
+  "output_tokens_details": {
+   "thinking_tokens": 3065
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.033271,
+ "batch_price": true
+}

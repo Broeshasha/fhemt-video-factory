@@ -1,0 +1,359 @@
+{
+ "id": "MIST-3004-MC-MATH-304",
+ "job": {
+  "id": "MIST-3004-MC-MATH-304",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "v2/math_space",
+  "module": "3004",
+  "chapter": "chapter_10",
+  "also_modules": [
+   "3014"
+  ],
+  "misconception": "MC-MATH-304",
+  "quiz_options_using_it": 15,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: مجموعة النقط في الفضاء",
+   "en": "Common mistake: point sets in space"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\| \\overrightarrow{MA}+\\overrightarrow{MB}+\\overrightarrow{MC} \\| = 6"
+    },
+    {
+     "name": "to",
+     "value": "MG = 2"
+    },
+    {
+     "name": "accent",
+     "value": "MG = 2"
+    }
+   ],
+   "voice_ar": "مَاذَا تُمَثِّلُ مَجْمُوعَةُ النِّقَاطِ هَذِهِ فِي الفَضَاءِ؟",
+   "voice_en": "What does this set of points represent in space?",
+   "caption_ar": "ماذا تمثل هذه المجموعة؟",
+   "caption_en": "What does this set represent?",
+   "source_ids": [
+    "v2/brain/math_space.json#skill_cards/M-SPC-06"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "MA = MB: مستقيم"
+     },
+     {
+      "name": "right",
+      "value": "MA = MB: مستو محوري"
+     },
+     {
+      "name": "cross_out",
+      "value": "مستقيم"
+     },
+     {
+      "name": "fix",
+      "value": "مستو محوري"
+     }
+    ],
+    "voice_ar": "الخَطَأُ الشَّائِعُ: أَنْ نَقُولَ إِنَّ إِمْ أَ يُسَاوِي إِمْ بِي مُسْتَقِيمٌ.",
+    "voice_en": "The common mistake: saying that MA = MB is a line.",
+    "caption_ar": "خطأ شائع في الفضاء",
+    "caption_en": "A common mistake in space",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-304"
+    ]
+   },
+   {
+    "seconds": 5.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "في المستوي: مستقيم || في الفضاء: مستو محوري"
+     },
+     {
+      "name": "accent",
+      "value": "في الفضاء: مستو محوري"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "فِي المُسْتَوِي هِيَ مُسْتَقِيمٌ. أَمَّا فِي الفَضَاءِ فَهِيَ المُسْتَوِي المِحْوَرِيُّ لِلْقِطْعَةِ أَ بِي.",
+    "voice_en": "In the plane it is a line. But in space it is the bisector plane of the segment AB.",
+    "caption_ar": "في الفضاء: مستو محوري",
+    "caption_en": "In space: a bisector plane",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-304",
+     "v2/brain/math_space.json#skill_cards/M-SPC-06"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "MA⃗·MB⃗ = 0: دائرة"
+     },
+     {
+      "name": "right",
+      "value": "MA⃗·MB⃗ = 0: سطح كرة قطره [AB]"
+     },
+     {
+      "name": "cross_out",
+      "value": "دائرة"
+     },
+     {
+      "name": "fix",
+      "value": "سطح كرة قطره [AB]"
+     }
+    ],
+    "voice_ar": "وَإِذَا كَانَ إِمْ أَ ضَرْبَ إِمْ بِي يُسَاوِي صِفْرًا، فَهِيَ سَطْحُ كُرَةٍ قُطْرُهُ أَ بِي، لَا دَائِرَةٌ.",
+    "voice_en": "And if MA times MB equals zero, it is a sphere with diameter AB, not a circle.",
+    "caption_ar": "سطح كرة لا دائرة",
+    "caption_en": "A sphere, not a circle",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-304"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "3MG = 6"
+     },
+     {
+      "name": "term",
+      "value": "3"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "MG = 2"
+     }
+    ],
+    "voice_ar": "جِي مَرْكَزُ ثِقَلِ أَ بِي سِي. ثَلَاثَةُ إِمْ جِي تُسَاوِي سِتَّةً، إِذَنْ إِمْ جِي يُسَاوِي اثْنَيْنِ.",
+    "voice_en": "G is the centroid of ABC. 3MG equals 6, so MG equals 2.",
+    "caption_ar": "3MG = 6 إذن MG = 2",
+    "caption_en": "3MG = 6 so MG = 2",
+    "source_ids": [
+     "v2/brain/math_space.json#skill_cards/M-SPC-06"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "سطح كرة || مركزها G(1 ; 1 ; 0) || نصف قطرها 2"
+     },
+     {
+      "name": "accent",
+      "value": "سطح كرة"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "الجَوَابُ: سَطْحُ كُرَةٍ مَرْكَزُهَا جِي، وَنِصْفُ قُطْرِهَا اثْنَانِ.",
+    "voice_en": "The answer: a sphere whose centre is G and whose radius is 2.",
+    "caption_ar": "الجواب: سطح كرة",
+    "caption_en": "The answer: a sphere",
+    "source_ids": [
+     "v2/brain/math_space.json#skill_cards/M-SPC-06"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4.5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِمَزِيدٍ مِنَ الأَخْطَاءِ الشَّائِعَةِ.",
+   "voice_en": "Follow Fhemt for more common mistakes.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_10/source.json#chapter.title",
+   "v2/brain/misconceptions/math.json#MC-MATH-304",
+   "v2/brain/math_space.json#skill_cards/M-SPC-06"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "3MG = 6 gives MG = 2",
+    "lhs": "Rational(6,3)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Centroid G of A(2;0;1), B(0;2;1), C(1;1;-2) has x-coordinate 1",
+    "lhs": "Rational(2+0+1,3)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Centroid G has y-coordinate 1",
+    "lhs": "Rational(0+2+1,3)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Centroid G has z-coordinate 0",
+    "lhs": "Rational(1+1-2,3)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count for M-SPC-06 was left out to keep the video short.",
+   "The phrase that in the plane MA = MB is a line is taken from the registry's description of the plane-geometry answer."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 78,
+  "est_seconds": 34,
+  "declared_seconds": 38,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "3MG = 6 gives MG = 2",
+    "lhs": "Rational(6,3)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "Centroid G of A(2;0;1), B(0;2;1), C(1;1;-2) has x-coordinate 1",
+    "lhs": "Rational(2+0+1,3)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "Centroid G has y-coordinate 1",
+    "lhs": "Rational(0+2+1,3)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "Centroid G has z-coordinate 0",
+    "lhs": "Rational(1+1-2,3)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3576,
+  "output_tokens": 9207,
+  "output_tokens_details": {
+   "thinking_tokens": 6588
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.050263,
+ "batch_price": true,
+ "fails": []
+}

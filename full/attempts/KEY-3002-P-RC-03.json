@@ -1,0 +1,669 @@
+{
+ "id": "KEY-3002-P-RC-03",
+ "job": {
+  "id": "KEY-3002-P-RC-03",
+  "kind": "key_idea",
+  "subject": "phy",
+  "batch": "v2/phy_ch02",
+  "module": "3002",
+  "chapter": "chapter_02",
+  "also_modules": [
+   "3012"
+  ],
+  "skill": "P-RC-03",
+  "bac_count": 30,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "whiteboard"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "حل الشحن: u_C و i",
+   "en": "Charging solution: u_C and i"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "whiteboard"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "u_C(0) = ?"
+    },
+    {
+     "name": "to",
+     "value": "u_C(0) = 0"
+    },
+    {
+     "name": "accent",
+     "value": "0"
+    }
+   ],
+   "voice_ar": "هَلْ يَقْفِزُ التَّوَتُّرُ عَلَى المُكَثِّفَةِ لَحْظَةَ الغَلْقِ؟ لِنَرَ مَعًا.",
+   "voice_en": "Does the voltage across the capacitor jump at the moment of closing? Let's see together.",
+   "caption_ar": "هل يقفز u_C عند الغلق؟",
+   "caption_en": "Does u_C jump at closing?",
+   "source_ids": [
+    "v2/brain/misconceptions/phy.json#MC-PHY-051"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 4,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3002/chapter_02/svg/ch02_rc_circuit.svg"
+     },
+     {
+      "name": "caption",
+      "value": "دارة شحن المكثفة"
+     }
+    ],
+    "voice_ar": "اليَوْمَ نَدْرُسُ حَلَّ الشَّحْنِ فِي دَارَةٍ إِرْ سِي.",
+    "voice_en": "Today we study the charging solution in an RC circuit.",
+    "caption_ar": "حل الشحن",
+    "caption_en": "Charging solution",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RC-03",
+     "v2/out/3002/chapter_02/source.json#chapter.title"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.graph_draw",
+    "params": [
+     {
+      "name": "curve",
+      "value": "u_C = E\\left(1 - e^{-t/RC}\\right)"
+     },
+     {
+      "name": "x_min",
+      "value": "0"
+     },
+     {
+      "name": "x_max",
+      "value": "5"
+     },
+     {
+      "name": "marks",
+      "value": "u_C(0) = 0 || u_C = E"
+     },
+     {
+      "name": "accent",
+      "value": "النظام الدائم: u_C = E"
+     }
+    ],
+    "voice_ar": "يُو سِي يُسَاوِي إِي، مَضْرُوبًا فِي: وَاحِدٍ نَاقِصِ إِ أُسْ سَالِبِ تِي عَلَى إِرْ سِي.",
+    "voice_en": "u_C equals E times: one minus e to the minus t over RC.",
+    "caption_ar": "u_C = E(1 − e^{−t/RC})",
+    "caption_en": "u_C = E(1 − e^{−t/RC})",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RC-03"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "u_C(0) = E\\left(1 - e^{0}\\right)"
+     },
+     {
+      "name": "to",
+      "value": "u_C(0) = 0"
+     },
+     {
+      "name": "accent",
+      "value": "0"
+     }
+    ],
+    "voice_ar": "يُو سِي مُسْتَمِرٌّ، إِذَنْ يُو سِي عِنْدَ صِفْرٍ يُسَاوِي صِفْرًا.",
+    "voice_en": "u_C is continuous, so u_C at zero equals zero.",
+    "caption_ar": "u_C مستمر: u_C(0) = 0",
+    "caption_en": "u_C is continuous: u_C(0) = 0",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RC-03"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "التيار يبدأ أعظميا: i(0) = E/R"
+     },
+     {
+      "name": "highlight",
+      "value": "i(0) = E/R"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "وَلِهَذَا يَبْدَأُ التَّيَّارُ أَعْظَمِيًّا: آي صِفْر يُسَاوِي إِي عَلَى إِرْ.",
+    "voice_en": "So the current starts at its maximum: i(0) equals E over R.",
+    "caption_ar": "التيار يبدأ أعظميا",
+    "caption_en": "The current starts at its maximum",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RC-03",
+     "v2/brain/misconceptions/phy.json#MC-PHY-051"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "i = \\frac{E}{R}e^{-t/RC}"
+     },
+     {
+      "name": "to",
+      "value": "i = 0"
+     },
+     {
+      "name": "accent",
+      "value": "0"
+     }
+    ],
+    "voice_ar": "ثُمَّ يَتَنَاقَصُ التَّيَّارُ. فِي النِّظَامِ الدَّائِمِ: آي يُسَاوِي صِفْرًا وَيُو سِي يُسَاوِي إِي.",
+    "voice_en": "Then the current falls. In the steady state: i equals zero and u_C equals E.",
+    "caption_ar": "في النظام الدائم: i = 0",
+    "caption_en": "Steady state: i = 0",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RC-03"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "E = 12 V ، R = 1 kΩ ، C = 100 µF"
+     },
+     {
+      "name": "highlight",
+      "value": "C = 100 µF"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: إِي اثْنَا عَشَرَ فُولْط، وَإِرْ كِيلُو أُوم وَاحِد، وَسِي مِائَةُ مِيكْرُو فَارَاد.",
+    "voice_en": "Example: E is twelve volts, R is one kilo-ohm, and C is one hundred microfarads.",
+    "caption_ar": "مثال من الدرس",
+    "caption_en": "Worked example",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RC-03"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\tau = RC = 1\\,k\\Omega \\times 100\\,\\mu F"
+     },
+     {
+      "name": "term",
+      "value": "RC"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "\\tau = 0,1\\ s"
+     }
+    ],
+    "voice_ar": "نَحْسُبُ عِنْدَ صِفْر فَاصِل اثْنَانِ ثَانِيَة. تُو يُسَاوِي إِرْ سِي، أَيْ صِفْر فَاصِل وَاحِد ثَانِيَة.",
+    "voice_en": "We compute at 0.2 seconds. tau equals RC, that is 0.1 seconds.",
+    "caption_ar": "τ = RC = 0,1 s",
+    "caption_en": "τ = RC = 0.1 s",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RC-03"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "u_C = 12\\left(1 - e^{-2}\\right)"
+     },
+     {
+      "name": "to",
+      "value": "u_C \\approx 10,4\\ V"
+     },
+     {
+      "name": "accent",
+      "value": "10,4\\ V"
+     }
+    ],
+    "voice_ar": "إِذَنْ تِي يُسَاوِي ضِعْفَ تُو. فَيُو سِي يُسَاوِي تَقْرِيبًا عَشَرَة فَاصِل أَرْبَعَة فُولْط.",
+    "voice_en": "So t equals twice tau. Then u_C is about 10.4 volts.",
+    "caption_ar": "t = 2τ ، u_C ≈ 10,4 V",
+    "caption_en": "t = 2τ, u_C ≈ 10.4 V",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RC-03"
+    ]
+   },
+   {
+    "seconds": 4,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "النتيجة: u_C ≈ 10,4 V و i ≈ 1,6 mA"
+     },
+     {
+      "name": "highlight",
+      "value": "i ≈ 1,6 mA"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "وَالتَّيَّارُ آي يُسَاوِي تَقْرِيبًا وَاحِد فَاصِل سِتَّة مِيلِي أَمْبِير.",
+    "voice_en": "And the current i is about 1.6 milliamperes.",
+    "caption_ar": "i ≈ 1,6 mA",
+    "caption_en": "i ≈ 1.6 mA",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RC-03"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "u_C يقفز عند الغلق"
+     },
+     {
+      "name": "right",
+      "value": "u_C(0) = 0 ثم i(0) = E/R"
+     },
+     {
+      "name": "cross_out",
+      "value": "يقفز عند الغلق"
+     },
+     {
+      "name": "fix",
+      "value": "u_C(0) = 0"
+     }
+    ],
+    "voice_ar": "فَخٌّ كِلَاسِيكِيٌّ: أَنْ نَظُنَّ أَنَّ يُو سِي يَقْفِزُ عِنْدَ الغَلْقِ. الصَّحِيحُ: يُو سِي مُسْتَمِرٌّ وَالتَّيَّارُ يَبْدَأُ أَعْظَمِيًّا.",
+    "voice_en": "A classic trap: thinking u_C jumps at closing. The truth: u_C is continuous and the current starts at its maximum.",
+    "caption_ar": "u_C مستمر، لا يقفز",
+    "caption_en": "u_C is continuous, it does not jump",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-051"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "u_C(∞) = E دائما ؛ R يغير السرعة فقط"
+     },
+     {
+      "name": "highlight",
+      "value": "R يغير السرعة فقط"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "وَاحْذَرُوا: يُو سِي النِّهَائِيُّ يُسَاوِي إِي دَائِمًا. إِرْ يُغَيِّرُ السُّرْعَةَ فَقَطْ.",
+    "voice_en": "And watch out: the final u_C always equals E. R only changes the speed.",
+    "caption_ar": "R يغير السرعة فقط",
+    "caption_en": "R only changes the speed",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-052"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3002/chapter_02/svg/ch02_charge.svg"
+     },
+     {
+      "name": "caption",
+      "value": "30 سؤالا في 14 عاما"
+     }
+    ],
+    "voice_ar": "فِي فِهْرِسِ البَكَالُورْيَا عِنْدَنَا: ثَلَاثُونَ سُؤَالًا بِنِقَاطٍ عَلَى هَذِهِ المَهَارَةِ، فِي أَرْبَعَةَ عَشَرَ عَامًا.",
+    "voice_en": "In our bac index: 30 scored questions on this skill, across 14 different years (2008-2025).",
+    "caption_ar": "30 سؤالا في 14 عاما",
+    "caption_en": "30 scored questions in 14 years",
+    "source_ids": [
+     "v2/brain/phy/bac_steps.json#3002/count/P-RC-03"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3002/chapter_02/source.json#chapter.title",
+   "v2/brain/phy_ch02.json#skill_cards/P-RC-03",
+   "v2/brain/misconceptions/phy.json#MC-PHY-051",
+   "v2/brain/misconceptions/phy.json#MC-PHY-052",
+   "v2/brain/phy/bac_steps.json#3002/count/P-RC-03"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "u_C(0) = 0 in the charging solution",
+    "lhs": "E*(1-exp(-0/(R*C)))",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "i(0) = E/R",
+    "lhs": "(E/R)*exp(-0/(R*C))",
+    "rhs": "E/R",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "u_C tends to E in the steady state",
+    "lhs": "limit(E*(1-exp(-t/(R*C))), t, oo)",
+    "rhs": "E",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "i tends to 0 in the steady state",
+    "lhs": "limit((E/R)*exp(-t/(R*C)), t, oo)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong belief: u_C(0) = E is false (u_C(0) = 0)",
+    "lhs": "E*(1-exp(-0/(R*C)))",
+    "rhs": "E",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "tau = RC = 1000 ohm x 100 microfarad = 0.1 s",
+    "lhs": "1000*Rational(100,1000000)",
+    "rhs": "Rational(1,10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "t = 0.2 s equals 2 tau",
+    "lhs": "Rational(2,10)/Rational(1,10)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "E/R = 12 V / 1 kOhm = 12 mA",
+    "lhs": "Rational(12,1000)*1000",
+    "rhs": "12",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "u_C = 12(1 - e^-2) is about 10.4 V",
+    "lhs": "12*(1-exp(-2))",
+    "rhs": "Float(10.4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.05
+   },
+   {
+    "claim_en": "i = 12 mA x e^-2 is about 1.6 mA",
+    "lhs": "12*exp(-2)",
+    "rhs": "Float(1.6)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.05
+   }
+  ],
+  "not_sourced": [
+   "Description of how the circuit is wired (battery, switch) was left out because the pack does not describe it",
+   "Derivation of the charging solution from the differential equation is not in the pack"
+  ]
+ },
+ "checks": {
+  "ok": false,
+  "fails": [
+   "tashkeel: 3 voice word(s) without harakat: آي آي آي"
+  ],
+  "warnings": [],
+  "tashkeel_pct": 98.2,
+  "voice_words": 164,
+  "est_seconds": 71,
+  "declared_seconds": 76,
+  "styles_used": [
+   "math_motion",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "u_C(0) = 0 in the charging solution",
+    "lhs": "E*(1-exp(-0/(R*C)))",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "i(0) = E/R",
+    "lhs": "(E/R)*exp(-0/(R*C))",
+    "rhs": "E/R",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "E/R",
+     "rhs": "E/R"
+    }
+   },
+   {
+    "claim_en": "u_C tends to E in the steady state",
+    "lhs": "limit(E*(1-exp(-t/(R*C))), t, oo)",
+    "rhs": "E",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "E",
+     "rhs": "E"
+    }
+   },
+   {
+    "claim_en": "i tends to 0 in the steady state",
+    "lhs": "limit((E/R)*exp(-t/(R*C)), t, oo)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "Wrong belief: u_C(0) = E is false (u_C(0) = 0)",
+    "lhs": "E*(1-exp(-0/(R*C)))",
+    "rhs": "E",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 2.72)",
+     "lhs": "0",
+     "rhs": "E"
+    }
+   },
+   {
+    "claim_en": "tau = RC = 1000 ohm x 100 microfarad = 0.1 s",
+    "lhs": "1000*Rational(100,1000000)",
+    "rhs": "Rational(1,10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/10",
+     "rhs": "1/10"
+    }
+   },
+   {
+    "claim_en": "t = 0.2 s equals 2 tau",
+    "lhs": "Rational(2,10)/Rational(1,10)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "E/R = 12 V / 1 kOhm = 12 mA",
+    "lhs": "Rational(12,1000)*1000",
+    "rhs": "12",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "12",
+     "rhs": "12"
+    }
+   },
+   {
+    "claim_en": "u_C = 12(1 - e^-2) is about 10.4 V",
+    "lhs": "12*(1-exp(-2))",
+    "rhs": "Float(10.4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.05,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.05 (|diff| = 0.024)",
+     "lhs": "12 - 12*exp(-2)",
+     "rhs": "10.4000000000000"
+    }
+   },
+   {
+    "claim_en": "i = 12 mA x e^-2 is about 1.6 mA",
+    "lhs": "12*exp(-2)",
+    "rhs": "Float(1.6)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.05,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.05 (|diff| = 0.024)",
+     "lhs": "12*exp(-2)",
+     "rhs": "1.60000000000000"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2978,
+  "output_tokens": 18173,
+  "output_tokens_details": {
+   "thinking_tokens": 12784
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.094495,
+ "batch_price": true,
+ "fails": [
+  "tashkeel: 3 voice word(s) without harakat: آي آي آي"
+ ]
+}

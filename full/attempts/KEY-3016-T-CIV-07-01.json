@@ -1,0 +1,578 @@
+{
+ "id": "KEY-3016-T-CIV-07-01",
+ "job": {
+  "id": "KEY-3016-T-CIV-07-01",
+  "kind": "key_idea",
+  "subject": "tech",
+  "batch": "tm/civ_ch07",
+  "module": "3016",
+  "chapter": "chapter_07",
+  "also_modules": [],
+  "skill": "T-CIV-07-01",
+  "bac_count": 0,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "السمت والمسافة",
+   "en": "Bearing and distance"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\Delta X = X_B - X_A"
+    },
+    {
+     "name": "to",
+     "value": "\\tan g = \\frac{|\\Delta X|}{|\\Delta Y|}"
+    },
+    {
+     "name": "accent",
+     "value": "\\frac{|\\Delta X|}{|\\Delta Y|}"
+    }
+   ],
+   "voice_ar": "هَلْ تَعْرِفُونَ كَيْفَ نَحْسُبُ السَّمْتَ بَيْنَ نُقْطَتَيْنِ؟ لِنَرَ ذَلِكَ خُطْوَةً خُطْوَةً.",
+   "voice_en": "Do you know how to compute the bearing between two points? Let's see it step by step.",
+   "caption_ar": "كيف نحسب السمت؟",
+   "caption_en": "How do we compute the bearing?",
+   "source_ids": [
+    "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-01"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3016/chapter_07/svg/civ_ch07_bearing.svg"
+     },
+     {
+      "name": "labels",
+      "value": "الشمال || السمت || اتجاه عقارب الساعة"
+     },
+     {
+      "name": "accent_label",
+      "value": "السمت"
+     }
+    ],
+    "voice_ar": "السَّمْتُ هُوَ الزَّاوِيَةُ مِنَ الشِّمَالِ بِاتِّجَاهِ عَقَارِبِ السَّاعَةِ. وَالزَّاوِيَةُ تَبْدَأُ مِنَ المِحْوَرِ إِيغْرِيك.",
+    "voice_en": "The bearing is the angle from north, clockwise. The angle starts from the Y axis.",
+    "caption_ar": "السمت من الشمال",
+    "caption_en": "Bearing from north",
+    "source_ids": [
+     "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\Delta X = X_B - X_A"
+     },
+     {
+      "name": "term",
+      "value": "X_A"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "\\Delta X = 40 - 100 = -60"
+     }
+    ],
+    "voice_ar": "نَبْدَأُ بِالفَرْقَيْنِ. دِلْتَا إِكْس يُسَاوِي إِكْس بِي نَاقِصُ إِكْس أَ، فَيَكُونُ سَالِبَ سِتِّينَ. وَدِلْتَا إِيغْرِيك يُسَاوِي سَالِبَ ثَمَانِينَ.",
+    "voice_en": "We start with the differences. Delta X = XB − XA, so it is −60. And delta Y = −80.",
+    "caption_ar": "نبدأ بالفرقين",
+    "caption_en": "Start with the differences",
+    "source_ids": [
+     "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-01"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\tan g = \\frac{60}{80} = 0.75"
+     },
+     {
+      "name": "to",
+      "value": "g = 40.97"
+     },
+     {
+      "name": "accent",
+      "value": "g = 40.97"
+     }
+    ],
+    "voice_ar": "ظِلُّ جِي يُسَاوِي سِتِّينَ عَلَى ثَمَانِينَ، أَيْ صِفْر فَاصِل خَمْسَةٌ وَسَبْعُونَ. بِالآلَةِ عَلَى غْرَادْ: جِي يُسَاوِي أَرْبَعِينَ فَاصِل سَبْعَةً وَتِسْعِينَ.",
+    "voice_en": "tan g = 60/80 = 0.75. With the calculator on GRAD: g = 40.97.",
+    "caption_ar": "الآلة على غراد",
+    "caption_en": "Calculator on grades",
+    "source_ids": [
+     "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "G = g في كل الأرباع"
+     },
+     {
+      "name": "right",
+      "value": "الفرقان سالبان: G = 200 + g"
+     },
+     {
+      "name": "cross_out",
+      "value": "G = g"
+     },
+     {
+      "name": "fix",
+      "value": "G = 200 + g"
+     }
+    ],
+    "voice_ar": "انْتَبِهُوا لِفَخٍّ مَعْرُوفٍ: كِتَابَةُ جِي الكَبِيرَةِ مُسَاوِيَةً لِجِي الصَّغِيرَةِ فِي كُلِّ الأَرْبَاعِ. لَاحِظُوا إِشَارَتَيِ الفَرْقَيْنِ أَوَّلًا.",
+    "voice_en": "Watch out for a classic trap: writing G = g in every quadrant. Look at the signs of the two differences first.",
+    "caption_ar": "فخ معروف: G = g دائمًا",
+    "caption_en": "Classic trap: G = g always",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-1041"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "G = 200 + g"
+     },
+     {
+      "name": "term",
+      "value": "g"
+     },
+     {
+      "name": "direction",
+      "value": "down"
+     },
+     {
+      "name": "result",
+      "value": "G = 200 + 40.97 = 240.97"
+     }
+    ],
+    "voice_ar": "هُنَا الفَرْقَانِ سَالِبَانِ: الرُّبْعُ الثَّالِثُ. إِذَنْ جِي الكَبِيرَةُ تُسَاوِي مِائَتَيْنِ زَائِدٍ جِي، أَيْ مِائَتَانِ وَأَرْبَعُونَ فَاصِل سَبْعَةٌ وَتِسْعُونَ.",
+    "voice_en": "Here both differences are negative: third quadrant. So G = 200 + g = 240.97.",
+    "caption_ar": "الربع الثالث",
+    "caption_en": "Third quadrant",
+    "source_ids": [
+     "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-01",
+     "tm/brain/misconceptions/tech.json#MC-TECH-1042"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "L_{AB} = \\sqrt{\\Delta X^{2} + \\Delta Y^{2}}"
+     },
+     {
+      "name": "to",
+      "value": "L_{AB} = \\sqrt{60^{2} + 80^{2}} = 100"
+     },
+     {
+      "name": "accent",
+      "value": "100"
+     }
+    ],
+    "voice_ar": "أَمَّا المَسَافَةُ فَهِيَ جَذْرُ مَجْمُوعِ مُرَبَّعَيِ الفَرْقَيْنِ. هُنَا جَذْرُ سِتِّينَ تَرْبِيعٍ زَائِدٍ ثَمَانِينَ تَرْبِيعٍ، أَيْ مِائَةُ مِتْرٍ.",
+    "voice_en": "The distance is the square root of the sum of the squares of the differences. Here it is 100 m.",
+    "caption_ar": "المسافة 100 m",
+    "caption_en": "Distance 100 m",
+    "source_ids": [
+     "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "بكالوريا 2026 - تقني رياضي - الموضوع 1"
+     },
+     {
+      "name": "question",
+      "value": "احسب الطول بين A و F، واستنتج السمت الإحداثي. النقطتان لهما نفس الفاصلة، وترتيب F يساوي 290 m"
+     }
+    ],
+    "voice_ar": "لِنَرَ سُؤَالًا حَقِيقِيًّا مِنَ البَكَالُورْيَا سَنَةَ أَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ، تِقْنِيٌّ رِيَاضِيٌّ. نَحْسُبُ الطُّولَ وَنَسْتَنْتِجُ السَّمْتَ.",
+    "voice_en": "Let's see a real bac question from 2026, technical maths. We compute the length and deduce the bearing.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "tm/out/3016/chapter_07/practice.json#p_r01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "ΔX = 0 و ΔY < 0 ⇒ السمت 200 غراد"
+     },
+     {
+      "name": "circle",
+      "value": "ΔX = 0"
+     }
+    ],
+    "voice_ar": "فِي هَذَا التَّمْرِينِ دِلْتَا إِكْس يُسَاوِي صِفْرًا، وَدِلْتَا إِيغْرِيك سَالِبٌ. هَذِهِ حَالَةٌ خَاصَّةٌ: السَّمْتُ مِائَتَا غْرَادْ.",
+    "voice_en": "In this exercise delta X = 0 and delta Y is negative. A special case: the bearing is 200 grades.",
+    "caption_ar": "حالة خاصة",
+    "caption_en": "A special case",
+    "source_ids": [
+     "tm/out/3016/chapter_07/practice.json#p_r01",
+     "tm/brain/misconceptions/tech.json#MC-TECH-1042"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "الطول والسمت الإحداثي"
+     },
+     {
+      "name": "points",
+      "value": "1.5"
+     }
+    ],
+    "voice_ar": "وَالطُّولُ مِائَةٌ وَسِتُّونَ مِتْرًا. هَذَا الجُزْءُ لَهُ وَاحِدٌ فَاصِل خَمْسَةٌ مِنَ النُّقَاطِ.",
+    "voice_en": "The length is 160 m. This part is worth 1.5 points.",
+    "caption_ar": "1.5 نقطة",
+    "caption_en": "1.5 points",
+    "source_ids": [
+     "tm/out/3016/chapter_07/practice.json#p_r01"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-01",
+   "tm/brain/misconceptions/tech.json#MC-TECH-1041",
+   "tm/brain/misconceptions/tech.json#MC-TECH-1042",
+   "tm/out/3016/chapter_07/practice.json#p_r01"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Delta X = 40 - 100 = -60",
+    "lhs": "40 - 100",
+    "rhs": "-60",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Delta Y = 120 - 200 = -80",
+    "lhs": "120 - 200",
+    "rhs": "-80",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "60/80 = 0.75",
+    "lhs": "Rational(60,80)",
+    "rhs": "Rational(3,4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "tan of 40.97 grades is about 0.75 (grades converted to radians)",
+    "lhs": "sin(Float(40.97)*pi/200)/cos(Float(40.97)*pi/200)",
+    "rhs": "Float(0.75)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005
+   },
+   {
+    "claim_en": "G = 200 + 40.97 = 240.97",
+    "lhs": "200 + Float(40.97)",
+    "rhs": "Float(240.97)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.001
+   },
+   {
+    "claim_en": "The wrong version G = g (40.97) is not the right bearing 240.97",
+    "lhs": "Float(40.97)",
+    "rhs": "Float(240.97)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0.001
+   },
+   {
+    "claim_en": "Distance sqrt(60^2 + 80^2) = 100",
+    "lhs": "sqrt(60**2 + 80**2)",
+    "rhs": "100",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac: Delta X AF = 300 - 300 = 0",
+    "lhs": "300 - 300",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac: Delta Y AF = 290 - 450 = -160",
+    "lhs": "290 - 450",
+    "rhs": "-160",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac: LAF = sqrt(0^2 + (-160)^2) = 160",
+    "lhs": "sqrt(0**2 + (-160)**2)",
+    "rhs": "160",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The inverted-tangent trap (MC-TECH-1040) and the degrees-instead-of-grades trap (MC-TECH-1043) are left out for time; only the quadrant trap is shown."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 163,
+  "est_seconds": 71,
+  "declared_seconds": 76,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Delta X = 40 - 100 = -60",
+    "lhs": "40 - 100",
+    "rhs": "-60",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-60",
+     "rhs": "-60"
+    }
+   },
+   {
+    "claim_en": "Delta Y = 120 - 200 = -80",
+    "lhs": "120 - 200",
+    "rhs": "-80",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-80",
+     "rhs": "-80"
+    }
+   },
+   {
+    "claim_en": "60/80 = 0.75",
+    "lhs": "Rational(60,80)",
+    "rhs": "Rational(3,4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3/4",
+     "rhs": "3/4"
+    }
+   },
+   {
+    "claim_en": "tan of 40.97 grades is about 0.75 (grades converted to radians)",
+    "lhs": "sin(Float(40.97)*pi/200)/cos(Float(40.97)*pi/200)",
+    "rhs": "Float(0.75)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.005 (|diff| = 8.46e-05)",
+     "lhs": "sin(0.20485*pi)/cos(0.20485*pi)",
+     "rhs": "0.750000000000000"
+    }
+   },
+   {
+    "claim_en": "G = 200 + 40.97 = 240.97",
+    "lhs": "200 + Float(40.97)",
+    "rhs": "Float(240.97)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.001,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.001 (|diff| = 0)",
+     "lhs": "240.970000000000",
+     "rhs": "240.970000000000"
+    }
+   },
+   {
+    "claim_en": "The wrong version G = g (40.97) is not the right bearing 240.97",
+    "lhs": "Float(40.97)",
+    "rhs": "Float(240.97)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0.001,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.001 (|diff| = 200)",
+     "lhs": "40.9700000000000",
+     "rhs": "240.970000000000"
+    }
+   },
+   {
+    "claim_en": "Distance sqrt(60^2 + 80^2) = 100",
+    "lhs": "sqrt(60**2 + 80**2)",
+    "rhs": "100",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "100",
+     "rhs": "100"
+    }
+   },
+   {
+    "claim_en": "Bac: Delta X AF = 300 - 300 = 0",
+    "lhs": "300 - 300",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "Bac: Delta Y AF = 290 - 450 = -160",
+    "lhs": "290 - 450",
+    "rhs": "-160",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-160",
+     "rhs": "-160"
+    }
+   },
+   {
+    "claim_en": "Bac: LAF = sqrt(0^2 + (-160)^2) = 160",
+    "lhs": "sqrt(0**2 + (-160)**2)",
+    "rhs": "160",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "160",
+     "rhs": "160"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 7737,
+  "output_tokens": 15835,
+  "output_tokens_details": {
+   "thinking_tokens": 10944
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.087564,
+ "batch_price": true,
+ "fails": []
+}

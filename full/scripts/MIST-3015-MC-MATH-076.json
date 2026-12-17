@@ -1,0 +1,351 @@
+{
+ "id": "MIST-3015-MC-MATH-076",
+ "job": {
+  "id": "MIST-3015-MC-MATH-076",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "tm/tm_ch01",
+  "module": "3015",
+  "chapter": "chapter_01",
+  "also_modules": [],
+  "misconception": "MC-MATH-076",
+  "quiz_options_using_it": 9,
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: تفسير نهاية المعدل بيانيا",
+   "en": "Common mistake: graphical meaning of the limit of the rate"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "نهاية المعدل 0: نقطة زاوية"
+    },
+    {
+     "name": "right",
+     "value": "نهاية المعدل 0: نصف مماس أفقي"
+    },
+    {
+     "name": "cross_out",
+     "value": "نقطة زاوية"
+    },
+    {
+     "name": "fix",
+     "value": "نصف مماس أفقي"
+    }
+   ],
+   "voice_ar": "النِّهَايَةُ تُسَاوِي صِفْرًا. هَلْ هَذِهِ نُقْطَةٌ زَاوِيَةٌ؟ لَا، لِنَرَ لِمَاذَا.",
+   "voice_en": "The limit equals zero. Is this a corner point? No, let's see why.",
+   "caption_ar": "نهاية صفر: هل هي نقطة زاوية؟",
+   "caption_en": "Limit zero: is it a corner point?",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-076"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "نهاية 0 || نصف مماس أفقي || نهاية لانهائية || نصف مماس عمودي"
+     },
+     {
+      "name": "accent",
+      "value": "نصف مماس أفقي"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "هَذَا خَطَأٌ شَائِعٌ: خَلْطُ التَّفْسِيرَاتِ البَيَانِيَّةِ. إِذَا كَانَتِ النِّهَايَةُ صِفْرًا فَنِصْفُ المُمَاسِ أُفُقِيٌّ. وَإِذَا كَانَتْ لَانِهَائِيَّةً فَنِصْفُ المُمَاسِ عَمُودِيٌّ.",
+    "voice_en": "This is a common mistake: mixing up the graphical meanings. If the limit is zero, the half-tangent is horizontal. If it is infinite, the half-tangent is vertical.",
+    "caption_ar": "صفر: أفقي. لانهائية: عمودي",
+    "caption_en": "Zero: horizontal. Infinite: vertical",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-076",
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f(x)=|x|+\\frac{4}{x+1}"
+     },
+     {
+      "name": "to",
+      "value": "\\frac{f(h)-f(0)}{h}=\\frac{|h|}{h}-\\frac{4}{h+1}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{|h|}{h}"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: إِفْ مِنْ إِكْس تُسَاوِي القِيمَةَ المُطْلَقَةَ لِإِكْس زَائِدًا أَرْبَعَةً عَلَى إِكْس زَائِدِ وَاحِدٍ.",
+    "voice_en": "Example: f(x) equals the absolute value of x plus 4 over x plus 1.",
+    "caption_ar": "مثال: نحسب المعدل عند 0",
+    "caption_en": "Example: compute the rate at 0",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "-3 و -5: نصف مماس أفقي"
+     },
+     {
+      "name": "right",
+      "value": "-3 ≠ -5: نقطة زاوية"
+     },
+     {
+      "name": "cross_out",
+      "value": "نصف مماس أفقي"
+     },
+     {
+      "name": "fix",
+      "value": "نقطة زاوية"
+     }
+    ],
+    "voice_ar": "مِنَ اليَمِينِ تَكُونُ النِّهَايَةُ سَالِبَ ثَلَاثَةٍ، وَمِنَ اليَسَارِ سَالِبَ خَمْسَةٍ. نِهَايَتَانِ مُخْتَلِفَتَانِ، إِذَنْ نُقْطَةٌ زَاوِيَةٌ.",
+    "voice_en": "From the right the limit is -3, from the left -5. Two different limits, so a corner point.",
+    "caption_ar": "نهايتان مختلفتان: نقطة زاوية",
+    "caption_en": "Two different limits: corner point",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-01",
+     "tm/brain/misconceptions/math.json#MC-MATH-076"
+    ]
+   },
+   {
+    "seconds": 4,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "مستمرة || لا تقبل الاشتقاق"
+     },
+     {
+      "name": "accent",
+      "value": "لا تقبل الاشتقاق"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "وَالدَّالَّةُ مُسْتَمِرَّةٌ عِنْدَ صِفْرٍ، لَكِنَّهَا لَا تَقْبَلُ الِاشْتِقَاقَ.",
+    "voice_en": "The function is continuous at zero, but it is not differentiable.",
+    "caption_ar": "مستمرة لكن لا تقبل الاشتقاق",
+    "caption_en": "Continuous but not differentiable",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-01"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\lim_{h \\to 0}\\frac{f(a+h)-f(a)}{h}"
+     },
+     {
+      "name": "to",
+      "value": "f'(a)"
+     },
+     {
+      "name": "accent",
+      "value": "f'(a)"
+     }
+    ],
+    "voice_ar": "الحَلُّ: اِحْسِبُوا نِهَايَةَ المُعَدَّلِ مِنْ كُلِّ جِهَةٍ، ثُمَّ فَسِّرُوهَا بَيَانِيًّا.",
+    "voice_en": "The fix: compute the limit of the rate on each side, then interpret it graphically.",
+    "caption_ar": "احسبوا من كل جهة ثم فسروا",
+    "caption_en": "Compute each side, then interpret",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-01"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 3,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِلْمَزِيدِ مِنَ الأَخْطَاءِ الشَّائِعَةِ.",
+   "voice_en": "Follow Fhemt for more common mistakes.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/misconceptions/math.json#MC-MATH-076",
+   "tm/brain/tm_ch01.json#skill_cards/M-DER-01"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Rate of change of f(x)=|x|+4/(x+1) at 0 equals |h|/h - 4/(h+1)",
+    "lhs": "(Abs(h)+4/(h+1)-(Abs(0)+4/(0+1)))/h",
+    "rhs": "Abs(h)/h-4/(h+1)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Right-hand limit: for h>0, |h|/h = 1, and the limit of 1 - 4/(h+1) as h goes to 0 is -3",
+    "lhs": "limit(1-4/(h+1), h, 0)",
+    "rhs": "Integer(-3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Left-hand limit: for h<0, |h|/h = -1, and the limit of -1 - 4/(h+1) as h goes to 0 is -5",
+    "lhs": "limit(-1-4/(h+1), h, 0)",
+    "rhs": "Integer(-5)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The two side limits -3 and -5 are different (so a corner point)",
+    "lhs": "Integer(-3)",
+    "rhs": "Integer(-5)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac index count for M-DER-01 is 0 scored questions; not mentioned in the video."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 82,
+  "est_seconds": 36,
+  "declared_seconds": 37,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Rate of change of f(x)=|x|+4/(x+1) at 0 equals |h|/h - 4/(h+1)",
+    "lhs": "(Abs(h)+4/(h+1)-(Abs(0)+4/(0+1)))/h",
+    "rhs": "Abs(h)/h-4/(h+1)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(h - 4 + 4/(h + 1))/h",
+     "rhs": "1 - 4/(h + 1)"
+    }
+   },
+   {
+    "claim_en": "Right-hand limit: for h>0, |h|/h = 1, and the limit of 1 - 4/(h+1) as h goes to 0 is -3",
+    "lhs": "limit(1-4/(h+1), h, 0)",
+    "rhs": "Integer(-3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-3",
+     "rhs": "-3"
+    }
+   },
+   {
+    "claim_en": "Left-hand limit: for h<0, |h|/h = -1, and the limit of -1 - 4/(h+1) as h goes to 0 is -5",
+    "lhs": "limit(-1-4/(h+1), h, 0)",
+    "rhs": "Integer(-5)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-5",
+     "rhs": "-5"
+    }
+   },
+   {
+    "claim_en": "The two side limits -3 and -5 are different (so a corner point)",
+    "lhs": "Integer(-3)",
+    "rhs": "Integer(-5)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 2)",
+     "lhs": "-3",
+     "rhs": "-5"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3347,
+  "output_tokens": 10948,
+  "output_tokens_details": {
+   "thinking_tokens": 7885
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.058739,
+ "batch_price": true
+}

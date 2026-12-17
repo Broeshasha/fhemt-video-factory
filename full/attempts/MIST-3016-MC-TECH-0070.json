@@ -1,0 +1,389 @@
+{
+ "id": "MIST-3016-MC-TECH-0070",
+ "job": {
+  "id": "MIST-3016-MC-TECH-0070",
+  "kind": "mistake",
+  "subject": "tech",
+  "batch": "tm/civ_ch01",
+  "module": "3016",
+  "chapter": "chapter_01",
+  "also_modules": [],
+  "misconception": "MC-TECH-0070",
+  "quiz_options_using_it": 7,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: مركز الثقل ليس دائما في المنتصف",
+   "en": "Common mistake: the centroid is not always at mid-depth"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "Y_G = \\frac{h}{2}"
+    },
+    {
+     "name": "to",
+     "value": "Y_G = \\frac{\\sum (A_i \\cdot y_i)}{\\sum A_i}"
+    },
+    {
+     "name": "accent",
+     "value": "\\sum (A_i \\cdot y_i)"
+    }
+   ],
+   "voice_ar": "هَلْ مَرْكَزُ الثِّقَلِ دَائِمًا فِي مُنْتَصَفِ الِارْتِفَاعِ؟",
+   "voice_en": "Is the centroid always at mid-depth?",
+   "caption_ar": "هل G دائما في المنتصف؟",
+   "caption_en": "Is G always in the middle?",
+   "source_ids": [
+    "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-02",
+    "tm/brain/misconceptions/tech.json#MC-TECH-0070"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "G دائما في منتصف الارتفاع"
+     },
+     {
+      "name": "right",
+      "value": "G في المنتصف فقط إذا كان المقطع متناظرا أفقيا"
+     },
+     {
+      "name": "cross_out",
+      "value": "دائما"
+     },
+     {
+      "name": "fix",
+      "value": "فقط إذا كان المقطع متناظرا أفقيا"
+     }
+    ],
+    "voice_ar": "الْخَطَأُ الشَّائِعُ: أَنْ نَظُنَّ أَنَّ جِي دَائِمًا فِي مُنْتَصَفِ الِارْتِفَاعِ. الصَّوَابُ: فَقَطْ إِذَا كَانَ الْمَقْطَعُ مُتَنَاظِرًا أُفُقِيًّا.",
+    "voice_en": "The common mistake: thinking G is always at mid-depth. The right version: only if the section is symmetric about a horizontal axis.",
+    "caption_ar": "خطأ شائع وتصحيحه",
+    "caption_en": "A common mistake and its fix",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0070"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "محور التناظر || يحمل G || المنتصف ليس دائما"
+     },
+     {
+      "name": "accent",
+      "value": "يحمل G"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "السَّبَبُ: مِحْوَرُ التَّنَاظُرِ يَحْمِلُ جِي. وَإِذَا غَابَ التَّنَاظُرُ الْأُفُقِيُّ، فَلَا نَفْتَرِضُ الْمُنْتَصَفَ.",
+    "voice_en": "The reason: an axis of symmetry carries G. If horizontal symmetry is missing, we do not assume the middle.",
+    "caption_ar": "محور التناظر يحمل G",
+    "caption_en": "An axis of symmetry carries G",
+    "source_ids": [
+     "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-02",
+     "tm/brain/misconceptions/tech.json#MC-TECH-0070"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "Y_G = \\frac{\\sum A_i y_i}{\\sum A_i}"
+     },
+     {
+      "name": "to",
+      "value": "Y_G = \\frac{48 \\times 14 + 48 \\times 6}{96}"
+     },
+     {
+      "name": "accent",
+      "value": "48 \\times 14 + 48 \\times 6"
+     }
+    ],
+    "voice_ar": "الْعِلَاجُ: نَحْسُبُ. فِي مَقْطَعِ تِي، الْمِسَاحَتَانِ ثَمَانِيَةٌ وَأَرْبَعُونَ وَثَمَانِيَةٌ وَأَرْبَعُونَ، وَالْمَسَافَتَانِ أَرْبَعَةَ عَشَرَ وَسِتَّةٌ.",
+    "voice_en": "The fix: we calculate. In the T-section, the areas are 48 and 48, and the distances are 14 and 6.",
+    "caption_ar": "قسّموا المقطع ثم احسبوا",
+    "caption_en": "Split the section, then calculate",
+    "source_ids": [
+     "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-02"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "النتيجة || YG = 10 cm"
+     },
+     {
+      "name": "accent",
+      "value": "YG = 10 cm"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "وَالنَّاتِجُ: إِيغْرِيك جِي يُسَاوِي عَشَرَةَ سَنْتِيمِتْرَاتٍ. لَا نَفْتَرِضُ الْمُنْتَصَفَ، بَلْ نَحْسُبُ.",
+    "voice_en": "The result: YG equals 10 centimetres. We do not assume the middle, we calculate.",
+    "caption_ar": "YG = 10 cm",
+    "caption_en": "YG = 10 cm",
+    "source_ids": [
+     "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-02"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا للمزيد من الأخطاء الشائعة"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِلْمَزِيدِ مِنَ الْأَخْطَاءِ الشَّائِعَةِ.",
+   "voice_en": "Follow Fhemt for more common mistakes.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-02",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0070"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Worked example: YG = (48x14 + 48x6)/96 = 10",
+    "lhs": "(48*14+48*6)/96",
+    "rhs": "10",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Flange area A1 = 12 x 4 = 48",
+    "lhs": "12*4",
+    "rhs": "48",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Web area A2 = 4 x 12 = 48",
+    "lhs": "4*12",
+    "rhs": "48",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Total area 48 + 48 = 96",
+    "lhs": "48+48",
+    "rhs": "96",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "y1 = web depth 12 + half the flange depth 4/2 = 14",
+    "lhs": "12+Rational(4,2)",
+    "rhs": "14",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "y2 = half the web depth 12/2 = 6",
+    "lhs": "Rational(12,2)",
+    "rhs": "6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version: mid-depth of the T-section ((12+4)/2) is NOT YG = 10",
+    "lhs": "Rational(12+4,2)",
+    "rhs": "10",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The total depth of the T-section (12 + 4) is derived from the pack's worked example and is used only in a math check, not shown or spoken."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 67,
+  "est_seconds": 29,
+  "declared_seconds": 37,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Worked example: YG = (48x14 + 48x6)/96 = 10",
+    "lhs": "(48*14+48*6)/96",
+    "rhs": "10",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "10",
+     "rhs": "10"
+    }
+   },
+   {
+    "claim_en": "Flange area A1 = 12 x 4 = 48",
+    "lhs": "12*4",
+    "rhs": "48",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "48",
+     "rhs": "48"
+    }
+   },
+   {
+    "claim_en": "Web area A2 = 4 x 12 = 48",
+    "lhs": "4*12",
+    "rhs": "48",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "48",
+     "rhs": "48"
+    }
+   },
+   {
+    "claim_en": "Total area 48 + 48 = 96",
+    "lhs": "48+48",
+    "rhs": "96",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "96",
+     "rhs": "96"
+    }
+   },
+   {
+    "claim_en": "y1 = web depth 12 + half the flange depth 4/2 = 14",
+    "lhs": "12+Rational(4,2)",
+    "rhs": "14",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "14",
+     "rhs": "14"
+    }
+   },
+   {
+    "claim_en": "y2 = half the web depth 12/2 = 6",
+    "lhs": "Rational(12,2)",
+    "rhs": "6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "6",
+     "rhs": "6"
+    }
+   },
+   {
+    "claim_en": "Wrong version: mid-depth of the T-section ((12+4)/2) is NOT YG = 10",
+    "lhs": "Rational(12+4,2)",
+    "rhs": "10",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 2)",
+     "lhs": "8",
+     "rhs": "10"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2792,
+  "output_tokens": 7375,
+  "output_tokens_details": {
+   "thinking_tokens": 4590
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.040319,
+ "batch_price": true,
+ "fails": []
+}

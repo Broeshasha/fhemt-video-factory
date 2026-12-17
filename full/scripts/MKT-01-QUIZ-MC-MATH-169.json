@@ -1,0 +1,241 @@
+{
+ "id": "MKT-01-QUIZ-MC-MATH-169",
+ "job": {
+  "id": "MKT-01-QUIZ-MC-MATH-169",
+  "kind": "mkt_quiz",
+  "subject": "math",
+  "batch": "v2/math_ch05",
+  "module": "3004",
+  "chapter": "chapter_05",
+  "misconception": "MC-MATH-169",
+  "styles": [
+   "quiz",
+   "kinetic",
+   "big_numbers"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   15,
+   45
+  ]
+ },
+ "model": "claude-code (written in session, no API)",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "نهاية qⁿ في خمس ثوان",
+   "en": "The limit of qⁿ in five seconds"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "quiz",
+   "kinetic",
+   "big_numbers"
+  ],
+  "hook": {
+   "seconds": 6,
+   "template": "quiz.countdown",
+   "params": [
+    {
+     "name": "question",
+     "value": "lim (−1/3)ⁿ = ?"
+    },
+    {
+     "name": "option_a",
+     "value": "0"
+    },
+    {
+     "name": "option_b",
+     "value": "+∞"
+    },
+    {
+     "name": "option_c",
+     "value": "غير موجودة"
+    },
+    {
+     "name": "correct",
+     "value": "a"
+    },
+    {
+     "name": "timer_s",
+     "value": "5"
+    }
+   ],
+   "voice_ar": "هَلْ تُحِبُّونَ لَحْظَةَ الفَهْمِ؟ جَرِّبُوا مَعَنَا: مَا نِهَايَةُ نَاقِصِ ثُلُثٍ أُسُّ إِنْ؟",
+   "voice_en": "Do you love the moment it clicks? Try with us: what is the limit of minus one third to the power n?",
+   "caption_ar": "ما نهاية هذه المتتالية؟",
+   "caption_en": "What is the limit of this sequence?",
+   "source_ids": [
+    "v2/out/3004/chapter_05/extras.json#q_013",
+    "v2/brain/misconceptions/math.json#MC-MATH-169"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "quiz.reveal",
+    "params": [
+     {
+      "name": "correct",
+      "value": "a"
+     },
+     {
+      "name": "why",
+      "value": "−1 < −1/3 < 1 إذن (−1/3)ⁿ → 0"
+     }
+    ],
+    "voice_ar": "الجَوَابُ: صِفْرٌ. لِأَنَّ نَاقِصَ ثُلُثٍ مَحْصُورٌ بَيْنَ نَاقِصِ وَاحِدٍ وَوَاحِدٍ.",
+    "voice_en": "The answer: zero. Because minus one third lies between minus one and one.",
+    "caption_ar": "الجواب: صفر",
+    "caption_en": "The answer: zero",
+    "source_ids": [
+     "v2/out/3004/chapter_05/extras.json#q_013",
+     "v2/brain/misconceptions/math.json#MC-MATH-169"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "−1 < q < 1 : qⁿ → 0 || q > 1 : qⁿ → +∞ || q ≤ −1 : لا نهاية"
+     },
+     {
+      "name": "accent",
+      "value": "−1 < q < 1 : qⁿ → 0"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "القَاعِدَةُ: حَدِّدُوا مَوْضِعَ العَدَدِ بِالنِّسْبَةِ إِلَى نَاقِصِ وَاحِدٍ وَوَاحِدٍ أَوَّلًا. وَالظَّنُّ بِأَنَّ النِّهَايَةَ غَيْرُ مَوْجُودَةٍ هُنَا فَخٌّ كَلَاسِيكِيٌّ.",
+    "voice_en": "The rule: first place the number with respect to minus one and one. Thinking the limit does not exist here is a classic trap.",
+    "caption_ar": "حددوا موضع q أولا",
+    "caption_en": "Place q first",
+    "source_ids": [
+     "v2/brain/math_ch05.json#skill_cards/M-SEQ-06",
+     "v2/brain/misconceptions/math.json#MC-MATH-169"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "big_numbers.count_up",
+    "params": [
+     {
+      "name": "value",
+      "value": "33"
+     },
+     {
+      "name": "label",
+      "value": "سؤالا منقطا في فهرسنا للبكالوريا"
+     }
+    ],
+    "voice_ar": "ثَلَاثَةٌ وَثَلَاثُونَ سُؤَالًا مُنَقَّطًا فِي فِهْرِسِنَا لِمَوَاضِيعِ البَكَالُورْيَا الحَقِيقِيَّةِ، مِنْ أَلْفَيْنِ وَثَمَانِيَةٍ إِلَى أَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ، تَسْتَعْمِلُ هَذِهِ المَهَارَةَ.",
+    "voice_en": "Thirty-three scored questions in our index of real bac papers, 2008 to 2026, use this skill.",
+    "caption_ar": "33 سؤالا في فهرسنا",
+    "caption_en": "33 questions in our index",
+    "source_ids": [
+     "v2/brain/math/bac_steps.json#3004/count/M-SEQ-06"
+    ]
+   },
+   {
+    "seconds": 4,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "افهموا القاعدة || وحلوا بهدوء"
+     },
+     {
+      "name": "accent",
+      "value": "وحلوا بهدوء"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "وَحِينَ تَفْهَمُونَ القَاعِدَةَ، تَحُلُّونَ بِهُدُوءٍ وَثِقَةٍ.",
+    "voice_en": "And once you understand the rule, you solve calmly and with confidence.",
+    "caption_ar": "افهموا ثم حلوا بهدوء",
+    "caption_en": "Understand, then solve calmly",
+    "source_ids": [
+     "v2/brain/math_ch05.json#skill_cards/M-SEQ-06"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "google_play"
+    },
+    {
+     "name": "line",
+     "value": "تدربوا على أسئلة مثلها في فهمت"
+    }
+   ],
+   "voice_ar": "تَدَرَّبُوا عَلَى أَسْئِلَةٍ مِثْلِهَا فِي تَطْبِيقِ فْهِمْتْ، عَلَى جُوجُل بْلَاي.",
+   "voice_en": "Practise questions like this in the Fhemt app, on Google Play.",
+   "caption_ar": "تدربوا في فهمت",
+   "caption_en": "Practise in Fhemt",
+   "source_ids": [
+    "v2/brain/math_ch05.json#skill_cards/M-SEQ-06"
+   ]
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_05/extras.json#q_013",
+   "v2/brain/misconceptions/math.json#MC-MATH-169",
+   "v2/brain/math_ch05.json#skill_cards/M-SEQ-06",
+   "v2/brain/math/bac_steps.json#3004/count/M-SEQ-06"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The limit of (-1/3)^n is 0",
+    "lhs": "limit((-Rational(1,3))**n, n, oo)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 75,
+  "est_seconds": 33,
+  "declared_seconds": 36,
+  "styles_used": [
+   "big_numbers",
+   "kinetic",
+   "quiz"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The limit of (-1/3)^n is 0",
+    "lhs": "limit((-Rational(1,3))**n, n, oo)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   }
+  ]
+ },
+ "usage": {},
+ "cost_usd": 0.0,
+ "batch_price": false
+}

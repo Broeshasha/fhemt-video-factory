@@ -1,0 +1,554 @@
+{
+ "id": "CH-3004-08",
+ "job": {
+  "id": "CH-3004-08",
+  "kind": "chapter",
+  "subject": "math",
+  "batch": "v2/math_cplx",
+  "module": "3004",
+  "chapter": "chapter_08",
+  "also_modules": [
+   "3014"
+  ],
+  "example_skill": "M-CPLX-07",
+  "styles": [
+   "big_numbers",
+   "whiteboard",
+   "math_motion"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   120
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "الأعداد المركبة في دقيقتين",
+   "en": "Complex numbers in 2 minutes"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "big_numbers",
+   "whiteboard",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4.5,
+   "template": "big_numbers.count_up",
+   "params": [
+    {
+     "name": "value",
+     "value": "41"
+    },
+    {
+     "name": "label",
+     "value": "سؤالا منقطا عن الشكل الأسي"
+    }
+   ],
+   "voice_ar": "وَاحِدٌ وَأَرْبَعُونَ سُؤَالًا مُنَقَّطًا فِي فَهْرَسِنَا عَنِ الشَّكْلِ الأُسِّيِّ!",
+   "voice_en": "Forty-one scored questions in our index on the exponential form!",
+   "caption_ar": "41 سؤالا في فهرسنا",
+   "caption_en": "41 questions in our index",
+   "source_ids": [
+    "v2/brain/math/bac_steps.json#3004/count/M-CPLX-07"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7.5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "z = x + iy مع i² = −1"
+     },
+     {
+      "name": "highlight",
+      "value": "i² = −1"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "نَبْدَأُ بِالشَّكْلِ الجَبْرِيِّ: العَدَدُ المُرَكَّبُ لَهُ جُزْءٌ حَقِيقِيٌّ وَجُزْءٌ تَخَيُّلِيٌّ، وَمُرَبَّعُ الوَحْدَةِ التَّخَيُّلِيَّةِ يُسَاوِي نَاقِصَ وَاحِدٍ.",
+    "voice_en": "We start with the algebraic form: a complex number has a real part and an imaginary part, and the square of the imaginary unit equals minus one.",
+    "caption_ar": "الشكل الجبري",
+    "caption_en": "Algebraic form",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "z\\overline{z}"
+     },
+     {
+      "name": "to",
+      "value": "|z|^2"
+     },
+     {
+      "name": "accent",
+      "value": "|z|^2"
+     }
+    ],
+    "voice_ar": "ثُمَّ المُرَافِقُ وَالطُّوِيلَةُ: الطُّوِيلَةُ جَذْرُ مَجْمُوعِ مُرَبَّعَيِ الجُزْأَيْنِ، وَجُدَاءُ العَدَدِ فِي مُرَافِقِهِ يُسَاوِي مُرَبَّعَ طُوِيلَتِهِ.",
+    "voice_en": "Then the conjugate and the modulus: the modulus is the square root of the sum of the squares of the two parts, and a number times its conjugate equals the square of its modulus.",
+    "caption_ar": "المرافق والطويلة",
+    "caption_en": "Conjugate and modulus",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-02"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "Δ < 0 : حلان مترافقان"
+     },
+     {
+      "name": "highlight",
+      "value": "حلان مترافقان"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "ثُمَّ الجَذْرَانِ التَّرْبِيعِيَّانِ وَكَثِيرَاتُ الحُدُودِ وَالمُعَادَلَاتُ: بِمُعَامِلَاتٍ حَقِيقِيَّةٍ وَمُمَيِّزٍ سَالِبٍ، نَجِدُ حَلَّيْنِ مُتَرَافِقَيْنِ.",
+    "voice_en": "Then square roots, polynomials and equations: with real coefficients and a negative discriminant, we find two conjugate solutions.",
+    "caption_ar": "المعادلات في ℂ",
+    "caption_en": "Equations in ℂ",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-03",
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-04",
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-05"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "(re^{i\\theta})^n"
+     },
+     {
+      "name": "to",
+      "value": "r^n e^{in\\theta}"
+     },
+     {
+      "name": "accent",
+      "value": "e^{in\\theta}"
+     }
+    ],
+    "voice_ar": "وَالعُمْدَةُ وَالشَّكْلُ الأُسِّيُّ: بِقَاعِدَةِ مُوَافِرَ نَرْفَعُ الطُّوِيلَةَ إِلَى القُوَّةِ، وَنَضْرِبُ العُمْدَةَ فِي الأُسِّ.",
+    "voice_en": "The argument and the exponential form: with De Moivre's rule we raise the modulus to the power and multiply the argument by the exponent.",
+    "caption_ar": "قاعدة موافر",
+    "caption_en": "De Moivre's rule",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-06",
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-07"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "1 + i = √2 e^{iπ/4}"
+     },
+     {
+      "name": "highlight",
+      "value": "√2 e^{iπ/4}"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: نَحْسُبُ وَاحِدًا زَائِدَ الوَحْدَةِ التَّخَيُّلِيَّةِ أُسَّ سِتَّةٍ. طُوِيلَتُهُ جَذْرُ اثْنَيْنِ، وَعُمْدَتُهُ بِي عَلَى أَرْبَعَةٍ.",
+    "voice_en": "Example: we compute one plus the imaginary unit to the power six. Its modulus is the square root of two, and its argument is pi over four.",
+    "caption_ar": "مثال: (1 + i)⁶",
+    "caption_en": "Example: (1 + i)⁶",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-07"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "(1+i)^6"
+     },
+     {
+      "name": "to",
+      "value": "8e^{i3\\pi/2} = -8i"
+     },
+     {
+      "name": "accent",
+      "value": "-8i"
+     }
+    ],
+    "voice_ar": "جَذْرُ اثْنَيْنِ أُسَّ سِتَّةٍ يُسَاوِي ثَمَانِيَةً، وَالعُمْدَةُ ثَلَاثَةُ بِي عَلَى اثْنَيْنِ. فَالنَّاتِجُ نَاقِصُ ثَمَانِيَةٍ فِي الوَحْدَةِ التَّخَيُّلِيَّةِ.",
+    "voice_en": "The square root of two to the power six is eight, and the argument is three pi over two. So the result is minus eight times the imaginary unit.",
+    "caption_ar": "النتيجة: −8i",
+    "caption_en": "Result: −8i",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-07"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "big_numbers.growing_bars",
+    "params": [
+     {
+      "name": "bars",
+      "value": "الشكل الأسي=41 || التفسير الهندسي=33 || المعادلات=29"
+     }
+    ],
+    "voice_ar": "فِي فَهْرَسِنَا لِأَوْرَاقِ البَكَالُورْيَا، مِنْ أَلْفَيْنِ وَثَمَانِيَةٍ إِلَى أَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ: وَاحِدٌ وَأَرْبَعُونَ سُؤَالًا مُنَقَّطًا فِي الشَّكْلِ الأُسِّيِّ.",
+    "voice_en": "In our index of bac papers, from 2008 to 2026: forty-one scored questions on the exponential form.",
+    "caption_ar": "أسئلة منقطة في فهرس البكالوريا",
+    "caption_en": "Scored questions in the bac index",
+    "source_ids": [
+     "v2/brain/math/bac_steps.json#3004/count/M-CPLX-07",
+     "v2/brain/math/bac_steps.json#3004/count/M-CPLX-08",
+     "v2/brain/math/bac_steps.json#3004/count/M-CPLX-04"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3004/chapter_08/svg/fig_07_right_isosceles.svg"
+     },
+     {
+      "name": "caption",
+      "value": "التفسير الهندسي"
+     }
+    ],
+    "voice_ar": "وَفِي الهَنْدَسَةِ: نِسْبَةُ الفَرْقَيْنِ تُخْبِرُنَا عَنِ الِاسْتِقَامِيَّةِ وَالزَّاوِيَةِ القَائِمَةِ. ثُمَّ المَجْمُوعَاتُ وَالمُرَجَّحُ، وَمِنْهُ المُنْتَصَفُ وَمَرْكَزُ الثِّقَلِ.",
+    "voice_en": "In geometry: the ratio of differences tells us about collinearity and the right angle. Then point sets and the barycentre, which gives the midpoint and the centroid.",
+    "caption_ar": "التفسير الهندسي",
+    "caption_en": "Geometric meaning",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-08",
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-09",
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-10"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَابِعُونَا لِمَزِيدٍ مِنَ الفُصُولِ فِي دَقِيقَتَيْنِ مَعَ فْهِمْتْ.",
+   "voice_en": "Follow us for more chapters in two minutes with Fhemt.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_08/source.json#chapter.title",
+   "v2/brain/math_cplx.json#skill_cards/M-CPLX-01",
+   "v2/brain/math_cplx.json#skill_cards/M-CPLX-02",
+   "v2/brain/math_cplx.json#skill_cards/M-CPLX-03",
+   "v2/brain/math_cplx.json#skill_cards/M-CPLX-04",
+   "v2/brain/math_cplx.json#skill_cards/M-CPLX-05",
+   "v2/brain/math_cplx.json#skill_cards/M-CPLX-06",
+   "v2/brain/math_cplx.json#skill_cards/M-CPLX-07",
+   "v2/brain/math_cplx.json#skill_cards/M-CPLX-08",
+   "v2/brain/math_cplx.json#skill_cards/M-CPLX-09",
+   "v2/brain/math_cplx.json#skill_cards/M-CPLX-10",
+   "v2/brain/math/bac_steps.json#3004/count/M-CPLX-07",
+   "v2/brain/math/bac_steps.json#3004/count/M-CPLX-08",
+   "v2/brain/math/bac_steps.json#3004/count/M-CPLX-04"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The square of the modulus sqrt(x²+y²) equals x²+y²",
+    "lhs": "sqrt(x**2+y**2)**2",
+    "rhs": "x**2+y**2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "z times its conjugate: the real part x·x − y·(−y) equals x²+y² (imaginary part cancels)",
+    "lhs": "x*x-(y)*(-y)",
+    "rhs": "x**2+y**2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Power rule behind De Moivre: (r e^t)^n = r^n e^(nt) (real analogue of the modulus and exponent pattern)",
+    "lhs": "(r*exp(t))**n",
+    "rhs": "r**n*exp(n*t)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Modulus of 1 + i is sqrt(2)",
+    "lhs": "sqrt(1**2+1**2)",
+    "rhs": "sqrt(2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Real part of sqrt(2) e^{iπ/4} is 1",
+    "lhs": "sqrt(2)*cos(pi/4)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Imaginary part of sqrt(2) e^{iπ/4} is 1",
+    "lhs": "sqrt(2)*sin(pi/4)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(sqrt(2))^6 = 8",
+    "lhs": "sqrt(2)**6",
+    "rhs": "8",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "6π/4 = 3π/2",
+    "lhs": "6*pi/4",
+    "rhs": "3*pi/2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Real part of 8e^{i3π/2} is 0",
+    "lhs": "8*cos(3*pi/2)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Imaginary part of 8e^{i3π/2} is −8, so the result is −8i",
+    "lhs": "8*sin(3*pi/2)",
+    "rhs": "-8",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "How the imaginary unit i is read aloud is not in the pronunciation file, so the voice says 'the imaginary unit' instead.",
+   "The Δ < 0 line is shown as a statement from the skill card (real coefficients); it has no sympy check because it is not a numeric identity.",
+   "The real bac item (2009, Subject 1, Exercise 2, Question 3a) is in the pack but was not used in this chapter video."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 140,
+  "est_seconds": 61,
+  "declared_seconds": 68,
+  "styles_used": [
+   "big_numbers",
+   "math_motion",
+   "whiteboard"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The square of the modulus sqrt(x²+y²) equals x²+y²",
+    "lhs": "sqrt(x**2+y**2)**2",
+    "rhs": "x**2+y**2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "x**2 + y**2",
+     "rhs": "x**2 + y**2"
+    }
+   },
+   {
+    "claim_en": "z times its conjugate: the real part x·x − y·(−y) equals x²+y² (imaginary part cancels)",
+    "lhs": "x*x-(y)*(-y)",
+    "rhs": "x**2+y**2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "x**2 + y**2",
+     "rhs": "x**2 + y**2"
+    }
+   },
+   {
+    "claim_en": "Power rule behind De Moivre: (r e^t)^n = r^n e^(nt) (real analogue of the modulus and exponent pattern)",
+    "lhs": "(r*exp(t))**n",
+    "rhs": "r**n*exp(n*t)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(r*exp(t))**n",
+     "rhs": "r**n*exp(n*t)"
+    }
+   },
+   {
+    "claim_en": "Modulus of 1 + i is sqrt(2)",
+    "lhs": "sqrt(1**2+1**2)",
+    "rhs": "sqrt(2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "sqrt(2)",
+     "rhs": "sqrt(2)"
+    }
+   },
+   {
+    "claim_en": "Real part of sqrt(2) e^{iπ/4} is 1",
+    "lhs": "sqrt(2)*cos(pi/4)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "Imaginary part of sqrt(2) e^{iπ/4} is 1",
+    "lhs": "sqrt(2)*sin(pi/4)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "(sqrt(2))^6 = 8",
+    "lhs": "sqrt(2)**6",
+    "rhs": "8",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "8",
+     "rhs": "8"
+    }
+   },
+   {
+    "claim_en": "6π/4 = 3π/2",
+    "lhs": "6*pi/4",
+    "rhs": "3*pi/2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3*pi/2",
+     "rhs": "3*pi/2"
+    }
+   },
+   {
+    "claim_en": "Real part of 8e^{i3π/2} is 0",
+    "lhs": "8*cos(3*pi/2)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "Imaginary part of 8e^{i3π/2} is −8, so the result is −8i",
+    "lhs": "8*sin(3*pi/2)",
+    "rhs": "-8",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-8",
+     "rhs": "-8"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 8139,
+  "output_tokens": 20846,
+  "output_tokens_details": {
+   "thinking_tokens": 15675
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.113021,
+ "batch_price": true
+}

@@ -1,0 +1,597 @@
+{
+ "id": "KEY-3004-M-DER-04",
+ "job": {
+  "id": "KEY-3004-M-DER-04",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch01",
+  "module": "3004",
+  "chapter": "chapter_01",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-DER-04",
+  "bac_count": 4,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "مشتق دالة مركبة: لا تنسوا u′",
+   "en": "Composite derivative: don't forget u′"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "(f(u))′ = f′(u)"
+    },
+    {
+     "name": "right",
+     "value": "(f(u))′ = u′ × f′(u)"
+    },
+    {
+     "name": "cross_out",
+     "value": "f′(u)"
+    },
+    {
+     "name": "fix",
+     "value": "u′ × f′(u)"
+    }
+   ],
+   "voice_ar": "هَلْ تَنْسَوْنَ مُشْتَقَّ الدَّاخِلِ؟ إِنَّهُ فَخٌّ كَلَاسِيكِيٌّ.",
+   "voice_en": "Do you forget the derivative of the inside? It is a classic trap.",
+   "caption_ar": "فخ كلاسيكي: نسيان u′",
+   "caption_en": "A classic trap: forgetting u′",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-083",
+    "v2/brain/math_ch01.json#skill_cards/M-DER-04"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "(f(u))'"
+     },
+     {
+      "name": "to",
+      "value": "u' \\times f'(u)"
+     },
+     {
+      "name": "accent",
+      "value": "u'"
+     }
+    ],
+    "voice_ar": "القَاعِدَةُ: مُشْتَقُّ إِفْ مِنْ يُو يُسَاوِي يُو بْرِيم ضَرْبَ إِفْ بْرِيم مِنْ يُو. لَا تَنْسَوْا يُو بْرِيم!",
+    "voice_en": "The rule: the derivative of f of u equals u prime times f prime of u. Don't forget u prime!",
+    "caption_ar": "لا تنسوا u′",
+    "caption_en": "Don't forget u′",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-DER-04"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "(√u)′ = 1/(2√u)"
+     },
+     {
+      "name": "right",
+      "value": "(√u)′ = u′/(2√u)"
+     },
+     {
+      "name": "cross_out",
+      "value": "1/(2√u)"
+     },
+     {
+      "name": "fix",
+      "value": "u′/(2√u)"
+     }
+    ],
+    "voice_ar": "وَفِي الجَذْرِ: مُشْتَقُّ جَذْرِ يُو يُسَاوِي يُو بْرِيم عَلَى اثْنَيْنِ ضَرْبِ جَذْرِ يُو. لَا تَنْسَوْا يُو بْرِيم، وَلَا العَدَدَ اثْنَيْنِ.",
+    "voice_en": "And for the square root: the derivative of the root of u equals u prime over two times the root of u. Don't forget u prime, nor the number two.",
+    "caption_ar": "في الجذر: u′ والعدد 2",
+    "caption_en": "In the root: u′ and the number 2",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-085",
+     "v2/brain/math_ch01.json#skill_cards/M-DER-04"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "h(x) = \\sqrt{x^2 + 1}"
+     },
+     {
+      "name": "to",
+      "value": "h'(x) = \\frac{2x}{2\\sqrt{x^2 + 1}}"
+     },
+     {
+      "name": "accent",
+      "value": "2x"
+     }
+    ],
+    "voice_ar": "لِنُطَبِّقْ عَلَى جَذْرِ إِكْس تَرْبِيع زَائِدٍ وَاحِدٍ. الدَّاخِلُ يُو يُسَاوِي إِكْس تَرْبِيع زَائِدٍ وَاحِدٍ، وَيُو بْرِيم هُوَ اثْنَانِ إِكْس.",
+    "voice_en": "Let's apply it to the square root of x squared plus one. The inside u equals x squared plus one, and u prime is two x.",
+    "caption_ar": "u = x² + 1 و u′ = 2x",
+    "caption_en": "u = x² + 1 and u′ = 2x",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-DER-04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\frac{2x}{2\\sqrt{x^2 + 1}}"
+     },
+     {
+      "name": "cancel",
+      "value": "2 || 2"
+     },
+     {
+      "name": "result",
+      "value": "\\frac{x}{\\sqrt{x^2 + 1}}"
+     }
+    ],
+    "voice_ar": "نَكْتُبُ: اثْنَانِ إِكْس عَلَى اثْنَيْنِ ضَرْبِ الجَذْرِ، ثُمَّ نَحْذِفُ اثْنَيْنِ. فَالنَّاتِجُ إِكْس عَلَى جَذْرِ إِكْس تَرْبِيع زَائِدٍ وَاحِدٍ.",
+    "voice_en": "We write: two x over two times the root, then we remove the two. So the result is x over the root of x squared plus one.",
+    "caption_ar": "نحذف 2 من البسط والمقام",
+    "caption_en": "Remove the 2 from top and bottom",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-DER-04"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2022 - علوم تجريبية"
+     },
+     {
+      "name": "question",
+      "value": "f(x) = (1/2)e^{−2x} − (9/2)e^{−x} − 2x + 4 . اكتب معادلة لـ (T) مماس (C_f) في النقطة ذات الفاصلة 0"
+     }
+    ],
+    "voice_ar": "وَالآنَ سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا أَلْفَيْنِ وَاثْنَيْنِ وَعِشْرِينَ: اُكْتُبُوا مُعَادَلَةَ المُمَاسِّ عِنْدَ الفَاصِلَةِ صِفْر.",
+    "voice_en": "Now a real question from the 2022 bac: write the equation of the tangent at abscissa zero.",
+    "caption_ar": "سؤال حقيقي من البكالوريا 2022",
+    "caption_en": "A real question from the 2022 bac",
+    "source_ids": [
+     "v2/out/3004/chapter_01/practice.json#p_06"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "التمرين 4 - السؤال 4"
+     },
+     {
+      "name": "points",
+      "value": "0.75"
+     }
+    ],
+    "voice_ar": "السُّؤَالُ مُنَقَّطٌ بِصِفْر فَاصِل خَمْسَةٍ وَسَبْعِينَ. نَحْتَاجُ إِلَى إِفْ مِنْ صِفْر، وَإِفْ بْرِيم مِنْ صِفْر.",
+    "voice_en": "The question is worth 0.75. We need f of zero and f prime of zero.",
+    "caption_ar": "التمرين 4 - السؤال 4",
+    "caption_en": "Exercise 4 - Question 4",
+    "source_ids": [
+     "v2/out/3004/chapter_01/practice.json#p_06"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f'(0) = -1 + \\frac{9}{2} - 2"
+     },
+     {
+      "name": "to",
+      "value": "f'(0) = \\frac{3}{2}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{3}{2}"
+     }
+    ],
+    "voice_ar": "الحَدُّ الأَوَّلُ يُعْطِي سَالِبَ وَاحِدٍ، لِأَنَّ يُو بْرِيم هُوَ سَالِبُ اثْنَيْنِ. فَإِفْ بْرِيم مِنْ صِفْر يُسَاوِي ثَلَاثَةً عَلَى اثْنَيْنِ.",
+    "voice_en": "The first term gives minus one, because u prime is minus two. So f prime of zero equals three over two.",
+    "caption_ar": "f′(0) = 3/2",
+    "caption_en": "f′(0) = 3/2",
+    "source_ids": [
+     "v2/out/3004/chapter_01/practice.json#p_06"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "y = \\frac{3}{2}(x - 0) + 0"
+     },
+     {
+      "name": "cancel",
+      "value": "- 0 || + 0"
+     },
+     {
+      "name": "result",
+      "value": "y = \\frac{3}{2}x"
+     }
+    ],
+    "voice_ar": "نَحْذِفُ الصِّفْرَيْنِ، فَيَبْقَى: إِيغْرِيك يُسَاوِي ثَلَاثَةً عَلَى اثْنَيْنِ، ضَرْبَ إِكْس.",
+    "voice_en": "We remove the two zeros, and we get: y equals three over two times x.",
+    "caption_ar": "(T): y = (3/2)x",
+    "caption_en": "(T): y = (3/2)x",
+    "source_ids": [
+     "v2/out/3004/chapter_01/practice.json#p_06"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/brain/math_ch01.json#skill_cards/M-DER-04",
+   "v2/brain/misconceptions/math.json#MC-MATH-083",
+   "v2/brain/misconceptions/math.json#MC-MATH-085",
+   "v2/out/3004/chapter_01/practice.json#p_06"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Chain rule for sin(u): (sin u)' = u' cos u",
+    "lhs": "diff(sin(u(x)), x)",
+    "rhs": "diff(u(x), x)*cos(u(x))",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version: forgetting the inner derivative gives cos(u), which is not the derivative of sin(u(x))",
+    "lhs": "diff(sin(u(x)), x)",
+    "rhs": "cos(u(x))",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(sqrt u)' = u'/(2 sqrt u)",
+    "lhs": "diff(sqrt(u(x)), x)",
+    "rhs": "diff(u(x), x)/(2*sqrt(u(x)))",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version: (sqrt u)' = 1/(2 sqrt u) (forgets u') is false",
+    "lhs": "diff(sqrt(u(x)), x)",
+    "rhs": "1/(2*sqrt(u(x)))",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "u' = 2x for u = x^2 + 1",
+    "lhs": "diff(x**2 + 1, x)",
+    "rhs": "2*x",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Derivative of sqrt(x^2+1) is 2x/(2 sqrt(x^2+1))",
+    "lhs": "diff(sqrt(x**2 + 1), x)",
+    "rhs": "2*x/(2*sqrt(x**2 + 1))",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2x/(2 sqrt(x^2+1)) simplifies to x/sqrt(x^2+1)",
+    "lhs": "2*x/(2*sqrt(x**2 + 1))",
+    "rhs": "x/sqrt(x**2 + 1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "f(0) = 1/2 - 9/2 + 4 = 0",
+    "lhs": "limit(Rational(1,2)*exp(-2*x) - Rational(9,2)*exp(-x) - 2*x + 4, x, 0)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The derivative of (1/2)e^(-2x) is -e^(-2x)",
+    "lhs": "diff(Rational(1,2)*exp(-2*x), x)",
+    "rhs": "-exp(-2*x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "f'(0) = 3/2 for the bac function",
+    "lhs": "limit(diff(Rational(1,2)*exp(-2*x) - Rational(9,2)*exp(-x) - 2*x + 4, x), x, 0)",
+    "rhs": "Rational(3,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "-1 + 9/2 - 2 = 3/2",
+    "lhs": "-1 + Rational(9,2) - 2",
+    "rhs": "Rational(3,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Tangent y = (3/2)(x - 0) + 0 simplifies to y = (3/2)x",
+    "lhs": "Rational(3,2)*(x - 0) + 0",
+    "rhs": "Rational(3,2)*x",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 146,
+  "est_seconds": 63,
+  "declared_seconds": 71,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Chain rule for sin(u): (sin u)' = u' cos u",
+    "lhs": "diff(sin(u(x)), x)",
+    "rhs": "diff(u(x), x)*cos(u(x))",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(2*x + 3)*cos(x**2 + 3*x + 1)",
+     "rhs": "(2*x + 3)*cos(x**2 + 3*x + 1)"
+    }
+   },
+   {
+    "claim_en": "Wrong version: forgetting the inner derivative gives cos(u), which is not the derivative of sin(u(x))",
+    "lhs": "diff(sin(u(x)), x)",
+    "rhs": "cos(u(x))",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "(2*x + 3)*cos(x**2 + 3*x + 1)",
+     "rhs": "cos(x**2 + 3*x + 1)"
+    }
+   },
+   {
+    "claim_en": "(sqrt u)' = u'/(2 sqrt u)",
+    "lhs": "diff(sqrt(u(x)), x)",
+    "rhs": "diff(u(x), x)/(2*sqrt(u(x)))",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(2*x + 3)/(2*sqrt(x**2 + 3*x + 1))",
+     "rhs": "(2*x + 3)/(2*sqrt(x**2 + 3*x + 1))"
+    }
+   },
+   {
+    "claim_en": "Wrong version: (sqrt u)' = 1/(2 sqrt u) (forgets u') is false",
+    "lhs": "diff(sqrt(u(x)), x)",
+    "rhs": "1/(2*sqrt(u(x)))",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "(2*x + 3)/(2*sqrt(x**2 + 3*x + 1))",
+     "rhs": "1/(2*sqrt(x**2 + 3*x + 1))"
+    }
+   },
+   {
+    "claim_en": "u' = 2x for u = x^2 + 1",
+    "lhs": "diff(x**2 + 1, x)",
+    "rhs": "2*x",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*x",
+     "rhs": "2*x"
+    }
+   },
+   {
+    "claim_en": "Derivative of sqrt(x^2+1) is 2x/(2 sqrt(x^2+1))",
+    "lhs": "diff(sqrt(x**2 + 1), x)",
+    "rhs": "2*x/(2*sqrt(x**2 + 1))",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "x/sqrt(x**2 + 1)",
+     "rhs": "x/sqrt(x**2 + 1)"
+    }
+   },
+   {
+    "claim_en": "2x/(2 sqrt(x^2+1)) simplifies to x/sqrt(x^2+1)",
+    "lhs": "2*x/(2*sqrt(x**2 + 1))",
+    "rhs": "x/sqrt(x**2 + 1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "x/sqrt(x**2 + 1)",
+     "rhs": "x/sqrt(x**2 + 1)"
+    }
+   },
+   {
+    "claim_en": "f(0) = 1/2 - 9/2 + 4 = 0",
+    "lhs": "limit(Rational(1,2)*exp(-2*x) - Rational(9,2)*exp(-x) - 2*x + 4, x, 0)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "The derivative of (1/2)e^(-2x) is -e^(-2x)",
+    "lhs": "diff(Rational(1,2)*exp(-2*x), x)",
+    "rhs": "-exp(-2*x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-exp(-2*x)",
+     "rhs": "-exp(-2*x)"
+    }
+   },
+   {
+    "claim_en": "f'(0) = 3/2 for the bac function",
+    "lhs": "limit(diff(Rational(1,2)*exp(-2*x) - Rational(9,2)*exp(-x) - 2*x + 4, x), x, 0)",
+    "rhs": "Rational(3,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3/2",
+     "rhs": "3/2"
+    }
+   },
+   {
+    "claim_en": "-1 + 9/2 - 2 = 3/2",
+    "lhs": "-1 + Rational(9,2) - 2",
+    "rhs": "Rational(3,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3/2",
+     "rhs": "3/2"
+    }
+   },
+   {
+    "claim_en": "Tangent y = (3/2)(x - 0) + 0 simplifies to y = (3/2)x",
+    "lhs": "Rational(3,2)*(x - 0) + 0",
+    "rhs": "Rational(3,2)*x",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3*x/2",
+     "rhs": "3*x/2"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4035,
+  "output_tokens": 14483,
+  "output_tokens_details": {
+   "thinking_tokens": 9604
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.077102,
+ "batch_price": true,
+ "fails": []
+}

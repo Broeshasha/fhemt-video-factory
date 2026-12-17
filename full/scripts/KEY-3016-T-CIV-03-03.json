@@ -1,0 +1,423 @@
+{
+ "id": "KEY-3016-T-CIV-03-03",
+ "job": {
+  "id": "KEY-3016-T-CIV-03-03",
+  "kind": "key_idea",
+  "subject": "tech",
+  "batch": "tm/civ_ch03",
+  "module": "3016",
+  "chapter": "chapter_03",
+  "also_modules": [],
+  "skill": "T-CIV-03-03",
+  "bac_count": 0,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "عزل العقد: كيف نجد جهد القضيب؟",
+   "en": "Method of joints: how do we find a bar's force?"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "40 + 0.6 \\cdot N_{AC} = 0"
+    },
+    {
+     "name": "to",
+     "value": "N_{AC} = -\\frac{40}{0.6}"
+    },
+    {
+     "name": "accent",
+     "value": "N_{AC}"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَجِدُ قُوَّةَ قَضِيبٍ فِي نِظَامٍ مُثَلَّثِيٍّ؟ لِنَرَ الطَّرِيقَةَ.",
+   "voice_en": "How do we find the force in a bar of a truss? Let's see the method.",
+   "caption_ar": "كيف نجد جهد القضيب؟",
+   "caption_en": "How do we find the bar force?",
+   "source_ids": [
+    "tm/brain/civ_ch03.json#skill_cards/T-CIV-03-03"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3016/chapter_03/svg/civ_ch03_joint.svg"
+     },
+     {
+      "name": "labels",
+      "value": "عقدة فيها مجهولان على الأكثر || كل جهد خارج من العقدة"
+     },
+     {
+      "name": "accent_label",
+      "value": "عقدة فيها مجهولان على الأكثر"
+     }
+    ],
+    "voice_ar": "بَعْدَ حِسَابِ رُدُودِ الأَفْعَالِ، نَبْدَأُ بِعُقْدَةٍ فِيهَا مَجْهُولَانِ عَلَى الأَكْثَرِ. ثُمَّ نَرْسُمُ كُلَّ جُهْدٍ خَارِجًا مِنَ العُقْدَةِ.",
+    "voice_en": "After computing the reactions, we start at a node with at most two unknowns. Then we draw every force leaving the node.",
+    "caption_ar": "نبدأ بعقدة فيها مجهولان",
+    "caption_en": "Start at a node with two unknowns",
+    "source_ids": [
+     "tm/brain/civ_ch03.json#skill_cards/T-CIV-03-03"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "40 + 0.6 \\cdot N_{AC} = 0"
+     },
+     {
+      "name": "term",
+      "value": "40"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "0.6 \\cdot N_{AC} = -40"
+     }
+    ],
+    "voice_ar": "نَكْتُبُ: أَرْبَعُونَ زَائِدٌ صِفْرٌ فَاصِلٌ سِتَّةٌ ضَرْبَ إِنْ أَ سِي يُسَاوِي صِفْرًا. نَنْقُلُ الأَرْبَعِينَ بِإِشَارَةٍ مُخَالِفَةٍ.",
+    "voice_en": "We write: 40 plus 0.6 times N_AC equals zero. We move the 40 across with the opposite sign.",
+    "caption_ar": "ننقل الحد بإشارة مخالفة",
+    "caption_en": "Move the term with opposite sign",
+    "source_ids": [
+     "tm/brain/civ_ch03.json#skill_cards/T-CIV-03-03"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "0.6 \\cdot N_{AC} = -40"
+     },
+     {
+      "name": "to",
+      "value": "N_{AC} = -66.67"
+     },
+     {
+      "name": "accent",
+      "value": "-66.67"
+     }
+    ],
+    "voice_ar": "نَقْسِمُ عَلَى صِفْرٍ فَاصِلٌ سِتَّةٌ، فَنَجِدُ إِنْ أَ سِي يُسَاوِي نَاقِصٌ سِتَّةٌ وَسِتُّونَ فَاصِلٌ سَبْعَةٌ وَسِتُّونَ. الإِشَارَةُ سَالِبَةٌ: انْضِغَاطٌ.",
+    "voice_en": "We divide by 0.6 and find N_AC = minus 66.67. The sign is negative: compression.",
+    "caption_ar": "N سالب يعني انضغاط",
+    "caption_en": "Negative N means compression",
+    "source_ids": [
+     "tm/brain/civ_ch03.json#skill_cards/T-CIV-03-03"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "N = 40 × 0.6"
+     },
+     {
+      "name": "right",
+      "value": "N = -40 ÷ 0.6"
+     },
+     {
+      "name": "cross_out",
+      "value": "× 0.6"
+     },
+     {
+      "name": "fix",
+      "value": "÷ 0.6"
+     }
+    ],
+    "voice_ar": "خَطَأٌ شَائِعٌ: أَنْ نَضْرِبَ بَدَلَ أَنْ نَقْسِمَ عَلَى جَيْبِ الزَّاوِيَةِ. الصَّحِيحُ: القُوَّةُ مَقْسُومَةٌ عَلَى جَيْبِ الزَّاوِيَةِ.",
+    "voice_en": "A common mistake: multiplying instead of dividing by the sine of the angle. The right way: the force divided by the sine of the angle.",
+    "caption_ar": "نقسم على sin α ولا نضرب",
+    "caption_en": "Divide by sin α, don't multiply",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0407"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "بكالوريا 2018 - جوان - تقني رياضي (هندسة مدنية)"
+     },
+     {
+      "name": "question",
+      "value": "أوجد الجهود الداخلية في القضبان باستعمال الطريقة التحليلية (طريقة عزل العقد) مبيّنا طبيعتها ثم دوّن النتائج في جدول."
+     }
+    ],
+    "voice_ar": "وَهَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، دَوْرَةُ جُوَانَ أَلْفَيْنِ وَثَمَانِيَةَ عَشَرَ. الشُّعْبَةُ تِقْنِيٌّ رِيَاضِيٌّ، هَنْدَسَةٌ مَدَنِيَّةٌ.",
+    "voice_en": "This is a real bac question, June 2018. Stream: technical maths, civil engineering.",
+    "caption_ar": "سؤال حقيقي من البكالوريا 2018",
+    "caption_en": "A real bac question, 2018",
+    "source_ids": [
+     "tm/out/3016/chapter_03/practice.json#p_r01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "أوجد الجهود الداخلية في القضبان باستعمال الطريقة التحليلية (طريقة عزل العقد) مبيّنا طبيعتها ثم دوّن النتائج في جدول."
+     },
+     {
+      "name": "circle",
+      "value": "طريقة عزل العقد"
+     }
+    ],
+    "voice_ar": "المَطْلُوبُ: الجُهُودُ الدَّاخِلِيَّةُ بِطَرِيقَةِ عَزْلِ العُقَدِ، مَعَ بَيَانِ الطَّبِيعَةِ. ثُمَّ جَدْوَلٌ لِلنَّتَائِجِ.",
+    "voice_en": "Required: the internal forces by the method of joints, stating their nature. Then a results table.",
+    "caption_ar": "المطلوب: طريقة عزل العقد",
+    "caption_en": "Required: the method of joints",
+    "source_ids": [
+     "tm/out/3016/chapter_03/practice.json#p_r01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "-10 + 0.554 \\cdot N_{AC} = 0"
+     },
+     {
+      "name": "term",
+      "value": "-10"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "0.554 \\cdot N_{AC} = 10"
+     }
+    ],
+    "voice_ar": "فِي العُقْدَةِ أَ: نَاقِصٌ عَشَرَةٌ زَائِدٌ صِفْرٌ فَاصِلٌ خَمْسُمِائَةٍ وَأَرْبَعَةٌ وَخَمْسُونَ ضَرْبَ إِنْ أَ سِي يُسَاوِي صِفْرًا.",
+    "voice_en": "At joint A: minus 10 plus 0.554 times N_AC equals zero.",
+    "caption_ar": "نعزل العقدة A",
+    "caption_en": "Isolate joint A",
+    "source_ids": [
+     "tm/out/3016/chapter_03/practice.json#p_r01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "الجهود الداخلية بطريقة عزل العقد"
+     },
+     {
+      "name": "points",
+      "value": "4.25"
+     }
+    ],
+    "voice_ar": "فَيَكُونُ إِنْ أَ سِي ثَمَانِيَةَ عَشَرَ فَاصِلٌ صِفْرٌ خَمْسَةٌ كِيلُو نِيُوتِن: شَدٌّ. نُقَطُ الجُزْءِ كُلِّهِ: أَرْبَعَةٌ فَاصِلٌ خَمْسَةٌ وَعِشْرُونَ.",
+    "voice_en": "So N_AC = 18.05 kN: tension. The marks for the whole part: 4.25.",
+    "caption_ar": "N_AC = 18.05 kN شد",
+    "caption_en": "N_AC = 18.05 kN, tension",
+    "source_ids": [
+     "tm/out/3016/chapter_03/practice.json#p_r01"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "tm/brain/civ_ch03.json#skill_cards/T-CIV-03-03"
+   ]
+  },
+  "source_ids": [
+   "tm/brain/civ_ch03.json#skill_cards/T-CIV-03-03",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0407",
+   "tm/out/3016/chapter_03/practice.json#p_r01"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "From 40 + 0.6*N = 0, N = -40/0.6 which is about -66.67",
+    "lhs": "-40/Rational(6,10)",
+    "rhs": "Float(-66.67)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005
+   },
+   {
+    "claim_en": "0.6 times (-200/3) equals -40, so the step 0.6*N = -40 holds",
+    "lhs": "Rational(6,10)*(-Rational(200,3))",
+    "rhs": "-40",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version: multiplying -40 by 0.6 does NOT give the same result as dividing by 0.6",
+    "lhs": "-40*Rational(6,10)",
+    "rhs": "-40/Rational(6,10)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Joint A of the bac item: N_AC = 10/0.554 is about 18.05",
+    "lhs": "Rational(10)/Rational(554,1000)",
+    "rhs": "Float(18.05)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005
+   }
+  ],
+  "not_sourced": [
+   "The pack has no bac-index count (bac_fact is null), so no count is mentioned.",
+   "The spoken name for sin α («جَيْبُ الزَّاوِيَةِ») is not given in the pack; a plain Arabic reading was used."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 5 bac_paper.exam_sheet.header 47 chars (max 40)",
+   "long text: scene 6 bac_paper.marker_circle.text 116 chars (max 90)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 147,
+  "est_seconds": 64,
+  "declared_seconds": 68,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "From 40 + 0.6*N = 0, N = -40/0.6 which is about -66.67",
+    "lhs": "-40/Rational(6,10)",
+    "rhs": "Float(-66.67)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.005 (|diff| = 0.00333)",
+     "lhs": "-200/3",
+     "rhs": "-66.6700000000000"
+    }
+   },
+   {
+    "claim_en": "0.6 times (-200/3) equals -40, so the step 0.6*N = -40 holds",
+    "lhs": "Rational(6,10)*(-Rational(200,3))",
+    "rhs": "-40",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-40",
+     "rhs": "-40"
+    }
+   },
+   {
+    "claim_en": "Wrong version: multiplying -40 by 0.6 does NOT give the same result as dividing by 0.6",
+    "lhs": "-40*Rational(6,10)",
+    "rhs": "-40/Rational(6,10)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 42.7)",
+     "lhs": "-24",
+     "rhs": "-200/3"
+    }
+   },
+   {
+    "claim_en": "Joint A of the bac item: N_AC = 10/0.554 is about 18.05",
+    "lhs": "Rational(10)/Rational(554,1000)",
+    "rhs": "Float(18.05)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.005 (|diff| = 0.000542)",
+     "lhs": "5000/277",
+     "rhs": "18.0500000000000"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 7972,
+  "output_tokens": 14783,
+  "output_tokens_details": {
+   "thinking_tokens": 10476
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.082539,
+ "batch_price": true
+}

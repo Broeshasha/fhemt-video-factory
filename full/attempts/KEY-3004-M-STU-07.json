@@ -1,0 +1,546 @@
+{
+ "id": "KEY-3004-M-STU-07",
+ "job": {
+  "id": "KEY-3004-M-STU-07",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch04",
+  "module": "3004",
+  "chapter": "chapter_04",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-STU-07",
+  "bac_count": 12,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "التناظر والشفعية",
+   "en": "Symmetry & parity"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "math_motion.graph_draw",
+   "params": [
+    {
+     "name": "curve",
+     "value": "\\frac{x+1}{x-1}"
+    },
+    {
+     "name": "x_min",
+     "value": "-4"
+    },
+    {
+     "name": "x_max",
+     "value": "6"
+    },
+    {
+     "name": "marks",
+     "value": "\\omega(1;1)"
+    },
+    {
+     "name": "accent",
+     "value": "هل هذه النقطة مركز تناظر؟"
+    }
+   ],
+   "voice_ar": "هَلْ لِهَذَا المَنْحَنَى مَرْكَزُ تَنَاظُرٍ؟",
+   "voice_en": "Does this curve have a centre of symmetry?",
+   "caption_ar": "هل له مركز تناظر؟",
+   "caption_en": "Does it have a centre of symmetry?",
+   "source_ids": [
+    "v2/brain/math_ch04.json#skill_cards/M-STU-07"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f(2a-x)+f(x)=2b"
+     },
+     {
+      "name": "to",
+      "value": "\\omega(a;b)"
+     },
+     {
+      "name": "accent",
+      "value": "2b"
+     }
+    ],
+    "voice_ar": "الفِكْرَةُ: نَحْسُبُ إِفْ لِاثْنَيْنِ أَ نَاقِصْ إِكْس زَائِدْ إِفْ لِإِكْس. إِذَا سَاوَى اثْنَيْنِ بِي، فَالمَرْكَزُ أُومِيغَا أَ بِي.",
+    "voice_en": "The idea: compute f(2a − x) + f(x). If it equals 2b, the centre is ω(a;b).",
+    "caption_ar": "المجموع يساوي 2b ⇒ المركز ω(a;b)",
+    "caption_en": "Sum equals 2b ⇒ centre ω(a;b)",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-07"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.graph_draw",
+    "params": [
+     {
+      "name": "curve",
+      "value": "\\frac{x+1}{x-1}"
+     },
+     {
+      "name": "x_min",
+      "value": "-4"
+     },
+     {
+      "name": "x_max",
+      "value": "6"
+     },
+     {
+      "name": "marks",
+      "value": "x \\neq 1 || 2-x \\neq 1 || \\omega(1;1)"
+     },
+     {
+      "name": "accent",
+      "value": "المجال: كل الأعداد ما عدا 1"
+     }
+    ],
+    "voice_ar": "الدَّالَّةُ: إِفْ لِإِكْس يُسَاوِي إِكْس زَائِدْ وَاحِدْ عَلَى إِكْس نَاقِصْ وَاحِدْ. المَجَالُ: كُلُّ الأَعْدَادِ مَا عَدَا وَاحِدًا.",
+    "voice_en": "The function: f(x) = (x + 1)/(x − 1). The domain: all numbers except 1.",
+    "caption_ar": "المجال: كل الأعداد ما عدا 1",
+    "caption_en": "Domain: all numbers except 1",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-07"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "f(2-x)=\\frac{3-x}{1-x}"
+     },
+     {
+      "name": "term",
+      "value": "-1"
+     },
+     {
+      "name": "direction",
+      "value": "up"
+     },
+     {
+      "name": "result",
+      "value": "\\frac{x-3}{x-1}"
+     }
+    ],
+    "voice_ar": "نَضْرِبُ البَسْطَ وَالمَقَامَ فِي سَالِبِ وَاحِدٍ. فَنَجِدُ إِكْس نَاقِصْ ثَلَاثَةً عَلَى إِكْس نَاقِصْ وَاحِدْ.",
+    "voice_en": "We multiply numerator and denominator by −1. We get (x − 3)/(x − 1).",
+    "caption_ar": "نحسب f(2 − x)",
+    "caption_en": "We compute f(2 − x)",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-07"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f(2-x)+f(x)=\\frac{x-3+x+1}{x-1}"
+     },
+     {
+      "name": "to",
+      "value": "\\frac{2(x-1)}{x-1}"
+     },
+     {
+      "name": "accent",
+      "value": "2(x-1)"
+     }
+    ],
+    "voice_ar": "نَجْمَعُ الكَسْرَيْنِ. فَيَصِيرُ البَسْطُ اثْنَيْنِ فِي القَوْسِ إِكْس نَاقِصْ وَاحِدْ.",
+    "voice_en": "We add the two fractions. The numerator becomes 2 times (x − 1).",
+    "caption_ar": "نجمع الكسرين",
+    "caption_en": "We add the two fractions",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-07"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\frac{2(x-1)}{x-1}"
+     },
+     {
+      "name": "cancel",
+      "value": "x-1 || x-1"
+     },
+     {
+      "name": "result",
+      "value": "2"
+     }
+    ],
+    "voice_ar": "نَخْتَصِرُ العَامِلَ المُشْتَرَكَ، فَيَبْقَى اثْنَانِ. وَاثْنَانِ يُسَاوِي اثْنَيْنِ فِي وَاحِدٍ، إِذَنْ أُومِيغَا وَاحِدْ وَاحِدْ مَرْكَزُ تَنَاظُرٍ.",
+    "voice_en": "We cancel the common factor, leaving 2. And 2 = 2 × 1, so ω(1;1) is a centre of symmetry.",
+    "caption_ar": "المجموع = 2 = 2 × 1",
+    "caption_en": "Sum = 2 = 2 × 1",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-07"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "المركز هو (2a ; 2b)"
+     },
+     {
+      "name": "right",
+      "value": "نقسم على 2: المركز ω(a ; b)"
+     },
+     {
+      "name": "cross_out",
+      "value": "(2a ; 2b)"
+     },
+     {
+      "name": "fix",
+      "value": "ω(a ; b)"
+     }
+    ],
+    "voice_ar": "فَخٌّ شَائِعٌ: أَنْ نَأْخُذَ المَرْكَزَ اثْنَيْنِ أَ، اثْنَيْنِ بِي. الصَّحِيحُ أَنْ نَقْسِمَ العَدَدَيْنِ عَلَى اثْنَيْنِ، فَنَجِدَ أَ وَبِي.",
+    "voice_en": "A common trap: taking the centre as (2a; 2b). The right way is to halve both numbers and get a and b.",
+    "caption_ar": "قسّموا الاثنين على 2",
+    "caption_en": "Halve both by 2",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-140"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "بكالوريا 2010 (جوان) - علوم تجريبية - الموضوع 2 - التمرين 4"
+     },
+     {
+      "name": "question",
+      "value": "f(x) = x − 1/(eˣ − 1) على ℝ*. أثبت أن ω(0 ; 1/2) مركز تناظر للمنحنى (C_f)."
+     }
+    ],
+    "voice_ar": "وَهَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا سَنَةَ أَلْفَيْنِ وَعَشْرَةٍ، شُعْبَةِ العُلُومِ التَّجْرِيبِيَّةِ: أَثْبِتُوا أَنَّ أُومِيغَا صِفْرٌ وَنِصْفٌ مَرْكَزُ تَنَاظُرٍ.",
+    "voice_en": "This is a real bac question from 2010, Experimental Sciences: prove that ω(0; 1/2) is a centre of symmetry.",
+    "caption_ar": "سؤال حقيقي من البكالوريا 2010",
+    "caption_en": "A real bac question, 2010",
+    "source_ids": [
+     "v2/out/3004/chapter_04/practice.json#p_09"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "f(−x) + f(x) = 1 ⇒ ω(0 ; 1/2) مركز تناظر"
+     },
+     {
+      "name": "circle",
+      "value": "f(−x) + f(x) = 1"
+     }
+    ],
+    "voice_ar": "الحَلُّ: إِفْ لِسَالِبِ إِكْس زَائِدْ إِفْ لِإِكْس يُسَاوِي وَاحِدًا. وَوَاحِدٌ يُسَاوِي اثْنَيْنِ فِي نِصْفٍ، فَالمَرْكَزُ صِفْرٌ وَنِصْفٌ.",
+    "voice_en": "Solution: f(−x) + f(x) = 1. And 1 = 2 × 1/2, so the centre is (0; 1/2).",
+    "caption_ar": "المجموع = 1 = 2 × 1/2",
+    "caption_en": "Sum = 1 = 2 × 1/2",
+    "source_ids": [
+     "v2/out/3004/chapter_04/practice.json#p_09"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "هذا الجزء من التمرين"
+     },
+     {
+      "name": "points",
+      "value": "0.25"
+     }
+    ],
+    "voice_ar": "هَذَا الجُزْءُ قِيمَتُهُ صِفْرٌ فَاصِلْ خَمْسَةٌ وَعِشْرُونَ نُقْطَةً. الطَّرِيقَةُ وَاضِحَةٌ: نَحْسُبُ المَجْمُوعَ وَنُبَسِّطُ.",
+    "voice_en": "This part is worth 0.25 points. The method is clear: compute the sum and simplify.",
+    "caption_ar": "نحسب المجموع ونبسّط",
+    "caption_en": "Compute the sum and simplify",
+    "source_ids": [
+     "v2/out/3004/chapter_04/practice.json#p_09",
+     "v2/brain/math_ch04.json#skill_cards/M-STU-07"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/brain/math_ch04.json#skill_cards/M-STU-07",
+   "v2/brain/misconceptions/math.json#MC-MATH-140",
+   "v2/out/3004/chapter_04/practice.json#p_09"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "f(2 − x) for f(x) = (x+1)/(x−1) equals (3 − x)/(1 − x)",
+    "lhs": "((2-x)+1)/((2-x)-1)",
+    "rhs": "(3-x)/(1-x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(3 − x)/(1 − x) = (x − 3)/(x − 1)",
+    "lhs": "(3-x)/(1-x)",
+    "rhs": "(x-3)/(x-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "f(2 − x) + f(x) = 2 for f(x) = (x+1)/(x−1)",
+    "lhs": "(x-3)/(x-1)+(x+1)/(x-1)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2 = 2 × 1, so a = b = 1",
+    "lhs": "2",
+    "rhs": "2*1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong reading: taking the sum value 2 as the ordinate b of the centre is false (b = 1)",
+    "lhs": "2",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2010: f(−x) + f(x) = 1 for f(x) = x − 1/(e^x − 1)",
+    "lhs": "(-x-1/(exp(-x)-1))+(x-1/(exp(x)-1))",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "e^x/(e^x − 1) − 1/(e^x − 1) = 1",
+    "lhs": "exp(x)/(exp(x)-1)-1/(exp(x)-1)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "1 = 2 × 1/2",
+    "lhs": "1",
+    "rhs": "2*Rational(1,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 7 bac_paper.exam_sheet.header 59 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 153,
+  "est_seconds": 67,
+  "declared_seconds": 76,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "f(2 − x) for f(x) = (x+1)/(x−1) equals (3 − x)/(1 − x)",
+    "lhs": "((2-x)+1)/((2-x)-1)",
+    "rhs": "(3-x)/(1-x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(3 - x)/(1 - x)",
+     "rhs": "(3 - x)/(1 - x)"
+    }
+   },
+   {
+    "claim_en": "(3 − x)/(1 − x) = (x − 3)/(x − 1)",
+    "lhs": "(3-x)/(1-x)",
+    "rhs": "(x-3)/(x-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(3 - x)/(1 - x)",
+     "rhs": "(x - 3)/(x - 1)"
+    }
+   },
+   {
+    "claim_en": "f(2 − x) + f(x) = 2 for f(x) = (x+1)/(x−1)",
+    "lhs": "(x-3)/(x-1)+(x+1)/(x-1)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(x - 3)/(x - 1) + (x + 1)/(x - 1)",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "2 = 2 × 1, so a = b = 1",
+    "lhs": "2",
+    "rhs": "2*1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "Wrong reading: taking the sum value 2 as the ordinate b of the centre is false (b = 1)",
+    "lhs": "2",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 1)",
+     "lhs": "2",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "Bac 2010: f(−x) + f(x) = 1 for f(x) = x − 1/(e^x − 1)",
+    "lhs": "(-x-1/(exp(-x)-1))+(x-1/(exp(x)-1))",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-1/(exp(x) - 1) - 1/(-1 + exp(-x))",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "e^x/(e^x − 1) − 1/(e^x − 1) = 1",
+    "lhs": "exp(x)/(exp(x)-1)-1/(exp(x)-1)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "exp(x)/(exp(x) - 1) - 1/(exp(x) - 1)",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "1 = 2 × 1/2",
+    "lhs": "1",
+    "rhs": "2*Rational(1,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4853,
+  "output_tokens": 18823,
+  "output_tokens_details": {
+   "thinking_tokens": 14069
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.09962,
+ "batch_price": true,
+ "fails": []
+}

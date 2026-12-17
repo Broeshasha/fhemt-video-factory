@@ -1,0 +1,463 @@
+{
+ "id": "CH-3017-09",
+ "job": {
+  "id": "CH-3017-09",
+  "kind": "chapter",
+  "subject": "tech",
+  "batch": "tm/ele_ch09",
+  "module": "3017",
+  "chapter": "chapter_09",
+  "also_modules": [],
+  "example_skill": "T-ELE-09-01",
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "whiteboard"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   120
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "المحول والتقويم في دقيقتين",
+   "en": "Transformer and rectifiers in 2 minutes"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "whiteboard"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "I_{2N} = \\frac{S}{U_{2N}}"
+    },
+    {
+     "name": "to",
+     "value": "I_{2N} = \\frac{63}{24}"
+    },
+    {
+     "name": "accent",
+     "value": "\\frac{63}{24}"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَحْسُبُ التَّيَّارَ الِاسْمِيَّ لِلْمُحَوِّلِ؟ لِنَرَ ذَلِكَ.",
+   "voice_en": "How do we calculate the transformer's nominal current? Let's see.",
+   "caption_ar": "كيف نحسب التيار الاسمي؟",
+   "caption_en": "How do we find the nominal current?",
+   "source_ids": [
+    "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-01"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 9,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3017/chapter_09/svg/ele_ch09_transformer.svg"
+     },
+     {
+      "name": "caption",
+      "value": "نسبة التحويل"
+     }
+    ],
+    "voice_ar": "المُحَوِّلُ يُغَيِّرُ التَّوَتُّرَ. نِسْبَةُ التَّحْوِيلِ هِيَ التَّوَتُّرُ الثَّانَوِيُّ عَلَى التَّوَتُّرِ الأَوَّلِيِّ، وَتُسَاوِي إِنْ اثْنَيْنِ عَلَى إِنْ وَاحِدٍ.",
+    "voice_en": "The transformer changes the voltage. The transformation ratio is the secondary voltage over the primary voltage, and it equals N2 over N1.",
+    "caption_ar": "نسبة التحويل",
+    "caption_en": "The transformation ratio",
+    "source_ids": [
+     "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-01"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "الفراغ: الحديد || القصر: النحاس"
+     },
+     {
+      "name": "accent",
+      "value": "القصر: النحاس"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "فِي تَجْرِبَةِ الفَرَاغِ يَكُونُ الثَّانَوِيُّ مَفْتُوحًا، فَنَقِيسُ ضَيَاعَ الحَدِيدِ. وَفِي تَجْرِبَةِ القَصْرِ يَكُونُ مَقْصُورًا، فَنَقِيسُ ضَيَاعَ النُّحَاسِ.",
+    "voice_en": "In the no-load test the secondary is open, so we measure the iron losses. In the short-circuit test it is shorted, so we measure the copper losses.",
+    "caption_ar": "تجربتان: الفراغ والقصر",
+    "caption_en": "Two tests: no-load and short-circuit",
+    "source_ids": [
+     "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "I_{2N} = \\frac{63}{24}"
+     },
+     {
+      "name": "to",
+      "value": "I_{2N} = 2.625"
+     },
+     {
+      "name": "accent",
+      "value": "2.625"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: ثَلَاثَةٌ وَسِتُّونَ فُولْط أَمْبِير عَلَى أَرْبَعَةٍ وَعِشْرِينَ فُولْط. النَّتِيجَةُ: اثْنَانِ فَاصِل سِتُّمِائَةٍ وَخَمْسَةٌ وَعِشْرُونَ أَمْبِير.",
+    "voice_en": "Example: 63 volt-amperes over 24 volts. The result: 2.625 amperes.",
+    "caption_ar": "مثال: التيار الاسمي",
+    "caption_en": "Example: the nominal current",
+    "source_ids": [
+     "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "P1 = P2 + Pf + Pj"
+     },
+     {
+      "name": "highlight",
+      "value": "Pf + Pj"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "القُدْرَةُ الدَّاخِلَةُ تُسَاوِي القُدْرَةَ الخَارِجَةَ زَائِدَ الضَّيَاعَاتِ، وَلِذَلِكَ المَرْدُودُ أَصْغَرُ مِنْ وَاحِدٍ.",
+    "voice_en": "The input power equals the output power plus the losses, so the efficiency is less than one.",
+    "caption_ar": "المردود أصغر من 1",
+    "caption_en": "Efficiency is less than 1",
+    "source_ids": [
+     "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-03"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "المقداح || نبضة على البوابة || من α إلى π"
+     },
+     {
+      "name": "accent",
+      "value": "نبضة على البوابة"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "فِي التَّقْوِيمِ المُتَحَكَّمِ فِيهِ، المِقْدَاحُ يُمَرِّرُ التَّيَّارَ إِذَا كَانَ التَّوَتُّرُ مُوجَبًا، وَتَصِلُ نَبْضَةٌ إِلَى البَوَّابَةِ.",
+    "voice_en": "In controlled rectification, the thyristor conducts if the voltage is positive and a pulse reaches the gate.",
+    "caption_ar": "المقداح والنبضة",
+    "caption_en": "The thyristor and the pulse",
+    "source_ids": [
+     "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-04"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\frac{1+\\cos \\alpha}{2\\pi}"
+     },
+     {
+      "name": "to",
+      "value": "\\frac{1+\\cos \\alpha}{\\pi}"
+     },
+     {
+      "name": "accent",
+      "value": "\\pi"
+     }
+    ],
+    "voice_ar": "مَعَ مِقْدَاحٍ وَاحِدٍ يَكُونُ المَقَامُ اثْنَيْنِ ضَرْبَ بِي. وَفِي الجِسْرِ المُخْتَلِطِ يَكُونُ المَقَامُ بِي.",
+    "voice_en": "With one thyristor the denominator is 2 times pi. In the mixed bridge the denominator is pi.",
+    "caption_ar": "مقداح واحد ثم جسر مختلط",
+    "caption_en": "One thyristor, then mixed bridge",
+    "source_ids": [
+     "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "I2N = 630/24 = 26,25 A"
+     },
+     {
+      "name": "highlight",
+      "value": "26,25 A"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "فِي البَكَالُورْيَا سَنَةَ أَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ، مُحَوِّلٌ سِتُّمِائَةٍ وَثَلَاثُونَ فُولْط أَمْبِير. التَّيَّارُ الِاسْمِيُّ سِتَّةٌ وَعِشْرُونَ فَاصِل خَمْسَةٌ وَعِشْرُونَ أَمْبِير.",
+    "voice_en": "In the 2026 bac, a 630 VA transformer. The nominal current is 26.25 amperes.",
+    "caption_ar": "البكالوريا 2026",
+    "caption_en": "Bac 2026",
+    "source_ids": [
+     "tm/out/3017/chapter_09/practice.json#p_r01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "R_s = \\frac{55.4}{26.25^2}"
+     },
+     {
+      "name": "to",
+      "value": "R_s \\approx 0.08"
+     },
+     {
+      "name": "accent",
+      "value": "0.08"
+     }
+    ],
+    "voice_ar": "ثُمَّ المُقَاوَمَةُ المُرَجَّعَةُ: خَمْسَةٌ وَخَمْسُونَ فَاصِل أَرْبَعَةٌ عَلَى مُرَبَّعِ التَّيَّارِ، وَالنَّتِيجَةُ نَحْوُ صِفْر فَاصِل صِفْر ثَمَانِيَةٍ أُوم.",
+    "voice_en": "Then the secondary-referred resistance: 55.4 over the square of the current, and the result is about 0.08 ohm.",
+    "caption_ar": "المقاومة المرجعة للثانوي",
+    "caption_en": "Secondary-referred resistance",
+    "source_ids": [
+     "tm/out/3017/chapter_09/practice.json#p_r01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3017/chapter_09/svg/ele_ch09_chain.svg"
+     },
+     {
+      "name": "labels",
+      "value": "محول || جسر غرايتس || مكثفة || مثبت"
+     },
+     {
+      "name": "accent_label",
+      "value": "جسر غرايتس"
+     }
+    ],
+    "voice_ar": "وَفِي التَّغْذِيَةِ المُسْتَقِرَّةِ: مُحَوِّلٌ لِلتَّخْفِيضِ، ثُمَّ جِسْرُ غْرَايْتْس لِلتَّقْوِيمِ، ثُمَّ مُكَثِّفَةٌ لِلتَّرْشِيحِ، ثُمَّ مُثَبِّتٌ لِلتَّثْبِيتِ.",
+    "voice_en": "And in the regulated supply: a transformer to step down, then a Graetz bridge to rectify, then a capacitor to filter, then a regulator to stabilise.",
+    "caption_ar": "سلسلة التغذية المستقرة",
+    "caption_en": "The regulated supply chain",
+    "source_ids": [
+     "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-05"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 6,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "هَذِهِ أَهَمُّ الأَفْكَارِ. تَابِعُوا فْهِمْتْ لِلْمَزِيدِ.",
+   "voice_en": "These are the key ideas. Follow Fhemt for more.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-01",
+   "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-03",
+   "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-04",
+   "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-05",
+   "tm/out/3017/chapter_09/practice.json#p_r01"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "63/24 equals 2.625",
+    "lhs": "Rational(63,24)",
+    "rhs": "Rational(2625,1000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "630/24 equals 26.25",
+    "lhs": "Rational(630,24)",
+    "rhs": "Rational(2625,100)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "80.9 - 25.5 equals 55.4",
+    "lhs": "Rational(809,10) - Rational(255,10)",
+    "rhs": "Rational(554,10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Rs = 55.4 / 26.25^2 is about 0.08",
+    "lhs": "Rational(554,10)/Rational(2625,100)**2",
+    "rhs": "Rational(8,100)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005
+   },
+   {
+    "claim_en": "The denominator 2*pi becomes pi in the mixed bridge: twice the one-thyristor factor gives the bridge factor",
+    "lhs": "2*(1+cos(x))/(2*pi)",
+    "rhs": "(1+cos(x))/pi",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The pack has no bac-index count (bac_facts is empty), so no count is stated.",
+   "The sentence that the transformer 'changes the voltage' is general wording; the pack only gives the transformation ratio and the step-down role in the supply."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 155,
+  "est_seconds": 67,
+  "declared_seconds": 81,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "whiteboard"
+  ],
+  "sympy": [
+   {
+    "claim_en": "63/24 equals 2.625",
+    "lhs": "Rational(63,24)",
+    "rhs": "Rational(2625,1000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "21/8",
+     "rhs": "21/8"
+    }
+   },
+   {
+    "claim_en": "630/24 equals 26.25",
+    "lhs": "Rational(630,24)",
+    "rhs": "Rational(2625,100)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "105/4",
+     "rhs": "105/4"
+    }
+   },
+   {
+    "claim_en": "80.9 - 25.5 equals 55.4",
+    "lhs": "Rational(809,10) - Rational(255,10)",
+    "rhs": "Rational(554,10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "277/5",
+     "rhs": "277/5"
+    }
+   },
+   {
+    "claim_en": "Rs = 55.4 / 26.25^2 is about 0.08",
+    "lhs": "Rational(554,10)/Rational(2625,100)**2",
+    "rhs": "Rational(8,100)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.005 (|diff| = 0.000399)",
+     "lhs": "4432/55125",
+     "rhs": "2/25"
+    }
+   },
+   {
+    "claim_en": "The denominator 2*pi becomes pi in the mixed bridge: twice the one-thyristor factor gives the bridge factor",
+    "lhs": "2*(1+cos(x))/(2*pi)",
+    "rhs": "(1+cos(x))/pi",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(2*cos(x) + 2)/(2*pi)",
+     "rhs": "(cos(x) + 1)/pi"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 7277,
+  "output_tokens": 17098,
+  "output_tokens_details": {
+   "thinking_tokens": 12482
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.093419,
+ "batch_price": true,
+ "fails": []
+}

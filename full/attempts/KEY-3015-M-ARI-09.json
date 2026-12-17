@@ -1,0 +1,415 @@
+{
+ "id": "KEY-3015-M-ARI-09",
+ "job": {
+  "id": "KEY-3015-M-ARI-09",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch08",
+  "module": "3015",
+  "chapter": "chapter_08",
+  "also_modules": [],
+  "skill": "M-ARI-09",
+  "bac_count": 0,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "notebook"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "هل العدد 221 أولي؟",
+   "en": "Is 221 a prime number?"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "notebook"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "p^2 > N"
+    },
+    {
+     "name": "to",
+     "value": "p^2 \\le N"
+    },
+    {
+     "name": "accent",
+     "value": "p^2 \\le N"
+    }
+   ],
+   "voice_ar": "هَلِ الْعَدَدُ مِئَتَانِ وَوَاحِدٌ وَعِشْرُونَ أَوَّلِيٌّ؟ لِنَتَأَكَّدْ مَعًا خُطْوَةً خُطْوَةً.",
+   "voice_en": "Is the number 221 prime? Let's check together, step by step.",
+   "caption_ar": "هل 221 أولي؟",
+   "caption_en": "Is 221 prime?",
+   "source_ids": [
+    "tm/brain/tm_ch08.json#skill_cards/M-ARI-09"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "العدد الأولي: قاسمان مختلفان بالضبط || 1 ليس أوليا"
+     }
+    ],
+    "voice_ar": "لِنَبْدَأْ بِالتَّعْرِيفِ. الْعَدَدُ الْأَوَّلِيُّ لَهُ قَاسِمَانِ مُخْتَلِفَانِ بِالضَّبْطِ. وَالْعَدَدُ وَاحِدٌ لَيْسَ أَوَّلِيًّا، لِأَنَّ لَهُ قَاسِمًا وَاحِدًا فَقَطْ.",
+    "voice_en": "Let's start with the definition. A prime has exactly two different divisors. And the number 1 is not prime, because it has only one divisor.",
+    "caption_ar": "قاسمان مختلفان بالضبط",
+    "caption_en": "Exactly two different divisors",
+    "source_ids": [
+     "tm/brain/tm_ch08.json#skill_cards/M-ARI-09",
+     "tm/brain/misconceptions/math.json#MC-MATH-346"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "14^2 = 196 < 221"
+     },
+     {
+      "name": "to",
+      "value": "221 < 225 = 15^2"
+     },
+     {
+      "name": "accent",
+      "value": "196 < 221 < 225"
+     }
+    ],
+    "voice_ar": "لِلِاخْتِبَارِ نَحْسِبُ: أَرْبَعَةَ عَشَرَ تَرْبِيعٌ يُسَاوِي مِئَةً وَسِتَّةً وَتِسْعِينَ، وَخَمْسَةَ عَشَرَ تَرْبِيعٌ يُسَاوِي مِئَتَيْنِ وَخَمْسَةً وَعِشْرِينَ. وَالْعَدَدُ بَيْنَهُمَا.",
+    "voice_en": "To test, we compute: 14 squared is 196, and 15 squared is 225. And our number lies between them.",
+    "caption_ar": "221 بين 196 و 225",
+    "caption_en": "221 is between 196 and 225",
+    "source_ids": [
+     "tm/brain/tm_ch08.json#skill_cards/M-ARI-09"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "notebook.highlighter",
+    "params": [
+     {
+      "name": "text",
+      "value": "نجرّب: 2 ، 3 ، 5 ، 7 ، 11 ، 13"
+     },
+     {
+      "name": "highlight",
+      "value": "13"
+     }
+    ],
+    "voice_ar": "إِذَنْ نُجَرِّبُ الْأَعْدَادَ الْأَوَّلِيَّةَ فَقَطْ: اثْنَيْنِ، وَثَلَاثَةً، وَخَمْسَةً، وَسَبْعَةً، وَأَحَدَ عَشَرَ، وَثَلَاثَةَ عَشَرَ. نَتَوَقَّفُ عِنْدَ هَذَا الْحَدِّ.",
+    "voice_en": "So we try only the primes: 2, 3, 5, 7, 11, 13. We stop at this limit.",
+    "caption_ar": "نجرّب الأولية فقط",
+    "caption_en": "Try only the primes",
+    "source_ids": [
+     "tm/brain/tm_ch08.json#skill_cards/M-ARI-09",
+     "tm/brain/misconceptions/math.json#MC-MATH-347"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "221 \\div 13 = 17"
+     },
+     {
+      "name": "to",
+      "value": "221 = 13 \\times 17"
+     },
+     {
+      "name": "accent",
+      "value": "13 \\times 17"
+     }
+    ],
+    "voice_ar": "نُجَرِّبُ فَنَجِدُ أَنَّ مِئَتَيْنِ وَوَاحِدًا وَعِشْرِينَ يُسَاوِي ثَلَاثَةَ عَشَرَ ضَرْبَ سَبْعَةَ عَشَرَ. إِذَنِ الْعَدَدُ لَيْسَ أَوَّلِيًّا.",
+    "voice_en": "We try and find that 221 equals 13 times 17. So the number is not prime.",
+    "caption_ar": "221 ليس أوليا",
+    "caption_en": "221 is not prime",
+    "source_ids": [
+     "tm/brain/tm_ch08.json#skill_cards/M-ARI-09"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "51 فردي إذن 51 أولي"
+     },
+     {
+      "name": "right",
+      "value": "51 = 3 × 17 إذن ليس أوليا"
+     },
+     {
+      "name": "cross_out",
+      "value": "51 أولي"
+     },
+     {
+      "name": "fix",
+      "value": "51 = 3 × 17"
+     }
+    ],
+    "voice_ar": "فَخٌّ شَائِعٌ: أَنْ نَظُنَّ الْعَدَدَ الْفَرْدِيَّ أَوَّلِيًّا دُونَ بَحْثٍ عَنْ قَاسِمٍ. وَاحِدٌ وَخَمْسُونَ يُسَاوِي ثَلَاثَةً ضَرْبَ سَبْعَةَ عَشَرَ، فَلَيْسَ أَوَّلِيًّا.",
+    "voice_en": "A common trap: thinking an odd number is prime without looking for a divisor. 51 equals 3 times 17, so it is not prime.",
+    "caption_ar": "الفردي ليس دائما أوليا",
+    "caption_en": "Odd is not always prime",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-346"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "p^a q^b"
+     },
+     {
+      "name": "to",
+      "value": "(a + 1)(b + 1)"
+     },
+     {
+      "name": "accent",
+      "value": "(a + 1)(b + 1)"
+     }
+    ],
+    "voice_ar": "وَفِكْرَةٌ أُخْرَى: عَدَدُ قَوَاسِمِ الْعَدَدِ بِي أُسْ أَ ضَرْبَ كِي أُسْ بِي، هُوَ أَ زَائِدُ وَاحِدٍ ضَرْبَ بِي زَائِدُ وَاحِدٍ.",
+    "voice_en": "Another idea: the number of divisors of p to the a times q to the b is (a + 1) times (b + 1).",
+    "caption_ar": "عدد القواسم: (a+1)(b+1)",
+    "caption_en": "Number of divisors: (a+1)(b+1)",
+    "source_ids": [
+     "tm/brain/tm_ch08.json#skill_cards/M-ARI-09",
+     "tm/brain/misconceptions/math.json#MC-MATH-348"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "نتوقف عندما يصبح p² أكبر من N"
+     },
+     {
+      "name": "color",
+      "value": "amber"
+     }
+    ],
+    "voice_ar": "وَتَذَكَّرُوا: نَتَوَقَّفُ عِنْدَمَا يُصْبِحُ مُرَبَّعُ الْعَدَدِ الْأَوَّلِيِّ الْمُجَرَّبِ أَكْبَرَ مِنَ الْعَدَدِ. وَلَا نُجَرِّبُ مَا بَعْدَهُ.",
+    "voice_en": "And remember: we stop when the square of the prime being tried becomes bigger than the number. We do not try any after it.",
+    "caption_ar": "توقفوا عندما p² > N",
+    "caption_en": "Stop when p² > N",
+    "source_ids": [
+     "tm/brain/tm_ch08.json#skill_cards/M-ARI-09",
+     "tm/brain/misconceptions/math.json#MC-MATH-347"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "And now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/tm_ch08.json#skill_cards/M-ARI-09",
+   "tm/brain/misconceptions/math.json#MC-MATH-346",
+   "tm/brain/misconceptions/math.json#MC-MATH-347",
+   "tm/brain/misconceptions/math.json#MC-MATH-348"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "14 squared equals 196",
+    "lhs": "14**2",
+    "rhs": "196",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "15 squared equals 225",
+    "lhs": "15**2",
+    "rhs": "225",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "221 divided by 13 equals 17",
+    "lhs": "Rational(221,13)",
+    "rhs": "17",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "221 equals 13 times 17",
+    "lhs": "221",
+    "rhs": "13*17",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "51 equals 3 times 17",
+    "lhs": "51",
+    "rhs": "3*17",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count for this skill is 0 scored questions, so no bac count is mentioned in the video.",
+   "The property 'a prime that divides ab divides a or b' is in the key idea but was left out to keep the video short.",
+   "No concrete numeric example of the divisor-count formula is in the pack, so only the general formula is shown."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "numbers: scene 2 math_motion.equation_morph.from 14 is not in the pack but a passing sympy check verifies it",
+   "numbers: scene 2 math_motion.equation_morph.to 15 is not in the pack but a passing sympy check verifies it",
+   "numbers: scene 2 voice_en 15 is not in the pack but a passing sympy check verifies it",
+   "numbers: scene 2 voice_en 14 is not in the pack but a passing sympy check verifies it"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 140,
+  "est_seconds": 61,
+  "declared_seconds": 67,
+  "styles_used": [
+   "math_motion",
+   "notebook",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "14 squared equals 196",
+    "lhs": "14**2",
+    "rhs": "196",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "196",
+     "rhs": "196"
+    }
+   },
+   {
+    "claim_en": "15 squared equals 225",
+    "lhs": "15**2",
+    "rhs": "225",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "225",
+     "rhs": "225"
+    }
+   },
+   {
+    "claim_en": "221 divided by 13 equals 17",
+    "lhs": "Rational(221,13)",
+    "rhs": "17",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "17",
+     "rhs": "17"
+    }
+   },
+   {
+    "claim_en": "221 equals 13 times 17",
+    "lhs": "221",
+    "rhs": "13*17",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "221",
+     "rhs": "221"
+    }
+   },
+   {
+    "claim_en": "51 equals 3 times 17",
+    "lhs": "51",
+    "rhs": "3*17",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "51",
+     "rhs": "51"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2542,
+  "output_tokens": 12945,
+  "output_tokens_details": {
+   "thinking_tokens": 9126
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.067919,
+ "batch_price": true,
+ "fails": []
+}

@@ -1,0 +1,547 @@
+{
+ "id": "KEY-3015-M-INT-06",
+ "job": {
+  "id": "KEY-3015-M-INT-06",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch06",
+  "module": "3015",
+  "chapter": "chapter_06",
+  "also_modules": [],
+  "skill": "M-INT-06",
+  "bac_count": 11,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "المساحات: بين منحنيين وفخ الوحدة",
+   "en": "Areas: between two curves, and the unit trap"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "وحدة المساحة = 2 cm²"
+    },
+    {
+     "name": "right",
+     "value": "وحدة المساحة = 4 cm²"
+    },
+    {
+     "name": "cross_out",
+     "value": "2 cm²"
+    },
+    {
+     "name": "fix",
+     "value": "4 cm²"
+    }
+   ],
+   "voice_ar": "هَلْ نَضْرِبُ فِي الوَحْدَةِ، أَمْ فِي مُرَبَّعِهَا؟",
+   "voice_en": "Do we multiply by the unit, or by its square?",
+   "caption_ar": "نضرب في الوحدة أم في مربعها؟",
+   "caption_en": "Multiply by the unit or its square?",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-195"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 2,
+    "template": "universal.intro_sting",
+    "params": [
+     {
+      "name": "subject",
+      "value": "math"
+     },
+     {
+      "name": "title",
+      "value": "المساحات"
+     }
+    ],
+    "voice_ar": "المَسَاحَاتُ فِي الحِسَابِ التَّكَامُلِيِّ.",
+    "voice_en": "Areas in integral calculus.",
+    "caption_ar": "المساحات",
+    "caption_en": "Areas",
+    "source_ids": [
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-06"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\int_a^b f(x)\\,dx"
+     },
+     {
+      "name": "to",
+      "value": "\\int_a^b \\left(f(x)-g(x)\\right)dx"
+     },
+     {
+      "name": "accent",
+      "value": "f(x)-g(x)"
+     }
+    ],
+    "voice_ar": "بَيْنَ مُنْحَنَيَيْنِ، المَسَاحَةُ تَكَامُلُ الأَعْلَى نَاقِصَ الأَسْفَلِ. وَقَبْلَ أَيِّ تَكَامُلٍ، نَدْرُسُ الوَضْعَ النِّسْبِيَّ.",
+    "voice_en": "Between two curves, the area is the integral of top minus bottom. And before any integral, we study the relative position.",
+    "caption_ar": "المساحة = ∫ (الأعلى − الأسفل)",
+    "caption_en": "Area = ∫ (top − bottom)",
+    "source_ids": [
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-06",
+     "tm/brain/misconceptions/math.json#MC-MATH-196"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "مثال تطبيقي"
+     },
+     {
+      "name": "question",
+      "value": "وحدة الطول 2cm. احسب بـ cm² مساحة الحيز بين y = x و y = x² على [0;1]."
+     }
+    ],
+    "voice_ar": "لِنُطَبِّقْ. وَحْدَةُ الطُّولِ سَنْتِيمِتْرَانِ. نَحْسُبُ مَسَاحَةَ الحَيِّزِ بَيْنَ المُنْحَنَيَيْنِ عَلَى المَجَالِ مِنْ صِفْرٍ إِلَى وَاحِدٍ.",
+    "voice_en": "Let's apply it. The unit of length is 2 cm. We compute the area of the region between the curves on the interval from 0 to 1.",
+    "caption_ar": "مثال: المساحة بين منحنيين",
+    "caption_en": "Example: area between two curves",
+    "source_ids": [
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-06"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "على [0;1]: x − x² = x(1 − x) ≥ 0، إذن y = x فوق"
+     },
+     {
+      "name": "circle",
+      "value": "y = x فوق"
+     }
+    ],
+    "voice_ar": "عَلَى هَذَا المَجَالِ، إِكْس نَاقِصَ إِكْس تَرْبِيعْ لَا يَكُونُ سَالِبًا. إِذَنْ إِيغْرِيك يُسَاوِي إِكْس هُوَ الأَعْلَى.",
+    "voice_en": "On this interval, x minus x squared is never negative. So y equals x is the top one.",
+    "caption_ar": "الوضع النسبي أولا",
+    "caption_en": "Relative position first",
+    "source_ids": [
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-06"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\int_0^1 (x-x^2)\\,dx"
+     },
+     {
+      "name": "to",
+      "value": "\\frac{1}{2}-\\frac{1}{3}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{1}{6}"
+     }
+    ],
+    "voice_ar": "التَّكَامُلُ يُسَاوِي نِصْفًا نَاقِصَ ثُلُثٍ، أَيْ سُدُسٌ مِنْ وَحْدَةِ المَسَاحَةِ.",
+    "voice_en": "The integral equals one half minus one third, that is one sixth of an area unit.",
+    "caption_ar": "النتيجة: 1/6 وحدة مساحة",
+    "caption_en": "Result: 1/6 area unit",
+    "source_ids": [
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-06"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "(1/6) × 2"
+     },
+     {
+      "name": "right",
+      "value": "(1/6) × 4 = 2/3 cm²"
+     },
+     {
+      "name": "cross_out",
+      "value": "× 2"
+     },
+     {
+      "name": "fix",
+      "value": "× 4"
+     }
+    ],
+    "voice_ar": "وَهُنَا فَخٌّ كَلَاسِيكِيٌّ: وَحْدَةُ المَسَاحَةِ تُسَاوِي مُرَبَّعَ وَحْدَةِ الطُّولِ. أَيْ أَرْبَعَةُ سَنْتِيمِتْرَاتٍ مُرَبَّعَةٍ. فَنَضْرِبُ سُدُسًا فِي أَرْبَعَةٍ.",
+    "voice_en": "And here is a classic trap: the area unit equals the square of the length unit. That is 4 square centimetres. So we multiply one sixth by 4.",
+    "caption_ar": "نضرب في مربع الوحدة",
+    "caption_en": "Multiply by the unit squared",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-195",
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-06"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "بكالوريا 2025 - تقني رياضي - الموضوع 1 - التمرين 4"
+     },
+     {
+      "name": "question",
+      "value": "f(x) = x + (x² + 1)e^{−x} ، وحدة الطول 2cm. استنتج بـ cm² مساحة الحيز المحدد بـ (C_f) والمستقيمات y = x و x = 0 و x = 1"
+     }
+    ],
+    "voice_ar": "وَالآنَ سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا أَلْفَيْنِ وَخَمْسَةٍ وَعِشْرِينَ، تَقْنِيٌّ رِيَاضِيٌّ. وَحْدَةُ الطُّولِ سَنْتِيمِتْرَانِ.",
+    "voice_en": "Now a real question from the bac 2025, Technical Maths. The unit of length is 2 cm.",
+    "caption_ar": "سؤال حقيقي من البكالوريا 2025",
+    "caption_en": "A real question from the 2025 bac",
+    "source_ids": [
+     "tm/out/3015/chapter_06/practice.json#tp_01"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "f(x) − x = (x² + 1)e^{−x} > 0 ، إذن (C_f) فوق y = x"
+     },
+     {
+      "name": "circle",
+      "value": "(C_f) فوق y = x"
+     }
+    ],
+    "voice_ar": "نَدْرُسُ أَوَّلًا الوَضْعَ النِّسْبِيَّ: الفَرْقُ مُوجَبٌ تَمَامًا، فَالمُنْحَنَى فَوْقَ المُسْتَقِيمِ.",
+    "voice_en": "First we study the relative position: the difference is strictly positive, so the curve is above the line.",
+    "caption_ar": "المنحنى فوق المستقيم",
+    "caption_en": "The curve is above the line",
+    "source_ids": [
+     "tm/out/3015/chapter_06/practice.json#tp_01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "A=4\\int_0^1 k(x)\\,dx"
+     },
+     {
+      "name": "to",
+      "value": "A=4\\left(h(1)-h(0)\\right)"
+     },
+     {
+      "name": "accent",
+      "value": "12-\\frac{24}{e}"
+     }
+    ],
+    "voice_ar": "ثُمَّ المَسَاحَةُ أَرْبَعَةٌ فِي التَّكَامُلِ، وَبِاسْتِعْمَالِ الدَّالَّةِ الأَصْلِيَّةِ المُعْطَاةِ نَجِدُ اثْنَيْ عَشَرَ نَاقِصَ أَرْبَعَةٍ وَعِشْرِينَ عَلَى إِ.",
+    "voice_en": "Then the area is 4 times the integral, and using the given primitive we get 12 minus 24 over e.",
+    "caption_ar": "A = 12 − 24/e cm²",
+    "caption_en": "A = 12 − 24/e cm²",
+    "source_ids": [
+     "tm/out/3015/chapter_06/practice.json#tp_01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "التمرين 4 - السؤال 5ب"
+     },
+     {
+      "name": "points",
+      "value": "0.25"
+     }
+    ],
+    "voice_ar": "كَانَ هَذَا سُؤَالًا بِرُبْعِ نُقْطَةٍ. وَخُطُوَاتُهُ: وَضْعٌ نِسْبِيٌّ، ثُمَّ تَكَامُلٌ، ثُمَّ تَحْوِيلُ الوَحْدَةِ.",
+    "voice_en": "This was a quarter-point question. Its steps: relative position, then integral, then unit conversion.",
+    "caption_ar": "ربع نقطة، ثلاث خطوات",
+    "caption_en": "A quarter point, three steps",
+    "source_ids": [
+     "tm/out/3015/chapter_06/practice.json#tp_01"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "tm/brain/tm_ch06.json#skill_cards/M-INT-06"
+   ]
+  },
+  "source_ids": [
+   "tm/brain/tm_ch06.json#skill_cards/M-INT-06",
+   "tm/brain/misconceptions/math.json#MC-MATH-195",
+   "tm/brain/misconceptions/math.json#MC-MATH-196",
+   "tm/out/3015/chapter_06/practice.json#tp_01"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "x - x^2 = x(1 - x)",
+    "lhs": "x - x**2",
+    "rhs": "x*(1 - x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "1/2 - 1/3 = 1/6",
+    "lhs": "Rational(1,2) - Rational(1,3)",
+    "rhs": "Rational(1,6)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(1/6) x 4 = 2/3",
+    "lhs": "Rational(1,6)*4",
+    "rhs": "Rational(2,3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version (1/6) x 2 does not give 2/3",
+    "lhs": "Rational(1,6)*2",
+    "rhs": "Rational(2,3)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "f(x) - x = (x^2+1)e^(-x) for f(x) = x + (x^2+1)e^(-x)",
+    "lhs": "(x + (x**2 + 1)*exp(-x)) - x",
+    "rhs": "(x**2 + 1)*exp(-x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "h(x) = (-x^2-2x-3)e^(-x) is a primitive of k(x) = (x^2+1)e^(-x)",
+    "lhs": "diff((-x**2 - 2*x - 3)*exp(-x), x)",
+    "rhs": "(x**2 + 1)*exp(-x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "4(h(1) - h(0)) = 12 - 24/e",
+    "lhs": "4*(((-1 - 2 - 3)*exp(-1)) - (-3))",
+    "rhs": "12 - 24*exp(-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "12 - 24/e is approximately 3.17",
+    "lhs": "12 - 24*exp(-1)",
+    "rhs": "Float(3.17)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count (11 scored questions, M-INT-06) was not used in this video to keep it short.",
+   "The statement 'h is a primitive of k' from the bac item is only mentioned in voice, not shown in the exam sheet text."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 7 bac_paper.exam_sheet.header 50 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 142,
+  "est_seconds": 62,
+  "declared_seconds": 66,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "x - x^2 = x(1 - x)",
+    "lhs": "x - x**2",
+    "rhs": "x*(1 - x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-x**2 + x",
+     "rhs": "x*(1 - x)"
+    }
+   },
+   {
+    "claim_en": "1/2 - 1/3 = 1/6",
+    "lhs": "Rational(1,2) - Rational(1,3)",
+    "rhs": "Rational(1,6)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/6",
+     "rhs": "1/6"
+    }
+   },
+   {
+    "claim_en": "(1/6) x 4 = 2/3",
+    "lhs": "Rational(1,6)*4",
+    "rhs": "Rational(2,3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2/3",
+     "rhs": "2/3"
+    }
+   },
+   {
+    "claim_en": "Wrong version (1/6) x 2 does not give 2/3",
+    "lhs": "Rational(1,6)*2",
+    "rhs": "Rational(2,3)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0.333)",
+     "lhs": "1/3",
+     "rhs": "2/3"
+    }
+   },
+   {
+    "claim_en": "f(x) - x = (x^2+1)e^(-x) for f(x) = x + (x^2+1)e^(-x)",
+    "lhs": "(x + (x**2 + 1)*exp(-x)) - x",
+    "rhs": "(x**2 + 1)*exp(-x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(x**2 + 1)*exp(-x)",
+     "rhs": "(x**2 + 1)*exp(-x)"
+    }
+   },
+   {
+    "claim_en": "h(x) = (-x^2-2x-3)e^(-x) is a primitive of k(x) = (x^2+1)e^(-x)",
+    "lhs": "diff((-x**2 - 2*x - 3)*exp(-x), x)",
+    "rhs": "(x**2 + 1)*exp(-x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(-2*x - 2)*exp(-x) - (-x**2 - 2*x - 3)*exp(-x)",
+     "rhs": "(x**2 + 1)*exp(-x)"
+    }
+   },
+   {
+    "claim_en": "4(h(1) - h(0)) = 12 - 24/e",
+    "lhs": "4*(((-1 - 2 - 3)*exp(-1)) - (-3))",
+    "rhs": "12 - 24*exp(-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "12 - 24*exp(-1)",
+     "rhs": "12 - 24*exp(-1)"
+    }
+   },
+   {
+    "claim_en": "12 - 24/e is approximately 3.17",
+    "lhs": "12 - 24*exp(-1)",
+    "rhs": "Float(3.17)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.005 (|diff| = 0.000893)",
+     "lhs": "12 - 24*exp(-1)",
+     "rhs": "3.17000000000000"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3715,
+  "output_tokens": 14793,
+  "output_tokens_details": {
+   "thinking_tokens": 9762
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.078332,
+ "batch_price": true
+}

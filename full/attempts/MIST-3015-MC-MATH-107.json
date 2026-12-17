@@ -1,0 +1,304 @@
+{
+ "id": "MIST-3015-MC-MATH-107",
+ "job": {
+  "id": "MIST-3015-MC-MATH-107",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "tm/tm_ch03",
+  "module": "3015",
+  "chapter": "chapter_03",
+  "also_modules": [],
+  "misconception": "MC-MATH-107",
+  "quiz_options_using_it": 14,
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: حالات عدم التعيين في النهايات",
+   "en": "Common mistake: indeterminate forms in limits"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "∞ − ∞ = 0"
+    },
+    {
+     "name": "right",
+     "value": "∞ − ∞ : نحوّل العبارة"
+    },
+    {
+     "name": "cross_out",
+     "value": "= 0"
+    },
+    {
+     "name": "fix",
+     "value": "نحوّل العبارة"
+    }
+   ],
+   "voice_ar": "لَانِهَايَةٍ نَاقِصَ لَانِهَايَةٍ، هَلْ يُسَاوِي صِفْرًا؟ لَا!",
+   "voice_en": "Infinity minus infinity, does it equal zero? No!",
+   "caption_ar": "هل ∞ − ∞ = 0؟",
+   "caption_en": "Is ∞ − ∞ = 0?",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-107"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "∞ − ∞ || 0 × ∞ || ∞/∞ || 0/0"
+     },
+     {
+      "name": "accent",
+      "value": "∞ − ∞"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "أَرْبَعُ حَالَاتٍ فَقَطْ: لَانِهَايَةٍ نَاقِصَ لَانِهَايَةٍ، صِفْرٌ ضَرْبَ لَانِهَايَةٍ، لَانِهَايَةٍ عَلَى لَانِهَايَةٍ، صِفْرٌ عَلَى صِفْرٍ.",
+    "voice_en": "Only four forms: infinity minus infinity, zero times infinity, infinity over infinity, zero over zero.",
+    "caption_ar": "أربع حالات فقط غير معيّنة",
+    "caption_en": "Only four indeterminate forms",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-03",
+     "tm/brain/misconceptions/math.json#MC-MATH-107"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "∞ + ∞ حالة عدم تعيين"
+     },
+     {
+      "name": "right",
+      "value": "∞ + ∞ = +∞"
+     },
+     {
+      "name": "cross_out",
+      "value": "حالة عدم تعيين"
+     },
+     {
+      "name": "fix",
+      "value": "= +∞"
+     }
+    ],
+    "voice_ar": "لَكِنَّ لَانِهَايَةٍ زَائِدَ لَانِهَايَةٍ حَالَةٌ مُعَيَّنَةٌ، وَتُسَاوِي زَائِدَ لَانِهَايَةٍ.",
+    "voice_en": "But infinity plus infinity is a determined form, and it equals plus infinity.",
+    "caption_ar": "∞ + ∞ معيّنة",
+    "caption_en": "∞ + ∞ is determined",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-107",
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-03"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\lim_{x \\to +\\infty} (x^{2}+1)\\left(\\frac{1}{x}-2\\right)"
+     },
+     {
+      "name": "to",
+      "value": "(+\\infty)\\times(-2)"
+     },
+     {
+      "name": "accent",
+      "value": "-\\infty"
+     }
+    ],
+    "voice_ar": "لِنَرَ مِثَالًا. الجُزْءُ الأَوَّلُ يَؤُولُ إِلَى زَائِدِ لَانِهَايَةٍ، وَالثَّانِي إِلَى سَالِبِ اثْنَيْنِ، فَالنَّتِيجَةُ سَالِبُ لَانِهَايَةٍ.",
+    "voice_en": "Let's see an example. The first part tends to plus infinity, the second to minus two, so the result is minus infinity.",
+    "caption_ar": "ليست حالة عدم تعيين",
+    "caption_en": "Not an indeterminate form",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-03"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "احسبوا نهاية كل جزء || ثم اسألوا || هل هي عدم تعيين؟"
+     },
+     {
+      "name": "accent",
+      "value": "هل هي عدم تعيين؟"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "أَوَّلًا: احْسُبُوا نِهَايَةَ كُلِّ جُزْءٍ. ثُمَّ اسْأَلُوا: هَلْ هِيَ حَالَةُ عَدَمِ تَعْيِينٍ؟",
+    "voice_en": "First: find the limit of each part. Then ask: is it an indeterminate form?",
+    "caption_ar": "نهاية كل جزء أولا",
+    "caption_en": "Limit of each part first",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-03"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت للمزيد"
+    }
+   ],
+   "voice_ar": "تَذَكَّرُوا هَذِهِ القَاعِدَةَ، وَتَابِعُوا فْهِمْتْ لِلْمَزِيدِ.",
+   "voice_en": "Remember this rule, and follow Fhemt for more.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3015/chapter_03/source.json#chapter.title",
+   "tm/brain/misconceptions/math.json#MC-MATH-107",
+   "tm/brain/tm_ch03.json#skill_cards/M-LIM-03"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "In the worked example, 1/x - 2 tends to -2 as x tends to +infinity",
+    "lhs": "limit(1/x - 2, x, oo)",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "x^2 + 1 tends to +infinity: its reciprocal tends to 0",
+    "lhs": "limit(1/(x**2 + 1), x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The product (x^2+1)(1/x-2) grows without bound in size (its reciprocal tends to 0), consistent with (+infinity) times (-2) giving -infinity",
+    "lhs": "limit(1/((x**2 + 1)*(1/x - 2)), x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 64,
+  "est_seconds": 28,
+  "declared_seconds": 38,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "In the worked example, 1/x - 2 tends to -2 as x tends to +infinity",
+    "lhs": "limit(1/x - 2, x, oo)",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-2",
+     "rhs": "-2"
+    }
+   },
+   {
+    "claim_en": "x^2 + 1 tends to +infinity: its reciprocal tends to 0",
+    "lhs": "limit(1/(x**2 + 1), x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "The product (x^2+1)(1/x-2) grows without bound in size (its reciprocal tends to 0), consistent with (+infinity) times (-2) giving -infinity",
+    "lhs": "limit(1/((x**2 + 1)*(1/x - 2)), x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2935,
+  "output_tokens": 6734,
+  "output_tokens_details": {
+   "thinking_tokens": 4264
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.037257,
+ "batch_price": true,
+ "fails": []
+}

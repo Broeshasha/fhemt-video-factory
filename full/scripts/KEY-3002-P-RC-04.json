@@ -1,0 +1,475 @@
+{
+ "id": "KEY-3002-P-RC-04",
+ "job": {
+  "id": "KEY-3002-P-RC-04",
+  "kind": "key_idea",
+  "subject": "phy",
+  "batch": "v2/phy_ch02",
+  "module": "3002",
+  "chapter": "chapter_02",
+  "also_modules": [
+   "3012"
+  ],
+  "skill": "P-RC-04",
+  "bac_count": 49,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "notebook"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "ثابت الزمن τ = RC",
+   "en": "Time constant τ = RC"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "notebook"
+  ],
+  "hook": {
+   "seconds": 5,
+   "template": "math_motion.graph_draw",
+   "params": [
+    {
+     "name": "curve",
+     "value": "E(1-e^{-t/\\tau})"
+    },
+    {
+     "name": "x_min",
+     "value": "0"
+    },
+    {
+     "name": "x_max",
+     "value": "5"
+    },
+    {
+     "name": "marks",
+     "value": "t = \\tau || u_C = 0,63 E"
+    },
+    {
+     "name": "accent",
+     "value": "ثابت الزمن τ"
+    }
+   ],
+   "voice_ar": "لِمَاذَا يَتَأَخَّرُ شَحْنُ المُكَثِّفِ؟ الجَوَابُ فِي ثَابِتِ الزَّمَنِ.",
+   "voice_en": "Why is the capacitor slow to charge? The answer is in the time constant.",
+   "caption_ar": "لماذا يتأخر الشحن؟",
+   "caption_en": "Why is charging slow?",
+   "source_ids": [
+    "v2/brain/phy_ch02.json#skill_cards/P-RC-04"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "τ = RC || الوحدة: الثانية"
+     }
+    ],
+    "voice_ar": "ثَابِتُ الزَّمَنِ تُو يُسَاوِي إِرْ ضَرْبَ سِي، وَيُقَاسُ بِالثَّانِيَةِ.",
+    "voice_en": "The time constant tau equals R times C, and is measured in seconds.",
+    "caption_ar": "τ = RC بالثانية",
+    "caption_en": "τ = RC, in seconds",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RC-04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "τ = R / C"
+     },
+     {
+      "name": "right",
+      "value": "τ = RC"
+     },
+     {
+      "name": "cross_out",
+      "value": "R / C"
+     },
+     {
+      "name": "fix",
+      "value": "RC"
+     }
+    ],
+    "voice_ar": "اِنْتَبِهُوا، مِنَ الأَخْطَاءِ الشَّائِعَةِ أَنْ يُكْتَبَ تُو يُسَاوِي إِرْ عَلَى سِي. الصَّحِيحُ: إِرْ ضَرْبَ سِي.",
+    "voice_en": "Watch out: a common mistake is writing tau = R over C. The correct form: R times C.",
+    "caption_ar": "لا تقلبوا العلاقة",
+    "caption_en": "Don't invert the formula",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-054"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\tau = RC"
+     },
+     {
+      "name": "to",
+      "value": "C = \\frac{\\tau}{R}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{\\tau}{R}"
+     }
+    ],
+    "voice_ar": "وَمِنْ هُنَا، سِي يُسَاوِي تُو عَلَى إِرْ. وَكَذَلِكَ إِرْ يُسَاوِي تُو عَلَى سِي.",
+    "voice_en": "From here, C = tau over R. Likewise R = tau over C.",
+    "caption_ar": "C = τ/R و R = τ/C",
+    "caption_en": "C = τ/R and R = τ/C",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-054"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "notebook.highlighter",
+    "params": [
+     {
+      "name": "text",
+      "value": "عند t = τ: الشحن 0,63 E والتفريغ 0,37 E"
+     },
+     {
+      "name": "highlight",
+      "value": "0,63 E"
+     }
+    ],
+    "voice_ar": "عِنْدَ تِي يُسَاوِي تُو: فِي الشَّحْنِ صِفْر فَاصِل ثَلَاثَةٌ وَسِتُّونَ إِي، وَفِي التَّفْرِيغِ صِفْر فَاصِل سَبْعَةٌ وَثَلَاثُونَ إِي.",
+    "voice_en": "At t = tau: when charging, 0.63 E; when discharging, 0.37 E.",
+    "caption_ar": "الشحن 0,63 E والتفريغ 0,37 E",
+    "caption_en": "Charging 0.63 E, discharging 0.37 E",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RC-04",
+     "v2/brain/misconceptions/phy.json#MC-PHY-053"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "النظام الانتقالي يدوم τ"
+     },
+     {
+      "name": "right",
+      "value": "النظام الانتقالي ينتهي بعد 5τ"
+     },
+     {
+      "name": "cross_out",
+      "value": "يدوم τ"
+     },
+     {
+      "name": "fix",
+      "value": "5τ"
+     }
+    ],
+    "voice_ar": "وَخَطَأٌ آخَرُ: ظَنُّ أَنَّ النِّظَامَ الِانْتِقَالِيَّ يَدُومُ تُو فَقَطْ. عَمَلِيًّا يَنْتَهِي بَعْدَ خَمْسَةِ تُو.",
+    "voice_en": "Another mistake: thinking the transient lasts only tau. In practice it ends after 5 tau.",
+    "caption_ar": "النظام الانتقالي ≈ 5τ",
+    "caption_en": "The transient ≈ 5τ",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-055"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "R = 4,7 kΩ ، C = 10 µF || τ = 4,7 × 10³ × 10 × 10⁻⁶ || τ = 4,7 × 10⁻² s"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: إِرْ يُسَاوِي أَرْبَعَةً فَاصِل سَبْعَةً كِيلُو أُوم، وَسِي يُسَاوِي عَشَرَةَ مِيكْرُو فَارَاد. نُحَوِّلُ الوَحَدَاتِ أَوَّلًا، ثُمَّ نَضْرِبُ.",
+    "voice_en": "Example: R = 4.7 kΩ and C = 10 µF. We convert the units first, then multiply.",
+    "caption_ar": "حوّلوا الوحدات ثم اضربوا",
+    "caption_en": "Convert units, then multiply",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RC-04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "notebook.highlighter",
+    "params": [
+     {
+      "name": "text",
+      "value": "τ = 47 ms ، 5τ ≈ 0,24 s"
+     },
+     {
+      "name": "highlight",
+      "value": "0,24 s"
+     }
+    ],
+    "voice_ar": "إِذَنْ تُو يُسَاوِي سَبْعَةً وَأَرْبَعِينَ مِيلِي ثَانِيَةً، وَخَمْسَةُ تُو يُقَارِبُ صِفْر فَاصِل أَرْبَعَةٌ وَعِشْرُونَ ثَانِيَةً.",
+    "voice_en": "So tau = 47 ms, and 5 tau ≈ 0.24 s.",
+    "caption_ar": "τ = 47 ms ، 5τ ≈ 0,24 s",
+    "caption_en": "τ = 47 ms; 5τ ≈ 0.24 s",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RC-04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "49 سؤالا مسجلا في أسئلة البكالوريا الحقيقية، 2008-2026"
+     },
+     {
+      "name": "color",
+      "value": "amber"
+     }
+    ],
+    "voice_ar": "فِي فَهْرَسِنَا لِأَسْئِلَةِ البَكَالُورْيَا الحَقِيقِيَّةِ، تِسْعَةٌ وَأَرْبَعُونَ سُؤَالًا مُسَجَّلًا تَخُصُّ هَذِهِ المَهَارَةَ، بَيْنَ أَلْفَيْنِ وَثَمَانِيَةٍ وَأَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ.",
+    "voice_en": "In our index of real bac questions, 49 scored questions use this skill, between 2008 and 2026.",
+    "caption_ar": "49 سؤالا في البكالوريا",
+    "caption_en": "49 bac questions",
+    "source_ids": [
+     "v2/brain/phy/bac_steps.json#3002/count/P-RC-04"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3002/chapter_02/source.json#chapter.title",
+   "v2/brain/phy_ch02.json#skill_cards/P-RC-04",
+   "v2/brain/misconceptions/phy.json#MC-PHY-053",
+   "v2/brain/misconceptions/phy.json#MC-PHY-054",
+   "v2/brain/misconceptions/phy.json#MC-PHY-055",
+   "v2/brain/phy/bac_steps.json#3002/count/P-RC-04"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "If tau = RC then tau/R = C",
+    "lhs": "(R*C)/R",
+    "rhs": "C",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "If tau = RC then tau/C = R",
+    "lhs": "(R*C)/C",
+    "rhs": "R",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong version tau = R/C is not equal to RC",
+    "lhs": "R*C",
+    "rhs": "R/C",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "4.7e3 x 10 x 10^-6 = 4.7e-2 s",
+    "lhs": "Rational(47,10)*1000*10*Rational(1,1000000)",
+    "rhs": "Rational(47,1000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "5 tau is about 0.24 s",
+    "lhs": "5*Rational(47,1000)",
+    "rhs": "Rational(24,100)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.006
+   },
+   {
+    "claim_en": "Charging at t = tau: 1 - e^-1 is about 0.63",
+    "lhs": "1-exp(-1)",
+    "rhs": "Float(0.63)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005
+   },
+   {
+    "claim_en": "Discharging at t = tau: e^-1 is about 0.37",
+    "lhs": "exp(-1)",
+    "rhs": "Float(0.37)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 135,
+  "est_seconds": 59,
+  "declared_seconds": 69,
+  "styles_used": [
+   "math_motion",
+   "notebook",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "If tau = RC then tau/R = C",
+    "lhs": "(R*C)/R",
+    "rhs": "C",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "C",
+     "rhs": "C"
+    }
+   },
+   {
+    "claim_en": "If tau = RC then tau/C = R",
+    "lhs": "(R*C)/C",
+    "rhs": "R",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "R",
+     "rhs": "R"
+    }
+   },
+   {
+    "claim_en": "The wrong version tau = R/C is not equal to RC",
+    "lhs": "R*C",
+    "rhs": "R/C",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "C*R",
+     "rhs": "R/C"
+    }
+   },
+   {
+    "claim_en": "4.7e3 x 10 x 10^-6 = 4.7e-2 s",
+    "lhs": "Rational(47,10)*1000*10*Rational(1,1000000)",
+    "rhs": "Rational(47,1000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "47/1000",
+     "rhs": "47/1000"
+    }
+   },
+   {
+    "claim_en": "5 tau is about 0.24 s",
+    "lhs": "5*Rational(47,1000)",
+    "rhs": "Rational(24,100)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.006,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.006 (|diff| = 0.005)",
+     "lhs": "47/200",
+     "rhs": "6/25"
+    }
+   },
+   {
+    "claim_en": "Charging at t = tau: 1 - e^-1 is about 0.63",
+    "lhs": "1-exp(-1)",
+    "rhs": "Float(0.63)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.005 (|diff| = 0.00212)",
+     "lhs": "1 - exp(-1)",
+     "rhs": "0.630000000000000"
+    }
+   },
+   {
+    "claim_en": "Discharging at t = tau: e^-1 is about 0.37",
+    "lhs": "exp(-1)",
+    "rhs": "Float(0.37)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.005 (|diff| = 0.00212)",
+     "lhs": "exp(-1)",
+     "rhs": "0.370000000000000"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3410,
+  "output_tokens": 9390,
+  "output_tokens_details": {
+   "thinking_tokens": 5365
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.051012,
+ "batch_price": true
+}

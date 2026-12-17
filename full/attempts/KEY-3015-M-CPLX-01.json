@@ -1,0 +1,611 @@
+{
+ "id": "KEY-3015-M-CPLX-01",
+ "job": {
+  "id": "KEY-3015-M-CPLX-01",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch10",
+  "module": "3015",
+  "chapter": "chapter_10",
+  "also_modules": [],
+  "skill": "M-CPLX-01",
+  "bac_count": 0,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "الشكل الجبري للعدد المركب",
+   "en": "Algebraic form of a complex number"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "i^{2}"
+    },
+    {
+     "name": "to",
+     "value": "-1"
+    },
+    {
+     "name": "accent",
+     "value": "-1"
+    }
+   ],
+   "voice_ar": "مَاذَا يُسَاوِي مُرَبَّعُ الوَحْدَةِ التَّخَيُّلِيَّةِ؟ لِنَرَ ذَلِكَ مَعًا.",
+   "voice_en": "What does the square of the imaginary unit equal? Let's see together.",
+   "caption_ar": "ماذا يساوي i²؟",
+   "caption_en": "What does i² equal?",
+   "source_ids": [
+    "tm/brain/tm_ch10.json#skill_cards/M-CPLX-01"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "z = x + iy"
+     },
+     {
+      "name": "term",
+      "value": "y"
+     },
+     {
+      "name": "direction",
+      "value": "down"
+     },
+     {
+      "name": "result",
+      "value": "\\mathrm{Im}(z) = y"
+     }
+    ],
+    "voice_ar": "العَدَدُ المُرَكَّبُ: إِكْس زَائِدٌ الوَحْدَةُ التَّخَيُّلِيَّةُ ضَرْبُ إِيغْرِيك. الجُزْءُ التَّخَيُّلِيُّ هُوَ إِيغْرِيك، وَهُوَ عَدَدٌ حَقِيقِيٌّ بِدُونِ الوَحْدَةِ التَّخَيُّلِيَّةِ.",
+    "voice_en": "The complex number: x plus the imaginary unit times y. The imaginary part is y, and it is a real number, without the imaginary unit.",
+    "caption_ar": "الجزء التخيلي y عدد حقيقي",
+    "caption_en": "The imaginary part y is a real number",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-01",
+     "tm/brain/misconceptions/math.json#MC-MATH-241"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\frac{1+2i}{3-i}"
+     },
+     {
+      "name": "to",
+      "value": "\\frac{(1+2i)(3+i)}{(3-i)(3+i)}"
+     },
+     {
+      "name": "accent",
+      "value": "3+i"
+     }
+    ],
+    "voice_ar": "لِنَكْتُبْ عَلَى الشَّكْلِ الجَبْرِيِّ: وَاحِدٌ زَائِدٌ ضِعْفُ الوَحْدَةِ التَّخَيُّلِيَّةِ، مَقْسُومٌ عَلَى: ثَلَاثَةٌ نَاقِصُ الوَحْدَةِ التَّخَيُّلِيَّةِ. نَضْرِبُ فِي مُرَافِقِ المَقَامِ.",
+    "voice_en": "Let's write in algebraic form: one plus twice the imaginary unit, divided by: three minus the imaginary unit. We multiply by the conjugate of the denominator.",
+    "caption_ar": "نضرب في مرافق المقام",
+    "caption_en": "Multiply by the conjugate of the denominator",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "(1+2i)(3+i) = 3 + i + 6i + 2i^{2}"
+     },
+     {
+      "name": "cancel",
+      "value": "2i^{2}"
+     },
+     {
+      "name": "result",
+      "value": "1 + 7i"
+     }
+    ],
+    "voice_ar": "الحَدُّ الأَخِيرُ ضِعْفُ مُرَبَّعِ الوَحْدَةِ التَّخَيُّلِيَّةِ، فَيُصْبِحُ نَاقِصَ اثْنَيْنِ. النَّتِيجَةُ: وَاحِدٌ زَائِدٌ سَبْعَةُ أَمْثَالِ الوَحْدَةِ التَّخَيُّلِيَّةِ.",
+    "voice_en": "The last term is twice the square of the imaginary unit, so it becomes minus two. The result: one plus seven times the imaginary unit.",
+    "caption_ar": "البسط يصبح 1 + 7i",
+    "caption_en": "The numerator becomes 1 + 7i",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "(3-i)(3+i)"
+     },
+     {
+      "name": "to",
+      "value": "9 + 1 = 10"
+     },
+     {
+      "name": "accent",
+      "value": "10"
+     }
+    ],
+    "voice_ar": "المَقَامُ: ثَلَاثَةٌ نَاقِصُ الوَحْدَةِ التَّخَيُّلِيَّةِ فِي ثَلَاثَةٍ زَائِدِ الوَحْدَةِ التَّخَيُّلِيَّةِ. يُسَاوِي تِسْعَةً زَائِدَ وَاحِدٍ، أَيْ عَشَرَةً.",
+    "voice_en": "The denominator: three minus the imaginary unit times three plus the imaginary unit. It equals nine plus one, that is ten.",
+    "caption_ar": "المقام يصبح عددا حقيقيا: 10",
+    "caption_en": "The denominator becomes a real number: 10",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\frac{1+7i}{10}"
+     },
+     {
+      "name": "term",
+      "value": "10"
+     },
+     {
+      "name": "direction",
+      "value": "down"
+     },
+     {
+      "name": "result",
+      "value": "\\frac{1}{10}+\\frac{7}{10}i"
+     }
+    ],
+    "voice_ar": "نَقْسِمُ الجُزْأَيْنِ عَلَى عَشَرَةٍ. الجَوَابُ: عُشْرٌ زَائِدٌ سَبْعَةُ أَعْشَارٍ ضَرْبُ الوَحْدَةِ التَّخَيُّلِيَّةِ.",
+    "voice_en": "We divide both parts by ten. The answer: one tenth plus seven tenths times the imaginary unit.",
+    "caption_ar": "الجواب: 1/10 + (7/10)i",
+    "caption_en": "Answer: 1/10 + (7/10)i",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "i² = 1"
+     },
+     {
+      "name": "right",
+      "value": "i² = −1"
+     },
+     {
+      "name": "cross_out",
+      "value": "i² = 1"
+     },
+     {
+      "name": "fix",
+      "value": "−1"
+     }
+    ],
+    "voice_ar": "خَطَأٌ شَائِعٌ: القَوْلُ إِنَّ مُرَبَّعَ الوَحْدَةِ التَّخَيُّلِيَّةِ يُسَاوِي وَاحِدًا. الصَّحِيحُ: يُسَاوِي نَاقِصَ وَاحِدٍ.",
+    "voice_en": "A common mistake: saying the square of the imaginary unit equals one. The correct value: it equals minus one.",
+    "caption_ar": "كل i² يصبح −1",
+    "caption_en": "Every i² becomes −1",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-238",
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "بكالوريا 2019 - جوان - تقني رياضي - الموضوع 2 - التمرين 3"
+     },
+     {
+      "name": "question",
+      "value": "تحقّق أنّ: (2 − 2√3)² = 16 − 8√3"
+     }
+    ],
+    "voice_ar": "وَهَذَا سُؤَالٌ حَقِيقِيٌّ مِنْ بَكَالُورْيَا أَلْفَيْنِ وَتِسْعَةَ عَشَرَ. فِيهِ نَشْرُ مُرَبَّعٍ مَعَ الحَدِّ المُضَاعَفِ.",
+    "voice_en": "And this is a real question from the 2019 Bac. It involves expanding a square with the cross term.",
+    "caption_ar": "سؤال حقيقي من البكالوريا 2019",
+    "caption_en": "A real question from the 2019 Bac",
+    "source_ids": [
+     "tm/out/3015/chapter_10/practice.json#tp_01",
+     "tm/brain/misconceptions/math.json#MC-MATH-239"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "(2-2\\sqrt{3})^{2}"
+     },
+     {
+      "name": "to",
+      "value": "4 - 8\\sqrt{3} + 12"
+     },
+     {
+      "name": "accent",
+      "value": "-8\\sqrt{3}"
+     }
+    ],
+    "voice_ar": "نَنْشُرُ: أَرْبَعَةٌ نَاقِصُ ثَمَانِيَةِ جَذْرِ ثَلَاثَةٍ، زَائِدُ اثْنَيْ عَشَرَ. المَجْمُوعُ: سِتَّةَ عَشَرَ نَاقِصَ ثَمَانِيَةِ جَذْرِ ثَلَاثَةٍ.",
+    "voice_en": "We expand: four minus eight root three, plus twelve. The total: sixteen minus eight root three.",
+    "caption_ar": "= 16 − 8√3",
+    "caption_en": "= 16 − 8√3",
+    "source_ids": [
+     "tm/out/3015/chapter_10/practice.json#tp_01"
+    ]
+   },
+   {
+    "seconds": 3,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "التحقق من المساواة"
+     },
+     {
+      "name": "points",
+      "value": "0.5"
+     }
+    ],
+    "voice_ar": "وَقِيمَةُ هَذَا السُّؤَالِ نِصْفُ نُقْطَةٍ.",
+    "voice_en": "This question is worth half a point.",
+    "caption_ar": "نصف نقطة",
+    "caption_en": "Half a point",
+    "source_ids": [
+     "tm/out/3015/chapter_10/practice.json#tp_01"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة في فهمت"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3015/chapter_10/source.json#chapter.title",
+   "tm/brain/tm_ch10.json#skill_cards/M-CPLX-01",
+   "tm/brain/misconceptions/math.json#MC-MATH-238",
+   "tm/brain/misconceptions/math.json#MC-MATH-239",
+   "tm/brain/misconceptions/math.json#MC-MATH-241",
+   "tm/out/3015/chapter_10/practice.json#tp_01"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Real part of (1+2i)(3+i): 3 + 2·i² with i² = -1 gives 1",
+    "lhs": "3 + 2*(-1)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Imaginary part of (1+2i)(3+i): i + 6i = 7i, so coefficient 7",
+    "lhs": "1 + 6",
+    "rhs": "7",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Denominator (3 - i)(3 + i) = 9 + 1 = 10",
+    "lhs": "9 + 1",
+    "rhs": "10",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Real part of the answer: 1/10",
+    "lhs": "Rational(1,10)",
+    "rhs": "1/Integer(10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Imaginary coefficient of the answer: 7/10",
+    "lhs": "Rational(7,10)",
+    "rhs": "7/Integer(10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version: using i² = 1 would give real part 3 + 2 = 5, which is NOT 1",
+    "lhs": "3 + 2*1",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2019 item: (2 - 2√3)² = 16 - 8√3",
+    "lhs": "(2-2*sqrt(3))**2",
+    "rhs": "16 - 8*sqrt(3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Expanded form 4 - 8√3 + 12 equals 16 - 8√3",
+    "lhs": "4 - 8*sqrt(3) + 12",
+    "rhs": "16 - 8*sqrt(3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Cross term 2 × 2 × 2√3 = 8√3",
+    "lhs": "2*2*2*sqrt(3)",
+    "rhs": "8*sqrt(3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(2√3)² = 12",
+    "lhs": "(2*sqrt(3))**2",
+    "rhs": "12",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version: forgetting the cross term gives 4 + 12 = 16, which is NOT equal to (2 - 2√3)²",
+    "lhs": "(2-2*sqrt(3))**2",
+    "rhs": "4 + 12",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac index count for skill M-CPLX-01 is 0 scored questions, so it is not used in the video.",
+   "The pack gives no Arabic reading for the letter i, so the imaginary unit is read as «الوَحْدَةُ التَّخَيُّلِيَّةُ».",
+   "The 2019 bac item is about squaring real numbers, not complex numbers; it is used only to show the cross term from misconception MC-MATH-239."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 7 bac_paper.exam_sheet.header 57 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 144,
+  "est_seconds": 63,
+  "declared_seconds": 68,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Real part of (1+2i)(3+i): 3 + 2·i² with i² = -1 gives 1",
+    "lhs": "3 + 2*(-1)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "Imaginary part of (1+2i)(3+i): i + 6i = 7i, so coefficient 7",
+    "lhs": "1 + 6",
+    "rhs": "7",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "7",
+     "rhs": "7"
+    }
+   },
+   {
+    "claim_en": "Denominator (3 - i)(3 + i) = 9 + 1 = 10",
+    "lhs": "9 + 1",
+    "rhs": "10",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "10",
+     "rhs": "10"
+    }
+   },
+   {
+    "claim_en": "Real part of the answer: 1/10",
+    "lhs": "Rational(1,10)",
+    "rhs": "1/Integer(10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/10",
+     "rhs": "1/10"
+    }
+   },
+   {
+    "claim_en": "Imaginary coefficient of the answer: 7/10",
+    "lhs": "Rational(7,10)",
+    "rhs": "7/Integer(10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "7/10",
+     "rhs": "7/10"
+    }
+   },
+   {
+    "claim_en": "Wrong version: using i² = 1 would give real part 3 + 2 = 5, which is NOT 1",
+    "lhs": "3 + 2*1",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 4)",
+     "lhs": "5",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "Bac 2019 item: (2 - 2√3)² = 16 - 8√3",
+    "lhs": "(2-2*sqrt(3))**2",
+    "rhs": "16 - 8*sqrt(3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(2 - 2*sqrt(3))**2",
+     "rhs": "16 - 8*sqrt(3)"
+    }
+   },
+   {
+    "claim_en": "Expanded form 4 - 8√3 + 12 equals 16 - 8√3",
+    "lhs": "4 - 8*sqrt(3) + 12",
+    "rhs": "16 - 8*sqrt(3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "16 - 8*sqrt(3)",
+     "rhs": "16 - 8*sqrt(3)"
+    }
+   },
+   {
+    "claim_en": "Cross term 2 × 2 × 2√3 = 8√3",
+    "lhs": "2*2*2*sqrt(3)",
+    "rhs": "8*sqrt(3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "8*sqrt(3)",
+     "rhs": "8*sqrt(3)"
+    }
+   },
+   {
+    "claim_en": "(2√3)² = 12",
+    "lhs": "(2*sqrt(3))**2",
+    "rhs": "12",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "12",
+     "rhs": "12"
+    }
+   },
+   {
+    "claim_en": "Wrong version: forgetting the cross term gives 4 + 12 = 16, which is NOT equal to (2 - 2√3)²",
+    "lhs": "(2-2*sqrt(3))**2",
+    "rhs": "4 + 12",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 13.9)",
+     "lhs": "(2 - 2*sqrt(3))**2",
+     "rhs": "16"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3607,
+  "output_tokens": 16718,
+  "output_tokens_details": {
+   "thinking_tokens": 11539
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.087849,
+ "batch_price": true,
+ "fails": []
+}

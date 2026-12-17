@@ -1,0 +1,528 @@
+{
+ "id": "KEY-3004-M-EXP-02",
+ "job": {
+  "id": "KEY-3004-M-EXP-02",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch02",
+  "module": "3004",
+  "chapter": "chapter_02",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-EXP-02",
+  "bac_count": 0,
+  "styles": [
+   "wrong_right",
+   "notebook",
+   "math_motion"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "إشارة u(x)eˣ: الأسية موجبة دائما",
+   "en": "Sign of u(x)eˣ: the exponential is always positive"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "wrong_right",
+   "notebook",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "$e^{x}$ قد يكون سالبا"
+    },
+    {
+     "name": "right",
+     "value": "$e^{x} > 0$ من أجل كل $x$"
+    },
+    {
+     "name": "cross_out",
+     "value": "سالبا"
+    },
+    {
+     "name": "fix",
+     "value": "$e^{x} > 0$"
+    }
+   ],
+   "voice_ar": "هَلْ يُمْكِنُ أَنْ يَكُونَ إِ أُسْ إِكْس سَالِبًا؟",
+   "voice_en": "Can e to the x be negative?",
+   "caption_ar": "هل تكون الأسية سالبة؟",
+   "caption_en": "Can the exponential be negative?",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-010"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "$e^{x} > 0$ من أجل كل $x$ حقيقي || موجب تماما، لا ينعدم"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا هَذِهِ القَاعِدَةَ: إِ أُسْ إِكْس أَكْبَرُ تَمَامًا مِنْ صِفْرٍ، مِنْ أَجْلِ كُلِّ عَدَدٍ حَقِيقِيٍّ إِكْس.",
+    "voice_en": "Remember this rule: e to the x is strictly greater than zero, for every real number x.",
+    "caption_ar": "الأسية موجبة تماما",
+    "caption_en": "The exponential is strictly positive",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-02",
+     "v2/brain/misconceptions/math.json#MC-MATH-010"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "u(x)\\,e^{x}"
+     },
+     {
+      "name": "cancel",
+      "value": "e^{x}"
+     },
+     {
+      "name": "result",
+      "value": "u(x)"
+     }
+    ],
+    "voice_ar": "إِذَنْ فِي الجُدَاءِ يُو إِكْس ضَرْب إِ أُسْ إِكْس، الأُسِّيَّةُ لَا تُغَيِّرُ الإِشَارَةَ. نَضَعُهَا جَانِبًا لِأَنَّهَا مُوجَبَةٌ.",
+    "voice_en": "So in the product u(x) times e to the x, the exponential does not change the sign. We set it aside because it is positive.",
+    "caption_ar": "نضع الأسية جانبا",
+    "caption_en": "Set the exponential aside",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-02"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "ندرس إشارة $e^{x}$ فقط"
+     },
+     {
+      "name": "right",
+      "value": "ندرس إشارة $u(x)$"
+     },
+     {
+      "name": "cross_out",
+      "value": "إشارة $e^{x}$ فقط"
+     },
+     {
+      "name": "fix",
+      "value": "$u(x)$"
+     }
+    ],
+    "voice_ar": "فَخٌّ شَائِعٌ: دِرَاسَةُ إِشَارَةِ إِ أُسْ إِكْس فَقَطْ، وَنِسْيَانُ العَامِلِ يُو إِكْس. الصَّحِيحُ: إِشَارَةُ الجُدَاءِ هِيَ إِشَارَةُ يُو إِكْس.",
+    "voice_en": "A common trap: studying only the sign of e to the x and forgetting the factor u(x). The right way: the product has the sign of u(x).",
+    "caption_ar": "لا ننسى العامل u(x)",
+    "caption_en": "Do not forget the factor u(x)",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-011"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "إشارة $u(x)e^{x}$ = إشارة $u(x)$"
+     },
+     {
+      "name": "color",
+      "value": "amber"
+     }
+    ],
+    "voice_ar": "تَذْكِيرٌ سَرِيعٌ: إِشَارَةُ يُو إِكْس ضَرْب إِ أُسْ إِكْس هِيَ إِشَارَةُ يُو إِكْس.",
+    "voice_en": "Quick reminder: the sign of u(x) times e to the x is the sign of u(x).",
+    "caption_ar": "ندرس u(x) فقط",
+    "caption_en": "Study u(x) only",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-02"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f'(x)=(2-x)e^{x}"
+     },
+     {
+      "name": "to",
+      "value": "2-x"
+     },
+     {
+      "name": "accent",
+      "value": "2-x"
+     }
+    ],
+    "voice_ar": "لِنَرَ مِثَالًا: إِفْ بْرِيم إِكْس يُسَاوِي اثْنَانِ نَاقِص إِكْس، ضَرْب إِ أُسْ إِكْس. نَحْذِفُ الأُسِّيَّةَ المُوجَبَةَ.",
+    "voice_en": "Let's see an example: f prime of x equals two minus x, times e to the x. We set aside the positive exponential.",
+    "caption_ar": "مثال: ندرس إشارة f′(x)",
+    "caption_en": "Example: the sign of f′(x)",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-02"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "$e^{x} > 0$ من أجل كل $x$ || إشارة $f'(x)$ = إشارة $2 - x$"
+     }
+    ],
+    "voice_ar": "إِذَنْ إِشَارَةُ إِفْ بْرِيم إِكْس هِيَ إِشَارَةُ اثْنَانِ نَاقِص إِكْس. نَدْرُسُهَا كَمَا هِيَ مَكْتُوبَةٌ.",
+    "voice_en": "So the sign of f prime of x is the sign of two minus x. We study it exactly as written.",
+    "caption_ar": "الإشارة هي إشارة 2 − x",
+    "caption_en": "The sign is that of 2 − x",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-02"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "2-x>0"
+     },
+     {
+      "name": "term",
+      "value": "-x"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "x<2"
+     }
+    ],
+    "voice_ar": "اثْنَانِ نَاقِص إِكْس أَكْبَرُ تَمَامًا مِنْ صِفْرٍ، تُكَافِئُ إِكْس أَصْغَرُ تَمَامًا مِنْ اثْنَيْنِ.",
+    "voice_en": "Two minus x is greater than zero, which is equivalent to x less than two.",
+    "caption_ar": "2 − x > 0 تكافئ x < 2",
+    "caption_en": "2 − x > 0 is equivalent to x < 2",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-02"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نأخذ إشارة $x - 2$"
+     },
+     {
+      "name": "right",
+      "value": "ندرس $2 - x$ كما هو مكتوب"
+     },
+     {
+      "name": "cross_out",
+      "value": "$x - 2$"
+     },
+     {
+      "name": "fix",
+      "value": "$2 - x$"
+     }
+    ],
+    "voice_ar": "لَاحِظُوا: لَا نَأْخُذُ إِكْس نَاقِص اثْنَيْنِ بَدَلَ اثْنَيْنِ نَاقِص إِكْس. نَدْرُسُ العَامِلَ كَمَا هُوَ مَكْتُوبٌ.",
+    "voice_en": "Notice: we do not take x minus two instead of two minus x. We study the factor exactly as it is written.",
+    "caption_ar": "ندرس العامل كما هو مكتوب",
+    "caption_en": "Study the factor as written",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-012"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "notebook.highlighter",
+    "params": [
+     {
+      "name": "text",
+      "value": "$f'(x)>0$ على $]-\\infty;2[$، $f'(2)=0$، $f'(x)<0$ على $]2;+\\infty[$"
+     },
+     {
+      "name": "highlight",
+      "value": "$f'(2)=0$"
+     }
+    ],
+    "voice_ar": "وَالنَّتِيجَةُ: إِفْ بْرِيم مُوجَبَةٌ عَلَى المَجَالِ مِنْ نَاقِص مَا لَا نِهَايَةَ إِلَى اثْنَيْنِ، وَتَنْعَدِمُ عِنْدَ اثْنَيْنِ، وَسَالِبَةٌ بَعْدَهَا.",
+    "voice_en": "The result: f prime is positive on the interval from minus infinity to two, it is zero at two, and negative after it.",
+    "caption_ar": "النتيجة: إشارة f′ على المجالات",
+    "caption_en": "Result: the sign of f′ on the intervals",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-02"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4.5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "والآن جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_02/source.json#chapter.title",
+   "v2/brain/math_ch02.json#skill_cards/M-EXP-02",
+   "v2/brain/misconceptions/math.json#MC-MATH-010",
+   "v2/brain/misconceptions/math.json#MC-MATH-011",
+   "v2/brain/misconceptions/math.json#MC-MATH-012"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "For positive x, |e^x| = e^x (the exponential is positive)",
+    "lhs": "Abs(exp(x))",
+    "rhs": "exp(x)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Removing the positive factor e^x from u(x)e^x leaves u(x)",
+    "lhs": "u(x)*exp(x)/exp(x)",
+    "rhs": "u(x)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(2 - x)e^x divided by e^x is 2 - x",
+    "lhs": "(2 - x)*exp(x)/exp(x)",
+    "rhs": "2 - x",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2 - x equals 0 at x = 2",
+    "lhs": "2 - 2",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "f'(2) = (2 - 2)e^2 = 0",
+    "lhs": "(2 - 2)*exp(2)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "At x = 1 (x < 2), 2 - x equals 1, which is positive",
+    "lhs": "2 - 1",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "At x = 3 (x > 2), 2 - x equals -1, which is negative",
+    "lhs": "2 - 3",
+    "rhs": "-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong version: (2 - x)e^x is NOT the same as (x - 2)e^x (opposite factor)",
+    "lhs": "(2 - x)*exp(x)",
+    "rhs": "(x - 2)*exp(x)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count for this skill is 0 scored questions out of 1140 (SE Maths, 2008-2026); it was deliberately left out of the video.",
+   "The pack has no real bac item for this skill, so no bac question is quoted."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 156,
+  "est_seconds": 68,
+  "declared_seconds": 72,
+  "styles_used": [
+   "math_motion",
+   "notebook",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "For positive x, |e^x| = e^x (the exponential is positive)",
+    "lhs": "Abs(exp(x))",
+    "rhs": "exp(x)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "exp(x)",
+     "rhs": "exp(x)"
+    }
+   },
+   {
+    "claim_en": "Removing the positive factor e^x from u(x)e^x leaves u(x)",
+    "lhs": "u(x)*exp(x)/exp(x)",
+    "rhs": "u(x)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "x**2 + 3*x + 1",
+     "rhs": "x**2 + 3*x + 1"
+    }
+   },
+   {
+    "claim_en": "(2 - x)e^x divided by e^x is 2 - x",
+    "lhs": "(2 - x)*exp(x)/exp(x)",
+    "rhs": "2 - x",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2 - x",
+     "rhs": "2 - x"
+    }
+   },
+   {
+    "claim_en": "2 - x equals 0 at x = 2",
+    "lhs": "2 - 2",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "f'(2) = (2 - 2)e^2 = 0",
+    "lhs": "(2 - 2)*exp(2)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "At x = 1 (x < 2), 2 - x equals 1, which is positive",
+    "lhs": "2 - 1",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "At x = 3 (x > 2), 2 - x equals -1, which is negative",
+    "lhs": "2 - 3",
+    "rhs": "-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-1",
+     "rhs": "-1"
+    }
+   },
+   {
+    "claim_en": "The wrong version: (2 - x)e^x is NOT the same as (x - 2)e^x (opposite factor)",
+    "lhs": "(2 - x)*exp(x)",
+    "rhs": "(x - 2)*exp(x)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "(2 - x)*exp(x)",
+     "rhs": "(x - 2)*exp(x)"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3051,
+  "output_tokens": 12986,
+  "output_tokens_details": {
+   "thinking_tokens": 8451
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.068633,
+ "batch_price": true
+}

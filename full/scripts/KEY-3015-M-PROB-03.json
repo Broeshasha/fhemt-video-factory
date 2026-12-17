@@ -1,0 +1,582 @@
+{
+ "id": "KEY-3015-M-PROB-03",
+ "job": {
+  "id": "KEY-3015-M-PROB-03",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch09",
+  "module": "3015",
+  "chapter": "chapter_09",
+  "also_modules": [],
+  "skill": "M-PROB-03",
+  "bac_count": 8,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "الأمل والتباين في دقيقة",
+   "en": "Expectation and variance in one minute"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "V(3X − 1) = 3V(X) − 1"
+    },
+    {
+     "name": "right",
+     "value": "V(3X − 1) = 9V(X)"
+    },
+    {
+     "name": "cross_out",
+     "value": "3V(X) − 1"
+    },
+    {
+     "name": "fix",
+     "value": "9V(X)"
+    }
+   ],
+   "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ فِي التَّبَايُنِ. لِنَتَجَنَّبْهُ مَعًا!",
+   "voice_en": "A classic trap in variance. Let's avoid it together!",
+   "caption_ar": "فخ كلاسيكي في التباين",
+   "caption_en": "A classic trap in variance",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-215"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 4.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "E(X) = x_1 p_1 + x_2 p_2 + ... + x_n p_n"
+     },
+     {
+      "name": "to",
+      "value": "E(X) = \\sum x_i p_i"
+     },
+     {
+      "name": "accent",
+      "value": "\\sum x_i p_i"
+     }
+    ],
+    "voice_ar": "الأَمَلُ الرِّيَاضِيَّاتِيُّ: نَضْرِبُ كُلَّ قِيمَةٍ فِي احْتِمَالِهَا، ثُمَّ نَجْمَعُ.",
+    "voice_en": "The mathematical expectation: we multiply each value by its probability, then add.",
+    "caption_ar": "كل قيمة × احتمالها ثم نجمع",
+    "caption_en": "Each value × its probability, then add",
+    "source_ids": [
+     "tm/brain/tm_ch09.json#skill_cards/M-PROB-03"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "E(X) = 0 \\times 1/4 + 1 \\times 1/2 + 2 \\times 1/4"
+     },
+     {
+      "name": "cancel",
+      "value": "0 \\times 1/4"
+     },
+     {
+      "name": "result",
+      "value": "E(X) = 1/2 + 2/4 = 1"
+     }
+    ],
+    "voice_ar": "إِكْس يَأْخُذُ القِيَمَ صِفْرًا وَوَاحِدًا وَاثْنَيْنِ، بِاحْتِمَالَاتٍ رُبْعٍ وَنِصْفٍ وَرُبْعٍ. الأَمَلُ يُسَاوِي وَاحِدًا.",
+    "voice_en": "X takes the values 0, 1 and 2, with probabilities a quarter, a half and a quarter. The expectation equals 1.",
+    "caption_ar": "الأمل يساوي 1",
+    "caption_en": "The expectation equals 1",
+    "source_ids": [
+     "tm/brain/tm_ch09.json#skill_cards/M-PROB-03"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "V(X) = \\sum x_i^2 p_i - E(X)^2"
+     },
+     {
+      "name": "to",
+      "value": "V(X) = 3/2 - 1 = 1/2"
+     },
+     {
+      "name": "accent",
+      "value": "1/2"
+     }
+    ],
+    "voice_ar": "التَّبَايُنُ: مَجْمُوعُ إِكْس تَرْبِيع فِي الاحْتِمَالِ، نَاقِصُ الأَمَلِ تَرْبِيع. ثَلَاثَةٌ عَلَى اثْنَيْنِ نَاقِصُ وَاحِدٍ يُسَاوِي نِصْفًا.",
+    "voice_en": "The variance: the sum of x squared times the probability, minus the expectation squared. Three over two minus one equals a half.",
+    "caption_ar": "التباين يساوي 1/2",
+    "caption_en": "The variance equals 1/2",
+    "source_ids": [
+     "tm/brain/tm_ch09.json#skill_cards/M-PROB-03"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "V(3X - 1) = 3^2 \\times 1/2"
+     },
+     {
+      "name": "term",
+      "value": "3^2"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "V(3X - 1) = 9 \\times 1/2 = 9/2"
+     }
+    ],
+    "voice_ar": "لِنَحْسُبْ تَبَايُنَ ثَلَاثَةِ إِكْس نَاقِصِ وَاحِدٍ: نَضْرِبُ فِي ثَلَاثَةٍ تَرْبِيع. تِسْعَةٌ فِي نِصْفٍ تُسَاوِي تِسْعَةً عَلَى اثْنَيْنِ.",
+    "voice_en": "Let's compute the variance of 3X − 1: we multiply by three squared. Nine times a half equals nine over two.",
+    "caption_ar": "V(3X − 1) = 9/2",
+    "caption_en": "V(3X − 1) = 9/2",
+    "source_ids": [
+     "tm/brain/tm_ch09.json#skill_cards/M-PROB-03"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "V(aX + b) = aV(X) + b"
+     },
+     {
+      "name": "right",
+      "value": "V(aX + b) = a²V(X)"
+     },
+     {
+      "name": "cross_out",
+      "value": "aV(X) + b"
+     },
+     {
+      "name": "fix",
+      "value": "a²V(X)"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: لَيْسَ أَ فِي التَّبَايُنِ زَائِدَ بِي. الصَّحِيحُ: أَ تَرْبِيع فِي التَّبَايُنِ.",
+    "voice_en": "A classic trap: it is not a times the variance plus b. The right way: a squared times the variance.",
+    "caption_ar": "المعامل يُرفع إلى المربع",
+    "caption_en": "The coefficient gets squared",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-215"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "بكالوريا 2019 - دورة جوان - تقني رياضي - الموضوع الأول - التمرين 2 - السؤال 2"
+     },
+     {
+      "name": "question",
+      "value": "كيس فيه ثلاث كريات بيضاء 1 ، 2 ، 3 وكريتان سوداوان 1 ، 2. نسحب 3 كريات معا. X عدد السوداء المسحوبة. E(X) = ؟ أ) 4/5 ب) 6/5 جـ) 11/10"
+     }
+    ],
+    "voice_ar": "سُؤَالٌ حَقِيقِيٌّ مِنْ بَكَالُورْيَا أَلْفَيْنِ وَتِسْعَةَ عَشَرَ، تِقْنِيٌّ رِيَاضِيٌّ. نَسْحَبُ ثَلَاثَ كُرَيَّاتٍ مِنْ كِيسٍ، وَإِكْس عَدَدُ السَّوْدَاوَاتِ.",
+    "voice_en": "A real question from the 2019 bac, Technical Maths. We draw three balls from a bag, and X is the number of black ones.",
+    "caption_ar": "سؤال حقيقي من بكالوريا 2019",
+    "caption_en": "A real question from the 2019 bac",
+    "source_ids": [
+     "tm/out/3015/chapter_09/practice.json#tp_03"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "X هو عدد الكريات السوداء المسحوبة"
+     },
+     {
+      "name": "circle",
+      "value": "عدد الكريات السوداء"
+     }
+    ],
+    "voice_ar": "لَاحِظُوا: إِكْس يَعُدُّ الكُرَيَّاتِ السَّوْدَاءَ فَقَطْ. قِيَمُهُ صِفْرٌ وَوَاحِدٌ وَاثْنَانِ.",
+    "voice_en": "Notice: X counts only the black balls. Its values are 0, 1 and 2.",
+    "caption_ar": "X يعد السوداء فقط",
+    "caption_en": "X counts only the black balls",
+    "source_ids": [
+     "tm/out/3015/chapter_09/practice.json#tp_03"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "E(X) = 0 \\times 1/10 + 1 \\times 6/10 + 2 \\times 3/10"
+     },
+     {
+      "name": "to",
+      "value": "E(X) = 12/10 = 6/5"
+     },
+     {
+      "name": "accent",
+      "value": "6/5"
+     }
+    ],
+    "voice_ar": "الاحْتِمَالَاتُ: وَاحِدٌ عَلَى عَشَرَةٍ، وَسِتَّةٌ عَلَى عَشَرَةٍ، وَثَلَاثَةٌ عَلَى عَشَرَةٍ. إِذَنْ الأَمَلُ سِتَّةٌ عَلَى خَمْسَةٍ، وَالجَوَابُ بَاءٌ.",
+    "voice_en": "The probabilities: one over ten, six over ten, three over ten. So the expectation is six over five, and the answer is b.",
+    "caption_ar": "E(X) = 6/5 ، الجواب ب",
+    "caption_en": "E(X) = 6/5, answer b",
+    "source_ids": [
+     "tm/out/3015/chapter_09/practice.json#tp_03"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "هذا السؤال"
+     },
+     {
+      "name": "points",
+      "value": "1.5"
+     }
+    ],
+    "voice_ar": "نُقِّطَ هَذَا السُّؤَالُ بِوَاحِدٍ فَاصِلٍ خَمْسَةٍ. فِي فَهْرَسِنَا لِلْبَكَالُورْيَا الحَقِيقِيَّةِ ثَمَانِيَةُ أَسْئِلَةٍ مُنَقَّطَةٍ عَنْ هَذِهِ المَهَارَةِ، فِي سِتِّ سَنَوَاتٍ مُخْتَلِفَةٍ.",
+    "voice_en": "This question was marked 1.5. In our index of real bac papers there are 8 scored questions on this skill, in 6 different years.",
+    "caption_ar": "8 أسئلة منقطة في 6 سنوات",
+    "caption_en": "8 scored questions in 6 different years",
+    "source_ids": [
+     "tm/out/3015/chapter_09/practice.json#tp_03",
+     "tm/brain/math/bac_steps.json#3015/count/M-PROB-03"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "tm/brain/tm_ch09.json#skill_cards/M-PROB-03"
+   ]
+  },
+  "source_ids": [
+   "tm/out/3015/chapter_09/source.json#chapter.title",
+   "tm/brain/tm_ch09.json#skill_cards/M-PROB-03",
+   "tm/brain/misconceptions/math.json#MC-MATH-215",
+   "tm/brain/math/bac_steps.json#3015/count/M-PROB-03",
+   "tm/out/3015/chapter_09/practice.json#tp_03"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "E(X) = 0*1/4 + 1*1/2 + 2*1/4 = 1",
+    "lhs": "0*Rational(1,4) + 1*Rational(1,2) + 2*Rational(1,4)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Sum of x_i^2 p_i = 0 + 1/2 + 4/4 = 3/2",
+    "lhs": "0**2*Rational(1,4) + 1**2*Rational(1,2) + 2**2*Rational(1,4)",
+    "rhs": "Rational(3,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "V(X) = 3/2 - 1 = 1/2",
+    "lhs": "Rational(3,2) - 1**2",
+    "rhs": "Rational(1,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "V(3X - 1) = 3^2 * 1/2 = 9/2",
+    "lhs": "3**2*Rational(1,2)",
+    "rhs": "Rational(9,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Direct check: variance of 3X - 1 from values -1, 2, 5 with E = 2 gives 9/2",
+    "lhs": "Rational(1,4)*(-1)**2 + Rational(1,2)*2**2 + Rational(1,4)*5**2 - (3*1 - 1)**2",
+    "rhs": "Rational(9,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong version 3V - 1 is not equal to the right version 9V",
+    "lhs": "3*V - 1",
+    "rhs": "9*V",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong version aV + b is not equal to the right version a^2 V",
+    "lhs": "a*V + b",
+    "rhs": "a**2*V",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The bac probabilities 1/10, 6/10, 3/10 sum to 1",
+    "lhs": "Rational(1,10) + Rational(6,10) + Rational(3,10)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac E(X) = 0*1/10 + 1*6/10 + 2*3/10 = 6/5",
+    "lhs": "0*Rational(1,10) + 1*Rational(6,10) + 2*Rational(3,10)",
+    "rhs": "Rational(6,5)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "12/10 = 6/5",
+    "lhs": "Rational(12,10)",
+    "rhs": "Rational(6,5)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac question statement is shortened to fit on screen (same numbers and options); 'June session' is written as دورة جوان from the pack's 'june'.",
+   "The hook uses V(3X − 1) = 3V(X) − 1 as an instance of the pack's mistake V(aX + b) = aV(X) + b with a = 3, b = −1."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 6 bac_paper.exam_sheet.header 77 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 145,
+  "est_seconds": 63,
+  "declared_seconds": 70,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "E(X) = 0*1/4 + 1*1/2 + 2*1/4 = 1",
+    "lhs": "0*Rational(1,4) + 1*Rational(1,2) + 2*Rational(1,4)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "Sum of x_i^2 p_i = 0 + 1/2 + 4/4 = 3/2",
+    "lhs": "0**2*Rational(1,4) + 1**2*Rational(1,2) + 2**2*Rational(1,4)",
+    "rhs": "Rational(3,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3/2",
+     "rhs": "3/2"
+    }
+   },
+   {
+    "claim_en": "V(X) = 3/2 - 1 = 1/2",
+    "lhs": "Rational(3,2) - 1**2",
+    "rhs": "Rational(1,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/2",
+     "rhs": "1/2"
+    }
+   },
+   {
+    "claim_en": "V(3X - 1) = 3^2 * 1/2 = 9/2",
+    "lhs": "3**2*Rational(1,2)",
+    "rhs": "Rational(9,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "9/2",
+     "rhs": "9/2"
+    }
+   },
+   {
+    "claim_en": "Direct check: variance of 3X - 1 from values -1, 2, 5 with E = 2 gives 9/2",
+    "lhs": "Rational(1,4)*(-1)**2 + Rational(1,2)*2**2 + Rational(1,4)*5**2 - (3*1 - 1)**2",
+    "rhs": "Rational(9,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "9/2",
+     "rhs": "9/2"
+    }
+   },
+   {
+    "claim_en": "The wrong version 3V - 1 is not equal to the right version 9V",
+    "lhs": "3*V - 1",
+    "rhs": "9*V",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "3*V - 1",
+     "rhs": "9*V"
+    }
+   },
+   {
+    "claim_en": "The wrong version aV + b is not equal to the right version a^2 V",
+    "lhs": "a*V + b",
+    "rhs": "a**2*V",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "V*a + b",
+     "rhs": "V*a**2"
+    }
+   },
+   {
+    "claim_en": "The bac probabilities 1/10, 6/10, 3/10 sum to 1",
+    "lhs": "Rational(1,10) + Rational(6,10) + Rational(3,10)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "Bac E(X) = 0*1/10 + 1*6/10 + 2*3/10 = 6/5",
+    "lhs": "0*Rational(1,10) + 1*Rational(6,10) + 2*Rational(3,10)",
+    "rhs": "Rational(6,5)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "6/5",
+     "rhs": "6/5"
+    }
+   },
+   {
+    "claim_en": "12/10 = 6/5",
+    "lhs": "Rational(12,10)",
+    "rhs": "Rational(6,5)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "6/5",
+     "rhs": "6/5"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4472,
+  "output_tokens": 20086,
+  "output_tokens_details": {
+   "thinking_tokens": 14782
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.105554,
+ "batch_price": true
+}

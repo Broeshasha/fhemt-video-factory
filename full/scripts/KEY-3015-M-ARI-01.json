@@ -1,0 +1,604 @@
+{
+ "id": "KEY-3015-M-ARI-01",
+ "job": {
+  "id": "KEY-3015-M-ARI-01",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch07",
+  "module": "3015",
+  "chapter": "chapter_07",
+  "also_modules": [],
+  "skill": "M-ARI-01",
+  "bac_count": 9,
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "math_motion"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "قابلية القسمة: من يقسم من؟",
+   "en": "Divisibility: who divides whom?"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "12 | 3"
+    },
+    {
+     "name": "right",
+     "value": "3 | 12"
+    },
+    {
+     "name": "cross_out",
+     "value": "12 | 3"
+    },
+    {
+     "name": "fix",
+     "value": "3 | 12"
+    }
+   ],
+   "voice_ar": "هَلْ ثَلَاثَةٌ يَقْسِمُ اثْنَيْ عَشَرَ، أَمِ العَكْسُ؟ لِنَرَ الفَرْقَ.",
+   "voice_en": "Does three divide twelve, or the other way round? Let's see the difference.",
+   "caption_ar": "من يقسم من؟",
+   "caption_en": "Who divides whom?",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-317"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "a | b ⇔ b = ka مع k ∈ ℤ"
+     },
+     {
+      "name": "highlight",
+      "value": "b = ka"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "القَاسِمُ أَوَّلًا، ثُمَّ المُضَاعَفُ. أَ يَقْسِمُ بِي يَعْنِي: بِي يُسَاوِي كَا ضَرْبِ أَ، وَكَا عَدَدٌ صَحِيحٌ.",
+    "voice_en": "The divisor first, then the multiple. a divides b means: b equals k times a, and k is an integer.",
+    "caption_ar": "القاسم أولا ثم المضاعف",
+    "caption_en": "Divisor first, then the multiple",
+    "source_ids": [
+     "tm/brain/tm_ch07.json#skill_cards/M-ARI-01",
+     "tm/brain/misconceptions/math.json#MC-MATH-317"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "(n + 7) - (n + 1) = 6"
+     },
+     {
+      "name": "cancel",
+      "value": "n || n"
+     },
+     {
+      "name": "result",
+      "value": "6"
+     }
+    ],
+    "voice_ar": "الطَّلَبُ: عَيِّنُوا كُلَّ عَدَدٍ صَحِيحٍ إِنْ، حَيْثُ إِنْ زَائِدُ وَاحِدٍ يَقْسِمُ إِنْ زَائِدَ سَبْعَةٍ. نَطْرَحُ لِيَخْتَفِيَ إِنْ.",
+    "voice_en": "The task: find every integer n such that n plus one divides n plus seven. We subtract so that n disappears.",
+    "caption_ar": "نطرح ليختفي n",
+    "caption_en": "Subtract so n disappears",
+    "source_ids": [
+     "tm/brain/tm_ch07.json#skill_cards/M-ARI-01"
+    ]
+   },
+   {
+    "seconds": 4,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "(n + 7) - (n + 1) = 6"
+     },
+     {
+      "name": "to",
+      "value": "n + 1 | 6"
+     },
+     {
+      "name": "accent",
+      "value": "n + 1 | 6"
+     }
+    ],
+    "voice_ar": "إِذَنْ، إِنْ زَائِدُ وَاحِدٍ يَقْسِمُ العَدَدَ سِتَّةً.",
+    "voice_en": "So, n plus one divides the number six.",
+    "caption_ar": "إذن n + 1 يقسم 6",
+    "caption_en": "So n + 1 divides 6",
+    "source_ids": [
+     "tm/brain/tm_ch07.json#skill_cards/M-ARI-01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "n + 1 ∈ {±1 ; ±2 ; ±3 ; ±6}"
+     },
+     {
+      "name": "highlight",
+      "value": "±1 ; ±2 ; ±3 ; ±6"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "لِنَكْتُبْ قَوَاسِمَ سِتَّةٍ: وَاحِدٌ، اثْنَانِ، ثَلَاثَةٌ، سِتَّةٌ، مُوجَبَةً وَسَالِبَةً.",
+    "voice_en": "Let's write the divisors of six: one, two, three, six, positive and negative.",
+    "caption_ar": "قواسم 6 موجبة وسالبة",
+    "caption_en": "Divisors of 6, positive and negative",
+    "source_ids": [
+     "tm/brain/tm_ch07.json#skill_cards/M-ARI-01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "قواسم 6: 1 ; 2 ; 3 ; 6 فقط"
+     },
+     {
+      "name": "right",
+      "value": "قواسم 6 في ℤ: ±1 ; ±2 ; ±3 ; ±6"
+     },
+     {
+      "name": "cross_out",
+      "value": "1 ; 2 ; 3 ; 6 فقط"
+     },
+     {
+      "name": "fix",
+      "value": "±1 ; ±2 ; ±3 ; ±6"
+     }
+    ],
+    "voice_ar": "فَخٌّ مَعْرُوفٌ: نِسْيَانُ القَوَاسِمِ السَّالِبَةِ. لَا تَنْسَوْا سَالِبَ وَاحِدٍ، وَسَالِبَ اثْنَيْنِ، وَسَالِبَ ثَلَاثَةٍ، وَسَالِبَ سِتَّةٍ.",
+    "voice_en": "A classic trap: forgetting the negative divisors. Don't forget minus one, minus two, minus three, minus six.",
+    "caption_ar": "لا تنسوا القواسم السالبة",
+    "caption_en": "Don't forget the negative divisors",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-319"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "n ∈ {−7 ; −4 ; −3 ; −2 ; 0 ; 1 ; 2 ; 5}"
+     },
+     {
+      "name": "highlight",
+      "value": "−7 ; −4 ; −3 ; −2 ; 0 ; 1 ; 2 ; 5"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "نَطْرَحُ وَاحِدًا مِنْ كُلِّ قَاسِمٍ: نَاقِصُ سَبْعَةٍ، نَاقِصُ أَرْبَعَةٍ، نَاقِصُ ثَلَاثَةٍ، نَاقِصُ اثْنَيْنِ، صِفْرٌ، وَاحِدٌ، اثْنَانِ، خَمْسَةٌ.",
+    "voice_en": "We subtract one from each divisor: minus seven, minus four, minus three, minus two, zero, one, two, five.",
+    "caption_ar": "ثماني قيم للعدد n",
+    "caption_en": "Eight values of n",
+    "source_ids": [
+     "tm/brain/tm_ch07.json#skill_cards/M-ARI-01"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "(2n + 17) - 2(n + 3) = 11"
+     },
+     {
+      "name": "cancel",
+      "value": "2n || -2n"
+     },
+     {
+      "name": "result",
+      "value": "11"
+     }
+    ],
+    "voice_ar": "وَأَحْيَانًا نَحْتَاجُ مُعَامِلًا. مَثَلًا: اِثْنَانِ إِنْ زَائِدُ سَبْعَةَ عَشَرَ نَاقِصُ اثْنَيْنِ ضَرْبِ إِنْ زَائِدُ ثَلَاثَةٍ، يُسَاوِي أَحَدَ عَشَرَ.",
+    "voice_en": "Sometimes we need a coefficient. For example: two n plus seventeen minus two times n plus three equals eleven.",
+    "caption_ar": "اختاروا معاملا يحذف n",
+    "caption_en": "Choose a coefficient that removes n",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-318"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "9 أسئلة منقطة في فهرسنا لبكالوريات حقيقية (2019-2026)"
+     },
+     {
+      "name": "highlight",
+      "value": "9 أسئلة"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "فِي فِهْرِسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ، تِسْعَةُ أَسْئِلَةٍ مُنَقَّطَةٍ تَسْتَعْمِلُ هَذِهِ المَهَارَةَ، فِي أَرْبَعِ سَنَوَاتٍ مُخْتَلِفَةٍ. فَلْنَتَدَرَّبْ عَلَيْهَا.",
+    "voice_en": "In our index of real bac papers, nine scored questions use this skill, in four different years. Let's practise it.",
+    "caption_ar": "9 أسئلة في فهرس البكالوريا",
+    "caption_en": "9 questions in our bac index",
+    "source_ids": [
+     "tm/brain/math/bac_steps.json#3015/count/M-ARI-01"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "And now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "tm/brain/tm_ch07.json#skill_cards/M-ARI-01"
+   ]
+  },
+  "source_ids": [
+   "tm/brain/tm_ch07.json#skill_cards/M-ARI-01",
+   "tm/brain/misconceptions/math.json#MC-MATH-317",
+   "tm/brain/misconceptions/math.json#MC-MATH-318",
+   "tm/brain/misconceptions/math.json#MC-MATH-319",
+   "tm/brain/math/bac_steps.json#3015/count/M-ARI-01"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "(n + 7) - (n + 1) = 6",
+    "lhs": "(n+7)-(n+1)",
+    "rhs": "6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(2n + 17) - 2(n + 3) = 11",
+    "lhs": "(2*n+17)-2*(n+3)",
+    "rhs": "11",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(n + 7)/(n + 1) = 1 + 6/(n + 1)",
+    "lhs": "(n+7)/(n+1)",
+    "rhs": "1+6/(n+1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "3 divides 12: 12 = 4 times 3",
+    "lhs": "12",
+    "rhs": "4*3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "divisor -6 gives n = -7",
+    "lhs": "-6-1",
+    "rhs": "-7",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "divisor -3 gives n = -4",
+    "lhs": "-3-1",
+    "rhs": "-4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "divisor -2 gives n = -3",
+    "lhs": "-2-1",
+    "rhs": "-3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "divisor -1 gives n = -2",
+    "lhs": "-1-1",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "divisor 1 gives n = 0",
+    "lhs": "1-1",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "divisor 2 gives n = 1",
+    "lhs": "2-1",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "divisor 3 gives n = 2",
+    "lhs": "3-1",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "divisor 6 gives n = 5",
+    "lhs": "6-1",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 132,
+  "est_seconds": 57,
+  "declared_seconds": 67,
+  "styles_used": [
+   "math_motion",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "(n + 7) - (n + 1) = 6",
+    "lhs": "(n+7)-(n+1)",
+    "rhs": "6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "6",
+     "rhs": "6"
+    }
+   },
+   {
+    "claim_en": "(2n + 17) - 2(n + 3) = 11",
+    "lhs": "(2*n+17)-2*(n+3)",
+    "rhs": "11",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "11",
+     "rhs": "11"
+    }
+   },
+   {
+    "claim_en": "(n + 7)/(n + 1) = 1 + 6/(n + 1)",
+    "lhs": "(n+7)/(n+1)",
+    "rhs": "1+6/(n+1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(n + 7)/(n + 1)",
+     "rhs": "1 + 6/(n + 1)"
+    }
+   },
+   {
+    "claim_en": "3 divides 12: 12 = 4 times 3",
+    "lhs": "12",
+    "rhs": "4*3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "12",
+     "rhs": "12"
+    }
+   },
+   {
+    "claim_en": "divisor -6 gives n = -7",
+    "lhs": "-6-1",
+    "rhs": "-7",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-7",
+     "rhs": "-7"
+    }
+   },
+   {
+    "claim_en": "divisor -3 gives n = -4",
+    "lhs": "-3-1",
+    "rhs": "-4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-4",
+     "rhs": "-4"
+    }
+   },
+   {
+    "claim_en": "divisor -2 gives n = -3",
+    "lhs": "-2-1",
+    "rhs": "-3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-3",
+     "rhs": "-3"
+    }
+   },
+   {
+    "claim_en": "divisor -1 gives n = -2",
+    "lhs": "-1-1",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-2",
+     "rhs": "-2"
+    }
+   },
+   {
+    "claim_en": "divisor 1 gives n = 0",
+    "lhs": "1-1",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "divisor 2 gives n = 1",
+    "lhs": "2-1",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "divisor 3 gives n = 2",
+    "lhs": "3-1",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "divisor 6 gives n = 5",
+    "lhs": "6-1",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5",
+     "rhs": "5"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3029,
+  "output_tokens": 14874,
+  "output_tokens_details": {
+   "thinking_tokens": 10361
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "cost_usd": 0.156102,
+ "batch_price": false
+}

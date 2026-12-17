@@ -1,0 +1,648 @@
+{
+ "id": "KEY-3004-M-CPLX-02",
+ "job": {
+  "id": "KEY-3004-M-CPLX-02",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_cplx",
+  "module": "3004",
+  "chapter": "chapter_08",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-CPLX-02",
+  "bac_count": 2,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "المرافق والطويلة في الأعداد المركبة",
+   "en": "Conjugate and modulus in complex numbers"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "$|a + ib| = a + b$"
+    },
+    {
+     "name": "right",
+     "value": "$|a + ib| = \\sqrt{a^2 + b^2}$"
+    },
+    {
+     "name": "cross_out",
+     "value": "a + b"
+    },
+    {
+     "name": "fix",
+     "value": "\\sqrt{a^2 + b^2}"
+    }
+   ],
+   "voice_ar": "هَلِ الطَّوِيلَةُ هِيَ مَجْمُوعُ الجُزْأَيْنِ؟ لَا! لِنَرَ الصَّحِيحَ مَعًا.",
+   "voice_en": "Is the modulus the sum of the two parts? No! Let's see the correct way together.",
+   "caption_ar": "الطويلة ليست مجموع الجزأين",
+   "caption_en": "The modulus is not the sum of the two parts",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-242"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "z = x + iy"
+     },
+     {
+      "name": "to",
+      "value": "\\overline{z} = x - iy"
+     },
+     {
+      "name": "accent",
+      "value": "-iy"
+     }
+    ],
+    "voice_ar": "لِنَبْدَأْ بِالمُرَافِقِ. إِذَا كَانَ الجُزْءُ الحَقِيقِيُّ إِكْس وَالتَّخَيُّلِيُّ إِيغْرِيك، فَالمُرَافِقُ يُغَيِّرُ إِشَارَةَ الجُزْءِ التَّخَيُّلِيِّ فَقَطْ.",
+    "voice_en": "Let's start with the conjugate. If the real part is x and the imaginary part is y, the conjugate changes only the sign of the imaginary part.",
+    "caption_ar": "المرافق: نغيّر إشارة الجزء التخيلي فقط",
+    "caption_en": "Conjugate: only the imaginary part changes sign",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-02",
+     "v2/brain/misconceptions/math.json#MC-MATH-244"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "الطويلة: $|z| = \\sqrt{x^2 + y^2}$"
+     },
+     {
+      "name": "circle",
+      "value": "\\sqrt{x^2 + y^2}"
+     }
+    ],
+    "voice_ar": "أَمَّا الطَّوِيلَةُ فَهِيَ جَذْرُ مَجْمُوعِ مُرَبَّعَيِ الجُزْأَيْنِ. وَهِيَ دَائِمًا عَدَدٌ حَقِيقِيٌّ غَيْرُ سَالِبٍ.",
+    "voice_en": "The modulus is the root of the sum of the squares of the two parts. It is always a non-negative real number.",
+    "caption_ar": "الطويلة عدد حقيقي غير سالب",
+    "caption_en": "The modulus is a non-negative real",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-02"
+    ]
+   },
+   {
+    "seconds": 10,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "z_B - z_A = 3 + 4i"
+     },
+     {
+      "name": "to",
+      "value": "AB = \\sqrt{9 + 16} = 5"
+     },
+     {
+      "name": "accent",
+      "value": "5"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: لَاحِقَةُ بِي نَاقِصَ لَاحِقَةِ أَ، جُزْؤُهَا الحَقِيقِيُّ ثَلَاثَةٌ وَالتَّخَيُّلِيُّ أَرْبَعَةٌ. المَسَافَةُ جَذْرُ تِسْعَةٍ زَائِدَ سِتَّةَ عَشَرَ، أَيْ خَمْسَةٌ.",
+    "voice_en": "Example: the affix of B minus the affix of A has real part three and imaginary part four. The distance is the root of nine plus sixteen, that is five.",
+    "caption_ar": "AB = 5",
+    "caption_en": "AB = 5",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "$|z^n| = n|z|$"
+     },
+     {
+      "name": "right",
+      "value": "$|z^n| = |z|^n$"
+     },
+     {
+      "name": "cross_out",
+      "value": "n|z|"
+     },
+     {
+      "name": "fix",
+      "value": "|z|^n"
+     }
+    ],
+    "voice_ar": "فَخٌّ مَعْرُوفٌ: لَا نَضْرِبُ الطَّوِيلَةَ فِي الأُسِّ. بَلْ نَرْفَعُ الطَّوِيلَةَ إِلَى الأُسِّ.",
+    "voice_en": "A classic trap: we do not multiply the modulus by the exponent. We raise the modulus to the exponent.",
+    "caption_ar": "فخ معروف في القوى",
+    "caption_en": "A classic trap with powers",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-243"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "|(2 - i)^4| = |2 - i|^4"
+     },
+     {
+      "name": "to",
+      "value": "(\\sqrt{5})^4 = 25"
+     },
+     {
+      "name": "accent",
+      "value": "25"
+     }
+    ],
+    "voice_ar": "طَوِيلَةُ اثْنَيْنِ نَاقِصَ وَاحِدٍ فِي العَدَدِ التَّخَيُّلِيِّ هِيَ جَذْرُ خَمْسَةٍ. وَطَوِيلَةُ قُوَّتِهِ الرَّابِعَةِ تُسَاوِي خَمْسَةً وَعِشْرِينَ.",
+    "voice_en": "The modulus of two minus one times the imaginary unit is the root of five. And the modulus of its fourth power equals twenty-five.",
+    "caption_ar": "(√5)⁴ = 25",
+    "caption_en": "(√5)⁴ = 25",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2015 · علوم تجريبية"
+     },
+     {
+      "name": "question",
+      "value": "عيّن العددين المركّبين α و β حيث: $2\\alpha - \\beta = -3$ و $2\\overline{\\alpha} + \\overline{\\beta} = -3 - 2i\\sqrt{3}$"
+     }
+    ],
+    "voice_ar": "الآنَ سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، سَنَةَ أَلْفَيْنِ وَخَمْسَةَ عَشَرَ. عَيِّنُوا العَدَدَيْنِ المُرَكَّبَيْنِ أَلْفَا وَبِيتَا.",
+    "voice_en": "Now a real question from the Bac, year 2015. Find the complex numbers alpha and beta.",
+    "caption_ar": "بكالوريا 2015، التمرين 2",
+    "caption_en": "Bac 2015, Exercise 2",
+    "source_ids": [
+     "v2/out/3004/chapter_08/practice.json#p_01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "2\\overline{\\alpha} + \\overline{\\beta} = -3 - 2i\\sqrt{3}"
+     },
+     {
+      "name": "to",
+      "value": "2\\alpha + \\beta = -3 + 2i\\sqrt{3}"
+     },
+     {
+      "name": "accent",
+      "value": "+ 2i\\sqrt{3}"
+     }
+    ],
+    "voice_ar": "نَأْخُذُ مُرَافِقَ المُعَادَلَةِ الثَّانِيَةِ، فَيَخْتَفِي رَمْزُ المُرَافِقِ وَتَتَغَيَّرُ إِشَارَةُ الجُزْءِ التَّخَيُّلِيِّ.",
+    "voice_en": "We take the conjugate of the second equation: the conjugate bars disappear and the sign of the imaginary part changes.",
+    "caption_ar": "نأخذ مرافق المعادلة الثانية",
+    "caption_en": "Take the conjugate of the second equation",
+    "source_ids": [
+     "v2/out/3004/chapter_08/practice.json#p_01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "4\\alpha = -6 + 2i\\sqrt{3}"
+     },
+     {
+      "name": "term",
+      "value": "4"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "\\alpha = -\\frac{3}{2} + \\frac{i\\sqrt{3}}{2}"
+     }
+    ],
+    "voice_ar": "نَجْمَعُ المُعَادَلَتَيْنِ فَنَجِدُ أَرْبَعَةَ أَلْفَا. ثُمَّ نَقْسِمُ عَلَى أَرْبَعَةٍ لِنَجِدَ أَلْفَا، وَبَعْدَهَا بِيتَا.",
+    "voice_en": "We add the two equations and get four alpha. Then we divide by four to find alpha, and after that beta.",
+    "caption_ar": "نجمع ثم نقسم على 4",
+    "caption_en": "Add, then divide by 4",
+    "source_ids": [
+     "v2/out/3004/chapter_08/practice.json#p_01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال الأول"
+     },
+     {
+      "name": "points",
+      "value": "0.5"
+     }
+    ],
+    "voice_ar": "وَنَجِدُ بِيتَا يُسَاوِي جَذْرَ ثَلَاثَةٍ فِي العَدَدِ التَّخَيُّلِيِّ. وَكَانَ هَذَا السُّؤَالُ بِنِصْفِ نُقْطَةٍ.",
+    "voice_en": "And we find beta equals the root of three times the imaginary unit. This question was worth half a point.",
+    "caption_ar": "نصف نقطة في البكالوريا",
+    "caption_en": "Half a point in the Bac",
+    "source_ids": [
+     "v2/out/3004/chapter_08/practice.json#p_01"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "And now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_08/source.json#chapter.title",
+   "v2/brain/math_cplx.json#skill_cards/M-CPLX-02",
+   "v2/brain/misconceptions/math.json#MC-MATH-242",
+   "v2/brain/misconceptions/math.json#MC-MATH-243",
+   "v2/brain/misconceptions/math.json#MC-MATH-244",
+   "v2/out/3004/chapter_08/practice.json#p_01"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The wrong rule |a+ib| = a+b fails (a=3, b=4)",
+    "lhs": "3 + 4",
+    "rhs": "sqrt(3**2 + 4**2)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Real part of z_B - z_A is 3",
+    "lhs": "5 - 2",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Imaginary part of z_B - z_A is 4",
+    "lhs": "3 - (-1)",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "AB = sqrt(9+16) = 5",
+    "lhs": "sqrt(9 + 16)",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "|2 - i| = sqrt(5)",
+    "lhs": "sqrt(2**2 + (-1)**2)",
+    "rhs": "sqrt(5)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(sqrt 5)^4 = 25",
+    "lhs": "sqrt(5)**4",
+    "rhs": "25",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong rule |z^4| = 4|z| fails for |z| = sqrt 5",
+    "lhs": "sqrt(5)**4",
+    "rhs": "4*sqrt(5)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Real parts: adding the two equations gives -3 + (-3) = -6",
+    "lhs": "-3 + (-3)",
+    "rhs": "-6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Real part of 4 alpha is -6",
+    "lhs": "4*Rational(-3,2)",
+    "rhs": "-6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Imaginary part of 4 alpha is 2 sqrt 3",
+    "lhs": "4*(sqrt(3)/2)",
+    "rhs": "2*sqrt(3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Real part of beta = 2 alpha + 3 is 0",
+    "lhs": "2*Rational(-3,2) + 3",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Imaginary part of beta is sqrt 3",
+    "lhs": "2*(sqrt(3)/2)",
+    "rhs": "sqrt(3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The modulus formula squared gives x^2 + y^2 (positive x, y)",
+    "lhs": "sqrt(x**2 + y**2)**2",
+    "rhs": "x**2 + y**2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The reading of the imaginary unit i aloud is not in the pronunciation file, so the voice says 'the imaginary number / imaginary part' instead.",
+   "The bac-index count for M-CPLX-02 was not used in this video.",
+   "The product and quotient rules and z·z̄ = |z|² from the key idea were left out to keep the video short."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 142,
+  "est_seconds": 62,
+  "declared_seconds": 78,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The wrong rule |a+ib| = a+b fails (a=3, b=4)",
+    "lhs": "3 + 4",
+    "rhs": "sqrt(3**2 + 4**2)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 2)",
+     "lhs": "7",
+     "rhs": "5"
+    }
+   },
+   {
+    "claim_en": "Real part of z_B - z_A is 3",
+    "lhs": "5 - 2",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3",
+     "rhs": "3"
+    }
+   },
+   {
+    "claim_en": "Imaginary part of z_B - z_A is 4",
+    "lhs": "3 - (-1)",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4",
+     "rhs": "4"
+    }
+   },
+   {
+    "claim_en": "AB = sqrt(9+16) = 5",
+    "lhs": "sqrt(9 + 16)",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5",
+     "rhs": "5"
+    }
+   },
+   {
+    "claim_en": "|2 - i| = sqrt(5)",
+    "lhs": "sqrt(2**2 + (-1)**2)",
+    "rhs": "sqrt(5)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "sqrt(5)",
+     "rhs": "sqrt(5)"
+    }
+   },
+   {
+    "claim_en": "(sqrt 5)^4 = 25",
+    "lhs": "sqrt(5)**4",
+    "rhs": "25",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "25",
+     "rhs": "25"
+    }
+   },
+   {
+    "claim_en": "The wrong rule |z^4| = 4|z| fails for |z| = sqrt 5",
+    "lhs": "sqrt(5)**4",
+    "rhs": "4*sqrt(5)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 16.1)",
+     "lhs": "25",
+     "rhs": "4*sqrt(5)"
+    }
+   },
+   {
+    "claim_en": "Real parts: adding the two equations gives -3 + (-3) = -6",
+    "lhs": "-3 + (-3)",
+    "rhs": "-6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-6",
+     "rhs": "-6"
+    }
+   },
+   {
+    "claim_en": "Real part of 4 alpha is -6",
+    "lhs": "4*Rational(-3,2)",
+    "rhs": "-6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-6",
+     "rhs": "-6"
+    }
+   },
+   {
+    "claim_en": "Imaginary part of 4 alpha is 2 sqrt 3",
+    "lhs": "4*(sqrt(3)/2)",
+    "rhs": "2*sqrt(3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*sqrt(3)",
+     "rhs": "2*sqrt(3)"
+    }
+   },
+   {
+    "claim_en": "Real part of beta = 2 alpha + 3 is 0",
+    "lhs": "2*Rational(-3,2) + 3",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "Imaginary part of beta is sqrt 3",
+    "lhs": "2*(sqrt(3)/2)",
+    "rhs": "sqrt(3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "sqrt(3)",
+     "rhs": "sqrt(3)"
+    }
+   },
+   {
+    "claim_en": "The modulus formula squared gives x^2 + y^2 (positive x, y)",
+    "lhs": "sqrt(x**2 + y**2)**2",
+    "rhs": "x**2 + y**2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "x**2 + y**2",
+     "rhs": "x**2 + y**2"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4122,
+  "output_tokens": 19071,
+  "output_tokens_details": {
+   "thinking_tokens": 13818
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.100129,
+ "batch_price": true
+}

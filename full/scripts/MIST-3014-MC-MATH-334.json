@@ -1,0 +1,299 @@
+{
+ "id": "MIST-3014-MC-MATH-334",
+ "job": {
+  "id": "MIST-3014-MC-MATH-334",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "v2/math_ari1",
+  "module": "3014",
+  "chapter": "chapter_07",
+  "also_modules": [],
+  "misconception": "MC-MATH-334",
+  "quiz_options_using_it": 21,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: قوة بترديد n",
+   "en": "Common mistake: a power modulo n"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "2021^{2n}"
+    },
+    {
+     "name": "to",
+     "value": "(-1)^{2n}"
+    },
+    {
+     "name": "accent",
+     "value": "-1"
+    }
+   ],
+   "voice_ar": "هَلْ تَعْرِفُونَ لِمَاذَا نَخْتَزِلُ الأَسَاسَ أَوَّلًا؟",
+   "voice_en": "Do you know why we reduce the base first?",
+   "caption_ar": "لماذا نختزل الأساس أولا؟",
+   "caption_en": "Why reduce the base first?",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-334"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نضرب في الأس بدل اختزال الأساس"
+     },
+     {
+      "name": "right",
+      "value": "نختزل الأساس أولا: 2021 ≡ −1 [6]"
+     },
+     {
+      "name": "cross_out",
+      "value": "نضرب في الأس"
+     },
+     {
+      "name": "fix",
+      "value": "نختزل الأساس أولا"
+     }
+    ],
+    "voice_ar": "هَذَا فَخٌّ كَلَاسِيكِيٌّ: نَضْرِبُ فِي الأُسِّ بَدَلَ اخْتِزَالِ الأَسَاسِ. الأَصَحُّ أَنْ نَخْتَزِلَ الأَسَاسَ أَوَّلًا.",
+    "voice_en": "This is a classic trap: multiplying by the exponent instead of reducing the base. The right way is to reduce the base first.",
+    "caption_ar": "الفخ: الضرب في الأس",
+    "caption_en": "The trap: multiplying by the exponent",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-334"
+    ]
+   },
+   {
+    "seconds": 5.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "نجمع || نضرب || نرفع إلى قوة || لا نقسم"
+     },
+     {
+      "name": "accent",
+      "value": "لا نقسم"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "فِي المُوَافَقَاتِ، نَجْمَعُ وَنَضْرِبُ وَنَرْفَعُ إِلَى قُوَّةٍ. لَكِنْ لَا نَقْسِمُ.",
+    "voice_en": "In congruences we add, multiply and raise to a power. But we never divide.",
+    "caption_ar": "نرفع إلى قوة، لا نقسم",
+    "caption_en": "Raise to a power, never divide",
+    "source_ids": [
+     "v2/brain/math_ari1.json#skill_cards/M-ARI-04"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "3^{3n}-1"
+     },
+     {
+      "name": "to",
+      "value": "27^{n}-1"
+     },
+     {
+      "name": "accent",
+      "value": "27"
+     }
+    ],
+    "voice_ar": "لِنَرَ مِثَالًا: ثَلَاثَةٌ أُسُّ ثَلَاثَةِ إِنْ تُسَاوِي سَبْعَةً وَعِشْرِينَ أُسُّ إِنْ.",
+    "voice_en": "Let's see an example: 3 to the power 3n equals 27 to the power n.",
+    "caption_ar": "نكتب الأساس 27",
+    "caption_en": "Write the base as 27",
+    "source_ids": [
+     "v2/out/3014/chapter_07/extras.json#q_006"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "1^{n}-1"
+     },
+     {
+      "name": "cancel",
+      "value": "1^{n} || 1"
+     },
+     {
+      "name": "result",
+      "value": "0"
+     }
+    ],
+    "voice_ar": "سَبْعَةٌ وَعِشْرُونَ تُوَافِقُ وَاحِدًا بِتَرْدِيدِ ثَلَاثَةَ عَشَرَ. إِذَنْ يَبْقَى صِفْرٌ، وَالجَوَابُ صَحِيحٌ.",
+    "voice_en": "27 is congruent to 1 modulo 13. So the remainder is zero, and the answer is correct.",
+    "caption_ar": "27 ≡ 1 [13] إذن الباقي 0",
+    "caption_en": "27 ≡ 1 [13] so the remainder is 0",
+    "source_ids": [
+     "v2/out/3014/chapter_07/extras.json#q_006"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِلْمَزِيدِ مِنَ الأَخْطَاءِ الشَّائِعَةِ.",
+   "voice_en": "Follow Fhemt for more common mistakes.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/brain/misconceptions/math.json#MC-MATH-334",
+   "v2/brain/math_ari1.json#skill_cards/M-ARI-04",
+   "v2/out/3014/chapter_07/extras.json#q_006"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "2021 + 1 = 6 x 337, so 2021 is congruent to -1 modulo 6",
+    "lhs": "2021 + 1",
+    "rhs": "6*337",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "3 cubed equals 27, so 3^(3n) = 27^n",
+    "lhs": "3**3",
+    "rhs": "27",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "27 - 1 = 2 x 13, so 27 is congruent to 1 modulo 13",
+    "lhs": "27 - 1",
+    "rhs": "2*13",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "A numeric example of the wrong move (multiplying by the exponent) is not in the pack, so the wrong side is described in words only."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 59,
+  "est_seconds": 26,
+  "declared_seconds": 32,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "2021 + 1 = 6 x 337, so 2021 is congruent to -1 modulo 6",
+    "lhs": "2021 + 1",
+    "rhs": "6*337",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2022",
+     "rhs": "2022"
+    }
+   },
+   {
+    "claim_en": "3 cubed equals 27, so 3^(3n) = 27^n",
+    "lhs": "3**3",
+    "rhs": "27",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "27",
+     "rhs": "27"
+    }
+   },
+   {
+    "claim_en": "27 - 1 = 2 x 13, so 27 is congruent to 1 modulo 13",
+    "lhs": "27 - 1",
+    "rhs": "2*13",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "26",
+     "rhs": "26"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2701,
+  "output_tokens": 5900,
+  "output_tokens_details": {
+   "thinking_tokens": 3703
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.032853,
+ "batch_price": true
+}

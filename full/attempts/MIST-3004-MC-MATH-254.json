@@ -1,0 +1,439 @@
+{
+ "id": "MIST-3004-MC-MATH-254",
+ "job": {
+  "id": "MIST-3004-MC-MATH-254",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "v2/math_cplx",
+  "module": "3004",
+  "chapter": "chapter_08",
+  "also_modules": [
+   "3014"
+  ],
+  "misconception": "MC-MATH-254",
+  "quiz_options_using_it": 16,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: اختيار زاوية العمدة",
+   "en": "Common mistake: choosing the argument angle"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "z=-1+i\\sqrt{3}"
+    },
+    {
+     "name": "to",
+     "value": "z=2\\left(\\cos\\theta+i\\sin\\theta\\right)"
+    },
+    {
+     "name": "accent",
+     "value": "\\theta"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَخْتَارُ زَاوِيَةَ العَدَدِ المُرَكَّبِ؟",
+   "voice_en": "How do we choose the angle of a complex number?",
+   "caption_ar": "كيف نختار الزاوية؟",
+   "caption_en": "How do we choose the angle?",
+   "source_ids": [
+    "v2/brain/math_cplx.json#skill_cards/M-CPLX-06"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "خطأ كلاسيكي || زاوية لا توافق || الإشارتين"
+     },
+     {
+      "name": "accent",
+      "value": "الإشارتين"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "فِي الشَّكْلِ المُثَلَّثِيِّ، هُنَاكَ خَطَأٌ كَلَاسِيكِيٌّ: أَخْذُ زَاوِيَةٍ لَا تُوَافِقُ الإِشَارَتَيْنِ.",
+    "voice_en": "In trigonometric form there is a classic mistake: taking an angle that does not match the two signs.",
+    "caption_ar": "خطأ كلاسيكي في الزاوية",
+    "caption_en": "A classic mistake with the angle",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-254"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "z=-1+i\\sqrt{3},\\ r=\\sqrt{1+3}=2"
+     },
+     {
+      "name": "to",
+      "value": "\\cos\\theta=-\\frac{1}{2},\\ \\sin\\theta=\\frac{\\sqrt{3}}{2}"
+     },
+     {
+      "name": "accent",
+      "value": "\\cos\\theta=-\\frac{1}{2}"
+     }
+    ],
+    "voice_ar": "هُنَا الطُّولُ يُسَاوِي اثْنَيْنِ. جَيْبُ التَّمَامِ سَالِبُ نِصْفٍ، وَالجَيْبُ جَذْرُ ثَلَاثَةٍ عَلَى اثْنَيْنِ.",
+    "voice_en": "Here the modulus equals two. Cosine is minus one half, and sine is root three over two.",
+    "caption_ar": "نحسب الإشارتين أولا",
+    "caption_en": "First compute the two signs",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-06"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "الزاوية θ = π/3"
+     },
+     {
+      "name": "right",
+      "value": "الزاوية θ = 2π/3"
+     },
+     {
+      "name": "cross_out",
+      "value": "π/3"
+     },
+     {
+      "name": "fix",
+      "value": "2π/3"
+     }
+    ],
+    "voice_ar": "الخَطَأُ: كِتَابَةُ الزَّاوِيَةِ بِي عَلَى ثَلَاثَةٍ، كَأَنَّ الإِشَارَتَيْنِ مُوجَبَتَانِ. الصَّحِيحُ: اثْنَانِ بِي عَلَى ثَلَاثَةٍ.",
+    "voice_en": "The mistake: writing the angle pi over three, as if both signs were positive. The right one: two pi over three.",
+    "caption_ar": "الإشارتان تحددان الزاوية",
+    "caption_en": "The signs decide the angle",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-254",
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-06"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "cos θ = x/r || sin θ = y/r || ثم اختر الزاوية"
+     },
+     {
+      "name": "accent",
+      "value": "ثم اختر الزاوية"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "الحَلُّ: نَحْسُبُ جَيْبَ التَّمَامِ وَالجَيْبَ، ثُمَّ نَخْتَارُ الزَّاوِيَةَ الَّتِي تُحَقِّقُ الإِشَارَتَيْنِ مَعًا.",
+    "voice_en": "The fix: compute cosine and sine, then choose the angle that satisfies both signs together.",
+    "caption_ar": "احسب ثم اختر الزاوية",
+    "caption_en": "Compute, then choose the angle",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-254"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\cos\\theta=-\\frac{1}{2},\\ \\sin\\theta=\\frac{\\sqrt{3}}{2}"
+     },
+     {
+      "name": "to",
+      "value": "z=2\\left(\\cos\\frac{2\\pi}{3}+i\\sin\\frac{2\\pi}{3}\\right)"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{2\\pi}{3}"
+     }
+    ],
+    "voice_ar": "إِذَنِ الزَّاوِيَةُ اثْنَانِ بِي عَلَى ثَلَاثَةٍ. وَارْسُمُوا النُّقْطَةَ لِتَعْرِفُوا الرُّبْعَ.",
+    "voice_en": "So the angle is two pi over three. And place the point to see the quadrant.",
+    "caption_ar": "ارسم النقطة لتعرف الربع",
+    "caption_en": "Place the point to see the quadrant",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-06"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 3,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "افهموا خطوة بخطوة"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِتَفْهَمُوا خُطْوَةً بِخُطْوَةٍ.",
+   "voice_en": "Follow Fhemt to understand step by step.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_08/source.json#chapter.title",
+   "v2/brain/misconceptions/math.json#MC-MATH-254",
+   "v2/brain/math_cplx.json#skill_cards/M-CPLX-06"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "r = sqrt(1+3) = 2 for z = -1 + i sqrt(3)",
+    "lhs": "sqrt(1+3)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "cos(2pi/3) = -1/2",
+    "lhs": "cos(2*pi/3)",
+    "rhs": "Rational(-1,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "sin(2pi/3) = sqrt(3)/2",
+    "lhs": "sin(2*pi/3)",
+    "rhs": "sqrt(3)/2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "x/r = -1/2 matches cos(theta)",
+    "lhs": "Integer(-1)/2",
+    "rhs": "cos(2*pi/3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "y/r = sqrt(3)/2 matches sin(theta)",
+    "lhs": "sqrt(3)/2",
+    "rhs": "sin(2*pi/3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong angle pi/3 does NOT give cos = -1/2",
+    "lhs": "cos(pi/3)",
+    "rhs": "Rational(-1,2)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2(cos(2pi/3) + i sin(2pi/3)) has real part -1",
+    "lhs": "2*cos(2*pi/3)",
+    "rhs": "-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2(cos(2pi/3) + i sin(2pi/3)) has imaginary part sqrt(3)",
+    "lhs": "2*sin(2*pi/3)",
+    "rhs": "sqrt(3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "Using theta = pi/3 as the specific wrong value for z = -1 + i sqrt(3) is our illustration of the registry's 'wrong quadrant / pi/6 instead of pi/3' type of mistake; the pack does not list it as a recorded student answer.",
+   "The bac-index count for M-CPLX-06 was not used in this short video."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 70,
+  "est_seconds": 30,
+  "declared_seconds": 36,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "r = sqrt(1+3) = 2 for z = -1 + i sqrt(3)",
+    "lhs": "sqrt(1+3)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "cos(2pi/3) = -1/2",
+    "lhs": "cos(2*pi/3)",
+    "rhs": "Rational(-1,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-1/2",
+     "rhs": "-1/2"
+    }
+   },
+   {
+    "claim_en": "sin(2pi/3) = sqrt(3)/2",
+    "lhs": "sin(2*pi/3)",
+    "rhs": "sqrt(3)/2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "sqrt(3)/2",
+     "rhs": "sqrt(3)/2"
+    }
+   },
+   {
+    "claim_en": "x/r = -1/2 matches cos(theta)",
+    "lhs": "Integer(-1)/2",
+    "rhs": "cos(2*pi/3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-1/2",
+     "rhs": "-1/2"
+    }
+   },
+   {
+    "claim_en": "y/r = sqrt(3)/2 matches sin(theta)",
+    "lhs": "sqrt(3)/2",
+    "rhs": "sin(2*pi/3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "sqrt(3)/2",
+     "rhs": "sqrt(3)/2"
+    }
+   },
+   {
+    "claim_en": "The wrong angle pi/3 does NOT give cos = -1/2",
+    "lhs": "cos(pi/3)",
+    "rhs": "Rational(-1,2)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 1)",
+     "lhs": "1/2",
+     "rhs": "-1/2"
+    }
+   },
+   {
+    "claim_en": "2(cos(2pi/3) + i sin(2pi/3)) has real part -1",
+    "lhs": "2*cos(2*pi/3)",
+    "rhs": "-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-1",
+     "rhs": "-1"
+    }
+   },
+   {
+    "claim_en": "2(cos(2pi/3) + i sin(2pi/3)) has imaginary part sqrt(3)",
+    "lhs": "2*sin(2*pi/3)",
+    "rhs": "sqrt(3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "sqrt(3)",
+     "rhs": "sqrt(3)"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2881,
+  "output_tokens": 10775,
+  "output_tokens_details": {
+   "thinking_tokens": 7522
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.057408,
+ "batch_price": true,
+ "fails": []
+}

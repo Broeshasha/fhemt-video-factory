@@ -1,0 +1,480 @@
+{
+ "id": "CH-3015-09",
+ "job": {
+  "id": "CH-3015-09",
+  "kind": "chapter",
+  "subject": "math",
+  "batch": "tm/tm_ch09",
+  "module": "3015",
+  "chapter": "chapter_09",
+  "also_modules": [],
+  "example_skill": "M-PROB-01",
+  "styles": [
+   "math_motion",
+   "big_numbers",
+   "notebook"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   120
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "الاحتمالات في دقيقتين",
+   "en": "Probability in 2 minutes"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "big_numbers",
+   "notebook"
+  ],
+  "hook": {
+   "seconds": 5,
+   "template": "math_motion.term_slide",
+   "params": [
+    {
+     "name": "expr",
+     "value": "P(A)+P(\\overline{A})=1"
+    },
+    {
+     "name": "term",
+     "value": "P(\\overline{A})"
+    },
+    {
+     "name": "direction",
+     "value": "right"
+    },
+    {
+     "name": "result",
+     "value": "P(A)=1-P(\\overline{A})"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَحْسُبُ احْتِمَالَ: عَلَى الأَقَلِّ وَاحِدٌ؟ بِحِيلَةٍ بَسِيطَةٍ: نُفَكِّرُ فِي العَكْسِ.",
+   "voice_en": "How do we compute the probability of 'at least one'? With a simple trick: think of the contrary.",
+   "caption_ar": "على الأقل؟ فكّروا في العكس",
+   "caption_en": "At least one? Think of the contrary",
+   "source_ids": [
+    "tm/brain/tm_ch09.json#skill_cards/M-PROB-01"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "تساوي الاحتمال || P(A) = الملائمة ÷ الممكنة || P(Ā) = 1 − P(A)"
+     }
+    ],
+    "voice_ar": "عِنْدَ تَسَاوِي الِاحْتِمَالِ، الِاحْتِمَالُ هُوَ الحَالَاتُ المُلَائِمَةُ عَلَى الحَالَاتِ المُمْكِنَةِ. وَاحْتِمَالُ العَكْسِ: وَاحِدٌ نَاقِصُ احْتِمَالِ الحَادِثَةِ.",
+    "voice_en": "Under equiprobability, the probability is the favourable cases over the possible cases. The probability of the contrary: one minus the probability of the event.",
+    "caption_ar": "تساوي الاحتمال والحوادث",
+    "caption_en": "Equiprobability and events",
+    "source_ids": [
+     "tm/brain/tm_ch09.json#skill_cards/M-PROB-01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "4 حمراء و 6 سوداء، نسحب 3 معا: حمراء على الأقل"
+     },
+     {
+      "name": "color",
+      "value": "soft"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: كِيسٌ فِيهِ أَرْبَعُ كُرَاتٍ حَمْرَاءَ وَسِتُّ كُرَاتٍ سَوْدَاءَ. نَسْحَبُ ثَلَاثًا مَعًا. المَطْلُوبُ: كُرَةٌ حَمْرَاءُ عَلَى الأَقَلِّ.",
+    "voice_en": "Example: a bag with four red and six black balls. We draw three at once. Required: at least one red ball.",
+    "caption_ar": "مثال: حمراء على الأقل",
+    "caption_en": "Example: at least one red",
+    "source_ids": [
+     "tm/brain/tm_ch09.json#skill_cards/M-PROB-01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\frac{C_6^3}{C_{10}^3}"
+     },
+     {
+      "name": "to",
+      "value": "\\frac{20}{120}=\\frac{1}{6}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{1}{6}"
+     }
+    ],
+    "voice_ar": "العَكْسُ: ثَلَاثُ كُرَاتٍ سَوْدَاءَ. تَوْفِيقَاتُ ثَلَاثَةٍ مِنْ سِتَّةٍ عَلَى تَوْفِيقَاتِ ثَلَاثَةٍ مِنْ عَشَرَةٍ تُسَاوِي سُدُسًا.",
+    "voice_en": "The contrary: three black balls. Combinations of 3 from 6 over combinations of 3 from 10 equals one sixth.",
+    "caption_ar": "العكس: ولا حمراء",
+    "caption_en": "Contrary: no red",
+    "source_ids": [
+     "tm/brain/tm_ch09.json#skill_cards/M-PROB-01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "P+\\frac{1}{6}=1"
+     },
+     {
+      "name": "term",
+      "value": "\\frac{1}{6}"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "P=1-\\frac{1}{6}=\\frac{5}{6}"
+     }
+    ],
+    "voice_ar": "إِذَنِ الِاحْتِمَالُ: وَاحِدٌ نَاقِصُ سُدُسٍ، أَيْ خَمْسَةٌ عَلَى سِتَّةٍ.",
+    "voice_en": "So the probability: one minus one sixth, that is five over six.",
+    "caption_ar": "الجواب: خمسة على ستة",
+    "caption_en": "Answer: five over six",
+    "source_ids": [
+     "tm/brain/tm_ch09.json#skill_cards/M-PROB-01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "notebook.highlighter",
+    "params": [
+     {
+      "name": "text",
+      "value": "تحقق: كل pᵢ ≥ 0 و Σpᵢ = 1"
+     },
+     {
+      "name": "highlight",
+      "value": "Σpᵢ = 1"
+     }
+    ],
+    "voice_ar": "فِي قَانُونِ الِاحْتِمَالِ: نَكْتُبُ القِيَمَ، وَنَحْسُبُ احْتِمَالَ كُلِّ قِيمَةٍ. ثُمَّ نَتَحَقَّقُ: مَجْمُوعُ الِاحْتِمَالَاتِ يُسَاوِي وَاحِدًا.",
+    "voice_en": "In the probability law: write the values and compute the probability of each. Then check: the sum of the probabilities equals one.",
+    "caption_ar": "قانون الاحتمال",
+    "caption_en": "Probability law",
+    "source_ids": [
+     "tm/brain/tm_ch09.json#skill_cards/M-PROB-02"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "E(X)=\\sum x_i p_i"
+     },
+     {
+      "name": "to",
+      "value": "V(X)=\\sum x_i^2 p_i-E(X)^2"
+     },
+     {
+      "name": "accent",
+      "value": "E(X)^2"
+     }
+    ],
+    "voice_ar": "الأَمَلُ: مَجْمُوعُ القِيَمِ مَضْرُوبَةً فِي احْتِمَالَاتِهَا. وَالتَّبَايُنُ: مَجْمُوعُ مُرَبَّعَاتِ القِيَمِ فِي احْتِمَالَاتِهَا، نَاقِصَ مُرَبَّعِ الأَمَلِ.",
+    "voice_en": "Expectation: the sum of the values times their probabilities. Variance: the sum of the squared values times their probabilities, minus the square of the expectation.",
+    "caption_ar": "الأمل والتباين",
+    "caption_en": "Expectation and variance",
+    "source_ids": [
+     "tm/brain/tm_ch09.json#skill_cards/M-PROB-03"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "مع الإرجاع: nᵖ || دون إرجاع: Aₙᵖ = n!/(n − p)! || في آن واحد: Cₙᵖ = n!/(p!(n − p)!)"
+     }
+    ],
+    "voice_ar": "مَعَ الإِرْجَاعِ: عَدَدُ القَوَائِمِ إِنْ أُسْ بِي. بِدُونِ إِرْجَاعٍ: التَّرْتِيبَاتُ. عِنْدَ السَّحْبِ فِي آنٍ وَاحِدٍ، وَالتَّرْتِيبُ لَا يُهِمُّ: التَّوْفِيقَاتُ.",
+    "voice_en": "With replacement: the number of lists is n to the power p. Without replacement: arrangements. Drawing at once, where order does not matter: combinations.",
+    "caption_ar": "القوائم والترتيبات والتوفيقات",
+    "caption_en": "Lists, arrangements, combinations",
+    "source_ids": [
+     "tm/brain/tm_ch09.json#skill_cards/M-PROB-04",
+     "tm/brain/tm_ch09.json#skill_cards/M-PROB-05"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "big_numbers.growing_bars",
+    "params": [
+     {
+      "name": "bars",
+      "value": "تساوي الاحتمال=20 || قانون الاحتمال=17 || التوفيقات=20 || الأمل والتباين=8 || القوائم=5"
+     }
+    ],
+    "voice_ar": "فِي فِهْرِسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ، مِنْ أَلْفَيْنِ وَثَمَانِيَةَ عَشَرَ إِلَى أَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ، هَذَا عَدَدُ الأَسْئِلَةِ المُنَقَّطَةِ لِكُلِّ مَهَارَةٍ.",
+    "voice_en": "In our index of real bac papers, 2018 to 2026, this is the number of scored questions for each skill.",
+    "caption_ar": "أسئلة منقطة في فهرس البكالوريا",
+    "caption_en": "Scored questions in our bac index",
+    "source_ids": [
+     "tm/brain/math/bac_steps.json#3015/count/M-PROB-01",
+     "tm/brain/math/bac_steps.json#3015/count/M-PROB-02",
+     "tm/brain/math/bac_steps.json#3015/count/M-PROB-03",
+     "tm/brain/math/bac_steps.json#3015/count/M-PROB-04",
+     "tm/brain/math/bac_steps.json#3015/count/M-PROB-05"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "(a+b)^n"
+     },
+     {
+      "name": "to",
+      "value": "(a+b)^n=\\sum C_n^k a^{n-k} b^k"
+     },
+     {
+      "name": "accent",
+      "value": "C_n^k"
+     }
+    ],
+    "voice_ar": "دُسْتُورُ ثُنَائِيِّ الحَدِّ يَنْشُرُ القُوَّةَ. وَمُعَامِلُ كُلِّ حَدٍّ تَوْفِيقَاتٌ مَضْرُوبَةٌ فِي قُوَى الثَّوَابِتِ.",
+    "voice_en": "The binomial formula expands the power. The coefficient of each term is a combination times the powers of the constants.",
+    "caption_ar": "دستور ثنائي الحد",
+    "caption_en": "Binomial formula",
+    "source_ids": [
+     "tm/brain/tm_ch09.json#skill_cards/M-PROB-06"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "المحاكاة: التواترات تقترب من الاحتمالات كلما زادت التجارب"
+     },
+     {
+      "name": "color",
+      "value": "amber"
+     }
+    ],
+    "voice_ar": "وَفِي المُحَاكَاةِ نُكَرِّرُ التَّجْرِبَةَ كَثِيرًا، فَتَقْتَرِبُ التَّوَاتُرَاتُ مِنَ الِاحْتِمَالَاتِ.",
+    "voice_en": "In simulation we repeat the experiment many times, and the frequencies get closer to the probabilities.",
+    "caption_ar": "النمذجة والمحاكاة",
+    "caption_en": "Modelling and simulation",
+    "source_ids": [
+     "tm/brain/tm_ch09.json#skill_cards/M-PROB-12"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "هَذَا مُلَخَّصُ فَصْلِ الِاحْتِمَالَاتِ. تَابِعُوا فْهِمْتْ لِلْمَزِيدِ.",
+   "voice_en": "This is the summary of the Probability chapter. Follow Fhemt for more.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": [
+    "tm/out/3015/chapter_09/source.json#chapter.title"
+   ]
+  },
+  "source_ids": [
+   "tm/out/3015/chapter_09/source.json#chapter.title",
+   "tm/brain/tm_ch09.json#skill_cards/M-PROB-01",
+   "tm/brain/tm_ch09.json#skill_cards/M-PROB-02",
+   "tm/brain/tm_ch09.json#skill_cards/M-PROB-03",
+   "tm/brain/tm_ch09.json#skill_cards/M-PROB-04",
+   "tm/brain/tm_ch09.json#skill_cards/M-PROB-05",
+   "tm/brain/tm_ch09.json#skill_cards/M-PROB-06",
+   "tm/brain/tm_ch09.json#skill_cards/M-PROB-12",
+   "tm/brain/math/bac_steps.json#3015/count/M-PROB-01",
+   "tm/brain/math/bac_steps.json#3015/count/M-PROB-02",
+   "tm/brain/math/bac_steps.json#3015/count/M-PROB-03",
+   "tm/brain/math/bac_steps.json#3015/count/M-PROB-04",
+   "tm/brain/math/bac_steps.json#3015/count/M-PROB-05"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "If P(not A) = 1 - p then P(A) = p, i.e. P(A) = 1 - P(not A)",
+    "lhs": "p",
+    "rhs": "1-(1-p)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "C(6,3) = 20",
+    "lhs": "6*5*4/(3*2*1)",
+    "rhs": "20",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "C(10,3) = 120",
+    "lhs": "10*9*8/(3*2*1)",
+    "rhs": "120",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "20/120 = 1/6",
+    "lhs": "Rational(20,120)",
+    "rhs": "Rational(1,6)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "1 - 1/6 = 5/6",
+    "lhs": "1-Rational(1,6)",
+    "rhs": "Rational(5,6)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The real bac item (2018, Technical Maths, subject 2, exercise 2, question I.2) was left out to keep the video short.",
+   "The Arabic reading of C(n,p) as combinations 'of p from n' is a pronunciation choice, not stated in the pack.",
+   "No bac count for the binomial formula is mentioned (the pack says 0 questions)."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 165,
+  "est_seconds": 72,
+  "declared_seconds": 83,
+  "styles_used": [
+   "big_numbers",
+   "math_motion",
+   "notebook"
+  ],
+  "sympy": [
+   {
+    "claim_en": "If P(not A) = 1 - p then P(A) = p, i.e. P(A) = 1 - P(not A)",
+    "lhs": "p",
+    "rhs": "1-(1-p)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "p",
+     "rhs": "p"
+    }
+   },
+   {
+    "claim_en": "C(6,3) = 20",
+    "lhs": "6*5*4/(3*2*1)",
+    "rhs": "20",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "20",
+     "rhs": "20"
+    }
+   },
+   {
+    "claim_en": "C(10,3) = 120",
+    "lhs": "10*9*8/(3*2*1)",
+    "rhs": "120",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "120",
+     "rhs": "120"
+    }
+   },
+   {
+    "claim_en": "20/120 = 1/6",
+    "lhs": "Rational(20,120)",
+    "rhs": "Rational(1,6)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/6",
+     "rhs": "1/6"
+    }
+   },
+   {
+    "claim_en": "1 - 1/6 = 5/6",
+    "lhs": "1-Rational(1,6)",
+    "rhs": "Rational(5,6)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5/6",
+     "rhs": "5/6"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 6033,
+  "output_tokens": 19653,
+  "output_tokens_details": {
+   "thinking_tokens": 14375
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.10495,
+ "batch_price": true,
+ "fails": []
+}

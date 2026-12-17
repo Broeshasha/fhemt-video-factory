@@ -1,0 +1,351 @@
+{
+ "id": "MIST-3002-MC-PHY-070",
+ "job": {
+  "id": "MIST-3002-MC-PHY-070",
+  "kind": "mistake",
+  "subject": "phy",
+  "batch": "v2/phy_ch02",
+  "module": "3002",
+  "chapter": "chapter_02",
+  "also_modules": [
+   "3012"
+  ],
+  "misconception": "MC-PHY-070",
+  "quiz_options_using_it": 10,
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "kinetic"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: طاقة الوشيعة",
+   "en": "Common mistake: coil energy"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "E_b = L·i²"
+    },
+    {
+     "name": "right",
+     "value": "E_b = ½·L·i²"
+    },
+    {
+     "name": "cross_out",
+     "value": "L·i²"
+    },
+    {
+     "name": "fix",
+     "value": "½·L·i²"
+    }
+   ],
+   "voice_ar": "هَلْ تَنْسَوْنَ النِّصْفَ أَوِ التَّرْبِيعَ فِي طَاقَةِ الوَشِيعَةِ؟",
+   "voice_en": "Do you forget the half or the square in the coil energy?",
+   "caption_ar": "أين الـ ½ ؟",
+   "caption_en": "Where is the ½?",
+   "source_ids": [
+    "v2/brain/misconceptions/phy.json#MC-PHY-070"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "خطأ شائع: نسيان ½ أو التربيع"
+     },
+     {
+      "name": "highlight",
+      "value": "½ أو التربيع"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "هَذَا خَطَأٌ شَائِعٌ: نِسْيَانُ النِّصْفِ أَوِ التَّرْبِيعِ.",
+    "voice_en": "This is a common mistake: forgetting the half or the square.",
+    "caption_ar": "خطأ شائع في الطاقة",
+    "caption_en": "A common mistake in the energy",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-070"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "½ || L || i²"
+     },
+     {
+      "name": "accent",
+      "value": "i²"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "الطَّاقَةُ نِصْفٌ ضَرْبَ الذَّاتِيَّةِ ضَرْبَ مُرَبَّعِ التَّيَّارِ.",
+    "voice_en": "The energy is a half times the inductance times the square of the current.",
+    "caption_ar": "نصف × الذاتية × مربع التيار",
+    "caption_en": "Half × inductance × current squared",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RL-04"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "L = 20 mH و I0 = 0,12 A"
+     },
+     {
+      "name": "highlight",
+      "value": "0,12 A"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: الذَّاتِيَّةُ عِشْرُونَ مِيلِي هَنْرِي، وَالتَّيَّارُ صِفْرٌ فَاصِلٌ اثْنَا عَشَرَ أَمْبِير.",
+    "voice_en": "Example: the inductance is twenty millihenry and the current is zero point twelve ampere.",
+    "caption_ar": "مثال من الدرس",
+    "caption_en": "Example from the lesson",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RL-04"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "E_b = ½ × 0,02 × 0,12"
+     },
+     {
+      "name": "right",
+      "value": "E_b = ½ × 0,02 × 0,12²"
+     },
+     {
+      "name": "cross_out",
+      "value": "0,12"
+     },
+     {
+      "name": "fix",
+      "value": "0,12²"
+     }
+    ],
+    "voice_ar": "نَحْسُبُ: نِصْفٌ ضَرْبَ صِفْرٍ فَاصِلٍ صِفْرٍ اثْنَيْنِ، ضَرْبَ مُرَبَّعِ التَّيَّارِ.",
+    "voice_en": "We compute: a half times zero point zero two, times the square of the current.",
+    "caption_ar": "لا تنسوا التربيع",
+    "caption_en": "Do not forget the square",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RL-04"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "E_b || 1,44 × 10⁻⁴ J"
+     },
+     {
+      "name": "accent",
+      "value": "1,44 × 10⁻⁴ J"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "النَّاتِجُ: وَاحِدٌ فَاصِلٌ أَرْبَعَةٌ وَأَرْبَعُونَ ضَرْبَ عَشَرَةٍ أُسُّ سَالِبِ أَرْبَعَةٍ جُول.",
+    "voice_en": "The result: one point forty-four times ten to the power minus four joule.",
+    "caption_ar": "الطاقة المخزنة",
+    "caption_en": "The stored energy",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RL-04"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَذَكَّرُوا: النِّصْفُ وَالتَّرْبِيعُ. تَابِعُوا فْهِمْتْ لِلْمَزِيدِ.",
+   "voice_en": "Remember: the half and the square. Follow Fhemt for more.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": [
+    "v2/brain/phy_ch02.json#skill_cards/P-RL-04"
+   ]
+  },
+  "source_ids": [
+   "v2/brain/misconceptions/phy.json#MC-PHY-070",
+   "v2/brain/phy_ch02.json#skill_cards/P-RL-04"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The coil energy needs the half: L*i^2 is not equal to (1/2)*L*i^2",
+    "lhs": "L*i**2",
+    "rhs": "Rational(1,2)*L*i**2",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Forgetting the square: (1/2)*L*i is not equal to (1/2)*L*i^2",
+    "lhs": "Rational(1,2)*L*i",
+    "rhs": "Rational(1,2)*L*i**2",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "E_b = 1/2 x 0.02 x 0.12^2 equals 0.01 x 0.0144",
+    "lhs": "Rational(1,2)*Rational(2,100)*Rational(12,100)**2",
+    "rhs": "Rational(1,100)*Rational(144,10000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "0.01 x 0.0144 = 1.44 x 10^-4",
+    "lhs": "Rational(1,100)*Rational(144,10000)",
+    "rhs": "Rational(144,100)*Rational(1,10000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 60,
+  "est_seconds": 26,
+  "declared_seconds": 35,
+  "styles_used": [
+   "kinetic",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The coil energy needs the half: L*i^2 is not equal to (1/2)*L*i^2",
+    "lhs": "L*i**2",
+    "rhs": "Rational(1,2)*L*i**2",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "L*i**2",
+     "rhs": "L*i**2/2"
+    }
+   },
+   {
+    "claim_en": "Forgetting the square: (1/2)*L*i is not equal to (1/2)*L*i^2",
+    "lhs": "Rational(1,2)*L*i",
+    "rhs": "Rational(1,2)*L*i**2",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "L*i/2",
+     "rhs": "L*i**2/2"
+    }
+   },
+   {
+    "claim_en": "E_b = 1/2 x 0.02 x 0.12^2 equals 0.01 x 0.0144",
+    "lhs": "Rational(1,2)*Rational(2,100)*Rational(12,100)**2",
+    "rhs": "Rational(1,100)*Rational(144,10000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "9/62500",
+     "rhs": "9/62500"
+    }
+   },
+   {
+    "claim_en": "0.01 x 0.0144 = 1.44 x 10^-4",
+    "lhs": "Rational(1,100)*Rational(144,10000)",
+    "rhs": "Rational(144,100)*Rational(1,10000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "9/62500",
+     "rhs": "9/62500"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3212,
+  "output_tokens": 6364,
+  "output_tokens_details": {
+   "thinking_tokens": 3826
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.035684,
+ "batch_price": true
+}

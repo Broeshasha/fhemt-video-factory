@@ -1,0 +1,598 @@
+{
+ "id": "KEY-3004-M-SPC-06",
+ "job": {
+  "id": "KEY-3004-M-SPC-06",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_space",
+  "module": "3004",
+  "chapter": "chapter_10",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-SPC-06",
+  "bac_count": 6,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "مجموعات النقط في الفضاء",
+   "en": "Point sets in space"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 4.5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\left\\|\\overrightarrow{MA}+\\overrightarrow{MB}+\\overrightarrow{MC}\\right\\|=6"
+    },
+    {
+     "name": "to",
+     "value": "MG=2"
+    },
+    {
+     "name": "accent",
+     "value": "MG=2"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَجِدُ مَجْمُوعَةَ نِقَاطٍ فِي الفَضَاءِ؟ لِنَرَ ذَلِكَ خُطْوَةً خُطْوَةً.",
+   "voice_en": "How do we find a set of points in space? Let's see it step by step.",
+   "caption_ar": "مجموعة النقط في الفضاء",
+   "caption_en": "Point sets in space",
+   "source_ids": [
+    "v2/brain/math_space.json#skill_cards/M-SPC-06"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7.5,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "مثال"
+     },
+     {
+      "name": "question",
+      "value": "A(2 ; 0 ; 1) ، B(0 ; 2 ; 1) ، C(1 ; 1 ; −2). عيّن مجموعة النقط M حيث ‖MA⃗ + MB⃗ + MC⃗‖ = 6."
+     }
+    ],
+    "voice_ar": "لِنَأْخُذْ مِثَالًا: ثَلَاثُ نِقَاطٍ أَ وَبِي وَسِي. نَبْحَثُ عَنِ النِّقَاطِ إِمْ حَيْثُ طُولُ مَجْمُوعِ الأَشِعَّةِ يُسَاوِي سِتَّةً.",
+    "voice_en": "Let's take an example: three points A, B and C. We look for the points M where the length of the sum of the vectors equals six.",
+    "caption_ar": "المطلوب: مجموعة النقط M",
+    "caption_en": "Goal: the set of points M",
+    "source_ids": [
+     "v2/brain/math_space.json#skill_cards/M-SPC-06"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\overrightarrow{MA}+\\overrightarrow{MB}+\\overrightarrow{MC}"
+     },
+     {
+      "name": "to",
+      "value": "3\\overrightarrow{MG}"
+     },
+     {
+      "name": "accent",
+      "value": "G(1;1;0)"
+     }
+    ],
+    "voice_ar": "نَبْدَأُ بِاخْتِزَالِ الشُّعَاعِ. مَرْكَزُ الثِّقَلِ جِي إِحْدَاثِيَّاتُهُ وَاحِدٌ وَاحِدٌ صِفْرٌ، وَالمَجْمُوعُ يُسَاوِي ثَلَاثَةَ أَمْثَالِ إِمْ جِي.",
+    "voice_en": "We start by reducing the vector. The centroid G has coordinates one, one, zero, and the sum equals three times MG.",
+    "caption_ar": "نختزل الشعاع أولا",
+    "caption_en": "Reduce the vector first",
+    "source_ids": [
+     "v2/brain/math_space.json#skill_cards/M-SPC-06"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "3MG=6"
+     },
+     {
+      "name": "term",
+      "value": "3"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "MG=2"
+     }
+    ],
+    "voice_ar": "ثَلَاثَةٌ فِي طُولِ إِمْ جِي تُسَاوِي سِتَّةً. إِذَنْ طُولُ إِمْ جِي يُسَاوِي اثْنَيْنِ.",
+    "voice_en": "Three times the length MG equals six. So the length MG equals two.",
+    "caption_ar": "MG = 2",
+    "caption_en": "MG = 2",
+    "source_ids": [
+     "v2/brain/math_space.json#skill_cards/M-SPC-06"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "المجموعة: دائرة مركزها G"
+     },
+     {
+      "name": "right",
+      "value": "المجموعة: سطح كرة مركزها G ونصف قطرها 2"
+     },
+     {
+      "name": "cross_out",
+      "value": "دائرة"
+     },
+     {
+      "name": "fix",
+      "value": "سطح كرة"
+     }
+    ],
+    "voice_ar": "الجَوَابُ: سَطْحُ كُرَةٍ مَرْكَزُهَا جِي وَنِصْفُ قُطْرِهَا اثْنَانِ. فِي الفَضَاءِ لَا نَقُولُ دَائِرَةً.",
+    "voice_en": "The answer: a sphere with centre G and radius two. In space we do not say a circle.",
+    "caption_ar": "في الفضاء: سطح كرة لا دائرة",
+    "caption_en": "In space: a sphere, not a circle",
+    "source_ids": [
+     "v2/brain/math_space.json#skill_cards/M-SPC-06",
+     "v2/brain/misconceptions/math.json#MC-MATH-304"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2014 (جوان) - رياضيات - الموضوع الأول - التمرين 1"
+     },
+     {
+      "name": "question",
+      "value": "A(2;1;−1) ، C(0;−2;3) ، D(1;1;−2). صح أم خطأ: سطح الكرة ذات المركز D ونصف القطر √6/2 هو مجموعة النقط M حيث AM⃗ · CM⃗ = 0"
+     }
+    ],
+    "voice_ar": "الآنَ سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، دَوْرَةِ جُوَانْ أَلْفَيْنِ وَأَرْبَعَةَ عَشَرَ، شُعْبَةِ الرِّيَاضِيَّاتِ، التَّمْرِينِ الأَوَّلِ.",
+    "voice_en": "Now a real bac question, June 2014 session, Mathematics stream, Exercise 1.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "v2/out/3014/chapter_12/practice.json#p_05"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "AM⃗ · CM⃗ = 0 : سطح كرة قطره [AC]"
+     },
+     {
+      "name": "circle",
+      "value": "قطره [AC]"
+     }
+    ],
+    "voice_ar": "الجُدَاءُ السُّلَّمِيُّ لِلشُّعَاعَيْنِ أَ إِمْ وَسِي إِمْ يُسَاوِي صِفْرًا. إِذَنْ هِيَ سَطْحُ كُرَةٍ قُطْرُهَا القِطْعَةُ أَ سِي.",
+    "voice_en": "The dot product of the vectors AM and CM equals zero. So it is a sphere whose diameter is the segment AC.",
+    "caption_ar": "القطر هو [AC]",
+    "caption_en": "The diameter is [AC]",
+    "source_ids": [
+     "v2/out/3014/chapter_12/practice.json#p_05",
+     "v2/brain/math_space.json#skill_cards/M-SPC-06"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "المركز D(1 ; 1 ; −2)"
+     },
+     {
+      "name": "right",
+      "value": "المركز (1 ; −1/2 ; 1)"
+     },
+     {
+      "name": "cross_out",
+      "value": "D(1 ; 1 ; −2)"
+     },
+     {
+      "name": "fix",
+      "value": "(1 ; −1/2 ; 1)"
+     }
+    ],
+    "voice_ar": "مَرْكَزُهَا مُنْتَصَفُ القِطْعَةِ أَ سِي، وَلَيْسَ النُّقْطَةَ دِي. فَالعِبَارَةُ خَاطِئَةٌ.",
+    "voice_en": "Its centre is the midpoint of the segment AC, not the point D. So the statement is false.",
+    "caption_ar": "المركز منتصف [AC]",
+    "caption_en": "The centre is the midpoint of [AC]",
+    "source_ids": [
+     "v2/out/3014/chapter_12/practice.json#p_05"
+    ]
+   },
+   {
+    "seconds": 5.5,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال 7"
+     },
+     {
+      "name": "points",
+      "value": "0.5"
+     }
+    ],
+    "voice_ar": "هَذَا هُوَ الجَوَابُ الصَّحِيحُ: خَطَأٌ. وَهَذَا الجُزْءُ مِنَ السُّؤَالِ بِنِصْفِ نُقْطَةٍ.",
+    "voice_en": "This is the right answer: false. And this part of the question is worth half a point.",
+    "caption_ar": "الجواب: خطأ (0.5 نقطة)",
+    "caption_en": "Answer: false (0.5 pts)",
+    "source_ids": [
+     "v2/out/3014/chapter_12/practice.json#p_05"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\alpha\\overrightarrow{MA}+\\beta\\overrightarrow{MB}+\\gamma\\overrightarrow{MC}"
+     },
+     {
+      "name": "to",
+      "value": "(\\alpha+\\beta+\\gamma)\\overrightarrow{MG}"
+     },
+     {
+      "name": "accent",
+      "value": "\\alpha+\\beta+\\gamma"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: إِذَا كَانَ مَجْمُوعُ المُعَامِلَاتِ لَا يُسَاوِي صِفْرًا، نَخْتَزِلُ بِالمُرَجَّحِ وَنَكْتُبُ المَجْمُوعَ أَمَامَ إِمْ جِي.",
+    "voice_en": "Remember: if the sum of the coefficients is not zero, we reduce with the barycentre and write the sum in front of MG.",
+    "caption_ar": "المجموع ≠ 0: نختزل بالمرجح",
+    "caption_en": "Sum ≠ 0: reduce with the barycentre",
+    "source_ids": [
+     "v2/brain/math_space.json#skill_cards/M-SPC-06"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_10/source.json#chapter.title",
+   "v2/brain/math_space.json#skill_cards/M-SPC-06",
+   "v2/brain/misconceptions/math.json#MC-MATH-304",
+   "v2/out/3014/chapter_12/practice.json#p_05"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "x-coordinate of centroid G of A, B, C is 1",
+    "lhs": "(2+0+1)/Integer(3)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "y-coordinate of centroid G is 1",
+    "lhs": "(0+2+1)/Integer(3)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "z-coordinate of centroid G is 0",
+    "lhs": "(1+1-2)/Integer(3)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "3MG = 6 gives MG = 2",
+    "lhs": "6/Integer(3)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "x-coordinate of the midpoint of [AC] is 1",
+    "lhs": "(2+0)/Integer(2)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "y-coordinate of the midpoint of [AC] is -1/2",
+    "lhs": "(1-2)/Integer(2)",
+    "rhs": "Rational(-1,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "z-coordinate of the midpoint of [AC] is 1",
+    "lhs": "(-1+3)/Integer(2)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong version: the y-coordinate of the midpoint of [AC] is NOT the y-coordinate of D (1)",
+    "lhs": "(1-2)/Integer(2)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "AC squared equals 29",
+    "lhs": "(0-2)**2+(-2-1)**2+(3-(-1))**2",
+    "rhs": "29",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The true radius AC/2 equals sqrt(29)/2",
+    "lhs": "sqrt((0-2)**2+(-2-1)**2+(3+1)**2)/2",
+    "rhs": "sqrt(29)/2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The radius sqrt(6)/2 in the statement is NOT the true radius sqrt(29)/2",
+    "lhs": "sqrt(6)/2",
+    "rhs": "sqrt(29)/2",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 5 bac_paper.exam_sheet.header 60 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 143,
+  "est_seconds": 62,
+  "declared_seconds": 66,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "x-coordinate of centroid G of A, B, C is 1",
+    "lhs": "(2+0+1)/Integer(3)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "y-coordinate of centroid G is 1",
+    "lhs": "(0+2+1)/Integer(3)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "z-coordinate of centroid G is 0",
+    "lhs": "(1+1-2)/Integer(3)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "3MG = 6 gives MG = 2",
+    "lhs": "6/Integer(3)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "x-coordinate of the midpoint of [AC] is 1",
+    "lhs": "(2+0)/Integer(2)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "y-coordinate of the midpoint of [AC] is -1/2",
+    "lhs": "(1-2)/Integer(2)",
+    "rhs": "Rational(-1,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-1/2",
+     "rhs": "-1/2"
+    }
+   },
+   {
+    "claim_en": "z-coordinate of the midpoint of [AC] is 1",
+    "lhs": "(-1+3)/Integer(2)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "The wrong version: the y-coordinate of the midpoint of [AC] is NOT the y-coordinate of D (1)",
+    "lhs": "(1-2)/Integer(2)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 1.5)",
+     "lhs": "-1/2",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "AC squared equals 29",
+    "lhs": "(0-2)**2+(-2-1)**2+(3-(-1))**2",
+    "rhs": "29",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "29",
+     "rhs": "29"
+    }
+   },
+   {
+    "claim_en": "The true radius AC/2 equals sqrt(29)/2",
+    "lhs": "sqrt((0-2)**2+(-2-1)**2+(3+1)**2)/2",
+    "rhs": "sqrt(29)/2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "sqrt(29)/2",
+     "rhs": "sqrt(29)/2"
+    }
+   },
+   {
+    "claim_en": "The radius sqrt(6)/2 in the statement is NOT the true radius sqrt(29)/2",
+    "lhs": "sqrt(6)/2",
+    "rhs": "sqrt(29)/2",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 1.47)",
+     "lhs": "sqrt(6)/2",
+     "rhs": "sqrt(29)/2"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4424,
+  "output_tokens": 18911,
+  "output_tokens_details": {
+   "thinking_tokens": 13994
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.099631,
+ "batch_price": true,
+ "fails": []
+}

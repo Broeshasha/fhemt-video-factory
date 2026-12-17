@@ -1,0 +1,410 @@
+{
+ "id": "CH-3004-10",
+ "job": {
+  "id": "CH-3004-10",
+  "kind": "chapter",
+  "subject": "math",
+  "batch": "v2/math_space",
+  "module": "3004",
+  "chapter": "chapter_10",
+  "also_modules": [
+   "3014"
+  ],
+  "example_skill": "M-SPC-04",
+  "styles": [
+   "big_numbers",
+   "kinetic",
+   "math_motion"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   120
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "الهندسة في الفضاء في دقيقتين",
+   "en": "Geometry in space in 2 minutes"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "big_numbers",
+   "kinetic",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 6,
+   "template": "big_numbers.count_up",
+   "params": [
+    {
+     "name": "value",
+     "value": "36"
+    },
+    {
+     "name": "label",
+     "value": "سؤالا منقطا عن معادلة المستوي"
+    }
+   ],
+   "voice_ar": "سِتَّةٌ وَثَلَاثُونَ سُؤَالًا مُنَقَّطًا فِي فِهْرِسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ تَسْتَعْمِلُ مُعَادَلَةَ المُسْتَوِي.",
+   "voice_en": "Thirty-six scored questions in our index of real bac papers use the equation of a plane.",
+   "caption_ar": "36 سؤالا في فهرس أوراق البكالوريا",
+   "caption_en": "36 questions in our bac papers index",
+   "source_ids": [
+    "v2/brain/math/bac_steps.json#3004/count/M-SPC-04"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "استقامية || مستو || مسافة || سطح كرة"
+     },
+     {
+      "name": "accent",
+      "value": "مستو"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "لِنَبْدَأْ بِالهَنْدَسَةِ فِي الفَضَاءِ. ثَلَاثُ نِقَاطٍ لَيْسَتْ فِي اسْتِقَامِيَّةٍ تُعَيِّنُ مُسْتَوِيًا. ثُمَّ نَنْتَقِلُ إِلَى المَسَافَةِ وَسَطْحِ الكُرَةِ.",
+    "voice_en": "Let's start with geometry in space. Three non-collinear points determine a plane. Then we move on to distance and the sphere.",
+    "caption_ar": "ثلاث نقط تعين مستويا",
+    "caption_en": "Three points determine a plane",
+    "source_ids": [
+     "v2/brain/math_space.json#skill_cards/M-SPC-01",
+     "v2/brain/math_space.json#skill_cards/M-SPC-02"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\vec{u}\\cdot\\vec{v}=xx'+yy'+zz'"
+     },
+     {
+      "name": "to",
+      "value": "\\vec{u}\\perp\\vec{v}\\iff\\vec{u}\\cdot\\vec{v}=0"
+     },
+     {
+      "name": "accent",
+      "value": "0"
+     }
+    ],
+    "voice_ar": "الجُدَاءُ السُّلَّمِيُّ لِشَعَاعَيْنِ يُحْسَبُ مِنْ إِحْدَاثِيَّاتِهِمَا. وَإِذَا كَانَ يُسَاوِي صِفْرًا، فَالشَّعَاعَانِ مُتَعَامِدَانِ.",
+    "voice_en": "The scalar product of two vectors is computed from their coordinates. If it equals zero, the vectors are orthogonal.",
+    "caption_ar": "الجداء السلمي صفر: تعامد",
+    "caption_en": "Scalar product zero: orthogonal",
+    "source_ids": [
+     "v2/brain/math_space.json#skill_cards/M-SPC-03"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "المعاملات || الشعاع الناظمي"
+     },
+     {
+      "name": "accent",
+      "value": "الشعاع الناظمي"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "فِي مُعَادَلَةِ المُسْتَوِي، المُعَامِلَاتُ الثَّلَاثَةُ الأُولَى هِيَ إِحْدَاثِيَّاتُ الشَّعَاعِ النَّاظِمِيِّ. فَنَقْرَؤُهُ مُبَاشَرَةً.",
+    "voice_en": "In the equation of a plane, the first three coefficients are the coordinates of the normal vector. So we read it directly.",
+    "caption_ar": "المعاملات هي إحداثيات الناظم",
+    "caption_en": "Coefficients are the normal's coordinates",
+    "source_ids": [
+     "v2/brain/math_space.json#skill_cards/M-SPC-04"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "-2-2+5+d=0"
+     },
+     {
+      "name": "term",
+      "value": "-2-2+5"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "d=-1"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: نُعَوِّضُ إِحْدَاثِيَّاتِ النُّقْطَةِ أَ، فَنَجِدُ وَاحِدًا زَائِدَ دِي يُسَاوِي صِفْرًا. إِذَنْ دِي يُسَاوِي سَالِبَ وَاحِدٍ.",
+    "voice_en": "Example: we substitute the coordinates of point A and find 1 + d = 0. So d = −1.",
+    "caption_ar": "نعوض إحداثيات A فنجد d",
+    "caption_en": "Substitute A to find d",
+    "source_ids": [
+     "v2/brain/math_space.json#skill_cards/M-SPC-04"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\vec{n}\\cdot\\vec{n}'=-2+2+0"
+     },
+     {
+      "name": "to",
+      "value": "\\vec{n}\\cdot\\vec{n}'=0"
+     },
+     {
+      "name": "accent",
+      "value": "0"
+     }
+    ],
+    "voice_ar": "فِي بَكَالُورْيَا جُوَانَ أَلْفَيْنِ وَأَحَدَ عَشَرَ، شُعْبَةِ العُلُومِ التَّجْرِيبِيَّةِ: الجُدَاءُ السُّلَّمِيُّ لِلنَّاظِمَيْنِ صِفْرٌ، فَالمُسْتَوِيَانِ مُتَعَامِدَانِ.",
+    "voice_en": "In the June 2011 bac, Experimental Sciences: the scalar product of the two normals is zero, so the planes are perpendicular.",
+    "caption_ar": "بكالوريا 2011: المستويان متعامدان",
+    "caption_en": "Bac 2011: the planes are perpendicular",
+    "source_ids": [
+     "v2/out/3004/chapter_10/practice.json#p_03",
+     "v2/brain/math_space.json#skill_cards/M-SPC-04"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "big_numbers.pop_icons",
+    "params": [
+     {
+      "name": "icon",
+      "value": "pencil"
+     },
+     {
+      "name": "count",
+      "value": "3"
+     },
+     {
+      "name": "label",
+      "value": "خطوة بعد خطوة"
+     }
+    ],
+    "voice_ar": "اُكْتُبُوا كُلَّ خُطْوَةٍ بِهُدُوءٍ، خُطْوَةً بَعْدَ خُطْوَةٍ، وَرَاجِعُوا النَّتِيجَةَ فِي النِّهَايَةِ.",
+    "voice_en": "Write each step calmly, step by step, and check the result at the end.",
+    "caption_ar": "اكتبوا كل خطوة بهدوء",
+    "caption_en": "Write each step calmly",
+    "source_ids": []
+   },
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "مسافة ومسقط || مجموعات النقط || تمثيل وسيطي || مرجح || أوضاع نسبية"
+     },
+     {
+      "name": "accent",
+      "value": "أوضاع نسبية"
+     },
+     {
+      "name": "rhythm",
+      "value": "fast"
+     }
+    ],
+    "voice_ar": "بَعْدَهَا نَتَعَلَّمُ المَسَافَةَ وَالمَسْقَطَ، ثُمَّ مَجْمُوعَاتِ النِّقَاطِ، ثُمَّ التَّمْثِيلَ الوَسِيطِيَّ وَالمُرَجَّحَ، وَأَخِيرًا الأَوْضَاعَ النِّسْبِيَّةَ.",
+    "voice_en": "Then we learn distance and projection, point sets, the parametric representation and the barycentre, and finally relative positions.",
+    "caption_ar": "بقية مهارات الفصل",
+    "caption_en": "The rest of the chapter's skills",
+    "source_ids": [
+     "v2/brain/math_space.json#skill_cards/M-SPC-05",
+     "v2/brain/math_space.json#skill_cards/M-SPC-06",
+     "v2/brain/math_space.json#skill_cards/M-SPC-07",
+     "v2/brain/math_space.json#skill_cards/M-SPC-08",
+     "v2/brain/math_space.json#skill_cards/M-SPC-09"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "big_numbers.growing_bars",
+    "params": [
+     {
+      "name": "bars",
+      "value": "معادلة مستو=36 || المسافة والمسقط=33 || أوضاع نسبية=27 || مستقيم وسيطي=20"
+     }
+    ],
+    "voice_ar": "هَذِهِ أَعْدَادُ الأَسْئِلَةِ المُنَقَّطَةِ لِأَرْبَعِ مَهَارَاتٍ فِي فِهْرِسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ، بَيْنَ أَلْفَيْنِ وَثَمَانِيَةٍ وَأَلْفَيْنِ وَثَمَانِيَةَ عَشَرَ.",
+    "voice_en": "These are the numbers of scored questions for four skills in our index of real bac papers, 2008-2018.",
+    "caption_ar": "أسئلة منقطة في فهرس البكالوريا",
+    "caption_en": "Scored questions in our bac index",
+    "source_ids": [
+     "v2/brain/math/bac_steps.json#3004/count/M-SPC-04",
+     "v2/brain/math/bac_steps.json#3004/count/M-SPC-05",
+     "v2/brain/math/bac_steps.json#3004/count/M-SPC-09",
+     "v2/brain/math/bac_steps.json#3004/count/M-SPC-07"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعونا لباقي الفصول"
+    }
+   ],
+   "voice_ar": "تَابِعُونَا فِي فْهِمْتْ لِنَتَقَدَّمَ فِي الفُصُولِ الأُخْرَى مَعًا.",
+   "voice_en": "Follow us on Fhemt to move through the other chapters together.",
+   "caption_ar": "تابعونا لباقي الفصول",
+   "caption_en": "Follow us for the other chapters",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_10/source.json#chapter.title",
+   "v2/brain/math_space.json#skill_cards/M-SPC-01",
+   "v2/brain/math_space.json#skill_cards/M-SPC-02",
+   "v2/brain/math_space.json#skill_cards/M-SPC-03",
+   "v2/brain/math_space.json#skill_cards/M-SPC-04",
+   "v2/brain/math_space.json#skill_cards/M-SPC-05",
+   "v2/brain/math_space.json#skill_cards/M-SPC-06",
+   "v2/brain/math_space.json#skill_cards/M-SPC-07",
+   "v2/brain/math_space.json#skill_cards/M-SPC-08",
+   "v2/brain/math_space.json#skill_cards/M-SPC-09",
+   "v2/out/3004/chapter_10/practice.json#p_03",
+   "v2/brain/math/bac_steps.json#3004/count/M-SPC-04",
+   "v2/brain/math/bac_steps.json#3004/count/M-SPC-05",
+   "v2/brain/math/bac_steps.json#3004/count/M-SPC-09",
+   "v2/brain/math/bac_steps.json#3004/count/M-SPC-07"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Substituting A(1;-2;1) into -2x+y+5z+d=0 with d=-1 gives 0",
+    "lhs": "-2*1 + 1*(-2) + 5*1 + (-1)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "d equals minus the sum -2-2+5, so d = -1",
+    "lhs": "-(-2-2+5)",
+    "rhs": "-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "n(-2;1;5) dot n'(1;2;0) equals 0",
+    "lhs": "(-2)*1 + 1*2 + 5*0",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "Skill M-SPC-10 (sections of surfaces) is left out of the video; its bac-index count in the pack is 0.",
+   "The pop_icons scene gives general study advice (write each step calmly); it is not a pack fact.",
+   "General formulas (scalar product, normal vector) are quoted from the skill cards without a separate numeric check."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 134,
+  "est_seconds": 58,
+  "declared_seconds": 65,
+  "styles_used": [
+   "big_numbers",
+   "kinetic",
+   "math_motion"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Substituting A(1;-2;1) into -2x+y+5z+d=0 with d=-1 gives 0",
+    "lhs": "-2*1 + 1*(-2) + 5*1 + (-1)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "d equals minus the sum -2-2+5, so d = -1",
+    "lhs": "-(-2-2+5)",
+    "rhs": "-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-1",
+     "rhs": "-1"
+    }
+   },
+   {
+    "claim_en": "n(-2;1;5) dot n'(1;2;0) equals 0",
+    "lhs": "(-2)*1 + 1*2 + 5*0",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 8723,
+  "output_tokens": 20352,
+  "output_tokens_details": {
+   "thinking_tokens": 15757
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.111135,
+ "batch_price": true,
+ "fails": []
+}

@@ -1,0 +1,509 @@
+{
+ "id": "KEY-3015-M-EXP-07",
+ "job": {
+  "id": "KEY-3015-M-EXP-07",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch02",
+  "module": "3015",
+  "chapter": "chapter_02",
+  "also_modules": [],
+  "skill": "M-EXP-07",
+  "bac_count": 16,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "مشتقة e^{u} والجداء في البكالوريا",
+   "en": "Derivative of e^{u} and products, in the bac"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "(e^{u})'"
+    },
+    {
+     "name": "to",
+     "value": "u'e^{u}"
+    },
+    {
+     "name": "accent",
+     "value": "u'"
+    }
+   ],
+   "voice_ar": "مَا مُشْتَقَّةُ إِ أُسْ يُو؟ إِنَّهَا يُو بْرِيم ضَرْبَ إِ أُسْ يُو.",
+   "voice_en": "What is the derivative of e to the u? It is u prime times e to the u.",
+   "caption_ar": "ما مشتقة e^{u}؟",
+   "caption_en": "What is the derivative of e^{u}?",
+   "source_ids": [
+    "tm/brain/tm_ch02.json#skill_cards/M-EXP-07"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "(e^{u})′ = e^{u}"
+     },
+     {
+      "name": "right",
+      "value": "(e^{u})′ = u′e^{u}"
+     },
+     {
+      "name": "cross_out",
+      "value": "= e^{u}"
+     },
+     {
+      "name": "fix",
+      "value": "u′e^{u}"
+     }
+    ],
+    "voice_ar": "خَطَأٌ شَائِعٌ: نَكْتُبُ إِ أُسْ يُو فَقَطْ، وَنَنْسَى يُو بْرِيم. الصَّوَابُ أَنْ نَضْرِبَ فِي يُو بْرِيم.",
+    "voice_en": "A common mistake: writing only e to the u and forgetting u prime. The right way is to multiply by u prime.",
+    "caption_ar": "خطأ شائع: ننسى u′",
+    "caption_en": "Common mistake: forgetting u′",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-029",
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-07"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "(uv)'"
+     },
+     {
+      "name": "to",
+      "value": "u'v+uv'"
+     },
+     {
+      "name": "accent",
+      "value": "u'v+uv'"
+     }
+    ],
+    "voice_ar": "فِي الجُدَاءِ: مُشْتَقَّةُ الأَوَّلِ ضَرْبَ الثَّانِي، زَائِدَ الأَوَّلِ ضَرْبَ مُشْتَقَّةِ الثَّانِي. ثُمَّ نُخْرِجُ الأُسِّيَّةَ عَامِلًا مُشْتَرَكًا.",
+    "voice_en": "For a product: derivative of the first times the second, plus the first times the derivative of the second. Then we factor out the exponential.",
+    "caption_ar": "مشتقة الجداء",
+    "caption_en": "Derivative of a product",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-07",
+     "tm/brain/misconceptions/math.json#MC-MATH-031"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "(e^{-x})'=(-x)'e^{-x}"
+     },
+     {
+      "name": "term",
+      "value": "(-x)'"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "(e^{-x})'=-e^{-x}"
+     }
+    ],
+    "voice_ar": "إِفْ لِـ إِكْس تُسَاوِي إِكْس ضَرْبَ إِ أُسْ نَاقِصِ إِكْس. نَبْدَأُ بِالأُسِّيَّةِ: مُشْتَقَّتُهَا نَاقِصُ إِ أُسْ نَاقِصِ إِكْس.",
+    "voice_en": "f of x equals x times e to the minus x. We start with the exponential: its derivative is minus e to the minus x.",
+    "caption_ar": "f(x) = xe^{−x}: نبدأ بالأسية",
+    "caption_en": "f(x) = xe^{−x}: start with the exponential",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-07"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f(x)=xe^{-x}"
+     },
+     {
+      "name": "to",
+      "value": "f'(x)=1\\times e^{-x}+x\\times(-e^{-x})"
+     },
+     {
+      "name": "accent",
+      "value": "-e^{-x}"
+     }
+    ],
+    "voice_ar": "نُطَبِّقُ قَاعِدَةَ الجُدَاءِ: وَاحِدٌ ضَرْبَ الأُسِّيَّةِ، زَائِدَ إِكْس ضَرْبَ مُشْتَقَّةِ الأُسِّيَّةِ، أَيْ نَاقِصَ الأُسِّيَّةِ.",
+    "voice_en": "We apply the product rule: one times the exponential, plus x times the derivative of the exponential, that is minus the exponential.",
+    "caption_ar": "نطبق قاعدة الجداء",
+    "caption_en": "Apply the product rule",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-07"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "f'(x)=e^{-x}-xe^{-x}"
+     },
+     {
+      "name": "term",
+      "value": "e^{-x}"
+     },
+     {
+      "name": "direction",
+      "value": "up"
+     },
+     {
+      "name": "result",
+      "value": "f'(x)=(1-x)e^{-x}"
+     }
+    ],
+    "voice_ar": "الآنَ نُخْرِجُ إِ أُسْ نَاقِصِ إِكْس عَامِلًا مُشْتَرَكًا. فَنَجِدُ: وَاحِدٌ نَاقِصُ إِكْس، ضَرْبَ إِ أُسْ نَاقِصِ إِكْس.",
+    "voice_en": "Now we factor out e to the minus x. We get: one minus x, times e to the minus x.",
+    "caption_ar": "نخرج الأسية عاملا مشتركا",
+    "caption_en": "Factor out the exponential",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-07"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2018 - دورة جوان - تقني رياضي - الموضوع 1 - التمرين 4 - السؤال 2"
+     },
+     {
+      "name": "question",
+      "value": "f(x) = (x/(x − 1))e^{−x} على ]−∞;1[. بيّن أن f′(x) = (−x² + x − 1)e^{−x}/(x − 1)² ثم ادرس اتجاه تغير f."
+     }
+    ],
+    "voice_ar": "وَهَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، سَنَةَ أَلْفَيْنِ وَثَمَانِيَةَ عَشَرَ: اِحْسِبُوا مُشْتَقَّةَ إِفْ، ثُمَّ ادْرُسُوا اتِّجَاهَ تَغَيُّرِهَا.",
+    "voice_en": "And here is a real bac question, from 2018: compute the derivative of f, then study its direction of variation.",
+    "caption_ar": "سؤال حقيقي من بكالوريا 2018",
+    "caption_en": "A real question from bac 2018",
+    "source_ids": [
+     "tm/out/3015/chapter_02/practice.json#tp_10"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "f′(x) = (−1/(x − 1)²)e^{−x} + (x/(x − 1))(−e^{−x})"
+     },
+     {
+      "name": "circle",
+      "value": "(−e^{−x})"
+     }
+    ],
+    "voice_ar": "الحَلُّ يَبْدَأُ بِقَاعِدَةِ الجُدَاءِ نَفْسِهَا. لَاحِظُوا الحَدَّ الثَّانِيَ: مُشْتَقَّةُ الأُسِّيَّةِ تَحْمِلُ الإِشَارَةَ السَّالِبَةَ.",
+    "voice_en": "The solution starts with the same product rule. Notice the second term: the derivative of the exponential carries the negative sign.",
+    "caption_ar": "لاحظوا الإشارة السالبة",
+    "caption_en": "Notice the negative sign",
+    "source_ids": [
+     "tm/out/3015/chapter_02/practice.json#tp_10"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال 2"
+     },
+     {
+      "name": "points",
+      "value": "1"
+     }
+    ],
+    "voice_ar": "ثُمَّ نُخْرِجُ إِ أُسْ نَاقِصِ إِكْس، وَنَدْرُسُ الإِشَارَةَ: فَالمُشْتَقَّةُ سَالِبَةٌ، وَالدَّالَّةُ مُتَنَاقِصَةٌ تَمَامًا. هَذَا الجُزْءُ بِنُقْطَةٍ وَاحِدَةٍ.",
+    "voice_en": "Then we factor out e to the minus x and study the sign: the derivative is negative and the function is strictly decreasing. This part is worth one point.",
+    "caption_ar": "المشتقة سالبة: الدالة متناقصة",
+    "caption_en": "Derivative negative: function decreasing",
+    "source_ids": [
+     "tm/out/3015/chapter_02/practice.json#tp_10"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "16 سؤالا منقطا في فهرس أوراق البكالوريا الحقيقية 2018-2026"
+     },
+     {
+      "name": "circle",
+      "value": "16 سؤالا منقطا"
+     }
+    ],
+    "voice_ar": "فِي فَهْرَسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ، سِتَّةَ عَشَرَ سُؤَالًا مُنَقَّطًا يَسْتَعْمِلُ هَذِهِ المَهَارَةَ، بَيْنَ أَلْفَيْنِ وَثَمَانِيَةَ عَشَرَ وَأَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ.",
+    "voice_en": "In our index of real bac papers, 16 scored questions use this skill, between 2018 and 2026.",
+    "caption_ar": "16 سؤالا منقطا (2018-2026)",
+    "caption_en": "16 scored questions (2018-2026)",
+    "source_ids": [
+     "tm/brain/math/bac_steps.json#3015/count/M-EXP-07"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3015/chapter_02/source.json#chapter.title",
+   "tm/brain/tm_ch02.json#skill_cards/M-EXP-07",
+   "tm/brain/misconceptions/math.json#MC-MATH-029",
+   "tm/brain/misconceptions/math.json#MC-MATH-031",
+   "tm/out/3015/chapter_02/practice.json#tp_10",
+   "tm/brain/math/bac_steps.json#3015/count/M-EXP-07"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "(e^u)' = u' e^u",
+    "lhs": "diff(exp(u(x)), x)",
+    "rhs": "diff(u(x), x)*exp(u(x))",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong version (e^u)' = e^u is false",
+    "lhs": "diff(exp(u(x)), x)",
+    "rhs": "exp(u(x))",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Product rule (uv)' = u'v + uv'",
+    "lhs": "diff(u(x)*v(x), x)",
+    "rhs": "diff(u(x), x)*v(x) + u(x)*diff(v(x), x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(e^{-x})' = -e^{-x}",
+    "lhs": "diff(exp(-x), x)",
+    "rhs": "-exp(-x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "1*e^{-x} + x*(-e^{-x}) = e^{-x} - x e^{-x}",
+    "lhs": "1*exp(-x) + x*(-exp(-x))",
+    "rhs": "exp(-x) - x*exp(-x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Derivative of x e^{-x} is (1-x)e^{-x}",
+    "lhs": "diff(x*exp(-x), x)",
+    "rhs": "(1 - x)*exp(-x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2018: derivative of (x/(x-1))e^{-x} is (-x^2+x-1)e^{-x}/(x-1)^2",
+    "lhs": "diff(x/(x - 1)*exp(-x), x)",
+    "rhs": "(-x**2 + x - 1)*exp(-x)/(x - 1)**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 6 bac_paper.exam_sheet.header 75 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 165,
+  "est_seconds": 72,
+  "declared_seconds": 73,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "(e^u)' = u' e^u",
+    "lhs": "diff(exp(u(x)), x)",
+    "rhs": "diff(u(x), x)*exp(u(x))",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(2*x + 3)*exp(x**2 + 3*x + 1)",
+     "rhs": "(2*x + 3)*exp(x**2 + 3*x + 1)"
+    }
+   },
+   {
+    "claim_en": "The wrong version (e^u)' = e^u is false",
+    "lhs": "diff(exp(u(x)), x)",
+    "rhs": "exp(u(x))",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "(2*x + 3)*exp(x**2 + 3*x + 1)",
+     "rhs": "exp(x**2 + 3*x + 1)"
+    }
+   },
+   {
+    "claim_en": "Product rule (uv)' = u'v + uv'",
+    "lhs": "diff(u(x)*v(x), x)",
+    "rhs": "diff(u(x), x)*v(x) + u(x)*diff(v(x), x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*x**2 + 6*x + (2*x + 3)*(2*x + 5) + 2",
+     "rhs": "2*x**2 + 6*x + (2*x + 3)*(2*x + 5) + 2"
+    }
+   },
+   {
+    "claim_en": "(e^{-x})' = -e^{-x}",
+    "lhs": "diff(exp(-x), x)",
+    "rhs": "-exp(-x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-exp(-x)",
+     "rhs": "-exp(-x)"
+    }
+   },
+   {
+    "claim_en": "1*e^{-x} + x*(-e^{-x}) = e^{-x} - x e^{-x}",
+    "lhs": "1*exp(-x) + x*(-exp(-x))",
+    "rhs": "exp(-x) - x*exp(-x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-x*exp(-x) + exp(-x)",
+     "rhs": "-x*exp(-x) + exp(-x)"
+    }
+   },
+   {
+    "claim_en": "Derivative of x e^{-x} is (1-x)e^{-x}",
+    "lhs": "diff(x*exp(-x), x)",
+    "rhs": "(1 - x)*exp(-x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-x*exp(-x) + exp(-x)",
+     "rhs": "(1 - x)*exp(-x)"
+    }
+   },
+   {
+    "claim_en": "Bac 2018: derivative of (x/(x-1))e^{-x} is (-x^2+x-1)e^{-x}/(x-1)^2",
+    "lhs": "diff(x/(x - 1)*exp(-x), x)",
+    "rhs": "(-x**2 + x - 1)*exp(-x)/(x - 1)**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-x*exp(-x)/(x - 1) - x*exp(-x)/(x - 1)**2 + exp(-x)/(x - 1)",
+     "rhs": "(-x**2 + x - 1)*exp(-x)/(x - 1)**2"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4623,
+  "output_tokens": 17538,
+  "output_tokens_details": {
+   "thinking_tokens": 12630
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.092965,
+ "batch_price": true
+}

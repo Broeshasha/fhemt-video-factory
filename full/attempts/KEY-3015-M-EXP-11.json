@@ -1,0 +1,428 @@
+{
+ "id": "KEY-3015-M-EXP-11",
+ "job": {
+  "id": "KEY-3015-M-EXP-11",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch02",
+  "module": "3015",
+  "chapter": "chapter_02",
+  "also_modules": [],
+  "skill": "M-EXP-11",
+  "bac_count": 15,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "الدالة ln∘u: مجموعة التعريف والمشتقة",
+   "en": "The function ln∘u: domain and derivative"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\ln(u(x))"
+    },
+    {
+     "name": "to",
+     "value": "\\frac{u'}{u}"
+    },
+    {
+     "name": "accent",
+     "value": "\\frac{u'}{u}"
+    }
+   ],
+   "voice_ar": "مَا مُشْتَقَّةُ لُوغَارِيتْم يُو مِنْ إِكْس؟",
+   "voice_en": "What is the derivative of the log of u of x?",
+   "caption_ar": "ما مشتقة ln(u)؟",
+   "caption_en": "What is the derivative of ln(u)?",
+   "source_ids": [
+    "tm/brain/tm_ch02.json#skill_cards/M-EXP-11"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 9,
+    "template": "math_motion.graph_draw",
+    "params": [
+     {
+      "name": "curve",
+      "value": "\\ln x"
+     },
+     {
+      "name": "x_min",
+      "value": "0"
+     },
+     {
+      "name": "x_max",
+      "value": "6"
+     },
+     {
+      "name": "marks",
+      "value": "x > 0"
+     },
+     {
+      "name": "accent",
+      "value": "ln(u(x)) معرفة فقط حيث u(x) > 0"
+     }
+    ],
+    "voice_ar": "لُوغَارِيتْم يُو مِنْ إِكْس لَا يُوجَدُ إِلَّا حَيْثُ يُو مِنْ إِكْس أَكْبَرُ تَمَامًا مِنْ صِفْرٍ. فَلْنَحُلَّ هَذِهِ المُتَرَاجِحَةَ أَوَّلًا.",
+    "voice_en": "The log of u of x exists only where u of x is strictly greater than zero. So let's solve this inequality first.",
+    "caption_ar": "المجال: u(x) > 0",
+    "caption_en": "Domain: u(x) > 0",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-11",
+     "tm/brain/misconceptions/math.json#MC-MATH-047"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "(\\ln u)'"
+     },
+     {
+      "name": "to",
+      "value": "\\frac{u'}{u}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{u'}{u}"
+     }
+    ],
+    "voice_ar": "القَاعِدَةُ: مُشْتَقَّةُ لُوغَارِيتْم يُو هِيَ يُو بْرِيم عَلَى يُو. فِي البَسْطِ يُو بْرِيم، وَفِي المَقَامِ يُو. لَا يَبْقَى لُوغَارِيتْم.",
+    "voice_en": "The rule: the derivative of the log of u is u prime over u. On top u prime, below u. No log is left.",
+    "caption_ar": "البسط u′ والمقام u",
+    "caption_en": "u′ on top, u below",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-11",
+     "tm/brain/misconceptions/math.json#MC-MATH-048"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "f'(x) = \\frac{u'}{u}"
+     },
+     {
+      "name": "term",
+      "value": "2x"
+     },
+     {
+      "name": "direction",
+      "value": "down"
+     },
+     {
+      "name": "result",
+      "value": "f'(x) = \\frac{2x}{x^2 + 1}"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: لُوغَارِيتْم إِكْس تَرْبِيع زَائِد وَاحِد، مَعْرِفَةٌ عَلَى الأَعْدَادِ الحَقِيقِيَّةِ. وَمُشْتَقَّتُهَا اِثْنَانِ إِكْس عَلَى إِكْس تَرْبِيع زَائِد وَاحِد.",
+    "voice_en": "Example: the log of x squared plus one is defined on the real numbers. Its derivative is two x over x squared plus one.",
+    "caption_ar": "u′ = 2x و u = x² + 1",
+    "caption_en": "u′ = 2x and u = x² + 1",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-11"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "ننسى المقام: f′(x) = 2x"
+     },
+     {
+      "name": "right",
+      "value": "نُبقي المقام: f′(x) = 2x/(x² + 1)"
+     },
+     {
+      "name": "cross_out",
+      "value": "f′(x) = 2x"
+     },
+     {
+      "name": "fix",
+      "value": "2x/(x² + 1)"
+     }
+    ],
+    "voice_ar": "خَطَأٌ شَائِعٌ: نَنْسَى المَقَامَ، فَنَكْتُبُ اِثْنَيْنِ إِكْس فَقَطْ. تَذَكَّرُوا: الصَّحِيحُ أَنْ يَبْقَى يُو فِي المَقَامِ.",
+    "voice_en": "A common mistake: forgetting the denominator and writing only two x. Remember: u must stay below.",
+    "caption_ar": "لا تنسوا المقام u",
+    "caption_en": "Don't forget the denominator u",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-046",
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-11"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2020 (دورة جوان) - تقني رياضي - الموضوع 1 - التمرين 4"
+     },
+     {
+      "name": "question",
+      "value": "الدالة g معرّفة على ]0;+∞[ بـ: g(x) = −1 + x + 2ln x. ادرس اتجاه تغيرات الدالة g."
+     }
+    ],
+    "voice_ar": "سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا: جِي مِنْ إِكْس يُسَاوِي نَاقِص وَاحِد زَائِد إِكْس زَائِد اِثْنَيْنِ لُوغَارِيتْم إِكْس. اِدْرُسُوا اتِّجَاهَ التَّغَيُّرِ.",
+    "voice_en": "A real bac question: g of x equals minus one plus x plus two log x. Study the direction of variation.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "tm/out/3015/chapter_02/practice.json#tp_05"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "g'(x) = 1 + \\frac{2}{x}"
+     },
+     {
+      "name": "to",
+      "value": "g'(x) = \\frac{x + 2}{x}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{x + 2}{x}"
+     }
+    ],
+    "voice_ar": "نَحْسُبُ المُشْتَقَّةَ: جِي بْرِيم مِنْ إِكْس تُسَاوِي وَاحِدٌ زَائِد اِثْنَيْنِ عَلَى إِكْس، أَيْ إِكْس زَائِد اِثْنَيْنِ عَلَى إِكْس.",
+    "voice_en": "We compute the derivative: g prime of x equals one plus two over x, that is x plus two over x.",
+    "caption_ar": "g′(x) = (x + 2)/x",
+    "caption_en": "g′(x) = (x + 2)/x",
+    "source_ids": [
+     "tm/out/3015/chapter_02/practice.json#tp_05"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال الأول من الجزء الأول"
+     },
+     {
+      "name": "points",
+      "value": "0.75"
+     }
+    ],
+    "voice_ar": "إِكْس زَائِد اِثْنَيْنِ وَإِكْس مُوجَبَانِ عَلَى المَجَالِ، فَالمُشْتَقَّةُ مُوجَبَةٌ وَالدَّالَّةُ جِي مُتَزَايِدَةٌ تَمَامًا. السُّؤَالُ بِصِفْرٍ فَاصِل خَمْسَةٍ وَسَبْعِينَ نُقْطَةً.",
+    "voice_en": "x plus two and x are positive on the interval, so the derivative is positive and g is strictly increasing. The question is worth 0.75 points.",
+    "caption_ar": "g متزايدة تماما (0,75 ن)",
+    "caption_en": "g strictly increasing (0.75 pt)",
+    "source_ids": [
+     "tm/out/3015/chapter_02/practice.json#tp_05"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/tm_ch02.json#skill_cards/M-EXP-11",
+   "tm/brain/misconceptions/math.json#MC-MATH-046",
+   "tm/brain/misconceptions/math.json#MC-MATH-047",
+   "tm/brain/misconceptions/math.json#MC-MATH-048",
+   "tm/out/3015/chapter_02/practice.json#tp_05"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The derivative of ln(u(x)) is u'(x)/u(x)",
+    "lhs": "diff(log(u(x)), x)",
+    "rhs": "diff(u(x), x)/u(x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The derivative of ln(x^2+1) is 2x/(x^2+1)",
+    "lhs": "diff(log(x**2 + 1), x)",
+    "rhs": "2*x/(x**2 + 1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong answer 2x (forgetting the denominator) is NOT the derivative of ln(x^2+1)",
+    "lhs": "diff(log(x**2 + 1), x)",
+    "rhs": "2*x",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The derivative of g(x) = -1 + x + 2 ln x is 1 + 2/x",
+    "lhs": "diff(-1 + x + 2*log(x), x)",
+    "rhs": "1 + 2/x",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "1 + 2/x equals (x+2)/x",
+    "lhs": "1 + 2/x",
+    "rhs": "(x + 2)/x",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 5 bac_paper.exam_sheet.header 64 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 140,
+  "est_seconds": 61,
+  "declared_seconds": 68,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The derivative of ln(u(x)) is u'(x)/u(x)",
+    "lhs": "diff(log(u(x)), x)",
+    "rhs": "diff(u(x), x)/u(x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(2*x + 3)/(x**2 + 3*x + 1)",
+     "rhs": "(2*x + 3)/(x**2 + 3*x + 1)"
+    }
+   },
+   {
+    "claim_en": "The derivative of ln(x^2+1) is 2x/(x^2+1)",
+    "lhs": "diff(log(x**2 + 1), x)",
+    "rhs": "2*x/(x**2 + 1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*x/(x**2 + 1)",
+     "rhs": "2*x/(x**2 + 1)"
+    }
+   },
+   {
+    "claim_en": "The wrong answer 2x (forgetting the denominator) is NOT the derivative of ln(x^2+1)",
+    "lhs": "diff(log(x**2 + 1), x)",
+    "rhs": "2*x",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "2*x/(x**2 + 1)",
+     "rhs": "2*x"
+    }
+   },
+   {
+    "claim_en": "The derivative of g(x) = -1 + x + 2 ln x is 1 + 2/x",
+    "lhs": "diff(-1 + x + 2*log(x), x)",
+    "rhs": "1 + 2/x",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1 + 2/x",
+     "rhs": "1 + 2/x"
+    }
+   },
+   {
+    "claim_en": "1 + 2/x equals (x+2)/x",
+    "lhs": "1 + 2/x",
+    "rhs": "(x + 2)/x",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1 + 2/x",
+     "rhs": "(x + 2)/x"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3691,
+  "output_tokens": 15821,
+  "output_tokens_details": {
+   "thinking_tokens": 11915
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.083448,
+ "batch_price": true,
+ "fails": []
+}

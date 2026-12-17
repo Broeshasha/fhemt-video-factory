@@ -1,0 +1,529 @@
+{
+ "id": "KEY-3004-M-INT-01",
+ "job": {
+  "id": "KEY-3004-M-INT-01",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch06",
+  "module": "3004",
+  "chapter": "chapter_06",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-INT-01",
+  "bac_count": 16,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "الدوال الأصلية: كيف نتحقق؟",
+   "en": "Primitives: how do we check?"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "الأصلية: F = f + c"
+    },
+    {
+     "name": "right",
+     "value": "الأصلية: F′ = f"
+    },
+    {
+     "name": "cross_out",
+     "value": "F = f + c"
+    },
+    {
+     "name": "fix",
+     "value": "F′ = f"
+    }
+   ],
+   "voice_ar": "هَلِ الأَصْلِيَّةُ تُسَاوِي الدَّالَّةَ زَائِدَ ثَابِتٍ؟ لَا، لِنَرَ لِمَاذَا.",
+   "voice_en": "Is the primitive equal to the function plus a constant? No, let's see why.",
+   "caption_ar": "هل F = f + c؟",
+   "caption_en": "Is F = f + c?",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-182"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "F'(x)"
+     },
+     {
+      "name": "to",
+      "value": "F'(x) = f(x)"
+     },
+     {
+      "name": "accent",
+      "value": "f(x)"
+     }
+    ],
+    "voice_ar": "نَقُولُ إِنَّ الدَّالَّةَ إِفْ أَصْلِيَّةٌ لِلدَّالَّةِ إِفْ عَلَى المَجَالِ، إِذَا كَانَتْ مُشْتَقَّةُ الأُولَى تُسَاوِي الثَّانِيَةَ.",
+    "voice_en": "We say F is a primitive of f on the interval if the derivative of the first equals the second.",
+    "caption_ar": "F أصلية لـ f إذا F′ = f",
+    "caption_en": "F is a primitive of f if F′ = f",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3004/chapter_06/svg/fig_01_family.svg"
+     },
+     {
+      "name": "labels",
+      "value": "كل الأصليات F + c || ثابت c"
+     },
+     {
+      "name": "accent_label",
+      "value": "كل الأصليات F + c"
+     }
+    ],
+    "voice_ar": "وَكُلُّ الأَصْلِيَّاتِ مِنَ الشَّكْلِ إِفْ زَائِدَ سِي، حَيْثُ سِي ثَابِتٌ.",
+    "voice_en": "And all primitives have the form F plus c, where c is a constant.",
+    "caption_ar": "كل الأصليات: F + c",
+    "caption_en": "All primitives: F + c",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "مثال تطبيقي"
+     },
+     {
+      "name": "question",
+      "value": "أوجد دالة أصلية لـ f(x) = 3x² − 2x + 5 على ℝ."
+     }
+    ],
+    "voice_ar": "لِنُجَرِّبْ: أَوْجِدُوا دَالَّةً أَصْلِيَّةً لِلدَّالَّةِ ثَلَاثَةِ إِكْس تَرْبِيع نَاقِص اِثْنَيْنِ إِكْس زَائِد خَمْسَةٍ عَلَى مَجْمُوعَةِ الأَعْدَادِ الحَقِيقِيَّةِ.",
+    "voice_en": "Let's try: find a primitive of 3x² − 2x + 5 on the real numbers.",
+    "caption_ar": "أوجدوا أصلية لـ f",
+    "caption_en": "Find a primitive of f",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-01"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "3x^2 - 2x + 5"
+     },
+     {
+      "name": "to",
+      "value": "x^3 - x^2 + 5x"
+     },
+     {
+      "name": "accent",
+      "value": "x^3 - x^2 + 5x"
+     }
+    ],
+    "voice_ar": "أَصْلِيَّةُ ثَلَاثَةِ إِكْس تَرْبِيع هِيَ إِكْس مُكَعَّب، وَأَصْلِيَّةُ نَاقِصِ اِثْنَيْنِ إِكْس هِيَ نَاقِصُ إِكْس تَرْبِيع، وَأَصْلِيَّةُ خَمْسَةٍ هِيَ خَمْسَةُ إِكْس.",
+    "voice_en": "A primitive of 3x² is x³, of −2x is −x², and of 5 is 5x.",
+    "caption_ar": "أصلية كل حد على حدة",
+    "caption_en": "A primitive of each term",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "تحقق: (x³ − x² + 5x)′ = 3x² − 2x + 5"
+     },
+     {
+      "name": "circle",
+      "value": "تحقق"
+     }
+    ],
+    "voice_ar": "لِلتَّحَقُّقِ نَشْتَقُّ الدَّالَّةَ: نَجِدُ ثَلَاثَةَ إِكْس تَرْبِيع نَاقِص اِثْنَيْنِ إِكْس زَائِد خَمْسَةٍ. صَحِيحٌ!",
+    "voice_en": "To check, we differentiate: we get 3x² − 2x + 5. Correct!",
+    "caption_ar": "نشتق F ونقارن بـ f",
+    "caption_en": "Differentiate F and compare with f",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "أصلية uv = UV"
+     },
+     {
+      "name": "right",
+      "value": "لا قاعدة جداء: اشتق للتحقق"
+     },
+     {
+      "name": "cross_out",
+      "value": "UV"
+     },
+     {
+      "name": "fix",
+      "value": "اشتق للتحقق"
+     }
+    ],
+    "voice_ar": "اِنْتَبِهُوا لِفَخٍّ مَعْرُوفٍ: لَا تُوجَدُ قَاعِدَةُ جُدَاءٍ لِلْأَصْلِيَّاتِ. اِبْحَثُوا عَنْ شَكْلٍ مُنَاسِبٍ، ثُمَّ اِشْتَقُّوا لِلتَّحَقُّقِ.",
+    "voice_en": "Watch out for a classic trap: there is no product rule for primitives. Look for a suitable form, then differentiate to check.",
+    "caption_ar": "لا قاعدة جداء للأصليات",
+    "caption_en": "No product rule for primitives",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-183"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2012، دورة جوان، علوم تجريبية"
+     },
+     {
+      "name": "question",
+      "value": "f(x) = x + 5 + 6ln(x/(x − 1)) و g(x) = x²/2 + 5x + 6x ln(x/(x − 1)) + 6ln(1 − x). بيّن أنّ g أصلية لـ f على ]−∞;0[ ."
+     }
+    ],
+    "voice_ar": "هَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، دَوْرَةِ جُوَانَ أَلْفَيْنِ وَاثْنَيْ عَشَرَ، العُلُومِ التَّجْرِيبِيَّةِ: بَيِّنُوا أَنَّ جِي أَصْلِيَّةٌ لِإِفْ.",
+    "voice_en": "A real bac question, June 2012, Experimental Sciences: show that g is a primitive of f.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "v2/out/3004/chapter_06/practice.json#p_01"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "نشتق g ونقارن النتيجة بـ f"
+     },
+     {
+      "name": "circle",
+      "value": "نشتق g"
+     }
+    ],
+    "voice_ar": "لَا نُكَامِلُ لِلتَّحَقُّقِ، بَلْ نَشْتَقُّ جِي وَنُقَارِنُ بِإِفْ.",
+    "voice_en": "We don't integrate to check; we differentiate g and compare with f.",
+    "caption_ar": "نشتق g ونقارن بـ f",
+    "caption_en": "Differentiate g, compare with f",
+    "source_ids": [
+     "v2/out/3004/chapter_06/practice.json#p_01",
+     "v2/brain/misconceptions/math.json#MC-MATH-182"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "6 - \\frac{6(x-1)}{x-1}"
+     },
+     {
+      "name": "cancel",
+      "value": "6 || \\frac{6(x-1)}{x-1}"
+     },
+     {
+      "name": "result",
+      "value": "0"
+     }
+    ],
+    "voice_ar": "يَبْقَى: سِتَّةٌ نَاقِصُ سِتَّةِ فِي إِكْس نَاقِص وَاحِدٍ عَلَى إِكْس نَاقِص وَاحِدٍ، أَيْ صِفْرٌ. إِذَنْ جِي بْرِيم تُسَاوِي إِفْ.",
+    "voice_en": "What remains: 6 − 6(x − 1)/(x − 1), which is zero. So g′ = f.",
+    "caption_ar": "إذن g′ = f",
+    "caption_en": "So g′ = f",
+    "source_ids": [
+     "v2/out/3004/chapter_06/practice.json#p_01"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال 7"
+     },
+     {
+      "name": "points",
+      "value": "0.5"
+     }
+    ],
+    "voice_ar": "نِصْفُ نُقْطَةٍ لِهَذَا السُّؤَالِ. وَفِي فِهْرِسِ أَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ: سِتَّةَ عَشَرَ سُؤَالًا مُنَقَّطًا لِهَذِهِ المَهَارَةِ، فِي ثَمَانِي سَنَوَاتٍ.",
+    "voice_en": "Half a point for this question. In our index of real bac papers: 16 scored questions for this skill, in 8 different years.",
+    "caption_ar": "نصف نقطة لهذا السؤال",
+    "caption_en": "Half a point for this question",
+    "source_ids": [
+     "v2/out/3004/chapter_06/practice.json#p_01",
+     "v2/brain/math/bac_steps.json#3004/count/M-INT-01"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/brain/math_ch06.json#skill_cards/M-INT-01",
+   "v2/brain/misconceptions/math.json#MC-MATH-182",
+   "v2/brain/misconceptions/math.json#MC-MATH-183",
+   "v2/brain/math/bac_steps.json#3004/count/M-INT-01",
+   "v2/out/3004/chapter_06/practice.json#p_01"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The derivative of x^3 - x^2 + 5x is 3x^2 - 2x + 5",
+    "lhs": "diff(x**3 - x**2 + 5*x, x)",
+    "rhs": "3*x**2 - 2*x + 5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "A primitive of 3x^2 is x^3",
+    "lhs": "diff(x**3, x)",
+    "rhs": "3*x**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "A primitive of -2x is -x^2",
+    "lhs": "diff(-x**2, x)",
+    "rhs": "-2*x",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "A primitive of 5 is 5x",
+    "lhs": "diff(5*x, x)",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "g'(x) = f(x) for the 2012 bac item",
+    "lhs": "diff(x**2/2 + 5*x + 6*x*log(x/(x-1)) + 6*log(1-x), x)",
+    "rhs": "x + 5 + 6*log(x/(x-1))",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "6 - 6(x-1)/(x-1) equals 0",
+    "lhs": "6 - 6*(x-1)/(x-1)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong version F = f + c does not hold for f = 3x^2 and F = x^3",
+    "lhs": "x**3",
+    "rhs": "3*x**2 + c",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The labels on the family figure (F + c, constant c) are written from the key idea; the content of the figure itself was not described in the pack.",
+   "The hook phrased as a question about F = f + c is built from the misconception MC-MATH-182; we have no data on how many students make this mistake."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 168,
+  "est_seconds": 73,
+  "declared_seconds": 87,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The derivative of x^3 - x^2 + 5x is 3x^2 - 2x + 5",
+    "lhs": "diff(x**3 - x**2 + 5*x, x)",
+    "rhs": "3*x**2 - 2*x + 5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3*x**2 - 2*x + 5",
+     "rhs": "3*x**2 - 2*x + 5"
+    }
+   },
+   {
+    "claim_en": "A primitive of 3x^2 is x^3",
+    "lhs": "diff(x**3, x)",
+    "rhs": "3*x**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3*x**2",
+     "rhs": "3*x**2"
+    }
+   },
+   {
+    "claim_en": "A primitive of -2x is -x^2",
+    "lhs": "diff(-x**2, x)",
+    "rhs": "-2*x",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-2*x",
+     "rhs": "-2*x"
+    }
+   },
+   {
+    "claim_en": "A primitive of 5 is 5x",
+    "lhs": "diff(5*x, x)",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5",
+     "rhs": "5"
+    }
+   },
+   {
+    "claim_en": "g'(x) = f(x) for the 2012 bac item",
+    "lhs": "diff(x**2/2 + 5*x + 6*x*log(x/(x-1)) + 6*log(1-x), x)",
+    "rhs": "x + 5 + 6*log(x/(x-1))",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "x + 6*(x - 1)*(-x/(x - 1)**2 + 1/(x - 1)) + 6*log(x/(x - 1)) + 5 - 6/(1 - x)",
+     "rhs": "x + 6*log(x/(x - 1)) + 5"
+    }
+   },
+   {
+    "claim_en": "6 - 6(x-1)/(x-1) equals 0",
+    "lhs": "6 - 6*(x-1)/(x-1)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "6 - (6*x - 6)/(x - 1)",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "The wrong version F = f + c does not hold for f = 3x^2 and F = x^3",
+    "lhs": "x**3",
+    "rhs": "3*x**2 + c",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "x**3",
+     "rhs": "c + 3*x**2"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3636,
+  "output_tokens": 16953,
+  "output_tokens_details": {
+   "thinking_tokens": 11993
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.089053,
+ "batch_price": true,
+ "fails": []
+}

@@ -1,0 +1,442 @@
+{
+ "id": "KEY-3015-M-INT-01",
+ "job": {
+  "id": "KEY-3015-M-INT-01",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch06",
+  "module": "3015",
+  "chapter": "chapter_06",
+  "also_modules": [],
+  "skill": "M-INT-01",
+  "bac_count": 8,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "الدوال الأصلية: كيف نتحقق؟",
+   "en": "Primitives: how do we check?"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "f′ = F"
+    },
+    {
+     "name": "right",
+     "value": "F′ = f"
+    },
+    {
+     "name": "cross_out",
+     "value": "f′ = F"
+    },
+    {
+     "name": "fix",
+     "value": "F′ = f"
+    }
+   ],
+   "voice_ar": "أَيُّ كِتَابَةٍ صَحِيحَةٌ لِلدَّالَّةِ الأَصْلِيَّةِ؟",
+   "voice_en": "Which writing is correct for a primitive?",
+   "caption_ar": "أي كتابة صحيحة؟",
+   "caption_en": "Which writing is correct?",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-182"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "F(x)"
+     },
+     {
+      "name": "to",
+      "value": "F'(x)=f(x)"
+     },
+     {
+      "name": "accent",
+      "value": "F'(x)=f(x)"
+     }
+    ],
+    "voice_ar": "الدَّالَّةُ إِفْ الكَبِيرَةُ أَصْلِيَّةٌ لِإِفْ الصَّغِيرَةِ عَلَى مَجَالٍ، إِذَا كَانَتْ مُشْتَقَّتُهَا تُسَاوِي إِفْ الصَّغِيرَةَ.",
+    "voice_en": "The function capital F is a primitive of small f on an interval if its derivative equals small f.",
+    "caption_ar": "المشتقة تساوي f",
+    "caption_en": "The derivative equals f",
+    "source_ids": [
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "أوجد دالة أصلية لـ f(x) = 3x² − 2x + 5 على ℝ"
+     },
+     {
+      "name": "circle",
+      "value": "دالة أصلية"
+     }
+    ],
+    "voice_ar": "لِنَبْحَثْ عَنْ دَالَّةٍ أَصْلِيَّةٍ لِإِفْ مِنْ إِكْس تُسَاوِي ثَلَاثَةُ إِكْس تَرْبِيع، نَاقِصُ اثْنَيْنِ إِكْس، زَائِدُ خَمْسَةٍ.",
+    "voice_en": "Let's look for a primitive of f(x) = 3x² − 2x + 5.",
+    "caption_ar": "نبحث عن دالة أصلية",
+    "caption_en": "Looking for a primitive",
+    "source_ids": [
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-01"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f(x)=3x^2-2x+5"
+     },
+     {
+      "name": "to",
+      "value": "F(x)=x^3-x^2+5x"
+     },
+     {
+      "name": "accent",
+      "value": "x^3-x^2+5x"
+     }
+    ],
+    "voice_ar": "أَصْلِيَّةُ ثَلَاثَةِ إِكْس تَرْبِيع هِيَ إِكْس مُكَعَّب، وَأَصْلِيَّةُ نَاقِصِ اثْنَيْنِ إِكْس هِيَ نَاقِصُ إِكْس تَرْبِيع، وَأَصْلِيَّةُ خَمْسَةٍ هِيَ خَمْسَةُ إِكْس.",
+    "voice_en": "A primitive of 3x² is x³, of −2x is −x², and of 5 is 5x.",
+    "caption_ar": "أصلية كل حد",
+    "caption_en": "A primitive of each term",
+    "source_ids": [
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نكامل F للتحقق"
+     },
+     {
+      "name": "right",
+      "value": "نشتق F: (x³ − x² + 5x)′ = 3x² − 2x + 5"
+     },
+     {
+      "name": "cross_out",
+      "value": "نكامل F"
+     },
+     {
+      "name": "fix",
+      "value": "نشتق F"
+     }
+    ],
+    "voice_ar": "لِلتَّحَقُّقِ لَا نُكَامِلُ، بَلْ نَشْتَقُّ. فَنَجِدُ ثَلَاثَةَ إِكْس تَرْبِيع نَاقِصَ اثْنَيْنِ إِكْس زَائِدَ خَمْسَةٍ.",
+    "voice_en": "To check we do not integrate, we differentiate. We get 3x² − 2x + 5.",
+    "caption_ar": "للتحقق: نشتق",
+    "caption_en": "To check: differentiate",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-182",
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2023 · دورة جوان · تقني رياضي · التمرين 4"
+     },
+     {
+      "name": "question",
+      "value": "f(x) = (2x + 3)ln(x + 1) − 3x و F(x) = (x² + 3x + 2)ln(x + 1) − 2x² − 2x على ]−1 ; +∞[. تحقق أن F أصلية لـ f."
+     }
+    ],
+    "voice_ar": "فِي البَكَالُورْيَا سَنَةَ أَلْفَيْنِ وَثَلَاثَةٍ وَعِشْرِينَ سُؤَالٌ حَقِيقِيٌّ: تَحَقَّقُوا أَنَّ إِفْ الكَبِيرَةَ أَصْلِيَّةٌ لِإِفْ الصَّغِيرَةِ.",
+    "voice_en": "In the Bac 2023 there is a real question: check that F is a primitive of f.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "tm/out/3015/chapter_06/practice.json#tp_03"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "x^2+3x+2"
+     },
+     {
+      "name": "to",
+      "value": "(x+1)(x+2)"
+     },
+     {
+      "name": "accent",
+      "value": "(x+1)(x+2)"
+     }
+    ],
+    "voice_ar": "بَعْدَ الِاشْتِقَاقِ نُحَلِّلُ: إِكْس تَرْبِيع زَائِدُ ثَلَاثَةِ إِكْس زَائِدُ اثْنَيْنِ يُسَاوِي إِكْس زَائِدُ وَاحِدٍ فِي إِكْس زَائِدُ اثْنَيْنِ.",
+    "voice_en": "After differentiating we factor: x² + 3x + 2 = (x + 1)(x + 2).",
+    "caption_ar": "نحلل العبارة",
+    "caption_en": "We factor the expression",
+    "source_ids": [
+     "tm/out/3015/chapter_06/practice.json#tp_03"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "(2x+3)\\ln(x+1)+x+2-4x-2"
+     },
+     {
+      "name": "cancel",
+      "value": "+2 || -2"
+     },
+     {
+      "name": "result",
+      "value": "(2x+3)\\ln(x+1)-3x"
+     }
+    ],
+    "voice_ar": "نُبَسِّطُ: زَائِدُ اثْنَيْنِ يَلْغِي نَاقِصَ اثْنَيْنِ، وَإِكْس نَاقِصُ أَرْبَعَةِ إِكْس يُعْطِي نَاقِصَ ثَلَاثَةِ إِكْس. فَنَجِدُ إِفْ.",
+    "voice_en": "We simplify: +2 cancels −2, and x − 4x gives −3x. We get f.",
+    "caption_ar": "نبسط فنجد f",
+    "caption_en": "We simplify and get f",
+    "source_ids": [
+     "tm/out/3015/chapter_06/practice.json#tp_03"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "التحقق من أصلية دالة"
+     },
+     {
+      "name": "points",
+      "value": "1"
+     }
+    ],
+    "voice_ar": "وَهَذَا الجُزْءُ يُنَقَّطُ بِنُقْطَةٍ وَاحِدَةٍ. وَفِي فِهْرِسِ البَكَالُورْيَا الحَقِيقِيَّةِ عِنْدَنَا، ثَمَانِيَةُ أَسْئِلَةٍ مُنَقَّطَةٍ تَخُصُّ هَذِهِ المَهَارَةَ، فِي خَمْسِ سَنَوَاتٍ مُخْتَلِفَةٍ.",
+    "voice_en": "This part is worth one point. In our index of real bac papers, 8 scored questions use this skill, in 5 different years.",
+    "caption_ar": "نقطة واحدة",
+    "caption_en": "One point",
+    "source_ids": [
+     "tm/out/3015/chapter_06/practice.json#tp_03",
+     "tm/brain/math/bac_steps.json#3015/count/M-INT-01"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3015/chapter_06/source.json#chapter.title",
+   "tm/brain/tm_ch06.json#skill_cards/M-INT-01",
+   "tm/brain/misconceptions/math.json#MC-MATH-182",
+   "tm/brain/math/bac_steps.json#3015/count/M-INT-01",
+   "tm/out/3015/chapter_06/practice.json#tp_03"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The derivative of x^3 - x^2 + 5x is 3x^2 - 2x + 5, so it is a primitive of f",
+    "lhs": "diff(x**3 - x**2 + 5*x, x)",
+    "rhs": "3*x**2 - 2*x + 5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version: the derivative of f (6x - 2) is NOT F",
+    "lhs": "diff(3*x**2 - 2*x + 5, x)",
+    "rhs": "x**3 - x**2 + 5*x",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "x^2 + 3x + 2 = (x+1)(x+2)",
+    "lhs": "x**2 + 3*x + 2",
+    "rhs": "(x + 1)*(x + 2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "x + 2 - 4x - 2 = -3x",
+    "lhs": "x + 2 - 4*x - 2",
+    "rhs": "-3*x",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "For the bac 2023 item, F'(x) = f(x) on ]-1, +oo[",
+    "lhs": "diff((x**2 + 3*x + 2)*log(x + 1) - 2*x**2 - 2*x, x)",
+    "rhs": "(2*x + 3)*log(x + 1) - 3*x",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "Reading F as «إِفْ الكَبِيرَةُ» and f as «إِفْ الصَّغِيرَةُ» in the voice is a voice convention (needs native check); the pack has no pronunciation for capital F."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 5 bac_paper.exam_sheet.header 52 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 145,
+  "est_seconds": 63,
+  "declared_seconds": 67,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The derivative of x^3 - x^2 + 5x is 3x^2 - 2x + 5, so it is a primitive of f",
+    "lhs": "diff(x**3 - x**2 + 5*x, x)",
+    "rhs": "3*x**2 - 2*x + 5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3*x**2 - 2*x + 5",
+     "rhs": "3*x**2 - 2*x + 5"
+    }
+   },
+   {
+    "claim_en": "Wrong version: the derivative of f (6x - 2) is NOT F",
+    "lhs": "diff(3*x**2 - 2*x + 5, x)",
+    "rhs": "x**3 - x**2 + 5*x",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "6*x - 2",
+     "rhs": "x**3 - x**2 + 5*x"
+    }
+   },
+   {
+    "claim_en": "x^2 + 3x + 2 = (x+1)(x+2)",
+    "lhs": "x**2 + 3*x + 2",
+    "rhs": "(x + 1)*(x + 2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "x**2 + 3*x + 2",
+     "rhs": "(x + 1)*(x + 2)"
+    }
+   },
+   {
+    "claim_en": "x + 2 - 4x - 2 = -3x",
+    "lhs": "x + 2 - 4*x - 2",
+    "rhs": "-3*x",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-3*x",
+     "rhs": "-3*x"
+    }
+   },
+   {
+    "claim_en": "For the bac 2023 item, F'(x) = f(x) on ]-1, +oo[",
+    "lhs": "diff((x**2 + 3*x + 2)*log(x + 1) - 2*x**2 - 2*x, x)",
+    "rhs": "(2*x + 3)*log(x + 1) - 3*x",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-4*x + (2*x + 3)*log(x + 1) - 2 + (x**2 + 3*x + 2)/(x + 1)",
+     "rhs": "-3*x + (2*x + 3)*log(x + 1)"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3325,
+  "output_tokens": 14810,
+  "output_tokens_details": {
+   "thinking_tokens": 10550
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.078027,
+ "batch_price": true,
+ "fails": []
+}

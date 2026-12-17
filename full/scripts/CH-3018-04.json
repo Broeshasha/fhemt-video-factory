@@ -1,0 +1,364 @@
+{
+ "id": "CH-3018-04",
+ "job": {
+  "id": "CH-3018-04",
+  "kind": "chapter",
+  "subject": "tech",
+  "batch": "tm/mec_ch04",
+  "module": "3018",
+  "chapter": "chapter_04",
+  "also_modules": [],
+  "example_skill": "T-MEC-04-01",
+  "styles": [
+   "whiteboard",
+   "math_motion",
+   "notebook"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   120
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "نقل الحركة في دقيقتين",
+   "en": "Power transmission in two minutes"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "whiteboard",
+   "math_motion",
+   "notebook"
+  ],
+  "hook": {
+   "seconds": 7,
+   "template": "whiteboard.marker_highlight",
+   "params": [
+    {
+     "name": "text",
+     "value": "محور المحرك متعامد مع محور الطبل ويتقاطعان. أي مسنن نختار؟"
+    },
+    {
+     "name": "highlight",
+     "value": "متعامد"
+    },
+    {
+     "name": "mark",
+     "value": "circle"
+    }
+   ],
+   "voice_ar": "سُؤَالٌ مِنْ فَصْلِ نَقْلِ الحَرَكَةِ: مُحَرِّكٌ وَطَبْلٌ، مِحْوَرَاهُمَا مُتَعَامِدَانِ وَيَتَقَاطَعَانِ. أَيُّ مُسَنَّنٍ نَخْتَارُ؟",
+   "voice_en": "A question from the power transmission chapter: a motor and a drum, their axes are perpendicular and intersect. Which gear do we choose?",
+   "caption_ar": "أي مسنن نختار؟",
+   "caption_en": "Which gear do we choose?",
+   "source_ids": [
+    "tm/brain/mec_ch04.json#skill_cards/T-MEC-04-01"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "النقل: دوران يبقى دورانا || التحويل: دوران يصبح انسحابا"
+     }
+    ],
+    "voice_ar": "فِي الفَصْلِ ثَمَانِي مَهَارَاتٍ. النَّقْلُ: دَوَرَانٌ يَبْقَى دَوَرَانًا، كَالمُسَنَّنَاتِ وَالسُّيُورِ. التَّحْوِيلُ: دَوَرَانٌ يَصِيرُ انْسِحَابًا، كَالبُرْغِيِّ وَالصَّامُولَةِ.",
+    "voice_en": "The chapter has eight skills. Transmission: a rotation stays a rotation, like gears and belts. Transformation: a rotation becomes a translation, like a screw and nut.",
+    "caption_ar": "نقل أم تحويل؟",
+    "caption_en": "Transmit or transform?",
+    "source_ids": [
+     "tm/brain/mec_ch04.json#skill_cards/T-MEC-04-01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "d = m \\cdot Z"
+     },
+     {
+      "name": "to",
+      "value": "d_a = d + 2m"
+     },
+     {
+      "name": "accent",
+      "value": "2m"
+     }
+    ],
+    "voice_ar": "فِي المُسَنَّنِ الأُسْطُوَانِيِّ، القُطْرُ دِي يُسَاوِي إِمْ ضَرْبَ زِدْ. وَدِي أَ يُسَاوِي دِي زَائِدَ اثْنَيْنِ إِمْ.",
+    "voice_en": "In the spur gear, the diameter d equals m times Z, and da equals d plus 2m.",
+    "caption_ar": "مميزات المسنن الأسطواني",
+    "caption_en": "Spur gear data",
+    "source_ids": [
+     "tm/brain/mec_ch04.json#skill_cards/T-MEC-04-02"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3018/chapter_04/svg/mec_ch04_bevel.svg"
+     },
+     {
+      "name": "labels",
+      "value": "نفس m || نفس المولدة || قمتا المخروطين في S"
+     },
+     {
+      "name": "accent_label",
+      "value": "قمتا المخروطين في S"
+     }
+    ],
+    "voice_ar": "فِي المُسَنَّنِ المَخْرُوطِيِّ شُرُوطُ التَّعْشِيقِ ثَلَاثَةٌ: نَفْسُ إِمْ، وَنَفْسُ المُولِّدَةِ، وَقِمَّتَا المَخْرُوطَيْنِ فِي النُّقْطَةِ إِسْ.",
+    "voice_en": "In the bevel gear there are three meshing conditions: same m, same generatrix, and the apexes of the cones at point S.",
+    "caption_ar": "شروط تعشيق المسنن المخروطي",
+    "caption_en": "Bevel gear meshing conditions",
+    "source_ids": [
+     "tm/brain/mec_ch04.json#skill_cards/T-MEC-04-03"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\frac{Z_1}{Z_2} \\times \\frac{Z_2}{Z_3}"
+     },
+     {
+      "name": "cancel",
+      "value": "Z_2 || Z_2"
+     },
+     {
+      "name": "result",
+      "value": "\\frac{Z_1}{Z_3}"
+     }
+    ],
+    "voice_ar": "النِّسْبَةُ الإِجْمَالِيَّةُ جُدَاءُ نِسَبِ الأَزْوَاجِ، وَالعَجَلَةُ الوَسِيطَةُ تَخْتَصِرُ. وَسُرْعَةُ الخُرُوجِ تُسَاوِي النِّسْبَةَ ضَرْبَ سُرْعَةِ الدُّخُولِ.",
+    "voice_en": "The overall ratio is the product of the pair ratios, and an idler wheel cancels. The output speed equals the ratio times the input speed.",
+    "caption_ar": "العجلة الوسيطة تختصر",
+    "caption_en": "The idler cancels",
+    "source_ids": [
+     "tm/brain/mec_ch04.json#skill_cards/T-MEC-04-04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "P = C \\cdot \\omega"
+     },
+     {
+      "name": "to",
+      "value": "\\omega = \\frac{\\pi N}{30}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{\\pi N}{30}"
+     }
+    ],
+    "voice_ar": "الِاسْتِطَاعَةُ تُسَاوِي المُزْدَوِجَةَ ضَرْبَ السُّرْعَةِ الزَّاوِيَّةِ، وَالسُّرْعَةُ الزَّاوِيَّةُ أُومِيغَا تُسَاوِي بِي ضَرْبَ إِنْ عَلَى ثَلَاثِينَ.",
+    "voice_en": "Power equals torque times angular speed, and the angular speed omega equals pi times N over thirty.",
+    "caption_ar": "الاستطاعة والمزدوجة",
+    "caption_en": "Power and torque",
+    "source_ids": [
+     "tm/brain/mec_ch04.json#skill_cards/T-MEC-04-05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "Ps = η × Pe ، η < 1 || Ft = 2C/d || V = n·p·N || N2/N1 = d1/d2"
+     }
+    ],
+    "voice_ar": "لِنُلَخِّصْ: المَرْدُودُ أَصْغَرُ مِنْ وَاحِدٍ. ثُمَّ الجُهْدُ عَلَى السِّنِّ، وَسُرْعَةُ البُرْغِيِّ، وَنِسْبَةُ البَكَرَاتِ.",
+    "voice_en": "Let's sum up: the efficiency is less than one. Then the force on the tooth, the screw speed, and the pulley ratio.",
+    "caption_ar": "قوانين للمراجعة",
+    "caption_en": "Formulas to review",
+    "source_ids": [
+     "tm/brain/mec_ch04.json#skill_cards/T-MEC-04-05",
+     "tm/brain/mec_ch04.json#skill_cards/T-MEC-04-06",
+     "tm/brain/mec_ch04.json#skill_cards/T-MEC-04-07",
+     "tm/brain/mec_ch04.json#skill_cards/T-MEC-04-08"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "محوران متقاطعان، الحركة تبقى دورانا: نقل. الجواب: مسنن مخروطي"
+     },
+     {
+      "name": "highlight",
+      "value": "مسنن مخروطي"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "لِنَعُدْ إِلَى السُّؤَالِ. المِحْوَرَانِ مُتَقَاطِعَانِ، وَالحَرَكَةُ تَبْقَى دَوَرَانًا: إِذَنْ نَقْلٌ. الجَوَابُ: مُسَنَّنٌ مَخْرُوطِيٌّ.",
+    "voice_en": "Back to the question. The axes intersect, and the rotation stays a rotation: so transmission. Answer: a bevel gear.",
+    "caption_ar": "الجواب: مسنن مخروطي",
+    "caption_en": "Answer: a bevel gear",
+    "source_ids": [
+     "tm/brain/mec_ch04.json#skill_cards/T-MEC-04-01"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 7,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت لفصل جديد"
+    }
+   ],
+   "voice_ar": "هَذَا هُوَ فَصْلُ نَقْلِ الحَرَكَةِ فِي دَقِيقَتَيْنِ. تَابِعُوا فْهِمْتْ لِتَفْهَمُوا أَكْثَرَ فَصْلًا بَعْدَ فَصْلٍ.",
+   "voice_en": "This is the power transmission chapter in two minutes. Follow Fhemt to understand more, chapter after chapter.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3018/chapter_04/source.json#chapter.title",
+   "tm/brain/mec_ch04.json#skill_cards/T-MEC-04-01",
+   "tm/brain/mec_ch04.json#skill_cards/T-MEC-04-02",
+   "tm/brain/mec_ch04.json#skill_cards/T-MEC-04-03",
+   "tm/brain/mec_ch04.json#skill_cards/T-MEC-04-04",
+   "tm/brain/mec_ch04.json#skill_cards/T-MEC-04-05",
+   "tm/brain/mec_ch04.json#skill_cards/T-MEC-04-06",
+   "tm/brain/mec_ch04.json#skill_cards/T-MEC-04-07",
+   "tm/brain/mec_ch04.json#skill_cards/T-MEC-04-08"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "da = d + 2m with d = m·Z equals m(Z+2)",
+    "lhs": "m*Z + 2*m",
+    "rhs": "m*(Z+2)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Overall ratio of two pairs: the idler Z2 cancels",
+    "lhs": "(Z1/Z2)*(Z2/Z3)",
+    "rhs": "Z1/Z3",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "P = C·ω with ω = π·N/30 gives P = C·π·N/30",
+    "lhs": "C*(pi*N/30)",
+    "rhs": "C*pi*N/30",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "No bac-index count (bac_facts is empty) and no real bac item in the pack, so none is mentioned.",
+   "Skill details such as the ring gear, the bevel angle formulas, Fr and Fa, the crank and rod stroke, and belt types are left out for length.",
+   "The script claims eight skills, taken from the length of the skills list in the pack."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 130,
+  "est_seconds": 57,
+  "declared_seconds": 68,
+  "styles_used": [
+   "math_motion",
+   "notebook",
+   "whiteboard"
+  ],
+  "sympy": [
+   {
+    "claim_en": "da = d + 2m with d = m·Z equals m(Z+2)",
+    "lhs": "m*Z + 2*m",
+    "rhs": "m*(Z+2)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "Z*m + 2*m",
+     "rhs": "m*(Z + 2)"
+    }
+   },
+   {
+    "claim_en": "Overall ratio of two pairs: the idler Z2 cancels",
+    "lhs": "(Z1/Z2)*(Z2/Z3)",
+    "rhs": "Z1/Z3",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "Z1/Z3",
+     "rhs": "Z1/Z3"
+    }
+   },
+   {
+    "claim_en": "P = C·ω with ω = π·N/30 gives P = C·π·N/30",
+    "lhs": "C*(pi*N/30)",
+    "rhs": "C*pi*N/30",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "pi*C*N/30",
+     "rhs": "pi*C*N/30"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3867,
+  "output_tokens": 16583,
+  "output_tokens_details": {
+   "thinking_tokens": 12477
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.087434,
+ "batch_price": true
+}

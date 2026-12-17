@@ -1,0 +1,520 @@
+{
+ "id": "KEY-3015-M-ARI-13",
+ "job": {
+  "id": "KEY-3015-M-ARI-13",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch08",
+  "module": "3015",
+  "chapter": "chapter_08",
+  "also_modules": [],
+  "skill": "M-ARI-13",
+  "bac_count": 10,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "حل المعادلة ax + by = c في ℤ²",
+   "en": "Solving ax + by = c in ℤ²"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "x = ak + x₀"
+    },
+    {
+     "name": "right",
+     "value": "x = bk + x₀"
+    },
+    {
+     "name": "cross_out",
+     "value": "x = ak + x₀"
+    },
+    {
+     "name": "fix",
+     "value": "x = bk + x₀"
+    }
+   ],
+   "voice_ar": "أَيُّ الكِتَابَتَيْنِ صَحِيحَةٌ لِلْحَلِّ العَامِّ؟",
+   "voice_en": "Which of the two writings is correct for the general solution?",
+   "caption_ar": "أي كتابة صحيحة؟",
+   "caption_en": "Which writing is correct?",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-362"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "لـ ax + by = c حلول ⇔ القاسم المشترك الأكبر لـ a و b يقسم c"
+     },
+     {
+      "name": "circle",
+      "value": "يقسم c"
+     }
+    ],
+    "voice_ar": "أَوَّلًا: هَلْ لِلْمُعَادَلَةِ حُلُولٌ؟ نَعَمْ، إِذَا كَانَ القَاسِمُ المُشْتَرَكُ الأَكْبَرُ لِلْعَدَدَيْنِ أَ وَبِي يَقْسِمُ العَدَدَ سِي.",
+    "voice_en": "First: does the equation have solutions? Yes, if the greatest common divisor of a and b divides c.",
+    "caption_ar": "شرط وجود الحلول",
+    "caption_en": "Condition for solutions",
+    "source_ids": [
+     "tm/brain/tm_ch08.json#skill_cards/M-ARI-13",
+     "tm/brain/misconceptions/math.json#MC-MATH-361"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "5x - 3y = 2"
+     },
+     {
+      "name": "to",
+      "value": "5 \\times 1 - 3 \\times 1 = 2"
+     },
+     {
+      "name": "accent",
+      "value": "(1 ; 1)"
+     }
+    ],
+    "voice_ar": "لِنَحُلَّ: خَمْسَةُ إِكْس نَاقِصُ ثَلَاثَةِ إِيغْرِيك يُسَاوِي اثْنَيْنِ. حَلٌّ خَاصٌّ: وَاحِدٌ وَاحِدٌ، لِأَنَّ خَمْسَةً نَاقِصَ ثَلَاثَةٍ تُسَاوِي اثْنَيْنِ.",
+    "voice_en": "Let's solve: 5x − 3y = 2. A particular solution: (1 ; 1), because 5 − 3 equals 2.",
+    "caption_ar": "نجد حلا خاصا",
+    "caption_en": "Find a particular solution",
+    "source_ids": [
+     "tm/brain/tm_ch08.json#skill_cards/M-ARI-13"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "5(x - 1) - 3(y - 1) = 0"
+     },
+     {
+      "name": "term",
+      "value": "3(y - 1)"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "5(x - 1) = 3(y - 1)"
+     }
+    ],
+    "voice_ar": "نَطْرَحُ الحَلَّ الخَاصَّ مِنَ المُعَادَلَةِ، فَنَحْصُلُ عَلَى: خَمْسَةٌ فِي إِكْس نَاقِص وَاحِدٍ تُسَاوِي ثَلَاثَةً فِي إِيغْرِيك نَاقِص وَاحِدٍ.",
+    "voice_en": "We subtract the particular solution from the equation and get: 5(x − 1) = 3(y − 1).",
+    "caption_ar": "نطرح الحل الخاص",
+    "caption_en": "Subtract the particular solution",
+    "source_ids": [
+     "tm/brain/tm_ch08.json#skill_cards/M-ARI-13"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "5(x - 1) = 3(y - 1)"
+     },
+     {
+      "name": "to",
+      "value": "x - 1 = 3k"
+     },
+     {
+      "name": "accent",
+      "value": "k \\in \\mathbb{Z}"
+     }
+    ],
+    "voice_ar": "وَالقَاسِمُ المُشْتَرَكُ الأَكْبَرُ لِخَمْسَةٍ وَثَلَاثَةٍ يُسَاوِي وَاحِدًا. فَحَسَبَ مُبَرْهَنَةِ غَوْص: إِكْس نَاقِص وَاحِدٍ يُسَاوِي ثَلَاثَةَ كَا.",
+    "voice_en": "The greatest common divisor of 5 and 3 equals 1. So by Gauss's theorem: x − 1 = 3k.",
+    "caption_ar": "مبرهنة غوص",
+    "caption_en": "Gauss's theorem",
+    "source_ids": [
+     "tm/brain/tm_ch08.json#skill_cards/M-ARI-13"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "(x - 1 ; y - 1) = (3k ; 5k)"
+     },
+     {
+      "name": "term",
+      "value": "-1"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "(x ; y) = (3k + 1 ; 5k + 1)"
+     }
+    ],
+    "voice_ar": "وَبِالمِثْلِ إِيغْرِيك نَاقِص وَاحِدٍ يُسَاوِي خَمْسَةَ كَا. الحَلُّ العَامُّ: ثَلَاثَةُ كَا زَائِد وَاحِدٍ، خَمْسَةُ كَا زَائِد وَاحِدٍ.",
+    "voice_en": "Likewise y − 1 = 5k. The general solution: (3k + 1 ; 5k + 1).",
+    "caption_ar": "الحل العام",
+    "caption_en": "The general solution",
+    "source_ids": [
+     "tm/brain/tm_ch08.json#skill_cards/M-ARI-13"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "x = 5k + 1 ، y = 3k + 1"
+     },
+     {
+      "name": "right",
+      "value": "x = 3k + 1 ، y = 5k + 1"
+     },
+     {
+      "name": "cross_out",
+      "value": "x = 5k + 1"
+     },
+     {
+      "name": "fix",
+      "value": "x = 3k + 1"
+     }
+    ],
+    "voice_ar": "انْتَبِهُوا: لَا نُبَدِّلُ المُعَامِلَيْنِ. مُعَامِلُ كَا فِي إِكْس هُوَ ثَلَاثَةٌ، وَلَيْسَ خَمْسَةً. وَنَتَحَقَّقُ بِالتَّعْوِيضِ.",
+    "voice_en": "Careful: we do not swap the coefficients. The coefficient of k in x is 3, not 5. And we check by substituting.",
+    "caption_ar": "لا تبدلوا المعاملين",
+    "caption_en": "Do not swap the coefficients",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-362",
+     "tm/brain/tm_ch08.json#skill_cards/M-ARI-13"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2019 · جوان · تقني رياضي"
+     },
+     {
+      "name": "question",
+      "value": "نعتبر المعادلة (E): 5x − 3y = 1 ، x و y عددان صحيحان. تحقق أن الثنائية (6n + 2 ; 10n + 3) حل للمعادلة (E) حيث n عدد طبيعي."
+     }
+    ],
+    "voice_ar": "وَهَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، دَوْرَةِ جُوَانَ أَلْفَيْنِ وَتِسْعَةَ عَشَرَ، شُعْبَةِ تِقْنِيٍّ رِيَاضِيٍّ: تَحَقَّقُوا أَنَّ الثُّنَائِيَّةَ حَلٌّ لِلْمُعَادَلَةِ.",
+    "voice_en": "And this is a real bac question, June 2019 session, Technical Maths stream: check that the pair is a solution of the equation.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "tm/out/3015/chapter_08/practice.json#tp_01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "30n + 10 - 30n - 9"
+     },
+     {
+      "name": "cancel",
+      "value": "30n || -30n"
+     },
+     {
+      "name": "result",
+      "value": "10 - 9 = 1"
+     }
+    ],
+    "voice_ar": "نُعَوِّضُ: خَمْسَةٌ فِي سِتَّةِ إِنْ زَائِد اثْنَيْنِ، نَاقِص ثَلَاثَةٍ فِي عَشَرَةِ إِنْ زَائِد ثَلَاثَةٍ. ثَلَاثُونَ إِنْ تَذْهَبُ، وَيَبْقَى وَاحِدٌ.",
+    "voice_en": "We substitute: 5(6n + 2) − 3(10n + 3). The 30n cancels and 1 remains.",
+    "caption_ar": "نعوض فيبقى 1",
+    "caption_en": "Substitute and 1 remains",
+    "source_ids": [
+     "tm/out/3015/chapter_08/practice.json#tp_01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "التحقق بالتعويض"
+     },
+     {
+      "name": "points",
+      "value": "1"
+     }
+    ],
+    "voice_ar": "هَذَا الجُزْءُ يَنَالُ نُقْطَةً وَاحِدَةً. وَالتَّعْوِيضُ طَرِيقَةٌ جَيِّدَةٌ لِلتَّحَقُّقِ مِنَ الحَلِّ العَامِّ.",
+    "voice_en": "This part earns one point. And substituting is a good way to check the general solution.",
+    "caption_ar": "نقطة واحدة",
+    "caption_en": "One point",
+    "source_ids": [
+     "tm/out/3015/chapter_08/practice.json#tp_01",
+     "tm/brain/tm_ch08.json#skill_cards/M-ARI-13"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "And now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3015/chapter_08/source.json#chapter.title",
+   "tm/brain/tm_ch08.json#skill_cards/M-ARI-13",
+   "tm/brain/misconceptions/math.json#MC-MATH-361",
+   "tm/brain/misconceptions/math.json#MC-MATH-362",
+   "tm/out/3015/chapter_08/practice.json#tp_01"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "(1 ; 1) is a particular solution of 5x - 3y = 2",
+    "lhs": "5*1-3*1",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Subtracting the particular solution gives 5(x-1) - 3(y-1) = 5x - 3y - 2",
+    "lhs": "5*(x-1)-3*(y-1)",
+    "rhs": "5*x-3*y-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "x - 1 = 3k and y - 1 = 5k satisfy 5(x-1) = 3(y-1)",
+    "lhs": "5*(3*k)",
+    "rhs": "3*(5*k)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The general solution (3k+1 ; 5k+1) satisfies 5x - 3y = 2",
+    "lhs": "5*(3*k+1)-3*(5*k+1)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong version with swapped coefficients (5k+1 ; 3k+1) does NOT satisfy 5x - 3y = 2",
+    "lhs": "5*(5*k+1)-3*(3*k+1)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "5(6n+2) - 3(10n+3) = 1 (bac 2019 question 1a)",
+    "lhs": "5*(6*n+2)-3*(10*n+3)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "30n + 10 - 30n - 9 = 1",
+    "lhs": "30*n+10-30*n-9",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The wrong version x = 5k + 1, y = 3k + 1 is built by applying the pack's swapped-coefficients misconception (MC-MATH-362) to the worked example 5x - 3y = 2; it is not stated literally in the pack.",
+   "The bac-index count (10 scored questions for M-ARI-13) was left out to keep the video short.",
+   "The non-existence case (PGCD does not divide c) has no worked example in the pack, so only the condition is stated."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 160,
+  "est_seconds": 70,
+  "declared_seconds": 78,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "(1 ; 1) is a particular solution of 5x - 3y = 2",
+    "lhs": "5*1-3*1",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "Subtracting the particular solution gives 5(x-1) - 3(y-1) = 5x - 3y - 2",
+    "lhs": "5*(x-1)-3*(y-1)",
+    "rhs": "5*x-3*y-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5*x - 3*y - 2",
+     "rhs": "5*x - 3*y - 2"
+    }
+   },
+   {
+    "claim_en": "x - 1 = 3k and y - 1 = 5k satisfy 5(x-1) = 3(y-1)",
+    "lhs": "5*(3*k)",
+    "rhs": "3*(5*k)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "15*k",
+     "rhs": "15*k"
+    }
+   },
+   {
+    "claim_en": "The general solution (3k+1 ; 5k+1) satisfies 5x - 3y = 2",
+    "lhs": "5*(3*k+1)-3*(5*k+1)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "The wrong version with swapped coefficients (5k+1 ; 3k+1) does NOT satisfy 5x - 3y = 2",
+    "lhs": "5*(5*k+1)-3*(3*k+1)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "16*k + 2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "5(6n+2) - 3(10n+3) = 1 (bac 2019 question 1a)",
+    "lhs": "5*(6*n+2)-3*(10*n+3)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "30n + 10 - 30n - 9 = 1",
+    "lhs": "30*n+10-30*n-9",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3731,
+  "output_tokens": 17874,
+  "output_tokens_details": {
+   "thinking_tokens": 12930
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.093753,
+ "batch_price": true,
+ "fails": []
+}

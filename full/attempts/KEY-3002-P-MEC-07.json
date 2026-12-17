@@ -1,0 +1,503 @@
+{
+ "id": "KEY-3002-P-MEC-07",
+ "job": {
+  "id": "KEY-3002-P-MEC-07",
+  "kind": "key_idea",
+  "subject": "phy",
+  "batch": "v2/phy_ch03",
+  "module": "3002",
+  "chapter": "chapter_03",
+  "also_modules": [
+   "3012"
+  ],
+  "skill": "P-MEC-07",
+  "bac_count": 66,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "whiteboard"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "السقوط مع الاحتكاك: السرعة الحدية والزمن المميز",
+   "en": "Fall with friction: terminal velocity and characteristic time"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "whiteboard"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "f = kv"
+    },
+    {
+     "name": "to",
+     "value": "f(v_{lim}) = mg"
+    },
+    {
+     "name": "accent",
+     "value": "mg"
+    }
+   ],
+   "voice_ar": "لِمَاذَا تَتَوَقَّفُ سُرْعَةُ جِسْمٍ سَاقِطٍ عَنِ الزِّيَادَةِ؟",
+   "voice_en": "Why does the speed of a falling body stop increasing?",
+   "caption_ar": "لماذا تتوقف السرعة عن الزيادة؟",
+   "caption_en": "Why does the speed stop increasing?",
+   "source_ids": [
+    "v2/brain/phy_ch03.json#skill_cards/P-MEC-07",
+    "v2/brain/misconceptions/phy.json#MC-PHY-100"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3002/chapter_03/svg/ch03_vlim.svg"
+     },
+     {
+      "name": "caption",
+      "value": "السقوط مع الاحتكاك"
+     }
+    ],
+    "voice_ar": "جِسْمٌ يَسْقُطُ مَعَ احْتِكَاكٍ يُسَاوِي كَا ضَرْبَ السُّرْعَةِ. نُهْمِلُ الدَّافِعَةَ.",
+    "voice_en": "A body falls with friction equal to k times the speed. We neglect the thrust.",
+    "caption_ar": "الاحتكاك f = kv",
+    "caption_en": "Friction f = kv",
+    "source_ids": [
+     "v2/brain/phy_ch03.json#skill_cards/P-MEC-07"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\frac{dv}{dt} + \\frac{k}{m}v = g"
+     },
+     {
+      "name": "term",
+      "value": "\\frac{k}{m}v"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "\\frac{dv}{dt} = g - \\frac{k}{m}v"
+     }
+    ],
+    "voice_ar": "الْقَانُونُ الثَّانِي يُعْطِينَا هَذِهِ الْمُعَادَلَةَ. لِنَنْقُلِ الْحَدَّ الَّذِي فِيهِ كَا عَلَى إِمْ إِلَى الطَّرَفِ الْآخَرِ.",
+    "voice_en": "The second law gives this equation. Let's move the term containing k over m to the other side.",
+    "caption_ar": "معادلة القانون الثاني",
+    "caption_en": "The second-law equation",
+    "source_ids": [
+     "v2/brain/phy_ch03.json#skill_cards/P-MEC-07"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "النظام الدائم: dv/dt = 0"
+     },
+     {
+      "name": "highlight",
+      "value": "dv/dt = 0"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "فِي النِّظَامِ الدَّائِمِ، يَكْبُرُ الِاحْتِكَاكُ حَتَّى يُعَادِلَ الثِّقْلَ. فَيَنْعَدِمُ التَّسَارُعُ، أَيْ تَغَيُّرُ السُّرْعَةِ يُسَاوِي صِفْرًا.",
+    "voice_en": "In the steady state, friction grows until it balances the weight. So the acceleration vanishes, that is, the change of speed equals zero.",
+    "caption_ar": "في النظام الدائم نضع المشتقة صفرا",
+    "caption_en": "In the steady state set the derivative to zero",
+    "source_ids": [
+     "v2/brain/phy_ch03.json#skill_cards/P-MEC-07",
+     "v2/brain/misconceptions/phy.json#MC-PHY-100"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\frac{dv}{dt} = g - \\frac{k}{m}v"
+     },
+     {
+      "name": "to",
+      "value": "v_{lim} = \\frac{mg}{k}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{mg}{k}"
+     }
+    ],
+    "voice_ar": "نَضَعُ الْمُشْتَقَّةَ صِفْرًا، فَنَجِدُ: السُّرْعَةُ الْحَدِّيَّةُ تُسَاوِي إِمْ جِي عَلَى كَا.",
+    "voice_en": "We set the derivative to zero and find: the terminal velocity equals m g over k.",
+    "caption_ar": "السرعة الحدية mg/k",
+    "caption_en": "Terminal velocity mg/k",
+    "source_ids": [
+     "v2/brain/phy_ch03.json#skill_cards/P-MEC-07"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "v_{lim} = mg/k = 1/0,05 = 20 m/s"
+     },
+     {
+      "name": "highlight",
+      "value": "20 m/s"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "لِنُطَبِّقْ: إِمْ تُسَاوِي صِفْرًا فَاصِل وَاحِد، وَكَا تُسَاوِي صِفْرًا فَاصِل صِفْر خَمْسَة. النَّتِيجَةُ عِشْرُونَ مِتْرًا فِي الثَّانِيَةِ.",
+    "voice_en": "Let's apply it: m is zero point one, and k is zero point zero five. The result is twenty metres per second.",
+    "caption_ar": "v_lim = 20 m/s",
+    "caption_en": "v_lim = 20 m/s",
+    "source_ids": [
+     "v2/brain/phy_ch03.json#skill_cards/P-MEC-07"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\frac{dv}{dt} + \\frac{k}{m}v = g"
+     },
+     {
+      "name": "to",
+      "value": "\\tau = \\frac{m}{k}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{m}{k}"
+     }
+    ],
+    "voice_ar": "وَالزَّمَنُ الْمُمَيِّزُ تُو يُسَاوِي إِمْ عَلَى كَا. هُوَ مَقْلُوبُ مُعَامِلِ السُّرْعَةِ فِي الْمُعَادَلَةِ.",
+    "voice_en": "The characteristic time tau equals m over k. It is the inverse of the coefficient of the speed in the equation.",
+    "caption_ar": "الزمن المميز τ = m/k",
+    "caption_en": "Characteristic time τ = m/k",
+    "source_ids": [
+     "v2/brain/phy_ch03.json#skill_cards/P-MEC-07",
+     "v2/brain/misconceptions/phy.json#MC-PHY-098"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "τ = m/k = 0,1/0,05 = 2 s"
+     },
+     {
+      "name": "highlight",
+      "value": "2 s"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "فِي مِثَالِنَا: صِفْر فَاصِل وَاحِد عَلَى صِفْر فَاصِل صِفْر خَمْسَة يُسَاوِي ثَانِيَتَيْنِ.",
+    "voice_en": "In our example: zero point one over zero point zero five equals two seconds.",
+    "caption_ar": "τ = 2 s",
+    "caption_en": "τ = 2 s",
+    "source_ids": [
+     "v2/brain/phy_ch03.json#skill_cards/P-MEC-07"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "السرعة الحدية لا تتعلق بالكتلة"
+     },
+     {
+      "name": "right",
+      "value": "v_lim = mg/k تكبر مع m"
+     },
+     {
+      "name": "cross_out",
+      "value": "لا تتعلق بالكتلة"
+     },
+     {
+      "name": "fix",
+      "value": "تكبر مع m"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: ظَنُّ أَنَّ السُّرْعَةَ الْحَدِّيَّةَ لَا تَتَعَلَّقُ بِالْكُتْلَةِ. الصَّحِيحُ أَنَّهَا تَكْبُرُ مَعَ إِمْ.",
+    "voice_en": "A classic trap: thinking the terminal velocity does not depend on the mass. The truth is that it grows with m.",
+    "caption_ar": "فخ: السرعة الحدية تتعلق بالكتلة",
+    "caption_en": "Trap: terminal velocity depends on the mass",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-099"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "66 سؤالًا مُنقَّطًا، 14 سنة (2008-2024)"
+     },
+     {
+      "name": "highlight",
+      "value": "66 سؤالًا"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "فِي فِهْرِسِنَا لِأَسْئِلَةِ البَكَالُورْيَا: سِتَّةٌ وَسِتُّونَ سُؤَالًا مُنَقَّطًا تَخُصُّ هَذِهِ الْمَهَارَةَ، فِي أَرْبَعَ عَشْرَةَ سَنَةً مُخْتَلِفَةً.",
+    "voice_en": "In our index of bac questions: sixty-six scored questions use this skill, in fourteen different years.",
+    "caption_ar": "66 سؤالًا في فهرس البكالوريا",
+    "caption_en": "66 questions in our bac index",
+    "source_ids": [
+     "v2/brain/phy/bac_steps.json#3002/count/P-MEC-07"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "v2/brain/phy_ch03.json#skill_cards/P-MEC-07"
+   ]
+  },
+  "source_ids": [
+   "v2/out/3002/chapter_03/source.json#chapter.title",
+   "v2/brain/phy_ch03.json#skill_cards/P-MEC-07",
+   "v2/brain/misconceptions/phy.json#MC-PHY-098",
+   "v2/brain/misconceptions/phy.json#MC-PHY-099",
+   "v2/brain/misconceptions/phy.json#MC-PHY-100",
+   "v2/brain/phy/bac_steps.json#3002/count/P-MEC-07"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Moving the term (k/m)v to the other side: (g - (k/m)v) + (k/m)v = g",
+    "lhs": "(g - (k/m)*v) + (k/m)*v",
+    "rhs": "g",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "With v = mg/k the right side g - (k/m)v is zero (steady state)",
+    "lhs": "g - (k/m)*(m*g/k)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Worked example: v_lim = m g / k = 0.1*10/0.05 = 20",
+    "lhs": "Rational(1,10)*10/Rational(5,100)",
+    "rhs": "20",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Worked example: tau = m/k = 0.1/0.05 = 2",
+    "lhs": "Rational(1,10)/Rational(5,100)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "tau is the inverse of the coefficient k/m of v: 1/(k/m) = m/k",
+    "lhs": "1/(k/m)",
+    "rhs": "m/k",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong claim 'v_lim does not depend on m' is false: the derivative of mg/k with respect to m is not 0",
+    "lhs": "diff(m*g/k, m)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "Native check still needed for the Arabic reading of the letters k (كَا) and τ (تُو), which are not in the pronunciation file for k."
+  ]
+ },
+ "checks": {
+  "ok": false,
+  "fails": [
+   "sympy: Moving the term (k/m)v to the other side: (g - (k/m)v) + (k/m)v = g -> ERROR: TypeError: unsupported operand type(s) for *: 'Mul' and 'UndefinedFunction'"
+  ],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 137,
+  "est_seconds": 60,
+  "declared_seconds": 72,
+  "styles_used": [
+   "math_motion",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Moving the term (k/m)v to the other side: (g - (k/m)v) + (k/m)v = g",
+    "lhs": "(g - (k/m)*v) + (k/m)*v",
+    "rhs": "g",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": false,
+     "how": "ERROR: TypeError: unsupported operand type(s) for *: 'Mul' and 'UndefinedFunction'"
+    }
+   },
+   {
+    "claim_en": "With v = mg/k the right side g - (k/m)v is zero (steady state)",
+    "lhs": "g - (k/m)*(m*g/k)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "Worked example: v_lim = m g / k = 0.1*10/0.05 = 20",
+    "lhs": "Rational(1,10)*10/Rational(5,100)",
+    "rhs": "20",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "20",
+     "rhs": "20"
+    }
+   },
+   {
+    "claim_en": "Worked example: tau = m/k = 0.1/0.05 = 2",
+    "lhs": "Rational(1,10)/Rational(5,100)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "tau is the inverse of the coefficient k/m of v: 1/(k/m) = m/k",
+    "lhs": "1/(k/m)",
+    "rhs": "m/k",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "m/k",
+     "rhs": "m/k"
+    }
+   },
+   {
+    "claim_en": "The wrong claim 'v_lim does not depend on m' is false: the derivative of mg/k with respect to m is not 0",
+    "lhs": "diff(m*g/k, m)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "g/k",
+     "rhs": "0"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3544,
+  "output_tokens": 14076,
+  "output_tokens_details": {
+   "thinking_tokens": 9503
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.074576,
+ "batch_price": true,
+ "fails": [
+  "sympy: Moving the term (k/m)v to the other side: (g - (k/m)v) + (k/m)v = g -> ERROR: TypeError: unsupported operand type(s) for *: 'Mul' and 'UndefinedFunction'"
+ ]
+}

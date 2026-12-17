@@ -1,0 +1,307 @@
+{
+ "id": "MIST-3016-MC-TECH-0021",
+ "job": {
+  "id": "MIST-3016-MC-TECH-0021",
+  "kind": "mistake",
+  "subject": "tech",
+  "batch": "tm/civ_ch04",
+  "module": "3016",
+  "chapter": "chapter_04",
+  "also_modules": [],
+  "misconception": "MC-TECH-0021",
+  "quiz_options_using_it": 7,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: تحويل الوحدات قبل القسمة",
+   "en": "Common mistake: convert units before dividing"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "20\\ kN.m"
+    },
+    {
+     "name": "to",
+     "value": "20 \\times 10^{4}\\ daN.cm"
+    },
+    {
+     "name": "accent",
+     "value": "10^{4}"
+    }
+   ],
+   "voice_ar": "هَلْ حَوَّلْتُمُ الوَحْدَةَ قَبْلَ القِسْمَةِ؟",
+   "voice_en": "Did you convert the unit before dividing?",
+   "caption_ar": "هل حولتم الوحدة؟",
+   "caption_en": "Did you convert the unit?",
+   "source_ids": [
+    "tm/brain/misconceptions/tech.json#MC-TECH-0021"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نقسم 20 kN.m مباشرة"
+     },
+     {
+      "name": "right",
+      "value": "نحوّل أولا: 20×10⁴ daN.cm"
+     },
+     {
+      "name": "cross_out",
+      "value": "20 kN.m"
+     },
+     {
+      "name": "fix",
+      "value": "20×10⁴ daN.cm"
+     }
+    ],
+    "voice_ar": "خَطَأٌ شَائِعٌ: نَقْسِمُ العَدَدَ كَمَا هُوَ، دُونَ تَحْوِيلِ الوَحْدَةِ. فَتَخْرُجُ نَتِيجَةٌ غَيْرُ صَحِيحَةٍ.",
+    "voice_en": "A common mistake: we divide the number as it is, without converting the unit. So the result comes out wrong.",
+    "caption_ar": "خطأ شائع في الوحدات",
+    "caption_en": "A common unit mistake",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0021",
+     "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "1 kN = 100 daN || 1 m = 100 cm || 1 kN.m = 10⁴ daN.cm"
+     },
+     {
+      "name": "accent",
+      "value": "1 kN.m = 10⁴ daN.cm"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "وَاحِدٌ كِيلُو نِيُوتِن يُسَاوِي مِائَةَ دِيكَا نِيُوتِن. وَالمِتْرُ الوَاحِدُ مِائَةُ سَنْتِيمِتْر. فَالنَّتِيجَةُ عَشَرَةُ آلَافٍ.",
+    "voice_en": "One kN equals one hundred daN. And one metre is one hundred centimetres. So the result is ten thousand.",
+    "caption_ar": "التحويل الصحيح",
+    "caption_en": "The correct conversion",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0021",
+     "tm/out/3016/chapter_04/extras.json#q_t47"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "W \\ge \\frac{20 \\times 10^{4}}{1600}"
+     },
+     {
+      "name": "to",
+      "value": "W \\ge 125"
+     },
+     {
+      "name": "accent",
+      "value": "125"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: عِشْرُونَ كِيلُو نِيُوتِن مِتْر، وَالإِجْهَادُ المَسْمُوحُ أَلْفٌ وَسِتُّمِائَةٍ. فَيَكُونُ المَعَامِلُ مِائَةً وَخَمْسَةً وَعِشْرِينَ.",
+    "voice_en": "Example: twenty kN.m, and the allowable stress is sixteen hundred. So the modulus is one hundred twenty-five.",
+    "caption_ar": "المثال بعد التحويل",
+    "caption_en": "The example after converting",
+    "source_ids": [
+     "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-05"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "109 < 125 || 125 ≤ 146 || نختار الأصغر الكافي"
+     },
+     {
+      "name": "accent",
+      "value": "125 ≤ 146"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "تِسْعَةٌ وَمِائَةٌ أَقَلُّ مِنَ المَطْلُوبِ، وَمِائَةٌ وَسِتَّةٌ وَأَرْبَعُونَ تَكْفِي. فَنَخْتَارُ آيْ بِي إِي مِائَةً وَثَمَانِينَ.",
+    "voice_en": "One hundred nine is less than required, and one hundred forty-six is enough. So we choose IPE 180.",
+    "caption_ar": "نختار الأصغر الكافي",
+    "caption_en": "We pick the smallest that works",
+    "source_ids": [
+     "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-05"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِمَزِيدٍ مِنَ الأَخْطَاءِ الشَّائِعَةِ.",
+   "voice_en": "Follow Fhemt for more common mistakes.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3016/chapter_04/source.json#chapter.title",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0021",
+   "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-05",
+   "tm/out/3016/chapter_04/extras.json#q_t47"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "20 kN.m = 20×10^4 daN.cm, so 20×10^4 / 1600 = 125",
+    "lhs": "Integer(20)*Integer(10)**4/Integer(1600)",
+    "rhs": "Integer(125)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Dividing 20 by 1600 without converting does NOT give 125",
+    "lhs": "Integer(20)/Integer(1600)",
+    "rhs": "Integer(125)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "1 kN = 100 daN and 1 m = 100 cm give 1 kN.m = 10^4 daN.cm",
+    "lhs": "Integer(100)*Integer(100)",
+    "rhs": "Integer(10)**4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "Arabic voice readings of the units kN, daN and the profile name IPE are not in the pronunciation file; common readings were used and need a native check."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "numbers: hook math_motion.equation_morph.to 10 is not in the pack but a passing sympy check verifies it",
+   "numbers: hook math_motion.equation_morph.accent 10 is not in the pack but a passing sympy check verifies it",
+   "numbers: scene 3 math_motion.equation_morph.from 10 is not in the pack but a passing sympy check verifies it"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 67,
+  "est_seconds": 29,
+  "declared_seconds": 36,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "20 kN.m = 20×10^4 daN.cm, so 20×10^4 / 1600 = 125",
+    "lhs": "Integer(20)*Integer(10)**4/Integer(1600)",
+    "rhs": "Integer(125)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "125",
+     "rhs": "125"
+    }
+   },
+   {
+    "claim_en": "Dividing 20 by 1600 without converting does NOT give 125",
+    "lhs": "Integer(20)/Integer(1600)",
+    "rhs": "Integer(125)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 125)",
+     "lhs": "1/80",
+     "rhs": "125"
+    }
+   },
+   {
+    "claim_en": "1 kN = 100 daN and 1 m = 100 cm give 1 kN.m = 10^4 daN.cm",
+    "lhs": "Integer(100)*Integer(100)",
+    "rhs": "Integer(10)**4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "10000",
+     "rhs": "10000"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3228,
+  "output_tokens": 6786,
+  "output_tokens_details": {
+   "thinking_tokens": 4284
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.03781,
+ "batch_price": true,
+ "fails": []
+}

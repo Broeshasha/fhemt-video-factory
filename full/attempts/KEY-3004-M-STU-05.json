@@ -1,0 +1,485 @@
+{
+ "id": "KEY-3004-M-STU-05",
+ "job": {
+  "id": "KEY-3004-M-STU-05",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch04",
+  "module": "3004",
+  "chapter": "chapter_04",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-STU-05",
+  "bac_count": 71,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "جدول التغيرات: ماذا نحذف وماذا نُبقي؟",
+   "en": "Table of variations: what to drop and what to keep"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.term_cancel",
+   "params": [
+    {
+     "name": "expr",
+     "value": "\\frac{(x-3)(x+1)}{(x-1)^2}"
+    },
+    {
+     "name": "cancel",
+     "value": "(x-1)^2"
+    },
+    {
+     "name": "result",
+     "value": "(x-3)(x+1)"
+    }
+   ],
+   "voice_ar": "هَلْ تَعْرِفُونَ كَيْفَ نَحْذِفُ المُرَبَّعَ فَتَظْهَرُ إِشَارَةُ المُشْتَقَّةِ؟",
+   "voice_en": "Do you know how to drop the square so that the sign of the derivative appears?",
+   "caption_ar": "ماذا نحذف من المشتقة؟",
+   "caption_en": "What do we drop from the derivative?",
+   "source_ids": [
+    "v2/brain/math_ch04.json#skill_cards/M-STU-05"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f(x)=\\frac{x^2+3}{x-1}"
+     },
+     {
+      "name": "to",
+      "value": "f'(x)=\\frac{(x-3)(x+1)}{(x-1)^2}"
+     },
+     {
+      "name": "accent",
+      "value": "(x-3)(x+1)"
+     }
+    ],
+    "voice_ar": "لِنَأْخُذِ الدَّالَّةَ إِفْ إِكْس يُسَاوِي إِكْس تَرْبِيع زَائِدَ ثَلَاثَةٍ عَلَى إِكْس نَاقِصَ وَاحِدٍ. نَشْتَقُّ وَنُبَسِّطُ.",
+    "voice_en": "Let's take the function f(x) = (x² + 3)/(x − 1). We differentiate and simplify.",
+    "caption_ar": "نشتق ثم نبسط",
+    "caption_en": "Differentiate, then simplify",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-05"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\frac{(x-3)(x+1)}{(x-1)^2}"
+     },
+     {
+      "name": "cancel",
+      "value": "(x-1)^2"
+     },
+     {
+      "name": "result",
+      "value": "(x-3)(x+1)"
+     }
+    ],
+    "voice_ar": "النَّتِيجَةُ جُدَاءُ عَامِلَيْنِ عَلَى مُرَبَّعٍ. المُرَبَّعُ مُوجَبٌ تَمَامًا، فَنَحْذِفُهُ وَنَدْرُسُ إِشَارَةَ البَاقِي.",
+    "voice_en": "The result is a product of two factors over a square. The square is strictly positive, so we drop it and study the sign of the rest.",
+    "caption_ar": "نحذف العامل الموجب تماما",
+    "caption_en": "Drop the strictly positive factor",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-05"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "(x-3)(x+1)"
+     },
+     {
+      "name": "to",
+      "value": "+\\ \\ 0\\ \\ -\\ \\ \\Vert\\ \\ -\\ \\ 0\\ \\ +"
+     },
+     {
+      "name": "accent",
+      "value": "\\Vert"
+     }
+    ],
+    "voice_ar": "إِشَارَةُ المُشْتَقَّةِ: مُوجَبَةٌ، ثُمَّ سَالِبَةٌ، ثُمَّ مُوجَبَةٌ، وَعِنْدَ وَاحِدٍ نَضَعُ خَطَّيْنِ عَمُودِيَّيْنِ.",
+    "voice_en": "The sign of the derivative: positive, then negative, then positive, and at 1 we put two vertical bars.",
+    "caption_ar": "+ ثم − ثم +، و ‖ عند 1",
+    "caption_en": "+ then − then +, and ‖ at 1",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نحذف (x − 3) من f′(x)"
+     },
+     {
+      "name": "right",
+      "value": "نحذف (x − 1)² فقط"
+     },
+     {
+      "name": "cross_out",
+      "value": "(x − 3)"
+     },
+     {
+      "name": "fix",
+      "value": "(x − 1)²"
+     }
+    ],
+    "voice_ar": "انْتَبِهُوا إِلَى فَخٍّ شَائِعٍ: حَذْفُ عَامِلٍ تَتَغَيَّرُ إِشَارَتُهُ. نَحْذِفُ فَقَطْ مَا هُوَ مُوجَبٌ تَمَامًا، كَالمُرَبَّعِ وَالأُسِّيَّةِ.",
+    "voice_en": "Watch out for a classic trap: dropping a factor whose sign changes. We drop only what is strictly positive, like a square or an exponential.",
+    "caption_ar": "حذف عامل تتغير إشارته خطأ",
+    "caption_en": "Dropping a sign-changing factor is wrong",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-137"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f(-1)=\\frac{4}{-2},\\ f(3)=\\frac{12}{2}"
+     },
+     {
+      "name": "to",
+      "value": "f(-1)=-2,\\ f(3)=6"
+     },
+     {
+      "name": "accent",
+      "value": "-2"
+     }
+    ],
+    "voice_ar": "ثُمَّ نَحْسُبُ: إِفْ عِنْدَ سَالِبِ وَاحِدٍ تُسَاوِي سَالِبَ اثْنَيْنِ، وَإِفْ عِنْدَ ثَلَاثَةٍ تُسَاوِي سِتَّةً.",
+    "voice_en": "Then we compute: f at −1 equals −2, and f at 3 equals 6.",
+    "caption_ar": "القيم الحدية: −2 و 6",
+    "caption_en": "Extreme values: −2 and 6",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2026 - جوان - علوم تجريبية - التمرين 4"
+     },
+     {
+      "name": "question",
+      "value": "f(x) = x² + 2x − 4x ln x ، g(x) = 2x − 2 − 4 ln x. بيّن أن f′(x) = g(x) من أجل كل x > 0 ثم شكّل جدول تغيرات f."
+     }
+    ],
+    "voice_ar": "سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، سَنَةَ أَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ، شُعْبَةِ العُلُومِ التَّجْرِيبِيَّةِ، التَّمْرِينِ الرَّابِعِ. نُبَيِّنُ أَنَّ إِفْ بْرِيم تُسَاوِي جِي.",
+    "voice_en": "A real bac question, 2026, Experimental Sciences stream, Exercise 4. We show that f′ equals g.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "v2/out/3004/chapter_04/practice.json#p_02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f'(x)=2x+2-4\\ln x-4"
+     },
+     {
+      "name": "to",
+      "value": "f'(x)=2x-2-4\\ln x=g(x)"
+     },
+     {
+      "name": "accent",
+      "value": "g(x)"
+     }
+    ],
+    "voice_ar": "نَشْتَقُّ فَنَجِدُ: إِفْ بْرِيم إِكْس يُسَاوِي اثْنَيْنِ إِكْس نَاقِصَ اثْنَيْنِ نَاقِصَ أَرْبَعَةِ لُوغَارِيتْم إِكْس، أَيْ جِي إِكْس.",
+    "voice_en": "We differentiate and find: f′(x) = 2x − 2 − 4 ln x, that is g(x).",
+    "caption_ar": "f′(x) = g(x)",
+    "caption_en": "f′(x) = g(x)",
+    "source_ids": [
+     "v2/out/3004/chapter_04/practice.json#p_02"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "جدول تغيرات f"
+     },
+     {
+      "name": "points",
+      "value": "1"
+     }
+    ],
+    "voice_ar": "فَنَسْتَنْتِجُ: إِفْ تَتَزَايَدُ ثُمَّ تَتَنَاقَصُ ثُمَّ تَتَزَايَدُ. وَهَذَا الجُزْءُ بِنُقْطَةٍ وَاحِدَةٍ.",
+    "voice_en": "We deduce: f increases, then decreases, then increases. This part is worth one point.",
+    "caption_ar": "هذا الجزء بنقطة واحدة",
+    "caption_en": "This part is worth one point",
+    "source_ids": [
+     "v2/out/3004/chapter_04/practice.json#p_02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "71 سؤالا منقطا في فهرسنا للبكالوريا الحقيقية، 2008-2026"
+     },
+     {
+      "name": "circle",
+      "value": "71 سؤالا منقطا"
+     }
+    ],
+    "voice_ar": "فِي فَهْرَسِنَا لِأَسْئِلَةِ البَكَالُورْيَا الحَقِيقِيَّةِ، وَاحِدٌ وَسَبْعُونَ سُؤَالًا مُنَقَّطًا يَسْتَعْمِلُ هَذِهِ المَهَارَةَ، فِي تِسْعَ عَشْرَةَ سَنَةً مُخْتَلِفَةً.",
+    "voice_en": "In our index of real bac papers, 71 scored questions use this skill, in 19 different years.",
+    "caption_ar": "71 سؤالا منقطا في فهرسنا",
+    "caption_en": "71 scored questions in our index",
+    "source_ids": [
+     "v2/brain/math/bac_steps.json#3004/count/M-STU-05"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة في فهمت"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/brain/math_ch04.json#skill_cards/M-STU-05",
+   "v2/brain/misconceptions/math.json#MC-MATH-137",
+   "v2/brain/math/bac_steps.json#3004/count/M-STU-05",
+   "v2/out/3004/chapter_04/practice.json#p_02"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Derivative of (x^2+3)/(x-1) equals (x-3)(x+1)/(x-1)^2",
+    "lhs": "diff((x**2+3)/(x-1), x)",
+    "rhs": "(x-3)*(x+1)/(x-1)**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "x^2 - 2x - 3 factors as (x-3)(x+1)",
+    "lhs": "x**2-2*x-3",
+    "rhs": "(x-3)*(x+1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "f(-1) = 4/(-2) = -2",
+    "lhs": "((-1)**2+3)/((-1)-1)",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "f(3) = 12/2 = 6",
+    "lhs": "(3**2+3)/(3-1)",
+    "rhs": "6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong move: dropping the sign-changing factor (x-3) leaves a different expression, not (x-3)(x+1)",
+    "lhs": "(x-3)*(x+1)",
+    "rhs": "(x+1)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Derivative of x^2+2x-4x ln x equals 2x-2-4 ln x",
+    "lhs": "diff(x**2+2*x-4*x*log(x), x)",
+    "rhs": "2*x-2-4*log(x)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "Reading the double bar as 'two vertical bars' in the voice is our own phrasing, not from the pack.",
+   "The remark that the square is strictly positive holds on the domain (x different from 1); the pack only says 'strictly positive factors (a square, an exponential)'."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 6 bac_paper.exam_sheet.header 49 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 148,
+  "est_seconds": 64,
+  "declared_seconds": 72,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Derivative of (x^2+3)/(x-1) equals (x-3)(x+1)/(x-1)^2",
+    "lhs": "diff((x**2+3)/(x-1), x)",
+    "rhs": "(x-3)*(x+1)/(x-1)**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*x/(x - 1) - (x**2 + 3)/(x - 1)**2",
+     "rhs": "(x - 3)*(x + 1)/(x - 1)**2"
+    }
+   },
+   {
+    "claim_en": "x^2 - 2x - 3 factors as (x-3)(x+1)",
+    "lhs": "x**2-2*x-3",
+    "rhs": "(x-3)*(x+1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "x**2 - 2*x - 3",
+     "rhs": "(x - 3)*(x + 1)"
+    }
+   },
+   {
+    "claim_en": "f(-1) = 4/(-2) = -2",
+    "lhs": "((-1)**2+3)/((-1)-1)",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-2",
+     "rhs": "-2"
+    }
+   },
+   {
+    "claim_en": "f(3) = 12/2 = 6",
+    "lhs": "(3**2+3)/(3-1)",
+    "rhs": "6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "6",
+     "rhs": "6"
+    }
+   },
+   {
+    "claim_en": "Wrong move: dropping the sign-changing factor (x-3) leaves a different expression, not (x-3)(x+1)",
+    "lhs": "(x-3)*(x+1)",
+    "rhs": "(x+1)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "(x - 3)*(x + 1)",
+     "rhs": "x + 1"
+    }
+   },
+   {
+    "claim_en": "Derivative of x^2+2x-4x ln x equals 2x-2-4 ln x",
+    "lhs": "diff(x**2+2*x-4*x*log(x), x)",
+    "rhs": "2*x-2-4*log(x)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*x - 4*log(x) - 2",
+     "rhs": "2*x - 4*log(x) - 2"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 5139,
+  "output_tokens": 20053,
+  "output_tokens_details": {
+   "thinking_tokens": 15315
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.106056,
+ "batch_price": true,
+ "fails": []
+}

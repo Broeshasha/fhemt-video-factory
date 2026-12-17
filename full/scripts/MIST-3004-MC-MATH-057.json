@@ -1,0 +1,331 @@
+{
+ "id": "MIST-3004-MC-MATH-057",
+ "job": {
+  "id": "MIST-3004-MC-MATH-057",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "v2/math_ch02",
+  "module": "3004",
+  "chapter": "chapter_02",
+  "also_modules": [
+   "3014"
+  ],
+  "misconception": "MC-MATH-057",
+  "quiz_options_using_it": 10,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: شكل حل المعادلة y′ = ay + b",
+   "en": "Common mistake: the form of the solution of y′ = ay + b"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "y' = 2y + 6"
+    },
+    {
+     "name": "to",
+     "value": "y = C \\cdot e^{2x} - 3"
+    },
+    {
+     "name": "accent",
+     "value": "e^{2x}"
+    }
+   ],
+   "voice_ar": "أَيُّ عَدَدٍ يَكُونُ فِي الْأُسِّ هُنَا؟ لِنَرَ مَعًا.",
+   "voice_en": "Which number goes in the exponent here? Let's see together.",
+   "caption_ar": "أي عدد في الأس؟",
+   "caption_en": "Which number is in the exponent?",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-057",
+    "v2/out/3004/chapter_02/extras.json#q_019"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "y′ = 2y + 6 ⇒ y = C·e^{6x} + 2"
+     },
+     {
+      "name": "right",
+      "value": "y = C·e^{2x} − 3"
+     },
+     {
+      "name": "cross_out",
+      "value": "e^{6x} + 2"
+     },
+     {
+      "name": "fix",
+      "value": "e^{2x} − 3"
+     }
+    ],
+    "voice_ar": "هَذَا فَخٌّ كَلَاسِيكِيٌّ: نُبَدِّلُ أَ وَبِي فِي الْحَلِّ، فَيَصِيرُ الْأُسُّ خَاطِئًا.",
+    "voice_en": "This is a classic trap: swapping a and b in the solution, so the exponent becomes wrong.",
+    "caption_ar": "خطأ شائع: تبديل a و b",
+    "caption_en": "Common mistake: swapping a and b",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-057",
+     "v2/out/3004/chapter_02/extras.json#q_019"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "a = معامل y || هو الذي في الأس"
+     },
+     {
+      "name": "accent",
+      "value": "a = معامل y"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "أَ هُوَ مُعَامِلُ إِيغْرِيك. اِنْتَبِهُوا: هُوَ الَّذِي يَكُونُ فِي الْأُسِّ.",
+    "voice_en": "a is the coefficient of y. Pay attention: it is the one in the exponent.",
+    "caption_ar": "a هو معامل y",
+    "caption_en": "a is the coefficient of y",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-057"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "y' = ay + b"
+     },
+     {
+      "name": "to",
+      "value": "y = C \\cdot e^{ax} - \\frac{b}{a}"
+     },
+     {
+      "name": "accent",
+      "value": "e^{ax}"
+     }
+    ],
+    "voice_ar": "إِذَنِ الْحَلُّ: سِي ضَرْبُ إِ أُسْ أَ إِكْس، نَاقِص بِي عَلَى أَ.",
+    "voice_en": "So the solution is: C times e to the a x, minus b over a.",
+    "caption_ar": "الحل: الأس هو a",
+    "caption_en": "The solution: the exponent is a",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-057",
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-14"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "y' = 2y + 6"
+     },
+     {
+      "name": "term",
+      "value": "6"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "-\\frac{6}{2} = -3"
+     }
+    ],
+    "voice_ar": "فِي مِثَالِنَا: أَ يُسَاوِي اثْنَيْنِ، وَبِي يُسَاوِي سِتَّةً. فَنَاقِصُ بِي عَلَى أَ يُسَاوِي نَاقِص ثَلَاثَةٍ.",
+    "voice_en": "In our example: a equals 2 and b equals 6. So minus b over a equals minus 3.",
+    "caption_ar": "−6/2 = −3",
+    "caption_en": "−6/2 = −3",
+    "source_ids": [
+     "v2/out/3004/chapter_02/extras.json#q_019",
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-14"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "نتعلم خطوة خطوة"
+    }
+   ],
+   "voice_ar": "لَا بَأْسَ، نَتَعَلَّمُ خُطْوَةً خُطْوَةً. تَابِعُوا فْهِمْتْ لِلْمَزِيدِ.",
+   "voice_en": "No worries, we learn step by step. Follow Fhemt for more.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-057"
+   ]
+  },
+  "source_ids": [
+   "v2/brain/misconceptions/math.json#MC-MATH-057",
+   "v2/brain/math_ch02.json#skill_cards/M-EXP-14",
+   "v2/out/3004/chapter_02/extras.json#q_019"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "y = C e^{2x} - 3 is a solution of y' = 2y + 6",
+    "lhs": "diff(C*exp(2*x) - 3, x)",
+    "rhs": "2*(C*exp(2*x) - 3) + 6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The swapped form y = C e^{6x} + 2 is NOT a solution of y' = 2y + 6",
+    "lhs": "diff(C*exp(6*x) + 2, x)",
+    "rhs": "2*(C*exp(6*x) + 2) + 6",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "y = C e^{ax} - b/a is a solution of y' = ay + b",
+    "lhs": "diff(C*exp(a*x) - b/a, x)",
+    "rhs": "a*(C*exp(a*x) - b/a) + b",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "-b/a = -6/2 = -3 for a = 2, b = 6",
+    "lhs": "-Rational(6,2)",
+    "rhs": "-3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 64,
+  "est_seconds": 28,
+  "declared_seconds": 41,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "y = C e^{2x} - 3 is a solution of y' = 2y + 6",
+    "lhs": "diff(C*exp(2*x) - 3, x)",
+    "rhs": "2*(C*exp(2*x) - 3) + 6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*C*exp(2*x)",
+     "rhs": "2*C*exp(2*x)"
+    }
+   },
+   {
+    "claim_en": "The swapped form y = C e^{6x} + 2 is NOT a solution of y' = 2y + 6",
+    "lhs": "diff(C*exp(6*x) + 2, x)",
+    "rhs": "2*(C*exp(6*x) + 2) + 6",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "6*C*exp(6*x)",
+     "rhs": "2*C*exp(6*x) + 10"
+    }
+   },
+   {
+    "claim_en": "y = C e^{ax} - b/a is a solution of y' = ay + b",
+    "lhs": "diff(C*exp(a*x) - b/a, x)",
+    "rhs": "a*(C*exp(a*x) - b/a) + b",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "C*a*exp(a*x)",
+     "rhs": "a*(C*exp(a*x) - b/a) + b"
+    }
+   },
+   {
+    "claim_en": "-b/a = -6/2 = -3 for a = 2, b = 6",
+    "lhs": "-Rational(6,2)",
+    "rhs": "-3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-3",
+     "rhs": "-3"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3535,
+  "output_tokens": 5665,
+  "output_tokens_details": {
+   "thinking_tokens": 3258
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.032512,
+ "batch_price": true
+}

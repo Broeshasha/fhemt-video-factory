@@ -1,0 +1,327 @@
+{
+ "id": "MIST-3015-MC-MATH-357",
+ "job": {
+  "id": "MIST-3015-MC-MATH-357",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "tm/tm_ch08",
+  "module": "3015",
+  "chapter": "chapter_08",
+  "also_modules": [],
+  "misconception": "MC-MATH-357",
+  "quiz_options_using_it": 13,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع في مبرهنة غوص",
+   "en": "A common mistake with Gauss's theorem"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "4x = 9y"
+    },
+    {
+     "name": "to",
+     "value": "9 \\mid x"
+    },
+    {
+     "name": "accent",
+     "value": "9 \\mid x"
+    }
+   ],
+   "voice_ar": "أَرْبَعَةُ إِكْس تُسَاوِي تِسْعَةَ إِيغْرِيك. فَمَنْ يَقْسِمُ إِكْس؟",
+   "voice_en": "Four x equals nine y. So what divides x?",
+   "caption_ar": "من يقسم x؟",
+   "caption_en": "What divides x?",
+   "source_ids": [
+    "tm/brain/tm_ch08.json#skill_cards/M-ARI-11"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "4 يقسم x"
+     },
+     {
+      "name": "right",
+      "value": "9 يقسم x"
+     },
+     {
+      "name": "cross_out",
+      "value": "4 يقسم x"
+     },
+     {
+      "name": "fix",
+      "value": "9 يقسم x"
+     }
+    ],
+    "voice_ar": "خَطَأٌ شَائِعٌ: أَنْ نَقُولَ إِنَّ أَرْبَعَةً تَقْسِمُ إِكْس. هَذَا هُوَ مُعَامِلُ إِكْس نَفْسُهُ.",
+    "voice_en": "A common mistake: saying that four divides x. That is the coefficient of x itself.",
+    "caption_ar": "خطأ شائع",
+    "caption_en": "A common mistake",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-357"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "تحقق أولا || القاسم المشترك الأكبر = 1"
+     },
+     {
+      "name": "accent",
+      "value": "تحقق أولا"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "لِنَتَحَقَّقْ أَوَّلًا: القَاسِمُ المُشْتَرَكُ الأَكْبَرُ لِتِسْعَةٍ وَأَرْبَعَةٍ يُسَاوِي وَاحِدًا.",
+    "voice_en": "Let's check first: the greatest common divisor of nine and four equals one.",
+    "caption_ar": "تحقق أولا",
+    "caption_en": "Check first",
+    "source_ids": [
+     "tm/brain/tm_ch08.json#skill_cards/M-ARI-11"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "4x = 9y"
+     },
+     {
+      "name": "to",
+      "value": "x = 9k"
+     },
+     {
+      "name": "accent",
+      "value": "9 \\mid x"
+     }
+    ],
+    "voice_ar": "إِذَنْ تِسْعَةٌ تَقْسِمُ أَرْبَعَةَ إِكْس، وَمِنْ ثَمَّ تِسْعَةٌ تَقْسِمُ إِكْس. أَيْ إِكْس يُسَاوِي تِسْعَةَ كَا.",
+    "voice_en": "So nine divides four x, hence nine divides x. That is, x equals nine k.",
+    "caption_ar": "9 يقسم x",
+    "caption_en": "9 divides x",
+    "source_ids": [
+     "tm/brain/tm_ch08.json#skill_cards/M-ARI-11"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "4 \\times 9k = 9y"
+     },
+     {
+      "name": "cancel",
+      "value": "9"
+     },
+     {
+      "name": "result",
+      "value": "y = 4k"
+     }
+    ],
+    "voice_ar": "نُعَوِّضُ وَنَخْتَصِرُ تِسْعَةً: إِيغْرِيك يُسَاوِي أَرْبَعَةَ كَا.",
+    "voice_en": "We substitute and cancel nine: y equals four k.",
+    "caption_ar": "y = 4k",
+    "caption_en": "y = 4k",
+    "source_ids": [
+     "tm/brain/tm_ch08.json#skill_cards/M-ARI-11"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "الحل || (x ; y) = (9k ; 4k)"
+     },
+     {
+      "name": "accent",
+      "value": "(x ; y) = (9k ; 4k)"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "الحَلُّ: الثُّنَائِيَّةُ إِكْس إِيغْرِيك تُسَاوِي تِسْعَةَ كَا، أَرْبَعَةَ كَا.",
+    "voice_en": "The solution: the pair (x ; y) equals (nine k, four k).",
+    "caption_ar": "الحل: (9k ; 4k)",
+    "caption_en": "Solution: (9k ; 4k)",
+    "source_ids": [
+     "tm/brain/tm_ch08.json#skill_cards/M-ARI-11"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَذَكَّرُوا: القَاسِمُ هُوَ مُعَامِلُ المُتَغَيِّرِ الآخَرِ. تَابِعُوا فْهِمْتْ لِلْمَزِيدِ.",
+   "voice_en": "Remember: the divisor is the coefficient of the other variable. Follow Fhemt for more.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-357"
+   ]
+  },
+  "source_ids": [
+   "tm/brain/misconceptions/math.json#MC-MATH-357",
+   "tm/brain/tm_ch08.json#skill_cards/M-ARI-11"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Substituting x = 9k into 4x = 9y gives y = 4k: 4*9k/9 = 4k",
+    "lhs": "4*(9*k)/9",
+    "rhs": "4*k",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The pair (9k, 4k) satisfies 4x = 9y",
+    "lhs": "4*(9*k)",
+    "rhs": "9*(4*k)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong pair (4k, 9k) does not satisfy 4x = 9y",
+    "lhs": "4*(4*k)",
+    "rhs": "9*(9*k)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "No bac count was used because the video is a short mistake video.",
+   "The explanation of why the coefficient of x cannot be the divisor is limited to the pack's fix: b divides ax, so b divides x."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 70,
+  "est_seconds": 30,
+  "declared_seconds": 39,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Substituting x = 9k into 4x = 9y gives y = 4k: 4*9k/9 = 4k",
+    "lhs": "4*(9*k)/9",
+    "rhs": "4*k",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4*k",
+     "rhs": "4*k"
+    }
+   },
+   {
+    "claim_en": "The pair (9k, 4k) satisfies 4x = 9y",
+    "lhs": "4*(9*k)",
+    "rhs": "9*(4*k)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "36*k",
+     "rhs": "36*k"
+    }
+   },
+   {
+    "claim_en": "The wrong pair (4k, 9k) does not satisfy 4x = 9y",
+    "lhs": "4*(4*k)",
+    "rhs": "9*(9*k)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "16*k",
+     "rhs": "81*k"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2501,
+  "output_tokens": 5740,
+  "output_tokens_details": {
+   "thinking_tokens": 3312
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.031853,
+ "batch_price": true,
+ "fails": []
+}

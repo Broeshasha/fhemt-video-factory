@@ -1,0 +1,539 @@
+{
+ "id": "CH-3016-07",
+ "job": {
+  "id": "CH-3016-07",
+  "kind": "chapter",
+  "subject": "tech",
+  "batch": "tm/civ_ch07",
+  "module": "3016",
+  "chapter": "chapter_07",
+  "also_modules": [],
+  "example_skill": "T-CIV-07-01",
+  "styles": [
+   "whiteboard",
+   "kinetic",
+   "math_motion"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   120
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "الطبوغرافيا في دقيقتين",
+   "en": "Topography in 2 minutes"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "whiteboard",
+   "kinetic",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "whiteboard.diagram_draw",
+   "params": [
+    {
+     "name": "figure",
+     "value": "tm/out/3016/chapter_07/svg/civ_ch07_bearing.svg"
+    },
+    {
+     "name": "caption",
+     "value": "كيف نحدد اتجاه نقطة؟"
+    }
+   ],
+   "voice_ar": "كَيْفَ يُحَدِّدُ الطُّبُوغْرَافِيُّ اتِّجَاهَ نُقْطَةٍ وَمَسَافَتَهَا؟",
+   "voice_en": "How does the surveyor determine the direction and the distance of a point?",
+   "caption_ar": "كيف نحدد اتجاه نقطة؟",
+   "caption_en": "How do we find a point's direction?",
+   "source_ids": [
+    "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-01"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "السمت || الإحداثيات || المساحات || المراقبة"
+     },
+     {
+      "name": "accent",
+      "value": "السمت"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "فِي هَذَا الفَصْلِ أَرْبَعَةُ مَحَاوِرَ: السَّمْتُ، وَالإِحْدَاثِيَّاتُ، وَالمَسَاحَاتُ، وَالمُرَاقَبَةُ.",
+    "voice_en": "In this chapter there are four themes: bearing, coordinates, areas, and monitoring.",
+    "caption_ar": "أربعة محاور",
+    "caption_en": "Four themes",
+    "source_ids": [
+     "tm/out/3016/chapter_07/source.json#chapter.title"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "السمت من الشمال مع عقارب الساعة"
+     },
+     {
+      "name": "highlight",
+      "value": "من الشمال"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "السَّمْتُ يُقَاسُ مِنَ الشِّمَالِ، مَعَ اتِّجَاهِ عَقَارِبِ السَّاعَةِ.",
+    "voice_en": "The bearing is measured from north, clockwise.",
+    "caption_ar": "السمت من الشمال",
+    "caption_en": "Bearing from north",
+    "source_ids": [
+     "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\tan g = \\frac{|\\Delta X|}{|\\Delta Y|}"
+     },
+     {
+      "name": "to",
+      "value": "G = 200 + g"
+     },
+     {
+      "name": "accent",
+      "value": "200 + g"
+     }
+    ],
+    "voice_ar": "نَحْسُبُ الفَرْقَيْنِ بَيْنَ الإِحْدَاثِيَّاتِ، ثُمَّ نَجِدُ الزَّاوِيَةَ جِي، وَالرُّبْعُ يُحَدِّدُ السَّمْتَ.",
+    "voice_en": "We compute the differences between the coordinates, then find the angle g, and the quadrant decides the bearing.",
+    "caption_ar": "الربع يحدد السمت",
+    "caption_en": "The quadrant decides the bearing",
+    "source_ids": [
+     "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "X_B = X_A + L \\sin G"
+     },
+     {
+      "name": "term",
+      "value": "X_A"
+     },
+     {
+      "name": "direction",
+      "value": "left"
+     },
+     {
+      "name": "result",
+      "value": "X_B - X_A = L \\sin G"
+     }
+    ],
+    "voice_ar": "وَمِنْ مَحَطَّةٍ وَسَمْتٍ وَمَسَافَةٍ نَجِدُ إِحْدَاثِيَّتَيِ النُّقْطَةِ بِالجَيْبِ وَجَيْبِ التَّمَامِ.",
+    "voice_en": "And from a station, a bearing and a distance, we find the point's coordinates with sine and cosine.",
+    "caption_ar": "من السمت والمسافة إلى الإحداثيات",
+    "caption_en": "From bearing and distance to coordinates",
+    "source_ids": [
+     "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-02"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\Delta X = -60,\\ \\Delta Y = -80"
+     },
+     {
+      "name": "to",
+      "value": "\\tan g = 0.75"
+     },
+     {
+      "name": "accent",
+      "value": "0.75"
+     }
+    ],
+    "voice_ar": "مِثَالٌ مِنَ الفَصْلِ: الفَرْقَانِ سَالِبُ سِتِّينَ وَسَالِبُ ثَمَانِينَ، فَظِلُّ الزَّاوِيَةِ صِفْرٌ فَاصِلٌ خَمْسَةٌ وَسَبْعُونَ.",
+    "voice_en": "An example from the chapter: the differences are minus sixty and minus eighty, so the tangent of the angle is zero point seventy-five.",
+    "caption_ar": "مثال: الفرقان سالبان",
+    "caption_en": "Example: both differences negative",
+    "source_ids": [
+     "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "السمت 240.97 gr والمسافة 100 m"
+     },
+     {
+      "name": "highlight",
+      "value": "240.97 gr"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "الرُّبْعُ ثَالِثٌ، فَالسَّمْتُ مِئَتَانِ وَأَرْبَعُونَ فَاصِلٌ سَبْعَةٌ وَتِسْعُونَ غْرَادًا، وَالمَسَافَةُ مِئَةُ مِتْرٍ.",
+    "voice_en": "The quadrant is the third, so the bearing is 240.97 gr and the distance is 100 metres.",
+    "caption_ar": "الربع الثالث: ٢٠٠ + g",
+    "caption_en": "Third quadrant: 200 + g",
+    "source_ids": [
+     "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "القائمة || القطبية || النتيجة نفسها"
+     },
+     {
+      "name": "accent",
+      "value": "النتيجة نفسها"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "لِلْمَسَاحَةِ طَرِيقَتَانِ: الإِحْدَاثِيَّاتُ القَائِمَةُ وَالإِحْدَاثِيَّاتُ القُطْبِيَّةُ، وَالنَّتِيجَةُ نَفْسُهَا.",
+    "voice_en": "There are two methods for area: cartesian coordinates and polar coordinates, and the result is the same.",
+    "caption_ar": "طريقتان ونتيجة واحدة",
+    "caption_en": "Two methods, one result",
+    "source_ids": [
+     "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-03",
+     "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "بكالوريا 2026: المساحة 74750 m²"
+     },
+     {
+      "name": "highlight",
+      "value": "74750 m²"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "فِي البَكَالُورْيَا أَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ، حُسِبَتْ مَسَاحَةُ قِطْعَةِ أَرْضٍ بِالإِحْدَاثِيَّاتِ القَائِمَةِ: أَرْبَعَةٌ وَسَبْعُونَ أَلْفًا وَسَبْعُمِائَةٍ وَخَمْسُونَ مِتْرًا مُرَبَّعًا.",
+    "voice_en": "In the 2026 bac, the area of a plot was computed with cartesian coordinates: 74750 square metres.",
+    "caption_ar": "بكالوريا 2026: مساحة قطعة أرض",
+    "caption_en": "Bac 2026: area of a plot",
+    "source_ids": [
+     "tm/out/3016/chapter_07/practice.json#p_r01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3016/chapter_07/svg/civ_ch07_plumb.svg"
+     },
+     {
+      "name": "caption",
+      "value": "الشاقولية والأفقية"
+     }
+    ],
+    "voice_ar": "وَفِي المُرَاقَبَةِ نَتَحَقَّقُ مِنَ الشَّاقُولِيَّةِ بِخَيْطِ الشَّاقُولِ، وَمِنَ الأُفُقِيَّةِ بِمِيزَانِ المَاءِ.",
+    "voice_en": "In monitoring, we check verticality with a plumb line and horizontality with a spirit level.",
+    "caption_ar": "الشاقولية والأفقية",
+    "caption_en": "Plumb and level checks",
+    "source_ids": [
+     "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-05"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "h_B = h_A + \\Delta h"
+     },
+     {
+      "name": "term",
+      "value": "h_A"
+     },
+     {
+      "name": "direction",
+      "value": "left"
+     },
+     {
+      "name": "result",
+      "value": "h_B - h_A = \\Delta h"
+     }
+    ],
+    "voice_ar": "وَمَنْسُوبُ النُّقْطَةِ بِي يُسَاوِي مَنْسُوبَ النُّقْطَةِ أَ زَائِدَ فَرْقِ الارْتِفَاعِ.",
+    "voice_en": "The level of point B equals the level of point A plus the height difference.",
+    "caption_ar": "منسوب بي = منسوب أ + الفرق",
+    "caption_en": "Level B = level A + difference",
+    "source_ids": [
+     "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-05"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِتَفْهَمُوا بَاقِيَ الفُصُولِ.",
+   "voice_en": "Follow Fhemt to understand the rest of the chapters.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3016/chapter_07/source.json#chapter.title",
+   "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-01",
+   "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-02",
+   "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-03",
+   "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-04",
+   "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-05",
+   "tm/out/3016/chapter_07/practice.json#p_r01"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "tan g = 60/80 = 3/4 = 0.75",
+    "lhs": "Rational(60,80)",
+    "rhs": "Rational(3,4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "g = 40.97 gr gives tan g = 0.75 (to rounding)",
+    "lhs": "sin(Float(40.97)*pi/200)/cos(Float(40.97)*pi/200)",
+    "rhs": "Rational(3,4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.001
+   },
+   {
+    "claim_en": "Third quadrant: G = 200 + 40.97 = 240.97",
+    "lhs": "200 + Float(40.97)",
+    "rhs": "Float(240.97)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005
+   },
+   {
+    "claim_en": "LAB = sqrt(60^2 + 80^2) = 100",
+    "lhs": "sqrt(60**2 + 80**2)",
+    "rhs": "100",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Moving X_A across the equals sign: (X_A + L sin G) - X_A = L sin G",
+    "lhs": "(xa + l*sin(g)) - xa",
+    "rhs": "l*sin(g)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Moving h_A across: (h_A + dh) - h_A = dh",
+    "lhs": "(ha + dh) - ha",
+    "rhs": "dh",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2026: SABCDE by cartesian coordinates = 74750 m2",
+    "lhs": "Rational(1,2)*(300*(150-500) + 480*(450-300) + 550*(500-100) + 450*(300-150) + 300*(100-450))",
+    "rhs": "74750",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "No bac count is given because bac_facts is empty in the pack.",
+   "The figure shown in the hook (civ_ch07_bearing) is only an illustrative library figure."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 122,
+  "est_seconds": 53,
+  "declared_seconds": 72,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "whiteboard"
+  ],
+  "sympy": [
+   {
+    "claim_en": "tan g = 60/80 = 3/4 = 0.75",
+    "lhs": "Rational(60,80)",
+    "rhs": "Rational(3,4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3/4",
+     "rhs": "3/4"
+    }
+   },
+   {
+    "claim_en": "g = 40.97 gr gives tan g = 0.75 (to rounding)",
+    "lhs": "sin(Float(40.97)*pi/200)/cos(Float(40.97)*pi/200)",
+    "rhs": "Rational(3,4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.001,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.001 (|diff| = 8.46e-05)",
+     "lhs": "sin(0.20485*pi)/cos(0.20485*pi)",
+     "rhs": "3/4"
+    }
+   },
+   {
+    "claim_en": "Third quadrant: G = 200 + 40.97 = 240.97",
+    "lhs": "200 + Float(40.97)",
+    "rhs": "Float(240.97)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.005 (|diff| = 0)",
+     "lhs": "240.970000000000",
+     "rhs": "240.970000000000"
+    }
+   },
+   {
+    "claim_en": "LAB = sqrt(60^2 + 80^2) = 100",
+    "lhs": "sqrt(60**2 + 80**2)",
+    "rhs": "100",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "100",
+     "rhs": "100"
+    }
+   },
+   {
+    "claim_en": "Moving X_A across the equals sign: (X_A + L sin G) - X_A = L sin G",
+    "lhs": "(xa + l*sin(g)) - xa",
+    "rhs": "l*sin(g)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "l*sin(g)",
+     "rhs": "l*sin(g)"
+    }
+   },
+   {
+    "claim_en": "Moving h_A across: (h_A + dh) - h_A = dh",
+    "lhs": "(ha + dh) - ha",
+    "rhs": "dh",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "dh",
+     "rhs": "dh"
+    }
+   },
+   {
+    "claim_en": "Bac 2026: SABCDE by cartesian coordinates = 74750 m2",
+    "lhs": "Rational(1,2)*(300*(150-500) + 480*(450-300) + 550*(500-100) + 450*(300-150) + 300*(100-450))",
+    "rhs": "74750",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "74750",
+     "rhs": "74750"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 8273,
+  "output_tokens": 13612,
+  "output_tokens_details": {
+   "thinking_tokens": 8775
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.076985,
+ "batch_price": true,
+ "fails": []
+}

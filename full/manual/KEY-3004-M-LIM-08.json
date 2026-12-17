@@ -1,0 +1,348 @@
+{
+ "title": {
+  "ar": "نهاية دالة مركبة: الداخل أولا",
+  "en": "Limit of a composite: the inside first"
+ },
+ "skin": "light_paper",
+ "styles": [
+  "wrong_right",
+  "bac_paper",
+  "math_motion"
+ ],
+ "hook": {
+  "seconds": 5,
+  "template": "wrong_right.split",
+  "params": [
+   {
+    "name": "wrong",
+    "value": "نبدأ بالدالة الخارجية"
+   },
+   {
+    "name": "right",
+    "value": "الداخل أولا"
+   },
+   {
+    "name": "cross_out",
+    "value": "الدالة الخارجية"
+   },
+   {
+    "name": "fix",
+    "value": "الداخل"
+   }
+  ],
+  "voice_ar": "هَلْ نَبْدَأُ بِالدَّالَّةِ الخَارِجِيَّةِ؟ لَا! فِي النِّهَايَةِ المُرَكَّبَةِ، الدَّاخِلُ أَوَّلًا.",
+  "voice_en": "Do we start with the outer function? No! In a composite limit, the inside comes first.",
+  "caption_ar": "الداخل أولا",
+  "caption_en": "The inside first",
+  "source_ids": [
+   "v2/brain/math_ch03.json#skill_cards/M-LIM-08"
+  ]
+ },
+ "scenes": [
+  {
+   "seconds": 8,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\lim f(u(x))"
+    },
+    {
+     "name": "to",
+     "value": "\\lim_{t \\to b} f(t)"
+    },
+    {
+     "name": "accent",
+     "value": "t \\to b"
+    }
+   ],
+   "voice_ar": "لِحِسَابِ نِهَايَةِ دَالَّةٍ مُرَكَّبَةٍ، نَحْسِبُ نِهَايَةَ الدَّاخِلِ أَوَّلًا، وَلْتَكُنْ بِي. ثُمَّ نِهَايَةَ الخَارِجِ.",
+   "voice_en": "To find the limit of a composite function, we first find the limit of the inside, call it b. Then the limit of the outside.",
+   "caption_ar": "الداخل ثم الخارج",
+   "caption_en": "Inside, then outside",
+   "source_ids": [
+    "v2/brain/math_ch03.json#skill_cards/M-LIM-08"
+   ]
+  },
+  {
+   "seconds": 8,
+   "template": "math_motion.term_slide",
+   "params": [
+    {
+     "name": "expr",
+     "value": "e^{\\frac{1-2x}{x+1}}"
+    },
+    {
+     "name": "term",
+     "value": "\\frac{1-2x}{x+1}"
+    },
+    {
+     "name": "direction",
+     "value": "up"
+    },
+    {
+     "name": "result",
+     "value": "t"
+    }
+   ],
+   "voice_ar": "مِثَالٌ: نَضَعُ تِي يُسَاوِي الدَّاخِلَ، وَهُوَ وَاحِدٌ نَاقِصُ اثْنَيْنِ إِكْس، عَلَى إِكْس زَائِدِ وَاحِدٍ.",
+   "voice_en": "Example: we set t equal to the inside, which is (1 − 2x) over (x + 1).",
+   "caption_ar": "نضع t = الداخل",
+   "caption_en": "Put t = the inside",
+   "source_ids": [
+    "v2/brain/math_ch03.json#skill_cards/M-LIM-08"
+   ]
+  },
+  {
+   "seconds": 7.5,
+   "template": "math_motion.term_cancel",
+   "params": [
+    {
+     "name": "expr",
+     "value": "\\frac{-2x}{x}"
+    },
+    {
+     "name": "cancel",
+     "value": "x"
+    },
+    {
+     "name": "result",
+     "value": "-2"
+    }
+   ],
+   "voice_ar": "عِنْدَ زَائِدِ مَا لَا نِهَايَةٍ، الدَّاخِلُ يَؤُولُ إِلَى نَاقِصِ اثْنَيْنِ إِكْس عَلَى إِكْس، أَيْ إِلَى نَاقِصِ اثْنَيْنِ.",
+   "voice_en": "As x tends to plus infinity, the inside tends to −2x over x, that is, to −2.",
+   "caption_ar": "الداخل يؤول إلى −2",
+   "caption_en": "The inside tends to −2",
+   "source_ids": [
+    "v2/brain/math_ch03.json#skill_cards/M-LIM-08"
+   ]
+  },
+  {
+   "seconds": 7,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "e^{t}, \\ t \\to -2"
+    },
+    {
+     "name": "to",
+     "value": "e^{-2}"
+    },
+    {
+     "name": "accent",
+     "value": "e^{-2}"
+    }
+   ],
+   "voice_ar": "إِذَنْ تِي يَؤُولُ إِلَى نَاقِصِ اثْنَيْنِ، وَالدَّالَّةُ الأُسِّيَّةُ مُسْتَمِرَّةٌ. الجَوَابُ: إِ أُسْ نَاقِصِ اثْنَيْنِ.",
+   "voice_en": "So t tends to −2, and the exponential is continuous. The answer: e to the power −2.",
+   "caption_ar": "الجواب: e^{-2}",
+   "caption_en": "Answer: e^{-2}",
+   "source_ids": [
+    "v2/brain/math_ch03.json#skill_cards/M-LIM-08"
+   ]
+  },
+  {
+   "seconds": 8,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "الخارج عند البداية: e⁰"
+    },
+    {
+     "name": "right",
+     "value": "الداخل أولا، ثم الخارج عند b"
+    },
+    {
+     "name": "cross_out",
+     "value": "e⁰"
+    },
+    {
+     "name": "fix",
+     "value": "الداخل أولا"
+    }
+   ],
+   "voice_ar": "فَخٌّ شَائِعٌ: حِسَابُ الخَارِجِ عِنْدَ البِدَايَةِ، مِثْلُ إِ أُسْ صِفْرٍ. الصَّحِيحُ: الدَّاخِلُ أَوَّلًا، ثُمَّ الخَارِجُ عِنْدَ بِي.",
+   "voice_en": "A common trap: computing the outside at the starting point, like e to the power 0. The right way: the inside first, then the outside at b.",
+   "caption_ar": "فخ شائع: الخارج أولا",
+   "caption_en": "Common trap: outside first",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-119"
+   ]
+  },
+  {
+   "seconds": 8,
+   "template": "bac_paper.exam_sheet",
+   "params": [
+    {
+     "name": "header",
+     "value": "البكالوريا 2011 - دورة جوان - علوم تجريبية"
+    },
+    {
+     "name": "question",
+     "value": "f(x) = (x−1)/(x+1) + ln((x−1)/(x+1)) على ]1;+∞[. احسب lim f(x) عند 1⁺ وعند +∞"
+    }
+   ],
+   "voice_ar": "هَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا أَلْفَيْنِ وَأَحَدَ عَشَرَ، دَوْرَةِ جُوَانْ، عُلُومٌ تَجْرِيبِيَّةٌ: احْسِبُوا النِّهَايَتَيْنِ.",
+   "voice_en": "This is a real question from the 2011 Bac, June session, Experimental Sciences: compute the two limits.",
+   "caption_ar": "سؤال حقيقي من البكالوريا",
+   "caption_en": "A real Bac question",
+   "source_ids": [
+    "v2/out/3004/chapter_03/practice.json#p_03"
+   ]
+  },
+  {
+   "seconds": 8.5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "x \\to 1^{+} \\Rightarrow X \\to 0^{+}"
+    },
+    {
+     "name": "to",
+     "value": "f(x) \\to 0 + (-\\infty) = -\\infty"
+    },
+    {
+     "name": "accent",
+     "value": "-\\infty"
+    }
+   ],
+   "voice_ar": "عِنْدَ وَاحِدٍ مِنَ اليَمِينِ، الكَسْرُ الدَّاخِلِيُّ يَؤُولُ إِلَى صِفْرٍ مِنَ اليَمِينِ. إِذَنِ اللُّوغَارِيتْمُ يَؤُولُ إِلَى نَاقِصِ مَا لَا نِهَايَةٍ.",
+   "voice_en": "At 1 from the right, the inside fraction tends to 0 from the right. So the logarithm tends to minus infinity.",
+   "caption_ar": "النهاية عند 1⁺ هي −∞",
+   "caption_en": "Limit at 1⁺ is −∞",
+   "source_ids": [
+    "v2/out/3004/chapter_03/practice.json#p_03"
+   ]
+  },
+  {
+   "seconds": 7.5,
+   "template": "math_motion.term_cancel",
+   "params": [
+    {
+     "name": "expr",
+     "value": "1 + 0"
+    },
+    {
+     "name": "cancel",
+     "value": "0"
+    },
+    {
+     "name": "result",
+     "value": "1"
+    }
+   ],
+   "voice_ar": "عِنْدَ زَائِدِ مَا لَا نِهَايَةٍ، الكَسْرُ يَؤُولُ إِلَى وَاحِدٍ، وَاللُّوغَارِيتْمُ يَؤُولُ إِلَى صِفْرٍ. إِذَنِ النِّهَايَةُ وَاحِدٌ.",
+   "voice_en": "As x tends to plus infinity, the fraction tends to 1 and the logarithm tends to 0. So the limit is 1.",
+   "caption_ar": "النهاية عند +∞ هي 1",
+   "caption_en": "Limit at +∞ is 1",
+   "source_ids": [
+    "v2/out/3004/chapter_03/practice.json#p_03"
+   ]
+  },
+  {
+   "seconds": 8,
+   "template": "bac_paper.marks",
+   "params": [
+    {
+     "name": "part",
+     "value": "حساب النهايتين"
+    },
+    {
+     "name": "points",
+     "value": "1.5"
+    }
+   ],
+   "voice_ar": "فِي الوَرَقَةِ الحَقِيقِيَّةِ، كَانَ هَذَا الجُزْءُ بِعَلَامَةِ وَاحِد فَاصِل خَمْسَة. النَّتِيجَتَانِ: نَاقِصُ مَا لَا نِهَايَةٍ، وَوَاحِدٌ.",
+   "voice_en": "On the real paper, this part was worth 1.5 points. The results: minus infinity, and 1.",
+   "caption_ar": "1,5 نقطة في الورقة الحقيقية",
+   "caption_en": "1.5 points on the real paper",
+   "source_ids": [
+    "v2/out/3004/chapter_03/practice.json#p_03"
+   ]
+  }
+ ],
+ "end_card": {
+  "seconds": 4,
+  "template": "universal.end_card",
+  "params": [
+   {
+    "name": "cta",
+    "value": "try_3_questions"
+   },
+   {
+    "name": "line",
+    "value": "جرّبوا ثلاثة أسئلة"
+   }
+  ],
+  "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+  "voice_en": "Now try three questions in the Fhemt app.",
+  "caption_ar": "جرّبوا ثلاثة أسئلة",
+  "caption_en": "Try three questions",
+  "source_ids": []
+ },
+ "source_ids": [
+  "v2/out/3004/chapter_03/source.json#chapter.title",
+  "v2/brain/math_ch03.json#skill_cards/M-LIM-08",
+  "v2/brain/misconceptions/math.json#MC-MATH-119",
+  "v2/out/3004/chapter_03/practice.json#p_03"
+ ],
+ "math_checks": [
+  {
+   "claim_en": "The limit of e^((1-2x)/(x+1)) as x tends to +infinity is e^(-2)",
+   "lhs": "limit(exp((1-2*x)/(x+1)), x, oo)",
+   "rhs": "exp(-2)",
+   "assume_positive": true,
+   "expect": "equal",
+   "tolerance": 0
+  },
+  {
+   "claim_en": "The inside (1-2x)/(x+1) tends to -2 as x tends to +infinity",
+   "lhs": "limit((1-2*x)/(x+1), x, oo)",
+   "rhs": "-2",
+   "assume_positive": true,
+   "expect": "equal",
+   "tolerance": 0
+  },
+  {
+   "claim_en": "Wrong version: the limit is not e^0 (outside computed at the starting point)",
+   "lhs": "limit(exp((1-2*x)/(x+1)), x, oo)",
+   "rhs": "exp(0)",
+   "assume_positive": true,
+   "expect": "not_equal",
+   "tolerance": 0
+  },
+  {
+   "claim_en": "f(x) = X + ln X with X=(x-1)/(x+1) tends to 1 as x tends to +infinity",
+   "lhs": "limit((x-1)/(x+1) + log((x-1)/(x+1)), x, oo)",
+   "rhs": "1",
+   "assume_positive": true,
+   "expect": "equal",
+   "tolerance": 0
+  },
+  {
+   "claim_en": "With x = 1 + 1/s (x -> 1 from the right as s -> +infinity), X = (x-1)/(x+1) = 1/(2s+1) tends to 0",
+   "lhs": "limit(1/(2*s+1), s, oo)",
+   "rhs": "0",
+   "assume_positive": true,
+   "expect": "equal",
+   "tolerance": 0
+  },
+  {
+   "claim_en": "With x = 1 + 1/s, exp(f(x)) tends to 0, i.e. f(x) tends to -infinity",
+   "lhs": "limit(exp(1/(2*s+1) + log(1/(2*s+1))), s, oo)",
+   "rhs": "0",
+   "assume_positive": true,
+   "expect": "equal",
+   "tolerance": 0
+  }
+ ],
+ "not_sourced": [
+  "The bac-index count for this skill (0 scored questions) is deliberately not mentioned.",
+  "The substitution x = 1 + 1/s is used only inside the computer check, not shown in the video."
+ ],
+ "job_id": "KEY-3004-M-LIM-08"
+}

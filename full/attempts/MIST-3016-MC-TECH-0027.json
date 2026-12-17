@@ -1,0 +1,423 @@
+{
+ "id": "MIST-3016-MC-TECH-0027",
+ "job": {
+  "id": "MIST-3016-MC-TECH-0027",
+  "kind": "mistake",
+  "subject": "tech",
+  "batch": "tm/civ_ch04",
+  "module": "3016",
+  "chapter": "chapter_04",
+  "also_modules": [],
+  "misconception": "MC-TECH-0027",
+  "quiz_options_using_it": 9,
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "kinetic"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: الإجهاد المماسي الأعظمي τmax",
+   "en": "Common mistake: the maximum shear stress τmax"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "τmax = T/S"
+    },
+    {
+     "name": "right",
+     "value": "τmax = 3T/(2bh)"
+    },
+    {
+     "name": "cross_out",
+     "value": "T/S"
+    },
+    {
+     "name": "fix",
+     "value": "3T/(2bh)"
+    }
+   ],
+   "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ فِي الإِجْهَادِ المُمَاسِّيِّ: المُتَوَسِّطُ لَيْسَ الأَعْظَمِيَّ.",
+   "voice_en": "A classic trap in shear stress: the mean is not the maximum.",
+   "caption_ar": "المتوسط ليس الأعظمي",
+   "caption_en": "The mean is not the maximum",
+   "source_ids": [
+    "tm/brain/misconceptions/tech.json#MC-TECH-0027"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 4,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3016/chapter_04/svg/civ_ch04_rect.svg"
+     },
+     {
+      "name": "caption",
+      "value": "مقطع مستطيل"
+     }
+    ],
+    "voice_ar": "فِي مَقْطَعٍ مُسْتَطِيلٍ، الجُهْدُ القَاطِعُ يُوَلِّدُ إِجْهَادًا مُمَاسِّيًّا.",
+    "voice_en": "In a rectangular section, the shear force creates a shear stress.",
+    "caption_ar": "الجهد القاطع يولد τ",
+    "caption_en": "The shear force creates τ",
+    "source_ids": [
+     "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-06"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "أعظمي على الليف المحايد || معدوم في الطرفين"
+     },
+     {
+      "name": "accent",
+      "value": "أعظمي على الليف المحايد"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "هُوَ أَعْظَمِيٌّ عَلَى اللِّيفِ المُحَايِدِ، وَمَعْدُومٌ فِي اللِّيفَيْنِ الطَّرَفِيَّيْنِ.",
+    "voice_en": "It is maximum on the neutral fibre and zero at the two extreme fibres.",
+    "caption_ar": "أعظمي في الوسط، معدوم في الأطراف",
+    "caption_en": "Maximum in the middle, zero at the edges",
+    "source_ids": [
+     "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-06",
+     "tm/out/3016/chapter_04/extras.json#q_t56"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "τmax = T/S (المتوسط)"
+     },
+     {
+      "name": "right",
+      "value": "τmax = 3T/(2bh)"
+     },
+     {
+      "name": "cross_out",
+      "value": "T/S"
+     },
+     {
+      "name": "fix",
+      "value": "3T/(2bh)"
+     }
+    ],
+    "voice_ar": "الخَطَأُ: أَخْذُ المُتَوَسِّطِ تِي عَلَى إِسْ. الصَّحِيحُ: ثَلَاثَةُ تِي عَلَى اثْنَيْنِ بِي أَشْ.",
+    "voice_en": "The mistake: taking the mean T over S. The right one: 3T over 2bh.",
+    "caption_ar": "لا تأخذوا T/S",
+    "caption_en": "Do not take T/S",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0027",
+     "tm/out/3016/chapter_04/extras.json#q_t55"
+    ]
+   },
+   {
+    "seconds": 4,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "τmax = 1.5 × T/S"
+     },
+     {
+      "name": "highlight",
+      "value": "1.5"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "فَهُوَ يُسَاوِي المُتَوَسِّطَ مَضْرُوبًا فِي وَاحِدٍ فَاصِلٍ خَمْسَةٍ.",
+    "voice_en": "So it equals the mean multiplied by 1.5.",
+    "caption_ar": "الأعظمي = 1.5 × المتوسط",
+    "caption_en": "Maximum = 1.5 × the mean",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0027",
+     "tm/out/3016/chapter_04/extras.json#q_t55"
+    ]
+   },
+   {
+    "seconds": 5.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "T = 3000 daN || S = 600 cm²"
+     },
+     {
+      "name": "accent",
+      "value": "S = 600 cm²"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: تِي يُسَاوِي ثَلَاثَةَ آلَافِ دَا نِيُوتِن، وَإِسْ يُسَاوِي سِتَّمِائَةِ سَنْتِيمِتْرٍ مُرَبَّعٍ.",
+    "voice_en": "Example: T equals 3000 daN and S equals 600 cm².",
+    "caption_ar": "مثال من الدرس",
+    "caption_en": "Example from the lesson",
+    "source_ids": [
+     "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-06"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "τmax = 3×3000 / (2×600) = 7.5 daN/cm²"
+     },
+     {
+      "name": "highlight",
+      "value": "7.5 daN/cm²"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "ثَلَاثَةٌ فِي ثَلَاثَةِ آلَافٍ عَلَى اثْنَيْنِ فِي سِتِّمِائَةٍ، فَالنَّاتِجُ سَبْعَةٌ فَاصِلٌ خَمْسَةٌ دَا نِيُوتِن عَلَى سَنْتِيمِتْرٍ مُرَبَّعٍ.",
+    "voice_en": "3 times 3000 over 2 times 600, so the result is 7.5 daN per cm².",
+    "caption_ar": "τmax = 7.5 daN/cm²",
+    "caption_en": "τmax = 7.5 daN/cm²",
+    "source_ids": [
+     "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-06"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 3,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ، وَتَعَلَّمُوا خُطْوَةً بِخُطْوَةٍ.",
+   "voice_en": "Follow Fhemt and learn step by step.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": [
+    "tm/out/3016/chapter_04/source.json#chapter.title"
+   ]
+  },
+  "source_ids": [
+   "tm/brain/misconceptions/tech.json#MC-TECH-0027",
+   "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-06",
+   "tm/out/3016/chapter_04/extras.json#q_t55",
+   "tm/out/3016/chapter_04/extras.json#q_t56",
+   "tm/out/3016/chapter_04/source.json#chapter.title"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "For a rectangle, 3T/(2bh) equals 1.5 times T/S with S = b*h",
+    "lhs": "3*T/(2*b*h)",
+    "rhs": "Rational(3,2)*T/(b*h)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong version T/(b*h) (the mean) is NOT equal to 3T/(2bh)",
+    "lhs": "T/(b*h)",
+    "rhs": "3*T/(2*b*h)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong factor 3T/(4bh) is NOT equal to 3T/(2bh)",
+    "lhs": "3*T/(4*b*h)",
+    "rhs": "3*T/(2*b*h)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "S = b*h = 20*30 = 600 cm2",
+    "lhs": "20*30",
+    "rhs": "600",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "T = 30 kN = 3000 daN",
+    "lhs": "30*100",
+    "rhs": "3000",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "tau max = 3*3000/(2*600) = 7.5 daN/cm2",
+    "lhs": "3*3000/(2*600)",
+    "rhs": "Rational(15,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "No data on how many students make this mistake, so the script only calls it a classic trap."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 80,
+  "est_seconds": 35,
+  "declared_seconds": 38,
+  "styles_used": [
+   "kinetic",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "For a rectangle, 3T/(2bh) equals 1.5 times T/S with S = b*h",
+    "lhs": "3*T/(2*b*h)",
+    "rhs": "Rational(3,2)*T/(b*h)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3*T/(2*b*h)",
+     "rhs": "3*T/(2*b*h)"
+    }
+   },
+   {
+    "claim_en": "The wrong version T/(b*h) (the mean) is NOT equal to 3T/(2bh)",
+    "lhs": "T/(b*h)",
+    "rhs": "3*T/(2*b*h)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "T/(b*h)",
+     "rhs": "3*T/(2*b*h)"
+    }
+   },
+   {
+    "claim_en": "The wrong factor 3T/(4bh) is NOT equal to 3T/(2bh)",
+    "lhs": "3*T/(4*b*h)",
+    "rhs": "3*T/(2*b*h)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "3*T/(4*b*h)",
+     "rhs": "3*T/(2*b*h)"
+    }
+   },
+   {
+    "claim_en": "S = b*h = 20*30 = 600 cm2",
+    "lhs": "20*30",
+    "rhs": "600",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "600",
+     "rhs": "600"
+    }
+   },
+   {
+    "claim_en": "T = 30 kN = 3000 daN",
+    "lhs": "30*100",
+    "rhs": "3000",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3000",
+     "rhs": "3000"
+    }
+   },
+   {
+    "claim_en": "tau max = 3*3000/(2*600) = 7.5 daN/cm2",
+    "lhs": "3*3000/(2*600)",
+    "rhs": "Rational(15,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "15/2",
+     "rhs": "15/2"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3112,
+  "output_tokens": 8581,
+  "output_tokens_details": {
+   "thinking_tokens": 5314
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.046669,
+ "batch_price": true,
+ "fails": []
+}

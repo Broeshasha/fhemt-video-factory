@@ -1,0 +1,396 @@
+{
+ "id": "KEY-3004-M-LIM-02",
+ "job": {
+  "id": "KEY-3004-M-LIM-02",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch03",
+  "module": "3004",
+  "chapter": "chapter_03",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-LIM-02",
+  "bac_count": 1,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "المقارب الأفقي: لا تقولوا «لا شيء»",
+   "en": "Horizontal asymptote: don't say 'nothing'"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "النهاية = 2 والجواب: لا شيء"
+    },
+    {
+     "name": "right",
+     "value": "النهاية = 2 ← y = 2 مقارب أفقي"
+    },
+    {
+     "name": "cross_out",
+     "value": "لا شيء"
+    },
+    {
+     "name": "fix",
+     "value": "y = 2 مقارب أفقي"
+    }
+   ],
+   "voice_ar": "النِّهَايَةُ عَدَدٌ؟ لَا تَقُولُوا: لَا شَيْءَ! اكْتُبُوا المُسْتَقِيمَ المُقَارِبَ.",
+   "voice_en": "The limit is a number? Don't say: nothing! Write the asymptote line.",
+   "caption_ar": "لا تقولوا: لا شيء",
+   "caption_en": "Don't say: nothing",
+   "source_ids": [
+    "v2/brain/math_ch03.json#skill_cards/M-LIM-02",
+    "v2/brain/misconceptions/math.json#MC-MATH-105"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\lim_{x \\to +\\infty} f(x) = b"
+     },
+     {
+      "name": "to",
+      "value": "y = b"
+     },
+     {
+      "name": "accent",
+      "value": "y = b"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: إِذَا كَانَتْ نِهَايَةُ إِفْ إِكْس عِنْدَ زَائِدِ مَا لَا نِهَايَةَ تُسَاوِي عَدَدًا بِي، فَالمُسْتَقِيمُ إِيغْرِيك يُسَاوِي بِي مُقَارِبٌ أُفُقِيٌّ.",
+    "voice_en": "Remember: if the limit of f(x) at plus infinity equals a number b, then the line y equals b is a horizontal asymptote.",
+    "caption_ar": "نهاية عدد ← مقارب أفقي",
+    "caption_en": "Finite limit → horizontal asymptote",
+    "source_ids": [
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\frac{2x-1}{x+3}"
+     },
+     {
+      "name": "cancel",
+      "value": "-1 || +3"
+     },
+     {
+      "name": "result",
+      "value": "\\frac{2x}{x} = 2"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: إِفْ إِكْس يُسَاوِي اثْنَيْنِ إِكْس نَاقِصُ وَاحِدٍ عَلَى إِكْس زَائِدُ ثَلَاثَةٍ. نَحْتَفِظُ بِالحَدَّيْنِ الأَعْلَى دَرَجَةً فَقَطْ.",
+    "voice_en": "Example: f(x) equals (2x minus 1) over (x plus 3). We keep only the leading terms.",
+    "caption_ar": "نحتفظ بالحدين الأعلى درجة",
+    "caption_en": "Keep the leading terms",
+    "source_ids": [
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "lim f(x) = 2 ⇒ y = 2 مقارب أفقي بجوار +∞"
+     },
+     {
+      "name": "circle",
+      "value": "بجوار +∞"
+     }
+    ],
+    "voice_ar": "اثْنَانِ إِكْس عَلَى إِكْس يُسَاوِي اثْنَيْنِ. فَالمُسْتَقِيمُ إِيغْرِيك يُسَاوِي اثْنَيْنِ مُقَارِبٌ أُفُقِيٌّ بِجِوَارِ زَائِدِ مَا لَا نِهَايَةَ.",
+    "voice_en": "2x over x equals 2. So the line y equals 2 is a horizontal asymptote near plus infinity.",
+    "caption_ar": "الجملة الهندسية مع الجهة",
+    "caption_en": "The geometric sentence, with the side",
+    "source_ids": [
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2014 · علوم تجريبية"
+     },
+     {
+      "name": "question",
+      "value": "f(x) = 1 + 2ln x / x على ]0;+∞[. احسب lim_{x→0⁺} f(x) و lim_{x→+∞} f(x) ثم فسّر النتيجتين هندسيا."
+     }
+    ],
+    "voice_ar": "لِنَرَ سُؤَالًا حَقِيقِيًّا مِنَ البَكَالُورْيَا سَنَةَ أَلْفَيْنِ وَأَرْبَعَةَ عَشَرَ: احْسِبُوا النِّهَايَتَيْنِ، ثُمَّ فَسِّرُوا هَنْدَسِيًّا.",
+    "voice_en": "Let's see a real Bac question from 2014: compute the two limits, then interpret geometrically.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real Bac question",
+    "source_ids": [
+     "v2/out/3004/chapter_03/practice.json#p_02"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\lim_{x \\to +\\infty} f(x) = 1 + 0"
+     },
+     {
+      "name": "to",
+      "value": "y = 1"
+     },
+     {
+      "name": "accent",
+      "value": "y = 1"
+     }
+    ],
+    "voice_ar": "فِي النِّهَايَةِ الثَّانِيَةِ، عِنْدَ زَائِدِ مَا لَا نِهَايَةَ: وَاحِدٌ زَائِدُ صِفْرٍ يُسَاوِي وَاحِدًا. إِذَنِ المُسْتَقِيمُ إِيغْرِيك يُسَاوِي وَاحِدٍ مُقَارِبٌ.",
+    "voice_en": "In the second limit, at plus infinity: 1 plus 0 equals 1. So the line y equals 1 is an asymptote.",
+    "caption_ar": "1 + 0 = 1 ← y = 1",
+    "caption_en": "1 + 0 = 1 → y = 1",
+    "source_ids": [
+     "v2/out/3004/chapter_03/practice.json#p_02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "y = 1 مقارب أفقي بلا جهة"
+     },
+     {
+      "name": "right",
+      "value": "y = 1 مقارب أفقي بجوار +∞"
+     },
+     {
+      "name": "cross_out",
+      "value": "بلا جهة"
+     },
+     {
+      "name": "fix",
+      "value": "بجوار +∞"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: نِسْيَانُ الجِهَةِ. المُقَارِبُ مُرْتَبِطٌ بِالجِهَةِ الَّتِي حُسِبَتْ فِيهَا النِّهَايَةُ، وَقَدْ يَخْتَلِفُ مِنْ جِهَةٍ لِأُخْرَى.",
+    "voice_en": "A classic trap: forgetting the side. The asymptote belongs to the side where the limit was computed, and it can differ from one side to the other.",
+    "caption_ar": "لا تنسوا الجهة",
+    "caption_en": "Don't forget the side",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-104"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "جملة: مستقيم مقارب"
+     },
+     {
+      "name": "points",
+      "value": "0.25"
+     }
+    ],
+    "voice_ar": "وَهَذِهِ الجُمْلَةُ لَهَا قِيمَةٌ! فِي سُلَّمِ التَّنْقِيطِ، لِجُمْلَةِ مُسْتَقِيمٌ مُقَارِبٌ عَلَامَةٌ مُسْتَقِلَّةٌ، غَالِبًا صِفْرٌ فَاصِل خَمْسَةٌ وَعِشْرُونَ. فَاكْتُبُوهَا دَائِمًا.",
+    "voice_en": "This sentence is worth something! In the marking scale, the sentence 'is an asymptote' has its own mark, often 0.25. So always write it.",
+    "caption_ar": "لها علامة مستقلة",
+    "caption_en": "It has its own mark",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-106"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_03/source.json#chapter.title",
+   "v2/brain/math_ch03.json#skill_cards/M-LIM-02",
+   "v2/brain/misconceptions/math.json#MC-MATH-104",
+   "v2/brain/misconceptions/math.json#MC-MATH-105",
+   "v2/brain/misconceptions/math.json#MC-MATH-106",
+   "v2/out/3004/chapter_03/practice.json#p_02"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Limit of (2x-1)/(x+3) at +infinity equals 2",
+    "lhs": "limit((2*x-1)/(x+3), x, oo)",
+    "rhs": "2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Quotient of the leading terms 2x/x equals 2",
+    "lhs": "(2*x)/x",
+    "rhs": "2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Limit of 1 + 2 ln x / x at +infinity equals 1",
+    "lhs": "limit(1 + 2*log(x)/x, x, oo)",
+    "rhs": "1",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "1 + 0 equals 1",
+    "lhs": "1 + 0",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count for M-LIM-02 (1 question, 2020) was left out to keep the video focused.",
+   "The 2014 question's first limit (x tends to 0 from the right, asymptote x = 0) is shown in the question only, not solved in the video.",
+   "The fact that 2 ln x / x tends to 0 is only given in the pack as the step '1 + 0 = 1'."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 138,
+  "est_seconds": 60,
+  "declared_seconds": 69,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Limit of (2x-1)/(x+3) at +infinity equals 2",
+    "lhs": "limit((2*x-1)/(x+3), x, oo)",
+    "rhs": "2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "Quotient of the leading terms 2x/x equals 2",
+    "lhs": "(2*x)/x",
+    "rhs": "2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "Limit of 1 + 2 ln x / x at +infinity equals 1",
+    "lhs": "limit(1 + 2*log(x)/x, x, oo)",
+    "rhs": "1",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "1 + 0 equals 1",
+    "lhs": "1 + 0",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3850,
+  "output_tokens": 15624,
+  "output_tokens_details": {
+   "thinking_tokens": 11680
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.082622,
+ "batch_price": true
+}

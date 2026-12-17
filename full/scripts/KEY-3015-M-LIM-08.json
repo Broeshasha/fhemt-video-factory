@@ -1,0 +1,514 @@
+{
+ "id": "KEY-3015-M-LIM-08",
+ "job": {
+  "id": "KEY-3015-M-LIM-08",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch03",
+  "module": "3015",
+  "chapter": "chapter_03",
+  "also_modules": [],
+  "skill": "M-LIM-08",
+  "bac_count": 0,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "notebook"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "نهاية دالة مركبة",
+   "en": "Limit of a composite function"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "notebook"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "f(u(x))"
+    },
+    {
+     "name": "to",
+     "value": "f(t)"
+    },
+    {
+     "name": "accent",
+     "value": "t = u(x)"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَحْسُبُ نِهَايَةَ دَالَّةٍ دَاخِلَ دَالَّةٍ؟",
+   "voice_en": "How do we compute the limit of a function inside a function?",
+   "caption_ar": "دالة داخل دالة؟",
+   "caption_en": "A function inside a function?",
+   "source_ids": [
+    "tm/brain/tm_ch03.json#skill_cards/M-LIM-08"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "الداخل أولا: u(x) → b || ثم الخارج: f(t) لما t → b"
+     }
+    ],
+    "voice_ar": "الفِكْرَةُ: نَحْسُبُ نِهَايَةَ الدَّاخِلِ أَوَّلًا، ثُمَّ نِهَايَةَ الدَّالَّةِ الخَارِجِيَّةِ.",
+    "voice_en": "The idea: first we compute the limit of the inside, then the limit of the outer function.",
+    "caption_ar": "الداخل أولا ثم الخارج",
+    "caption_en": "Inside first, then outside",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-08"
+    ]
+   },
+   {
+    "seconds": 5.5,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "ضعوا t = الداخل: إلى أين يؤول t؟"
+     },
+     {
+      "name": "color",
+      "value": "amber"
+     }
+    ],
+    "voice_ar": "تَلْمِيحٌ: نَضَعُ تِي يُسَاوِي الدَّاخِلَ، ثُمَّ نَسْأَلُ: إِلَى أَيْنَ يَؤُولُ تِي؟",
+    "voice_en": "A hint: we put t equal to the inside, then ask: where does t go?",
+    "caption_ar": "ضعوا t = الداخل",
+    "caption_en": "Put t = the inside",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-08"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "notebook.highlighter",
+    "params": [
+     {
+      "name": "text",
+      "value": "احسب لما x → +∞: e^{(1 − 2x)/(x + 1)}"
+     },
+     {
+      "name": "highlight",
+      "value": "(1 − 2x)/(x + 1)"
+     }
+    ],
+    "voice_ar": "لِنَحْسُبْ نِهَايَةَ إِ أُسْ وَاحِدٍ نَاقِصِ اثْنَيْنِ إِكْس عَلَى إِكْس زَائِدِ وَاحِدٍ عِنْدَ زَائِدِ مَا لَا نِهَايَةَ.",
+    "voice_en": "Let's compute the limit of e to the power (1 minus 2x) over (x plus 1) at plus infinity.",
+    "caption_ar": "المثال: ننظر إلى الداخل",
+    "caption_en": "The example: look at the inside",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-08"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\frac{1-2x}{x+1}"
+     },
+     {
+      "name": "to",
+      "value": "\\frac{-2x}{x}"
+     },
+     {
+      "name": "accent",
+      "value": "-2x"
+     }
+    ],
+    "voice_ar": "الدَّاخِلُ: يَقْتَرِبُ الكَسْرُ مِنْ نَاقِصِ اثْنَيْنِ إِكْس عَلَى إِكْس.",
+    "voice_en": "The inside: the fraction gets close to minus 2x over x.",
+    "caption_ar": "الداخل أولا",
+    "caption_en": "The inside first",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-08"
+    ]
+   },
+   {
+    "seconds": 4.5,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\frac{-2x}{x}"
+     },
+     {
+      "name": "cancel",
+      "value": "x"
+     },
+     {
+      "name": "result",
+      "value": "-2"
+     }
+    ],
+    "voice_ar": "نَخْتَصِرُ إِكْس، فَيَؤُولُ الدَّاخِلُ إِلَى نَاقِصِ اثْنَيْنِ.",
+    "voice_en": "We cancel x, so the inside goes to minus 2.",
+    "caption_ar": "الداخل يؤول إلى −2",
+    "caption_en": "The inside goes to −2",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-08"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "e^{t}"
+     },
+     {
+      "name": "to",
+      "value": "e^{-2}"
+     },
+     {
+      "name": "accent",
+      "value": "t \\to -2"
+     }
+    ],
+    "voice_ar": "ثُمَّ نَحْسُبُ نِهَايَةَ إِ أُسْ تِي عِنْدَمَا تِي يَؤُولُ إِلَى نَاقِصِ اثْنَيْنِ. الدَّالَّةُ الأُسِّيَّةُ مُسْتَمِرَّةٌ.",
+    "voice_en": "Then we compute the limit of e to the t as t goes to minus 2. The exponential function is continuous.",
+    "caption_ar": "ثم الخارج: دالة مستمرة",
+    "caption_en": "Then the outside: a continuous function",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-08"
+    ]
+   },
+   {
+    "seconds": 3.5,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "الداخل → −2 || الجواب: e^{−2}"
+     }
+    ],
+    "voice_ar": "إِذَنِ الجَوَابُ: إِ أُسْ نَاقِصِ اثْنَيْنِ.",
+    "voice_en": "So the answer: e to the power minus 2.",
+    "caption_ar": "الجواب: e^{−2}",
+    "caption_en": "The answer: e^{−2}",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-08"
+    ]
+   },
+   {
+    "seconds": 5.5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نحسب الخارج عند البداية: e^{u} → e⁰"
+     },
+     {
+      "name": "right",
+      "value": "الداخل أولا: u → b، ثم e^{t} لما t → b"
+     },
+     {
+      "name": "cross_out",
+      "value": "e^{u} → e⁰"
+     },
+     {
+      "name": "fix",
+      "value": "الداخل أولا"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: حِسَابُ الدَّالَّةِ الخَارِجِيَّةِ عِنْدَ نُقْطَةِ البِدَايَةِ، مِثْلُ إِ أُسْ صِفْرٍ.",
+    "voice_en": "A classic trap: computing the outer function at the starting point, like e to the power zero.",
+    "caption_ar": "فخ كلاسيكي",
+    "caption_en": "A classic trap",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-119"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "الداخل أولا، ثم الخارج"
+     },
+     {
+      "name": "color",
+      "value": "soft"
+     }
+    ],
+    "voice_ar": "الحَلُّ: الدَّاخِلُ أَوَّلًا، ثُمَّ الخَارِجُ. وَنَنْتَبِهُ لِجِهَةِ الِاقْتِرَابِ إِنْ لَزِمَ.",
+    "voice_en": "The fix: inside first, then outside. And we watch the side of approach if needed.",
+    "caption_ar": "الداخل أولا ثم الخارج",
+    "caption_en": "Inside first, then outside",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-119",
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-08"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.graph_draw",
+    "params": [
+     {
+      "name": "curve",
+      "value": "e^{x}"
+     },
+     {
+      "name": "x_min",
+      "value": "-4"
+     },
+     {
+      "name": "x_max",
+      "value": "2"
+     },
+     {
+      "name": "marks",
+      "value": "t → −∞ || e^{t} → 0"
+     },
+     {
+      "name": "accent",
+      "value": "لما x → 0⁻ فإن 1/x → −∞"
+     }
+    ],
+    "voice_ar": "عِنْدَمَا إِكْس يَؤُولُ إِلَى صِفْرٍ مِنَ اليَسَارِ، وَاحِدٌ عَلَى إِكْس يَؤُولُ إِلَى نَاقِصِ مَا لَا نِهَايَةَ.",
+    "voice_en": "When x goes to zero from the left, 1 over x goes to minus infinity.",
+    "caption_ar": "الجهة مهمة قرب 0",
+    "caption_en": "The side matters near 0",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-120"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "e^{1/x} → 0 || الجهة مهمة"
+     }
+    ],
+    "voice_ar": "فَتَؤُولُ إِ أُسْ وَاحِدٍ عَلَى إِكْس إِلَى صِفْرٍ. فَالجِهَةُ مُهِمَّةٌ.",
+    "voice_en": "So e to the 1 over x goes to zero. The side matters.",
+    "caption_ar": "e^{1/x} تؤول إلى 0",
+    "caption_en": "e^{1/x} goes to 0",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-120"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "And now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3015/chapter_03/source.json#chapter.title",
+   "tm/brain/tm_ch03.json#skill_cards/M-LIM-08",
+   "tm/brain/misconceptions/math.json#MC-MATH-119",
+   "tm/brain/misconceptions/math.json#MC-MATH-120"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The inside (1-2x)/(x+1) tends to -2 as x tends to +infinity",
+    "lhs": "limit((1-2*x)/(x+1), x, oo)",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "-2x/x simplifies to -2",
+    "lhs": "(-2*x)/x",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "e^t tends to e^(-2) as t tends to -2 (continuity)",
+    "lhs": "limit(exp(t), t, -2)",
+    "rhs": "exp(-2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The limit of e^((1-2x)/(x+1)) at +infinity is e^(-2)",
+    "lhs": "limit(exp((1-2*x)/(x+1)), x, oo)",
+    "rhs": "exp(-2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "WRONG version: the limit is e^0 (outer function at the starting point) must be false",
+    "lhs": "limit(exp((1-2*x)/(x+1)), x, oo)",
+    "rhs": "exp(0)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "e^t tends to 0 as t tends to -infinity",
+    "lhs": "limit(exp(t), t, -oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count for this skill is 0 scored questions out of 494, so it was left out of the video (the key_idea type does not require it)."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 135,
+  "est_seconds": 59,
+  "declared_seconds": 68,
+  "styles_used": [
+   "math_motion",
+   "notebook",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The inside (1-2x)/(x+1) tends to -2 as x tends to +infinity",
+    "lhs": "limit((1-2*x)/(x+1), x, oo)",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-2",
+     "rhs": "-2"
+    }
+   },
+   {
+    "claim_en": "-2x/x simplifies to -2",
+    "lhs": "(-2*x)/x",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-2",
+     "rhs": "-2"
+    }
+   },
+   {
+    "claim_en": "e^t tends to e^(-2) as t tends to -2 (continuity)",
+    "lhs": "limit(exp(t), t, -2)",
+    "rhs": "exp(-2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "exp(-2)",
+     "rhs": "exp(-2)"
+    }
+   },
+   {
+    "claim_en": "The limit of e^((1-2x)/(x+1)) at +infinity is e^(-2)",
+    "lhs": "limit(exp((1-2*x)/(x+1)), x, oo)",
+    "rhs": "exp(-2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "exp(-2)",
+     "rhs": "exp(-2)"
+    }
+   },
+   {
+    "claim_en": "WRONG version: the limit is e^0 (outer function at the starting point) must be false",
+    "lhs": "limit(exp((1-2*x)/(x+1)), x, oo)",
+    "rhs": "exp(0)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0.865)",
+     "lhs": "exp(-2)",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "e^t tends to 0 as t tends to -infinity",
+    "lhs": "limit(exp(t), t, -oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2178,
+  "output_tokens": 14436,
+  "output_tokens_details": {
+   "thinking_tokens": 10017
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.07501,
+ "batch_price": true
+}

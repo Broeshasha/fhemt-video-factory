@@ -1,0 +1,401 @@
+{
+ "id": "KEY-3016-T-CIV-02-03",
+ "job": {
+  "id": "KEY-3016-T-CIV-02-03",
+  "kind": "key_idea",
+  "subject": "tech",
+  "batch": "tm/civ_ch02",
+  "module": "3016",
+  "chapter": "chapter_02",
+  "also_modules": [],
+  "skill": "T-CIV-02-03",
+  "bac_count": 0,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "تجربة الشد ومعامل المرونة E",
+   "en": "The tensile test and Young's modulus E"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\sigma=\\frac{F}{S}"
+    },
+    {
+     "name": "to",
+     "value": "E=\\frac{\\sigma_e}{\\varepsilon_e}"
+    },
+    {
+     "name": "accent",
+     "value": "E"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَحْسُبُ مُعَامِلَ المَرُونَةِ مِنْ تَجْرِبَةِ الشَّدِّ؟",
+   "voice_en": "How do we calculate Young's modulus from the tensile test?",
+   "caption_ar": "كيف نحسب E؟",
+   "caption_en": "How do we calculate E?",
+   "source_ids": [
+    "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-03"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3016/chapter_02/svg/civ_2020_s1_a1_curve.svg"
+     },
+     {
+      "name": "labels",
+      "value": "المجال المرن المستقيم || نهاية المستقيم σe || أعلى نقطة σr"
+     },
+     {
+      "name": "accent_label",
+      "value": "نهاية المستقيم σe"
+     }
+    ],
+    "voice_ar": "فِي مُنْحَنَى الشَّدِّ، الجُزْءُ المَرِنُ مُسْتَقِيمٌ. نِهَايَتُهُ حَدُّ المَرُونَةِ. وَأَعْلَى نُقْطَةٍ هِيَ إِجْهَادُ الِانْكِسَارِ.",
+    "voice_en": "On the tensile curve, the elastic part is straight. Its end is the elastic limit. And the highest point is the breaking stress.",
+    "caption_ar": "σe نهاية المستقيم، σr أعلى نقطة",
+    "caption_en": "σe ends the straight part, σr is the highest point",
+    "source_ids": [
+     "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-03",
+     "tm/brain/misconceptions/tech.json#MC-TECH-0088",
+     "tm/out/3016/chapter_02/practice.json#p_r02"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\sigma_e = E \\times \\varepsilon_e"
+     },
+     {
+      "name": "term",
+      "value": "\\varepsilon_e"
+     },
+     {
+      "name": "direction",
+      "value": "left"
+     },
+     {
+      "name": "result",
+      "value": "E = \\frac{\\sigma_e}{\\varepsilon_e}"
+     }
+    ],
+    "voice_ar": "عِنْدَ حَدِّ المَرُونَةِ، الإِجْهَادُ يُسَاوِي مُعَامِلَ المَرُونَةِ ضَرْبَ التَّشَوُّهِ. إِذَنْ مُعَامِلُ المَرُونَةِ هُوَ الإِجْهَادُ عَلَى التَّشَوُّهِ، فِي الجُزْءِ المُسْتَقِيمِ فَقَطْ.",
+    "voice_en": "At the elastic limit, stress equals the modulus times the strain. So the modulus is stress over strain, in the straight part only.",
+    "caption_ar": "E = σe / εe",
+    "caption_en": "E = σe / εe",
+    "source_ids": [
+     "tm/out/3016/chapter_02/practice.json#p_r02",
+     "tm/brain/misconceptions/tech.json#MC-TECH-0090"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2020 - تقني رياضي (هندسة مدنية)"
+     },
+     {
+      "name": "question",
+      "value": "احسب معامل المرونة الطولي (E) واستنتج نوع المادة المستعملة في التجربة مستعينا بالجدول"
+     }
+    ],
+    "voice_ar": "هَذَا سُؤَالٌ حَقِيقِيٌّ مِنْ بَكَالُورْيَا أَلْفَيْنِ وَعِشْرِينَ، دَوْرَةِ جُوَان، شُعْبَةِ التِّقْنِيِّ الرِّيَاضِيِّ، هَنْدَسَةٌ مَدَنِيَّةٌ. وَالسُّؤَالُ يَطْلُبُ حِسَابَ مُعَامِلِ المَرُونَةِ.",
+    "voice_en": "This is a real question from the Bac 2020, June session, technical maths stream, civil engineering. The question asks to calculate Young's modulus.",
+    "caption_ar": "سؤال حقيقي من البكالوريا 2020",
+    "caption_en": "A real question from the Bac 2020",
+    "source_ids": [
+     "tm/out/3016/chapter_02/practice.json#p_r02"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "σe = 2520 daN/cm² عند εe = 0.28%"
+     },
+     {
+      "name": "circle",
+      "value": "εe = 0.28%"
+     }
+    ],
+    "voice_ar": "نَقْرَأُ مِنَ المُنْحَنَى: حَدُّ المَرُونَةِ أَلْفَانِ وَخَمْسُمِائَةٍ وَعِشْرُونَ دِيكَانِيُوتِن لِكُلِّ سَنْتِيمِتْرٍ مُرَبَّعٍ، عِنْدَ تَشَوُّهٍ صِفْر فَاصِل ثَمَانِيَةٌ وَعِشْرُونَ بِالمِائَةِ.",
+    "voice_en": "We read from the curve: the elastic limit is 2520 daN/cm², at a strain of 0.28 percent.",
+    "caption_ar": "التشوه معطى بالنسبة المئوية",
+    "caption_en": "The strain is given in percent",
+    "source_ids": [
+     "tm/out/3016/chapter_02/practice.json#p_r02",
+     "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-03"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "E = 2520 / 0.28"
+     },
+     {
+      "name": "right",
+      "value": "E = 2520 / (0.28×10⁻²)"
+     },
+     {
+      "name": "cross_out",
+      "value": "0.28"
+     },
+     {
+      "name": "fix",
+      "value": "0.28×10⁻²"
+     }
+    ],
+    "voice_ar": "الخَطَأُ الشَّائِعُ: القِسْمَةُ عَلَى النِّسْبَةِ المِئَوِيَّةِ دُونَ تَحْوِيلِهَا. الصَّوَابُ: ضَرْبُ العَدَدِ فِي عَشَرَةٍ أُسُّ سَالِبِ اثْنَيْنِ. لِنَنْتَبِهْ لِهَذَا دَائِمًا.",
+    "voice_en": "A classic trap: dividing by the percent strain without converting it. The fix: multiply the number by ten to the power minus two. Let's watch for this.",
+    "caption_ar": "حوّلوا ε من النسبة المئوية",
+    "caption_en": "Convert ε from percent",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0089",
+     "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-03"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "E=\\frac{2520}{0.28\\times 10^{-2}}"
+     },
+     {
+      "name": "to",
+      "value": "E=900000"
+     },
+     {
+      "name": "accent",
+      "value": "900000"
+     }
+    ],
+    "voice_ar": "نُعَوِّضُ: أَلْفَانِ وَخَمْسُمِائَةٍ وَعِشْرُونَ عَلَى صِفْر فَاصِل ثَمَانِيَةٌ وَعِشْرُونَ ضَرْبَ عَشَرَةٍ أُسُّ سَالِبِ اثْنَيْنِ، فَنَجِدُ تِسْعَمِائَةِ أَلْفٍ.",
+    "voice_en": "We substitute: 2520 over 0.28 times ten to the minus two, and we find 900000.",
+    "caption_ar": "E = 900000 daN/cm²",
+    "caption_en": "E = 900000 daN/cm²",
+    "source_ids": [
+     "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-03",
+     "tm/out/3016/chapter_02/practice.json#p_r02"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "حساب E واستنتاج المادة"
+     },
+     {
+      "name": "points",
+      "value": "1.5"
+     }
+    ],
+    "voice_ar": "هَذَا الجُزْءُ فِي البَكَالُورْيَا يَسْتَحِقُّ وَاحِد فَاصِل خَمْسَة نِقَاطٍ. وَالمَادَّةُ مِنَ الجَدْوَلِ هِيَ النُّحَاسُ، لِأَنَّ مُعَامِلَهُ تِسْعُمِائَةِ أَلْفٍ.",
+    "voice_en": "This part in the Bac is worth 1.5 points. And the material from the table is copper, because its modulus is 900000.",
+    "caption_ar": "E = 900000: النحاس",
+    "caption_en": "E = 900000: copper",
+    "source_ids": [
+     "tm/out/3016/chapter_02/practice.json#p_r02"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3016/chapter_02/source.json#chapter.title",
+   "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-03",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0088",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0089",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0090",
+   "tm/out/3016/chapter_02/practice.json#p_r02"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "E = 2520 / (0.28×10^-2) = 900000",
+    "lhs": "2520/(Rational(28,100)*Rational(1,100))",
+    "rhs": "900000",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version: dividing by 0.28 without conversion does not give 900000",
+    "lhs": "2520/Rational(28,100)",
+    "rhs": "900000",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "0.28% = 0.28×10^-2 = 0.0028",
+    "lhs": "Rational(28,100)*Rational(1,100)",
+    "rhs": "Rational(28,10000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "σe = E×εe with E = 900000 and εe = 0.0028 gives 2520",
+    "lhs": "900000*Rational(28,10000)",
+    "rhs": "2520",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The spoken reading of the unit daN/cm² (دِيكَانِيُوتِن لِكُلِّ سَنْتِيمِتْرٍ مُرَبَّعٍ) is not in the pronunciation file.",
+   "The labels on the curve figure follow the source text, not an inspection of the figure itself."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 3 bac_paper.exam_sheet.header 42 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 140,
+  "est_seconds": 61,
+  "declared_seconds": 69,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "E = 2520 / (0.28×10^-2) = 900000",
+    "lhs": "2520/(Rational(28,100)*Rational(1,100))",
+    "rhs": "900000",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "900000",
+     "rhs": "900000"
+    }
+   },
+   {
+    "claim_en": "Wrong version: dividing by 0.28 without conversion does not give 900000",
+    "lhs": "2520/Rational(28,100)",
+    "rhs": "900000",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 8.91e+05)",
+     "lhs": "9000",
+     "rhs": "900000"
+    }
+   },
+   {
+    "claim_en": "0.28% = 0.28×10^-2 = 0.0028",
+    "lhs": "Rational(28,100)*Rational(1,100)",
+    "rhs": "Rational(28,10000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "7/2500",
+     "rhs": "7/2500"
+    }
+   },
+   {
+    "claim_en": "σe = E×εe with E = 900000 and εe = 0.0028 gives 2520",
+    "lhs": "900000*Rational(28,10000)",
+    "rhs": "2520",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2520",
+     "rhs": "2520"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 6619,
+  "output_tokens": 13206,
+  "output_tokens_details": {
+   "thinking_tokens": 9006
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.073301,
+ "batch_price": true,
+ "fails": []
+}

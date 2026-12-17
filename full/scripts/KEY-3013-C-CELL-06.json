@@ -1,0 +1,480 @@
+{
+ "id": "KEY-3013-C-CELL-06",
+ "job": {
+  "id": "KEY-3013-C-CELL-06",
+  "kind": "key_idea",
+  "subject": "chem",
+  "batch": "v2/chem_ch04",
+  "module": "3013",
+  "chapter": "chapter_04",
+  "also_modules": [],
+  "skill": "C-CELL-06",
+  "bac_count": 9,
+  "styles": [
+   "whiteboard",
+   "wrong_right",
+   "math_motion"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-code (written in session, no API)",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "كمية الكهرباء والتقدم في العمود",
+   "en": "Quantity of electricity and the extent of reaction in a cell"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "whiteboard",
+   "wrong_right",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "whiteboard.marker_highlight",
+   "params": [
+    {
+     "name": "text",
+     "value": "كيف نحسب كمية الكهرباء Q؟"
+    },
+    {
+     "name": "highlight",
+     "value": "كمية الكهرباء"
+    },
+    {
+     "name": "mark",
+     "value": "underline"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَحْسِبُ كَمِّيَّةَ الكَهْرَبَاءِ الَّتِي يُعْطِيهَا عَمُودٌ؟",
+   "voice_en": "How do we calculate the quantity of electricity that a cell gives?",
+   "caption_ar": "كيف نحسب كمية الكهرباء؟",
+   "caption_en": "How do we calculate the quantity of electricity?",
+   "source_ids": [
+    "v2/brain/chem_ch04.json#skill_cards/C-CELL-06"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3013/chapter_04/svg/fig_daniell.svg"
+     },
+     {
+      "name": "caption",
+      "value": "عمود دانيال"
+     }
+    ],
+    "voice_ar": "لِنَأْخُذْ عَمُودَ دَانْيَالَ، وَفِيهِ زِدْ يُسَاوِي اثْنَيْنِ. ثُمَّ نَتَعَلَّمُ كَيْفَ نَحْسِبُ كَمِّيَّةَ الكَهْرَبَاءِ وَالتَّقَدُّمَ.",
+    "voice_en": "Let's take the Daniell cell, where z equals 2. Then we learn how to calculate the quantity of electricity and the extent of reaction.",
+    "caption_ar": "عمود دانيال: z = 2",
+    "caption_en": "Daniell cell: z = 2",
+    "source_ids": [
+     "v2/brain/chem_ch04.json#skill_cards/C-CELL-06"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\mathrm{Q} = \\mathrm{I}\\,\\Delta t"
+     },
+     {
+      "name": "to",
+      "value": "\\mathrm{Q} = z\\,x\\,\\mathrm{F}"
+     },
+     {
+      "name": "accent",
+      "value": "z\\,x\\,\\mathrm{F}"
+     }
+    ],
+    "voice_ar": "كَمِّيَّةُ الكَهْرَبَاءِ تُسَاوِي شِدَّةَ التَّيَّارِ ضَرْبَ المُدَّةِ بِالثَّانِيَةِ. وَتُسَاوِي أَيْضًا زِدْ ضَرْبَ إِكْسْ ضَرْبَ إِفْ.",
+    "voice_en": "The quantity of electricity equals the current times the time in seconds. It also equals z times x times F.",
+    "caption_ar": "الفكرة: طريقتان لحساب Q",
+    "caption_en": "The idea: two ways to get Q",
+    "source_ids": [
+     "v2/brain/chem_ch04.json#skill_cards/C-CELL-06"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "ثابت فاراداي: F = 96500 C/mol"
+     },
+     {
+      "name": "highlight",
+      "value": "96500"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "وَإِفْ هُوَ ثَابِتُ فَارَادَايْ، وَقِيمَتُهُ سِتَّةٌ وَتِسْعُونَ أَلْفًا وَخَمْسُمِائَةٍ كُولُومْ فِي المُولِ.",
+    "voice_en": "And F is the Faraday constant, with value 96500 coulombs per mole.",
+    "caption_ar": "ثابت فاراداي",
+    "caption_en": "The Faraday constant",
+    "source_ids": [
+     "v2/brain/chem_ch04.json#skill_cards/C-CELL-06"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "Q = x F (بدون z)"
+     },
+     {
+      "name": "right",
+      "value": "Q = z x F"
+     },
+     {
+      "name": "cross_out",
+      "value": "x F"
+     },
+     {
+      "name": "fix",
+      "value": "z x F"
+     }
+    ],
+    "voice_ar": "اِنْتَبِهُوا إِلَى فَخٍّ كَلَاسِيكِيٍّ: نِسْيَانِ زِدْ. فَلَا نَكْتُبُ كَمِّيَّةَ الكَهْرَبَاءِ تُسَاوِي إِكْسْ ضَرْبَ إِفْ. الصَّوَابُ: زِدْ ضَرْبَ إِكْسْ ضَرْبَ إِفْ.",
+    "voice_en": "Watch out for a classic trap: forgetting z. We don't write Q equals x times F. The right form: z times x times F.",
+    "caption_ar": "لا تنسوا z",
+    "caption_en": "Don't forget z",
+    "source_ids": [
+     "v2/brain/misconceptions/chem.json#MC-CHEM-092"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "I = 0,20 A ، Δt = 965 s ، z = 2"
+     },
+     {
+      "name": "highlight",
+      "value": "965 s"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: عَمُودُ دَانْيَالَ يُعْطِي شِدَّةَ تَيَّارٍ صِفْر فَاصِل اِثْنَانِ أَمْبِير مُدَّةَ تِسْعِمِائَةٍ وَخَمْسَةٍ وَسِتِّينَ ثَانِيَةً. نَحْسِبُ إِكْسْ.",
+    "voice_en": "Example: a Daniell cell gives a current of 0.20 A for 965 seconds. We calculate x.",
+    "caption_ar": "مثال: احسبوا x",
+    "caption_en": "Example: find x",
+    "source_ids": [
+     "v2/brain/chem_ch04.json#skill_cards/C-CELL-06"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\mathrm{Q} = \\mathrm{I}\\,\\Delta t"
+     },
+     {
+      "name": "to",
+      "value": "\\mathrm{Q} = 0{,}20\\times 965 = 193\\ \\mathrm{C}"
+     },
+     {
+      "name": "accent",
+      "value": "193\\ \\mathrm{C}"
+     }
+    ],
+    "voice_ar": "أَوَّلًا: كَمِّيَّةُ الكَهْرَبَاءِ تُسَاوِي صِفْر فَاصِل اِثْنَانِ ضَرْبَ تِسْعِمِائَةٍ وَخَمْسَةٍ وَسِتِّينَ، أَيْ مِائَةً وَثَلَاثَةً وَتِسْعِينَ كُولُومْ.",
+    "voice_en": "First: Q equals 0.20 times 965, that is 193 coulombs.",
+    "caption_ar": "الخطوة 1: Q = 193 C",
+    "caption_en": "Step 1: Q = 193 C",
+    "source_ids": [
+     "v2/brain/chem_ch04.json#skill_cards/C-CELL-06"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\mathrm{Q} = z\\,x\\,\\mathrm{F}"
+     },
+     {
+      "name": "term",
+      "value": "z\\,\\mathrm{F}"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "x = \\frac{\\mathrm{Q}}{z\\,\\mathrm{F}}"
+     }
+    ],
+    "voice_ar": "ثُمَّ نَعْزِلُ إِكْسْ: هُوَ كَمِّيَّةُ الكَهْرَبَاءِ مَقْسُومَةً عَلَى زِدْ ضَرْبَ إِفْ.",
+    "voice_en": "Then we isolate x: it is the quantity of electricity divided by z times F.",
+    "caption_ar": "نعزل x",
+    "caption_en": "Isolate x",
+    "source_ids": [
+     "v2/brain/chem_ch04.json#skill_cards/C-CELL-06"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "x = \\frac{193}{2\\times 96500}"
+     },
+     {
+      "name": "to",
+      "value": "x = 1{,}0\\times 10^{-3}\\ \\mathrm{mol}"
+     },
+     {
+      "name": "accent",
+      "value": "10^{-3}\\ \\mathrm{mol}"
+     }
+    ],
+    "voice_ar": "نُعَوِّضُ فَنَجِدُ: إِكْسْ يُسَاوِي وَاحِدًا ضَرْبَ عَشَرَةٍ أُسْ سَالِبِ ثَلَاثَةٍ مُولٍ.",
+    "voice_en": "We substitute and find: x equals 1 times 10 to the power minus 3 mol.",
+    "caption_ar": "x = 1,0×10⁻³ mol",
+    "caption_en": "x = 1.0×10⁻³ mol",
+    "source_ids": [
+     "v2/brain/chem_ch04.json#skill_cards/C-CELL-06"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "I = 400 mA في الحساب مباشرة"
+     },
+     {
+      "name": "right",
+      "value": "I = 0,4 A"
+     },
+     {
+      "name": "cross_out",
+      "value": "400 mA"
+     },
+     {
+      "name": "fix",
+      "value": "0,4 A"
+     }
+    ],
+    "voice_ar": "وَفَخٌّ آخَرُ: لَا نُعَوِّضُ بِالمِيلِي أَمْبِير مُبَاشَرَةً. أَرْبَعُمِائَةِ مِيلِي أَمْبِير تُسَاوِي صِفْر فَاصِل أَرْبَعَة أَمْبِير.",
+    "voice_en": "Another trap: we do not plug in milliamperes directly. 400 milliamperes equal 0.4 amperes.",
+    "caption_ar": "الشدة بالأمبير",
+    "caption_en": "Current in amperes",
+    "source_ids": [
+     "v2/brain/misconceptions/chem.json#MC-CHEM-093"
+    ]
+   },
+   {
+    "seconds": 4,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "حوّل إلى أمبير وثانية قبل الحساب"
+     },
+     {
+      "name": "highlight",
+      "value": "أمبير وثانية"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "وَتَذَكَّرُوا: حَوِّلُوا إِلَى الأَمْبِيرِ وَالثَّانِيَةِ قَبْلَ الحِسَابِ.",
+    "voice_en": "And remember: convert to amperes and seconds before calculating.",
+    "caption_ar": "حوّلوا قبل الحساب",
+    "caption_en": "Convert before calculating",
+    "source_ids": [
+     "v2/brain/chem_ch04.json#skill_cards/C-CELL-06"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/brain/chem_ch04.json#skill_cards/C-CELL-06",
+   "v2/brain/misconceptions/chem.json#MC-CHEM-092"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Q = I·Δt with I = 0.20 A and Δt = 965 s gives 193 C",
+    "lhs": "Rational(20,100)*965",
+    "rhs": "193",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "x = Q/(zF) = 193/(2×96500) = 10^-3 mol",
+    "lhs": "193/(2*96500)",
+    "rhs": "Rational(1,1000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Isolating x from Q = z·x·F: (z·x·F)/(z·F) = x",
+    "lhs": "(z*x*F)/(z*F)",
+    "rhs": "x",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong version Q = x·F (forgetting z) is NOT equal to z·x·F",
+    "lhs": "x*F",
+    "rhs": "z*x*F",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "400 mA = 0.4 A",
+    "lhs": "400*Rational(1,1000)",
+    "rhs": "Rational(4,10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count for C-CELL-06 was left out to keep the video short."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 152,
+  "est_seconds": 66,
+  "declared_seconds": 77,
+  "styles_used": [
+   "math_motion",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Q = I·Δt with I = 0.20 A and Δt = 965 s gives 193 C",
+    "lhs": "Rational(20,100)*965",
+    "rhs": "193",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "193",
+     "rhs": "193"
+    }
+   },
+   {
+    "claim_en": "x = Q/(zF) = 193/(2×96500) = 10^-3 mol",
+    "lhs": "193/(2*96500)",
+    "rhs": "Rational(1,1000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/1000",
+     "rhs": "1/1000"
+    }
+   },
+   {
+    "claim_en": "Isolating x from Q = z·x·F: (z·x·F)/(z·F) = x",
+    "lhs": "(z*x*F)/(z*F)",
+    "rhs": "x",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "x",
+     "rhs": "x"
+    }
+   },
+   {
+    "claim_en": "The wrong version Q = x·F (forgetting z) is NOT equal to z·x·F",
+    "lhs": "x*F",
+    "rhs": "z*x*F",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "F*x",
+     "rhs": "F*x*z"
+    }
+   },
+   {
+    "claim_en": "400 mA = 0.4 A",
+    "lhs": "400*Rational(1,1000)",
+    "rhs": "Rational(4,10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2/5",
+     "rhs": "2/5"
+    }
+   }
+  ]
+ },
+ "usage": {},
+ "cost_usd": 0.0,
+ "batch_price": false
+}

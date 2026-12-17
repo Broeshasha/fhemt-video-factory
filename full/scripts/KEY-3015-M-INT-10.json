@@ -1,0 +1,537 @@
+{
+ "id": "KEY-3015-M-INT-10",
+ "job": {
+  "id": "KEY-3015-M-INT-10",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch06",
+  "module": "3015",
+  "chapter": "chapter_06",
+  "also_modules": [],
+  "skill": "M-INT-10",
+  "bac_count": 0,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "kinetic"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "الحجم الدوراني",
+   "en": "Volume of revolution"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\int_a^b [f(x)]^2\\,dx"
+    },
+    {
+     "name": "to",
+     "value": "\\int_a^b \\pi [f(x)]^2\\,dx"
+    },
+    {
+     "name": "accent",
+     "value": "\\pi"
+    }
+   ],
+   "voice_ar": "لِمَاذَا يَظْهَرُ العَدَدُ بِي فِي حَجْمِ المُجَسَّمِ الدَّوَرَانِيِّ؟",
+   "voice_en": "Why does the number pi appear in the volume of a solid of revolution?",
+   "caption_ar": "لماذا يظهر π في الحجم؟",
+   "caption_en": "Why does π appear in the volume?",
+   "source_ids": [
+    "tm/brain/tm_ch06.json#skill_cards/M-INT-10"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "نُدير الحيز || حول محور الفواصل || مجسم"
+     },
+     {
+      "name": "accent",
+      "value": "مجسم"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "الفِكْرَةُ بَسِيطَةٌ. نُدِيرُ الحَيِّزَ الَّذِي تَحْتَ المُنْحَنَى حَوْلَ مِحْوَرِ الفَوَاصِلِ، فَيَنْتُجُ مُجَسَّمٌ.",
+    "voice_en": "The idea is simple. We turn the region under the curve around the x-axis, and a solid appears.",
+    "caption_ar": "ندير الحيز حول محور الفواصل",
+    "caption_en": "We turn the region around the x-axis",
+    "source_ids": [
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-10"
+    ]
+   },
+   {
+    "seconds": 5.5,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3015/chapter_06/svg/fig_09_revolution.svg"
+     },
+     {
+      "name": "labels",
+      "value": "الحيز تحت المنحنى || محور الفواصل || المجسم"
+     },
+     {
+      "name": "accent_label",
+      "value": "المجسم"
+     }
+    ],
+    "voice_ar": "هَذَا هُوَ الشَّكْلُ. كُلُّ مَقْطَعٍ مِنَ المُجَسَّمِ قُرْصٌ، نِصْفُ قُطْرِهِ إِفْ إِكْس.",
+    "voice_en": "This is the figure. Each cross-section of the solid is a disc whose radius is f(x).",
+    "caption_ar": "كل مقطع قرص نصف قطره f(x)",
+    "caption_en": "Each cross-section is a disc of radius f(x)",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-202",
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-10"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\pi [f(x)]^2"
+     },
+     {
+      "name": "to",
+      "value": "V=\\int_a^b \\pi [f(x)]^2\\,dx"
+     },
+     {
+      "name": "accent",
+      "value": "\\pi [f(x)]^2"
+     }
+    ],
+    "voice_ar": "مِسَاحَةُ القُرْصِ بِي فِي إِفْ إِكْس تَرْبِيع. نَجْمَعُ هَذِهِ المِسَاحَاتِ بِالتَّكَامُلِ، فَيَكُونُ الحَجْمُ تَكَامُلَ بِي فِي إِفْ إِكْس تَرْبِيع.",
+    "voice_en": "The area of the disc is pi times f(x) squared. We add these areas with the integral, so the volume is the integral of pi f(x) squared.",
+    "caption_ar": "V = ∫ π[f(x)]²dx",
+    "caption_en": "V = ∫ π[f(x)]²dx",
+    "source_ids": [
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-10",
+     "tm/brain/misconceptions/math.json#MC-MATH-202"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "V = ∫ₐᵇ f(x)dx"
+     },
+     {
+      "name": "right",
+      "value": "V = ∫ₐᵇ π[f(x)]²dx"
+     },
+     {
+      "name": "cross_out",
+      "value": "f(x)"
+     },
+     {
+      "name": "fix",
+      "value": "π[f(x)]²"
+     }
+    ],
+    "voice_ar": "لَاحِظُوا فَخًّا مَعْرُوفًا: نِسْيَانُ العَدَدِ بِي أَوِ التَّرْبِيعِ. الصَّوَابُ أَنَّ مِسَاحَةَ القُرْصِ بِي فِي إِفْ إِكْس تَرْبِيع.",
+    "voice_en": "Notice a classic trap: forgetting pi or the square. The right way: the disc area is pi times f(x) squared.",
+    "caption_ar": "فخ معروف: نسيان π أو المربع",
+    "caption_en": "A classic trap: forgetting π or the square",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-202"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.graph_draw",
+    "params": [
+     {
+      "name": "curve",
+      "value": "e^{x}"
+     },
+     {
+      "name": "x_min",
+      "value": "0"
+     },
+     {
+      "name": "x_max",
+      "value": "1"
+     },
+     {
+      "name": "marks",
+      "value": "y = e^{x} || [0 ; 1]"
+     },
+     {
+      "name": "accent",
+      "value": "الحيز يدور حول محور الفواصل"
+     }
+    ],
+    "voice_ar": "لِنُطَبِّقْ. الحَيِّزُ تَحْتَ مُنْحَنَى الدَّالَّةِ الأُسِّيَّةِ عَلَى المَجَالِ مِنْ صِفْرٍ إِلَى وَاحِدٍ يَدُورُ حَوْلَ مِحْوَرِ الفَوَاصِلِ. مَا الحَجْمُ؟",
+    "voice_en": "Let's apply it. The region under the exponential curve on the interval from 0 to 1 turns around the x-axis. What is the volume?",
+    "caption_ar": "الحيز تحت eˣ على [0;1]",
+    "caption_en": "The region under eˣ on [0;1]",
+    "source_ids": [
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-10"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "V=\\int_0^1 \\pi (e^{x})^2\\,dx"
+     },
+     {
+      "name": "term",
+      "value": "(e^{x})^2"
+     },
+     {
+      "name": "direction",
+      "value": "down"
+     },
+     {
+      "name": "result",
+      "value": "e^{2x}"
+     }
+    ],
+    "voice_ar": "نُرَبِّعُ الدَّالَّةَ أَوَّلًا. إِ أُسْ إِكْس كُلُّهَا تَرْبِيع تُسَاوِي إِ أُسْ اثْنَيْنِ إِكْس.",
+    "voice_en": "We square the function first. e to the x, all squared, equals e to the 2x.",
+    "caption_ar": "(eˣ)² = e^{2x}",
+    "caption_en": "(eˣ)² = e^{2x}",
+    "source_ids": [
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-10"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "V=\\pi\\int_0^1 e^{2x}\\,dx"
+     },
+     {
+      "name": "to",
+      "value": "V=\\pi\\left[\\frac{1}{2}e^{2x}\\right]_0^1"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{1}{2}e^{2x}"
+     }
+    ],
+    "voice_ar": "ثُمَّ نُخْرِجُ بِي مِنَ التَّكَامُلِ. وَنَأْخُذُ نِصْفَ إِ أُسْ اثْنَيْنِ إِكْس بَيْنَ صِفْرٍ وَوَاحِدٍ.",
+    "voice_en": "Then we take pi out of the integral. And we take half of e to the 2x between 0 and 1.",
+    "caption_ar": "نخرج π ونكامل",
+    "caption_en": "Take π out and integrate",
+    "source_ids": [
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-10"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "V = π(e² − 1)/2 || وحدة حجوم"
+     },
+     {
+      "name": "accent",
+      "value": "V = π(e² − 1)/2"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "فَيَكُونُ الحَجْمُ بِي عَلَى اثْنَيْنِ ضَرْبَ القَوْسِ إِ تَرْبِيع نَاقِصَ وَاحِدٍ، وَحْدَةَ حُجُومٍ.",
+    "voice_en": "So the volume is pi over 2 times the bracket e squared minus 1, in volume units.",
+    "caption_ar": "V = π(e² − 1)/2",
+    "caption_en": "V = π(e² − 1)/2",
+    "source_ids": [
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-10"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "المسافة = v(T) × T"
+     },
+     {
+      "name": "right",
+      "value": "المسافة = ∫₀ᵀ v(t)dt"
+     },
+     {
+      "name": "cross_out",
+      "value": "v(T) × T"
+     },
+     {
+      "name": "fix",
+      "value": "∫₀ᵀ v(t)dt"
+     }
+    ],
+    "voice_ar": "وَالمَسَافَةُ المَقْطُوعَةُ بِسُرْعَةٍ مُوجَبَةٍ لَا تُحْسَبُ بِالسُّرْعَةِ الأَخِيرَةِ فِي الزَّمَنِ. بَلْ هِيَ تَكَامُلُ السُّرْعَةِ.",
+    "voice_en": "And the distance travelled at a positive speed is not computed with the last speed times the time. It is the integral of the speed.",
+    "caption_ar": "المسافة = تكامل السرعة",
+    "caption_en": "Distance = integral of the speed",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-203",
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-10"
+    ]
+   },
+   {
+    "seconds": 4,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "ربّعوا f || ثم كاملوا || ولا تنسوا π"
+     },
+     {
+      "name": "accent",
+      "value": "ولا تنسوا π"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: رَبِّعُوا الدَّالَّةَ قَبْلَ التَّكَامُلِ، وَلَا تَنْسَوْا العَدَدَ بِي.",
+    "voice_en": "Remember: square the function before integrating, and do not forget pi.",
+    "caption_ar": "ربعوا f ولا تنسوا π",
+    "caption_en": "Square f and do not forget π",
+    "source_ids": [
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-10"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 3.5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/tm_ch06.json#skill_cards/M-INT-10",
+   "tm/brain/misconceptions/math.json#MC-MATH-202",
+   "tm/brain/misconceptions/math.json#MC-MATH-203",
+   "tm/out/3015/chapter_06/source.json#chapter.title"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "(e^x)^2 equals e^(2x)",
+    "lhs": "exp(x)**2",
+    "rhs": "exp(2*x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The derivative of (1/2)e^(2x) is e^(2x), so it is a primitive of e^(2x)",
+    "lhs": "diff(exp(2*x)/2, x)",
+    "rhs": "exp(2*x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(1/2)e^2 - (1/2)e^0 equals (e^2 - 1)/2",
+    "lhs": "exp(2)/2 - exp(0)/2",
+    "rhs": "(exp(2) - 1)/2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "pi times (1/2)(e^2 - 1) equals pi(e^2 - 1)/2",
+    "lhs": "pi*(exp(2)/2 - exp(0)/2)",
+    "rhs": "pi*(exp(2) - 1)/2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version: the disc area pi f(x)^2 is NOT just f(x) (here f = e^x)",
+    "lhs": "pi*exp(x)**2",
+    "rhs": "exp(x)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version: 2 pi f(x) is NOT the disc area pi f(x)^2 (here f = e^x)",
+    "lhs": "2*pi*exp(x)",
+    "rhs": "pi*exp(x)**2",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac index count for M-INT-10 is 0 of 494 scored questions (2018-2026); it was deliberately not used in the video.",
+   "The labels on the figure fig_09_revolution (region, x-axis, solid) are generic and should be checked against the actual SVG.",
+   "The wording 'we add these areas with the integral' is an informal bridge to the formula V = ∫ π[f(x)]²dx and is not a literal sentence of the pack."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 156,
+  "est_seconds": 68,
+  "declared_seconds": 72,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "(e^x)^2 equals e^(2x)",
+    "lhs": "exp(x)**2",
+    "rhs": "exp(2*x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "exp(2*x)",
+     "rhs": "exp(2*x)"
+    }
+   },
+   {
+    "claim_en": "The derivative of (1/2)e^(2x) is e^(2x), so it is a primitive of e^(2x)",
+    "lhs": "diff(exp(2*x)/2, x)",
+    "rhs": "exp(2*x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "exp(2*x)",
+     "rhs": "exp(2*x)"
+    }
+   },
+   {
+    "claim_en": "(1/2)e^2 - (1/2)e^0 equals (e^2 - 1)/2",
+    "lhs": "exp(2)/2 - exp(0)/2",
+    "rhs": "(exp(2) - 1)/2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-1/2 + exp(2)/2",
+     "rhs": "-1/2 + exp(2)/2"
+    }
+   },
+   {
+    "claim_en": "pi times (1/2)(e^2 - 1) equals pi(e^2 - 1)/2",
+    "lhs": "pi*(exp(2)/2 - exp(0)/2)",
+    "rhs": "pi*(exp(2) - 1)/2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "pi*(-1/2 + exp(2)/2)",
+     "rhs": "pi*(-1 + exp(2))/2"
+    }
+   },
+   {
+    "claim_en": "Wrong version: the disc area pi f(x)^2 is NOT just f(x) (here f = e^x)",
+    "lhs": "pi*exp(x)**2",
+    "rhs": "exp(x)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "pi*exp(2*x)",
+     "rhs": "exp(x)"
+    }
+   },
+   {
+    "claim_en": "Wrong version: 2 pi f(x) is NOT the disc area pi f(x)^2 (here f = e^x)",
+    "lhs": "2*pi*exp(x)",
+    "rhs": "pi*exp(x)**2",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "2*pi*exp(x)",
+     "rhs": "pi*exp(2*x)"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 1950,
+  "output_tokens": 15887,
+  "output_tokens_details": {
+   "thinking_tokens": 10816
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.082037,
+ "batch_price": true
+}

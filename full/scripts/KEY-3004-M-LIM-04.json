@@ -1,0 +1,473 @@
+{
+ "id": "KEY-3004-M-LIM-04",
+ "job": {
+  "id": "KEY-3004-M-LIM-04",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch03",
+  "module": "3004",
+  "chapter": "chapter_03",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-LIM-04",
+  "bac_count": 25,
+  "styles": [
+   "wrong_right",
+   "kinetic",
+   "math_motion"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "كثيرات الحدود والناطقة: عند اللانهاية وفي 0/0",
+   "en": "Polynomials and rationals: at infinity and in 0/0"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "wrong_right",
+   "kinetic",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "0/0 = 0"
+    },
+    {
+     "name": "right",
+     "value": "0/0: حلّل ثم اختزل"
+    },
+    {
+     "name": "cross_out",
+     "value": "= 0"
+    },
+    {
+     "name": "fix",
+     "value": "حلّل ثم اختزل"
+    }
+   ],
+   "voice_ar": "هَلْ صِفْرٌ عَلَى صِفْرٍ يُسَاوِي صِفْرًا؟ لِنَرَ.",
+   "voice_en": "Does zero over zero equal zero? Let's see.",
+   "caption_ar": "هل 0/0 يساوي 0؟",
+   "caption_en": "Does 0/0 equal 0?",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-110"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "كثير الحدود || حده الأعلى درجة || الناطقة || حاصل الحدين الأعلى درجة"
+     },
+     {
+      "name": "accent",
+      "value": "حده الأعلى درجة"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "عِنْدَ مَا لَا نِهَايَةٍ، كَثِيرُ الحُدُودِ يَتَصَرَّفُ كَحَدِّهِ الأَعْلَى دَرَجَةً. وَالدَّالَّةُ النَّاطِقَةُ تَتَصَرَّفُ كَحَاصِلِ قِسْمَةِ الحَدَّيْنِ الأَعْلَى دَرَجَةً.",
+    "voice_en": "At infinity, a polynomial behaves like its leading term. A rational function behaves like the quotient of the two leading terms.",
+    "caption_ar": "عند ±∞: الحد الأعلى درجة",
+    "caption_en": "At ±∞: the leading term",
+    "source_ids": [
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\lim_{x \\to 3} \\frac{x^2-9}{x-3}"
+     },
+     {
+      "name": "to",
+      "value": "\\frac{3^2-9}{3-3} = \\frac{0}{0}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{0}{0}"
+     }
+    ],
+    "voice_ar": "لِنُجَرِّبْ خُطْوَةً خُطْوَةً: نَحْسُبُ نِهَايَةَ إِكْس تَرْبِيعٍ نَاقِصِ تِسْعَةٍ عَلَى إِكْس نَاقِصِ ثَلَاثَةٍ، عِنْدَمَا يَؤُولُ إِكْس إِلَى ثَلَاثَةٍ.",
+    "voice_en": "Let's try it step by step: compute the limit of (x squared minus nine) over (x minus three) as x tends to three.",
+    "caption_ar": "مثال: النهاية عند 3",
+    "caption_en": "Example: the limit at 3",
+    "source_ids": [
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-04"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "التعويض يعطي 0/0 || حالة عدم تعيين"
+     },
+     {
+      "name": "accent",
+      "value": "حالة عدم تعيين"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "التَّعْوِيضُ يُعْطِي صِفْرًا عَلَى صِفْرٍ. هَذِهِ حَالَةُ عَدَمِ تَعْيِينٍ. لَا نَسْتَنْتِجُ صِفْرًا وَلَا مَا لَا نِهَايَةَ.",
+    "voice_en": "Plugging in gives zero over zero. This is an indeterminate case. We do not conclude zero or infinity.",
+    "caption_ar": "0/0: حالة عدم تعيين",
+    "caption_en": "0/0: indeterminate",
+    "source_ids": [
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-04",
+     "v2/brain/misconceptions/math.json#MC-MATH-110"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\frac{x^2-9}{x-3}"
+     },
+     {
+      "name": "to",
+      "value": "\\frac{(x-3)(x+3)}{x-3}"
+     },
+     {
+      "name": "accent",
+      "value": "(x-3)(x+3)"
+     }
+    ],
+    "voice_ar": "الحَلُّ: نُحَلِّلُ بِإِخْرَاجِ العَامِلِ. إِكْس تَرْبِيعٌ نَاقِصُ تِسْعَةٍ يُسَاوِي إِكْس نَاقِصُ ثَلَاثَةٍ فِي إِكْس زَائِدُ ثَلَاثَةٍ.",
+    "voice_en": "The fix: factor out the factor. x squared minus nine equals (x minus three) times (x plus three).",
+    "caption_ar": "نحلل البسط",
+    "caption_en": "Factor the numerator",
+    "source_ids": [
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-04"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\frac{(x-3)(x+3)}{x-3}"
+     },
+     {
+      "name": "cancel",
+      "value": "x-3 || x-3"
+     },
+     {
+      "name": "result",
+      "value": "x+3"
+     }
+    ],
+    "voice_ar": "نَخْتَزِلُ العَامِلَ إِكْس نَاقِصَ ثَلَاثَةٍ. يَبْقَى إِكْس زَائِدُ ثَلَاثَةٍ، مِنْ أَجْلِ إِكْس يُخَالِفُ ثَلَاثَةً.",
+    "voice_en": "We simplify the factor x minus three. What remains is x plus three, for x different from three.",
+    "caption_ar": "نختزل فيبقى x + 3",
+    "caption_en": "Simplify, leaving x + 3",
+    "source_ids": [
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-04"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "x + 3 → 6 || النهاية = 6"
+     },
+     {
+      "name": "accent",
+      "value": "النهاية = 6"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "إِكْس زَائِدُ ثَلَاثَةٍ تَؤُولُ إِلَى سِتَّةٍ. إِذَنِ النِّهَايَةُ تُسَاوِي سِتَّةً، وَلَيْسَتْ صِفْرًا وَلَا مَا لَا نِهَايَةَ.",
+    "voice_en": "x plus three tends to six. So the limit equals six, not zero and not infinity.",
+    "caption_ar": "الجواب: 6",
+    "caption_en": "Answer: 6",
+    "source_ids": [
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "عند ±∞ نأخذ الحد الثابت"
+     },
+     {
+      "name": "right",
+      "value": "عند ±∞ نأخذ الحد الأعلى درجة"
+     },
+     {
+      "name": "cross_out",
+      "value": "الحد الثابت"
+     },
+     {
+      "name": "fix",
+      "value": "الحد الأعلى درجة"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: أَنْ نَأْخُذَ الحَدَّ الثَّابِتَ أَوْ حَدًّا أَدْنَى دَرَجَةً. الصَّحِيحُ: نَأْخُذُ الحَدَّ الأَعْلَى دَرَجَةً.",
+    "voice_en": "A classic trap: taking the constant or a lower-degree term. The right way: take the leading term.",
+    "caption_ar": "فخ: حد خاطئ عند اللانهاية",
+    "caption_en": "Trap: wrong term at infinity",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-109"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "±∞: الحد الأعلى درجة || 0/0: حلّل ثم اختزل"
+     },
+     {
+      "name": "accent",
+      "value": "0/0: حلّل ثم اختزل"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "لِنَتَذَكَّرْ: عِنْدَ مَا لَا نِهَايَةٍ، الحَدُّ الأَعْلَى دَرَجَةً. وَفِي صِفْرٍ عَلَى صِفْرٍ، حَلِّلُوا ثُمَّ اخْتَزِلُوا.",
+    "voice_en": "Let's remember: at infinity, the leading term. In zero over zero, factor and then simplify.",
+    "caption_ar": "حلّل ثم اختزل",
+    "caption_en": "Factor, then simplify",
+    "source_ids": [
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-04"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا 3 أسئلة في تطبيق فهمت"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا 3 أسئلة",
+   "caption_en": "Try 3 questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/brain/math_ch03.json#skill_cards/M-LIM-04",
+   "v2/brain/misconceptions/math.json#MC-MATH-109",
+   "v2/brain/misconceptions/math.json#MC-MATH-110"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "x^2 - 9 factors as (x-3)(x+3)",
+    "lhs": "x**2 - 9",
+    "rhs": "(x-3)*(x+3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The fraction equals x+3 for x different from 3",
+    "lhs": "(x**2 - 9)/(x - 3)",
+    "rhs": "x + 3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The limit of (x^2-9)/(x-3) at 3 is 6",
+    "lhs": "limit((x**2 - 9)/(x - 3), x, 3)",
+    "rhs": "6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong conclusion that the limit is 0 is false",
+    "lhs": "limit((x**2 - 9)/(x - 3), x, 3)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Plugging x=3 into the numerator gives 0",
+    "lhs": "3**2 - 9",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Plugging x=3 into the denominator gives 0",
+    "lhs": "3 - 3",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "No worked example of a limit at infinity is in the pack, so none is shown; only the rule is stated.",
+   "The bac-index count (25 questions, M-LIM-04) was left out to keep the video within its length and focused."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 142,
+  "est_seconds": 62,
+  "declared_seconds": 68,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "x^2 - 9 factors as (x-3)(x+3)",
+    "lhs": "x**2 - 9",
+    "rhs": "(x-3)*(x+3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "x**2 - 9",
+     "rhs": "(x - 3)*(x + 3)"
+    }
+   },
+   {
+    "claim_en": "The fraction equals x+3 for x different from 3",
+    "lhs": "(x**2 - 9)/(x - 3)",
+    "rhs": "x + 3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(x**2 - 9)/(x - 3)",
+     "rhs": "x + 3"
+    }
+   },
+   {
+    "claim_en": "The limit of (x^2-9)/(x-3) at 3 is 6",
+    "lhs": "limit((x**2 - 9)/(x - 3), x, 3)",
+    "rhs": "6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "6",
+     "rhs": "6"
+    }
+   },
+   {
+    "claim_en": "The wrong conclusion that the limit is 0 is false",
+    "lhs": "limit((x**2 - 9)/(x - 3), x, 3)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 6)",
+     "lhs": "6",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "Plugging x=3 into the numerator gives 0",
+    "lhs": "3**2 - 9",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "Plugging x=3 into the denominator gives 0",
+    "lhs": "3 - 3",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2646,
+  "output_tokens": 13595,
+  "output_tokens_details": {
+   "thinking_tokens": 9420
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.071273,
+ "batch_price": true
+}

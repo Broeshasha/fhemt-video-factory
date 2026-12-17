@@ -1,0 +1,561 @@
+{
+ "id": "KEY-3004-M-INT-10",
+ "job": {
+  "id": "KEY-3004-M-INT-10",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch06",
+  "module": "3004",
+  "chapter": "chapter_06",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-INT-10",
+  "bac_count": 0,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "الحجم الدوراني: لا تنسوا المربع",
+   "en": "Volume of revolution: do not forget the square"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "V = ∫₀¹ π eˣ dx"
+    },
+    {
+     "name": "right",
+     "value": "V = ∫₀¹ π (eˣ)² dx"
+    },
+    {
+     "name": "cross_out",
+     "value": "π eˣ"
+    },
+    {
+     "name": "fix",
+     "value": "(eˣ)²"
+    }
+   ],
+   "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ فِي الحَجْمِ الدَّوَرَانِيِّ: نِسْيَانُ المُرَبَّعِ.",
+   "voice_en": "A classic trap in volume of revolution: forgetting the square.",
+   "caption_ar": "فخ كلاسيكي: نسيان المربع",
+   "caption_en": "A classic trap: forgetting the square",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-202"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3004/chapter_06/svg/fig_08_revolution.svg"
+     },
+     {
+      "name": "labels",
+      "value": "الحيز تحت المنحنى || محور الفواصل || قرص نصف قطره f(x)"
+     },
+     {
+      "name": "accent_label",
+      "value": "قرص نصف قطره f(x)"
+     }
+    ],
+    "voice_ar": "عِنْدَمَا يَدُورُ الحَيِّزُ تَحْتَ المُنْحَنَى حَوْلَ مِحْوَرِ الفَوَاصِلِ، يَنْتُجُ مُجَسَّمٌ.",
+    "voice_en": "When the region under the curve turns around the x-axis, a solid is produced.",
+    "caption_ar": "الدوران حول محور الفواصل",
+    "caption_en": "Turning around the x-axis",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-10",
+     "v2/out/3004/chapter_06/svg/fig_08_revolution.svg"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\pi r^2"
+     },
+     {
+      "name": "to",
+      "value": "\\pi [f(x)]^2"
+     },
+     {
+      "name": "accent",
+      "value": "[f(x)]^2"
+     }
+    ],
+    "voice_ar": "كُلُّ مَقْطَعٍ قُرْصٌ نِصْفُ قُطْرِهِ إِفْ إِكْس، وَمِسَاحَتُهُ بِي فِي مُرَبَّعِ إِفْ إِكْس.",
+    "voice_en": "Each cross-section is a disc of radius f(x), and its area is pi times f(x) squared.",
+    "caption_ar": "مساحة القرص تعطي الحجم",
+    "caption_en": "The disc area gives the volume",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-202",
+     "v2/brain/math_ch06.json#skill_cards/M-INT-10"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.graph_draw",
+    "params": [
+     {
+      "name": "curve",
+      "value": "e^{x}"
+     },
+     {
+      "name": "x_min",
+      "value": "0"
+     },
+     {
+      "name": "x_max",
+      "value": "1"
+     },
+     {
+      "name": "marks",
+      "value": "y = e^{x} || [0;1]"
+     },
+     {
+      "name": "accent",
+      "value": "الحيز يدور حول محور الفواصل"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: الحَيِّزُ تَحْتَ المُنْحَنَى إِ أُسِّ إِكْس، عَلَى المَجَالِ مِنْ صِفْرٍ إِلَى وَاحِدٍ، يَدُورُ حَوْلَ مِحْوَرِ الفَوَاصِلِ.",
+    "voice_en": "Example: the region under the curve e to the x, on the interval from zero to one, turns around the x-axis.",
+    "caption_ar": "مثال: y = eˣ على [0;1]",
+    "caption_en": "Example: y = eˣ on [0;1]",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-10"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "V = \\int_0^1 \\pi (e^{x})^2 dx"
+     },
+     {
+      "name": "to",
+      "value": "V = \\pi \\int_0^1 e^{2x} dx"
+     },
+     {
+      "name": "accent",
+      "value": "e^{2x}"
+     }
+    ],
+    "voice_ar": "الحَجْمُ تَكَامُلُ بِي فِي مُرَبَّعِ إِ أُسِّ إِكْس. وَهَذَا يُسَاوِي بِي فِي تَكَامُلِ إِ أُسِّ اثْنَيْنِ إِكْس.",
+    "voice_en": "The volume is the integral of pi times the square of e to the x. This equals pi times the integral of e to the 2x.",
+    "caption_ar": "نربّع الدالة أولا",
+    "caption_en": "Square the function first",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-10"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "V = \\pi \\left[ \\frac{1}{2} e^{2x} \\right]_0^1"
+     },
+     {
+      "name": "term",
+      "value": "\\frac{1}{2}"
+     },
+     {
+      "name": "direction",
+      "value": "up"
+     },
+     {
+      "name": "result",
+      "value": "V = \\frac{\\pi}{2}(e^2 - 1)"
+     }
+    ],
+    "voice_ar": "نِصْفُ إِ أُسِّ اثْنَيْنِ إِكْس دَالَّةٌ أَصْلِيَّةٌ. فَالحَجْمُ بِي عَلَى اثْنَيْنِ فِي إِ تَرْبِيع نَاقِص وَاحِد، وَحْدَةَ حُجُومٍ.",
+    "voice_en": "Half of e to the 2x is a primitive. So the volume is pi over two times (e squared minus one), in volume units.",
+    "caption_ar": "V = π(e² − 1)/2",
+    "caption_en": "V = π(e² − 1)/2",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-10"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "V = π∫₀¹ eˣ dx = π(e − 1)"
+     },
+     {
+      "name": "right",
+      "value": "V = π∫₀¹ e^{2x} dx = π(e² − 1)/2"
+     },
+     {
+      "name": "cross_out",
+      "value": "π(e − 1)"
+     },
+     {
+      "name": "fix",
+      "value": "π(e² − 1)/2"
+     }
+    ],
+    "voice_ar": "الفَخُّ: نِسْيَانُ المُرَبَّعِ يُعْطِي بِي فِي إِ نَاقِص وَاحِد. هَذَا خَطَأٌ، فَالمُرَبَّعُ ضَرُورِيٌّ.",
+    "voice_en": "The trap: forgetting the square gives pi times (e minus one). This is wrong; the square is necessary.",
+    "caption_ar": "المربع ضروري",
+    "caption_en": "The square is necessary",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-202",
+     "v2/brain/math_ch06.json#skill_cards/M-INT-10"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2015 - جوان - رياضيات - التمرين 4"
+     },
+     {
+      "name": "question",
+      "value": "𝒮(m) مساحة الدائرة ذات المركز المبدأ O ونصف القطر m. 𝒜 = (2/9)(α³ + 6α) ua. عيّن القيمة المضبوطة للعدد m حتى يكون 𝒮(m) = 2𝒜."
+     }
+    ],
+    "voice_ar": "سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، جُوَان أَلْفَيْنِ وَخَمْسَةَ عَشَرَ. تَظْهَرُ فِيهِ مِسَاحَةُ دَائِرَةٍ.",
+    "voice_en": "A real question from the bac, June 2015. It involves the area of a circle.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "v2/out/3014/chapter_06/practice.json#p_10"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "𝒮(m) مساحة الدائرة ذات المركز المبدأ O ونصف القطر m"
+     },
+     {
+      "name": "circle",
+      "value": "مساحة الدائرة"
+     }
+    ],
+    "voice_ar": "لَاحِظُوا الكَلِمَاتِ الأَسَاسِيَّةَ: مِسَاحَةُ الدَّائِرَةِ، وَنِصْفُ القُطْرِ إِمْ.",
+    "voice_en": "Notice the key words: the area of the circle, and the radius m.",
+    "caption_ar": "الكلمات الأساسية",
+    "caption_en": "The key words",
+    "source_ids": [
+     "v2/out/3014/chapter_06/practice.json#p_10"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال 7أ"
+     },
+     {
+      "name": "points",
+      "value": "0.5"
+     }
+    ],
+    "voice_ar": "هَذَا الجُزْءُ، السُّؤَالُ سَبْعَةٌ أَلِفْ، عَلَامَتُهُ نِصْفُ نُقْطَةٍ.",
+    "voice_en": "This part, question 7.a, is worth half a point.",
+    "caption_ar": "نصف نقطة",
+    "caption_en": "Half a point",
+    "source_ids": [
+     "v2/out/3014/chapter_06/practice.json#p_10"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "S(m) = 2A"
+     },
+     {
+      "name": "to",
+      "value": "\\pi m^2 = \\frac{4}{9}(\\alpha^3 + 6\\alpha)"
+     },
+     {
+      "name": "accent",
+      "value": "\\pi m^2"
+     }
+    ],
+    "voice_ar": "نُسَاوِي المِسَاحَتَيْنِ: بِي إِمْ تَرْبِيع يُسَاوِي أَرْبَعَةً عَلَى تِسْعَةٍ فِي أَلْفَا مُكَعَّبٍ زَائِدِ سِتَّةِ أَلْفَا.",
+    "voice_en": "We equate the areas: pi m squared equals four over nine times (alpha cubed plus six alpha).",
+    "caption_ar": "نساوي المساحتين",
+    "caption_en": "Equate the two areas",
+    "source_ids": [
+     "v2/out/3014/chapter_06/practice.json#p_10"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\pi m^2 = \\frac{4}{9}(\\alpha^3 + 6\\alpha)"
+     },
+     {
+      "name": "term",
+      "value": "\\pi"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "m = \\frac{2}{3}\\sqrt{\\frac{\\alpha^3 + 6\\alpha}{\\pi}}"
+     }
+    ],
+    "voice_ar": "وَبِمَا أَنَّ إِمْ مُوجَبٌ: إِمْ يُسَاوِي ثُلُثَيْنِ فِي جَذْرِ أَلْفَا مُكَعَّبٍ زَائِدِ سِتَّةِ أَلْفَا عَلَى بِي.",
+    "voice_en": "Since m is positive: m equals two thirds times the square root of (alpha cubed plus six alpha) over pi.",
+    "caption_ar": "القيمة المضبوطة للعدد m",
+    "caption_en": "The exact value of m",
+    "source_ids": [
+     "v2/out/3014/chapter_06/practice.json#p_10"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "ربّعوا الدالة قبل التكامل"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "v2/brain/math_ch06.json#skill_cards/M-INT-10"
+   ]
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_06/source.json#chapter.title",
+   "v2/brain/math_ch06.json#skill_cards/M-INT-10",
+   "v2/brain/misconceptions/math.json#MC-MATH-202",
+   "v2/out/3014/chapter_06/practice.json#p_10",
+   "v2/out/3004/chapter_06/svg/fig_08_revolution.svg"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "(e^x)^2 = e^(2x)",
+    "lhs": "exp(x)**2",
+    "rhs": "exp(2*x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "A primitive of e^(2x) is (1/2)e^(2x)",
+    "lhs": "diff(exp(2*x)/2, x)",
+    "rhs": "exp(2*x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "pi[(1/2)e^2 - (1/2)e^0] = (pi/2)(e^2 - 1)",
+    "lhs": "pi*(exp(2)/2 - exp(0)/2)",
+    "rhs": "pi*(exp(2)-1)/2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong result pi(e - 1) (square forgotten) is NOT the right volume pi(e^2 - 1)/2",
+    "lhs": "pi*(E-1)",
+    "rhs": "pi*(exp(2)-1)/2",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2A = (4/9)(a^3 + 6a) when A = (2/9)(a^3 + 6a)",
+    "lhs": "2*(Rational(2,9)*(a**3+6*a))",
+    "rhs": "Rational(4,9)*(a**3+6*a)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "With m = (2/3)sqrt((a^3+6a)/pi), pi m^2 = (4/9)(a^3+6a)",
+    "lhs": "pi*(Rational(2,3)*sqrt((a**3+6*a)/pi))**2",
+    "rhs": "Rational(4,9)*(a**3+6*a)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac index for module 3004 has 0 scored questions using skill M-INT-10 (2008-2026), so no frequency claim is made.",
+   "The 2015 bac item is about the area of a disc, not a volume of revolution question; the video only links it through the disc area formula.",
+   "The wrong version pi(e - 1) is derived from the registry misconception MC-MATH-202 (forgetting the square); it is not written in the pack as such."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 7 bac_paper.exam_sheet.header 44 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 161,
+  "est_seconds": 70,
+  "declared_seconds": 82,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "(e^x)^2 = e^(2x)",
+    "lhs": "exp(x)**2",
+    "rhs": "exp(2*x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "exp(2*x)",
+     "rhs": "exp(2*x)"
+    }
+   },
+   {
+    "claim_en": "A primitive of e^(2x) is (1/2)e^(2x)",
+    "lhs": "diff(exp(2*x)/2, x)",
+    "rhs": "exp(2*x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "exp(2*x)",
+     "rhs": "exp(2*x)"
+    }
+   },
+   {
+    "claim_en": "pi[(1/2)e^2 - (1/2)e^0] = (pi/2)(e^2 - 1)",
+    "lhs": "pi*(exp(2)/2 - exp(0)/2)",
+    "rhs": "pi*(exp(2)-1)/2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "pi*(-1/2 + exp(2)/2)",
+     "rhs": "pi*(-1 + exp(2))/2"
+    }
+   },
+   {
+    "claim_en": "The wrong result pi(e - 1) (square forgotten) is NOT the right volume pi(e^2 - 1)/2",
+    "lhs": "pi*(E-1)",
+    "rhs": "pi*(exp(2)-1)/2",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 4.64)",
+     "lhs": "pi*(-1 + E)",
+     "rhs": "pi*(-1 + exp(2))/2"
+    }
+   },
+   {
+    "claim_en": "2A = (4/9)(a^3 + 6a) when A = (2/9)(a^3 + 6a)",
+    "lhs": "2*(Rational(2,9)*(a**3+6*a))",
+    "rhs": "Rational(4,9)*(a**3+6*a)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4*a**3/9 + 8*a/3",
+     "rhs": "4*a**3/9 + 8*a/3"
+    }
+   },
+   {
+    "claim_en": "With m = (2/3)sqrt((a^3+6a)/pi), pi m^2 = (4/9)(a^3+6a)",
+    "lhs": "pi*(Rational(2,3)*sqrt((a**3+6*a)/pi))**2",
+    "rhs": "Rational(4,9)*(a**3+6*a)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4*a**3/9 + 8*a/3",
+     "rhs": "4*a**3/9 + 8*a/3"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3964,
+  "output_tokens": 15370,
+  "output_tokens_details": {
+   "thinking_tokens": 9954
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.081466,
+ "batch_price": true
+}

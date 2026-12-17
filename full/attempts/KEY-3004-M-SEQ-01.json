@@ -1,0 +1,481 @@
+{
+ "id": "KEY-3004-M-SEQ-01",
+ "job": {
+  "id": "KEY-3004-M-SEQ-01",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch05",
+  "module": "3004",
+  "chapter": "chapter_05",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-SEQ-01",
+  "bac_count": 32,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "المتتاليات العددية: الحدود والتمثيل البياني",
+   "en": "Numerical sequences: terms and the graph"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "u₂ = (1/2)u₀ + 2"
+    },
+    {
+     "name": "right",
+     "value": "u₂ = (1/2)u₁ + 2"
+    },
+    {
+     "name": "cross_out",
+     "value": "u₀"
+    },
+    {
+     "name": "fix",
+     "value": "u₁"
+    }
+   ],
+   "voice_ar": "هَلْ تَحْسُبُونَ الحَدَّ التَّالِيَ مِنَ الحَدِّ الصَّحِيحِ؟",
+   "voice_en": "Do you compute the next term from the right term?",
+   "caption_ar": "من أي حد نحسب؟",
+   "caption_en": "Which term do we compute from?",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-154"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "u_n = f(n)"
+     },
+     {
+      "name": "to",
+      "value": "u_{n+1} = f(u_n)"
+     },
+     {
+      "name": "accent",
+      "value": "f(u_n)"
+     }
+    ],
+    "voice_ar": "لِلْمُتَتَالِيَةِ طَرِيقَتَانِ: يُو إِنْ يُسَاوِي إِفْ إِنْ، فَنُعَوِّضُ إِنْ. أَوْ يُو إِنْ زَائِدُ وَاحِدٍ يُسَاوِي إِفْ يُو إِنْ.",
+    "voice_en": "A sequence has two ways: u_n = f(n), so we replace n. Or u_{n+1} = f(u_n).",
+    "caption_ar": "كل حد من سابقه",
+    "caption_en": "Each term from the previous one",
+    "source_ids": [
+     "v2/brain/math_ch05.json#skill_cards/M-SEQ-01",
+     "v2/brain/misconceptions/math.json#MC-MATH-154"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "u₀ = 1 و uₙ₊₁ = (1/2)uₙ + 2. احسب u₁ و u₂ وخمّن النهاية."
+     },
+     {
+      "name": "circle",
+      "value": "uₙ₊₁ = (1/2)uₙ + 2"
+     }
+    ],
+    "voice_ar": "لِنَأْخُذْ مِثَالًا: يُو صِفْر يُسَاوِي وَاحِدًا، وَيُو إِنْ زَائِدُ وَاحِدٍ يُسَاوِي نِصْفَ يُو إِنْ زَائِدَ اِثْنَيْنِ.",
+    "voice_en": "Let's take an example: u_0 = 1 and u_{n+1} = (1/2)u_n + 2.",
+    "caption_ar": "مثال: احسبوا u₁ وu₂",
+    "caption_en": "Example: compute u₁ and u₂",
+    "source_ids": [
+     "v2/brain/math_ch05.json#skill_cards/M-SEQ-01"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "u_1 = \\frac{1}{2}(1) + 2"
+     },
+     {
+      "name": "to",
+      "value": "u_1 = \\frac{5}{2}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{5}{2}"
+     }
+    ],
+    "voice_ar": "أَوَّلًا: نُعَوِّضُ يُو صِفْر بِوَاحِدٍ. نِصْفُ وَاحِدٍ زَائِدَ اِثْنَيْنِ يُسَاوِي خَمْسَةً عَلَى اِثْنَيْنِ.",
+    "voice_en": "First: replace u_0 by 1. Half of one plus two equals 5/2.",
+    "caption_ar": "الحد الأول",
+    "caption_en": "The first term",
+    "source_ids": [
+     "v2/brain/math_ch05.json#skill_cards/M-SEQ-01"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "u_2 = \\frac{1}{2}\\cdot\\frac{5}{2} + 2"
+     },
+     {
+      "name": "term",
+      "value": "\\frac{1}{2}\\cdot\\frac{5}{2}"
+     },
+     {
+      "name": "direction",
+      "value": "down"
+     },
+     {
+      "name": "result",
+      "value": "u_2 = \\frac{13}{4}"
+     }
+    ],
+    "voice_ar": "ثُمَّ يُو اِثْنَانِ: نُطَبِّقُ القَاعِدَةَ عَلَى يُو وَاحِدٍ، لَا عَلَى يُو صِفْرٍ. فَنَجِدُ ثَلَاثَةَ عَشَرَ عَلَى أَرْبَعَةٍ.",
+    "voice_en": "Then u_2: apply the rule to u_1, not to u_0. We get 13/4.",
+    "caption_ar": "طبّقوا القاعدة على الحد السابق",
+    "caption_en": "Apply the rule to the previous term",
+    "source_ids": [
+     "v2/brain/math_ch05.json#skill_cards/M-SEQ-01",
+     "v2/brain/misconceptions/math.json#MC-MATH-154"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.graph_draw",
+    "params": [
+     {
+      "name": "curve",
+      "value": "\\frac{1}{2}x + 2"
+     },
+     {
+      "name": "x_min",
+      "value": "0"
+     },
+     {
+      "name": "x_max",
+      "value": "6"
+     },
+     {
+      "name": "marks",
+      "value": "y = x || x = 4"
+     },
+     {
+      "name": "accent",
+      "value": "الحدود تصعد نحو 4"
+     }
+    ],
+    "voice_ar": "لِنَرَ المُنْحَنَى. نِصْفُ إِكْس زَائِدَ اِثْنَيْنِ يُسَاوِي إِكْس عِنْدَمَا إِكْس يُسَاوِي أَرْبَعَةً. الحُدُودُ تَصْعَدُ نَحْوَ أَرْبَعَةٍ.",
+    "voice_en": "Let's see the curve. (1/2)x + 2 = x when x = 4. The terms climb towards 4.",
+    "caption_ar": "النهاية المخمّنة 4",
+    "caption_en": "Conjectured limit 4",
+    "source_ids": [
+     "v2/brain/math_ch05.json#skill_cards/M-SEQ-01"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2008 (جوان) - علوم تجريبية - الموضوع 2 - التمرين 2"
+     },
+     {
+      "name": "question",
+      "value": "u₀ = 5/2 و uₙ₊₁ = (2/3)uₙ + 2. ضع تخمينا حول اتجاه تغير المتتالية (uₙ) وتقاربها."
+     }
+    ],
+    "voice_ar": "سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، دَوْرَةِ جُوَانْ سَنَةَ أَلْفَيْنِ وَثَمَانِيَةٍ. ضَعُوا تَخْمِينًا حَوْلَ اِتِّجَاهِ التَّغَيُّرِ وَالتَّقَارُبِ.",
+    "voice_en": "A real bac question, June 2008 session. Make a conjecture about the direction of variation and convergence.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "v2/out/3004/chapter_05/practice.json#p_01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\frac{2}{3}x + 2 = x"
+     },
+     {
+      "name": "to",
+      "value": "x = 6"
+     },
+     {
+      "name": "accent",
+      "value": "x = 6"
+     }
+    ],
+    "voice_ar": "الحُدُودُ تَصْعَدُ كَالسُّلَّمِ، فَالمُتَتَالِيَةُ مُتَزَايِدَةٌ. وَثُلُثَا إِكْس زَائِدَ اِثْنَيْنِ يُسَاوِي إِكْس يَعْنِي إِكْس يُسَاوِي سِتَّةً: مُتَقَارِبَةٌ نَحْوَ سِتَّةٍ.",
+    "voice_en": "The terms climb like a staircase, so the sequence is increasing. (2/3)x + 2 = x means x = 6: convergent to 6.",
+    "caption_ar": "متزايدة ومتقاربة نحو 6",
+    "caption_en": "Increasing and convergent to 6",
+    "source_ids": [
+     "v2/out/3004/chapter_05/practice.json#p_01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "تخمين اتجاه التغير والتقارب"
+     },
+     {
+      "name": "points",
+      "value": "0.5"
+     }
+    ],
+    "voice_ar": "هَذَا الجُزْءُ مِنَ السُّؤَالِ يُسَاوِي نِصْفَ نُقْطَةٍ، وَجَوَابُهُ تَخْمِينٌ بِلَا حِسَابِ الحُدُودِ.",
+    "voice_en": "This part of the question is worth half a point, and its answer is a conjecture without computing the terms.",
+    "caption_ar": "نصف نقطة",
+    "caption_en": "Half a point",
+    "source_ids": [
+     "v2/out/3004/chapter_05/practice.json#p_01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نستعمل y = −x"
+     },
+     {
+      "name": "right",
+      "value": "نستعمل y = x"
+     },
+     {
+      "name": "cross_out",
+      "value": "y = −x"
+     },
+     {
+      "name": "fix",
+      "value": "y = x"
+     }
+    ],
+    "voice_ar": "اِنْتَبِهُوا عَلَى الرَّسْمِ: نَسْتَعْمِلُ المُسْتَقِيمَ إِيغْرِيك يُسَاوِي إِكْس، لَا إِيغْرِيك يُسَاوِي نَاقِص إِكْس.",
+    "voice_en": "Careful on the graph: use the line y = x, not y = −x.",
+    "caption_ar": "فخ كلاسيكي في الرسم",
+    "caption_en": "A classic trap on the graph",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-155"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/brain/math_ch05.json#skill_cards/M-SEQ-01",
+   "v2/brain/misconceptions/math.json#MC-MATH-154",
+   "v2/brain/misconceptions/math.json#MC-MATH-155",
+   "v2/out/3004/chapter_05/practice.json#p_01"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "u1 = (1/2)(1) + 2 = 5/2",
+    "lhs": "Rational(1,2)*1 + 2",
+    "rhs": "Rational(5,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "u2 = (1/2)(5/2) + 2 = 13/4",
+    "lhs": "Rational(1,2)*Rational(5,2) + 2",
+    "rhs": "Rational(13,4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version: using u0 instead of u1 gives (1/2)(1) + 2, which is NOT u2 = 13/4",
+    "lhs": "Rational(1,2)*1 + 2",
+    "rhs": "Rational(13,4)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(1/2)x + 2 = x rearranges to 2 - x/2 = 0 (same as x = 4 solution check): at x = 4, (1/2)*4 + 2 = 4",
+    "lhs": "Rational(1,2)*4 + 2",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(2/3)x + 2 = x gives x = 6: (2/3)*6 + 2 = 6",
+    "lhs": "Rational(2,3)*6 + 2",
+    "rhs": "6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count (32 scored questions, 13 years) was left out of this video to keep it short.",
+   "The hook example u2 = (1/2)u0 + 2 is an illustration of the registry mistake MC-MATH-154 (wrong term used), built on the pack's own worked example; no data on how many students make it."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 6 bac_paper.exam_sheet.header 61 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 152,
+  "est_seconds": 66,
+  "declared_seconds": 71,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "u1 = (1/2)(1) + 2 = 5/2",
+    "lhs": "Rational(1,2)*1 + 2",
+    "rhs": "Rational(5,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5/2",
+     "rhs": "5/2"
+    }
+   },
+   {
+    "claim_en": "u2 = (1/2)(5/2) + 2 = 13/4",
+    "lhs": "Rational(1,2)*Rational(5,2) + 2",
+    "rhs": "Rational(13,4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "13/4",
+     "rhs": "13/4"
+    }
+   },
+   {
+    "claim_en": "Wrong version: using u0 instead of u1 gives (1/2)(1) + 2, which is NOT u2 = 13/4",
+    "lhs": "Rational(1,2)*1 + 2",
+    "rhs": "Rational(13,4)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0.75)",
+     "lhs": "5/2",
+     "rhs": "13/4"
+    }
+   },
+   {
+    "claim_en": "(1/2)x + 2 = x rearranges to 2 - x/2 = 0 (same as x = 4 solution check): at x = 4, (1/2)*4 + 2 = 4",
+    "lhs": "Rational(1,2)*4 + 2",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4",
+     "rhs": "4"
+    }
+   },
+   {
+    "claim_en": "(2/3)x + 2 = x gives x = 6: (2/3)*6 + 2 = 6",
+    "lhs": "Rational(2,3)*6 + 2",
+    "rhs": "6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "6",
+     "rhs": "6"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3930,
+  "output_tokens": 16489,
+  "output_tokens_details": {
+   "thinking_tokens": 11898
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.087027,
+ "batch_price": true,
+ "fails": []
+}

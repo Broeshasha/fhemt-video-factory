@@ -1,0 +1,661 @@
+{
+ "id": "KEY-3004-M-DER-01",
+ "job": {
+  "id": "KEY-3004-M-DER-01",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch01",
+  "module": "3004",
+  "chapter": "chapter_01",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-DER-01",
+  "bac_count": 5,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "العدد المشتق: الاستمرار وحده لا يكفي",
+   "en": "The derivative number: continuity alone is not enough"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "كل دالة مستمرة تقبل الاشتقاق"
+    },
+    {
+     "name": "right",
+     "value": "قابلة للاشتقاق إذن مستمرة، والعكس خطأ"
+    },
+    {
+     "name": "cross_out",
+     "value": "تقبل الاشتقاق"
+    },
+    {
+     "name": "fix",
+     "value": "والعكس خطأ"
+    }
+   ],
+   "voice_ar": "هَلْ كُلُّ دَالَّةٍ مُسْتَمِرَّةٍ تَقْبَلُ الِاشْتِقَاقَ؟ لَا!",
+   "voice_en": "Is every continuous function differentiable? No!",
+   "caption_ar": "هل الاستمرار يكفي للاشتقاق؟",
+   "caption_en": "Is continuity enough for differentiability?",
+   "source_ids": [
+    "v2/brain/math_ch01.json#skill_cards/M-DER-01",
+    "v2/brain/misconceptions/math.json#MC-MATH-075"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\frac{f(a+h)-f(a)}{h}"
+     },
+     {
+      "name": "to",
+      "value": "f'(a)"
+     },
+     {
+      "name": "accent",
+      "value": "f'(a)"
+     }
+    ],
+    "voice_ar": "نَحْسُبُ نِهَايَةَ المُعَدَّلِ عِنْدَمَا يَقْتَرِبُ آشْ مِنْ صِفْرٍ. إِنْ كَانَتْ عَدَدًا حَقِيقِيًّا فَهِيَ العَدَدُ المُشْتَقُّ.",
+    "voice_en": "We compute the limit of the rate as h approaches zero. If it is a real number, it is the derivative number.",
+    "caption_ar": "نهاية المعدل = العدد المشتق",
+    "caption_en": "Limit of the rate = derivative number",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-DER-01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.graph_draw",
+    "params": [
+     {
+      "name": "curve",
+      "value": "|x|"
+     },
+     {
+      "name": "x_min",
+      "value": "-2"
+     },
+     {
+      "name": "x_max",
+      "value": "2"
+     },
+     {
+      "name": "marks",
+      "value": "مستمرة عند 0"
+     },
+     {
+      "name": "accent",
+      "value": "غير قابلة للاشتقاق عند 0"
+     }
+    ],
+    "voice_ar": "لِنَرَ مِثَالًا: القِيمَةُ المُطْلَقَةُ عِنْدَ صِفْرٍ. مُتَّصِلَةٌ، لَكِنَّهَا لَا تَقْبَلُ الِاشْتِقَاقَ هُنَاكَ.",
+    "voice_en": "Let's see an example: the absolute value at zero. It is continuous, yet not differentiable there.",
+    "caption_ar": "مستمرة لكن غير قابلة للاشتقاق",
+    "caption_en": "Continuous but not differentiable",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-075",
+     "v2/brain/math_ch01.json#skill_cards/M-DER-01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "f(x) = |x| + 4/(x + 1) ، هل f تقبل الاشتقاق عند 0؟"
+     },
+     {
+      "name": "circle",
+      "value": "تقبل الاشتقاق عند 0"
+     }
+    ],
+    "voice_ar": "لِنَدْرُسْ: إِفْ مِنْ إِكْس تُسَاوِي القِيمَةُ المُطْلَقَةُ لِإِكْس زَائِدَ أَرْبَعَةٍ عَلَى إِكْس زَائِدَ وَاحِدٍ. هَلْ تَقْبَلُ الِاشْتِقَاقَ عِنْدَ صِفْرٍ؟",
+    "voice_en": "Let's study: f(x) equals the absolute value of x plus four over x plus one. Is it differentiable at zero?",
+    "caption_ar": "هل f تقبل الاشتقاق عند 0؟",
+    "caption_en": "Is f differentiable at 0?",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-DER-01"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\frac{f(h)-f(0)}{h}"
+     },
+     {
+      "name": "to",
+      "value": "\\frac{|h|}{h}-\\frac{4}{h+1}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{|h|}{h}"
+     }
+    ],
+    "voice_ar": "المُعَدَّلُ: القِيمَةُ المُطْلَقَةُ لِآشْ عَلَى آشْ، نَاقِصَ أَرْبَعَةٍ عَلَى آشْ زَائِدَ وَاحِدٍ.",
+    "voice_en": "The rate: absolute value of h over h, minus four over h plus one.",
+    "caption_ar": "نكتب المعدل",
+    "caption_en": "We write the rate",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-DER-01"
+    ]
+   },
+   {
+    "seconds": 4,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "1 - 4"
+     },
+     {
+      "name": "term",
+      "value": "4"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "-3"
+     }
+    ],
+    "voice_ar": "مِنَ اليَمِينِ: وَاحِدٌ نَاقِصَ أَرْبَعَةٍ، يُسَاوِي سَالِبَ ثَلَاثَةٍ.",
+    "voice_en": "From the right: one minus four equals minus three.",
+    "caption_ar": "من اليمين: -3",
+    "caption_en": "From the right: -3",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-DER-01"
+    ]
+   },
+   {
+    "seconds": 4,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "-1 - 4"
+     },
+     {
+      "name": "to",
+      "value": "-5"
+     },
+     {
+      "name": "accent",
+      "value": "-5"
+     }
+    ],
+    "voice_ar": "وَمِنَ اليَسَارِ: سَالِبُ وَاحِدٍ نَاقِصَ أَرْبَعَةٍ، يُسَاوِي سَالِبَ خَمْسَةٍ.",
+    "voice_en": "And from the left: minus one minus four equals minus five.",
+    "caption_ar": "من اليسار: -5",
+    "caption_en": "From the left: -5",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-DER-01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نأخذ متوسط النهايتين"
+     },
+     {
+      "name": "right",
+      "value": "-3 ≠ -5 : غير قابلة للاشتقاق"
+     },
+     {
+      "name": "cross_out",
+      "value": "متوسط النهايتين"
+     },
+     {
+      "name": "fix",
+      "value": "غير قابلة للاشتقاق"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: أَخْذُ مُتَوَسِّطِ النِّهَايَتَيْنِ. لَكِنَّ سَالِبَ ثَلَاثَةٍ لَا يُسَاوِي سَالِبَ خَمْسَةٍ، فَالدَّالَّةُ لَا تَقْبَلُ الِاشْتِقَاقَ، وَالنُّقْطَةُ زَاوِيَةٌ.",
+    "voice_en": "A classic trap: averaging the two limits. But minus three is not equal to minus five, so the function is not differentiable, and the point is a corner point.",
+    "caption_ar": "نهايتان مختلفتان: نقطة زاوية",
+    "caption_en": "Two different limits: corner point",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-074",
+     "v2/brain/math_ch01.json#skill_cards/M-DER-01"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "بكالوريا 2010 - جوان - رياضيات - التمرين 4"
+     },
+     {
+      "name": "question",
+      "value": "f(x) = x³/(eˣ − 1) ، x ≠ 0 و f(0) = 0. بيّن أن الدالة f تقبل الاشتقاق عند x₀ = 0 ، اكتب معادلة لـ(T) مماس (C_f) عند المبدأ O."
+     }
+    ],
+    "voice_ar": "سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، دَوْرَةِ جُوَانَ أَلْفَيْنِ وَعَشْرَةٍ، التَّمْرِينِ الرَّابِعِ.",
+    "voice_en": "A real question from the bac, June session 2010, exercise 4.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "v2/out/3014/chapter_01/practice.json#p_06"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\frac{x^{2}}{e^{x}-1}"
+     },
+     {
+      "name": "to",
+      "value": "x \\times \\frac{x}{e^{x}-1}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{x}{e^{x}-1}"
+     }
+    ],
+    "voice_ar": "المُعَدَّلُ يُسَاوِي إِكْس ضَرْبَ إِكْس عَلَى إِ أُسْ إِكْس نَاقِصَ وَاحِدٍ، وَنِهَايَتُهُ عِنْدَ صِفْرٍ: صِفْرٌ ضَرْبَ وَاحِدٍ.",
+    "voice_en": "The rate equals x times x over e to the x minus one, and its limit at zero is zero times one.",
+    "caption_ar": "النهاية: 0 × 1 = 0",
+    "caption_en": "Limit: 0 × 1 = 0",
+    "source_ids": [
+     "v2/out/3014/chapter_01/practice.json#p_06"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "الجزء الثاني، السؤال 1"
+     },
+     {
+      "name": "points",
+      "value": "0.5"
+     }
+    ],
+    "voice_ar": "إِذَنْ إِفْ تَقْبَلُ الِاشْتِقَاقَ عِنْدَ صِفْرٍ، وَالعَدَدُ المُشْتَقُّ صِفْرٌ، وَمُعَادَلَةُ المُمَاسِّ: إِيغْرِيك يُسَاوِي صِفْرًا.",
+    "voice_en": "So f is differentiable at zero, the derivative number is zero, and the tangent equation is y equals zero.",
+    "caption_ar": "f′(0) = 0 و y = 0",
+    "caption_en": "f′(0) = 0 and y = 0",
+    "source_ids": [
+     "v2/out/3014/chapter_01/practice.json#p_06"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "5 أسئلة منقطة بين 2008 و2026"
+     },
+     {
+      "name": "circle",
+      "value": "5 أسئلة منقطة"
+     }
+    ],
+    "voice_ar": "فِي فِهْرِسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ: خَمْسَةُ أَسْئِلَةٍ مُنَقَّطَةٍ تَخُصُّ هَذِهِ المَهَارَةَ، بَيْنَ أَلْفَيْنِ وَثَمَانِيَةٍ وَأَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ.",
+    "voice_en": "In our index of real bac papers: five scored questions use this skill, between 2008 and 2026.",
+    "caption_ar": "5 أسئلة منقطة في فهرسنا",
+    "caption_en": "5 scored questions in our index",
+    "source_ids": [
+     "v2/brain/math/bac_steps.json#3004/count/M-DER-01"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_01/source.json#chapter.title",
+   "v2/brain/math_ch01.json#skill_cards/M-DER-01",
+   "v2/brain/misconceptions/math.json#MC-MATH-074",
+   "v2/brain/misconceptions/math.json#MC-MATH-075",
+   "v2/brain/math/bac_steps.json#3004/count/M-DER-01",
+   "v2/out/3014/chapter_01/practice.json#p_06"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Right-hand limit of the rate for the worked example is -3",
+    "lhs": "limit(1-4/(h+1),h,0)",
+    "rhs": "-3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Left-hand limit of the rate for the worked example is -5",
+    "lhs": "limit(-1-4/(h+1),h,0)",
+    "rhs": "-5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The two side limits -3 and -5 are different",
+    "lhs": "-3",
+    "rhs": "-5",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "For h>0 the rate equals 1 - 4/(h+1)",
+    "lhs": "(h+4/(h+1)-4)/h",
+    "rhs": "1-4/(h+1)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "For h<0 the rate equals -1 - 4/(h+1)",
+    "lhs": "(-h+4/(h+1)-4)/h",
+    "rhs": "-1-4/(h+1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "1 - 4 = -3",
+    "lhs": "1-4",
+    "rhs": "-3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "-1 - 4 = -5",
+    "lhs": "-1-4",
+    "rhs": "-5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "x^2/(e^x-1) = x * x/(e^x-1)",
+    "lhs": "x**2/(exp(x)-1)",
+    "rhs": "x*(x/(exp(x)-1))",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Limit of x/(e^x-1) at 0 is 1",
+    "lhs": "limit(x/(exp(x)-1),x,0)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Limit of x^2/(e^x-1) at 0 is 0",
+    "lhs": "limit(x**2/(exp(x)-1),x,0)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Tangent y = f'(0)(x-0)+f(0) = 0 with f'(0)=0, f(0)=0",
+    "lhs": "0*(x-0)+0",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "That the absolute value function is continuous at 0 is only implied by the pack ('differentiable implies continuous, converse false (|x| at 0)'); no explicit side limits of |x| are stated.",
+   "Reading of the letter h in Arabic ('آشْ') is not in the pronunciation file (French letter reading assumed)."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 8 bac_paper.exam_sheet.header 42 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 165,
+  "est_seconds": 72,
+  "declared_seconds": 76,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Right-hand limit of the rate for the worked example is -3",
+    "lhs": "limit(1-4/(h+1),h,0)",
+    "rhs": "-3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-3",
+     "rhs": "-3"
+    }
+   },
+   {
+    "claim_en": "Left-hand limit of the rate for the worked example is -5",
+    "lhs": "limit(-1-4/(h+1),h,0)",
+    "rhs": "-5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-5",
+     "rhs": "-5"
+    }
+   },
+   {
+    "claim_en": "The two side limits -3 and -5 are different",
+    "lhs": "-3",
+    "rhs": "-5",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 2)",
+     "lhs": "-3",
+     "rhs": "-5"
+    }
+   },
+   {
+    "claim_en": "For h>0 the rate equals 1 - 4/(h+1)",
+    "lhs": "(h+4/(h+1)-4)/h",
+    "rhs": "1-4/(h+1)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(h - 4 + 4/(h + 1))/h",
+     "rhs": "1 - 4/(h + 1)"
+    }
+   },
+   {
+    "claim_en": "For h<0 the rate equals -1 - 4/(h+1)",
+    "lhs": "(-h+4/(h+1)-4)/h",
+    "rhs": "-1-4/(h+1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(-h - 4 + 4/(h + 1))/h",
+     "rhs": "-1 - 4/(h + 1)"
+    }
+   },
+   {
+    "claim_en": "1 - 4 = -3",
+    "lhs": "1-4",
+    "rhs": "-3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-3",
+     "rhs": "-3"
+    }
+   },
+   {
+    "claim_en": "-1 - 4 = -5",
+    "lhs": "-1-4",
+    "rhs": "-5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-5",
+     "rhs": "-5"
+    }
+   },
+   {
+    "claim_en": "x^2/(e^x-1) = x * x/(e^x-1)",
+    "lhs": "x**2/(exp(x)-1)",
+    "rhs": "x*(x/(exp(x)-1))",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "x**2/(exp(x) - 1)",
+     "rhs": "x**2/(exp(x) - 1)"
+    }
+   },
+   {
+    "claim_en": "Limit of x/(e^x-1) at 0 is 1",
+    "lhs": "limit(x/(exp(x)-1),x,0)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "Limit of x^2/(e^x-1) at 0 is 0",
+    "lhs": "limit(x**2/(exp(x)-1),x,0)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "Tangent y = f'(0)(x-0)+f(0) = 0 with f'(0)=0, f(0)=0",
+    "lhs": "0*(x-0)+0",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4421,
+  "output_tokens": 20522,
+  "output_tokens_details": {
+   "thinking_tokens": 14822
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.107683,
+ "batch_price": true
+}

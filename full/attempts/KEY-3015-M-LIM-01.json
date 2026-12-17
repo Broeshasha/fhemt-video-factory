@@ -1,0 +1,550 @@
+{
+ "id": "KEY-3015-M-LIM-01",
+ "job": {
+  "id": "KEY-3015-M-LIM-01",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch03",
+  "module": "3015",
+  "chapter": "chapter_03",
+  "also_modules": [],
+  "skill": "M-LIM-01",
+  "bac_count": 6,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "المقارب العمودي في دقيقة",
+   "en": "The vertical asymptote in one minute"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\frac{4}{0^{+}}"
+    },
+    {
+     "name": "to",
+     "value": "+\\infty"
+    },
+    {
+     "name": "accent",
+     "value": "+\\infty"
+    }
+   ],
+   "voice_ar": "مَاذَا يُعْطِي أَرْبَعَةٌ عَلَى صِفْرٍ مِنَ اليَمِينِ؟ لِنَرَ.",
+   "voice_en": "What does four over zero from the right give? Let's see.",
+   "caption_ar": "ماذا يعطي 4 على 0⁺؟",
+   "caption_en": "What does 4 over 0⁺ give?",
+   "source_ids": [
+    "tm/brain/tm_ch03.json#skill_cards/M-LIM-01"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "math_motion.graph_draw",
+    "params": [
+     {
+      "name": "curve",
+      "value": "\\frac{x+3}{x-1}"
+     },
+     {
+      "name": "x_min",
+      "value": "-3"
+     },
+     {
+      "name": "x_max",
+      "value": "5"
+     },
+     {
+      "name": "marks",
+      "value": "x = 1"
+     },
+     {
+      "name": "accent",
+      "value": "مقارب عمودي"
+     }
+    ],
+    "voice_ar": "الفِكْرَةُ: عِنْدَ عَدَدٍ مُعَيَّنٍ نَدْرُسُ النِّهَايَةَ مِنَ اليَمِينِ، ثُمَّ مِنَ اليَسَارِ.",
+    "voice_en": "The idea: at a given number, we study the limit from the right, then from the left.",
+    "caption_ar": "نهاية من اليمين ومن اليسار",
+    "caption_en": "A limit from the right and from the left",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\frac{x+3}{x-1}"
+     },
+     {
+      "name": "to",
+      "value": "\\frac{4}{x-1}"
+     },
+     {
+      "name": "accent",
+      "value": "4"
+     }
+    ],
+    "voice_ar": "لِنَأْخُذْ إِفْ إِكْس يُسَاوِي إِكْس زَائِد ثَلَاثَةٍ عَلَى إِكْس نَاقِص وَاحِدٍ. البَسْطُ يَؤُولُ إِلَى أَرْبَعَةٍ.",
+    "voice_en": "Let's take f(x) = (x + 3)/(x − 1). The numerator tends to four.",
+    "caption_ar": "البسط يؤول إلى 4",
+    "caption_en": "The numerator tends to 4",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "x-1 \\to 0^{+}"
+     },
+     {
+      "name": "term",
+      "value": "0^{+}"
+     },
+     {
+      "name": "direction",
+      "value": "down"
+     },
+     {
+      "name": "result",
+      "value": "\\frac{4}{0^{+}} = +\\infty"
+     }
+    ],
+    "voice_ar": "إِكْس أَكْبَرُ مِنْ وَاحِدٍ: المَقَامُ يَؤُولُ إِلَى صِفْرٍ مِنَ اليَمِينِ، فَالنِّهَايَةُ زَائِدُ مَا لَا نِهَايَةَ.",
+    "voice_en": "x greater than one: the denominator tends to zero from the right, so the limit is plus infinity.",
+    "caption_ar": "من اليمين: +∞",
+    "caption_en": "From the right: +∞",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\frac{4}{0^{-}}"
+     },
+     {
+      "name": "to",
+      "value": "-\\infty"
+     },
+     {
+      "name": "accent",
+      "value": "-\\infty"
+     }
+    ],
+    "voice_ar": "وَإِذَا كَانَ إِكْس أَصْغَرَ مِنْ وَاحِدٍ، يَؤُولُ المَقَامُ إِلَى صِفْرٍ مِنَ اليَسَارِ، فَالنِّهَايَةُ نَاقِصُ مَا لَا نِهَايَةَ.",
+    "voice_en": "And if x is less than one, the denominator tends to zero from the left, so the limit is minus infinity.",
+    "caption_ar": "من اليسار: −∞",
+    "caption_en": "From the left: −∞",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "$\\frac{4}{0} = 0$"
+     },
+     {
+      "name": "right",
+      "value": "$\\frac{4}{0^{+}} = +\\infty$"
+     },
+     {
+      "name": "cross_out",
+      "value": "= 0"
+     },
+     {
+      "name": "fix",
+      "value": "+\\infty"
+     }
+    ],
+    "voice_ar": "فَخٌّ كِلَاسِيكِيٌّ: ظَنُّ أَنَّ أَرْبَعَةً عَلَى صِفْرٍ تُسَاوِي صِفْرًا. بَلِ النِّهَايَةُ غَيْرُ مُنْتَهِيَةٍ.",
+    "voice_en": "A classic trap: thinking four over zero equals zero. In fact the limit is infinite.",
+    "caption_ar": "فخ: العدد على صفر ليس صفرا",
+    "caption_en": "Trap: a number over zero is not zero",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-102"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "math_motion.graph_draw",
+    "params": [
+     {
+      "name": "curve",
+      "value": "\\frac{x+3}{x-1}"
+     },
+     {
+      "name": "x_min",
+      "value": "-3"
+     },
+     {
+      "name": "x_max",
+      "value": "5"
+     },
+     {
+      "name": "marks",
+      "value": "x = 1 || +\\infty || -\\infty"
+     },
+     {
+      "name": "accent",
+      "value": "المستقيم x = 1 مقارب عمودي"
+     }
+    ],
+    "voice_ar": "إِذَنِ النِّهَايَةُ غَيْرُ مُنْتَهِيَةٍ، وَالمُسْتَقِيمُ إِكْس يُسَاوِي وَاحِدًا مُقَارِبٌ عَمُودِيٌّ.",
+    "voice_en": "So the limit is infinite, and the line x = 1 is a vertical asymptote.",
+    "caption_ar": "x = 1 مقارب عمودي",
+    "caption_en": "x = 1 is a vertical asymptote",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2018 (جوان) · تقني رياضي · الموضوع الأول · التمرين 4"
+     },
+     {
+      "name": "question",
+      "value": "f(x) = $\\frac{x}{x-1}e^{-x}$ على $]-\\infty;1[$. احسب $\\lim_{x \\to 1, x<1} f(x)$ ثم فسر النتيجة بيانيا."
+     }
+    ],
+    "voice_ar": "سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، سَنَةَ أَلْفَيْنِ وَثَمَانِيَةَ عَشَرَ، دَوْرَةِ جُوَانَ، شُعْبَةِ التِّقْنِيِّ الرِّيَاضِيِّ.",
+    "voice_en": "A real bac question, year 2018, June session, Technical Maths stream.",
+    "caption_ar": "سؤال حقيقي من البكالوريا 2018",
+    "caption_en": "A real bac question from 2018",
+    "source_ids": [
+     "tm/out/3015/chapter_03/practice.json#tp_01"
+    ]
+   },
+   {
+    "seconds": 4,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "احسب $\\lim_{x \\to 1, x<1} f(x)$ ثم فسر النتيجة بيانيا"
+     },
+     {
+      "name": "circle",
+      "value": "فسر النتيجة بيانيا"
+     }
+    ],
+    "voice_ar": "لَاحِظُوا الكَلِمَاتِ المُهِمَّةِ: نِهَايَةٌ مِنَ اليَسَارِ، ثُمَّ تَفْسِيرٌ بَيَانِيٌّ.",
+    "voice_en": "Notice the key words: a limit from the left, then a graphical interpretation.",
+    "caption_ar": "نهاية ثم تفسير بياني",
+    "caption_en": "A limit, then a graphical interpretation",
+    "source_ids": [
+     "tm/out/3015/chapter_03/practice.json#tp_01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\frac{x}{x-1}e^{-x}"
+     },
+     {
+      "name": "to",
+      "value": "-\\infty"
+     },
+     {
+      "name": "accent",
+      "value": "-\\infty"
+     }
+    ],
+    "voice_ar": "العَامِلُ الأَوَّلُ يَؤُولُ إِلَى نَاقِصِ مَا لَا نِهَايَةَ، وَالأُسِّيَّةُ تَؤُولُ إِلَى عَدَدٍ مُوجَبٍ. إِذَنِ النِّهَايَةُ نَاقِصُ مَا لَا نِهَايَةَ.",
+    "voice_en": "The first factor tends to minus infinity, and the exponential tends to a positive number. So the limit is minus infinity.",
+    "caption_ar": "النهاية −∞ و x = 1 مقارب عمودي",
+    "caption_en": "The limit is −∞ and x = 1 is a vertical asymptote",
+    "source_ids": [
+     "tm/out/3015/chapter_03/practice.json#tp_01"
+    ]
+   },
+   {
+    "seconds": 4,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "النهاية والتفسير البياني"
+     },
+     {
+      "name": "points",
+      "value": "1.25"
+     }
+    ],
+    "voice_ar": "هَذَا الجُزْءُ بِعَلَامَةِ وَاحِدٍ فَاصِلٍ خَمْسَةٍ وَعِشْرِينَ.",
+    "voice_en": "This part is worth one point twenty-five.",
+    "caption_ar": "العلامة: 1,25",
+    "caption_en": "Marks: 1.25",
+    "source_ids": [
+     "tm/out/3015/chapter_03/practice.json#tp_01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "6 أسئلة منقطة في فهرسنا لأوراق البكالوريا الحقيقية (2018-2026)"
+     },
+     {
+      "name": "circle",
+      "value": "6 أسئلة منقطة"
+     }
+    ],
+    "voice_ar": "فِي فِهْرِسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ: سِتَّةُ أَسْئِلَةٍ مُنَقَّطَةٍ لِهَذِهِ المَهَارَةِ، مِنْ أَلْفَيْنِ وَثَمَانِيَةَ عَشَرَ إِلَى أَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ.",
+    "voice_en": "In our index of real bac papers: six scored questions for this skill, from 2018 to 2026.",
+    "caption_ar": "6 أسئلة منقطة (2018-2026)",
+    "caption_en": "6 scored questions (2018-2026)",
+    "source_ids": [
+     "tm/brain/math/bac_steps.json#3015/count/M-LIM-01"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة في فهمت"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3015/chapter_03/source.json#chapter.title",
+   "tm/brain/tm_ch03.json#skill_cards/M-LIM-01",
+   "tm/brain/misconceptions/math.json#MC-MATH-102",
+   "tm/brain/math/bac_steps.json#3015/count/M-LIM-01",
+   "tm/out/3015/chapter_03/practice.json#tp_01"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The numerator x + 3 tends to 4 as x tends to 1.",
+    "lhs": "limit(x + 3, x, 1)",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Right side, x = 1 + h with h > 0: h times f(x) tends to 4 > 0, so f(x) tends to +infinity.",
+    "lhs": "limit(h*(4 + h)/h, h, 0)",
+    "rhs": "4",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Left side, x = 1 - h with h > 0: h times f(x) tends to -4 < 0, so f(x) tends to -infinity.",
+    "lhs": "limit(h*(4 - h)/(-h), h, 0)",
+    "rhs": "-4",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong claim 4/0 = 0 is false: if 4/h tended to 0, h times 4/h would tend to 0, but it tends to 4.",
+    "lhs": "limit(h*(4/h), h, 0)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2018, left of 1, x = 1 - h with h > 0: h times f(x) tends to -e^(-1) < 0, so f(x) tends to -infinity.",
+    "lhs": "limit(h*((1 - h)/(-h))*exp(-(1 - h)), h, 0)",
+    "rhs": "-exp(-1)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The exponential factor e^(-x) tends to e^(-1), a positive number, as x tends to 1.",
+    "lhs": "limit(exp(-x), x, 1)",
+    "rhs": "exp(-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "No figure from the art library was used because the pack gives only file names, not their content.",
+   "The limit e^(-x) tends to +infinity at -infinity (bac answer) is only quoted from the pack and not shown in the video."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 7 bac_paper.exam_sheet.header 63 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 162,
+  "est_seconds": 70,
+  "declared_seconds": 78,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The numerator x + 3 tends to 4 as x tends to 1.",
+    "lhs": "limit(x + 3, x, 1)",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4",
+     "rhs": "4"
+    }
+   },
+   {
+    "claim_en": "Right side, x = 1 + h with h > 0: h times f(x) tends to 4 > 0, so f(x) tends to +infinity.",
+    "lhs": "limit(h*(4 + h)/h, h, 0)",
+    "rhs": "4",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4",
+     "rhs": "4"
+    }
+   },
+   {
+    "claim_en": "Left side, x = 1 - h with h > 0: h times f(x) tends to -4 < 0, so f(x) tends to -infinity.",
+    "lhs": "limit(h*(4 - h)/(-h), h, 0)",
+    "rhs": "-4",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-4",
+     "rhs": "-4"
+    }
+   },
+   {
+    "claim_en": "Wrong claim 4/0 = 0 is false: if 4/h tended to 0, h times 4/h would tend to 0, but it tends to 4.",
+    "lhs": "limit(h*(4/h), h, 0)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 4)",
+     "lhs": "4",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "Bac 2018, left of 1, x = 1 - h with h > 0: h times f(x) tends to -e^(-1) < 0, so f(x) tends to -infinity.",
+    "lhs": "limit(h*((1 - h)/(-h))*exp(-(1 - h)), h, 0)",
+    "rhs": "-exp(-1)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-exp(-1)",
+     "rhs": "-exp(-1)"
+    }
+   },
+   {
+    "claim_en": "The exponential factor e^(-x) tends to e^(-1), a positive number, as x tends to 1.",
+    "lhs": "limit(exp(-x), x, 1)",
+    "rhs": "exp(-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "exp(-1)",
+     "rhs": "exp(-1)"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4455,
+  "output_tokens": 18537,
+  "output_tokens_details": {
+   "thinking_tokens": 13313
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.097792,
+ "batch_price": true,
+ "fails": []
+}

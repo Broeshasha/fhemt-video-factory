@@ -1,0 +1,566 @@
+{
+ "id": "KEY-3015-M-DER-07",
+ "job": {
+  "id": "KEY-3015-M-DER-07",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch01",
+  "module": "3015",
+  "chapter": "chapter_01",
+  "also_modules": [],
+  "skill": "M-DER-07",
+  "bac_count": 6,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "نقطة الانعطاف: متى تكون؟",
+   "en": "Inflection point: when is it one?"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "f″(x₀) = 0 وحده يكفي"
+    },
+    {
+     "name": "right",
+     "value": "f″ تنعدم وتغيّر إشارتها"
+    },
+    {
+     "name": "cross_out",
+     "value": "وحده يكفي"
+    },
+    {
+     "name": "fix",
+     "value": "وتغيّر إشارتها"
+    }
+   ],
+   "voice_ar": "هَلْ يَكْفِي أَنْ تَنْعَدِمَ المُشْتَقَّةُ الثَّانِيَةُ لِنَحْصُلَ عَلَى نُقْطَةِ اِنْعِطَافٍ؟",
+   "voice_en": "Is it enough for the second derivative to vanish to get an inflection point?",
+   "caption_ar": "هل يكفي أن تنعدم f″؟",
+   "caption_en": "Is it enough for f″ to vanish?",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-094",
+    "tm/brain/tm_ch01.json#skill_cards/M-DER-07"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3015/chapter_01/svg/fig_13_inflection.svg"
+     },
+     {
+      "name": "labels",
+      "value": "نقطة الانعطاف || المماس يخترق المنحنى"
+     },
+     {
+      "name": "accent_label",
+      "value": "نقطة الانعطاف"
+     }
+    ],
+    "voice_ar": "نُقْطَةُ الاِنْعِطَافِ: يَخْتَرِقُ عِنْدَهَا المُنْحَنَى مُمَاسَّهُ. هُنَا تَنْعَدِمُ المُشْتَقَّةُ الثَّانِيَةُ وَتُغَيِّرُ إِشَارَتَهَا.",
+    "voice_en": "Inflection point: the curve crosses its tangent there. Here the second derivative vanishes and changes sign.",
+    "caption_ar": "المنحنى يخترق مماسه",
+    "caption_en": "The curve crosses its tangent",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-07",
+     "tm/out/3015/chapter_01/svg/fig_13_inflection.svg"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "x⁴ عند 0: f″(0) = 0 إذن انعطاف"
+     },
+     {
+      "name": "right",
+      "value": "x⁴ عند 0: إشارة f″ لا تتغيّر"
+     },
+     {
+      "name": "cross_out",
+      "value": "إذن انعطاف"
+     },
+     {
+      "name": "fix",
+      "value": "لا تتغيّر"
+     }
+    ],
+    "voice_ar": "اِنْتَبِهُوا، صِفْرُ المُشْتَقَّةِ الثَّانِيَةِ وَحْدَهُ لَا يَكْفِي. مَثَلًا، إِكْس أُسْ أَرْبَعَةٍ عِنْدَ صِفْرٍ: تَنْعَدِمُ الثَّانِيَةُ، وَلَا تَتَغَيَّرُ الإِشَارَةُ.",
+    "voice_en": "Careful, a zero of the second derivative alone is not enough. For example x to the power 4 at 0: the second derivative vanishes, but the sign does not change.",
+    "caption_ar": "الانعدام وحده لا يكفي",
+    "caption_en": "Vanishing alone is not enough",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-07",
+     "tm/brain/misconceptions/math.json#MC-MATH-094"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f(x) = x^{2} + 2x - 4x\\ln x"
+     },
+     {
+      "name": "to",
+      "value": "f''(x) = 2 - \\frac{4}{x} = \\frac{2(x-2)}{x}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{2(x-2)}{x}"
+     }
+    ],
+    "voice_ar": "لِنَأْخُذِ الدَّالَّةَ إِفْ: إِكْس تَرْبِيعٌ زَائِدُ اثْنَيْنِ إِكْس نَاقِصُ أَرْبَعَةِ إِكْس لُوغَارِيتْم إِكْس. نَشْتَقُّهَا مَرَّتَيْنِ.",
+    "voice_en": "Let's take the function f: x squared plus 2x minus 4x ln x. We differentiate it twice.",
+    "caption_ar": "نشتق مرتين",
+    "caption_en": "Differentiate twice",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-07"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "2 - \\frac{4}{x} = 0"
+     },
+     {
+      "name": "term",
+      "value": "\\frac{4}{x}"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "x = 2"
+     }
+    ],
+    "voice_ar": "المُشْتَقَّةُ الثَّانِيَةُ تَنْعَدِمُ عِنْدَ اثْنَيْنِ، وَتُغَيِّرُ إِشَارَتَهَا، عِلْمًا أَنَّ إِكْس أَكْبَرُ مِنْ صِفْرٍ.",
+    "voice_en": "The second derivative vanishes at 2 and changes sign, knowing that x is greater than 0.",
+    "caption_ar": "f″ تنعدم عند 2 وتغيّر إشارتها",
+    "caption_en": "f″ vanishes at 2 and changes sign",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-07"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f(2) = 4 + 4 - 8\\ln 2"
+     },
+     {
+      "name": "to",
+      "value": "f(2) = 8 - 8\\ln 2"
+     },
+     {
+      "name": "accent",
+      "value": "A(2 ; 8 - 8\\ln 2)"
+     }
+    ],
+    "voice_ar": "ثُمَّ نَحْسُبُ إِفْ لِاثْنَيْنِ: أَرْبَعَةٌ زَائِدُ أَرْبَعَةٍ نَاقِصُ ثَمَانِيَةِ لُوغَارِيتْم اثْنَيْنِ، أَيْ ثَمَانِيَةٌ نَاقِصُ ثَمَانِيَةِ لُوغَارِيتْم اثْنَيْنِ.",
+    "voice_en": "Then we compute f(2): 4 plus 4 minus 8 ln 2, that is 8 minus 8 ln 2.",
+    "caption_ar": "الترتيبة: f(2)",
+    "caption_en": "The ordinate: f(2)",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-07"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "ترتيبة النقطة: ننسى حساب f(x₀)"
+     },
+     {
+      "name": "right",
+      "value": "النقطة (x₀ ; f(x₀)): احسب f(x₀) في f"
+     },
+     {
+      "name": "cross_out",
+      "value": "ننسى حساب f(x₀)"
+     },
+     {
+      "name": "fix",
+      "value": "احسب f(x₀) في f"
+     }
+    ],
+    "voice_ar": "وَلَا تَنْسَوْا: النُّقْطَةُ هِيَ إِكْس صِفْرٌ وَإِفْ لِإِكْس صِفْرٍ. اِحْسِبُوا التَّرْتِيبَةَ فِي عِبَارَةِ إِفْ.",
+    "voice_en": "And don't forget: the point is x0 and f(x0). Compute the ordinate in the expression of f.",
+    "caption_ar": "احسبوا f(x₀) في f",
+    "caption_en": "Compute f(x₀) in f",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-096"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "بكالوريا 2021 - دورة جوان - تقني رياضي - التمرين 4"
+     },
+     {
+      "name": "question",
+      "value": "f(x) = x + 1 + (−x² − 2x + 3)e^{1−x} على [0;+∞[. بيّن أنّ (C) يقبل نقطة انعطاف وحيدة فاصلتها 1 + √6"
+     }
+    ],
+    "voice_ar": "وَهَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا لِسَنَةِ أَلْفَيْنِ وَوَاحِدٍ وَعِشْرِينَ، شُعْبَةُ التِّقْنِيِّ الرِّيَاضِيِّ. نُبَيِّنُ أَنَّ المُنْحَنَى يَقْبَلُ نُقْطَةَ اِنْعِطَافٍ وَحِيدَةً.",
+    "voice_en": "And this is a real bac question from 2021, Technical Maths stream. We show that the curve has a unique inflection point.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "tm/out/3015/chapter_01/practice.json#tp_09"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "f″(x) = (−x² + 2x + 5)e^{1−x} ، والعامل الأسي موجب دائما"
+     },
+     {
+      "name": "circle",
+      "value": "موجب دائما"
+     }
+    ],
+    "voice_ar": "نَجِدُ أَنَّ إِفْ ثَانِي جُدَاءُ كَثِيرِ حُدُودٍ فِي عَامِلٍ أُسِّيٍّ، وَالعَامِلُ الأُسِّيُّ مُوجَبٌ دَائِمًا.",
+    "voice_en": "We find that f″ is the product of a polynomial and an exponential factor, and the exponential factor is always positive.",
+    "caption_ar": "العامل الأسي موجب دائما",
+    "caption_en": "The exponential factor is always positive",
+    "source_ids": [
+     "tm/out/3015/chapter_01/practice.json#tp_09",
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-07"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "بيّن أن (C) يقبل نقطة انعطاف وحيدة"
+     },
+     {
+      "name": "points",
+      "value": "0.75"
+     }
+    ],
+    "voice_ar": "تَنْعَدِمُ عِنْدَ وَاحِدٍ زَائِدِ جَذْرِ سِتَّةٍ وَتُغَيِّرُ إِشَارَتَهَا مَرَّةً وَاحِدَةً، وَالسُّؤَالُ بِصِفْرٍ فَاصِلٍ خَمْسَةٍ وَسَبْعِينَ نُقْطَةً.",
+    "voice_en": "It vanishes at 1 plus root 6 and changes sign only once, and the question is worth 0.75 points.",
+    "caption_ar": "تنعدم وتغيّر الإشارة مرة واحدة",
+    "caption_en": "Vanishes and changes sign once",
+    "source_ids": [
+     "tm/out/3015/chapter_01/practice.json#tp_09"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3015/chapter_01/source.json#chapter.title",
+   "tm/brain/tm_ch01.json#skill_cards/M-DER-07",
+   "tm/brain/misconceptions/math.json#MC-MATH-094",
+   "tm/brain/misconceptions/math.json#MC-MATH-096",
+   "tm/out/3015/chapter_01/practice.json#tp_09",
+   "tm/out/3015/chapter_01/svg/fig_13_inflection.svg"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Second derivative of x^2 + 2x - 4x ln x is 2 - 4/x",
+    "lhs": "diff(x**2+2*x-4*x*log(x), x, 2)",
+    "rhs": "2-4/x",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "First derivative of x^2 + 2x - 4x ln x is 2x - 2 - 4 ln x",
+    "lhs": "diff(x**2+2*x-4*x*log(x), x)",
+    "rhs": "2*x-2-4*log(x)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2 - 4/x equals 2(x-2)/x",
+    "lhs": "2-4/x",
+    "rhs": "2*(x-2)/x",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "f'' vanishes at x = 2",
+    "lhs": "2-4/2",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "f(2) = 8 - 8 ln 2 for f(x) = x^2 + 2x - 4x ln x",
+    "lhs": "2**2+2*2-4*2*log(2)",
+    "rhs": "8-8*log(2)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "4 + 4 - 8 ln 2 = 8 - 8 ln 2",
+    "lhs": "4+4-8*log(2)",
+    "rhs": "8-8*log(2)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Second derivative of x^4 is 12x^2, which vanishes at 0 without changing sign",
+    "lhs": "diff(x**4, x, 2)",
+    "rhs": "12*x**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2021: second derivative of x + 1 + (-x^2 - 2x + 3)e^(1-x) is (-x^2 + 2x + 5)e^(1-x)",
+    "lhs": "diff(x+1+(-x**2-2*x+3)*exp(1-x), x, 2)",
+    "rhs": "(-x**2+2*x+5)*exp(1-x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "1 + sqrt(6) is a root of -x^2 + 2x + 5",
+    "lhs": "-(1+sqrt(6))**2+2*(1+sqrt(6))+5",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 1e-06
+   }
+  ],
+  "not_sourced": [
+   "The count of real bac questions using this skill (6 in our index) was left out of the voice to keep the video short.",
+   "Solving 2 - 4/x = 0 by sliding a term is only a visual aid; the pack only states that f″ vanishes at 2."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 7 bac_paper.exam_sheet.header 50 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 155,
+  "est_seconds": 67,
+  "declared_seconds": 71,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Second derivative of x^2 + 2x - 4x ln x is 2 - 4/x",
+    "lhs": "diff(x**2+2*x-4*x*log(x), x, 2)",
+    "rhs": "2-4/x",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2 - 4/x",
+     "rhs": "2 - 4/x"
+    }
+   },
+   {
+    "claim_en": "First derivative of x^2 + 2x - 4x ln x is 2x - 2 - 4 ln x",
+    "lhs": "diff(x**2+2*x-4*x*log(x), x)",
+    "rhs": "2*x-2-4*log(x)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*x - 4*log(x) - 2",
+     "rhs": "2*x - 4*log(x) - 2"
+    }
+   },
+   {
+    "claim_en": "2 - 4/x equals 2(x-2)/x",
+    "lhs": "2-4/x",
+    "rhs": "2*(x-2)/x",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2 - 4/x",
+     "rhs": "(2*x - 4)/x"
+    }
+   },
+   {
+    "claim_en": "f'' vanishes at x = 2",
+    "lhs": "2-4/2",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "f(2) = 8 - 8 ln 2 for f(x) = x^2 + 2x - 4x ln x",
+    "lhs": "2**2+2*2-4*2*log(2)",
+    "rhs": "8-8*log(2)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "8 - 8*log(2)",
+     "rhs": "8 - 8*log(2)"
+    }
+   },
+   {
+    "claim_en": "4 + 4 - 8 ln 2 = 8 - 8 ln 2",
+    "lhs": "4+4-8*log(2)",
+    "rhs": "8-8*log(2)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "8 - 8*log(2)",
+     "rhs": "8 - 8*log(2)"
+    }
+   },
+   {
+    "claim_en": "Second derivative of x^4 is 12x^2, which vanishes at 0 without changing sign",
+    "lhs": "diff(x**4, x, 2)",
+    "rhs": "12*x**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "12*x**2",
+     "rhs": "12*x**2"
+    }
+   },
+   {
+    "claim_en": "Bac 2021: second derivative of x + 1 + (-x^2 - 2x + 3)e^(1-x) is (-x^2 + 2x + 5)e^(1-x)",
+    "lhs": "diff(x+1+(-x**2-2*x+3)*exp(1-x), x, 2)",
+    "rhs": "(-x**2+2*x+5)*exp(1-x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(-x**2 + 2*x + 5)*exp(1 - x)",
+     "rhs": "(-x**2 + 2*x + 5)*exp(1 - x)"
+    }
+   },
+   {
+    "claim_en": "1 + sqrt(6) is a root of -x^2 + 2x + 5",
+    "lhs": "-(1+sqrt(6))**2+2*(1+sqrt(6))+5",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 1e-06,
+    "result": {
+     "ok": true,
+     "how": "tolerance 1e-06 (|diff| = 0)",
+     "lhs": "-(1 + sqrt(6))**2 + 2*sqrt(6) + 7",
+     "rhs": "0"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4491,
+  "output_tokens": 18162,
+  "output_tokens_details": {
+   "thinking_tokens": 12708
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.095953,
+ "batch_price": true
+}

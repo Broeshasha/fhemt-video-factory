@@ -1,0 +1,644 @@
+{
+ "id": "KEY-3004-M-EXP-08",
+ "job": {
+  "id": "KEY-3004-M-EXP-08",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch02",
+  "module": "3004",
+  "chapter": "chapter_02",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-EXP-08",
+  "bac_count": 0,
+  "styles": [
+   "wrong_right",
+   "kinetic",
+   "math_motion"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "ln و exp: كلٌّ منهما يلغي الأخرى",
+   "en": "ln and exp: each one undoes the other"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "wrong_right",
+   "kinetic",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "ln 1 = 1"
+    },
+    {
+     "name": "right",
+     "value": "ln 1 = 0"
+    },
+    {
+     "name": "cross_out",
+     "value": "= 1"
+    },
+    {
+     "name": "fix",
+     "value": "= 0"
+    }
+   ],
+   "voice_ar": "هَلْ لُوغَارِيتْم وَاحِدٍ يُسَاوِي وَاحِدًا؟ لِنَرَ مَعًا.",
+   "voice_en": "Is the logarithm of one equal to one? Let's see together.",
+   "caption_ar": "هل ln 1 = 1؟",
+   "caption_en": "Is ln 1 = 1?",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-033"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 4.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "ln || تلغي || exp"
+     },
+     {
+      "name": "accent",
+      "value": "تلغي"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: الدَّالَّةُ لُوغَارِيتْم تُلْغِي الدَّالَّةَ الأُسِّيَّةَ، وَالأُسِّيَّةُ تُلْغِي لُوغَارِيتْم.",
+    "voice_en": "Remember: the ln function undoes the exponential function, and the exponential undoes ln.",
+    "caption_ar": "ln و exp تلغي إحداهما الأخرى",
+    "caption_en": "ln and exp undo each other",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-08",
+     "v2/brain/misconceptions/math.json#MC-MATH-035"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "e^{\\ln 5}"
+     },
+     {
+      "name": "to",
+      "value": "5"
+     },
+     {
+      "name": "accent",
+      "value": "5"
+     }
+    ],
+    "voice_ar": "لَدَيْنَا إِ أُسْ لُوغَارِيتْم خَمْسَةٍ. الأُسِّيَّةُ تُلْغِي لُوغَارِيتْم، فَالنَّاتِجُ خَمْسَةٌ. وَهَذَا مِنْ أَجْلِ كُلِّ أَ مُوجَبٍ تَمَامًا.",
+    "voice_en": "We have e to the power ln 5. The exponential undoes ln, so the result is 5. This holds for every a strictly positive.",
+    "caption_ar": "e^{ln a} = a",
+    "caption_en": "e^{ln a} = a",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-08",
+     "v2/brain/misconceptions/math.json#MC-MATH-035"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\ln(e^{3})"
+     },
+     {
+      "name": "cancel",
+      "value": "\\ln || e"
+     },
+     {
+      "name": "result",
+      "value": "3"
+     }
+    ],
+    "voice_ar": "وَالآنَ لُوغَارِيتْم إِ أُسْ ثَلَاثَةٍ. لُوغَارِيتْم تُلْغِي الأُسِّيَّةَ، فَالنَّاتِجُ ثَلَاثَةٌ. وَبِوَجْهٍ عَامٍّ: لُوغَارِيتْم إِ أُسْ بِي يُسَاوِي بِي.",
+    "voice_en": "Now ln of e cubed. ln undoes the exponential, so the result is 3. In general: ln(e^b) = b.",
+    "caption_ar": "ln(eᵇ) = b",
+    "caption_en": "ln(e^b) = b",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-08",
+     "v2/brain/misconceptions/math.json#MC-MATH-035"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "ln 1 = 1 و ln e = 0"
+     },
+     {
+      "name": "right",
+      "value": "ln 1 = 0 و ln e = 1"
+     },
+     {
+      "name": "cross_out",
+      "value": "ln 1 = 1 و ln e = 0"
+     },
+     {
+      "name": "fix",
+      "value": "ln 1 = 0 و ln e = 1"
+     }
+    ],
+    "voice_ar": "اِنْتَبِهُوا إِلَى فَخٍّ كَلَاسِيكِيٍّ: خَلْطُ القِيَمِ. لُوغَارِيتْم وَاحِدٍ يُسَاوِي صِفْرًا، وَلُوغَارِيتْم إِ يُسَاوِي وَاحِدًا.",
+    "voice_en": "Watch out for a classic trap: mixing up the values. ln 1 equals zero, and ln e equals one.",
+    "caption_ar": "فخ كلاسيكي: خلط القيم",
+    "caption_en": "A classic trap: mixing up the values",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-033"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "e⁰ = 1 || e¹ = e"
+     },
+     {
+      "name": "accent",
+      "value": "e¹ = e"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "لِأَنَّ إِ أُسْ صِفْرٍ يُسَاوِي وَاحِدًا، وَإِ أُسْ وَاحِدٍ يُسَاوِي إِ. فَلْنَفْهَمْ وَلَا نَحْفَظْ فَقَطْ.",
+    "voice_en": "Because e to the zero equals one, and e to the one equals e. Let's understand, not only memorise.",
+    "caption_ar": "السبب: e⁰ = 1 و e¹ = e",
+    "caption_en": "The reason: e⁰ = 1 and e¹ = e",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-033"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "A = e^{\\ln 5} + \\ln(e^{3}) - \\ln 1"
+     },
+     {
+      "name": "to",
+      "value": "A = 5 + 3 - 0"
+     },
+     {
+      "name": "accent",
+      "value": "5 + 3 - 0"
+     }
+    ],
+    "voice_ar": "لِنَحْسِبْ أَ: إِ أُسْ لُوغَارِيتْم خَمْسَةٍ زَائِدَ لُوغَارِيتْم إِ أُسْ ثَلَاثَةٍ نَاقِصَ لُوغَارِيتْم وَاحِدٍ.",
+    "voice_en": "Let's compute A: e^(ln 5) plus ln(e cubed) minus ln 1.",
+    "caption_ar": "مثال: نحسب A",
+    "caption_en": "Example: compute A",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-08"
+    ]
+   },
+   {
+    "seconds": 4.5,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "A = 5 + 3 - 0"
+     },
+     {
+      "name": "cancel",
+      "value": "- 0"
+     },
+     {
+      "name": "result",
+      "value": "A = 8"
+     }
+    ],
+    "voice_ar": "نُعَوِّضُ: خَمْسَةٌ زَائِدَ ثَلَاثَةٍ نَاقِصَ صِفْرٍ. إِذًا أَ يُسَاوِي ثَمَانِيَةً.",
+    "voice_en": "We substitute: five plus three minus zero. So A equals eight.",
+    "caption_ar": "A = 8",
+    "caption_en": "A = 8",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-08"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "ln معرفة عند 0 أو x سالب"
+     },
+     {
+      "name": "right",
+      "value": "ln معرفة على ]0;+∞[ فقط"
+     },
+     {
+      "name": "cross_out",
+      "value": "عند 0 أو x سالب"
+     },
+     {
+      "name": "fix",
+      "value": "]0;+∞["
+     }
+    ],
+    "voice_ar": "وَفَخٌّ آخَرُ: لُوغَارِيتْم غَيْرُ مُعَرَّفَةٍ عِنْدَ صِفْرٍ، وَلَا عَلَى الأَعْدَادِ السَّالِبَةِ. مَجَالُهَا: مِنْ صِفْرٍ إِلَى زَائِدِ مَا لَا نِهَايَةَ.",
+    "voice_en": "Another trap: ln is not defined at zero, nor on negative numbers. Its domain: from zero to plus infinity.",
+    "caption_ar": "ln معرفة على ]0;+∞[ فقط",
+    "caption_en": "ln is defined only on ]0;+∞[",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-034"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3004/chapter_02/svg/fig_03_exp_ln_symmetry.svg"
+     },
+     {
+      "name": "labels",
+      "value": "exp || ln || y = x"
+     },
+     {
+      "name": "accent_label",
+      "value": "y = x"
+     }
+    ],
+    "voice_ar": "وَمُنْحَنَيَا الأُسِّيَّةِ وَلُوغَارِيتْم مُتَنَاظِرَانِ بِالنِّسْبَةِ إِلَى المُسْتَقِيمِ: إِيغْرِيك يُسَاوِي إِكْس. وَلَيْسَ إِلَى مِحْوَرٍ.",
+    "voice_en": "The curves of exp and ln are symmetric about the line y = x, not about an axis.",
+    "caption_ar": "التناظر حول y = x",
+    "caption_en": "Symmetry about y = x",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-08",
+     "v2/brain/misconceptions/math.json#MC-MATH-036"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "(a ; b) || (b ; a)"
+     },
+     {
+      "name": "accent",
+      "value": "(b ; a)"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "النُّقْطَةُ أَ بِي تَصِيرُ النُّقْطَةَ بِي أَ. كُلُّ نُقْطَةٍ تُبَدِّلُ إِحْدَاثِيَّيْهَا.",
+    "voice_en": "The point (a; b) becomes the point (b; a). Every point swaps its coordinates.",
+    "caption_ar": "(a ; b) تصبح (b ; a)",
+    "caption_en": "(a ; b) becomes (b ; a)",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-036"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_02/source.json#chapter.title",
+   "v2/brain/math_ch02.json#skill_cards/M-EXP-08",
+   "v2/brain/misconceptions/math.json#MC-MATH-033",
+   "v2/brain/misconceptions/math.json#MC-MATH-034",
+   "v2/brain/misconceptions/math.json#MC-MATH-035",
+   "v2/brain/misconceptions/math.json#MC-MATH-036"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "e^{ln a} = a for a > 0",
+    "lhs": "exp(log(a))",
+    "rhs": "a",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "ln(e^b) = b",
+    "lhs": "log(exp(b))",
+    "rhs": "b",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "ln 1 = 0",
+    "lhs": "log(1)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "ln e = 1",
+    "lhs": "log(E)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "e^{ln 5} = 5",
+    "lhs": "exp(log(5))",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "ln(e^3) = 3",
+    "lhs": "log(exp(3))",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "A = e^{ln 5} + ln(e^3) - ln 1 = 8",
+    "lhs": "exp(log(5)) + log(exp(3)) - log(1)",
+    "rhs": "8",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "e^0 = 1",
+    "lhs": "exp(0)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "e^1 = e",
+    "lhs": "exp(1)",
+    "rhs": "E",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "WRONG: ln 1 = 1 is false",
+    "lhs": "log(1)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "WRONG: ln e = 0 is false",
+    "lhs": "log(E)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac_fact count (0 scored questions use M-EXP-08 in our index) was left out on purpose: it does not help this video.",
+   "No real bac item in the pack, so no bac question is shown."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 154,
+  "est_seconds": 67,
+  "declared_seconds": 72,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "e^{ln a} = a for a > 0",
+    "lhs": "exp(log(a))",
+    "rhs": "a",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "a",
+     "rhs": "a"
+    }
+   },
+   {
+    "claim_en": "ln(e^b) = b",
+    "lhs": "log(exp(b))",
+    "rhs": "b",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "b",
+     "rhs": "b"
+    }
+   },
+   {
+    "claim_en": "ln 1 = 0",
+    "lhs": "log(1)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "ln e = 1",
+    "lhs": "log(E)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "e^{ln 5} = 5",
+    "lhs": "exp(log(5))",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5",
+     "rhs": "5"
+    }
+   },
+   {
+    "claim_en": "ln(e^3) = 3",
+    "lhs": "log(exp(3))",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3",
+     "rhs": "3"
+    }
+   },
+   {
+    "claim_en": "A = e^{ln 5} + ln(e^3) - ln 1 = 8",
+    "lhs": "exp(log(5)) + log(exp(3)) - log(1)",
+    "rhs": "8",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "8",
+     "rhs": "8"
+    }
+   },
+   {
+    "claim_en": "e^0 = 1",
+    "lhs": "exp(0)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "e^1 = e",
+    "lhs": "exp(1)",
+    "rhs": "E",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "E",
+     "rhs": "E"
+    }
+   },
+   {
+    "claim_en": "WRONG: ln 1 = 1 is false",
+    "lhs": "log(1)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 1)",
+     "lhs": "0",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "WRONG: ln e = 0 is false",
+    "lhs": "log(E)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 1)",
+     "lhs": "1",
+     "rhs": "0"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3246,
+  "output_tokens": 15773,
+  "output_tokens_details": {
+   "thinking_tokens": 10748
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.082763,
+ "batch_price": true,
+ "fails": []
+}

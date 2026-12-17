@@ -1,0 +1,451 @@
+{
+ "id": "KEY-3004-M-CPLX-09",
+ "job": {
+  "id": "KEY-3004-M-CPLX-09",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_cplx",
+  "module": "3004",
+  "chapter": "chapter_08",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-CPLX-09",
+  "bac_count": 27,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "مجموعات النقط في الأعداد المركبة",
+   "en": "Point sets in complex numbers"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "|2z-4+2i|=6"
+    },
+    {
+     "name": "to",
+     "value": "|z-(2-i)|=3"
+    },
+    {
+     "name": "accent",
+     "value": "2-i"
+    }
+   ],
+   "voice_ar": "مَاذَا تَرْسُمُ هَذِهِ المُعَادَلَةُ فِي المُسْتَوِي؟",
+   "voice_en": "What does this equation draw in the plane?",
+   "caption_ar": "ماذا ترسم هذه المعادلة؟",
+   "caption_en": "What does this equation draw?",
+   "source_ids": [
+    "v2/brain/math_cplx.json#skill_cards/M-CPLX-09"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 9,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "|z − a| = r دائرة، |z − a| = |z − b| محور، arg(z − a) = θ نصف مستقيم"
+     },
+     {
+      "name": "circle",
+      "value": "دائرة"
+     }
+    ],
+    "voice_ar": "الفِكْرَةُ: نَكْتُبُ الشَّرْطَ عَلَى شَكْلِ طُولِيَّةِ فَرْقٍ. طُولِيَّةٌ تُسَاوِي ثَابِتًا: دَائِرَةٌ. طُولِيَّتَانِ مُتَسَاوِيَتَانِ: مِحْوَرُ قِطْعَةٍ. العُمْدَةُ: نِصْفُ مُسْتَقِيمٍ.",
+    "voice_en": "The idea: write the condition as the modulus of a difference. A modulus equal to a constant: a circle. Two equal moduli: a perpendicular bisector. The argument: a half-line.",
+    "caption_ar": "ثلاث قراءات للشرط",
+    "caption_en": "Three ways to read the condition",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-09",
+     "v2/brain/misconceptions/math.json#MC-MATH-267"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "مثال محلول"
+     },
+     {
+      "name": "question",
+      "value": "عيّن مجموعة النقط M(z) حيث |2z − 4 + 2i| = 6."
+     }
+    ],
+    "voice_ar": "لِنَحُلَّ مِثَالًا مَعًا. نُرِيدُ تَعْيِينَ مَجْمُوعَةِ النِّقَاطِ الَّتِي تُحَقِّقُ هَذَا الشَّرْطَ.",
+    "voice_en": "Let's solve an example together. We want to find the set of points that satisfy this condition.",
+    "caption_ar": "مثال: عيّن مجموعة النقط",
+    "caption_en": "Example: find the set of points",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-09"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "|2z-4+2i|"
+     },
+     {
+      "name": "to",
+      "value": "2|z-(2-i)|"
+     },
+     {
+      "name": "accent",
+      "value": "2"
+     }
+    ],
+    "voice_ar": "أَوَّلًا: نُخْرِجُ مُعَامِلَ المُتَغَيِّرِ مِنَ الطُّولِيَّةِ. فَنَجِدُ اثْنَيْنِ ضَرْبَ طُولِيَّةِ الفَرْقِ.",
+    "voice_en": "First: factor the coefficient of the variable out of the modulus. We get two times the modulus of the difference.",
+    "caption_ar": "أخرجوا معامل z أولا",
+    "caption_en": "Factor out the coefficient of z first",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-09"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "2|z-(2-i)|=6"
+     },
+     {
+      "name": "term",
+      "value": "2"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "|z-(2-i)|=3"
+     }
+    ],
+    "voice_ar": "ثُمَّ نَقْسِمُ الطَّرَفَيْنِ عَلَى اثْنَيْنِ، فَنَحْصُلُ عَلَى طُولِيَّةٍ تُسَاوِي ثَلَاثَةً. هَذَا هُوَ نِصْفُ القُطْرِ.",
+    "voice_en": "Then we divide both sides by two and get a modulus equal to three. This is the radius.",
+    "caption_ar": "نقسم على 2 فنجد 3",
+    "caption_en": "Divide by 2 and get 3",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-09"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "المركز Ω(−2 + i)"
+     },
+     {
+      "name": "right",
+      "value": "المركز Ω(2 − i) ونصف القطر 3"
+     },
+     {
+      "name": "cross_out",
+      "value": "Ω(−2 + i)"
+     },
+     {
+      "name": "fix",
+      "value": "Ω(2 − i)"
+     }
+    ],
+    "voice_ar": "الجَوَابُ: دَائِرَةٌ مَرْكَزُهَا أُومِيغَا، وَنِصْفُ قُطْرِهَا ثَلَاثَةٌ. مِنَ الأَخْطَاءِ الشَّائِعَةِ: قَلْبُ إِشَارَةِ المَرْكَزِ. المَرْكَزُ هُوَ العَدَدُ المَطْرُوحُ بِإِشَارَتِهِ.",
+    "voice_en": "The answer: a circle of centre omega and radius three. A common mistake: flipping the sign of the centre. The centre is the subtracted number, with its sign.",
+    "caption_ar": "خطأ شائع: قلب إشارة المركز",
+    "caption_en": "Common mistake: flipping the centre's sign",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-09",
+     "v2/brain/misconceptions/math.json#MC-MATH-266"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "|z-1+2i|"
+     },
+     {
+      "name": "to",
+      "value": "|z-(1-2i)|"
+     },
+     {
+      "name": "accent",
+      "value": "1-2i"
+     }
+    ],
+    "voice_ar": "وَلِقِرَاءَةِ المَرْكَزِ بِشَكْلٍ صَحِيحٍ، نَكْتُبُ الطُّولِيَّةَ بِالضَّبْطِ عَلَى شَكْلِ فَرْقٍ.",
+    "voice_en": "To read the centre correctly, we write the modulus exactly as a difference.",
+    "caption_ar": "اكتبوا الفرق بالضبط",
+    "caption_en": "Write the difference exactly",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-266"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "علوم تجريبية: 27 سؤالا في 11 سنة (2010-2026)"
+     },
+     {
+      "name": "circle",
+      "value": "27 سؤالا"
+     }
+    ],
+    "voice_ar": "فِي فَهْرَسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ: سَبْعَةٌ وَعِشْرُونَ سُؤَالًا مُنَقَّطًا يَخُصُّ هَذِهِ المَهَارَةَ، فِي إِحْدَى عَشْرَةَ سَنَةً مُخْتَلِفَةً.",
+    "voice_en": "In our index of real bac papers: twenty-seven scored questions use this skill, in eleven different years.",
+    "caption_ar": "27 سؤالا في فهرسنا",
+    "caption_en": "27 questions in our index",
+    "source_ids": [
+     "v2/brain/math/bac_steps.json#3004/count/M-CPLX-09"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2019 (جوان) - علوم تجريبية - الموضوع الثاني - التمرين 3"
+     },
+     {
+      "name": "question",
+      "value": "z_A = √2 + i√6 و z_C = −2z_A. M(z) تختلف عن A وعن C. عيّن (E) مجموعة النقط M حيث (z_A − z)/(z_C − z) عدد حقيقي موجب تماما."
+     }
+    ],
+    "voice_ar": "سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، سَنَةَ أَلْفَيْنِ وَتِسْعَةَ عَشَرَ. نِسْبَةٌ بَيْنَ فَرْقَيْنِ عَدَدٌ حَقِيقِيٌّ مُوجَبٌ تَمَامًا.",
+    "voice_en": "A real bac question, year 2019. A ratio of two differences is a strictly positive real number.",
+    "caption_ar": "سؤال حقيقي من البكالوريا 2019",
+    "caption_en": "A real bac question, 2019",
+    "source_ids": [
+     "v2/out/3004/chapter_08/practice.json#p_09"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "(E) = المستقيم (AC) كاملا"
+     },
+     {
+      "name": "right",
+      "value": "(E) = (AC) − [AC]"
+     },
+     {
+      "name": "cross_out",
+      "value": "المستقيم (AC) كاملا"
+     },
+     {
+      "name": "fix",
+      "value": "(AC) − [AC]"
+     }
+    ],
+    "voice_ar": "الجَوَابُ: المُسْتَقِيمُ دُونَ القِطْعَةِ. المُتَّجِهَتَانِ فِي نَفْسِ الِاتِّجَاهِ، فَالقِطْعَةُ مُسْتَثْنَاةٌ.",
+    "voice_en": "The answer: the line without the segment. The two vectors point the same way, so the segment is excluded.",
+    "caption_ar": "المستقيم دون القطعة",
+    "caption_en": "The line without the segment",
+    "source_ids": [
+     "v2/out/3004/chapter_08/practice.json#p_09",
+     "v2/brain/misconceptions/math.json#MC-MATH-268"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_08/source.json#chapter.title",
+   "v2/brain/math_cplx.json#skill_cards/M-CPLX-09",
+   "v2/brain/misconceptions/math.json#MC-MATH-266",
+   "v2/brain/misconceptions/math.json#MC-MATH-267",
+   "v2/brain/misconceptions/math.json#MC-MATH-268",
+   "v2/brain/math/bac_steps.json#3004/count/M-CPLX-09",
+   "v2/out/3004/chapter_08/practice.json#p_09"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Factoring 2 out: 2z - 4 + 2i = 2(z - (2 - i)) (w stands for i)",
+    "lhs": "2*z-4+2*w",
+    "rhs": "2*(z-(2-w))",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Dividing 6 by 2 gives 3 (the radius)",
+    "lhs": "6/2",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong centre sign: z - (2 - i) is NOT z - (-2 + i)",
+    "lhs": "z-(2-w)",
+    "rhs": "z-(-2+w)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "z - 1 + 2i = z - (1 - 2i)",
+    "lhs": "z-1+2*w",
+    "rhs": "z-(1-2*w)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The wrong answer '(E) = the whole line (AC)' in the last wrong/right scene is an illustration of misconception MC-MATH-268, not a quoted student answer.",
+   "The wrong centre Ω(−2 + i) in the trap scene is an illustration of MC-MATH-266 built on the worked example, not a quoted student answer."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 8 bac_paper.exam_sheet.header 66 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 137,
+  "est_seconds": 60,
+  "declared_seconds": 69,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Factoring 2 out: 2z - 4 + 2i = 2(z - (2 - i)) (w stands for i)",
+    "lhs": "2*z-4+2*w",
+    "rhs": "2*(z-(2-w))",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*w + 2*z - 4",
+     "rhs": "2*w + 2*z - 4"
+    }
+   },
+   {
+    "claim_en": "Dividing 6 by 2 gives 3 (the radius)",
+    "lhs": "6/2",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3",
+     "rhs": "3"
+    }
+   },
+   {
+    "claim_en": "The wrong centre sign: z - (2 - i) is NOT z - (-2 + i)",
+    "lhs": "z-(2-w)",
+    "rhs": "z-(-2+w)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "w + z - 2",
+     "rhs": "-w + z + 2"
+    }
+   },
+   {
+    "claim_en": "z - 1 + 2i = z - (1 - 2i)",
+    "lhs": "z-1+2*w",
+    "rhs": "z-(1-2*w)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*w + z - 1",
+     "rhs": "2*w + z - 1"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4562,
+  "output_tokens": 20025,
+  "output_tokens_details": {
+   "thinking_tokens": 15468
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.105339,
+ "batch_price": true,
+ "fails": []
+}

@@ -1,0 +1,375 @@
+{
+ "id": "MIST-3004-MC-MATH-154",
+ "job": {
+  "id": "MIST-3004-MC-MATH-154",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "v2/math_ch05",
+  "module": "3004",
+  "chapter": "chapter_05",
+  "also_modules": [
+   "3014"
+  ],
+  "misconception": "MC-MATH-154",
+  "quiz_options_using_it": 22,
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: حساب حدود المتتالية",
+   "en": "Common mistake: computing terms of a sequence"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "u₁ = (2/3)(5/2) = 5/3"
+    },
+    {
+     "name": "right",
+     "value": "u₁ = (2/3)(5/2) + 2 = 11/3"
+    },
+    {
+     "name": "cross_out",
+     "value": "= 5/3"
+    },
+    {
+     "name": "fix",
+     "value": "+ 2 = 11/3"
+    }
+   ],
+   "voice_ar": "هَلْ تَتَوَقَّفُونَ عِنْدَ خَمْسَةٍ عَلَى ثَلَاثَةٍ؟ لِنَرَ هَذَا الفَخَّ.",
+   "voice_en": "Do you stop at five thirds? Let's look at this trap.",
+   "caption_ar": "هل تتوقفون عند 5/3؟",
+   "caption_en": "Do you stop at 5/3?",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-154",
+    "v2/out/3004/chapter_05/extras.json#q_001"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "uₙ₊₁ = f(uₙ) || نطبق f || على الحد السابق"
+     },
+     {
+      "name": "accent",
+      "value": "على الحد السابق"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "فِي العَلَاقَةِ التَّرَاجُعِيَّةِ، نُطَبِّقُ الدَّالَّةَ عَلَى الحَدِّ السَّابِقِ، خُطْوَةً بِخُطْوَةٍ.",
+    "voice_en": "In the recursive rule, we apply the function to the previous term, step by step.",
+    "caption_ar": "نطبق الدالة على الحد السابق",
+    "caption_en": "Apply the function to the previous term",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-154",
+     "v2/brain/math_ch05.json#skill_cards/M-SEQ-01"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "u_1=\\frac{2}{3}\\cdot\\frac{5}{2}=\\frac{5}{3}"
+     },
+     {
+      "name": "to",
+      "value": "u_1=\\frac{2}{3}\\cdot\\frac{5}{2}+2=\\frac{11}{3}"
+     },
+     {
+      "name": "accent",
+      "value": "+2"
+     }
+    ],
+    "voice_ar": "مَعَ يُو صِفْرٍ يُسَاوِي خَمْسَةً عَلَى اثْنَيْنِ، نَصِلُ أَوَّلًا إِلَى خَمْسَةٍ عَلَى ثَلَاثَةٍ. ثُمَّ نُضِيفُ اثْنَيْنِ: أَحَدَ عَشَرَ عَلَى ثَلَاثَةٍ.",
+    "voice_en": "With u0 = 5/2, we first reach 5/3. Then we add 2: 11/3.",
+    "caption_ar": "u₁ = (2/3)u₀ + 2",
+    "caption_en": "u₁ = (2/3)u₀ + 2",
+    "source_ids": [
+     "v2/out/3004/chapter_05/extras.json#q_001"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "u₂ = (1/2)(1) + 2 = 5/2"
+     },
+     {
+      "name": "right",
+      "value": "u₂ = (1/2)(5/2) + 2 = 13/4"
+     },
+     {
+      "name": "cross_out",
+      "value": "(1)"
+     },
+     {
+      "name": "fix",
+      "value": "(5/2)"
+     }
+    ],
+    "voice_ar": "وَهُنَاكَ خَطَأٌ آخَرُ: لِحِسَابِ يُو اثْنَيْنِ نَسْتَعْمِلُ يُو وَاحِدًا، لَا يُو صِفْرًا. فَنَحْصُلُ عَلَى ثَلَاثَةَ عَشَرَ عَلَى أَرْبَعَةٍ.",
+    "voice_en": "Another mistake: to compute u2 we use u1, not u0. So we get 13/4.",
+    "caption_ar": "u₂ نحسبه من u₁ لا من u₀",
+    "caption_en": "u₂ is computed from u₁, not u₀",
+    "source_ids": [
+     "v2/brain/math_ch05.json#skill_cards/M-SEQ-01"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "خطوة || خطوة || بالترتيب"
+     },
+     {
+      "name": "accent",
+      "value": "بالترتيب"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "خُطْوَةً خُطْوَةً، وَبِالتَّرْتِيبِ. هَكَذَا لَا نَتَوَقَّفُ قَبْلَ الخُطْوَةِ الأَخِيرَةِ.",
+    "voice_en": "Step by step, in order. This way we don't stop before the last step.",
+    "caption_ar": "خطوة خطوة وبالترتيب",
+    "caption_en": "Step by step, in order",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-154"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِمَزِيدٍ مِنَ الأَخْطَاءِ الكَلَاسِيكِيَّةِ.",
+   "voice_en": "Follow Fhemt for more classic mistakes.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/brain/misconceptions/math.json#MC-MATH-154",
+   "v2/brain/math_ch05.json#skill_cards/M-SEQ-01",
+   "v2/out/3004/chapter_05/extras.json#q_001"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "(2/3)(5/2) = 5/3",
+    "lhs": "Rational(2,3)*Rational(5,2)",
+    "rhs": "Rational(5,3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(2/3)(5/2) + 2 = 11/3",
+    "lhs": "Rational(2,3)*Rational(5,2)+2",
+    "rhs": "Rational(11,3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Stopping at 5/3 is NOT the value of u1 (11/3)",
+    "lhs": "Rational(5,3)",
+    "rhs": "Rational(11,3)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "u1 = (1/2)(1) + 2 = 5/2 in the worked example",
+    "lhs": "Rational(1,2)*1+2",
+    "rhs": "Rational(5,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "u2 = (1/2)(5/2) + 2 = 13/4",
+    "lhs": "Rational(1,2)*Rational(5,2)+2",
+    "rhs": "Rational(13,4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong u2 computed from u0 (5/2) is NOT 13/4",
+    "lhs": "Rational(1,2)*1+2",
+    "rhs": "Rational(13,4)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The wrong version of u2 (using u0 = 1 instead of u1) is an illustration built from the pack's worked-example numbers, not a quoted student answer.",
+   "The pack does not say that 5/3 comes from stopping before the +2 step; this is our reading of the explanation of q_001."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 72,
+  "est_seconds": 31,
+  "declared_seconds": 35,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "(2/3)(5/2) = 5/3",
+    "lhs": "Rational(2,3)*Rational(5,2)",
+    "rhs": "Rational(5,3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5/3",
+     "rhs": "5/3"
+    }
+   },
+   {
+    "claim_en": "(2/3)(5/2) + 2 = 11/3",
+    "lhs": "Rational(2,3)*Rational(5,2)+2",
+    "rhs": "Rational(11,3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "11/3",
+     "rhs": "11/3"
+    }
+   },
+   {
+    "claim_en": "Stopping at 5/3 is NOT the value of u1 (11/3)",
+    "lhs": "Rational(5,3)",
+    "rhs": "Rational(11,3)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 2)",
+     "lhs": "5/3",
+     "rhs": "11/3"
+    }
+   },
+   {
+    "claim_en": "u1 = (1/2)(1) + 2 = 5/2 in the worked example",
+    "lhs": "Rational(1,2)*1+2",
+    "rhs": "Rational(5,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5/2",
+     "rhs": "5/2"
+    }
+   },
+   {
+    "claim_en": "u2 = (1/2)(5/2) + 2 = 13/4",
+    "lhs": "Rational(1,2)*Rational(5,2)+2",
+    "rhs": "Rational(13,4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "13/4",
+     "rhs": "13/4"
+    }
+   },
+   {
+    "claim_en": "Wrong u2 computed from u0 (5/2) is NOT 13/4",
+    "lhs": "Rational(1,2)*1+2",
+    "rhs": "Rational(13,4)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0.75)",
+     "lhs": "5/2",
+     "rhs": "13/4"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3332,
+  "output_tokens": 9918,
+  "output_tokens_details": {
+   "thinking_tokens": 7098
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.053574,
+ "batch_price": true,
+ "fails": []
+}

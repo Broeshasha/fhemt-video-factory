@@ -1,0 +1,357 @@
+{
+ "id": "MIST-3004-MC-MATH-095",
+ "job": {
+  "id": "MIST-3004-MC-MATH-095",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "v2/math_ch01",
+  "module": "3004",
+  "chapter": "chapter_01",
+  "also_modules": [
+   "3014"
+  ],
+  "misconception": "MC-MATH-095",
+  "quiz_options_using_it": 22,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: نقطة الانعطاف",
+   "en": "Common mistake: the inflection point"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.graph_draw",
+   "params": [
+    {
+     "name": "curve",
+     "value": "x^4"
+    },
+    {
+     "name": "x_min",
+     "value": "-2"
+    },
+    {
+     "name": "x_max",
+     "value": "2"
+    },
+    {
+     "name": "marks",
+     "value": "f''(0) = 0"
+    },
+    {
+     "name": "accent",
+     "value": "لا انعطاف رغم ذلك"
+    }
+   ],
+   "voice_ar": "هَلْ كُلُّ صِفْرٍ لِلْمُشْتَقَّةِ الثَّانِيَةِ انْعِطَافٌ؟",
+   "voice_en": "Is every zero of the second derivative an inflection point?",
+   "caption_ar": "هل كل صفر انعطاف؟",
+   "caption_en": "Is every zero an inflection?",
+   "source_ids": [
+    "v2/brain/math_ch01.json#skill_cards/M-DER-07"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "صفر f أو f′ هو الانعطاف"
+     },
+     {
+      "name": "right",
+      "value": "صفر f″ مع تغيّر الإشارة"
+     },
+     {
+      "name": "cross_out",
+      "value": "صفر f أو f′"
+     },
+     {
+      "name": "fix",
+      "value": "تغيّر الإشارة"
+     }
+    ],
+    "voice_ar": "الخَطَأُ الكَلَاسِيكِيُّ: أَخْذُ صِفْرِ الدَّالَّةِ أَوْ مُشْتَقَّتِهَا نُقْطَةَ انْعِطَافٍ. الصَّوَابُ: صِفْرُ المُشْتَقَّةِ الثَّانِيَةِ مَعَ تَغَيُّرِ الإِشَارَةِ.",
+    "voice_en": "The classic mistake: taking a zero of the function or of its derivative as the inflection point. The right way: a zero of the second derivative with a sign change.",
+    "caption_ar": "الخطأ والصواب",
+    "caption_en": "The mistake and the fix",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-095"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "x⁴ عند 0 || f″(0) = 0 || الإشارة لا تتغيّر || لا انعطاف"
+     },
+     {
+      "name": "accent",
+      "value": "الإشارة لا تتغيّر"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "فِي إِكْس أُسْ أَرْبَعَةٍ، عِنْدَ صِفْرٍ، تَنْعَدِمُ المُشْتَقَّةُ الثَّانِيَةُ دُونَ تَغَيُّرِ الإِشَارَةِ. إِذَنْ لَا انْعِطَافَ.",
+    "voice_en": "For x to the fourth at zero, the second derivative vanishes without a sign change. So no inflection.",
+    "caption_ar": "انعدام دون تغيّر الإشارة",
+    "caption_en": "Vanishing without a sign change",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-DER-07"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f''(x) = 2 - \\frac{4}{x}"
+     },
+     {
+      "name": "to",
+      "value": "f''(x) = \\frac{2(x-2)}{x}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{2(x-2)}{x}"
+     }
+    ],
+    "voice_ar": "مِثَالٌ مِنَ الدَّرْسِ: المُشْتَقَّةُ الثَّانِيَةُ اثْنَانِ نَاقِصَ أَرْبَعَةٍ عَلَى إِكْس، أَيِ اثْنَانِ فِي، إِكْس نَاقِصَ اثْنَيْنِ، عَلَى إِكْس.",
+    "voice_en": "Example from the lesson: the second derivative is 2 minus 4 over x, that is 2 times (x minus 2), over x.",
+    "caption_ar": "نحسب المشتقة الثانية",
+    "caption_en": "We compute the second derivative",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-DER-07"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "f(2) = 4 + 4 - 8\\ln 2"
+     },
+     {
+      "name": "term",
+      "value": "4 + 4"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "f(2) = 8 - 8\\ln 2"
+     }
+    ],
+    "voice_ar": "المُشْتَقَّةُ الثَّانِيَةُ تَنْعَدِمُ عِنْدَ اثْنَيْنِ وَتُغَيِّرُ إِشَارَتَهَا. ثُمَّ نَحْسُبُ الصُّورَةَ عِنْدَ اثْنَيْنِ: ثَمَانِيَةٌ نَاقِصَ ثَمَانِيَةِ لُوغَارِيتْم اثْنَيْنِ.",
+    "voice_en": "The second derivative vanishes at 2 and changes sign. Then we compute the image at 2: 8 minus 8 ln 2.",
+    "caption_ar": "ثم نحسب f(2)",
+    "caption_en": "Then we compute f(2)",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-DER-07"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4.5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَذَكَّرُوا: انْعِدَامٌ مَعَ تَغَيُّرِ الإِشَارَةِ. تَابِعُوا فْهِمْتْ لِلْمَزِيدِ.",
+   "voice_en": "Remember: vanishing with a sign change. Follow Fhemt for more.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-095"
+   ]
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_01/source.json#chapter.title",
+   "v2/brain/misconceptions/math.json#MC-MATH-095",
+   "v2/brain/math_ch01.json#skill_cards/M-DER-07"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Second derivative of x^4 vanishes at 0",
+    "lhs": "limit(diff(x**4, x, 2), x, 0)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "f'(x) = 2x - 2 - 4 ln x for f(x) = x^2 + 2x - 4x ln x",
+    "lhs": "diff(x**2 + 2*x - 4*x*log(x), x)",
+    "rhs": "2*x - 2 - 4*log(x)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "f''(x) = 2 - 4/x",
+    "lhs": "diff(x**2 + 2*x - 4*x*log(x), x, 2)",
+    "rhs": "2 - 4/x",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2 - 4/x = 2(x-2)/x",
+    "lhs": "2 - 4/x",
+    "rhs": "2*(x - 2)/x",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "f(2) = 4 + 4 - 8 ln 2 = 8 - 8 ln 2",
+    "lhs": "2**2 + 2*2 - 4*2*log(2)",
+    "rhs": "8 - 8*log(2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 80,
+  "est_seconds": 35,
+  "declared_seconds": 36,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Second derivative of x^4 vanishes at 0",
+    "lhs": "limit(diff(x**4, x, 2), x, 0)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "f'(x) = 2x - 2 - 4 ln x for f(x) = x^2 + 2x - 4x ln x",
+    "lhs": "diff(x**2 + 2*x - 4*x*log(x), x)",
+    "rhs": "2*x - 2 - 4*log(x)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*x - 4*log(x) - 2",
+     "rhs": "2*x - 4*log(x) - 2"
+    }
+   },
+   {
+    "claim_en": "f''(x) = 2 - 4/x",
+    "lhs": "diff(x**2 + 2*x - 4*x*log(x), x, 2)",
+    "rhs": "2 - 4/x",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2 - 4/x",
+     "rhs": "2 - 4/x"
+    }
+   },
+   {
+    "claim_en": "2 - 4/x = 2(x-2)/x",
+    "lhs": "2 - 4/x",
+    "rhs": "2*(x - 2)/x",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2 - 4/x",
+     "rhs": "(2*x - 4)/x"
+    }
+   },
+   {
+    "claim_en": "f(2) = 4 + 4 - 8 ln 2 = 8 - 8 ln 2",
+    "lhs": "2**2 + 2*2 - 4*2*log(2)",
+    "rhs": "8 - 8*log(2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "8 - 8*log(2)",
+     "rhs": "8 - 8*log(2)"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3557,
+  "output_tokens": 9981,
+  "output_tokens_details": {
+   "thinking_tokens": 7181
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.054114,
+ "batch_price": true
+}

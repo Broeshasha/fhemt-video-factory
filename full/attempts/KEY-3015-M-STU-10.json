@@ -1,0 +1,515 @@
+{
+ "id": "KEY-3015-M-STU-10",
+ "job": {
+  "id": "KEY-3015-M-STU-10",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch04",
+  "module": "3015",
+  "chapter": "chapter_04",
+  "also_modules": [],
+  "skill": "M-STU-10",
+  "bac_count": 12,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "المناقشة البيانية",
+   "en": "Graphical discussion"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "f(x) = m ← المستقيم y = mx"
+    },
+    {
+     "name": "right",
+     "value": "f(x) = m ← مستقيم أفقي y = m"
+    },
+    {
+     "name": "cross_out",
+     "value": "y = mx"
+    },
+    {
+     "name": "fix",
+     "value": "y = m"
+    }
+   ],
+   "voice_ar": "أَيُّ مُسْتَقِيمٍ نَرْسُمُ لِمُنَاقَشَةِ إِفْ إِكْس يُسَاوِي إِمْ؟",
+   "voice_en": "Which line do we draw to discuss f(x) = m?",
+   "caption_ar": "أي مستقيم نرسم؟",
+   "caption_en": "Which line do we draw?",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-149"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f(x) = m"
+     },
+     {
+      "name": "to",
+      "value": "y = m"
+     },
+     {
+      "name": "accent",
+      "value": "y = m"
+     }
+    ],
+    "voice_ar": "الفِكْرَةُ: نَكْتُبُ المُعَادَلَةَ عَلَى الشَّكْلِ إِفْ إِكْس يُسَاوِي إِمْ. ثُمَّ نَعُدُّ نِقَاطَ التَّقَاطُعِ حَسَبَ قِيَمِ إِمْ.",
+    "voice_en": "The idea: write the equation in the form f(x) = m. Then count the crossings according to the values of m.",
+    "caption_ar": "نعدّ نقط التقاطع حسب m",
+    "caption_en": "Count the crossings according to m",
+    "source_ids": [
+     "tm/brain/tm_ch04.json#skill_cards/M-STU-10"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "f(x) = mx ← المستقيم y = m"
+     },
+     {
+      "name": "right",
+      "value": "f(x) = mx ← مستقيم يمر من O"
+     },
+     {
+      "name": "cross_out",
+      "value": "y = m"
+     },
+     {
+      "name": "fix",
+      "value": "مستقيم يمر من O"
+     }
+    ],
+    "voice_ar": "لِكُلِّ مُعَادَلَةٍ مُسْتَقِيمٌ مُتَحَرِّكٌ مُنَاسِبٌ. فِي إِفْ إِكْس يُسَاوِي إِمْ إِكْس، يَمُرُّ المُسْتَقِيمُ مِنَ المَبْدَإِ.",
+    "voice_en": "Every equation has its own suitable moving line. In f(x) = mx, the line passes through the origin.",
+    "caption_ar": "لكل معادلة مستقيمها",
+    "caption_en": "Each equation has its own line",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-149"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.graph_draw",
+    "params": [
+     {
+      "name": "curve",
+      "value": "x^3 - 3x"
+     },
+     {
+      "name": "x_min",
+      "value": "-3"
+     },
+     {
+      "name": "x_max",
+      "value": "3"
+     },
+     {
+      "name": "marks",
+      "value": "القيمة الكبرى 2 || القيمة الصغرى −2"
+     },
+     {
+      "name": "accent",
+      "value": "2 و −2"
+     }
+    ],
+    "voice_ar": "لِنَأْخُذْ إِفْ إِكْس يُسَاوِي إِكْس مُكَعَّب نَاقِص ثَلَاثَةِ إِكْس. قِيمَتُهَا الكُبْرَى اثْنَانِ وَالصُّغْرَى سَالِبُ اثْنَيْنِ.",
+    "voice_en": "Let's take f(x) = x³ − 3x. Its maximum is 2 and its minimum is −2.",
+    "caption_ar": "قيمة كبرى 2 وصغرى −2",
+    "caption_en": "Maximum 2, minimum −2",
+    "source_ids": [
+     "tm/brain/tm_ch04.json#skill_cards/M-STU-10"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "m = 2 : حل واحد"
+     },
+     {
+      "name": "right",
+      "value": "m = 2 : حلان (منهما نقطة التماس)"
+     },
+     {
+      "name": "cross_out",
+      "value": "حل واحد"
+     },
+     {
+      "name": "fix",
+      "value": "حلان"
+     }
+    ],
+    "voice_ar": "انْتَبِهُوا لِلْفَرْعِ المَنْسِيِّ. عِنْدَ إِمْ يُسَاوِي اثْنَيْنِ يُوجَدُ حَلَّانِ، مِنْهُمَا نُقْطَةُ التِّمَاسِ.",
+    "voice_en": "Watch out for the forgotten branch. At m = 2 there are two solutions, one of them the touching point.",
+    "caption_ar": "لا ننس أي فرع",
+    "caption_en": "Don't forget any branch",
+    "source_ids": [
+     "tm/brain/tm_ch04.json#skill_cards/M-STU-10",
+     "tm/brain/misconceptions/math.json#MC-MATH-146"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.graph_draw",
+    "params": [
+     {
+      "name": "curve",
+      "value": "x^3 - 3x"
+     },
+     {
+      "name": "x_min",
+      "value": "-3"
+     },
+     {
+      "name": "x_max",
+      "value": "3"
+     },
+     {
+      "name": "marks",
+      "value": "m < −2 أو m > 2 : حل واحد || m = −2 أو m = 2 : حلان || −2 < m < 2 : ثلاثة حلول"
+     },
+     {
+      "name": "accent",
+      "value": "ثلاثة حلول"
+     }
+    ],
+    "voice_ar": "نُمَرِّرُ المُسْتَقِيمَ مِنَ الأَسْفَلِ إِلَى الأَعْلَى وَنَعُدُّ: حَلٌّ وَاحِدٌ، ثُمَّ حَلَّانِ، ثُمَّ ثَلَاثَةُ حُلُولٍ.",
+    "voice_en": "We move the line from bottom to top and count: one solution, then two, then three.",
+    "caption_ar": "حل، حلان، ثلاثة حلول",
+    "caption_en": "One, two, three solutions",
+    "source_ids": [
+     "tm/brain/tm_ch04.json#skill_cards/M-STU-10"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2025 – تقني رياضي"
+     },
+     {
+      "name": "question",
+      "value": "ناقش بيانيا، حسب قيم m، عدد حلول المعادلة: 1 + 2ln(x + 1) = m(x + 1)"
+     }
+    ],
+    "voice_ar": "سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، دَوْرَةِ جُوَان أَلْفَيْنِ وَخَمْسَةٍ وَعِشْرِينَ: نَاقِشُوا عَدَدَ حُلُولِ المُعَادَلَةِ حَسَبَ قِيَمِ إِمْ.",
+    "voice_en": "A real bac question, June 2025 session: discuss the number of solutions of the equation according to the values of m.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "tm/out/3015/chapter_04/practice.json#tp_11"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "1 + 2\\ln(x+1) = m(x+1)"
+     },
+     {
+      "name": "to",
+      "value": "f(x) = x + m"
+     },
+     {
+      "name": "accent",
+      "value": "f(x) = x + m"
+     }
+    ],
+    "voice_ar": "نُحَوِّلُ المُعَادَلَةَ إِلَى إِفْ إِكْس يُسَاوِي إِكْس زَائِد إِمْ. فَالمُسْتَقِيمُ المُتَحَرِّكُ مُوَازٍ لِلْمُقَارِبِ المَائِلِ.",
+    "voice_en": "We rewrite the equation as f(x) = x + m. So the moving line is parallel to the oblique asymptote.",
+    "caption_ar": "المستقيم المتحرك y = x + m",
+    "caption_en": "The moving line is y = x + m",
+    "source_ids": [
+     "tm/out/3015/chapter_04/practice.json#tp_11"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "0 < m < 2/√e : حلان مختلفان"
+     },
+     {
+      "name": "circle",
+      "value": "حلان مختلفان"
+     }
+    ],
+    "voice_ar": "إِذَا كَانَ إِمْ أَكْبَرَ مِنْ صِفْرٍ وَأَصْغَرَ مِنِ اثْنَيْنِ عَلَى جَذْرِ إِي، فَلِلْمُعَادَلَةِ حَلَّانِ مُخْتَلِفَانِ.",
+    "voice_en": "If m is greater than 0 and less than 2 over the square root of e, the equation has two different solutions.",
+    "caption_ar": "من الإجابة النموذجية",
+    "caption_en": "From the model answer",
+    "source_ids": [
+     "tm/out/3015/chapter_04/practice.json#tp_11"
+    ]
+   },
+   {
+    "seconds": 4.5,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "المناقشة البيانية"
+     },
+     {
+      "name": "points",
+      "value": "0.5"
+     }
+    ],
+    "voice_ar": "هَذَا الجُزْءُ مِنَ السُّؤَالِ بِنِصْفِ نُقْطَةٍ، وَيُحَلُّ بِنَفْسِ الخُطُوَاتِ.",
+    "voice_en": "This part of the question is worth half a point, and it is solved with the same steps.",
+    "caption_ar": "نصف نقطة",
+    "caption_en": "Half a point",
+    "source_ids": [
+     "tm/out/3015/chapter_04/practice.json#tp_11"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "−2 ≤ m ≤ 2 : ثلاثة حلول"
+     },
+     {
+      "name": "right",
+      "value": "−2 < m < 2 : ثلاثة حلول"
+     },
+     {
+      "name": "cross_out",
+      "value": "−2 ≤ m ≤ 2"
+     },
+     {
+      "name": "fix",
+      "value": "−2 < m < 2"
+     }
+    ],
+    "voice_ar": "وَلَا تَنْسَوْا: الحُدُودُ هِيَ القِيَمُ الحَدِّيَّةُ، وَنَكْتُبُهَا بِمُتَبَايِنَاتٍ تَامَّةٍ.",
+    "voice_en": "And remember: the bounds are the extreme values, and we write them with strict inequalities.",
+    "caption_ar": "متباينات تامة",
+    "caption_en": "Strict inequalities",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-148"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "tm/brain/tm_ch04.json#skill_cards/M-STU-10"
+   ]
+  },
+  "source_ids": [
+   "tm/brain/tm_ch04.json#skill_cards/M-STU-10",
+   "tm/brain/misconceptions/math.json#MC-MATH-146",
+   "tm/brain/misconceptions/math.json#MC-MATH-148",
+   "tm/brain/misconceptions/math.json#MC-MATH-149",
+   "tm/out/3015/chapter_04/practice.json#tp_11"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "f(x) = x^3 - 3x has maximum value 2 at x = -1",
+    "lhs": "(-1)**3 - 3*(-1)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "f(x) = x^3 - 3x has minimum value -2 at x = 1",
+    "lhs": "(1)**3 - 3*(1)",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "derivative of x^3 - 3x is 3x^2 - 3",
+    "lhs": "diff(x**3 - 3*x, x)",
+    "rhs": "3*x**2 - 3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "f(x) - x equals (1 + 2 ln(x+1))/(x+1) for f(x) = x + (1 + 2 ln(x+1))/(x+1)",
+    "lhs": "(x + (1 + 2*log(x + 1))/(x + 1)) - x",
+    "rhs": "(1 + 2*log(x + 1))/(x + 1)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "the maximum of (1 + 2 ln(x+1))/(x+1) at x = sqrt(e) - 1 is 2/sqrt(e)",
+    "lhs": "(1 + 2*log(sqrt(E)))/sqrt(E)",
+    "rhs": "2/sqrt(E)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count (12 scored questions for this skill) was left out to keep the video focused."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 150,
+  "est_seconds": 65,
+  "declared_seconds": 72,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "f(x) = x^3 - 3x has maximum value 2 at x = -1",
+    "lhs": "(-1)**3 - 3*(-1)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "f(x) = x^3 - 3x has minimum value -2 at x = 1",
+    "lhs": "(1)**3 - 3*(1)",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-2",
+     "rhs": "-2"
+    }
+   },
+   {
+    "claim_en": "derivative of x^3 - 3x is 3x^2 - 3",
+    "lhs": "diff(x**3 - 3*x, x)",
+    "rhs": "3*x**2 - 3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3*x**2 - 3",
+     "rhs": "3*x**2 - 3"
+    }
+   },
+   {
+    "claim_en": "f(x) - x equals (1 + 2 ln(x+1))/(x+1) for f(x) = x + (1 + 2 ln(x+1))/(x+1)",
+    "lhs": "(x + (1 + 2*log(x + 1))/(x + 1)) - x",
+    "rhs": "(1 + 2*log(x + 1))/(x + 1)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(2*log(x + 1) + 1)/(x + 1)",
+     "rhs": "(2*log(x + 1) + 1)/(x + 1)"
+    }
+   },
+   {
+    "claim_en": "the maximum of (1 + 2 ln(x+1))/(x+1) at x = sqrt(e) - 1 is 2/sqrt(e)",
+    "lhs": "(1 + 2*log(sqrt(E)))/sqrt(E)",
+    "rhs": "2/sqrt(E)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*exp(-1/2)",
+     "rhs": "2*exp(-1/2)"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4986,
+  "output_tokens": 14439,
+  "output_tokens_details": {
+   "thinking_tokens": 9643
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.077833,
+ "batch_price": true,
+ "fails": []
+}

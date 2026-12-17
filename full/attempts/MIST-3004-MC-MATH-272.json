@@ -1,0 +1,403 @@
+{
+ "id": "MIST-3004-MC-MATH-272",
+ "job": {
+  "id": "MIST-3004-MC-MATH-272",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "v2/math_trans",
+  "module": "3004",
+  "chapter": "chapter_09",
+  "also_modules": [
+   "3014"
+  ],
+  "misconception": "MC-MATH-272",
+  "quiz_options_using_it": 22,
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: طبيعة التحويل z′ = az + b",
+   "en": "Common mistake: the nature of z′ = az + b"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "z′ = z − 3i : تحاك نسبته −3"
+    },
+    {
+     "name": "right",
+     "value": "z′ = z − 3i : انسحاب شعاعه (0 ; −3)"
+    },
+    {
+     "name": "cross_out",
+     "value": "تحاك نسبته −3"
+    },
+    {
+     "name": "fix",
+     "value": "انسحاب شعاعه (0 ; −3)"
+    }
+   ],
+   "voice_ar": "اِنْتَبِهُوا، فَخٌّ كَلَاسِيكِيٌّ: لَيْسَ كُلُّ تَحْوِيلٍ نُقْطِيٍّ تَحَاكِيًا.",
+   "voice_en": "Watch out, a classic trap: not every point transformation is a homothety.",
+   "caption_ar": "فخ كلاسيكي في طبيعة التحويل",
+   "caption_en": "A classic trap in the nature of the transformation",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-272",
+    "v2/out/3004/chapter_09/extras.json#q_001"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 3.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "انظروا إلى || a || فقط"
+     },
+     {
+      "name": "accent",
+      "value": "a"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "لِمَعْرِفَةِ طَبِيعَةِ التَّحْوِيلِ، اُنْظُرُوا إِلَى أَ فَقَطْ.",
+    "voice_en": "To know the nature of the transformation, look only at a.",
+    "caption_ar": "انظروا إلى a فقط",
+    "caption_en": "Look only at a",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-04"
+    ]
+   },
+   {
+    "seconds": 4,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "z' = z - 3i"
+     },
+     {
+      "name": "to",
+      "value": "z' = 1 \\cdot z - 3i"
+     },
+     {
+      "name": "accent",
+      "value": "1"
+     }
+    ],
+    "voice_ar": "هُنَا أَ يُسَاوِي وَاحِدًا. إِذَنِ التَّحْوِيلُ انْسِحَابٌ، وَلَيْسَ تَحَاكِيًا.",
+    "voice_en": "Here a equals one. So the transformation is a translation, not a homothety.",
+    "caption_ar": "a = 1 يعني انسحاب",
+    "caption_en": "a = 1 means translation",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-04",
+     "v2/out/3004/chapter_09/extras.json#q_001"
+    ]
+   },
+   {
+    "seconds": 4.5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "az (a حقيقي) : دوران"
+     },
+     {
+      "name": "right",
+      "value": "az (a حقيقي ≠ 1) : تحاك"
+     },
+     {
+      "name": "cross_out",
+      "value": "دوران"
+     },
+     {
+      "name": "fix",
+      "value": "تحاك"
+     }
+    ],
+    "voice_ar": "وَإِذَا كَانَ أَ حَقِيقِيًّا وَيُخَالِفُ وَاحِدًا، فَهُوَ تَحَاكٍ. لَيْسَ دَوَرَانًا.",
+    "voice_en": "And if a is real and different from one, it is a homothety. Not a rotation.",
+    "caption_ar": "a حقيقي ≠ 1: تحاك",
+    "caption_en": "a real, not 1: homothety",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-272",
+     "v2/brain/math_trans.json#skill_cards/M-TRF-04"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "|a| = 1 || a ≠ 1 || دوران"
+     },
+     {
+      "name": "accent",
+      "value": "دوران"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "وَإِذَا كَانَ طُولُ أَ يُسَاوِي وَاحِدًا وَأَ يُخَالِفُ وَاحِدًا، فَهُوَ دَوَرَانٌ.",
+    "voice_en": "And if the modulus of a is one and a is not one, it is a rotation.",
+    "caption_ar": "|a| = 1 و a ≠ 1: دوران",
+    "caption_en": "|a| = 1 and a ≠ 1: rotation",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-04",
+     "v2/brain/misconceptions/math.json#MC-MATH-272"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "z' = (1+i)z - i"
+     },
+     {
+      "name": "to",
+      "value": "a = \\sqrt{2}e^{i\\frac{\\pi}{4}}"
+     },
+     {
+      "name": "accent",
+      "value": "\\sqrt{2}"
+     }
+    ],
+    "voice_ar": "وَفِي مِثَالِ الدَّرْسِ، طُولُ أَ جَذْرُ اثْنَيْنِ، وَأَ غَيْرُ حَقِيقِيٍّ. فَهُوَ تَشَابُهٌ مُبَاشِرٌ نِسْبَتُهُ جَذْرُ اثْنَيْنِ.",
+    "voice_en": "In the lesson's example, the modulus of a is root two, and a is not real. So it is a direct similarity of ratio root two.",
+    "caption_ar": "تشابه مباشر نسبته √2",
+    "caption_en": "Direct similarity of ratio √2",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-04"
+    ]
+   },
+   {
+    "seconds": 4,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "انظروا إلى a || تعرفوا الطبيعة"
+     },
+     {
+      "name": "accent",
+      "value": "انظروا إلى a"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: اُنْظُرُوا إِلَى أَ، ثُمَّ حَدِّدُوا الطَّبِيعَةَ.",
+    "voice_en": "Remember: look at a, then decide the nature.",
+    "caption_ar": "انظروا إلى a ثم حددوا",
+    "caption_en": "Look at a, then decide",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-04"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4.5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِمَزِيدٍ مِنَ الدُّرُوسِ الْقَصِيرَةِ.",
+   "voice_en": "Follow Fhemt for more short lessons.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_09/source.json#chapter.title",
+   "v2/brain/misconceptions/math.json#MC-MATH-272",
+   "v2/brain/math_trans.json#skill_cards/M-TRF-04",
+   "v2/out/3004/chapter_09/extras.json#q_001"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "When a = 1, z' = z + b is the same as z' = 1*z + b",
+    "lhs": "z + b",
+    "rhs": "1*z + b",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Real part of sqrt(2)e^{i pi/4} equals 1",
+    "lhs": "sqrt(2)*cos(pi/4)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Imaginary part of sqrt(2)e^{i pi/4} equals 1, so 1 + i = sqrt(2)e^{i pi/4}",
+    "lhs": "sqrt(2)*sin(pi/4)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The modulus of 1 + i is sqrt(2)",
+    "lhs": "sqrt(1**2 + 1**2)",
+    "rhs": "sqrt(2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong claim: for z' = z - 3i, the coefficient a is -3 (homothety of ratio -3); but a = 1",
+    "lhs": "Integer(1)",
+    "rhs": "Integer(-3)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 74,
+  "est_seconds": 32,
+  "declared_seconds": 37,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "When a = 1, z' = z + b is the same as z' = 1*z + b",
+    "lhs": "z + b",
+    "rhs": "1*z + b",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "b + z",
+     "rhs": "b + z"
+    }
+   },
+   {
+    "claim_en": "Real part of sqrt(2)e^{i pi/4} equals 1",
+    "lhs": "sqrt(2)*cos(pi/4)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "Imaginary part of sqrt(2)e^{i pi/4} equals 1, so 1 + i = sqrt(2)e^{i pi/4}",
+    "lhs": "sqrt(2)*sin(pi/4)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "The modulus of 1 + i is sqrt(2)",
+    "lhs": "sqrt(1**2 + 1**2)",
+    "rhs": "sqrt(2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "sqrt(2)",
+     "rhs": "sqrt(2)"
+    }
+   },
+   {
+    "claim_en": "Wrong claim: for z' = z - 3i, the coefficient a is -3 (homothety of ratio -3); but a = 1",
+    "lhs": "Integer(1)",
+    "rhs": "Integer(-3)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 4)",
+     "lhs": "1",
+     "rhs": "-3"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3445,
+  "output_tokens": 9951,
+  "output_tokens_details": {
+   "thinking_tokens": 6862
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.053852,
+ "batch_price": true,
+ "fails": []
+}

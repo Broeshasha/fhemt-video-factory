@@ -1,0 +1,217 @@
+{
+ "id": "MIST-3001-MC-SVT-033",
+ "job": {
+  "id": "MIST-3001-MC-SVT-033",
+  "kind": "mistake",
+  "subject": "svt",
+  "batch": "v2/svt_se02",
+  "module": "3001",
+  "chapter": "chapter_02",
+  "also_modules": [],
+  "misconception": "MC-SVT-033",
+  "quiz_options_using_it": 8,
+  "styles": [
+   "wrong_right",
+   "notebook",
+   "kinetic"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: تصنيف الأحماض الأمينية",
+   "en": "Common mistake: classifying amino acids"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "wrong_right",
+   "notebook",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "التصنيف حسب COOH و NH2 المشتركين"
+    },
+    {
+     "name": "right",
+     "value": "التصنيف حسب الجذر R فقط"
+    },
+    {
+     "name": "cross_out",
+     "value": "COOH و NH2 المشتركين"
+    },
+    {
+     "name": "fix",
+     "value": "الجذر R فقط"
+    }
+   ],
+   "voice_ar": "هَلْ تُصَنِّفُونَ الحَمْضَ الأَمِينِيَّ بِالوَظِيفَتَيْنِ المُشْتَرَكَتَيْنِ؟ هٰذَا خَطَأٌ شَائِعٌ.",
+   "voice_en": "Do you classify an amino acid by the two shared groups? This is a common mistake.",
+   "caption_ar": "خطأ شائع في التصنيف",
+   "caption_en": "A common mistake in classifying",
+   "source_ids": [
+    "v2/brain/misconceptions/svt.json#MC-SVT-033"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7.5,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "NH2-CH(R)-COOH || COOH و NH2 مشتركان في كل حمض أميني || الجذر R هو الذي يختلف"
+     }
+    ],
+    "voice_ar": "فِي كُلِّ حَمْضٍ أَمِينِيٍّ: إِنْ أَشْ اِثْنَانِ وَسِي أُو أُو أَشْ. الَّذِي يَخْتَلِفُ هُوَ الجَذْرُ إِرْ فَقَطْ.",
+    "voice_en": "In every amino acid: NH2 and COOH. What differs is the radical R only.",
+    "caption_ar": "المشترك لا يصنف",
+    "caption_en": "What is shared does not classify",
+    "source_ids": [
+     "v2/brain/svt_se02.json#skill_cards/S-STR-01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "حمضي: COOH إضافية || قاعدي: NH2 إضافية || متعادل: لا هذه ولا تلك"
+     },
+     {
+      "name": "accent",
+      "value": "حمضي: COOH إضافية"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "حَمْضِيٌّ: سِي أُو أُو أَشْ إِضَافِيَّةٌ. قَاعِدِيٌّ: إِنْ أَشْ اِثْنَانِ إِضَافِيَّةٌ. مُتَعَادِلٌ: لَا هٰذِهِ وَلَا تِلْكَ.",
+    "voice_en": "Acidic: extra COOH. Basic: extra NH2. Neutral: neither of these.",
+    "caption_ar": "التصنيف حسب الجذر R",
+    "caption_en": "Classify by the radical R",
+    "source_ids": [
+     "v2/brain/misconceptions/svt.json#MC-SVT-033",
+     "v2/brain/svt_se02.json#skill_cards/S-STR-01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "notebook.highlighter",
+    "params": [
+     {
+      "name": "text",
+      "value": "بكالوريا 2012: الليزين، في R وظيفة NH2 إضافية ← قاعدي"
+     },
+     {
+      "name": "highlight",
+      "value": "NH2 إضافية"
+     }
+    ],
+    "voice_ar": "فِي البَكَالُورْيَا سَنَةَ أَلْفَيْنِ وَاثْنَتَيْ عَشْرَةَ: الجَذْرُ فِي اللِّيزِينِ يَحْمِلُ إِنْ أَشْ اِثْنَانِ إِضَافِيَّةً، فَهُوَ قَاعِدِيٌّ.",
+    "voice_en": "In the bac 2012: the radical of lysine carries an extra NH2, so it is basic.",
+    "caption_ar": "مثال: الليزين قاعدي",
+    "caption_en": "Example: lysine is basic",
+    "source_ids": [
+     "v2/out/3001/chapter_02/extras.json#q_002"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "انظروا إلى R فقط: COOH أو NH2 إضافية؟"
+     },
+     {
+      "name": "color",
+      "value": "amber"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: انْظُرُوا إِلَى الجَذْرِ إِرْ فَقَطْ. هَلْ فِيهِ سِي أُو أُو أَشْ أَوْ إِنْ أَشْ اِثْنَانِ إِضَافِيَّةٌ؟",
+    "voice_en": "Remember: look at the radical R only. Does it hold an extra COOH or NH2?",
+    "caption_ar": "انظروا إلى R فقط",
+    "caption_en": "Look at R only",
+    "source_ids": [
+     "v2/brain/svt_se02.json#skill_cards/S-STR-01"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ، وَافْهَمُوا خُطْوَةً خُطْوَةً.",
+   "voice_en": "Follow Fhemt, and understand step by step.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/brain/misconceptions/svt.json#MC-SVT-033",
+   "v2/brain/svt_se02.json#skill_cards/S-STR-01",
+   "v2/out/3001/chapter_02/extras.json#q_002"
+  ],
+  "math_checks": [],
+  "not_sourced": [
+   "The Arabic name of cysteine is not in the pack, so the Cys example was left out.",
+   "COOH and NH2 are read letter by letter in the voice (pronunciation choice, needs native check)."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 80,
+  "est_seconds": 35,
+  "declared_seconds": 38,
+  "styles_used": [
+   "kinetic",
+   "notebook",
+   "wrong_right"
+  ],
+  "sympy": []
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3883,
+  "output_tokens": 7512,
+  "output_tokens_details": {
+   "thinking_tokens": 5383
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.042095,
+ "batch_price": true
+}

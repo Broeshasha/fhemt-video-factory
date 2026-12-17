@@ -1,0 +1,562 @@
+{
+ "id": "KEY-3015-M-EXP-09",
+ "job": {
+  "id": "KEY-3015-M-EXP-09",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch02",
+  "module": "3015",
+  "chapter": "chapter_02",
+  "also_modules": [],
+  "skill": "M-EXP-09",
+  "bac_count": 2,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "قواعد ln: الجداء مجموع والأس معامل",
+   "en": "ln rules: a product becomes a sum, the exponent becomes a factor"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "ln(a + b) = ln a + ln b"
+    },
+    {
+     "name": "right",
+     "value": "ln a + ln b = ln(ab)"
+    },
+    {
+     "name": "cross_out",
+     "value": "ln a + ln b"
+    },
+    {
+     "name": "fix",
+     "value": "ln(ab)"
+    }
+   ],
+   "voice_ar": "لُوغَارِيتْمُ الْمَجْمُوعِ لَيْسَ مَجْمُوعَ اللُّوغَارِيتْمَيْنِ! فَخٌّ كَلَاسِيكِيٌّ فِي قَوَاعِدِ اللُّوغَارِيتْمِ.",
+   "voice_en": "The log of a sum is not the sum of the logs! A classic trap in the log rules.",
+   "caption_ar": "فخ كلاسيكي في قواعد ln",
+   "caption_en": "A classic trap in the ln rules",
+   "source_ids": [
+    "tm/brain/tm_ch02.json#skill_cards/M-EXP-09",
+    "tm/brain/misconceptions/math.json#MC-MATH-037"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\ln(ab)"
+     },
+     {
+      "name": "to",
+      "value": "\\ln a + \\ln b"
+     },
+     {
+      "name": "accent",
+      "value": "\\ln a + \\ln b"
+     }
+    ],
+    "voice_ar": "لِنَتَذَكَّرِ الْقَاعِدَةَ الْأُولَى. مِنْ أَجْلِ أَ وَبِي مُوجَبَيْنِ تَمَامًا، لُوغَارِيتْمُ الْجُدَاءِ يُصْبِحُ مَجْمُوعًا.",
+    "voice_en": "Let's recall the first rule. For a and b strictly positive, the log of a product becomes a sum.",
+    "caption_ar": "الجداء يصبح مجموعا",
+    "caption_en": "A product becomes a sum",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-09"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\ln\\left(a^{n}\\right)"
+     },
+     {
+      "name": "term",
+      "value": "n"
+     },
+     {
+      "name": "direction",
+      "value": "left"
+     },
+     {
+      "name": "result",
+      "value": "n \\ln a"
+     }
+    ],
+    "voice_ar": "وَالْقَاعِدَةُ الثَّانِيَةُ: الْأُسُّ يَنْزِلُ وَيَصِيرُ مُعَامِلًا أَمَامَ اللُّوغَارِيتْمِ. لُوغَارِيتْمُ أَ أُسْ إِنْ يُسَاوِي إِنْ ضَرْبَ لُوغَارِيتْمِ أَ.",
+    "voice_en": "The second rule: the exponent comes down and becomes a factor in front of the log. The log of a to the power n equals n times the log of a.",
+    "caption_ar": "الأس يصبح معاملا",
+    "caption_en": "The exponent becomes a factor",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-09"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "ln(aⁿ) = (ln a)ⁿ"
+     },
+     {
+      "name": "right",
+      "value": "ln(aⁿ) = n ln a"
+     },
+     {
+      "name": "cross_out",
+      "value": "(ln a)ⁿ"
+     },
+     {
+      "name": "fix",
+      "value": "n ln a"
+     }
+    ],
+    "voice_ar": "اِحْذَرُوا: لُوغَارِيتْمُ أَ أُسْ إِنْ لَيْسَ لُوغَارِيتْمَ أَ كُلِّهِ أُسْ إِنْ. الْأُسُّ يُصْبِحُ مُعَامِلًا.",
+    "voice_en": "Careful: the log of a to the power n is not the whole log of a to the power n. The exponent becomes a factor.",
+    "caption_ar": "الأس ليس أسا للوغاريتم",
+    "caption_en": "The exponent is not on the whole log",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-040"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\ln 8 + \\ln 4 - \\ln 2"
+     },
+     {
+      "name": "to",
+      "value": "\\ln\\left(2^{3}\\right) + \\ln\\left(2^{2}\\right) - \\ln 2"
+     },
+     {
+      "name": "accent",
+      "value": "\\ln\\left(2^{3}\\right)"
+     }
+    ],
+    "voice_ar": "لِنَكْتُبْ لُوغَارِيتْمَ ثَمَانِيَةٍ زَائِدَ لُوغَارِيتْمِ أَرْبَعَةٍ نَاقِصَ لُوغَارِيتْمِ اثْنَيْنِ بِدَلَالَةِ لُوغَارِيتْمِ اثْنَيْنِ. أَوَّلًا نَكْتُبُ كُلَّ عَدَدٍ قُوَّةً لِلْعَدَدِ اثْنَيْنِ.",
+    "voice_en": "Let's write ln 8 + ln 4 − ln 2 using ln 2. First we write each number as a power of 2.",
+    "caption_ar": "كل عدد قوة للعدد 2",
+    "caption_en": "Each number as a power of 2",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-09"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\ln\\left(2^{3}\\right)"
+     },
+     {
+      "name": "term",
+      "value": "3"
+     },
+     {
+      "name": "direction",
+      "value": "left"
+     },
+     {
+      "name": "result",
+      "value": "3 \\ln 2"
+     }
+    ],
+    "voice_ar": "ثُمَّ يَنْزِلُ الْأُسُّ مُعَامِلًا: لُوغَارِيتْمُ ثَمَانِيَةٍ يُسَاوِي ثَلَاثَةَ لُوغَارِيتْمِ اثْنَيْنِ، وَلُوغَارِيتْمُ أَرْبَعَةٍ يُسَاوِي اثْنَيْنِ لُوغَارِيتْمِ اثْنَيْنِ.",
+    "voice_en": "Then the exponent comes down as a factor: ln 8 = 3 ln 2, and ln 4 = 2 ln 2.",
+    "caption_ar": "ln 8 = 3 ln 2",
+    "caption_en": "ln 8 = 3 ln 2",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-09"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "3\\ln 2 + 2\\ln 2 - \\ln 2"
+     },
+     {
+      "name": "to",
+      "value": "4\\ln 2"
+     },
+     {
+      "name": "accent",
+      "value": "4\\ln 2"
+     }
+    ],
+    "voice_ar": "ثُمَّ نَجْمَعُ: ثَلَاثَةٌ زَائِدَ اثْنَيْنِ نَاقِصَ وَاحِدٍ تُسَاوِي أَرْبَعَةً. إِذَنْ أَ يُسَاوِي أَرْبَعَةَ لُوغَارِيتْمِ اثْنَيْنِ.",
+    "voice_en": "Then we add: 3 + 2 − 1 = 4. So A = 4 ln 2.",
+    "caption_ar": "A = 4 ln 2",
+    "caption_en": "A = 4 ln 2",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-09"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2022 (جوان) - تقني رياضي - الموضوع 1 - التمرين 4"
+     },
+     {
+      "name": "question",
+      "value": "f(x) = 1 + (x − 1)ln x ، بيّن أنّه من أجل كل x > 0: f(x) − x = (x − 1)(−1 + ln x)"
+     }
+    ],
+    "voice_ar": "هَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، دَوْرَةِ جُوَانَ أَلْفَيْنِ وَاثْنَيْنِ وَعِشْرِينَ، شُعْبَةِ تَقْنِيٍّ رِيَاضِيٍّ. الْمَطْلُوبُ: إِثْبَاتُ مُسَاوَاةٍ.",
+    "voice_en": "This is a real bac question, June 2022 session, Technical Maths stream. The task: prove an equality.",
+    "caption_ar": "سؤال حقيقي: بكالوريا 2022",
+    "caption_en": "A real question: Bac 2022",
+    "source_ids": [
+     "tm/out/3015/chapter_02/practice.json#tp_04"
+    ]
+   },
+   {
+    "seconds": 4,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال 5أ"
+     },
+     {
+      "name": "points",
+      "value": "0.25"
+     }
+    ],
+    "voice_ar": "وَهَذَا الْجُزْءُ يُسَاوِي رُبْعَ نُقْطَةٍ فِي سُلَّمِ التَّنْقِيطِ.",
+    "voice_en": "And this part is worth a quarter of a point on the marking grid.",
+    "caption_ar": "ربع نقطة",
+    "caption_en": "A quarter of a point",
+    "source_ids": [
+     "tm/out/3015/chapter_02/practice.json#tp_04"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "سؤالان منقّطان في فهرس أوراق البكالوريا الحقيقية (2021-2022)"
+     },
+     {
+      "name": "circle",
+      "value": "سؤالان منقّطان"
+     }
+    ],
+    "voice_ar": "وَفِي فِهْرِسِنَا لِأَوْرَاقِ البَكَالُورْيَا الْحَقِيقِيَّةِ، سُؤَالَانِ مُنَقَّطَانِ يَسْتَعْمِلَانِ هَذِهِ الْمَهَارَةَ، بَيْنَ أَلْفَيْنِ وَوَاحِدٍ وَعِشْرِينَ وَأَلْفَيْنِ وَاثْنَيْنِ وَعِشْرِينَ.",
+    "voice_en": "In our index of real bac papers, 2 scored questions use this skill, between 2021 and 2022.",
+    "caption_ar": "سؤالان منقطان في فهرسنا",
+    "caption_en": "2 scored questions in our index",
+    "source_ids": [
+     "tm/brain/math/bac_steps.json#3015/count/M-EXP-09"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالْآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3015/chapter_02/source.json#chapter.title",
+   "tm/brain/tm_ch02.json#skill_cards/M-EXP-09",
+   "tm/brain/misconceptions/math.json#MC-MATH-037",
+   "tm/brain/misconceptions/math.json#MC-MATH-040",
+   "tm/brain/math/bac_steps.json#3015/count/M-EXP-09",
+   "tm/out/3015/chapter_02/practice.json#tp_04"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "ln(ab) = ln a + ln b for a, b > 0",
+    "lhs": "log(a*b)",
+    "rhs": "log(a)+log(b)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "ln(a^n) = n ln a for a > 0",
+    "lhs": "log(a**n)",
+    "rhs": "n*log(a)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "WRONG: ln(a + b) = ln a + ln b must be false",
+    "lhs": "log(a+b)",
+    "rhs": "log(a)+log(b)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "WRONG: ln(a^n) = (ln a)^n must be false",
+    "lhs": "log(a**n)",
+    "rhs": "log(a)**n",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "ln 8 = 3 ln 2",
+    "lhs": "log(8)",
+    "rhs": "3*log(2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "ln 4 = 2 ln 2",
+    "lhs": "log(4)",
+    "rhs": "2*log(2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "3 ln 2 + 2 ln 2 - ln 2 = 4 ln 2",
+    "lhs": "3*log(2)+2*log(2)-log(2)",
+    "rhs": "4*log(2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "A = ln 8 + ln 4 - ln 2 = 4 ln 2",
+    "lhs": "log(8)+log(4)-log(2)",
+    "rhs": "4*log(2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2022: f(x) - x = (x - 1)(-1 + ln x) with f(x) = 1 + (x - 1) ln x",
+    "lhs": "1+(x-1)*log(x)-x",
+    "rhs": "(x-1)*(-1+log(x))",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The pack does not say that the 2022 bac question 5.a uses the ln rules, so the script does not claim it; it is shown only as a real bac item from the chapter."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 7 bac_paper.exam_sheet.header 59 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 152,
+  "est_seconds": 66,
+  "declared_seconds": 69,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "ln(ab) = ln a + ln b for a, b > 0",
+    "lhs": "log(a*b)",
+    "rhs": "log(a)+log(b)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "log(a*b)",
+     "rhs": "log(a) + log(b)"
+    }
+   },
+   {
+    "claim_en": "ln(a^n) = n ln a for a > 0",
+    "lhs": "log(a**n)",
+    "rhs": "n*log(a)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "log(a**n)",
+     "rhs": "n*log(a)"
+    }
+   },
+   {
+    "claim_en": "WRONG: ln(a + b) = ln a + ln b must be false",
+    "lhs": "log(a+b)",
+    "rhs": "log(a)+log(b)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "log(a + b)",
+     "rhs": "log(a) + log(b)"
+    }
+   },
+   {
+    "claim_en": "WRONG: ln(a^n) = (ln a)^n must be false",
+    "lhs": "log(a**n)",
+    "rhs": "log(a)**n",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "log(a**n)",
+     "rhs": "log(a)**n"
+    }
+   },
+   {
+    "claim_en": "ln 8 = 3 ln 2",
+    "lhs": "log(8)",
+    "rhs": "3*log(2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "log(8)",
+     "rhs": "3*log(2)"
+    }
+   },
+   {
+    "claim_en": "ln 4 = 2 ln 2",
+    "lhs": "log(4)",
+    "rhs": "2*log(2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "log(4)",
+     "rhs": "2*log(2)"
+    }
+   },
+   {
+    "claim_en": "3 ln 2 + 2 ln 2 - ln 2 = 4 ln 2",
+    "lhs": "3*log(2)+2*log(2)-log(2)",
+    "rhs": "4*log(2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4*log(2)",
+     "rhs": "4*log(2)"
+    }
+   },
+   {
+    "claim_en": "A = ln 8 + ln 4 - ln 2 = 4 ln 2",
+    "lhs": "log(8)+log(4)-log(2)",
+    "rhs": "4*log(2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-log(2) + log(4) + log(8)",
+     "rhs": "4*log(2)"
+    }
+   },
+   {
+    "claim_en": "Bac 2022: f(x) - x = (x - 1)(-1 + ln x) with f(x) = 1 + (x - 1) ln x",
+    "lhs": "1+(x-1)*log(x)-x",
+    "rhs": "(x-1)*(-1+log(x))",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-x + (x - 1)*log(x) + 1",
+     "rhs": "(x - 1)*(log(x) - 1)"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3782,
+  "output_tokens": 18811,
+  "output_tokens_details": {
+   "thinking_tokens": 13727
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.098489,
+ "batch_price": true
+}

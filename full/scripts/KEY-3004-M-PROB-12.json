@@ -1,0 +1,497 @@
+{
+ "id": "KEY-3004-M-PROB-12",
+ "job": {
+  "id": "KEY-3004-M-PROB-12",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_prob",
+  "module": "3004",
+  "chapter": "chapter_07",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-PROB-12",
+  "bac_count": 0,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "notebook"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "المحاكاة واختبار d²",
+   "en": "Simulation and the d² test"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "notebook"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "d^2 = \\sum (n_i - p_i)^2"
+    },
+    {
+     "name": "to",
+     "value": "d^2 = \\sum (f_i - p_i)^2"
+    },
+    {
+     "name": "accent",
+     "value": "f_i"
+    }
+   ],
+   "voice_ar": "تَذَكَّرُوا: قَبْلَ التَّرْبِيعِ، نُحَوِّلُ التِّكْرَارَاتِ إِلَى تَوَاتُرَاتٍ.",
+   "voice_en": "Remember: before squaring, we turn the counts into frequencies.",
+   "caption_ar": "حوّلوا التكرارات إلى تواترات",
+   "caption_en": "Turn counts into frequencies",
+   "source_ids": [
+    "v2/brain/math_prob.json#skill_cards/M-PROB-12"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "رُميت قطعة نقدية 100 مرة || ظهر الوجه 57 مرة || D₉ = 0,0128"
+     }
+    ],
+    "voice_ar": "رُمِيَتْ قِطْعَةٌ نَقْدِيَّةٌ مِئَةَ مَرَّةٍ، فَظَهَرَ الوَجْهُ سَبْعًا وَخَمْسِينَ مَرَّةً. هَلْ هِيَ مُتَوَازِنَةٌ؟",
+    "voice_en": "A coin was tossed 100 times and showed heads 57 times. Is it fair?",
+    "caption_ar": "هل القطعة متوازنة؟",
+    "caption_en": "Is the coin fair?",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-12"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "n_i"
+     },
+     {
+      "name": "to",
+      "value": "f_i = \\frac{n_i}{n}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{n_i}{n}"
+     }
+    ],
+    "voice_ar": "نَقْسِمُ كُلَّ تِكْرَارٍ عَلَى عَدَدِ الرَّمَيَاتِ، فَنَحْصُلُ عَلَى التَّوَاتُرِ. هَذِهِ هِيَ الخُطْوَةُ الأُولَى.",
+    "voice_en": "We divide each count by the number of tosses and get the frequency. This is the first step.",
+    "caption_ar": "التواتر = التكرار ÷ العدد الكلي",
+    "caption_en": "Frequency = count ÷ total",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-12"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "notebook.highlighter",
+    "params": [
+     {
+      "name": "text",
+      "value": "d² = Σ(fᵢ − pᵢ)² على كل النتائج"
+     },
+     {
+      "name": "highlight",
+      "value": "على كل النتائج"
+     }
+    ],
+    "voice_ar": "ثُمَّ نَجْمَعُ مُرَبَّعَاتِ الفُرُوقِ بَيْنَ التَّوَاتُرِ وَالاحْتِمَالِ عَلَى كُلِّ النَّتَائِجِ، لَا عَلَى نَتِيجَةٍ وَاحِدَةٍ.",
+    "voice_en": "Then we add up the squared differences between frequency and probability over all the outcomes, not just one outcome.",
+    "caption_ar": "نجمع على كل النتائج",
+    "caption_en": "Sum over all the outcomes",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-12",
+     "v2/brain/misconceptions/math.json#MC-MATH-236"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نأخذ حدا واحدا فقط"
+     },
+     {
+      "name": "right",
+      "value": "نجمع كل الحدود بعد التربيع"
+     },
+     {
+      "name": "cross_out",
+      "value": "حدا واحدا فقط"
+     },
+     {
+      "name": "fix",
+      "value": "كل الحدود"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: نَأْخُذُ حَدًّا وَاحِدًا فَقَطْ. وَالصَّحِيحُ أَنْ نَجْمَعَ كُلَّ الحُدُودِ بَعْدَ التَّرْبِيعِ.",
+    "voice_en": "A classic trap: taking only one term. The right way is to add all the terms after squaring.",
+    "caption_ar": "فخ: حد واحد فقط",
+    "caption_en": "Trap: one term only",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-236"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "(0,57 − 0,5)² + (0,43 − 0,5)² || = 2 × 0,0049 || = 0,0098"
+     }
+    ],
+    "voice_ar": "نُرَبِّعُ الفَرْقَ لِكُلِّ نَتِيجَةٍ ثُمَّ نَجْمَعُ، فَنَجِدُ: صِفْر فَاصِل صِفْر صِفْر ثَمَانِيَةٌ وَتِسْعُونَ.",
+    "voice_en": "We square the difference for each outcome, then add, and find 0.0098.",
+    "caption_ar": "نحسب d² على كل النتائج",
+    "caption_en": "We compute d² over all outcomes",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-12"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "d^2 \\le D_9"
+     },
+     {
+      "name": "to",
+      "value": "d^2 > D_9"
+     },
+     {
+      "name": "accent",
+      "value": "D_9"
+     }
+    ],
+    "voice_ar": "إِذَا كَانَ دِي تَرْبِيع أَصْغَرَ مِنْ دِي تِسْعَةٍ أَوْ يُسَاوِيهِ، نَقْبَلُ. وَإِذَا كَانَ أَكْبَرَ، نَرْفُضُ بِمُجَازَفَةٍ عَشَرَةٍ بِالمِائَةِ.",
+    "voice_en": "If d² is less than or equal to D₉, we accept. If it is greater, we reject with a 10 % risk.",
+    "caption_ar": "قاعدة القرار",
+    "caption_en": "The decision rule",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-12",
+     "v2/brain/misconceptions/math.json#MC-MATH-237"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "0,0098 ≤ 0,0128: نقبل أن القطعة متوازنة"
+     },
+     {
+      "name": "color",
+      "value": "amber"
+     }
+    ],
+    "voice_ar": "صِفْر فَاصِل صِفْر صِفْر ثَمَانِيَةٌ وَتِسْعُونَ أَصْغَرُ مِنْ صِفْر فَاصِل صِفْر مِائَةٍ وَثَمَانِيَةٍ وَعِشْرِينَ. إِذَنْ نَقْبَلُ أَنَّ القِطْعَةَ مُتَوَازِنَةٌ.",
+    "voice_en": "0.0098 is less than 0.0128. So we accept that the coin is fair.",
+    "caption_ar": "نقبل أن القطعة متوازنة",
+    "caption_en": "We accept that the coin is fair",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-12"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نرفض إذا d² ≤ D₉"
+     },
+     {
+      "name": "right",
+      "value": "نقبل إذا d² ≤ D₉"
+     },
+     {
+      "name": "cross_out",
+      "value": "نرفض"
+     },
+     {
+      "name": "fix",
+      "value": "نقبل"
+     }
+    ],
+    "voice_ar": "وَانْتَبِهُوا: لَا نَعْكِسُ القَاعِدَةَ، وَالقَرَارُ لَيْسَ أَكِيدًا، وَالمُجَازَفَةُ عَشَرَةٌ بِالمِائَةِ لَا تِسْعُونَ.",
+    "voice_en": "And be careful: do not reverse the rule, the decision is not certain, and the risk is 10 %, not 90 %.",
+    "caption_ar": "لا نعكس قاعدة القرار",
+    "caption_en": "Do not reverse the decision rule",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-237"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة في فهمت"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "v2/brain/math_prob.json#skill_cards/M-PROB-12"
+   ]
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_07/source.json#chapter.title",
+   "v2/brain/math_prob.json#skill_cards/M-PROB-12",
+   "v2/brain/misconceptions/math.json#MC-MATH-236",
+   "v2/brain/misconceptions/math.json#MC-MATH-237"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "d² for the coin with frequencies 0.57 and 0.43 against 0.5 equals 0.0098",
+    "lhs": "(Rational(57,100)-Rational(1,2))**2+(Rational(43,100)-Rational(1,2))**2",
+    "rhs": "Rational(98,10000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(0.57 − 0.5)² = 0.0049",
+    "lhs": "(Rational(57,100)-Rational(1,2))**2",
+    "rhs": "Rational(49,10000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2 × 0.0049 = 0.0098",
+    "lhs": "2*Rational(49,10000)",
+    "rhs": "Rational(98,10000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(0.43 − 0.5)² also equals 0.0049",
+    "lhs": "(Rational(43,100)-Rational(1,2))**2",
+    "rhs": "Rational(49,10000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "0.0128 − 0.0098 = 0.003, so 0.0098 is below D₉ = 0.0128",
+    "lhs": "Rational(128,10000)-Rational(98,10000)",
+    "rhs": "Rational(3,1000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong version using counts instead of frequencies does NOT give 0.0098",
+    "lhs": "(57-Rational(1,2))**2+(43-Rational(1,2))**2",
+    "rhs": "Rational(98,10000)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong version keeping one term only does NOT give 0.0098",
+    "lhs": "(Rational(57,100)-Rational(1,2))**2",
+    "rhs": "Rational(98,10000)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The frequencies 57/100 and 43/100 add up to 1",
+    "lhs": "Rational(57,100)+Rational(43,100)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count for this skill (0 scored questions in 1140, module 3004) was left out on purpose: it does not help this lesson.",
+   "The meaning of D₉ (the 9th decile of simulated d² values) is not explained further, because the pack only gives its definition in one line."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 129,
+  "est_seconds": 56,
+  "declared_seconds": 68,
+  "styles_used": [
+   "math_motion",
+   "notebook",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "d² for the coin with frequencies 0.57 and 0.43 against 0.5 equals 0.0098",
+    "lhs": "(Rational(57,100)-Rational(1,2))**2+(Rational(43,100)-Rational(1,2))**2",
+    "rhs": "Rational(98,10000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "49/5000",
+     "rhs": "49/5000"
+    }
+   },
+   {
+    "claim_en": "(0.57 − 0.5)² = 0.0049",
+    "lhs": "(Rational(57,100)-Rational(1,2))**2",
+    "rhs": "Rational(49,10000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "49/10000",
+     "rhs": "49/10000"
+    }
+   },
+   {
+    "claim_en": "2 × 0.0049 = 0.0098",
+    "lhs": "2*Rational(49,10000)",
+    "rhs": "Rational(98,10000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "49/5000",
+     "rhs": "49/5000"
+    }
+   },
+   {
+    "claim_en": "(0.43 − 0.5)² also equals 0.0049",
+    "lhs": "(Rational(43,100)-Rational(1,2))**2",
+    "rhs": "Rational(49,10000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "49/10000",
+     "rhs": "49/10000"
+    }
+   },
+   {
+    "claim_en": "0.0128 − 0.0098 = 0.003, so 0.0098 is below D₉ = 0.0128",
+    "lhs": "Rational(128,10000)-Rational(98,10000)",
+    "rhs": "Rational(3,1000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3/1000",
+     "rhs": "3/1000"
+    }
+   },
+   {
+    "claim_en": "The wrong version using counts instead of frequencies does NOT give 0.0098",
+    "lhs": "(57-Rational(1,2))**2+(43-Rational(1,2))**2",
+    "rhs": "Rational(98,10000)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 5e+03)",
+     "lhs": "9997/2",
+     "rhs": "49/5000"
+    }
+   },
+   {
+    "claim_en": "The wrong version keeping one term only does NOT give 0.0098",
+    "lhs": "(Rational(57,100)-Rational(1,2))**2",
+    "rhs": "Rational(98,10000)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0.0049)",
+     "lhs": "49/10000",
+     "rhs": "49/5000"
+    }
+   },
+   {
+    "claim_en": "The frequencies 57/100 and 43/100 add up to 1",
+    "lhs": "Rational(57,100)+Rational(43,100)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3443,
+  "output_tokens": 14903,
+  "output_tokens_details": {
+   "thinking_tokens": 10557
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.07861,
+ "batch_price": true
+}

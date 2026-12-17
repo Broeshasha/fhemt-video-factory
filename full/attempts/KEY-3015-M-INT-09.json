@@ -1,0 +1,516 @@
+{
+ "id": "KEY-3015-M-INT-09",
+ "job": {
+  "id": "KEY-3015-M-INT-09",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch06",
+  "module": "3015",
+  "chapter": "chapter_06",
+  "also_modules": [],
+  "skill": "M-INT-09",
+  "bac_count": 0,
+  "styles": [
+   "wrong_right",
+   "notebook",
+   "math_motion"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "الدالة المعرَّفة بتكامل: مشتقتها وقيمتها عند a",
+   "en": "The function defined by an integral: its derivative and its value at a"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "wrong_right",
+   "notebook",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "(∫ₐˣ f(t)dt)′ = f′(x)"
+    },
+    {
+     "name": "right",
+     "value": "(∫ₐˣ f(t)dt)′ = f(x)"
+    },
+    {
+     "name": "cross_out",
+     "value": "f′(x)"
+    },
+    {
+     "name": "fix",
+     "value": "f(x)"
+    }
+   ],
+   "voice_ar": "هَلْ مُشْتَقَّةُ هَذَا التَّكَامُلِ هِيَ إِفْ بْرِيم؟ لَا! لِنَرَ مَعًا لِمَاذَا.",
+   "voice_en": "Is the derivative of this integral f prime? No! Let's see together why.",
+   "caption_ar": "هل المشتقة هي f′؟",
+   "caption_en": "Is the derivative f′?",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-201"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "G(x) = ∫ₐˣ f(t)dt || x هو المتغير"
+     }
+    ],
+    "voice_ar": "لِنَبْدَأْ بِالدَّالَّةِ جِي إِكْس، وَهِيَ تَكَامُلُ إِفْ تِي دِي تِي، مِنْ أَ إِلَى إِكْس.",
+    "voice_en": "Let's start with the function G of x, the integral of f(t)dt, from a to x.",
+    "caption_ar": "دالة معرَّفة بتكامل",
+    "caption_en": "A function defined by an integral",
+    "source_ids": [
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-09"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "G(x)=\\int_a^x f(t)\\,dt"
+     },
+     {
+      "name": "to",
+      "value": "G'(x)=f(x)"
+     },
+     {
+      "name": "accent",
+      "value": "G'(x)=f(x)"
+     }
+    ],
+    "voice_ar": "هَذِهِ الدَّالَّةُ هِيَ الأَصْلِيَّةُ لِلدَّالَّةِ إِفْ، الَّتِي تَنْعَدِمُ عِنْدَ أَ. إِذَنْ مُشْتَقَّتُهَا هِيَ إِفْ.",
+    "voice_en": "This function is the primitive of f that vanishes at a. So its derivative is f.",
+    "caption_ar": "المشتقة هي f",
+    "caption_en": "The derivative is f",
+    "source_ids": [
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-09"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "G′ = f و G(a) = 0"
+     },
+     {
+      "name": "color",
+      "value": "amber"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: مُشْتَقَّةُ جِي تُسَاوِي إِفْ، وَقِيمَةُ جِي عِنْدَ أَ تُسَاوِي صِفْرًا.",
+    "voice_en": "Remember: the derivative of G equals f, and the value of G at a equals zero.",
+    "caption_ar": "G′ = f و G(a) = 0",
+    "caption_en": "G′ = f and G(a) = 0",
+    "source_ids": [
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-09",
+     "tm/brain/misconceptions/math.json#MC-MATH-201"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "G(a) = f(a)"
+     },
+     {
+      "name": "right",
+      "value": "G(a) = 0"
+     },
+     {
+      "name": "cross_out",
+      "value": "f(a)"
+     },
+     {
+      "name": "fix",
+      "value": "0"
+     }
+    ],
+    "voice_ar": "هَذَا فَخٌّ كَلَاسِيكِيٌّ: أَنْ نَظُنَّ أَنَّ قِيمَةَ جِي عِنْدَ أَ هِيَ إِفْ أَ. الصَّحِيحُ أَنَّهَا تُسَاوِي صِفْرًا.",
+    "voice_en": "This is a classic trap: thinking the value of G at a is f(a). The correct value is zero.",
+    "caption_ar": "فخ كلاسيكي: القيمة عند a",
+    "caption_en": "A classic trap: the value at a",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-201"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "Iₙ = ∫ₙ^{n+1} e^{−x}dx || احسب Iₙ وبيّن أن (Iₙ) هندسية"
+     }
+    ],
+    "voice_ar": "لِنُطَبِّقْ ذَلِكَ عَلَى مُتَتَالِيَةٍ: إِي إِنْ تُسَاوِي تَكَامُلَ إِ أُسِّ سَالِبِ إِكْس، مِنْ إِنْ إِلَى إِنْ زَائِدِ وَاحِدٍ.",
+    "voice_en": "Let's apply this to a sequence: I_n equals the integral of e to the minus x, from n to n plus one.",
+    "caption_ar": "مثال: متتالية بتكامل",
+    "caption_en": "Example: a sequence from an integral",
+    "source_ids": [
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-09"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "I_n=\\left[-e^{-x}\\right]_n^{n+1}"
+     },
+     {
+      "name": "to",
+      "value": "I_n=e^{-n}-e^{-n-1}"
+     },
+     {
+      "name": "accent",
+      "value": "e^{-n}-e^{-n-1}"
+     }
+    ],
+    "voice_ar": "الأَصْلِيَّةُ هِيَ سَالِبُ إِ أُسِّ سَالِبِ إِكْس. وَإِنْ ثَابِتٌ، وَالمُتَغَيِّرُ هُوَ إِكْس. نُعَوِّضُ الحَدَّيْنِ.",
+    "voice_en": "The primitive is minus e to the minus x. n is fixed and x is the variable. We substitute the two bounds.",
+    "caption_ar": "نعوّض الحدّين",
+    "caption_en": "Substitute the two bounds",
+    "source_ids": [
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-09"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "Iₙ = (e − 1)e^{−n−1}"
+     },
+     {
+      "name": "color",
+      "value": "amber"
+     }
+    ],
+    "voice_ar": "بَعْدَ التَّبْسِيطِ، نَجِدُ إِي إِنْ تُسَاوِي: إِ نَاقِصُ وَاحِدٍ، ضَرْبَ إِ أُسِّ سَالِبِ إِنْ نَاقِصِ وَاحِدٍ.",
+    "voice_en": "After simplifying, we find I_n equals (e minus one) times e to the minus n minus one.",
+    "caption_ar": "Iₙ = (e − 1)e^{−n−1}",
+    "caption_en": "Iₙ = (e − 1)e^{−n−1}",
+    "source_ids": [
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-09"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\frac{I_{n+1}}{I_n}=\\frac{(e-1)e^{-n-2}}{(e-1)e^{-n-1}}"
+     },
+     {
+      "name": "cancel",
+      "value": "(e-1)"
+     },
+     {
+      "name": "result",
+      "value": "e^{-1}"
+     }
+    ],
+    "voice_ar": "لِنَحْسِبِ النِّسْبَةَ بَيْنَ حَدٍّ وَالَّذِي قَبْلَهُ. العَامِلُ المُشْتَرَكُ يُحْذَفُ، وَيَبْقَى إِ أُسُّ سَالِبِ وَاحِدٍ.",
+    "voice_en": "Let's compute the ratio between a term and the one before it. The common factor cancels, and e to the minus one remains.",
+    "caption_ar": "النسبة تساوي e^{−1}",
+    "caption_en": "The ratio equals e^{−1}",
+    "source_ids": [
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-09"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "notebook.highlighter",
+    "params": [
+     {
+      "name": "text",
+      "value": "(Iₙ) هندسية أساسها 1/e"
+     },
+     {
+      "name": "highlight",
+      "value": "أساسها 1/e"
+     }
+    ],
+    "voice_ar": "النِّسْبَةُ عَدَدٌ ثَابِتٌ. إِذَنِ المُتَتَالِيَةُ هَنْدَسِيَّةٌ، وَأَسَاسُهَا وَاحِدٌ عَلَى إِ. وَهَذَا هُوَ الجَوَابُ النِّهَائِيُّ.",
+    "voice_en": "The ratio is a constant. So the sequence is geometric, with ratio one over e. That is the final answer.",
+    "caption_ar": "هندسية أساسها 1/e",
+    "caption_en": "Geometric with ratio 1/e",
+    "source_ids": [
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-09"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3015/chapter_06/source.json#chapter.title",
+   "tm/brain/tm_ch06.json#skill_cards/M-INT-09",
+   "tm/brain/misconceptions/math.json#MC-MATH-201"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "For f(t)=t^2, the derivative of G(x)=∫ₐˣ t² dt = x³/3 − a³/3 is f(x)=x²",
+    "lhs": "diff(x**3/3 - a**3/3, x)",
+    "rhs": "x**2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version: the derivative of G is NOT f′ (for f(t)=t^2, f′(x)=2x)",
+    "lhs": "diff(x**3/3 - a**3/3, x)",
+    "rhs": "2*x",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "G(a)=0 for G(x)=x³/3 − a³/3",
+    "lhs": "a**3/3 - a**3/3",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version: G(a) is NOT f(a)=a² (for f(t)=t², a>0)",
+    "lhs": "a**3/3 - a**3/3",
+    "rhs": "a**2",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "−e^{−x} is a primitive of e^{−x}",
+    "lhs": "diff(-exp(-x), x)",
+    "rhs": "exp(-x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "[−e^{−x}] from n to n+1 equals e^{−n} − e^{−n−1}",
+    "lhs": "(-exp(-(n+1))) - (-exp(-n))",
+    "rhs": "exp(-n) - exp(-n-1)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "e^{−n} − e^{−n−1} = (e − 1)e^{−n−1}",
+    "lhs": "exp(-n) - exp(-n-1)",
+    "rhs": "(E-1)*exp(-n-1)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "I_{n+1}/I_n = e^{−1}",
+    "lhs": "((E-1)*exp(-(n+1)-1))/((E-1)*exp(-n-1))",
+    "rhs": "exp(-1)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The pack's bac count for M-INT-09 is 0 scored questions, so no bac statistic is used in this video.",
+   "The French-style reading of the letter I in I_n (إِي) is not listed in the pronunciation file and needs a native check.",
+   "The pack's figures (fig_06_mean, fig_09_revolution) do not match this idea, so no figure is used."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "numbers: scene 8 math_motion.term_cancel.expr 2 is not in the pack but a passing sympy check verifies it"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 150,
+  "est_seconds": 65,
+  "declared_seconds": 69,
+  "styles_used": [
+   "math_motion",
+   "notebook",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "For f(t)=t^2, the derivative of G(x)=∫ₐˣ t² dt = x³/3 − a³/3 is f(x)=x²",
+    "lhs": "diff(x**3/3 - a**3/3, x)",
+    "rhs": "x**2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "x**2",
+     "rhs": "x**2"
+    }
+   },
+   {
+    "claim_en": "Wrong version: the derivative of G is NOT f′ (for f(t)=t^2, f′(x)=2x)",
+    "lhs": "diff(x**3/3 - a**3/3, x)",
+    "rhs": "2*x",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "x**2",
+     "rhs": "2*x"
+    }
+   },
+   {
+    "claim_en": "G(a)=0 for G(x)=x³/3 − a³/3",
+    "lhs": "a**3/3 - a**3/3",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "Wrong version: G(a) is NOT f(a)=a² (for f(t)=t², a>0)",
+    "lhs": "a**3/3 - a**3/3",
+    "rhs": "a**2",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "0",
+     "rhs": "a**2"
+    }
+   },
+   {
+    "claim_en": "−e^{−x} is a primitive of e^{−x}",
+    "lhs": "diff(-exp(-x), x)",
+    "rhs": "exp(-x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "exp(-x)",
+     "rhs": "exp(-x)"
+    }
+   },
+   {
+    "claim_en": "[−e^{−x}] from n to n+1 equals e^{−n} − e^{−n−1}",
+    "lhs": "(-exp(-(n+1))) - (-exp(-n))",
+    "rhs": "exp(-n) - exp(-n-1)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-exp(-n - 1) + exp(-n)",
+     "rhs": "-exp(-n - 1) + exp(-n)"
+    }
+   },
+   {
+    "claim_en": "e^{−n} − e^{−n−1} = (e − 1)e^{−n−1}",
+    "lhs": "exp(-n) - exp(-n-1)",
+    "rhs": "(E-1)*exp(-n-1)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-exp(-n - 1) + exp(-n)",
+     "rhs": "(-1 + E)*exp(-n - 1)"
+    }
+   },
+   {
+    "claim_en": "I_{n+1}/I_n = e^{−1}",
+    "lhs": "((E-1)*exp(-(n+1)-1))/((E-1)*exp(-n-1))",
+    "rhs": "exp(-1)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "exp(-n - 2)*exp(n + 1)",
+     "rhs": "exp(-1)"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 1832,
+  "output_tokens": 14201,
+  "output_tokens_details": {
+   "thinking_tokens": 9600
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.073489,
+ "batch_price": true,
+ "fails": []
+}

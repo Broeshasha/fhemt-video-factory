@@ -1,0 +1,284 @@
+{
+ "id": "MIST-3015-MC-MATH-217",
+ "job": {
+  "id": "MIST-3015-MC-MATH-217",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "tm/tm_ch09",
+  "module": "3015",
+  "chapter": "chapter_09",
+  "also_modules": [],
+  "misconception": "MC-MATH-217",
+  "quiz_options_using_it": 17,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: اختيار نموذج العد",
+   "en": "Common mistake: choosing the counting model"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "10^{3}"
+    },
+    {
+     "name": "to",
+     "value": "A_{10}^{3}"
+    },
+    {
+     "name": "accent",
+     "value": "A_{10}^{3}"
+    }
+   ],
+   "voice_ar": "ثَلَاثُ كُرِيَّاتٍ مِنْ عَشْرٍ: أَيُّ قَانُونٍ؟",
+   "voice_en": "Three balls out of ten: which formula?",
+   "caption_ar": "أيّ قانون نستعمل؟",
+   "caption_en": "Which formula do we use?",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-217",
+    "tm/out/3015/chapter_09/extras.json#q_011"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "على التوالي دون إرجاع: $C_{10}^{3}$"
+     },
+     {
+      "name": "right",
+      "value": "على التوالي دون إرجاع: $A_{10}^{3}$"
+     },
+     {
+      "name": "cross_out",
+      "value": "$C_{10}^{3}$"
+     },
+     {
+      "name": "fix",
+      "value": "$A_{10}^{3}$"
+     }
+    ],
+    "voice_ar": "هَذَا خَطَأٌ شَائِعٌ: نَسْتَعْمِلُ سِي مَعَ سَحْبٍ عَلَى التَّوَالِي. وَالصَّحِيحُ: أَ.",
+    "voice_en": "This is a common mistake: using C for a successive draw. The right one: A.",
+    "caption_ar": "خطأ شائع في اختيار النموذج",
+    "caption_en": "A common mistake in choosing the model",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-217"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "الترتيب؟ || التكرار؟"
+     },
+     {
+      "name": "accent",
+      "value": "التكرار؟"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "قَبْلَ الْحِسَابِ، اِسْأَلُوا أَنْفُسَكُمْ: هَلِ التَّرْتِيبُ مُهِمٌّ؟ هَلِ التَّكْرَارُ مُمْكِنٌ؟",
+    "voice_en": "Before calculating, ask yourselves: does order matter? Is repetition possible?",
+    "caption_ar": "هل الترتيب مهم؟ هل التكرار ممكن؟",
+    "caption_en": "Does order matter? Is repetition possible?",
+    "source_ids": [
+     "tm/brain/tm_ch09.json#skill_cards/M-PROB-04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "A_{10}^{3}"
+     },
+     {
+      "name": "to",
+      "value": "10 \\times 9 \\times 8 = 720"
+     },
+     {
+      "name": "accent",
+      "value": "720"
+     }
+    ],
+    "voice_ar": "ثَلَاثُ كُرِيَّاتٍ مِنْ عَشْرٍ عَلَى التَّوَالِي دُونَ إِرْجَاعٍ: عَشْرَةٌ ضَرْبَ تِسْعَةٍ ضَرْبَ ثَمَانِيَةٍ، أَيْ سَبْعُمِائَةٍ وَعِشْرِينَ.",
+    "voice_en": "Three balls out of ten, successively without replacement: ten times nine times eight, that is seven hundred and twenty.",
+    "caption_ar": "عدد الحالات يساوي 720",
+    "caption_en": "The number of cases is 720",
+    "source_ids": [
+     "tm/out/3015/chapter_09/extras.json#q_011",
+     "tm/brain/tm_ch09.json#skill_cards/M-PROB-04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "في آن واحد ← Cₙᵖ || توالي دون إرجاع ← Aₙᵖ || توالي مع إرجاع ← nᵖ"
+     },
+     {
+      "name": "accent",
+      "value": "توالي دون إرجاع ← Aₙᵖ"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "فِي آنٍ وَاحِدٍ: نَسْتَعْمِلُ سِي. عَلَى التَّوَالِي دُونَ إِرْجَاعٍ: نَسْتَعْمِلُ أَ. عَلَى التَّوَالِي مَعَ الإِرْجَاعِ: إِنْ أُسْ بِي.",
+    "voice_en": "At once: use C. Successively without replacement: use A. Successively with replacement: n to the power p.",
+    "caption_ar": "ثلاث حالات، ثلاثة قوانين",
+    "caption_en": "Three cases, three formulas",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-217"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ، وَاسْأَلُوا دَائِمًا: هَلِ التَّرْتِيبُ مُهِمٌّ؟",
+   "voice_en": "Follow Fhemt, and always ask: does order matter?",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": [
+    "tm/brain/tm_ch09.json#skill_cards/M-PROB-04"
+   ]
+  },
+  "source_ids": [
+   "tm/out/3015/chapter_09/source.json#chapter.title",
+   "tm/brain/misconceptions/math.json#MC-MATH-217",
+   "tm/brain/tm_ch09.json#skill_cards/M-PROB-04",
+   "tm/out/3015/chapter_09/extras.json#q_011"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "A(10,3) = 10 x 9 x 8 = 720",
+    "lhs": "10*9*8",
+    "rhs": "720",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong model C(10,3) = 120 does not give the number of successive draws without replacement (720)",
+    "lhs": "10*9*8",
+    "rhs": "120",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The reason why order matters in successive draws is not stated in the pack, so it was left out.",
+   "The bac_fact count (5 questions of 494) was not used in this short video."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 68,
+  "est_seconds": 30,
+  "declared_seconds": 37,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "A(10,3) = 10 x 9 x 8 = 720",
+    "lhs": "10*9*8",
+    "rhs": "720",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "720",
+     "rhs": "720"
+    }
+   },
+   {
+    "claim_en": "The wrong model C(10,3) = 120 does not give the number of successive draws without replacement (720)",
+    "lhs": "10*9*8",
+    "rhs": "120",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 600)",
+     "lhs": "720",
+     "rhs": "120"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2292,
+  "output_tokens": 10074,
+  "output_tokens_details": {
+   "thinking_tokens": 7723
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.053314,
+ "batch_price": true,
+ "fails": []
+}

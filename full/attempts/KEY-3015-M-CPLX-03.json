@@ -1,0 +1,577 @@
+{
+ "id": "KEY-3015-M-CPLX-03",
+ "job": {
+  "id": "KEY-3015-M-CPLX-03",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch10",
+  "module": "3015",
+  "chapter": "chapter_10",
+  "also_modules": [],
+  "skill": "M-CPLX-03",
+  "bac_count": 2,
+  "styles": [
+   "wrong_right",
+   "notebook",
+   "math_motion"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "الجذران التربيعيان لعدد مركب",
+   "en": "The two square roots of a complex number"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "wrong_right",
+   "notebook",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "جذران مترافقان"
+    },
+    {
+     "name": "right",
+     "value": "جذران متعاكسان"
+    },
+    {
+     "name": "cross_out",
+     "value": "مترافقان"
+    },
+    {
+     "name": "fix",
+     "value": "متعاكسان"
+    }
+   ],
+   "voice_ar": "هَلِ الجَذْرَانِ التَّرْبِيعِيَّانِ مُتَرَافِقَانِ أَمْ مُتَعَاكِسَانِ؟",
+   "voice_en": "Are the two square roots conjugate or opposite?",
+   "caption_ar": "مترافقان أم متعاكسان؟",
+   "caption_en": "Conjugate or opposite?",
+   "source_ids": [
+    "tm/brain/tm_ch10.json#skill_cards/M-CPLX-03",
+    "tm/brain/misconceptions/math.json#MC-MATH-245"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5.5,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "الجذران التربيعيان || δ و −δ || متعاكسان دائما"
+     }
+    ],
+    "voice_ar": "لِكُلِّ عَدَدٍ مُرَكَّبٍ غَيْرِ مَعْدُومٍ جَذْرَانِ تَرْبِيعِيَّانِ مُتَعَاكِسَانِ. نَكْتُبُهُمَا دِلْتَا وَنَاقِصُ دِلْتَا.",
+    "voice_en": "Every non-zero complex number has two opposite square roots. We write them delta and minus delta.",
+    "caption_ar": "جذران متعاكسان δ و −δ",
+    "caption_en": "Two opposite roots δ and −δ",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-03"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\delta = x + iy"
+     },
+     {
+      "name": "to",
+      "value": "\\delta^2 = a + ib"
+     },
+     {
+      "name": "accent",
+      "value": "\\delta^2"
+     }
+    ],
+    "voice_ar": "نَفْتَرِضُ الجَذْرَ دِلْتَا يُسَاوِي إِكْس زَائِدُ آيْ إِيغْرِيك، وَنَطْلُبُ أَنْ يُسَاوِيَ مُرَبَّعُهُ العَدَدَ.",
+    "voice_en": "We assume the root delta equals x plus i y, and we require its square to equal the number.",
+    "caption_ar": "نفترض الجذر x + iy",
+    "caption_en": "We assume the root is x + iy",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-246"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "x² − y² = a || x² + y² = |a + ib| || 2xy = b"
+     }
+    ],
+    "voice_ar": "نَحُلُّ: إِكْس تَرْبِيع نَاقِص إِيغْرِيك تَرْبِيع يُسَاوِي أَ، وَإِكْس تَرْبِيع زَائِد إِيغْرِيك تَرْبِيع يُسَاوِي الطُّوَيْلَةَ، وَاثْنَانِ إِكْس إِيغْرِيك يُسَاوِي بِي.",
+    "voice_en": "We solve: x squared minus y squared equals a, x squared plus y squared equals the modulus, and two x y equals b.",
+    "caption_ar": "الجملة الثلاثية",
+    "caption_en": "The three equations",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-03"
+    ]
+   },
+   {
+    "seconds": 4.5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "x² + y² = |z|²"
+     },
+     {
+      "name": "right",
+      "value": "x² + y² = |a + ib|"
+     },
+     {
+      "name": "cross_out",
+      "value": "|z|²"
+     },
+     {
+      "name": "fix",
+      "value": "|a + ib|"
+     }
+    ],
+    "voice_ar": "خَطَأٌ شَائِعٌ: مَجْمُوعُ المُرَبَّعَيْنِ يُسَاوِي الطُّوَيْلَةَ، لَا مُرَبَّعَ الطُّوَيْلَةِ.",
+    "voice_en": "A common mistake: the sum of the squares equals the modulus, not the square of the modulus.",
+    "caption_ar": "الطويلة وليس مربعها",
+    "caption_en": "The modulus, not its square",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-246"
+    ]
+   },
+   {
+    "seconds": 5.5,
+    "template": "notebook.highlighter",
+    "params": [
+     {
+      "name": "text",
+      "value": "عيّن الجذرين التربيعيين للعدد −3 + 4i"
+     },
+     {
+      "name": "highlight",
+      "value": "−3 + 4i"
+     }
+    ],
+    "voice_ar": "لِنُطَبِّقْ عَلَى مِثَالٍ: عَيِّنُوا الجَذْرَيْنِ التَّرْبِيعِيَّيْنِ لِلْعَدَدِ سَالِبِ ثَلَاثَةٍ زَائِدِ أَرْبَعَةِ آيْ.",
+    "voice_en": "Let's apply it to an example: find the square roots of minus three plus four i.",
+    "caption_ar": "مثال: −3 + 4i",
+    "caption_en": "Example: −3 + 4i",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-03"
+    ]
+   },
+   {
+    "seconds": 5.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\sqrt{(-3)^2+4^2}"
+     },
+     {
+      "name": "to",
+      "value": "5"
+     },
+     {
+      "name": "accent",
+      "value": "5"
+     }
+    ],
+    "voice_ar": "نَبْدَأُ بِحِسَابِ الطُّوَيْلَةِ: جَذْرُ تِسْعَةٍ زَائِدِ سِتَّةَ عَشَرَ، فَهِيَ خَمْسَةٌ.",
+    "voice_en": "We start by computing the modulus: square root of nine plus sixteen, so it is five.",
+    "caption_ar": "الطويلة تساوي 5",
+    "caption_en": "The modulus is 5",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-03"
+    ]
+   },
+   {
+    "seconds": 5.5,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "x² − y² = −3 || x² + y² = 5 || x² = 1 ، y² = 4"
+     }
+    ],
+    "voice_ar": "مِنَ المُعَادَلَتَيْنِ الأُولَيَيْنِ نَجِدُ إِكْس تَرْبِيع يُسَاوِي وَاحِدًا، وَإِيغْرِيك تَرْبِيع يُسَاوِي أَرْبَعَةً.",
+    "voice_en": "From the first two equations we find x squared equals one and y squared equals four.",
+    "caption_ar": "x² = 1 و y² = 4",
+    "caption_en": "x² = 1 and y² = 4",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-03"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "إشارة xy هي إشارة b"
+     },
+     {
+      "name": "color",
+      "value": "amber"
+     }
+    ],
+    "voice_ar": "إِشَارَةُ إِكْس إِيغْرِيك هِيَ إِشَارَةُ بِي. وَهُنَا اثْنَانِ إِكْس إِيغْرِيك يُسَاوِي أَرْبَعَةً، فَالإِشَارَةُ وَاحِدَةٌ.",
+    "voice_en": "The sign of xy is the sign of b. Here two x y equals four, so x and y have the same sign.",
+    "caption_ar": "إشارة xy هي إشارة b",
+    "caption_en": "The sign of xy is the sign of b",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-03",
+     "tm/brain/misconceptions/math.json#MC-MATH-245"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "x^2=1,\\ y^2=4"
+     },
+     {
+      "name": "to",
+      "value": "\\delta=\\pm(1+2i)"
+     },
+     {
+      "name": "accent",
+      "value": "\\pm(1+2i)"
+     }
+    ],
+    "voice_ar": "إِذَنِ الجَذْرَانِ: وَاحِدٌ زَائِدُ اثْنَيْنِ آيْ، وَسَالِبُ وَاحِدٍ نَاقِصُ اثْنَيْنِ آيْ.",
+    "voice_en": "So the roots are: one plus two i, and minus one minus two i.",
+    "caption_ar": "1 + 2i و −1 − 2i",
+    "caption_en": "1 + 2i and −1 − 2i",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-03"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "notebook.highlighter",
+    "params": [
+     {
+      "name": "text",
+      "value": "للعدد −a (a > 0): الجذران i√a و −i√a"
+     },
+     {
+      "name": "highlight",
+      "value": "i√a و −i√a"
+     }
+    ],
+    "voice_ar": "وَلِلْعَدَدِ السَّالِبِ جَذْرَانِ أَيْضًا: آيْ جَذْرُ أَ، وَسَالِبُ آيْ جَذْرِ أَ.",
+    "voice_en": "A negative real also has two roots: i times root a, and minus i times root a.",
+    "caption_ar": "للعدد السالب جذران",
+    "caption_en": "A negative real has two roots",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-247"
+    ]
+   },
+   {
+    "seconds": 4,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "الجذران δ و −δ متعاكسان دائما"
+     },
+     {
+      "name": "color",
+      "value": "soft"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: الجَذْرَانِ مُتَعَاكِسَانِ دَائِمًا، وَلَيْسَا مُتَرَافِقَيْنِ.",
+    "voice_en": "Remember: the two roots are always opposite, not conjugate.",
+    "caption_ar": "متعاكسان دائما",
+    "caption_en": "Always opposite",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-245"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3015/chapter_10/source.json#chapter.title",
+   "tm/brain/tm_ch10.json#skill_cards/M-CPLX-03",
+   "tm/brain/misconceptions/math.json#MC-MATH-245",
+   "tm/brain/misconceptions/math.json#MC-MATH-246",
+   "tm/brain/misconceptions/math.json#MC-MATH-247"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The modulus of -3 + 4i is 5",
+    "lhs": "sqrt((-3)**2 + 4**2)",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "With x=1, y=2: x^2 - y^2 = -3",
+    "lhs": "1**2 - 2**2",
+    "rhs": "-3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "With x=1, y=2: x^2 + y^2 = 5",
+    "lhs": "1**2 + 2**2",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "With x=1, y=2: 2xy = 4",
+    "lhs": "2*1*2",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "x^2 = (-3 + 5)/2 = 1",
+    "lhs": "((-3) + 5)/2",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "y^2 = (5 - (-3))/2 = 4",
+    "lhs": "(5 - (-3))/2",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version: x^2 + y^2 = |z|^2 is false (5 is not 25)",
+    "lhs": "1**2 + 2**2",
+    "rhs": "5**2",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong conjugate pair 1+2i, 1-2i would give 2xy = -4, not 4",
+    "lhs": "2*1*(-2)",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(i*sqrt(a))^2 = -a, using i^2 = -1",
+    "lhs": "-1*sqrt(a)**2",
+    "rhs": "-a",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The Arabic reading of the letter i as «آيْ» and of the modulus as «الطُّوَيْلَةُ» is a pronunciation choice, not in the pack or the PRONUNCIATION file; needs native check.",
+   "The concrete wrong pair 1+2i and 1−2i is only an illustration of the registry mistake MC-MATH-245, not a real student answer.",
+   "The bac count (2 scored questions, 2019) was not used in this key-idea video."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 143,
+  "est_seconds": 62,
+  "declared_seconds": 70,
+  "styles_used": [
+   "math_motion",
+   "notebook",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The modulus of -3 + 4i is 5",
+    "lhs": "sqrt((-3)**2 + 4**2)",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5",
+     "rhs": "5"
+    }
+   },
+   {
+    "claim_en": "With x=1, y=2: x^2 - y^2 = -3",
+    "lhs": "1**2 - 2**2",
+    "rhs": "-3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-3",
+     "rhs": "-3"
+    }
+   },
+   {
+    "claim_en": "With x=1, y=2: x^2 + y^2 = 5",
+    "lhs": "1**2 + 2**2",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5",
+     "rhs": "5"
+    }
+   },
+   {
+    "claim_en": "With x=1, y=2: 2xy = 4",
+    "lhs": "2*1*2",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4",
+     "rhs": "4"
+    }
+   },
+   {
+    "claim_en": "x^2 = (-3 + 5)/2 = 1",
+    "lhs": "((-3) + 5)/2",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "y^2 = (5 - (-3))/2 = 4",
+    "lhs": "(5 - (-3))/2",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4",
+     "rhs": "4"
+    }
+   },
+   {
+    "claim_en": "Wrong version: x^2 + y^2 = |z|^2 is false (5 is not 25)",
+    "lhs": "1**2 + 2**2",
+    "rhs": "5**2",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 20)",
+     "lhs": "5",
+     "rhs": "25"
+    }
+   },
+   {
+    "claim_en": "Wrong conjugate pair 1+2i, 1-2i would give 2xy = -4, not 4",
+    "lhs": "2*1*(-2)",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 8)",
+     "lhs": "-4",
+     "rhs": "4"
+    }
+   },
+   {
+    "claim_en": "(i*sqrt(a))^2 = -a, using i^2 = -1",
+    "lhs": "-1*sqrt(a)**2",
+    "rhs": "-a",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-a",
+     "rhs": "-a"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2603,
+  "output_tokens": 14889,
+  "output_tokens_details": {
+   "thinking_tokens": 9938
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.0777,
+ "batch_price": true,
+ "fails": []
+}

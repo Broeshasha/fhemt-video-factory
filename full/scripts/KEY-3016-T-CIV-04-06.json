@@ -1,0 +1,475 @@
+{
+ "id": "KEY-3016-T-CIV-04-06",
+ "job": {
+  "id": "KEY-3016-T-CIV-04-06",
+  "kind": "key_idea",
+  "subject": "tech",
+  "batch": "tm/civ_ch04",
+  "module": "3016",
+  "chapter": "chapter_04",
+  "also_modules": [],
+  "skill": "T-CIV-04-06",
+  "bac_count": 0,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "kinetic"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "الإجهاد المماسي τmax",
+   "en": "Shear stress τmax"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\frac{T}{S}"
+    },
+    {
+     "name": "to",
+     "value": "1.5 \\times \\frac{T}{S}"
+    },
+    {
+     "name": "accent",
+     "value": "1.5"
+    }
+   ],
+   "voice_ar": "هَلْ تَعْرِفُونَ كَمْ يَزِيدُ الإِجْهَادُ المُمَاسِّيُّ الأَعْظَمِيُّ عَلَى المُتَوَسِّطِ؟",
+   "voice_en": "Do you know by how much the maximum shear stress exceeds the mean?",
+   "caption_ar": "كم يزيد τmax على المتوسط؟",
+   "caption_en": "By how much does τmax exceed the mean?",
+   "source_ids": [
+    "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-06"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "الجهد القاطع T || يولد || τ"
+     },
+     {
+      "name": "accent",
+      "value": "τ"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "الفِكْرَةُ الأَسَاسِيَّةُ: الجُهْدُ القَاطِعُ تِي يُوَلِّدُ الإِجْهَادَ المُمَاسِّيَّ تُو.",
+    "voice_en": "The key idea: the shear force T creates the shear stress τ.",
+    "caption_ar": "T يولد τ",
+    "caption_en": "T creates τ",
+    "source_ids": [
+     "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-06"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3016/chapter_04/svg/civ_ch04_stress.svg"
+     },
+     {
+      "name": "labels",
+      "value": "الليف المحايد: τ أعظمي || الليفان الطرفيان: τ معدوم"
+     },
+     {
+      "name": "accent_label",
+      "value": "الليف المحايد: τ أعظمي"
+     }
+    ],
+    "voice_ar": "لَاحِظُوا: فِي مَقْطَعٍ مُسْتَطِيلٍ، تُو أَعْظَمِيٌّ عَلَى اللِّيفِ المُحَايِدِ، وَمَعْدُومٌ فِي اللِّيفَيْنِ الطَّرَفِيَّيْنِ.",
+    "voice_en": "Notice: in a rectangular section, τ is largest on the neutral fibre and zero at the two extreme fibres.",
+    "caption_ar": "τ أعظمي على الليف المحايد",
+    "caption_en": "τ is largest on the neutral fibre",
+    "source_ids": [
+     "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-06",
+     "tm/brain/misconceptions/tech.json#MC-TECH-0028"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\tau_{max} = \\frac{3T}{2bh}"
+     },
+     {
+      "name": "to",
+      "value": "\\tau_{max} = 1.5 \\times \\frac{T}{S}"
+     },
+     {
+      "name": "accent",
+      "value": "1.5"
+     }
+    ],
+    "voice_ar": "فِي المُسْتَطِيلِ: تُو مَاكْس يُسَاوِي ثَلَاثَةُ تِي عَلَى اثْنَيْنِ بِي أَشْ، أَيْ وَاحِدٌ فَاصِلٌ خَمْسَةٌ ضَرْبَ تِي عَلَى إِسْ.",
+    "voice_en": "For the rectangle: τmax equals 3T over 2bh, that is 1.5 times T over S.",
+    "caption_ar": "τmax = 1.5 × T/S",
+    "caption_en": "τmax = 1.5 × T/S",
+    "source_ids": [
+     "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-06"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "τmax = T/S"
+     },
+     {
+      "name": "right",
+      "value": "τmax = 1.5 × T/S"
+     },
+     {
+      "name": "cross_out",
+      "value": "T/S"
+     },
+     {
+      "name": "fix",
+      "value": "1.5"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: أَخْذُ المُتَوَسِّطِ تِي عَلَى إِسْ. لَكِنَّ المُتَوَسِّطَ لَيْسَ الأَعْظَمِيَّ. المُعَامِلُ الصَّحِيحُ: وَاحِدٌ فَاصِلٌ خَمْسَةٌ.",
+    "voice_en": "A classic trap: taking the mean T over S. But the mean is not the maximum. The right factor is 1.5.",
+    "caption_ar": "المتوسط ليس الأعظمي",
+    "caption_en": "The mean is not the maximum",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0027"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "T = 30\\ kN"
+     },
+     {
+      "name": "to",
+      "value": "T = 3000\\ daN"
+     },
+     {
+      "name": "accent",
+      "value": "3000"
+     }
+    ],
+    "voice_ar": "لِنُطَبِّقْ عَلَى مِثَالٍ. تِي يُسَاوِي ثَلَاثِينَ كِيلُو نِيُوتِن. نُحَوِّلُهُ إِلَى دِيكَا نِيُوتِن: ثَلَاثَةُ آلَافٍ.",
+    "voice_en": "Let's apply it to an example. T = 30 kN. We convert it to daN: 3000.",
+    "caption_ar": "نحوّل T إلى daN",
+    "caption_en": "Convert T to daN",
+    "source_ids": [
+     "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-06"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "S = b \\times h = 20 \\times 30"
+     },
+     {
+      "name": "term",
+      "value": "20 \\times 30"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "S = 600\\ cm^2"
+     }
+    ],
+    "voice_ar": "لِنَحْسُبِ المِسَاحَةَ. بِي يُسَاوِي عِشْرِينَ وَأَشْ ثَلَاثِينَ سَنْتِيمِتْر. إِذَنْ إِسْ يُسَاوِي سِتِّمِائَةِ سَنْتِيمِتْر مُرَبَّع.",
+    "voice_en": "Let's compute the area. b = 20 and h = 30 cm. So S = 600 cm².",
+    "caption_ar": "S = 600 cm²",
+    "caption_en": "S = 600 cm²",
+    "source_ids": [
+     "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-06"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\tau_{max} = \\frac{3 \\times 3000}{2 \\times 600}"
+     },
+     {
+      "name": "to",
+      "value": "\\tau_{max} = 7.5\\ daN/cm^2"
+     },
+     {
+      "name": "accent",
+      "value": "7.5"
+     }
+    ],
+    "voice_ar": "نُعَوِّضُ: ثَلَاثَةٌ ضَرْبَ ثَلَاثَةِ آلَافٍ عَلَى اثْنَيْنِ ضَرْبَ سِتِّمِائَةٍ، يُسَاوِي سَبْعَةٌ فَاصِلٌ خَمْسَةٌ دِيكَا نِيُوتِن عَلَى سَنْتِيمِتْر مُرَبَّع.",
+    "voice_en": "We substitute: 3 times 3000 over 2 times 600 equals 7.5 daN/cm².",
+    "caption_ar": "τmax = 7.5 daN/cm²",
+    "caption_en": "τmax = 7.5 daN/cm²",
+    "source_ids": [
+     "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-06"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "T → τ || Mf → σ || τmax ≤ τ̄"
+     },
+     {
+      "name": "accent",
+      "value": "τmax ≤ τ̄"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "لَاحِظُوا الفَرْقَ: تِي يُوَلِّدُ تُو، وَإِمْ إِفْ يُوَلِّدُ سِيغْمَا. وَالشَّرْطُ: تُو مَاكْس أَصْغَرُ مِنْ تُو بَارْ أَوْ يُسَاوِيهِ.",
+    "voice_en": "Notice the difference: T creates τ, and Mf creates σ. The condition: τmax is less than or equal to τ̄.",
+    "caption_ar": "τ من T، و σ من Mf",
+    "caption_en": "τ comes from T, σ from Mf",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0048",
+     "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-06"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 6,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة في فهمت"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "And now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3016/chapter_04/source.json#chapter.title",
+   "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-06",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0027",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0028",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0048"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "3T/(2bh) equals 1.5 times T/S with S = b*h",
+    "lhs": "3*T/(2*b*h)",
+    "rhs": "Rational(3,2)*T/(b*h)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The mean T/S is not the maximum 3T/(2S) (wrong version must be false)",
+    "lhs": "T/S",
+    "rhs": "3*T/(2*S)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "30 kN converted to daN (x100) gives 3000",
+    "lhs": "30*100",
+    "rhs": "3000",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "S = 20 x 30 = 600 cm2",
+    "lhs": "20*30",
+    "rhs": "600",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "3*3000/(2*600) = 7.5",
+    "lhs": "(3*3000)/(2*600)",
+    "rhs": "Rational(15,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "1.5 equals 3/2",
+    "lhs": "Rational(3,2)",
+    "rhs": "Float(1.5)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "Arabic spoken names for Mf, σ, kN, daN, cm and h are not in the pack; read letter by letter or as unit names following the pronunciation file.",
+   "The pack does not describe what is inside the figure civ_ch04_stress.svg; its use as the shear-stress diagram is assumed from its name.",
+   "The conversion 30 kN to 3000 daN is derived from the pack hint (x100) and the worked example step, not stated word for word."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 137,
+  "est_seconds": 60,
+  "declared_seconds": 68,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "3T/(2bh) equals 1.5 times T/S with S = b*h",
+    "lhs": "3*T/(2*b*h)",
+    "rhs": "Rational(3,2)*T/(b*h)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3*T/(2*b*h)",
+     "rhs": "3*T/(2*b*h)"
+    }
+   },
+   {
+    "claim_en": "The mean T/S is not the maximum 3T/(2S) (wrong version must be false)",
+    "lhs": "T/S",
+    "rhs": "3*T/(2*S)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "T/S",
+     "rhs": "3*T/(2*S)"
+    }
+   },
+   {
+    "claim_en": "30 kN converted to daN (x100) gives 3000",
+    "lhs": "30*100",
+    "rhs": "3000",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3000",
+     "rhs": "3000"
+    }
+   },
+   {
+    "claim_en": "S = 20 x 30 = 600 cm2",
+    "lhs": "20*30",
+    "rhs": "600",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "600",
+     "rhs": "600"
+    }
+   },
+   {
+    "claim_en": "3*3000/(2*600) = 7.5",
+    "lhs": "(3*3000)/(2*600)",
+    "rhs": "Rational(15,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "15/2",
+     "rhs": "15/2"
+    }
+   },
+   {
+    "claim_en": "1.5 equals 3/2",
+    "lhs": "Rational(3,2)",
+    "rhs": "Float(1.5)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3/2",
+     "rhs": "1.50000000000000"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2797,
+  "output_tokens": 13689,
+  "output_tokens_details": {
+   "thinking_tokens": 9404
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.071894,
+ "batch_price": true
+}

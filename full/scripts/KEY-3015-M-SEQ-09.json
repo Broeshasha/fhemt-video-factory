@@ -1,0 +1,572 @@
+{
+ "id": "KEY-3015-M-SEQ-09",
+ "job": {
+  "id": "KEY-3015-M-SEQ-09",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch05",
+  "module": "3015",
+  "chapter": "chapter_05",
+  "also_modules": [],
+  "skill": "M-SEQ-09",
+  "bac_count": 21,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "المجاميع والجداءات: عدّ الحدود أولا",
+   "en": "Sums and products: count the terms first"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "عدد الحدود = الأخير − الأول"
+    },
+    {
+     "name": "right",
+     "value": "عدد الحدود = الأخير − الأول + 1"
+    },
+    {
+     "name": "cross_out",
+     "value": "= الأخير − الأول"
+    },
+    {
+     "name": "fix",
+     "value": "+ 1"
+    }
+   ],
+   "voice_ar": "كَمْ حَدًّا فِي مَجْمُوعٍ؟ هُنَا يَقَعُ فَخٌّ كَلَاسِيكِيٌّ.",
+   "voice_en": "How many terms are in a sum? Here is a classic trap.",
+   "caption_ar": "كم حدا في المجموع؟",
+   "caption_en": "How many terms in the sum?",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-175"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "n - 0"
+     },
+     {
+      "name": "to",
+      "value": "n - 0 + 1 = n + 1"
+     },
+     {
+      "name": "accent",
+      "value": "+ 1"
+     }
+    ],
+    "voice_ar": "عَدَدُ الحُدُودِ: دَلِيلُ الأَخِيرِ نَاقِصَ دَلِيلِ الأَوَّلِ، زَائِدَ وَاحِدٍ. فَمِنْ يُو صِفْرٍ إِلَى يُو إِنْ: إِنْ زَائِدَ وَاحِدٍ حَدًّا.",
+    "voice_en": "Number of terms: index of the last minus index of the first, plus one. So from u-zero to u-n: n plus one terms.",
+    "caption_ar": "من u₀ إلى uₙ: n + 1 حدا",
+    "caption_en": "From u₀ to uₙ: n + 1 terms",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-09",
+     "tm/brain/misconceptions/math.json#MC-MATH-175"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "احسب S = 2 + 6 + 18 + ⋯ + 2 × 3⁵"
+     },
+     {
+      "name": "circle",
+      "value": "2 × 3⁵"
+     }
+    ],
+    "voice_ar": "لِنَحْسِبْ: اثْنَانِ زَائِدَ سِتَّةٍ زَائِدَ ثَمَانِيَةَ عَشَرَ، وَهَكَذَا إِلَى اثْنَيْنِ ضَرْبِ ثَلَاثَةٍ أُسُّ خَمْسَةٍ.",
+    "voice_en": "Let's compute: two plus six plus eighteen, and so on up to two times three to the power five.",
+    "caption_ar": "مثال: مجموع هندسي",
+    "caption_en": "Example: a geometric sum",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-09"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "5 - 0"
+     },
+     {
+      "name": "to",
+      "value": "5 - 0 + 1 = 6"
+     },
+     {
+      "name": "accent",
+      "value": "+ 1"
+     }
+    ],
+    "voice_ar": "نَلَاحِظُ: الحَدُّ الأَوَّلُ اثْنَانِ، وَالأَسَاسُ ثَلَاثَةٌ. وَالأُسُّ مِنْ صِفْرٍ إِلَى خَمْسَةٍ: إِذَنْ سِتَّةُ حُدُودٍ.",
+    "voice_en": "We notice: the first term is two, the ratio is three. The exponent goes from zero to five: so six terms.",
+    "caption_ar": "الأسس من 0 إلى 5: 6 حدود",
+    "caption_en": "Exponents from 0 to 5: 6 terms",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-09"
+    ]
+   },
+   {
+    "seconds": 5.5,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "S = 2 \\times \\frac{1-3^{6}}{-2}"
+     },
+     {
+      "name": "cancel",
+      "value": "2 || -2"
+     },
+     {
+      "name": "result",
+      "value": "3^{6} - 1"
+     }
+    ],
+    "voice_ar": "نُطَبِّقُ قَانُونَ المَجْمُوعِ الهَنْدَسِيِّ. وَاحِدٌ نَاقِصُ ثَلَاثَةٍ يُسَاوِي سَالِبَ اثْنَيْنِ، فَيَخْتَصِرُ الاثْنَانِ.",
+    "voice_en": "We apply the geometric-sum formula. One minus three equals minus two, so the twos cancel.",
+    "caption_ar": "1 − 3 = −2 فيُختصر",
+    "caption_en": "1 − 3 = −2, so it simplifies",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-09"
+    ]
+   },
+   {
+    "seconds": 5.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "3^{6} - 1"
+     },
+     {
+      "name": "to",
+      "value": "729 - 1 = 728"
+     },
+     {
+      "name": "accent",
+      "value": "728"
+     }
+    ],
+    "voice_ar": "ثَلَاثَةٌ أُسُّ سِتَّةٍ يُسَاوِي سَبْعَمِائَةٍ وَتِسْعَةً وَعِشْرِينَ. إِذَنْ المَجْمُوعُ سَبْعُمِائَةٍ وَثَمَانِيَةٌ وَعِشْرُونَ.",
+    "voice_en": "Three to the power six equals seven hundred twenty-nine. So the sum is seven hundred twenty-eight.",
+    "caption_ar": "S = 728",
+    "caption_en": "S = 728",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-09"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "بكالوريا 2025 - جوان - تقني رياضي - الموضوع 1 - التمرين 2"
+     },
+     {
+      "name": "question",
+      "value": "إذا كان uₙ = 4e^{vₙ} و Sₙ = v₀ + ⋯ + vₙ = 4(1 − ln 2)(1 − (1/2)ⁿ⁺¹)، استنتج بدلالة n الجداء pₙ = u₀ × u₁ × ⋯ × uₙ"
+     }
+    ],
+    "voice_ar": "فِي فِهْرِسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ، وَاحِدٌ وَعِشْرُونَ سُؤَالًا مُنَقَّطًا يَسْتَعْمِلُ هَذِهِ المَهَارَةَ، فِي ثَمَانِيَةِ أَعْوَامٍ مُخْتَلِفَةٍ. لِنَرَ مِثَالًا.",
+    "voice_en": "In our index of real bac papers, 21 scored questions use this skill, in 8 different years. Let's see an example.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "tm/brain/math/bac_steps.json#3015/count/M-SEQ-09",
+     "tm/out/3015/chapter_05/practice.json#tp_04"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "pₙ = u₀ × u₁ × ⋯ × uₙ و uₙ = 4e^{vₙ}"
+     },
+     {
+      "name": "circle",
+      "value": "uₙ = 4e^{vₙ}"
+     }
+    ],
+    "voice_ar": "نُرِيدُ الجُدَاءَ بِي إِنْ. نَعْرِفُ أَنَّ يُو إِنْ يُسَاوِي أَرْبَعَةً ضَرْبَ إِ أُسْ فِي إِنْ.",
+    "voice_en": "We want the product p-n. We know u-n equals four times e to the v-n.",
+    "caption_ar": "نعوّض كل حد",
+    "caption_en": "Substitute each term",
+    "source_ids": [
+     "tm/out/3015/chapter_05/practice.json#tp_04"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "(4e^{v_0}) \\times (4e^{v_1}) \\times \\cdots \\times (4e^{v_n})"
+     },
+     {
+      "name": "to",
+      "value": "4^{n+1} \\times e^{v_0 + v_1 + \\cdots + v_n}"
+     },
+     {
+      "name": "accent",
+      "value": "4^{n+1}"
+     }
+    ],
+    "voice_ar": "نَكْتُبُ الجُدَاءَ. أَرْبَعَةٌ تَتَكَرَّرُ إِنْ زَائِدَ وَاحِدٍ مَرَّةً، وَأُسُسُ إِ تُجْمَعُ.",
+    "voice_en": "We write the product. Four repeats n plus one times, and the exponents of e add up.",
+    "caption_ar": "العوامل تتكرر والأسس تُجمع",
+    "caption_en": "Factors repeat, exponents add",
+    "source_ids": [
+     "tm/out/3015/chapter_05/practice.json#tp_04",
+     "tm/brain/misconceptions/math.json#MC-MATH-178"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "حساب الجداء"
+     },
+     {
+      "name": "points",
+      "value": "0.25"
+     }
+    ],
+    "voice_ar": "إِذَنْ بِي إِنْ يُسَاوِي أَرْبَعَةً أُسُّ إِنْ زَائِدَ وَاحِدٍ، ضَرْبَ إِ أُسْ إِسْ إِنْ. وَهَذَا رُبْعُ نُقْطَةٍ فِي البَكَالُورْيَا.",
+    "voice_en": "So p-n equals four to the power n plus one, times e to the S-n. And this is a quarter of a point in the bac.",
+    "caption_ar": "pₙ = 4ⁿ⁺¹ × e^{Sₙ}",
+    "caption_en": "pₙ = 4ⁿ⁺¹ × e^{Sₙ}",
+    "source_ids": [
+     "tm/out/3015/chapter_05/practice.json#tp_04"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3015/chapter_05/source.json#chapter.title",
+   "tm/brain/tm_ch05.json#skill_cards/M-SEQ-09",
+   "tm/brain/misconceptions/math.json#MC-MATH-175",
+   "tm/brain/misconceptions/math.json#MC-MATH-178",
+   "tm/brain/math/bac_steps.json#3015/count/M-SEQ-09",
+   "tm/out/3015/chapter_05/practice.json#tp_04"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Number of terms from index 0 to n is n + 1",
+    "lhs": "n - 0 + 1",
+    "rhs": "n + 1",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong count (last − first without +1) is not n + 1",
+    "lhs": "n - 0",
+    "rhs": "n + 1",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Exponents 0 to 5 give 6 terms",
+    "lhs": "5 - 0 + 1",
+    "rhs": "6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "1 − 3 = −2",
+    "lhs": "1 - 3",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2(1 − 3^6)/(−2) = 3^6 − 1",
+    "lhs": "2*(1 - 3**6)/(-2)",
+    "rhs": "3**6 - 1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Geometric sum formula 2(1 − 3^6)/(1 − 3) = 728",
+    "lhs": "2*(1 - 3**6)/(1 - 3)",
+    "rhs": "728",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "3^6 = 729",
+    "lhs": "3**6",
+    "rhs": "729",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "3^6 − 1 = 728",
+    "lhs": "3**6 - 1",
+    "rhs": "728",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Direct sum 2 + 6 + 18 + 54 + 162 + 486 = 728",
+    "lhs": "2 + 6 + 18 + 54 + 162 + 486",
+    "rhs": "728",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Product of (4e^{v}) factors: three-factor case equals 4^3 e^{sum} (n = 2, 4^{n+1})",
+    "lhs": "(4*exp(v0))*(4*exp(v1))*(4*exp(v2))",
+    "rhs": "4**3*exp(v0 + v1 + v2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The arithmetic-sum formula and the ln-sum rule are in the pack but are not used in this video to keep it short.",
+   "The value 3^6 = 729 is a direct calculation, not written in the pack (the pack gives S = 728)."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 6 bac_paper.exam_sheet.header 57 chars (max 40)",
+   "numbers: scene 5 math_motion.equation_morph.to 729 is not in the pack but a passing sympy check verifies it"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 149,
+  "est_seconds": 65,
+  "declared_seconds": 66,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Number of terms from index 0 to n is n + 1",
+    "lhs": "n - 0 + 1",
+    "rhs": "n + 1",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "n + 1",
+     "rhs": "n + 1"
+    }
+   },
+   {
+    "claim_en": "The wrong count (last − first without +1) is not n + 1",
+    "lhs": "n - 0",
+    "rhs": "n + 1",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 1)",
+     "lhs": "n",
+     "rhs": "n + 1"
+    }
+   },
+   {
+    "claim_en": "Exponents 0 to 5 give 6 terms",
+    "lhs": "5 - 0 + 1",
+    "rhs": "6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "6",
+     "rhs": "6"
+    }
+   },
+   {
+    "claim_en": "1 − 3 = −2",
+    "lhs": "1 - 3",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-2",
+     "rhs": "-2"
+    }
+   },
+   {
+    "claim_en": "2(1 − 3^6)/(−2) = 3^6 − 1",
+    "lhs": "2*(1 - 3**6)/(-2)",
+    "rhs": "3**6 - 1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "728",
+     "rhs": "728"
+    }
+   },
+   {
+    "claim_en": "Geometric sum formula 2(1 − 3^6)/(1 − 3) = 728",
+    "lhs": "2*(1 - 3**6)/(1 - 3)",
+    "rhs": "728",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "728",
+     "rhs": "728"
+    }
+   },
+   {
+    "claim_en": "3^6 = 729",
+    "lhs": "3**6",
+    "rhs": "729",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "729",
+     "rhs": "729"
+    }
+   },
+   {
+    "claim_en": "3^6 − 1 = 728",
+    "lhs": "3**6 - 1",
+    "rhs": "728",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "728",
+     "rhs": "728"
+    }
+   },
+   {
+    "claim_en": "Direct sum 2 + 6 + 18 + 54 + 162 + 486 = 728",
+    "lhs": "2 + 6 + 18 + 54 + 162 + 486",
+    "rhs": "728",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "728",
+     "rhs": "728"
+    }
+   },
+   {
+    "claim_en": "Product of (4e^{v}) factors: three-factor case equals 4^3 e^{sum} (n = 2, 4^{n+1})",
+    "lhs": "(4*exp(v0))*(4*exp(v1))*(4*exp(v2))",
+    "rhs": "4**3*exp(v0 + v1 + v2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "64*exp(v0)*exp(v1)*exp(v2)",
+     "rhs": "64*exp(v0 + v1 + v2)"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4047,
+  "output_tokens": 18768,
+  "output_tokens_details": {
+   "thinking_tokens": 13769
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.098539,
+ "batch_price": true
+}

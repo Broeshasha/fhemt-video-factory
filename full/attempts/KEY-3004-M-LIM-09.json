@@ -1,0 +1,445 @@
+{
+ "id": "KEY-3004-M-LIM-09",
+ "job": {
+  "id": "KEY-3004-M-LIM-09",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch03",
+  "module": "3004",
+  "chapter": "chapter_03",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-LIM-09",
+  "bac_count": 26,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "المقارب المائل: متى يكون المستقيم مقاربا؟",
+   "en": "Oblique asymptote: when is a line an asymptote?"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.graph_draw",
+   "params": [
+    {
+     "name": "curve",
+     "value": "2x+1+\\frac{3}{x-1}"
+    },
+    {
+     "name": "x_min",
+     "value": "2"
+    },
+    {
+     "name": "x_max",
+     "value": "8"
+    },
+    {
+     "name": "marks",
+     "value": "y = 2x + 1"
+    },
+    {
+     "name": "accent",
+     "value": "المستقيم y = 2x + 1"
+    }
+   ],
+   "voice_ar": "مَتَى يَكُونُ المُسْتَقِيمُ مُقَارِبًا مَائِلًا لِلْمُنْحَنَى؟ لِنَرَ.",
+   "voice_en": "When is a line an oblique asymptote of the curve? Let's see.",
+   "caption_ar": "متى يكون المستقيم مقاربا مائلا؟",
+   "caption_en": "When is a line an oblique asymptote?",
+   "source_ids": [
+    "v2/brain/math_ch03.json#skill_cards/M-LIM-09"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f(x)=ax+b+r(x)"
+     },
+     {
+      "name": "to",
+      "value": "r(x) \\to 0"
+     },
+     {
+      "name": "accent",
+      "value": "r(x) \\to 0"
+     }
+    ],
+    "voice_ar": "نَكْتُبُ إِفْ إِكْس يُسَاوِي أَ إِكْس زَائِدُ بِي زَائِدُ آرْ إِكْس. ثُمَّ نُبَيِّنُ أَنَّ آرْ إِكْس يَؤُولُ إِلَى صِفْرٍ.",
+    "voice_en": "We write f(x) = ax + b + r(x). Then we show that r(x) tends to zero.",
+    "caption_ar": "نكتب f(x) = ax + b + r(x)",
+    "caption_en": "Write f(x) = ax + b + r(x)",
+    "source_ids": [
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-09"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "2x+1+\\frac{3}{x-1}-(2x+1)"
+     },
+     {
+      "name": "cancel",
+      "value": "2x+1 || -(2x+1)"
+     },
+     {
+      "name": "result",
+      "value": "\\frac{3}{x-1}"
+     }
+    ],
+    "voice_ar": "لِنَأْخُذْ مِثَالًا: إِفْ إِكْس يُسَاوِي اثْنَيْنِ إِكْس زَائِدُ وَاحِدٍ زَائِدُ ثَلَاثَةٍ عَلَى إِكْس نَاقِصِ وَاحِدٍ. نَحْسُبُ الفَرْقَ، فَيَبْقَى الكَسْرُ فَقَطْ.",
+    "voice_en": "Let's take an example: f(x) = 2x + 1 + 3/(x − 1). We compute the difference, and only the fraction remains.",
+    "caption_ar": "نحسب الفرق f(x) − (2x + 1)",
+    "caption_en": "Compute the difference f(x) − (2x + 1)",
+    "source_ids": [
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-09"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\frac{3}{x-1}"
+     },
+     {
+      "name": "to",
+      "value": "0"
+     },
+     {
+      "name": "accent",
+      "value": "\\lim_{x \\to +\\infty} \\frac{3}{x-1} = 0"
+     }
+    ],
+    "voice_ar": "ثَلَاثَةٌ عَلَى إِكْس نَاقِصِ وَاحِدٍ يَؤُولُ إِلَى صِفْرٍ، عِنْدَمَا يَؤُولُ إِكْس إِلَى زَائِدِ مَا لَا نِهَايَةَ. فَهُوَ مُقَارِبٌ مَائِلٌ.",
+    "voice_en": "3/(x − 1) tends to zero as x tends to plus infinity. So the line is an oblique asymptote.",
+    "caption_ar": "النهاية تساوي صفرا، إذن مقارب مائل",
+    "caption_en": "The limit is zero, so it is an oblique asymptote",
+    "source_ids": [
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-09"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "f(x) → ∞ إذن هو مقارب"
+     },
+     {
+      "name": "right",
+      "value": "نتحقق أن f(x) − (ax + b) → 0"
+     },
+     {
+      "name": "cross_out",
+      "value": "f(x) → ∞"
+     },
+     {
+      "name": "fix",
+      "value": "f(x) − (ax + b) → 0"
+     }
+    ],
+    "voice_ar": "اِنْتَبِهُوا لِفَخٍّ كَلَاسِيكِيٍّ: لَيْسَ كَافِيًا أَنْ يَؤُولَ إِفْ إِكْس إِلَى مَا لَا نِهَايَةَ. الشَّرْطُ: نِهَايَةُ الفَرْقِ تُسَاوِي صِفْرًا.",
+    "voice_en": "Watch out for a classic trap: it is not enough that f(x) tends to infinity. The condition: the limit of the difference equals zero.",
+    "caption_ar": "الشرط: نهاية الفرق تساوي صفرا",
+    "caption_en": "The condition: the limit of the difference is zero",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-121"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2018 (جوان) - علوم تجريبية - التمرين 4"
+     },
+     {
+      "name": "question",
+      "value": "f(x) = 2x + 1 − xe^{−x} . احسب lim_{x→+∞} (f(x) − (2x + 1)) ثم فسّر النتيجة بيانيا."
+     }
+    ],
+    "voice_ar": "وَهَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، جُوَان أَلْفَيْنِ وَثَمَانِيَةَ عَشَرَ، عُلُومٌ تَجْرِيبِيَّةٌ، التَّمْرِينُ الرَّابِعُ.",
+    "voice_en": "And here is a real question from the bac, June 2018, Experimental Sciences, Exercise 4.",
+    "caption_ar": "سؤال حقيقي: بكالوريا 2018",
+    "caption_en": "A real question: Bac 2018",
+    "source_ids": [
+     "v2/out/3004/chapter_03/practice.json#p_06"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "احسب lim (f(x) − (2x + 1)) ثم فسّر النتيجة بيانيا"
+     },
+     {
+      "name": "circle",
+      "value": "f(x) − (2x + 1)"
+     }
+    ],
+    "voice_ar": "المَطْلُوبُ: نَحْسُبُ نِهَايَةَ الفَرْقِ بَيْنَ إِفْ إِكْس وَاثْنَيْنِ إِكْس زَائِدِ وَاحِدٍ، ثُمَّ نُفَسِّرُ النَّتِيجَةَ بَيَانِيًّا.",
+    "voice_en": "Required: compute the limit of the difference between f(x) and 2x + 1, then interpret the result graphically.",
+    "caption_ar": "نحسب نهاية الفرق",
+    "caption_en": "Compute the limit of the difference",
+    "source_ids": [
+     "v2/out/3004/chapter_03/practice.json#p_06"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f(x)-(2x+1)"
+     },
+     {
+      "name": "to",
+      "value": "-xe^{-x}"
+     },
+     {
+      "name": "accent",
+      "value": "-xe^{-x} \\to 0"
+     }
+    ],
+    "voice_ar": "الفَرْقُ يُسَاوِي نَاقِصَ إِكْس فِي إِ أُسْ نَاقِصِ إِكْس، يَؤُولُ إِلَى صِفْرٍ. إِذَنِ المُسْتَقِيمُ مُقَارِبٌ مَائِلٌ.",
+    "voice_en": "The difference equals −x·e^(−x), which tends to zero. So the line is an oblique asymptote.",
+    "caption_ar": "الفرق يؤول إلى صفر: مقارب مائل",
+    "caption_en": "The difference tends to zero: oblique asymptote",
+    "source_ids": [
+     "v2/out/3004/chapter_03/practice.json#p_06"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "الجزء الثاني، السؤال 1 ب"
+     },
+     {
+      "name": "points",
+      "value": "0.5"
+     }
+    ],
+    "voice_ar": "نِصْفُ نُقْطَةٍ لِهَذَا السُّؤَالِ. فِي فَهْرَسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ، سِتَّةٌ وَعِشْرُونَ سُؤَالًا مُنَقَّطًا يَسْتَعْمِلُ هَذِهِ المَهَارَةَ.",
+    "voice_en": "Half a point for this question. In our index of real bac papers, 26 scored questions use this skill.",
+    "caption_ar": "نصف نقطة في هذا السؤال",
+    "caption_en": "Half a point for this question",
+    "source_ids": [
+     "v2/out/3004/chapter_03/practice.json#p_06",
+     "v2/brain/math/bac_steps.json#3004/count/M-LIM-09"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_03/source.json#chapter.title",
+   "v2/brain/math_ch03.json#skill_cards/M-LIM-09",
+   "v2/brain/misconceptions/math.json#MC-MATH-121",
+   "v2/brain/math/bac_steps.json#3004/count/M-LIM-09",
+   "v2/out/3004/chapter_03/practice.json#p_06"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "f(x) − (2x + 1) = 3/(x − 1) for f(x) = 2x + 1 + 3/(x − 1)",
+    "lhs": "(2*x+1+3/(x-1))-(2*x+1)",
+    "rhs": "3/(x-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "3/(x − 1) tends to 0 as x tends to +∞",
+    "lhs": "limit(3/(x-1), x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "lim [f(x) − (2x + 1)] = 0 at +∞ for the worked example",
+    "lhs": "limit((2*x+1+3/(x-1))-(2*x+1), x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "For the bac 2018 item, f(x) − (2x + 1) = −x e^(−x)",
+    "lhs": "(2*x+1-x*exp(-x))-(2*x+1)",
+    "rhs": "-x*exp(-x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "−x e^(−x) tends to 0 as x tends to +∞",
+    "lhs": "limit(-x*exp(-x), x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 5 bac_paper.exam_sheet.header 49 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 150,
+  "est_seconds": 65,
+  "declared_seconds": 73,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "f(x) − (2x + 1) = 3/(x − 1) for f(x) = 2x + 1 + 3/(x − 1)",
+    "lhs": "(2*x+1+3/(x-1))-(2*x+1)",
+    "rhs": "3/(x-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3/(x - 1)",
+     "rhs": "3/(x - 1)"
+    }
+   },
+   {
+    "claim_en": "3/(x − 1) tends to 0 as x tends to +∞",
+    "lhs": "limit(3/(x-1), x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "lim [f(x) − (2x + 1)] = 0 at +∞ for the worked example",
+    "lhs": "limit((2*x+1+3/(x-1))-(2*x+1), x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "For the bac 2018 item, f(x) − (2x + 1) = −x e^(−x)",
+    "lhs": "(2*x+1-x*exp(-x))-(2*x+1)",
+    "rhs": "-x*exp(-x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-x*exp(-x)",
+     "rhs": "-x*exp(-x)"
+    }
+   },
+   {
+    "claim_en": "−x e^(−x) tends to 0 as x tends to +∞",
+    "lhs": "limit(-x*exp(-x), x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3769,
+  "output_tokens": 14417,
+  "output_tokens_details": {
+   "thinking_tokens": 10091
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.076506,
+ "batch_price": true,
+ "fails": []
+}

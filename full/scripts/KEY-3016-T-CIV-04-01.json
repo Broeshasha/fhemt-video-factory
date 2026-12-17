@@ -1,0 +1,555 @@
+{
+ "id": "KEY-3016-T-CIV-04-01",
+ "job": {
+  "id": "KEY-3016-T-CIV-04-01",
+  "kind": "key_idea",
+  "subject": "tech",
+  "batch": "tm/civ_ch04",
+  "module": "3016",
+  "chapter": "chapter_04",
+  "also_modules": [],
+  "skill": "T-CIV-04-01",
+  "bac_count": 0,
+  "styles": [
+   "whiteboard",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "ردود الأفعال عند المسندين",
+   "en": "Support reactions"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "whiteboard",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "whiteboard.diagram_draw",
+   "params": [
+    {
+     "name": "figure",
+     "value": "tm/out/3016/chapter_04/svg/civ_ch04_supports.svg"
+    },
+    {
+     "name": "caption",
+     "value": "المساند"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَحْسِبُ رُدُودَ الأَفْعَالِ عِنْدَ مُسْنَدَيِ الرَّافِدَةِ؟",
+   "voice_en": "How do we calculate the support reactions at the two supports of a beam?",
+   "caption_ar": "ردود الأفعال عند المسندين",
+   "caption_en": "Reactions at the two supports",
+   "source_ids": [
+    "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-01"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3016/chapter_04/svg/civ_ch04_bs1_beam.svg"
+     },
+     {
+      "name": "labels",
+      "value": "المسند A || المسند B"
+     },
+     {
+      "name": "accent_label",
+      "value": "المسند A"
+     }
+    ],
+    "voice_ar": "الرَّافِدَةُ تَرْتَكِزُ عَلَى مُسْنَدَيْنِ، أَ وَبِي. نَبْحَثُ عَنْ رَدِّ الفِعْلِ عِنْدَ كُلٍّ مِنْهُمَا.",
+    "voice_en": "The beam rests on two supports, A and B. We look for the reaction at each of them.",
+    "caption_ar": "رد فعل عند كل مسند",
+    "caption_en": "A reaction at each support",
+    "source_ids": [
+     "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "المحصلة = q × الطول المحمّل"
+     },
+     {
+      "name": "highlight",
+      "value": "q × الطول المحمّل"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "أَوَّلًا، نُعَوِّضُ الحُمُولَةَ المُوَزَّعَةَ بِمُحَصِّلَتِهَا. المُحَصِّلَةُ تُسَاوِي كْيُو ضَرْبَ الطُّولِ المُحَمَّلِ.",
+    "voice_en": "First, we replace the distributed load by its resultant. The resultant equals q times the loaded length.",
+    "caption_ar": "المحصلة = q × الطول",
+    "caption_en": "Resultant = q × length",
+    "source_ids": [
+     "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-01",
+     "tm/brain/misconceptions/tech.json#MC-TECH-0003"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "المحصلة عند نهاية الطول المحمّل"
+     },
+     {
+      "name": "right",
+      "value": "المحصلة في منتصف الطول المحمّل"
+     },
+     {
+      "name": "cross_out",
+      "value": "عند نهاية الطول المحمّل"
+     },
+     {
+      "name": "fix",
+      "value": "في منتصف الطول المحمّل"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: وَضْعُ المُحَصِّلَةِ فِي نِهَايَةِ الطُّولِ المُحَمَّلِ. الصَّوَابُ أَنَّهَا تُطَبَّقُ فِي مُنْتَصَفِهِ.",
+    "voice_en": "A classic trap: putting the resultant at the end of the loaded length. The right way: it acts at its middle.",
+    "caption_ar": "المحصلة في المنتصف",
+    "caption_en": "The resultant is at the middle",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0004"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "مجموع العزوم حول A = 0، والذراع هو البعد عن A"
+     },
+     {
+      "name": "highlight",
+      "value": "البعد عن A"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "مَجْمُوعُ العُزُومِ حَوْلَ أَ يُسَاوِي صِفْرًا. ذِرَاعُ كُلِّ قُوَّةٍ هُوَ بُعْدُهَا عَنْ أَ. هَذِهِ المُعَادَلَةُ تُعْطِي فِي بِي.",
+    "voice_en": "The sum of moments about A equals zero. Each force's arm is its distance to A. This equation gives VB.",
+    "caption_ar": "الذراع = البعد عن A",
+    "caption_en": "Arm = distance to A",
+    "source_ids": [
+     "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "بعد القوة عن B في معادلة العزوم حول A"
+     },
+     {
+      "name": "right",
+      "value": "بعد القوة عن A في معادلة العزوم حول A"
+     },
+     {
+      "name": "cross_out",
+      "value": "عن B"
+     },
+     {
+      "name": "fix",
+      "value": "عن A"
+     }
+    ],
+    "voice_ar": "خَطَأٌ كَلَاسِيكِيٌّ: أَخْذُ البُعْدِ إِلَى المَسْنَدِ الخَطَأِ، فَيَنْقَلِبُ فِي أَ وَفِي بِي. حَوْلَ أَ، نَأْخُذُ البُعْدَ عَنْ أَ.",
+    "voice_en": "A classic mistake: taking the distance to the wrong support, which swaps VA and VB. About A, we take the distance to A.",
+    "caption_ar": "حول A نأخذ البعد عن A",
+    "caption_en": "About A, use the distance to A",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0002"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "مثال تطبيقي"
+     },
+     {
+      "name": "question",
+      "value": "رافدة بين المسندين A و B طولها 6 m، حمولة P = 12 kN على بعد 2 m من A. احسب ردّي الفعل عند A و B."
+     }
+    ],
+    "voice_ar": "لِنُطَبِّقْ عَلَى مِثَالٍ: رَافِدَةٌ طُولُهَا سِتَّةُ أَمْتَارٍ، وَحُمُولَةٌ اثْنَا عَشَرَ كِيلُو نِيُوتِنْ عَلَى بُعْدِ مِتْرَيْنِ مِنْ أَ.",
+    "voice_en": "Let's apply it to an example: a beam 6 metres long, with a load of 12 kN at 2 metres from A.",
+    "caption_ar": "مثال: رافدة طولها 6 m",
+    "caption_en": "Example: a 6 m beam",
+    "source_ids": [
+     "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-01"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "ردّ B × 6 = 12 × 2، إذن ردّ B = 4 kN"
+     },
+     {
+      "name": "highlight",
+      "value": "4 kN"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "مَجْمُوعُ العُزُومِ حَوْلَ أَ: فِي بِي ضَرْبَ سِتَّةٍ يُسَاوِي اثْنَيْ عَشَرَ ضَرْبَ اثْنَيْنِ. إِذَنْ فِي بِي أَرْبَعَةُ كِيلُو نِيُوتِنْ.",
+    "voice_en": "Sum of moments about A: VB times 6 equals 12 times 2. So VB is 4 kN.",
+    "caption_ar": "ردّ B = 4 kN",
+    "caption_en": "VB = 4 kN",
+    "source_ids": [
+     "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "ردّ A = 12 − 4 = 8 kN"
+     },
+     {
+      "name": "circle",
+      "value": "8 kN"
+     }
+    ],
+    "voice_ar": "وَرَدُّ الفِعْلِ عِنْدَ أَ: اثْنَا عَشَرَ نَاقِصَ أَرْبَعَةٍ يُسَاوِي ثَمَانِيَةَ كِيلُو نِيُوتِنْ. ثُمَّ نَتَحَقَّقُ مِنَ المَجْمُوعِ.",
+    "voice_en": "And the reaction at A: 12 minus 4 equals 8 kN. Then we check the sum.",
+    "caption_ar": "ردّ A = 8 kN",
+    "caption_en": "VA = 8 kN",
+    "source_ids": [
+     "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2022 - دورة جوان - تقني رياضي (هندسة مدنية)"
+     },
+     {
+      "name": "question",
+      "value": "رافدة طولها 6.00 m: F = 30 kN في A، q₁ = 6 kN/m من x = 2 إلى B، q₂ = 6 kN/m من x = 4 إلى B. احسب ردود الأفعال عند A و B."
+     }
+    ],
+    "voice_ar": "الآنَ سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا: سَنَةُ أَلْفَيْنِ وَاثْنَيْنِ وَعِشْرِينَ، دَوْرَةُ جُوَان، تِقْنِيٌّ رِيَاضِيٌّ هَنْدَسَةٌ مَدَنِيَّةٌ.",
+    "voice_en": "Now a real bac question: 2022, June session, technical maths (civil engineering).",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "tm/out/3016/chapter_04/practice.json#p_r01"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "حساب ردود الأفعال"
+     },
+     {
+      "name": "points",
+      "value": "1.25"
+     }
+    ],
+    "voice_ar": "تَنْقِيطُ هَذَا الجُزْءِ: وَاحِدٌ فَاصِل خَمْسَةٌ وَعِشْرُونَ نُقْطَةً.",
+    "voice_en": "The marks for this part: 1.25 points.",
+    "caption_ar": "1.25 نقطة",
+    "caption_en": "1.25 points",
+    "source_ids": [
+     "tm/out/3016/chapter_04/practice.json#p_r01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "40 + 26 = 66"
+     },
+     {
+      "name": "highlight",
+      "value": "66"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "فِي التَّصْحِيحِ الرَّسْمِيِّ: رَدُّ الفِعْلِ عِنْدَ أَ أَرْبَعُونَ وَعِنْدَ بِي سِتَّةٌ وَعِشْرُونَ كِيلُو نِيُوتِنْ. وَالمَجْمُوعُ سِتَّةٌ وَسِتُّونَ.",
+    "voice_en": "In the official key: the reaction at A is 40 and at B is 26 kN. The sum is 66.",
+    "caption_ar": "التحقق: 40 + 26 = 66",
+    "caption_en": "Check: 40 + 26 = 66",
+    "source_ids": [
+     "tm/out/3016/chapter_04/practice.json#p_r01"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-01"
+   ]
+  },
+  "source_ids": [
+   "tm/brain/civ_ch04.json#skill_cards/T-CIV-04-01",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0002",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0003",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0004",
+   "tm/out/3016/chapter_04/practice.json#p_r01"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Worked example: VB = 12×2/6 = 4",
+    "lhs": "12*2/6",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Worked example: VA = 12 - 4 = 8",
+    "lhs": "12-4",
+    "rhs": "8",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Equal sharing (12/2 = 6) is not the correct VB",
+    "lhs": "12/2",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2022: total load 6*4 + 6*2 + 30 = 66",
+    "lhs": "6*4+6*2+30",
+    "rhs": "66",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2022: VB = (6*4*4 + 6*2*5)/6 = 26",
+    "lhs": "(6*4*4+6*2*5)/6",
+    "rhs": "26",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2022: VA = (6*4*2 + 6*2*1 + 30*6)/6 = 40",
+    "lhs": "(6*4*2+6*2*1+30*6)/6",
+    "rhs": "40",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2022 check: 40 + 26 = 66",
+    "lhs": "40+26",
+    "rhs": "66",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The pack gives no bac_fact count, so no count is stated.",
+   "The exact content of the supports figure is not described in the pack, so its caption stays generic.",
+   "The pronunciation of kN as «كِيلُو نِيُوتِنْ» is not in the pronunciation file."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 9 bac_paper.exam_sheet.header 54 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 179,
+  "est_seconds": 78,
+  "declared_seconds": 88,
+  "styles_used": [
+   "bac_paper",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Worked example: VB = 12×2/6 = 4",
+    "lhs": "12*2/6",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4",
+     "rhs": "4"
+    }
+   },
+   {
+    "claim_en": "Worked example: VA = 12 - 4 = 8",
+    "lhs": "12-4",
+    "rhs": "8",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "8",
+     "rhs": "8"
+    }
+   },
+   {
+    "claim_en": "Equal sharing (12/2 = 6) is not the correct VB",
+    "lhs": "12/2",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 2)",
+     "lhs": "6",
+     "rhs": "4"
+    }
+   },
+   {
+    "claim_en": "Bac 2022: total load 6*4 + 6*2 + 30 = 66",
+    "lhs": "6*4+6*2+30",
+    "rhs": "66",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "66",
+     "rhs": "66"
+    }
+   },
+   {
+    "claim_en": "Bac 2022: VB = (6*4*4 + 6*2*5)/6 = 26",
+    "lhs": "(6*4*4+6*2*5)/6",
+    "rhs": "26",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "26",
+     "rhs": "26"
+    }
+   },
+   {
+    "claim_en": "Bac 2022: VA = (6*4*2 + 6*2*1 + 30*6)/6 = 40",
+    "lhs": "(6*4*2+6*2*1+30*6)/6",
+    "rhs": "40",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "40",
+     "rhs": "40"
+    }
+   },
+   {
+    "claim_en": "Bac 2022 check: 40 + 26 = 66",
+    "lhs": "40+26",
+    "rhs": "66",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "66",
+     "rhs": "66"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 8661,
+  "output_tokens": 16104,
+  "output_tokens_details": {
+   "thinking_tokens": 10849
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.089833,
+ "batch_price": true
+}

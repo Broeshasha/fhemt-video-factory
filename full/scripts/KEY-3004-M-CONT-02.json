@@ -1,0 +1,431 @@
+{
+ "id": "KEY-3004-M-CONT-02",
+ "job": {
+  "id": "KEY-3004-M-CONT-02",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch01",
+  "module": "3004",
+  "chapter": "chapter_01",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-CONT-02",
+  "bac_count": 30,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "مبرهنة القيم المتوسطة",
+   "en": "The intermediate value theorem"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "مستمرة فقط ⇒ حل وحيد"
+    },
+    {
+     "name": "right",
+     "value": "مستمرة + رتيبة تماما ⇒ حل وحيد"
+    },
+    {
+     "name": "cross_out",
+     "value": "مستمرة فقط"
+    },
+    {
+     "name": "fix",
+     "value": "رتيبة تماما"
+    }
+   ],
+   "voice_ar": "هَلْ يَكْفِي الِاسْتِمْرَارُ وَحْدَهُ لِيَكُونَ الحَلُّ وَحِيدًا؟",
+   "voice_en": "Is continuity alone enough for the solution to be unique?",
+   "caption_ar": "هل يكفي الاستمرار؟",
+   "caption_en": "Is continuity enough?",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-067"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 9,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3004/chapter_01/svg/fig_03_ivt.svg"
+     },
+     {
+      "name": "labels",
+      "value": "f(a) || k || f(b)"
+     },
+     {
+      "name": "accent_label",
+      "value": "k"
+     }
+    ],
+    "voice_ar": "مُبَرْهَنَةُ القِيَمِ المُتَوَسِّطَةِ: دَالَّةٌ مُسْتَمِرَّةٌ، وَكَا بَيْنَ إِفْ أَ وَإِفْ بِي، فَيُوجَدُ سِي وَاحِدٌ عَلَى الأَقَلِّ. وَالوَحْدَانِيَّةُ تَحْتَاجُ رَتَابَةً تَامَّةً.",
+    "voice_en": "Intermediate value theorem: a continuous function, and k between f(a) and f(b), so there is at least one c. Uniqueness needs strict monotonicity.",
+    "caption_ar": "حل واحد على الأقل",
+    "caption_en": "At least one solution",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-CONT-02",
+     "v2/brain/misconceptions/math.json#MC-MATH-069"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "بيّن أن m(x) = x³ + x − 1 = 0 تقبل حلا وحيدا α حيث 0,6 < α < 0,7."
+     },
+     {
+      "name": "circle",
+      "value": "حلا وحيدا"
+     }
+    ],
+    "voice_ar": "لِنَأْخُذْ مِثَالًا: لِنُبَيِّنْ أَنَّ المُعَادَلَةَ مِيمْ إِكْس يُسَاوِي صِفْرًا تَقْبَلُ حَلًّا وَحِيدًا أَلْفَا بَيْنَ صِفْرٍ فَاصِل سِتَّةٍ وَصِفْرٍ فَاصِل سَبْعَةٍ.",
+    "voice_en": "Let's take an example: show that the equation m(x) = 0 has a unique solution α between 0.6 and 0.7.",
+    "caption_ar": "حل وحيد بين 0,6 و 0,7",
+    "caption_en": "A unique solution between 0.6 and 0.7",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-CONT-02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "m(x)=x^3+x-1"
+     },
+     {
+      "name": "to",
+      "value": "m'(x)=3x^2+1>0"
+     },
+     {
+      "name": "accent",
+      "value": "3x^2+1>0"
+     }
+    ],
+    "voice_ar": "الدَّالَّةُ مِيمْ مُسْتَمِرَّةٌ لِأَنَّهَا كَثِيرُ حُدُودٍ. وَمُشْتَقَّتُهَا ثَلَاثَةُ إِكْس تَرْبِيع زَائِد وَاحِدٍ مُوجَبَةٌ، إِذَنْ مِيمْ مُتَزَايِدَةٌ تَمَامًا.",
+    "voice_en": "m is continuous because it is a polynomial. Its derivative 3x² + 1 is positive, so m is strictly increasing.",
+    "caption_ar": "مستمرة ومتزايدة تماما",
+    "caption_en": "Continuous and strictly increasing",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-CONT-02"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.graph_draw",
+    "params": [
+     {
+      "name": "curve",
+      "value": "x^3+x-1"
+     },
+     {
+      "name": "x_min",
+      "value": "0"
+     },
+     {
+      "name": "x_max",
+      "value": "1"
+     },
+     {
+      "name": "marks",
+      "value": "m(0,6) = −0,184 || m(0,7) = 0,043"
+     },
+     {
+      "name": "accent",
+      "value": "تتغير الإشارة: α بين 0,6 و 0,7"
+     }
+    ],
+    "voice_ar": "مِيمْ صِفْر فَاصِل سِتَّةٍ سَالِبَةٌ، وَمِيمْ صِفْر فَاصِل سَبْعَةٍ مُوجَبَةٌ. إِذَنْ حَسَبَ المُبَرْهَنَةِ لَنَا حَلٌّ وَحِيدٌ أَلْفَا بَيْنَهُمَا.",
+    "voice_en": "m(0.6) is negative and m(0.7) is positive. So by the theorem we have a unique solution α between them.",
+    "caption_ar": "الإشارة تتغير: α بينهما",
+    "caption_en": "The sign changes: α is between them",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-CONT-02",
+     "v2/brain/misconceptions/math.json#MC-MATH-070"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "f(a) × f(b) > 0 ⇒ لا يوجد حل"
+     },
+     {
+      "name": "right",
+      "value": "f(a) × f(b) < 0 ⇒ يوجد حل"
+     },
+     {
+      "name": "cross_out",
+      "value": "f(a) × f(b) > 0"
+     },
+     {
+      "name": "fix",
+      "value": "f(a) × f(b) < 0"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: إِذَا كَانَ حَاصِلُ الضَّرْبِ مُوجَبًا فَهَذَا لَا يُثْبِتُ شَيْئًا. إِشَارَتَانِ مُخْتَلِفَتَانِ مَعَ الِاسْتِمْرَارِ تُعْطِيَانِ حَلًّا.",
+    "voice_en": "A classic trap: if the product is positive, that proves nothing. Opposite signs with continuity give a solution.",
+    "caption_ar": "فخ كلاسيكي في الإشارة",
+    "caption_en": "A classic sign trap",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-068"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "بكالوريا 2010 - جوان - علوم تجريبية - التمرين 3"
+     },
+     {
+      "name": "question",
+      "value": "f(x) = 1 + ln(2x − 1) و g(x) = f(x) − x. برهن أنه من أجل كل x من ]1 ; α[ فإن f(x) ينتمي إلى ]1 ; α[."
+     }
+    ],
+    "voice_ar": "سُؤَالٌ حَقِيقِيٌّ: بَكَالُورْيَا أَلْفَيْنِ وَعَشَرَةٍ، عُلُومٌ تَجْرِيبِيَّةٌ. بَرْهِنُوا أَنَّ إِفْ إِكْس يَنْتَمِي إِلَى المَجَالِ بَيْنَ وَاحِدٍ وَأَلْفَا.",
+    "voice_en": "A real question: Bac 2010, Experimental Sciences. Prove that f(x) belongs to the interval between 1 and α.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "v2/out/3004/chapter_01/practice.json#p_01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "1<x<\\alpha"
+     },
+     {
+      "name": "to",
+      "value": "f(1)<f(x)<f(\\alpha)"
+     },
+     {
+      "name": "accent",
+      "value": "f(x)"
+     }
+    ],
+    "voice_ar": "إِفْ مُتَزَايِدَةٌ تَمَامًا، وَإِفْ وَاحِدٍ يُسَاوِي وَاحِدًا، وَإِفْ أَلْفَا يُسَاوِي أَلْفَا. إِذَنْ إِفْ إِكْس بَيْنَ وَاحِدٍ وَأَلْفَا.",
+    "voice_en": "f is strictly increasing, f(1) equals 1 and f(α) equals α. So f(x) is between 1 and α.",
+    "caption_ar": "f متزايدة تماما، إذن f(x) بينهما",
+    "caption_en": "f is increasing, so f(x) is between them",
+    "source_ids": [
+     "v2/out/3004/chapter_01/practice.json#p_01"
+    ]
+   },
+   {
+    "seconds": 4,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "التمرين الثالث"
+     },
+     {
+      "name": "points",
+      "value": "0.5"
+     }
+    ],
+    "voice_ar": "وَقِيمَةُ هَذَا الجُزْءِ نِصْفُ نُقْطَةٍ فِي البَكَالُورْيَا.",
+    "voice_en": "This part is worth half a point in the bac.",
+    "caption_ar": "نصف نقطة",
+    "caption_en": "Half a point",
+    "source_ids": [
+     "v2/out/3004/chapter_01/practice.json#p_01"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/brain/math_ch01.json#skill_cards/M-CONT-02",
+   "v2/brain/misconceptions/math.json#MC-MATH-067",
+   "v2/brain/misconceptions/math.json#MC-MATH-068",
+   "v2/brain/misconceptions/math.json#MC-MATH-069",
+   "v2/brain/misconceptions/math.json#MC-MATH-070",
+   "v2/out/3004/chapter_01/practice.json#p_01"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The derivative of m(x) = x^3 + x - 1 is 3x^2 + 1",
+    "lhs": "diff(x**3 + x - 1, x)",
+    "rhs": "3*x**2 + 1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "m(0.6) = -0.184",
+    "lhs": "Rational(6,10)**3 + Rational(6,10) - 1",
+    "rhs": "Rational(-184,1000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "m(0.7) = 0.043",
+    "lhs": "Rational(7,10)**3 + Rational(7,10) - 1",
+    "rhs": "Rational(43,1000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "f(1) = 1 + ln 1 = 1",
+    "lhs": "1 + log(1)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count (30 scored questions, 17 years) was left out to keep the video short.",
+   "The labels on fig_03_ivt (f(a), k, f(b)) follow the key idea of the skill card; the pack does not describe the contents of the figure."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 6 bac_paper.exam_sheet.header 47 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 147,
+  "est_seconds": 64,
+  "declared_seconds": 69,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The derivative of m(x) = x^3 + x - 1 is 3x^2 + 1",
+    "lhs": "diff(x**3 + x - 1, x)",
+    "rhs": "3*x**2 + 1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3*x**2 + 1",
+     "rhs": "3*x**2 + 1"
+    }
+   },
+   {
+    "claim_en": "m(0.6) = -0.184",
+    "lhs": "Rational(6,10)**3 + Rational(6,10) - 1",
+    "rhs": "Rational(-184,1000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-23/125",
+     "rhs": "-23/125"
+    }
+   },
+   {
+    "claim_en": "m(0.7) = 0.043",
+    "lhs": "Rational(7,10)**3 + Rational(7,10) - 1",
+    "rhs": "Rational(43,1000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "43/1000",
+     "rhs": "43/1000"
+    }
+   },
+   {
+    "claim_en": "f(1) = 1 + ln 1 = 1",
+    "lhs": "1 + log(1)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4569,
+  "output_tokens": 17071,
+  "output_tokens_details": {
+   "thinking_tokens": 12748
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.090576,
+ "batch_price": true
+}

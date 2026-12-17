@@ -1,0 +1,513 @@
+{
+ "id": "CH-3004-03",
+ "job": {
+  "id": "CH-3004-03",
+  "kind": "chapter",
+  "subject": "math",
+  "batch": "v2/math_ch03",
+  "module": "3004",
+  "chapter": "chapter_03",
+  "also_modules": [
+   "3014"
+  ],
+  "example_skill": "M-LIM-05",
+  "styles": [
+   "math_motion",
+   "big_numbers",
+   "notebook"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   120
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "الدوال العددية: النهايات والمقاربات في دقيقتين",
+   "en": "Numerical functions: limits and asymptotes in 2 minutes"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "math_motion",
+   "big_numbers",
+   "notebook"
+  ],
+  "hook": {
+   "seconds": 5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "e^{x}-3x"
+    },
+    {
+     "name": "to",
+     "value": "e^{x}(1-3xe^{-x})"
+    },
+    {
+     "name": "accent",
+     "value": "e^{x}"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَحُلُّ حَالَةَ مَا لَا نِهَايَةَ نَاقِصِ مَا لَا نِهَايَةَ؟",
+   "voice_en": "How do we solve the form infinity minus infinity?",
+   "caption_ar": "∞ − ∞ : كيف نحلها؟",
+   "caption_en": "∞ − ∞: how do we solve it?",
+   "source_ids": [
+    "v2/brain/math_ch03.json#skill_cards/M-LIM-05"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 2.5,
+    "template": "universal.intro_sting",
+    "params": [
+     {
+      "name": "subject",
+      "value": "math"
+     },
+     {
+      "name": "title",
+      "value": "النهايات والمقاربات"
+     }
+    ],
+    "voice_ar": "لِنَرَ فَصْلَ النِّهَايَاتِ وَالمُقَارِبَاتِ.",
+    "voice_en": "Let's see the chapter on limits and asymptotes.",
+    "caption_ar": "النهايات والمقاربات",
+    "caption_en": "Limits and asymptotes",
+    "source_ids": [
+     "v2/out/3004/chapter_03/source.json#chapter.title"
+    ]
+   },
+   {
+    "seconds": 4,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3004/chapter_03/svg/fig_01_three_asymptotes.svg"
+     },
+     {
+      "name": "labels",
+      "value": "عمودي || أفقي || مائل"
+     },
+     {
+      "name": "accent_label",
+      "value": "عمودي"
+     }
+    ],
+    "voice_ar": "لِلْمُقَارِبَاتِ ثَلَاثَةُ أَنْوَاعٍ: عَمُودِيٌّ، وَأُفُقِيٌّ، وَمَائِلٌ.",
+    "voice_en": "Asymptotes have three types: vertical, horizontal and oblique.",
+    "caption_ar": "ثلاثة أنواع من المقاربات",
+    "caption_en": "Three types of asymptotes",
+    "source_ids": [
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-01",
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-02",
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-09"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "عند a: النهاية ±∞ يعني x = a عمودي || عند +∞: النهاية b يعني y = b أفقي"
+     }
+    ],
+    "voice_ar": "إِذَا كَانَتِ النِّهَايَةُ عِنْدَ عَدَدٍ هِيَ مَا لَا نِهَايَةَ، فَالمُقَارِبُ عَمُودِيٌّ. وَإِذَا كَانَتْ عَدَدًا عِنْدَ مَا لَا نِهَايَةَ، فَالمُقَارِبُ أُفُقِيٌّ.",
+    "voice_en": "If the limit at a number is infinity, the asymptote is vertical. If the limit at infinity is a number, the asymptote is horizontal.",
+    "caption_ar": "المقارب العمودي والأفقي",
+    "caption_en": "Vertical and horizontal asymptote",
+    "source_ids": [
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-01",
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-02"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "حالات غير معينة: ∞ − ∞ ، 0 × ∞ ، ∞/∞ ، 0/0"
+     },
+     {
+      "name": "color",
+      "value": "amber"
+     }
+    ],
+    "voice_ar": "أَرْبَعُ حَالَاتٍ فَقَطْ غَيْرُ مُعَيَّنَةٍ. فِيهَا نُحَوِّلُ العِبَارَةَ.",
+    "voice_en": "Only four forms are indeterminate. In them we transform the expression.",
+    "caption_ar": "أربع حالات غير معينة",
+    "caption_en": "Four indeterminate forms",
+    "source_ids": [
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-03"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "notebook.highlighter",
+    "params": [
+     {
+      "name": "text",
+      "value": "كثير الحدود عند ±∞: نهاية حده الأعلى درجة"
+     },
+     {
+      "name": "highlight",
+      "value": "حده الأعلى درجة"
+     }
+    ],
+    "voice_ar": "نِهَايَةُ كَثِيرِ الحُدُودِ هِيَ نِهَايَةُ حَدِّهِ الأَعْلَى دَرَجَةً. وَفِي صِفْرٍ عَلَى صِفْرٍ نُحَلِّلُ وَنَخْتَزِلُ.",
+    "voice_en": "The limit of a polynomial is the limit of its leading term. For zero over zero, we factor and simplify.",
+    "caption_ar": "كثير الحدود: الحد الأعلى درجة",
+    "caption_en": "Polynomial: the leading term",
+    "source_ids": [
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "big_numbers.count_up",
+    "params": [
+     {
+      "name": "value",
+      "value": "31"
+     },
+     {
+      "name": "label",
+      "value": "سؤالا عن نهايات الأسية، 2009-2026"
+     }
+    ],
+    "voice_ar": "فِي فَهْرَسِ أَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ: وَاحِدٌ وَثَلَاثُونَ سُؤَالًا مُنَقَّطًا عَنْ نِهَايَاتِ الأُسِّيَّةِ، مِنْ أَلْفَيْنِ وَتِسْعَةٍ إِلَى أَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ.",
+    "voice_en": "In our index of real bac papers: 31 scored questions about limits with exp, from 2009 to 2026.",
+    "caption_ar": "31 سؤالا منقطا في فهرسنا",
+    "caption_en": "31 scored questions in our index",
+    "source_ids": [
+     "v2/brain/math/bac_steps.json#3004/count/M-LIM-05"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "عند +∞: eˣ تغلب كل قوة من x || عند +∞: x تغلب ln x"
+     }
+    ],
+    "voice_ar": "عِنْدَ مَا لَا نِهَايَةَ، الأُسِّيَّةُ تَغْلِبُ كُلَّ قُوَّةٍ مِنْ إِكْس، وَإِكْس يَغْلِبُ لُوغَارِيتْم إِكْس.",
+    "voice_en": "At infinity, the exponential beats every power of x, and x beats ln x.",
+    "caption_ar": "الأسية تغلب القوى، و x تغلب ln x",
+    "caption_en": "Exp beats powers; x beats ln x",
+    "source_ids": [
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-05",
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-06"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "e^{x}-3x"
+     },
+     {
+      "name": "to",
+      "value": "e^{x}(1-3xe^{-x})"
+     },
+     {
+      "name": "accent",
+      "value": "e^{x}"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: أُسِّيَّةُ إِكْس نَاقِصُ ثَلَاثَةِ إِكْس. حَالَةُ مَا لَا نِهَايَةَ نَاقِصِ مَا لَا نِهَايَةَ، فَنُخْرِجُ الأُسِّيَّةَ عَامِلًا.",
+    "voice_en": "Example: e^x minus 3x. It is the form infinity minus infinity, so we factor out the exponential.",
+    "caption_ar": "نخرج eˣ عاملا عند +∞",
+    "caption_en": "Factor out eˣ at +∞",
+    "source_ids": [
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-05"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "e^{x}(1-3xe^{-x})"
+     },
+     {
+      "name": "cancel",
+      "value": "3xe^{-x}"
+     },
+     {
+      "name": "result",
+      "value": "e^{x}\\times 1"
+     }
+    ],
+    "voice_ar": "الحَدُّ إِكْس فِي أُسِّيَّةِ سَالِبِ إِكْس يَؤُولُ إِلَى صِفْرٍ. فَالقَوْسُ يَؤُولُ إِلَى وَاحِدٍ.",
+    "voice_en": "The term x times e^(−x) tends to zero. So the bracket tends to one.",
+    "caption_ar": "xe^{-x} → 0 فالقوس → 1",
+    "caption_en": "xe^{-x} → 0, so the bracket → 1",
+    "source_ids": [
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-05"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "النتيجة: +∞"
+     },
+     {
+      "name": "color",
+      "value": "amber"
+     }
+    ],
+    "voice_ar": "وَأُسِّيَّةُ إِكْس تَؤُولُ إِلَى مَا لَا نِهَايَةَ. النَّتِيجَةُ: زَائِدُ مَا لَا نِهَايَةَ.",
+    "voice_en": "And e^x tends to infinity. The result: plus infinity.",
+    "caption_ar": "النتيجة: +∞",
+    "caption_en": "Result: +∞",
+    "source_ids": [
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-05"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3004/chapter_03/svg/fig_05_oblique_2017.svg"
+     },
+     {
+      "name": "labels",
+      "value": "(C_f) || المقارب المائل"
+     },
+     {
+      "name": "accent_label",
+      "value": "المقارب المائل"
+     }
+    ],
+    "voice_ar": "المُسْتَقِيمُ مُقَارِبٌ مَائِلٌ إِذَا آلَ الفَرْقُ بَيْنَ الدَّالَّةِ وَالمُسْتَقِيمِ إِلَى صِفْرٍ.",
+    "voice_en": "The line is an oblique asymptote if the difference between the function and the line tends to zero.",
+    "caption_ar": "الفرق بين الدالة والمستقيم → 0",
+    "caption_en": "Difference between function and line → 0",
+    "source_ids": [
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-09"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "notebook.highlighter",
+    "params": [
+     {
+      "name": "text",
+      "value": "الوضع النسبي: إشارة f(x) − (ax + b)"
+     },
+     {
+      "name": "highlight",
+      "value": "إشارة"
+     }
+    ],
+    "voice_ar": "وَلِلْوَضْعِ النِّسْبِيِّ نَدْرُسُ إِشَارَةَ الفَرْقِ. وَالمُنْحَنَى يُمْكِنُ أَنْ يَقْطَعَ مُقَارِبَهُ.",
+    "voice_en": "For the relative position we study the sign of the difference. A curve can cross its asymptote.",
+    "caption_ar": "ندرس إشارة الفرق",
+    "caption_en": "Study the sign of the difference",
+    "source_ids": [
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-10"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِمَزِيدٍ مِنَ الدُّرُوسِ القَصِيرَةِ.",
+   "voice_en": "Follow Fhemt for more short lessons.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_03/source.json#chapter.title",
+   "v2/brain/math_ch03.json#skill_cards/M-LIM-01",
+   "v2/brain/math_ch03.json#skill_cards/M-LIM-02",
+   "v2/brain/math_ch03.json#skill_cards/M-LIM-03",
+   "v2/brain/math_ch03.json#skill_cards/M-LIM-04",
+   "v2/brain/math_ch03.json#skill_cards/M-LIM-05",
+   "v2/brain/math_ch03.json#skill_cards/M-LIM-06",
+   "v2/brain/math_ch03.json#skill_cards/M-LIM-09",
+   "v2/brain/math_ch03.json#skill_cards/M-LIM-10",
+   "v2/brain/math/bac_steps.json#3004/count/M-LIM-05"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "e^x - 3x = e^x (1 - 3x e^{-x})",
+    "lhs": "exp(x) - 3*x",
+    "rhs": "exp(x)*(1 - 3*x*exp(-x))",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "x e^{-x} tends to 0 at +infinity",
+    "lhs": "limit(x*exp(-x), x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "3x e^{-x} tends to 0 at +infinity",
+    "lhs": "limit(3*x*exp(-x), x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The bracket 1 - 3x e^{-x} tends to 1 at +infinity",
+    "lhs": "limit(1 - 3*x*exp(-x), x, oo)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(e^x - 3x)/e^x tends to 1, so e^x dominates and the limit of e^x - 3x follows e^x to +infinity",
+    "lhs": "limit((exp(x) - 3*x)/exp(x), x, oo)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "Exact labels placed on the diagram figures are only layout choices; the pack gives only figure ids.",
+   "The infinite limits (+∞) are not checked with sympy; they are supported by the finite checks of the factorisation."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 164,
+  "est_seconds": 71,
+  "declared_seconds": 82,
+  "styles_used": [
+   "big_numbers",
+   "math_motion",
+   "notebook"
+  ],
+  "sympy": [
+   {
+    "claim_en": "e^x - 3x = e^x (1 - 3x e^{-x})",
+    "lhs": "exp(x) - 3*x",
+    "rhs": "exp(x)*(1 - 3*x*exp(-x))",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-3*x + exp(x)",
+     "rhs": "(-3*x*exp(-x) + 1)*exp(x)"
+    }
+   },
+   {
+    "claim_en": "x e^{-x} tends to 0 at +infinity",
+    "lhs": "limit(x*exp(-x), x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "3x e^{-x} tends to 0 at +infinity",
+    "lhs": "limit(3*x*exp(-x), x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "The bracket 1 - 3x e^{-x} tends to 1 at +infinity",
+    "lhs": "limit(1 - 3*x*exp(-x), x, oo)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "(e^x - 3x)/e^x tends to 1, so e^x dominates and the limit of e^x - 3x follows e^x to +infinity",
+    "lhs": "limit((exp(x) - 3*x)/exp(x), x, oo)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 8182,
+  "output_tokens": 15884,
+  "output_tokens_details": {
+   "thinking_tokens": 10625
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.088254,
+ "batch_price": true,
+ "fails": []
+}

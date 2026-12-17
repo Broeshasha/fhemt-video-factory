@@ -1,0 +1,323 @@
+{
+ "id": "MIST-3004-MC-MATH-109",
+ "job": {
+  "id": "MIST-3004-MC-MATH-109",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "v2/math_ch03",
+  "module": "3004",
+  "chapter": "chapter_03",
+  "also_modules": [
+   "3014"
+  ],
+  "misconception": "MC-MATH-109",
+  "quiz_options_using_it": 13,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: النهاية عند اللانهاية",
+   "en": "Common mistake: limits at infinity"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\lim_{x \\to -\\infty}(-2x^{3}+5x^{2}-1)"
+    },
+    {
+     "name": "to",
+     "value": "\\lim_{x \\to -\\infty}(-2x^{3})"
+    },
+    {
+     "name": "accent",
+     "value": "-2x^{3}"
+    }
+   ],
+   "voice_ar": "هَلْ نَأْخُذُ الحَدَّ الثَّابِتَ، أَمِ الحَدَّ الأَعْلَى دَرَجَةً؟",
+   "voice_en": "Do we take the constant term, or the leading term?",
+   "caption_ar": "أيّ حدّ نختار؟",
+   "caption_en": "Which term do we pick?",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-109",
+    "v2/out/3004/chapter_03/extras.json#q_007"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "عند اللانهاية نأخذ الحد الثابت −1"
+     },
+     {
+      "name": "right",
+      "value": "نأخذ الحد الأعلى درجة"
+     },
+     {
+      "name": "cross_out",
+      "value": "الحد الثابت −1"
+     },
+     {
+      "name": "fix",
+      "value": "الحد الأعلى درجة"
+     }
+    ],
+    "voice_ar": "هَذَا فَخٌّ مَعْرُوفٌ: أَخْذُ الحَدِّ الثَّابِتِ، أَوْ حَدٍّ أَدْنَى دَرَجَةً، عِنْدَ اللَّانِهَايَةِ.",
+    "voice_en": "This is a classic trap: taking the constant term, or a lower-degree term, at infinity.",
+    "caption_ar": "فخ معروف عند اللانهاية",
+    "caption_en": "A classic trap at infinity",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-109"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "عند ±∞ || كثير الحدود || كحده الأعلى درجة"
+     },
+     {
+      "name": "accent",
+      "value": "كحده الأعلى درجة"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "عِنْدَ زَائِدِ أَوْ نَاقِصِ اللَّانِهَايَةِ، كَثِيرُ الحُدُودِ يَتَصَرَّفُ كَحَدِّهِ الأَعْلَى دَرَجَةً.",
+    "voice_en": "At plus or minus infinity, a polynomial behaves like its leading term.",
+    "caption_ar": "يتصرف كحده الأعلى درجة",
+    "caption_en": "It behaves like its leading term",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-109",
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "-2x^{3}+5x^{2}-1"
+     },
+     {
+      "name": "cancel",
+      "value": "5x^{2} || -1"
+     },
+     {
+      "name": "result",
+      "value": "-2x^{3}"
+     }
+    ],
+    "voice_ar": "لِنَرَ مِثَالًا: سَالِبُ اثْنَيْنِ إِكْس مُكَعَّبٌ زَائِدُ خَمْسَةِ إِكْس تَرْبِيعٍ نَاقِصُ وَاحِدٍ. نَحْذِفُ الحَدَّيْنِ الأَدْنَى دَرَجَةً.",
+    "voice_en": "Let's see an example: -2x³ + 5x² - 1. We drop the two lower-degree terms.",
+    "caption_ar": "نحذف الحدين الأدنى درجة",
+    "caption_en": "Drop the two lower-degree terms",
+    "source_ids": [
+     "v2/out/3004/chapter_03/extras.json#q_007"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "−2x³ || عند −∞ || الجواب: +∞"
+     },
+     {
+      "name": "accent",
+      "value": "الجواب: +∞"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "يَبْقَى سَالِبُ اثْنَيْنِ إِكْس مُكَعَّبٌ. وَعِنْدَ نَاقِصِ اللَّانِهَايَةِ، يَؤُولُ إِلَى زَائِدِ اللَّانِهَايَةِ.",
+    "voice_en": "What remains is -2x³. At minus infinity, it tends to plus infinity.",
+    "caption_ar": "النهاية هي +∞",
+    "caption_en": "The limit is +∞",
+    "source_ids": [
+     "v2/out/3004/chapter_03/extras.json#q_007"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت لدروس قصيرة"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِمَزِيدٍ مِنَ الدُّرُوسِ القَصِيرَةِ.",
+   "voice_en": "Follow Fhemt for more short lessons.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/brain/misconceptions/math.json#MC-MATH-109",
+   "v2/brain/math_ch03.json#skill_cards/M-LIM-04",
+   "v2/out/3004/chapter_03/extras.json#q_007"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The limit of -2x^3+5x^2-1 at minus infinity is plus infinity (checked via exp(-f) tending to 0)",
+    "lhs": "limit(exp(-(-2*x**3+5*x**2-1)), x, -oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The leading term -2x^3 tends to plus infinity at minus infinity (checked via exp(-(-2x^3)) tending to 0)",
+    "lhs": "limit(exp(-(-2*x**3)), x, -oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The polynomial behaves like its leading term at minus infinity: the ratio to -2x^3 tends to 1",
+    "lhs": "limit((-2*x**3+5*x**2-1)/(-2*x**3), x, -oo)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "WRONG: the limit is not the constant term -1 (if it were -1, exp(-f) would tend to e)",
+    "lhs": "limit(exp(-(-2*x**3+5*x**2-1)), x, -oo)",
+    "rhs": "E",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 65,
+  "est_seconds": 28,
+  "declared_seconds": 37,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The limit of -2x^3+5x^2-1 at minus infinity is plus infinity (checked via exp(-f) tending to 0)",
+    "lhs": "limit(exp(-(-2*x**3+5*x**2-1)), x, -oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "The leading term -2x^3 tends to plus infinity at minus infinity (checked via exp(-(-2x^3)) tending to 0)",
+    "lhs": "limit(exp(-(-2*x**3)), x, -oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "The polynomial behaves like its leading term at minus infinity: the ratio to -2x^3 tends to 1",
+    "lhs": "limit((-2*x**3+5*x**2-1)/(-2*x**3), x, -oo)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "WRONG: the limit is not the constant term -1 (if it were -1, exp(-f) would tend to e)",
+    "lhs": "limit(exp(-(-2*x**3+5*x**2-1)), x, -oo)",
+    "rhs": "E",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 2.72)",
+     "lhs": "0",
+     "rhs": "E"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2840,
+  "output_tokens": 5904,
+  "output_tokens_details": {
+   "thinking_tokens": 3387
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.033012,
+ "batch_price": true
+}

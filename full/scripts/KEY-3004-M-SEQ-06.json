@@ -1,0 +1,537 @@
+{
+ "id": "KEY-3004-M-SEQ-06",
+ "job": {
+  "id": "KEY-3004-M-SEQ-06",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch05",
+  "module": "3004",
+  "chapter": "chapter_05",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-SEQ-06",
+  "bac_count": 33,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "نهاية qⁿ",
+   "en": "Limit of qⁿ"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\left(\\frac{2}{5}\\right)^{n}"
+    },
+    {
+     "name": "to",
+     "value": "\\lim_{n \\to +\\infty} \\left(\\frac{2}{5}\\right)^{n} = 0"
+    },
+    {
+     "name": "accent",
+     "value": "0"
+    }
+   ],
+   "voice_ar": "مَاذَا يَحْدُثُ لِعَدَدٍ بَيْنَ صِفْرٍ وَوَاحِدٍ، كُلَّمَا ضَرَبْنَاهُ فِي نَفْسِهِ؟",
+   "voice_en": "What happens to a number between zero and one each time we multiply it by itself?",
+   "caption_ar": "ماذا يحدث لقوى عدد بين 0 و1؟",
+   "caption_en": "What happens to the powers of a number between 0 and 1?",
+   "source_ids": [
+    "v2/brain/math_ch05.json#skill_cards/M-SEQ-06"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "math_motion.graph_draw",
+    "params": [
+     {
+      "name": "curve",
+      "value": "\\left(\\frac{2}{5}\\right)^{x}"
+     },
+     {
+      "name": "x_min",
+      "value": "0"
+     },
+     {
+      "name": "x_max",
+      "value": "8"
+     },
+     {
+      "name": "marks",
+      "value": "−1 < q < 1 || qⁿ → 0"
+     },
+     {
+      "name": "accent",
+      "value": "النهاية صفر"
+     }
+    ],
+    "voice_ar": "لِنَرَ القَاعِدَةَ: إِذَا كَانَ الأَسَاسُ بَيْنَ سَالِبِ وَاحِدٍ وَوَاحِدٍ، فَالقُوَّةُ تَقْتَرِبُ مِنْ صِفْرٍ.",
+    "voice_en": "Let's see the rule: if the base is between minus one and one, the power gets close to zero.",
+    "caption_ar": "بين −1 و1: النهاية صفر",
+    "caption_en": "Between −1 and 1: the limit is zero",
+    "source_ids": [
+     "v2/brain/math_ch05.json#skill_cards/M-SEQ-06"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "q^{n}"
+     },
+     {
+      "name": "to",
+      "value": "\\lim_{n \\to +\\infty} q^{n} = +\\infty"
+     },
+     {
+      "name": "accent",
+      "value": "+\\infty"
+     }
+    ],
+    "voice_ar": "وَإِذَا كَانَ الأَسَاسُ أَكْبَرَ تَمَامًا مِنْ وَاحِدٍ، فَالقُوَّةُ تَؤُولُ إِلَى زَائِدِ مَا لَا نِهَايَةَ.",
+    "voice_en": "And if the base is strictly greater than one, the power tends to plus infinity.",
+    "caption_ar": "q > 1: النهاية +∞",
+    "caption_en": "q > 1: the limit is +∞",
+    "source_ids": [
+     "v2/brain/math_ch05.json#skill_cards/M-SEQ-06"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "(−2)ⁿ لها نهاية"
+     },
+     {
+      "name": "right",
+      "value": "q ≤ −1: لا نهاية"
+     },
+     {
+      "name": "cross_out",
+      "value": "لها نهاية"
+     },
+     {
+      "name": "fix",
+      "value": "لا نهاية"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: ظَنُّ أَنَّ سَالِبَ اثْنَيْنِ أُسْ إِنْ لَهَا نِهَايَةٌ. الصَّحِيحُ: لَا نِهَايَةَ لَهَا.",
+    "voice_en": "A classic trap: thinking that (−2) to the power n has a limit. The truth: it has no limit.",
+    "caption_ar": "فخ: q ≤ −1 لا نهاية لها",
+    "caption_en": "Trap: for q ≤ −1 there is no limit",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-169"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "مثال من الدرس"
+     },
+     {
+      "name": "question",
+      "value": "uₙ = 4 − 3(2/5)ⁿ. احسب lim_{n→+∞} uₙ."
+     }
+    ],
+    "voice_ar": "لِنُطَبِّقْ عَلَى مِثَالٍ: يُو إِنْ يُسَاوِي أَرْبَعَةً نَاقِصَ ثَلَاثَةٍ فِي اثْنَيْنِ عَلَى خَمْسَةٍ أُسْ إِنْ. احْسُبُوا النِّهَايَةَ.",
+    "voice_en": "Let's apply it to an example: u_n equals 4 minus 3 times (2/5) to the power n. Compute the limit.",
+    "caption_ar": "مثال: احسبوا نهاية uₙ",
+    "caption_en": "Example: compute the limit of uₙ",
+    "source_ids": [
+     "v2/brain/math_ch05.json#skill_cards/M-SEQ-06"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "-1 < \\frac{2}{5} < 1"
+     },
+     {
+      "name": "to",
+      "value": "\\left(\\frac{2}{5}\\right)^{n} \\to 0"
+     },
+     {
+      "name": "accent",
+      "value": "0"
+     }
+    ],
+    "voice_ar": "أَوَّلًا: اثْنَانِ عَلَى خَمْسَةٍ بَيْنَ سَالِبِ وَاحِدٍ وَوَاحِدٍ، إِذَنْ القُوَّةُ تَؤُولُ إِلَى صِفْرٍ.",
+    "voice_en": "First: 2/5 is between minus one and one, so the power tends to zero.",
+    "caption_ar": "أولا: الأساس بين −1 و1",
+    "caption_en": "First: the base is between −1 and 1",
+    "source_ids": [
+     "v2/brain/math_ch05.json#skill_cards/M-SEQ-06"
+    ]
+   },
+   {
+    "seconds": 4.5,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "4 - 3 \\times 0"
+     },
+     {
+      "name": "cancel",
+      "value": "3 \\times 0"
+     },
+     {
+      "name": "result",
+      "value": "4"
+     }
+    ],
+    "voice_ar": "ثَانِيًا: ثَلَاثَةٌ فِي صِفْرٍ تُسَاوِي صِفْرًا. إِذَنْ النِّهَايَةُ تُسَاوِي أَرْبَعَةً.",
+    "voice_en": "Second: three times zero equals zero. So the limit equals four.",
+    "caption_ar": "النهاية تساوي 4",
+    "caption_en": "The limit equals 4",
+    "source_ids": [
+     "v2/brain/math_ch05.json#skill_cards/M-SEQ-06"
+    ]
+   },
+   {
+    "seconds": 5.5,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2026 · علوم تجريبية · التمرين 3 · 4ب"
+     },
+     {
+      "name": "question",
+      "value": "vₙ = (4 + 2uₙ)/(1 − 2uₙ) = 4(2/7)ⁿ. عبّر عن uₙ بدلالة n ثمّ احسب نهاية (uₙ)."
+     }
+    ],
+    "voice_ar": "وَالآنَ سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا أَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ، عُلُومٌ تَجْرِيبِيَّةٌ، التَّمْرِينُ الثَّالِثُ.",
+    "voice_en": "Now a real question from the 2026 bac, Experimental Sciences, Exercise 3.",
+    "caption_ar": "سؤال حقيقي من البكالوريا 2026",
+    "caption_en": "A real question from the 2026 bac",
+    "source_ids": [
+     "v2/out/3004/chapter_05/practice.json#p_06"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "uₙ = (2(2/7)ⁿ − 2)/(4(2/7)ⁿ + 1)"
+     },
+     {
+      "name": "circle",
+      "value": "(2/7)ⁿ"
+     }
+    ],
+    "voice_ar": "بَعْدَ إِيجَادِ عِبَارَةِ يُو إِنْ، نَنْتَبِهُ إِلَى القُوَّةِ: اثْنَانِ عَلَى سَبْعَةٍ أُسْ إِنْ. أَسَاسُهَا بَيْنَ صِفْرٍ وَوَاحِدٍ.",
+    "voice_en": "After finding the expression of u_n, we notice the power (2/7) to the power n. Its base is between zero and one.",
+    "caption_ar": "ننتبه إلى القوة (2/7)ⁿ",
+    "caption_en": "Notice the power (2/7)ⁿ",
+    "source_ids": [
+     "v2/out/3004/chapter_05/practice.json#p_06"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\left(\\frac{2}{7}\\right)^{n} \\to 0"
+     },
+     {
+      "name": "to",
+      "value": "\\lim u_n = \\frac{2 \\times 0 - 2}{4 \\times 0 + 1} = -2"
+     },
+     {
+      "name": "accent",
+      "value": "-2"
+     }
+    ],
+    "voice_ar": "إِذَنْ القُوَّةُ تَؤُولُ إِلَى صِفْرٍ، وَنِهَايَةُ يُو إِنْ تُسَاوِي سَالِبَ اثْنَيْنِ.",
+    "voice_en": "So the power tends to zero, and the limit of u_n equals minus two.",
+    "caption_ar": "النهاية تساوي −2",
+    "caption_en": "The limit equals −2",
+    "source_ids": [
+     "v2/out/3004/chapter_05/practice.json#p_06"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال 4ب"
+     },
+     {
+      "name": "points",
+      "value": "0.75"
+     }
+    ],
+    "voice_ar": "هَذَا السُّؤَالُ يُسَاوِي صِفْر فَاصِل خَمْسَةٌ وَسَبْعُونَ نُقْطَةً. تَذَكَّرُوا: حَدِّدُوا مَوْضِعَ الأَسَاسِ أَوَّلًا.",
+    "voice_en": "This question is worth 0.75 points. Remember: place the base first.",
+    "caption_ar": "0,75 ن · حددوا موضع الأساس أولا",
+    "caption_en": "0.75 pts · place the base first",
+    "source_ids": [
+     "v2/out/3004/chapter_05/practice.json#p_06",
+     "v2/brain/math_ch05.json#skill_cards/M-SEQ-06"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة في تطبيق فهمت"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_05/source.json#chapter.title",
+   "v2/brain/math_ch05.json#skill_cards/M-SEQ-06",
+   "v2/brain/misconceptions/math.json#MC-MATH-169",
+   "v2/out/3004/chapter_05/practice.json#p_06"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The limit of (2/5)^n as n tends to infinity is 0",
+    "lhs": "limit(Rational(2,5)**n, n, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version: the limit of (2/5)^n is NOT 2/5",
+    "lhs": "limit(Rational(2,5)**n, n, oo)",
+    "rhs": "Rational(2,5)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "4 - 3 x 0 = 4",
+    "lhs": "4 - 3*0",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The limit of 4 - 3(2/5)^n is 4",
+    "lhs": "limit(4 - 3*Rational(2,5)**n, n, oo)",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "With a = (2/7)^n: (4a - 4)/(8a + 2) = (2a - 2)/(4a + 1)",
+    "lhs": "(4*a - 4)/(8*a + 2)",
+    "rhs": "(2*a - 2)/(4*a + 1)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The limit of (2(2/7)^n - 2)/(4(2/7)^n + 1) is -2",
+    "lhs": "limit((2*Rational(2,7)**n - 2)/(4*Rational(2,7)**n + 1), n, oo)",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(2 x 0 - 2)/(4 x 0 + 1) = -2",
+    "lhs": "(2*0 - 2)/(4*0 + 1)",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count (33 scored questions, 17 years) was left out to keep the video short.",
+   "The case q = 1 and the sign trap of a in aqⁿ (MC-MATH-170) are not shown in this video.",
+   "The figure fig_07_qn was not used because the pack does not describe its content."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 7 bac_paper.exam_sheet.header 47 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 151,
+  "est_seconds": 66,
+  "declared_seconds": 69,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The limit of (2/5)^n as n tends to infinity is 0",
+    "lhs": "limit(Rational(2,5)**n, n, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "Wrong version: the limit of (2/5)^n is NOT 2/5",
+    "lhs": "limit(Rational(2,5)**n, n, oo)",
+    "rhs": "Rational(2,5)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0.4)",
+     "lhs": "0",
+     "rhs": "2/5"
+    }
+   },
+   {
+    "claim_en": "4 - 3 x 0 = 4",
+    "lhs": "4 - 3*0",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4",
+     "rhs": "4"
+    }
+   },
+   {
+    "claim_en": "The limit of 4 - 3(2/5)^n is 4",
+    "lhs": "limit(4 - 3*Rational(2,5)**n, n, oo)",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4",
+     "rhs": "4"
+    }
+   },
+   {
+    "claim_en": "With a = (2/7)^n: (4a - 4)/(8a + 2) = (2a - 2)/(4a + 1)",
+    "lhs": "(4*a - 4)/(8*a + 2)",
+    "rhs": "(2*a - 2)/(4*a + 1)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(4*a - 4)/(8*a + 2)",
+     "rhs": "(2*a - 2)/(4*a + 1)"
+    }
+   },
+   {
+    "claim_en": "The limit of (2(2/7)^n - 2)/(4(2/7)^n + 1) is -2",
+    "lhs": "limit((2*Rational(2,7)**n - 2)/(4*Rational(2,7)**n + 1), n, oo)",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-2",
+     "rhs": "-2"
+    }
+   },
+   {
+    "claim_en": "(2 x 0 - 2)/(4 x 0 + 1) = -2",
+    "lhs": "(2*0 - 2)/(4*0 + 1)",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-2",
+     "rhs": "-2"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4109,
+  "output_tokens": 18091,
+  "output_tokens_details": {
+   "thinking_tokens": 13107
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.095216,
+ "batch_price": true
+}

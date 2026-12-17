@@ -1,0 +1,322 @@
+{
+ "id": "MIST-3016-MC-TECH-0407",
+ "job": {
+  "id": "MIST-3016-MC-TECH-0407",
+  "kind": "mistake",
+  "subject": "tech",
+  "batch": "tm/civ_ch03",
+  "module": "3016",
+  "chapter": "chapter_03",
+  "also_modules": [],
+  "misconception": "MC-TECH-0407",
+  "quiz_options_using_it": 7,
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "kinetic"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: الجهد المائل في عزل العقد",
+   "en": "Common mistake: the inclined bar force in the method of joints"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "N_AC = −40 × 0.6 = −24 kN"
+    },
+    {
+     "name": "right",
+     "value": "N_AC = −40 / 0.6 = −66.67 kN"
+    },
+    {
+     "name": "cross_out",
+     "value": "−24 kN"
+    },
+    {
+     "name": "fix",
+     "value": "−66.67 kN"
+    }
+   ],
+   "voice_ar": "هَلْ تَضْرِبُونَ أَمْ تَقْسِمُونَ عَلَى سِينْ أَلْفَا؟",
+   "voice_en": "Do you multiply or divide by sin α?",
+   "caption_ar": "نضرب أم نقسم؟",
+   "caption_en": "Multiply or divide?",
+   "source_ids": [
+    "tm/brain/misconceptions/tech.json#MC-TECH-0407",
+    "tm/out/3016/chapter_03/extras.json#q_c04"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3016/chapter_03/svg/civ_ch03_joint.svg"
+     },
+     {
+      "name": "caption",
+      "value": "نسقط كل جهد على المحورين"
+     }
+    ],
+    "voice_ar": "نَرْسُمُ كُلَّ جُهْدٍ خَارِجًا مِنَ الْعُقْدَةِ وَنُسْقِطُهُ: إِنْ كُوسِينُوسْ أَلْفَا عَلَى إِكْس، وَإِنْ سِينْ أَلْفَا عَلَى إِيغْرِيكْ.",
+    "voice_en": "We draw each force leaving the node and project it: N cos α on x, and N sin α on y.",
+    "caption_ar": "نسقط كل جهد",
+    "caption_en": "Project every force",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0407",
+     "tm/brain/civ_ch03.json#skill_cards/T-CIV-03-03"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "∑F/y = 0: 40 + 0.6·N_AC = 0"
+     },
+     {
+      "name": "highlight",
+      "value": "0.6·N_AC"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "نَكْتُبُ مَجْمُوعَ الْقُوَى عَلَى إِيغْرِيكْ يُسَاوِي صِفْرْ: أَرْبَعُونْ زَائِدْ صِفْرْ فَاصِلْ سِتَّةْ فِي إِنْ أَ سِي.",
+    "voice_en": "We write the sum of forces on y equals zero: 40 plus 0.6 times N_AC.",
+    "caption_ar": "مجموع القوى على y",
+    "caption_en": "Sum of forces on y",
+    "source_ids": [
+     "tm/brain/civ_ch03.json#skill_cards/T-CIV-03-03"
+    ]
+   },
+   {
+    "seconds": 4,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "لا نضرب || نقسم على sin α"
+     },
+     {
+      "name": "accent",
+      "value": "نقسم على sin α"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "لَا نَضْرِبْ. نَقْسِمْ عَلَى سِينْ أَلْفَا.",
+    "voice_en": "We do not multiply. We divide by sin α.",
+    "caption_ar": "نقسم على sin α",
+    "caption_en": "Divide by sin α",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0407"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "N_AC = −40 / 0.6 = −66.67 kN"
+     },
+     {
+      "name": "highlight",
+      "value": "−66.67 kN"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "إِنْ أَ سِي يُسَاوِي سَالِبْ أَرْبَعِينْ عَلَى صِفْرْ فَاصِلْ سِتَّةْ: سَالِبْ سِتَّةْ وَسِتُّونْ فَاصِلْ سَبْعَةْ وَسِتُّونْ كِيلُو نْيُوتِنْ.",
+    "voice_en": "N_AC equals minus 40 over 0.6: minus 66.67 kN.",
+    "caption_ar": "الجواب الصحيح",
+    "caption_en": "The right answer",
+    "source_ids": [
+     "tm/brain/civ_ch03.json#skill_cards/T-CIV-03-03",
+     "tm/out/3016/chapter_03/extras.json#q_c04"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِمَزِيدٍ مِنَ الْأَخْطَاءِ الشَّائِعَةِ.",
+   "voice_en": "Follow Fhemt for more common mistakes.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/misconceptions/tech.json#MC-TECH-0407",
+   "tm/brain/civ_ch03.json#skill_cards/T-CIV-03-03",
+   "tm/out/3016/chapter_03/extras.json#q_c04"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "N_AC = -40/0.6 is about -66.67 kN",
+    "lhs": "-40/Rational(6,10)",
+    "rhs": "-66.67",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005
+   },
+   {
+    "claim_en": "N_AC = -40/0.6 solves 40 + 0.6*N_AC = 0",
+    "lhs": "40 + Rational(6,10)*(-40/Rational(6,10))",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong multiplication -40 x 0.6 gives -24",
+    "lhs": "-40*Rational(6,10)",
+    "rhs": "-24",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong version (multiplying) is not equal to the correct division",
+    "lhs": "-40*Rational(6,10)",
+    "rhs": "-40/Rational(6,10)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The pack does not say how the wrong answer -24 kN arises; it only flags that option as built on this mistake. The script shows -40 x 0.6 = -24, computed from the pack's own numbers.",
+   "The pronunciation of kN (كيلو نيوتن) and sin (سين) is not in the pronunciation file; a native check is needed.",
+   "No data on how many students make this mistake."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 70,
+  "est_seconds": 30,
+  "declared_seconds": 34,
+  "styles_used": [
+   "kinetic",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "N_AC = -40/0.6 is about -66.67 kN",
+    "lhs": "-40/Rational(6,10)",
+    "rhs": "-66.67",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.005 (|diff| = 0.00333)",
+     "lhs": "-200/3",
+     "rhs": "-66.6700000000000"
+    }
+   },
+   {
+    "claim_en": "N_AC = -40/0.6 solves 40 + 0.6*N_AC = 0",
+    "lhs": "40 + Rational(6,10)*(-40/Rational(6,10))",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "The wrong multiplication -40 x 0.6 gives -24",
+    "lhs": "-40*Rational(6,10)",
+    "rhs": "-24",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-24",
+     "rhs": "-24"
+    }
+   },
+   {
+    "claim_en": "The wrong version (multiplying) is not equal to the correct division",
+    "lhs": "-40*Rational(6,10)",
+    "rhs": "-40/Rational(6,10)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 42.7)",
+     "lhs": "-24",
+     "rhs": "-200/3"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4308,
+  "output_tokens": 8451,
+  "output_tokens_details": {
+   "thinking_tokens": 5978
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.047215,
+ "batch_price": true
+}

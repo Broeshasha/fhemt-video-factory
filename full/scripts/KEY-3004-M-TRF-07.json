@@ -1,0 +1,586 @@
+{
+ "id": "KEY-3004-M-TRF-07",
+ "job": {
+  "id": "KEY-3004-M-TRF-07",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_trans",
+  "module": "3004",
+  "chapter": "chapter_09",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-TRF-07",
+  "bac_count": 5,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "صور الأشكال والمساحات",
+   "en": "Images and areas"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "المساحة × k"
+    },
+    {
+     "name": "right",
+     "value": "المساحة × k²"
+    },
+    {
+     "name": "cross_out",
+     "value": "× k"
+    },
+    {
+     "name": "fix",
+     "value": "k²"
+    }
+   ],
+   "voice_ar": "هَلْ تُضْرَبُ الْمِسَاحَةُ فِي النِّسْبَةِ؟ لِنَرَ مَعًا.",
+   "voice_en": "Is the area multiplied by the ratio? Let's see together.",
+   "caption_ar": "هل المساحة × k؟",
+   "caption_en": "Is the area × k?",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-282"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "A' = k \\times A"
+     },
+     {
+      "name": "to",
+      "value": "A' = k^{2} \\times A"
+     },
+     {
+      "name": "accent",
+      "value": "k^{2}"
+     }
+    ],
+    "voice_ar": "فِي تَشَابُهٍ نِسْبَتُهُ عَدَدٌ مُعَيَّنٌ، تُضْرَبُ الْأَطْوَالُ فِي هَذِهِ النِّسْبَةِ. أَمَّا الْمِسَاحَاتُ فَتُضْرَبُ فِي مُرَبَّعِ النِّسْبَةِ.",
+    "voice_en": "In a similarity with a given ratio, lengths are multiplied by this ratio. Areas, however, are multiplied by the square of the ratio.",
+    "caption_ar": "الأطوال × k والمساحات × k²",
+    "caption_en": "Lengths × k, areas × k²",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-07",
+     "v2/brain/misconceptions/math.json#MC-MATH-282"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "مسألة من الدرس"
+     },
+     {
+      "name": "question",
+      "value": "(C) الدائرة التي مركزها F(1 + i) ونصف قطرها 2 ، و S: z′ = 2iz + 1. عيّن صورة (C) ومساحة القرص الصورة."
+     }
+    ],
+    "voice_ar": "لِنُطَبِّقْ عَلَى مِثَالٍ. دَائِرَةٌ مَرْكَزُهَا إِفْ، وَنِصْفُ قُطْرِهَا اثْنَانِ، وَلَدَيْنَا تَشَابُهٌ. نَطْلُبُ صُورَةَ الدَّائِرَةِ وَمِسَاحَةَ الْقُرْصِ الصُّورَةِ.",
+    "voice_en": "Let's apply it to an example. A circle with centre F and radius two, and we have a similarity. We ask for the image of the circle and the area of the image disc.",
+    "caption_ar": "صورة الدائرة ومساحة القرص",
+    "caption_en": "Image of the circle and disc area",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-07"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "2i(1+i)+1"
+     },
+     {
+      "name": "to",
+      "value": "-1+2i"
+     },
+     {
+      "name": "accent",
+      "value": "-1+2i"
+     }
+    ],
+    "voice_ar": "أَوَّلًا نَحْسُبُ صُورَةَ الْمَرْكَزِ، فَنَجِدُ لَاحِقَةً جَدِيدَةً. وَالنِّسْبَةُ هِيَ مِقْيَاسُ مُعَامِلِ الضَّرْبِ، أَيْ اثْنَانِ.",
+    "voice_en": "First we compute the image of the centre and find a new affix. The ratio is the modulus of the multiplying coefficient, that is two.",
+    "caption_ar": "صورة المركز، والنسبة 2",
+    "caption_en": "Image of the centre; ratio 2",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-07"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "R' = 2 \\times 2"
+     },
+     {
+      "name": "term",
+      "value": "2 \\times 2"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "4"
+     }
+    ],
+    "voice_ar": "نِصْفُ الْقُطْرِ يُضْرَبُ فِي النِّسْبَةِ: اثْنَانِ فِي اثْنَيْنِ يُسَاوِي أَرْبَعَةً.",
+    "voice_en": "The radius is multiplied by the ratio: two times two equals four.",
+    "caption_ar": "نصف القطر الجديد 4",
+    "caption_en": "New radius is 4",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-07"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "4\\pi \\times 2^{2}"
+     },
+     {
+      "name": "to",
+      "value": "16\\pi"
+     },
+     {
+      "name": "accent",
+      "value": "16\\pi"
+     }
+    ],
+    "voice_ar": "وَالْمِسَاحَةُ تُضْرَبُ فِي مُرَبَّعِ النِّسْبَةِ: أَرْبَعَةُ بِي فِي أَرْبَعَةٍ يُسَاوِي سِتَّةَ عَشَرَ بِي.",
+    "voice_en": "The area is multiplied by the square of the ratio: four pi times four equals sixteen pi.",
+    "caption_ar": "المساحة 16π",
+    "caption_en": "Area is 16π",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-07"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نصف القطر يبقى 2"
+     },
+     {
+      "name": "right",
+      "value": "نصف القطر 2 × 2 = 4"
+     },
+     {
+      "name": "cross_out",
+      "value": "يبقى 2"
+     },
+     {
+      "name": "fix",
+      "value": "2 × 2 = 4"
+     }
+    ],
+    "voice_ar": "فَخٌّ مَعْرُوفٌ: أَنْ نُبْقِيَ نِصْفَ الْقُطْرِ كَمَا هُوَ. لَا، الْمَرْكَزُ يَتَحَرَّكُ، وَنِصْفُ الْقُطْرِ يُضْرَبُ فِي النِّسْبَةِ.",
+    "voice_en": "A classic trap: keeping the radius as it is. No, the centre moves, and the radius is multiplied by the ratio.",
+    "caption_ar": "المركز يتحرك ونصف القطر يُضرب",
+    "caption_en": "The centre moves, the radius is multiplied",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-283"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "5 أسئلة منقطة في فهرس أوراق البكالوريا · 2014-2017"
+     },
+     {
+      "name": "circle",
+      "value": "5 أسئلة منقطة"
+     }
+    ],
+    "voice_ar": "فِي فِهْرِسِنَا لِأَوْرَاقِ الْبَكَالُورْيَا الْحَقِيقِيَّةِ، خَمْسَةُ أَسْئِلَةٍ مُنَقَّطَةٍ تَسْتَعْمِلُ هَذِهِ الْمَهَارَةَ، بَيْنَ أَلْفَيْنِ وَأَرْبَعَةَ عَشَرَ وَأَلْفَيْنِ وَسَبْعَةَ عَشَرَ.",
+    "voice_en": "In our index of real bac papers, five scored questions use this skill, between 2014 and 2017.",
+    "caption_ar": "5 أسئلة بين 2014 و2017",
+    "caption_en": "5 questions between 2014 and 2017",
+    "source_ids": [
+     "v2/brain/math/bac_steps.json#3004/count/M-TRF-07"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "بكالوريا 2013 · جوان · رياضيات · الموضوع 2 · التمرين 2"
+     },
+     {
+      "name": "question",
+      "value": "(Γ) دائرة مركزها Ω(i) ونصف قطرها 2 ، ونسبة S هي 2. عيّن (Γ′) صورة (Γ) بالتحويل S."
+     }
+    ],
+    "voice_ar": "وَهَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ الْبَكَالُورْيَا، دَوْرَةُ جُوَانَ سَنَةَ أَلْفَيْنِ وَثَلَاثَةَ عَشَرَ. نَعْرِفُ الدَّائِرَةَ وَنِسْبَةَ التَّشَابُهِ، وَنَطْلُبُ الصُّورَةَ.",
+    "voice_en": "This is a real bac question, June session 2013. We know the circle and the ratio of the similarity, and we ask for the image.",
+    "caption_ar": "سؤال حقيقي: بكالوريا 2013",
+    "caption_en": "A real question: Bac 2013",
+    "source_ids": [
+     "v2/out/3014/chapter_11/practice.json#p_02"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "R = 2"
+     },
+     {
+      "name": "to",
+      "value": "R' = 2 \\times 2 = 4"
+     },
+     {
+      "name": "accent",
+      "value": "4"
+     }
+    ],
+    "voice_ar": "مَرْكَزُ التَّشَابُهِ يَبْقَى ثَابِتًا، وَنِصْفُ الْقُطْرِ يُصْبِحُ اثْنَيْنِ فِي اثْنَيْنِ، أَيْ أَرْبَعَةً.",
+    "voice_en": "The centre of the similarity stays fixed, and the radius becomes two times two, that is four.",
+    "caption_ar": "نصف قطر الصورة 4",
+    "caption_en": "Radius of the image is 4",
+    "source_ids": [
+     "v2/out/3014/chapter_11/practice.json#p_02"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا 3 أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا 3 أسئلة",
+   "caption_en": "Try 3 questions",
+   "source_ids": [
+    "v2/brain/math_trans.json#skill_cards/M-TRF-07"
+   ]
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_09/source.json#chapter.title",
+   "v2/brain/math_trans.json#skill_cards/M-TRF-07",
+   "v2/brain/misconceptions/math.json#MC-MATH-282",
+   "v2/brain/misconceptions/math.json#MC-MATH-283",
+   "v2/brain/math/bac_steps.json#3004/count/M-TRF-07",
+   "v2/out/3014/chapter_11/practice.json#p_02"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Area image: k squared times A equals k times k times A",
+    "lhs": "k**2*A",
+    "rhs": "k*k*A",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong version (area times k) is not equal to area times k squared",
+    "lhs": "k*A",
+    "rhs": "k**2*A",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Real part of 2i(1+i)+1 is 2*(-1)+1 = -1",
+    "lhs": "2*(-1)+1",
+    "rhs": "-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Imaginary part of 2i(1+i)+1 is 2",
+    "lhs": "2*1",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Modulus of 2i is 2, so the ratio is 2",
+    "lhs": "sqrt(0**2+2**2)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "New radius 2 times 2 equals 4",
+    "lhs": "2*2",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Original disc area pi times 2 squared equals 4 pi",
+    "lhs": "pi*2**2",
+    "rhs": "4*pi",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Image area 4 pi times 2 squared equals 16 pi",
+    "lhs": "4*pi*2**2",
+    "rhs": "16*pi",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Image area is also pi times the new radius 4 squared, 16 pi",
+    "lhs": "pi*4**2",
+    "rhs": "16*pi",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Keeping the radius 2 is wrong: the new radius 2 times 2 is not 2",
+    "lhs": "2",
+    "rhs": "2*2",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The other properties of a similarity (alignment, midpoints, angles, parallelism, orthogonality) were left out to keep the video short.",
+   "The official model answer's label slip (Γ written instead of Γ′) is not mentioned in the video.",
+   "The pronunciation of the letter k is not in the pronunciation file, so the voice says «النِّسْبَةُ» instead."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 8 bac_paper.exam_sheet.header 54 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 147,
+  "est_seconds": 64,
+  "declared_seconds": 72,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Area image: k squared times A equals k times k times A",
+    "lhs": "k**2*A",
+    "rhs": "k*k*A",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "A*k**2",
+     "rhs": "A*k**2"
+    }
+   },
+   {
+    "claim_en": "The wrong version (area times k) is not equal to area times k squared",
+    "lhs": "k*A",
+    "rhs": "k**2*A",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "A*k",
+     "rhs": "A*k**2"
+    }
+   },
+   {
+    "claim_en": "Real part of 2i(1+i)+1 is 2*(-1)+1 = -1",
+    "lhs": "2*(-1)+1",
+    "rhs": "-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-1",
+     "rhs": "-1"
+    }
+   },
+   {
+    "claim_en": "Imaginary part of 2i(1+i)+1 is 2",
+    "lhs": "2*1",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "Modulus of 2i is 2, so the ratio is 2",
+    "lhs": "sqrt(0**2+2**2)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "New radius 2 times 2 equals 4",
+    "lhs": "2*2",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4",
+     "rhs": "4"
+    }
+   },
+   {
+    "claim_en": "Original disc area pi times 2 squared equals 4 pi",
+    "lhs": "pi*2**2",
+    "rhs": "4*pi",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4*pi",
+     "rhs": "4*pi"
+    }
+   },
+   {
+    "claim_en": "Image area 4 pi times 2 squared equals 16 pi",
+    "lhs": "4*pi*2**2",
+    "rhs": "16*pi",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "16*pi",
+     "rhs": "16*pi"
+    }
+   },
+   {
+    "claim_en": "Image area is also pi times the new radius 4 squared, 16 pi",
+    "lhs": "pi*4**2",
+    "rhs": "16*pi",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "16*pi",
+     "rhs": "16*pi"
+    }
+   },
+   {
+    "claim_en": "Keeping the radius 2 is wrong: the new radius 2 times 2 is not 2",
+    "lhs": "2",
+    "rhs": "2*2",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 2)",
+     "lhs": "2",
+     "rhs": "4"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4630,
+  "output_tokens": 16035,
+  "output_tokens_details": {
+   "thinking_tokens": 11119
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.085457,
+ "batch_price": true
+}

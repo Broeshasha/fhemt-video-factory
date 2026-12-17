@@ -1,0 +1,492 @@
+{
+ "id": "KEY-3015-M-INT-07",
+ "job": {
+  "id": "KEY-3015-M-INT-07",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch06",
+  "module": "3015",
+  "chapter": "chapter_06",
+  "also_modules": [],
+  "skill": "M-INT-07",
+  "bac_count": 0,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "whiteboard"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "القيمة المتوسطة",
+   "en": "Mean value"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "whiteboard"
+  ],
+  "hook": {
+   "seconds": 5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\int_a^b f(x)\\,dx"
+    },
+    {
+     "name": "to",
+     "value": "\\mu=\\frac{1}{b-a}\\int_a^b f(x)\\,dx"
+    },
+    {
+     "name": "accent",
+     "value": "\\frac{1}{b-a}"
+    }
+   ],
+   "voice_ar": "مَاذَا يَنْقُصُ هَذَا التَّكَامُلَ لِيُصْبِحَ قِيمَةً مُتَوَسِّطَةً؟ لِنَكْتَشِفْ مَعًا.",
+   "voice_en": "What is missing from this integral for it to become a mean value? Let's find out together.",
+   "caption_ar": "ماذا ينقص هذا التكامل؟",
+   "caption_en": "What is missing from this integral?",
+   "source_ids": [
+    "tm/brain/tm_ch06.json#skill_cards/M-INT-07"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3015/chapter_06/svg/fig_06_mean.svg"
+     },
+     {
+      "name": "caption",
+      "value": "مستطيل له نفس المساحة"
+     }
+    ],
+    "voice_ar": "لِنَنْظُرْ إِلَى الرَّسْمِ. القِيمَةُ المُتَوَسِّطَةُ هِيَ ارْتِفَاعُ مُسْتَطِيلٍ لَهُ نَفْسُ مِسَاحَةِ الحَيِّزِ.",
+    "voice_en": "Let's look at the drawing. The mean value is the height of a rectangle with the same area as the region.",
+    "caption_ar": "ارتفاع المستطيل ذي نفس المساحة",
+    "caption_en": "Height of the rectangle with the same area",
+    "source_ids": [
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-07"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "المتوسط = التكامل ÷ طول المجال"
+     },
+     {
+      "name": "highlight",
+      "value": "طول المجال"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "القَانُونُ بَسِيطٌ جِدًّا: نَأْخُذُ التَّكَامُلَ، ثُمَّ نَقْسِمُهُ عَلَى طُولِ المَجَالِ، أَيْ بِي نَاقِصُ أَ.",
+    "voice_en": "The rule is very simple: we take the integral, then divide it by the length of the interval, that is b minus a.",
+    "caption_ar": "التكامل مقسوم على طول المجال",
+    "caption_en": "The integral divided by the interval length",
+    "source_ids": [
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-07"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\mu=\\frac{1}{b-a}\\int_a^b f(x)\\,dx"
+     },
+     {
+      "name": "to",
+      "value": "\\mu=\\frac{1}{2-0}\\int_0^2 e^{x}\\,dx"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{1}{2-0}"
+     }
+    ],
+    "voice_ar": "لِنُطَبِّقْ عَلَى مِثَالٍ: لِنَحْسُبِ القِيمَةَ المُتَوَسِّطَةَ لِلدَّالَّةِ إِ أُسْ إِكْس عَلَى المَجَالِ مِنْ صِفْرٍ إِلَى اثْنَيْنِ.",
+    "voice_en": "Let's apply it to an example: compute the mean value of e^x on the interval from 0 to 2.",
+    "caption_ar": "مثال: إ أس x على المجال",
+    "caption_en": "Example: e^x on the interval [0;2]",
+    "source_ids": [
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-07"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "الأولى: ∫₀² eˣdx = e² − 1"
+     },
+     {
+      "name": "highlight",
+      "value": "e² − 1"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "الخُطْوَةُ الأُولَى: تَكَامُلُ إِ أُسْ إِكْس مِنْ صِفْرٍ إِلَى اثْنَيْنِ يُسَاوِي إِ تَرْبِيع نَاقِصُ وَاحِدٍ.",
+    "voice_en": "Step one: the integral of e^x from 0 to 2 equals e squared minus 1.",
+    "caption_ar": "الخطوة الأولى: نحسب التكامل",
+    "caption_en": "Step one: compute the integral",
+    "source_ids": [
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-07"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\mu=\\frac{e^{2}-1}{2-0}"
+     },
+     {
+      "name": "cancel",
+      "value": "2-0"
+     },
+     {
+      "name": "result",
+      "value": "\\mu=\\frac{e^{2}-1}{2}"
+     }
+    ],
+    "voice_ar": "لِنُكْمِلْ. الخُطْوَةُ الثَّانِيَةُ: نَقْسِمُ عَلَى طُولِ المَجَالِ، اثْنَيْنِ نَاقِصِ صِفْرٍ، أَيْ عَلَى اثْنَيْنِ.",
+    "voice_en": "Let's continue. Step two: we divide by the interval length, 2 minus 0, that is by 2.",
+    "caption_ar": "الخطوة الثانية: نقسم على طول المجال",
+    "caption_en": "Step two: divide by the interval length",
+    "source_ids": [
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-07"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "الجواب: μ = (e² − 1)/2"
+     },
+     {
+      "name": "highlight",
+      "value": "(e² − 1)/2"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "الجَوَابُ النِّهَائِيُّ: القِيمَةُ المُتَوَسِّطَةُ تُسَاوِي إِ تَرْبِيع نَاقِصُ وَاحِدٍ، كُلُّهُ عَلَى اثْنَيْنِ.",
+    "voice_en": "The final answer: the mean value equals (e squared minus 1), all over 2.",
+    "caption_ar": "الجواب النهائي",
+    "caption_en": "The final answer",
+    "source_ids": [
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-07"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "μ = e² − 1  (نسيان القسمة)"
+     },
+     {
+      "name": "right",
+      "value": "μ = (e² − 1)/2"
+     },
+     {
+      "name": "cross_out",
+      "value": "μ = e² − 1"
+     },
+     {
+      "name": "fix",
+      "value": "(e² − 1)/2"
+     }
+    ],
+    "voice_ar": "لَاحِظُوا هَذَا الفَخَّ الكَلَاسِيكِيَّ: نَنْسَى القِسْمَةَ عَلَى بِي نَاقِصُ أَ، فَنُعْطِي التَّكَامُلَ بَدَلَ القِيمَةِ المُتَوَسِّطَةِ.",
+    "voice_en": "Notice this classic trap: we forget to divide by b minus a, so we give the integral instead of the mean value.",
+    "caption_ar": "فخ كلاسيكي: نسيان القسمة",
+    "caption_en": "Classic trap: forgetting to divide",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-197",
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-07"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\mu=\\frac{1}{b-a}\\int_a^b f(x)\\,dx"
+     },
+     {
+      "name": "term",
+      "value": "\\frac{1}{b-a}"
+     },
+     {
+      "name": "direction",
+      "value": "down"
+     },
+     {
+      "name": "result",
+      "value": "\\mu=\\frac{\\int_a^b f(x)\\,dx}{b-a}"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: لَا تَنْسَوْا القِسْمَةَ عَلَى بِي نَاقِصُ أَ. التَّكَامُلُ وَحْدَهُ لَا يَكْفِي.",
+    "voice_en": "Remember: do not forget to divide by b minus a. The integral alone is not enough.",
+    "caption_ar": "لا تنسوا القسمة على b − a",
+    "caption_en": "Do not forget to divide by b − a",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-197",
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-07"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "إذا m ≤ f ≤ M فإن m ≤ μ ≤ M"
+     },
+     {
+      "name": "highlight",
+      "value": "m ≤ μ ≤ M"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "وَمُلَاحَظَةٌ أَخِيرَةٌ: إِذَا كَانَتْ قِيَمُ الدَّالَّةِ بَيْنَ عَدَدَيْنِ، فَقِيمَتُهَا المُتَوَسِّطَةُ بَيْنَهُمَا أَيْضًا.",
+    "voice_en": "One last note: if the values of the function lie between two numbers, its mean value lies between them too.",
+    "caption_ar": "القيمة المتوسطة بين m و M",
+    "caption_en": "The mean value lies between m and M",
+    "source_ids": [
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-07"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/tm_ch06.json#skill_cards/M-INT-07",
+   "tm/brain/misconceptions/math.json#MC-MATH-197"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Integral of e^x from 0 to 2 equals e^2 - 1 (antiderivative e^x evaluated at the ends)",
+    "lhs": "exp(2)-exp(0)",
+    "rhs": "exp(2)-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "e^x is its own derivative, so it is an antiderivative of e^x",
+    "lhs": "diff(exp(x), x)",
+    "rhs": "exp(x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Mean value of e^x on [0;2] is (e^2 - 1)/(2 - 0) = (e^2 - 1)/2",
+    "lhs": "(exp(2)-1)/(2-0)",
+    "rhs": "(exp(2)-1)/2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version: the integral e^2 - 1 alone is NOT the mean value (e^2 - 1)/2",
+    "lhs": "exp(2)-1",
+    "rhs": "(exp(2)-1)/2",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Factor 1/(b-a) times the integral I equals I divided by (b-a)",
+    "lhs": "(1/(b-a))*I",
+    "rhs": "I/(b-a)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Length of the interval [0;2] is 2 - 0 = 2",
+    "lhs": "2-0",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The idea that mean speed is the mean value of speed was left out to keep the video short.",
+   "The bac-index count for this skill is 0, so no bac statistic is mentioned."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 137,
+  "est_seconds": 60,
+  "declared_seconds": 66,
+  "styles_used": [
+   "math_motion",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Integral of e^x from 0 to 2 equals e^2 - 1 (antiderivative e^x evaluated at the ends)",
+    "lhs": "exp(2)-exp(0)",
+    "rhs": "exp(2)-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-1 + exp(2)",
+     "rhs": "-1 + exp(2)"
+    }
+   },
+   {
+    "claim_en": "e^x is its own derivative, so it is an antiderivative of e^x",
+    "lhs": "diff(exp(x), x)",
+    "rhs": "exp(x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "exp(x)",
+     "rhs": "exp(x)"
+    }
+   },
+   {
+    "claim_en": "Mean value of e^x on [0;2] is (e^2 - 1)/(2 - 0) = (e^2 - 1)/2",
+    "lhs": "(exp(2)-1)/(2-0)",
+    "rhs": "(exp(2)-1)/2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-1/2 + exp(2)/2",
+     "rhs": "-1/2 + exp(2)/2"
+    }
+   },
+   {
+    "claim_en": "Wrong version: the integral e^2 - 1 alone is NOT the mean value (e^2 - 1)/2",
+    "lhs": "exp(2)-1",
+    "rhs": "(exp(2)-1)/2",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 3.19)",
+     "lhs": "-1 + exp(2)",
+     "rhs": "-1/2 + exp(2)/2"
+    }
+   },
+   {
+    "claim_en": "Factor 1/(b-a) times the integral I equals I divided by (b-a)",
+    "lhs": "(1/(b-a))*I",
+    "rhs": "I/(b-a)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "I/(-a + b)",
+     "rhs": "I/(-a + b)"
+    }
+   },
+   {
+    "claim_en": "Length of the interval [0;2] is 2 - 0 = 2",
+    "lhs": "2-0",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 1571,
+  "output_tokens": 15905,
+  "output_tokens_details": {
+   "thinking_tokens": 11427
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.081748,
+ "batch_price": true
+}

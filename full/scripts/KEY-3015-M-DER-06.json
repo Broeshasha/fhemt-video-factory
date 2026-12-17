@@ -1,0 +1,525 @@
+{
+ "id": "KEY-3015-M-DER-06",
+ "job": {
+  "id": "KEY-3015-M-DER-06",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch01",
+  "module": "3015",
+  "chapter": "chapter_01",
+  "also_modules": [],
+  "skill": "M-DER-06",
+  "bac_count": 2,
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "math_motion"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "اتجاه التغير والقيم الحدية",
+   "en": "Variations and extrema"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "f′(x₀) = 0 وحده يكفي"
+    },
+    {
+     "name": "right",
+     "value": "f′(x₀) = 0 وتغيّر الإشارة"
+    },
+    {
+     "name": "cross_out",
+     "value": "وحده يكفي"
+    },
+    {
+     "name": "fix",
+     "value": "وتغيّر الإشارة"
+    }
+   ],
+   "voice_ar": "هَلِ انْعِدَامُ الْمُشْتَقَّةِ وَحْدَهُ يَكْفِي لِقِيمَةٍ حَدِّيَّةٍ؟",
+   "voice_en": "Is a vanishing derivative alone enough for an extremum?",
+   "caption_ar": "هل ينعدم f′ يكفي؟",
+   "caption_en": "Is f′ = 0 enough?",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-090"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "f′ > 0 ⇒ f متزايدة تماما"
+     },
+     {
+      "name": "highlight",
+      "value": "متزايدة تماما"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "إِذَا كَانَتْ إِفْ بْرِيم مُوجَبَةً عَلَى مَجَالٍ، فَالدَّالَّةُ إِفْ مُتَزَايِدَةٌ تَمَامًا.",
+    "voice_en": "If f′ is positive on an interval, then f is strictly increasing.",
+    "caption_ar": "f′ موجبة ⇒ f متزايدة",
+    "caption_en": "f′ positive ⇒ f increasing",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-06"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3015/chapter_01/svg/fig_11_extrema.svg"
+     },
+     {
+      "name": "caption",
+      "value": "القيم الحدية للدالة"
+     }
+    ],
+    "voice_ar": "وَإِذَا كَانَتْ إِفْ بْرِيم سَالِبَةً فَالدَّالَّةُ مُتَنَاقِصَةٌ تَمَامًا. وَعِنْدَ انْعِدَامِهَا مَعَ تَغَيُّرِ الْإِشَارَةِ تَظْهَرُ قِيمَةٌ حَدِّيَّةٌ.",
+    "voice_en": "If f′ is negative, f is strictly decreasing. Where it vanishes and changes sign, an extremum appears.",
+    "caption_ar": "انعدام وتغيّر إشارة",
+    "caption_en": "Vanishes and changes sign",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-06",
+     "tm/out/3015/chapter_01/svg/fig_11_extrema.svg"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "ادرس تغيرات f(x) = x³ − 3x"
+     },
+     {
+      "name": "highlight",
+      "value": "x³ − 3x"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "لِنَدْرُسْ تَغَيُّرَاتِ الدَّالَّةِ: إِفْ إِكْس تُسَاوِي إِكْس مُكَعَّبٌ نَاقِصُ ثَلَاثَةِ إِكْس، وَلِنُعَيِّنْ قِيَمَهَا الْحَدِّيَّةَ.",
+    "voice_en": "Let's study the variations of f(x) = x³ − 3x and find its extrema.",
+    "caption_ar": "مثال: f(x) = x³ − 3x",
+    "caption_en": "Example: f(x) = x³ − 3x",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-06"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f'(x)=3x^{2}-3"
+     },
+     {
+      "name": "to",
+      "value": "f'(x)=3(x-1)(x+1)"
+     },
+     {
+      "name": "accent",
+      "value": "3(x-1)(x+1)"
+     }
+    ],
+    "voice_ar": "نَشْتَقُّ ثُمَّ نُحَلِّلُ إِلَى جُدَاءِ عَوَامِلَ: إِفْ بْرِيم تُسَاوِي ثَلَاثَةً فِي إِكْس نَاقِصُ وَاحِدٍ فِي إِكْس زَائِدُ وَاحِدٍ.",
+    "voice_en": "We differentiate, then factor: f′ = 3(x − 1)(x + 1).",
+    "caption_ar": "نشتق ثم نحلّل",
+    "caption_en": "Differentiate, then factor",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-06"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "f′ > 0 على ]−∞;−1[ و ]1;+∞[ ، f′ < 0 على ]−1;1["
+     },
+     {
+      "name": "highlight",
+      "value": "f′ < 0 على ]−1;1["
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "إِفْ بْرِيم مُوجَبَةٌ عَلَى مَا قَبْلَ نَاقِصِ وَاحِدٍ وَعَلَى مَا بَعْدَ وَاحِدٍ، وَسَالِبَةٌ بَيْنَهُمَا.",
+    "voice_en": "f′ is positive before −1 and after 1, and negative between them.",
+    "caption_ar": "ندرس إشارة f′",
+    "caption_en": "We study the sign of f′",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-06"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.graph_draw",
+    "params": [
+     {
+      "name": "curve",
+      "value": "x^{3}-3x"
+     },
+     {
+      "name": "x_min",
+      "value": "-2"
+     },
+     {
+      "name": "x_max",
+      "value": "2"
+     },
+     {
+      "name": "marks",
+      "value": "f′(−1) = 0 || f′(1) = 0"
+     },
+     {
+      "name": "accent",
+      "value": "تغيّر الإشارة عند −1 وعند 1"
+     }
+    ],
+    "voice_ar": "تَنْعَدِمُ إِفْ بْرِيم عِنْدَ نَاقِصِ وَاحِدٍ وَعِنْدَ وَاحِدٍ، وَتُغَيِّرُ إِشَارَتَهَا فِي الْمَوْضِعَيْنِ.",
+    "voice_en": "f′ vanishes at −1 and at 1, and changes sign at both.",
+    "caption_ar": "تنعدم وتغيّر إشارتها",
+    "caption_en": "Vanishes and changes sign",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-06"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "قيمة عظمى f(−1) = 2 وقيمة صغرى f(1) = −2"
+     },
+     {
+      "name": "highlight",
+      "value": "f(−1) = 2"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "إِذَنْ: قِيمَةٌ عُظْمَى إِفْ مِنْ نَاقِصِ وَاحِدٍ تُسَاوِي اثْنَيْنِ، وَقِيمَةٌ صُغْرَى إِفْ مِنْ وَاحِدٍ تُسَاوِي نَاقِصَ اثْنَيْنِ.",
+    "voice_en": "So: maximum f(−1) = 2 and minimum f(1) = −2.",
+    "caption_ar": "عظمى 2 وصغرى −2",
+    "caption_en": "Max 2, min −2",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-06"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "x³ : f′(0) = 0 إذن قيمة حدية"
+     },
+     {
+      "name": "right",
+      "value": "f′ = 0 وتغيّر إشارتها"
+     },
+     {
+      "name": "cross_out",
+      "value": "إذن قيمة حدية"
+     },
+     {
+      "name": "fix",
+      "value": "وتغيّر إشارتها"
+     }
+    ],
+    "voice_ar": "وَانْتَبِهُوا لِفَخٍّ كَلَاسِيكِيٍّ: إِكْس مُكَعَّب، مُشْتَقَّتُهَا تَنْعَدِمُ عِنْدَ صِفْرٍ، وَلَا قِيمَةَ حَدِّيَّةً هُنَاكَ.",
+    "voice_en": "Watch out for a classic trap: x³ has a derivative that vanishes at 0, yet no extremum there.",
+    "caption_ar": "فخ كلاسيكي: x³ عند 0",
+    "caption_en": "Classic trap: x³ at 0",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-090",
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-06"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "القيمة الحدية: انعدام f′ وتغيّر إشارتها"
+     },
+     {
+      "name": "highlight",
+      "value": "وتغيّر إشارتها"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: الْقِيمَةُ الْحَدِّيَّةُ تَحْتَاجُ انْعِدَامَ الْمُشْتَقَّةِ وَتَغَيُّرَ إِشَارَتِهَا مَعًا.",
+    "voice_en": "Remember: an extremum needs the derivative to vanish and change sign, both together.",
+    "caption_ar": "انعدام + تغيّر الإشارة",
+    "caption_en": "Vanishing + sign change",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-090",
+     "tm/brain/misconceptions/math.json#MC-MATH-092"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالْآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3015/chapter_01/source.json#chapter.title",
+   "tm/brain/tm_ch01.json#skill_cards/M-DER-06",
+   "tm/brain/misconceptions/math.json#MC-MATH-090",
+   "tm/brain/misconceptions/math.json#MC-MATH-092",
+   "tm/out/3015/chapter_01/svg/fig_11_extrema.svg"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The derivative of x^3 - 3x is 3x^2 - 3",
+    "lhs": "diff(x**3 - 3*x, x)",
+    "rhs": "3*x**2 - 3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "3x^2 - 3 factors as 3(x-1)(x+1)",
+    "lhs": "3*x**2 - 3",
+    "rhs": "3*(x - 1)*(x + 1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "f'(-1) = 0 for f'(x) = 3x^2 - 3",
+    "lhs": "3*(-1)**2 - 3",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "f'(1) = 0 for f'(x) = 3x^2 - 3",
+    "lhs": "3*(1)**2 - 3",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "f(-1) = 2 for f(x) = x^3 - 3x",
+    "lhs": "(-1)**3 - 3*(-1)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "f(1) = -2 for f(x) = x^3 - 3x",
+    "lhs": "(1)**3 - 3*(1)",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The derivative of x^3 is 3x^2, which equals 0 at x = 0",
+    "lhs": "diff(x**3, x)",
+    "rhs": "3*x**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The pack does not say explicitly that the sign of the derivative of x³ does not change at 0; the script uses the pack's note 'f′(c) = 0 alone is not enough (x³ at 0)'."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 138,
+  "est_seconds": 60,
+  "declared_seconds": 77,
+  "styles_used": [
+   "math_motion",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The derivative of x^3 - 3x is 3x^2 - 3",
+    "lhs": "diff(x**3 - 3*x, x)",
+    "rhs": "3*x**2 - 3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3*x**2 - 3",
+     "rhs": "3*x**2 - 3"
+    }
+   },
+   {
+    "claim_en": "3x^2 - 3 factors as 3(x-1)(x+1)",
+    "lhs": "3*x**2 - 3",
+    "rhs": "3*(x - 1)*(x + 1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3*x**2 - 3",
+     "rhs": "(x + 1)*(3*x - 3)"
+    }
+   },
+   {
+    "claim_en": "f'(-1) = 0 for f'(x) = 3x^2 - 3",
+    "lhs": "3*(-1)**2 - 3",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "f'(1) = 0 for f'(x) = 3x^2 - 3",
+    "lhs": "3*(1)**2 - 3",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "f(-1) = 2 for f(x) = x^3 - 3x",
+    "lhs": "(-1)**3 - 3*(-1)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "f(1) = -2 for f(x) = x^3 - 3x",
+    "lhs": "(1)**3 - 3*(1)",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-2",
+     "rhs": "-2"
+    }
+   },
+   {
+    "claim_en": "The derivative of x^3 is 3x^2, which equals 0 at x = 0",
+    "lhs": "diff(x**3, x)",
+    "rhs": "3*x**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3*x**2",
+     "rhs": "3*x**2"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3363,
+  "output_tokens": 12051,
+  "output_tokens_details": {
+   "thinking_tokens": 7380
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.06427,
+ "batch_price": true
+}

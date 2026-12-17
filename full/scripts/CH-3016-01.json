@@ -1,0 +1,435 @@
+{
+ "id": "CH-3016-01",
+ "job": {
+  "id": "CH-3016-01",
+  "kind": "chapter",
+  "subject": "tech",
+  "batch": "tm/civ_ch01",
+  "module": "3016",
+  "chapter": "chapter_01",
+  "also_modules": [],
+  "example_skill": "T-CIV-01-01",
+  "styles": [
+   "whiteboard",
+   "kinetic",
+   "math_motion"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   120
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "السكون وخصائص المقاطع في دقيقتين",
+   "en": "Statics and sections in 2 minutes"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "whiteboard",
+   "kinetic",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 5,
+   "template": "whiteboard.diagram_draw",
+   "params": [
+    {
+     "name": "figure",
+     "value": "tm/out/3016/chapter_01/svg/civ_ch01_force.svg"
+    },
+    {
+     "name": "caption",
+     "value": "تحليل القوة"
+    }
+   ],
+   "voice_ar": "هَلْ تَعْرِفُونَ كَيْفَ نُحَلِّلُ القُوَّةَ إِلَى مُرَكِّبَتَيْنِ؟",
+   "voice_en": "Do you know how we resolve a force into two components?",
+   "caption_ar": "كيف نحلل القوة؟",
+   "caption_en": "How do we resolve a force?",
+   "source_ids": [
+    "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-01"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "القوة شعاع || Fx = F·cos α || Fy = F·sin α"
+     },
+     {
+      "name": "accent",
+      "value": "القوة شعاع"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "القُوَّةُ شُعَاعٌ. وَمَعَ الزَّاوِيَةِ أَلْفَا، نَجِدُ مُرَكِّبَةً عَلَى إِكْس وَمُرَكِّبَةً عَلَى إِيغْرِيك.",
+    "voice_en": "A force is a vector. With the angle alpha, we find a component along x and a component along y.",
+    "caption_ar": "القوة شعاع",
+    "caption_en": "A force is a vector",
+    "source_ids": [
+     "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "F = 10 kN بزاوية 30° على الأفقي"
+     },
+     {
+      "name": "highlight",
+      "value": "30°"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: قُوَّةٌ قِيمَتُهَا عَشَرَةُ كِيلُو نِيُوتِنْ، بِزَاوِيَةِ ثَلَاثِينَ دَرَجَةً عَلَى الأُفُقِيِّ.",
+    "voice_en": "Example: a force of ten kilonewtons, at thirty degrees to the horizontal.",
+    "caption_ar": "مثال: قوة بزاوية 30°",
+    "caption_en": "Example: a force at 30°",
+    "source_ids": [
+     "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "F_x = 10 \\times \\cos 30^\\circ"
+     },
+     {
+      "name": "to",
+      "value": "F_x \\approx 8.66 \\text{ kN}"
+     },
+     {
+      "name": "accent",
+      "value": "8.66"
+     }
+    ],
+    "voice_ar": "إِفْ إِكْس يُسَاوِي عَشَرَةً ضَرْبَ جَيْبِ التَّمَامِ، أَيْ ثَمَانِيَةً فَاصِل سِتَّةً وَسِتِّينَ تَقْرِيبًا.",
+    "voice_en": "Fx equals ten times cosine, so about eight point six six.",
+    "caption_ar": "المركبة على x",
+    "caption_en": "The x component",
+    "source_ids": [
+     "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "Fy = 10 × sin 30° || Fy = 5 kN"
+     },
+     {
+      "name": "accent",
+      "value": "Fy = 5 kN"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "وَإِفْ إِيغْرِيك: عَشَرَةٌ ضَرْبَ جَيْبِ الزَّاوِيَةِ، أَيْ خَمْسَةُ كِيلُو نِيُوتِنْ.",
+    "voice_en": "And Fy: ten times sine of the angle, so five kilonewtons.",
+    "caption_ar": "المركبة على y",
+    "caption_en": "The y component",
+    "source_ids": [
+     "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3016/chapter_01/svg/civ_ch01_tsec.svg"
+     },
+     {
+      "name": "caption",
+      "value": "مركز ثقل المقطع"
+     }
+    ],
+    "voice_ar": "فِي مَرْكَزِ الثِّقَلِ، نُقَسِّمُ المَقْطَعَ إِلَى أَجْزَاءٍ بَسِيطَةٍ، وَالثَّقْبُ لَهُ مِسَاحَةٌ سَالِبَةٌ.",
+    "voice_en": "For the centroid, we split the section into simple parts, and a hole has a negative area.",
+    "caption_ar": "قسّموا المقطع إلى أجزاء",
+    "caption_en": "Split the section into parts",
+    "source_ids": [
+     "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-02"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "I_G = \\frac{b \\cdot h^3}{12}"
+     },
+     {
+      "name": "to",
+      "value": "I_\\Delta = I_G + A \\cdot d^2"
+     },
+     {
+      "name": "accent",
+      "value": "A \\cdot d^2"
+     }
+    ],
+    "voice_ar": "لِعَزْمِ العَطَالَةِ، المُسْتَطِيلُ: بِي ضَرْبُ أَشْ تَكْعِيبٍ عَلَى اثْنَيْ عَشَرَ. ثُمَّ هُوِيْغِنْز: نُضِيفُ المِسَاحَةَ ضَرْبَ المَسَافَةِ تَرْبِيعًا.",
+    "voice_en": "For the moment of inertia, rectangle: b times h cubed over twelve. Then Huygens: we add the area times the distance squared.",
+    "caption_ar": "عزم العطالة وهويغنز",
+    "caption_en": "Inertia and Huygens",
+    "source_ids": [
+     "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-03"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3016/chapter_01/svg/civ_ch04_supports.svg"
+     },
+     {
+      "name": "caption",
+      "value": "عدّ ردود الأفعال"
+     }
+    ],
+    "voice_ar": "وَلِلرُّدُودِ، نَعُدُّ أَوَّلًا: البَسِيطُ وَاحِدٌ، وَالمُزْدَوِجُ اثْنَانِ، وَالوَثَاقَةُ ثَلَاثَةٌ. وَثَلَاثَةٌ تَعْنِي مُحَدَّدَةً سُكُونِيًّا.",
+    "voice_en": "For reactions, we count first: roller one, pinned two, fixed three. Three means statically determinate.",
+    "caption_ar": "ثلاثة ردود: محددة سكونيا",
+    "caption_en": "Three reactions: determinate",
+    "source_ids": [
+     "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-04"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "العزم M = F × d حيث d بعد عمودي"
+     },
+     {
+      "name": "highlight",
+      "value": "d بعد عمودي"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "العَزْمُ هُوَ القُوَّةُ ضَرْبَ البُعْدِ العَمُودِيِّ عَلَى حَامِلِهَا.",
+    "voice_en": "The moment is the force times the perpendicular distance to its line of action.",
+    "caption_ar": "البعد عمودي على الحامل",
+    "caption_en": "Distance is perpendicular",
+    "source_ids": [
+     "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-05"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "∑F/x = 0 || ∑F/y = 0 || ∑M = 0"
+     },
+     {
+      "name": "accent",
+      "value": "∑M = 0"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "وَالتَّوَازُنُ: مَجْمُوعُ القُوَى عَلَى إِكْس صِفْرٌ، وَعَلَى إِيغْرِيك صِفْرٌ، وَمَجْمُوعُ العُزُومِ صِفْرٌ.",
+    "voice_en": "And equilibrium: the sum of forces along x is zero, along y is zero, and the sum of moments is zero.",
+    "caption_ar": "ثلاثة شروط للتوازن",
+    "caption_en": "Three equilibrium conditions",
+    "source_ids": [
+     "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-05"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "وَهَكَذَا رَاجَعْنَا السُّكُونَ وَخَصَائِصَ المَقَاطِعِ. تَابِعُوا فْهِمْتْ لِلمَزِيدِ.",
+   "voice_en": "So we reviewed statics and section properties. Follow Fhemt for more.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": [
+    "tm/out/3016/chapter_01/source.json#chapter.title"
+   ]
+  },
+  "source_ids": [
+   "tm/out/3016/chapter_01/source.json#chapter.title",
+   "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-01",
+   "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-02",
+   "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-03",
+   "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-04",
+   "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-05"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Fx = 10 cos 30 degrees is about 8.66",
+    "lhs": "10*cos(pi/6)",
+    "rhs": "Float(8.66)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005
+   },
+   {
+    "claim_en": "Fy = 10 sin 30 degrees = 5",
+    "lhs": "10*sin(pi/6)",
+    "rhs": "Integer(5)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Huygens: I_Delta = I_G + A d^2 (formula as stated in the skill card)",
+    "lhs": "I_G + A*d**2",
+    "rhs": "I_G + A*d**2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Rectangle inertia I_G = b h^3 / 12 (formula as stated in the skill card)",
+    "lhs": "b*h**3/12",
+    "rhs": "b*h**3/12",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The pack has no bac_facts count, so no bac-index count is mentioned.",
+   "The pack has no real bac item, so none is quoted."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 123,
+  "est_seconds": 53,
+  "declared_seconds": 75,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "whiteboard"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Fx = 10 cos 30 degrees is about 8.66",
+    "lhs": "10*cos(pi/6)",
+    "rhs": "Float(8.66)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.005 (|diff| = 0.000254)",
+     "lhs": "5*sqrt(3)",
+     "rhs": "8.66000000000000"
+    }
+   },
+   {
+    "claim_en": "Fy = 10 sin 30 degrees = 5",
+    "lhs": "10*sin(pi/6)",
+    "rhs": "Integer(5)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5",
+     "rhs": "5"
+    }
+   },
+   {
+    "claim_en": "Huygens: I_Delta = I_G + A d^2 (formula as stated in the skill card)",
+    "lhs": "I_G + A*d**2",
+    "rhs": "I_G + A*d**2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "A*d**2 + I_G",
+     "rhs": "A*d**2 + I_G"
+    }
+   },
+   {
+    "claim_en": "Rectangle inertia I_G = b h^3 / 12 (formula as stated in the skill card)",
+    "lhs": "b*h**3/12",
+    "rhs": "b*h**3/12",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "b*h**3/12",
+     "rhs": "b*h**3/12"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3471,
+  "output_tokens": 11233,
+  "output_tokens_details": {
+   "thinking_tokens": 7134
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.060288,
+ "batch_price": true
+}

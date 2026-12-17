@@ -1,0 +1,422 @@
+{
+ "id": "KEY-3015-M-STU-11",
+ "job": {
+  "id": "KEY-3015-M-STU-11",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch04",
+  "module": "3015",
+  "chapter": "chapter_04",
+  "also_modules": [],
+  "skill": "M-STU-11",
+  "bac_count": 0,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "kinetic"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "عائلات الدوال: النقطة الثابتة",
+   "en": "Families of functions: the fixed point"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.graph_draw",
+   "params": [
+    {
+     "name": "curve",
+     "value": "x^{2}+m(x-2)"
+    },
+    {
+     "name": "x_min",
+     "value": "-2"
+    },
+    {
+     "name": "x_max",
+     "value": "4"
+    },
+    {
+     "name": "marks",
+     "value": "كل m منحنى جديد"
+    },
+    {
+     "name": "accent",
+     "value": "نقطة مشتركة؟"
+    }
+   ],
+   "voice_ar": "هَلْ تَمُرُّ كُلُّ المُنْحَنَيَاتِ المُرْتَبِطَةِ بِإِمْ مِنْ نُقْطَةٍ وَاحِدَةٍ؟",
+   "voice_en": "Do all the curves linked to m pass through one single point?",
+   "caption_ar": "هل توجد نقطة مشتركة؟",
+   "caption_en": "Is there a common point?",
+   "source_ids": [
+    "tm/brain/tm_ch04.json#skill_cards/M-STU-11"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "دالة || وسيط m || منحنى مختلف"
+     },
+     {
+      "name": "accent",
+      "value": "وسيط m"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "فِي هَذَا الدَّرْسِ دَالَّةٌ تَتَعَلَّقُ بِوَسِيطٍ نَرْمُزُ لَهُ بِإِمْ. وَكُلُّ قِيمَةٍ لِإِمْ تُعْطِينَا مُنْحَنًى مُخْتَلِفًا.",
+    "voice_en": "In this lesson there is a function that depends on a parameter we call m. Each value of m gives us a different curve.",
+    "caption_ar": "دالة تتعلق بوسيط m",
+    "caption_en": "A function that depends on a parameter m",
+    "source_ids": [
+     "tm/brain/tm_ch04.json#skill_cards/M-STU-11"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f_m(x)=x^{2}+m(x-2)"
+     },
+     {
+      "name": "to",
+      "value": "f_m(x)=A(x)+m\\,B(x)"
+     },
+     {
+      "name": "accent",
+      "value": "m\\,B(x)"
+     }
+    ],
+    "voice_ar": "اِجْمَعُوا الحُدُودَ الَّتِي فِيهَا إِمْ، ثُمَّ اكْتُبُوا: إِفْ إِمْ مِنْ إِكْس يُسَاوِي أَ مِنْ إِكْس زَائِدَ إِمْ بِي مِنْ إِكْس.",
+    "voice_en": "Group the terms that contain m, then write: f_m of x equals A of x plus m times B of x.",
+    "caption_ar": "اجمعوا الحدود التي فيها m",
+    "caption_en": "Group the terms that contain m",
+    "source_ids": [
+     "tm/brain/tm_ch04.json#skill_cards/M-STU-11"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "A(x) = x² || B(x) = x − 2"
+     },
+     {
+      "name": "accent",
+      "value": "B(x) = x − 2"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "فِي مِثَالِنَا، أَ مِنْ إِكْس يُسَاوِي إِكْس تَرْبِيع، وَبِي مِنْ إِكْس يُسَاوِي إِكْس نَاقِص اثْنَيْنِ.",
+    "voice_en": "In our example, A of x equals x squared, and B of x equals x minus two.",
+    "caption_ar": "نحدد A(x) و B(x)",
+    "caption_en": "Identify A(x) and B(x)",
+    "source_ids": [
+     "tm/brain/tm_ch04.json#skill_cards/M-STU-11"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "x-2=0"
+     },
+     {
+      "name": "term",
+      "value": "-2"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "x=2"
+     }
+    ],
+    "voice_ar": "النُّقْطَةُ ثَابِتَةٌ لِكُلِّ إِمْ عِنْدَمَا بِي مِنْ إِكْس يُسَاوِي صِفْرًا. إِذَنْ إِكْس يُسَاوِي اثْنَيْنِ.",
+    "voice_en": "The point is fixed for every m when B of x equals zero. So x equals two.",
+    "caption_ar": "نحل B(x) = 0",
+    "caption_en": "Solve B(x) = 0",
+    "source_ids": [
+     "tm/brain/tm_ch04.json#skill_cards/M-STU-11"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "f_m(2)=2^{2}+m(2-2)"
+     },
+     {
+      "name": "cancel",
+      "value": "m(2-2)"
+     },
+     {
+      "name": "result",
+      "value": "f_m(2)=4"
+     }
+    ],
+    "voice_ar": "عِنْدَ إِكْس يُسَاوِي اثْنَيْنِ يَخْتَفِي الحَدُّ الَّذِي فِيهِ إِمْ. فَإِفْ إِمْ مِنْ اثْنَيْنِ يُسَاوِي أَرْبَعَةً لِكُلِّ إِمْ.",
+    "voice_en": "At x equals two, the term containing m disappears. So f_m of two equals four for every m.",
+    "caption_ar": "الحد الذي فيه m يختفي",
+    "caption_en": "The term with m disappears",
+    "source_ids": [
+     "tm/brain/tm_ch04.json#skill_cards/M-STU-11"
+    ]
+   },
+   {
+    "seconds": 5.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "النقطة المشتركة || (2;4)"
+     },
+     {
+      "name": "accent",
+      "value": "(2;4)"
+     },
+     {
+      "name": "rhythm",
+      "value": "fast"
+     }
+    ],
+    "voice_ar": "إِذَنِ النُّقْطَةُ المُشْتَرَكَةُ بَيْنَ كُلِّ المُنْحَنَيَاتِ هِيَ النُّقْطَةُ ذَاتُ الإِحْدَاثِيَّيْنِ اثْنَانِ وَأَرْبَعَةٌ.",
+    "voice_en": "So the point common to all the curves is the point with coordinates two and four.",
+    "caption_ar": "النقطة (2;4)",
+    "caption_en": "The point (2;4)",
+    "source_ids": [
+     "tm/brain/tm_ch04.json#skill_cards/M-STU-11"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.graph_draw",
+    "params": [
+     {
+      "name": "curve",
+      "value": "x^{2}+m(x-2)"
+     },
+     {
+      "name": "x_min",
+      "value": "-2"
+     },
+     {
+      "name": "x_max",
+      "value": "4"
+     },
+     {
+      "name": "marks",
+      "value": "(2;4)"
+     },
+     {
+      "name": "accent",
+      "value": "كل المنحنيات تمر من (2;4)"
+     }
+    ],
+    "voice_ar": "لِذَلِكَ تَمُرُّ كُلُّ المُنْحَنَيَاتِ مِنْ هَذِهِ النُّقْطَةِ، مَهْمَا كَانَتْ قِيمَةُ إِمْ.",
+    "voice_en": "That is why all the curves pass through this point, whatever the value of m.",
+    "caption_ar": "مهما كانت قيمة m",
+    "caption_en": "Whatever the value of m",
+    "source_ids": [
+     "tm/brain/tm_ch04.json#skill_cards/M-STU-11"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نقطة تتعلق بـ m"
+     },
+     {
+      "name": "right",
+      "value": "B(x) = 0 ثم y = A(x)"
+     },
+     {
+      "name": "cross_out",
+      "value": "تتعلق بـ m"
+     },
+     {
+      "name": "fix",
+      "value": "B(x) = 0"
+     }
+    ],
+    "voice_ar": "فَخٌّ مَعْرُوفٌ: نُقْطَةٌ تَتَعَلَّقُ بِإِمْ. الحَلُّ: بِي مِنْ إِكْس يُسَاوِي صِفْرًا، ثُمَّ إِيغْرِيك يُسَاوِي أَ مِنْ إِكْس.",
+    "voice_en": "A classic trap: a point that depends on m. The fix: B of x equals zero, then y equals A of x.",
+    "caption_ar": "فخ معروف: نقطة تتعلق بـ m",
+    "caption_en": "A classic trap: a point that depends on m",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-150"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "And now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3015/chapter_04/source.json#chapter.title",
+   "tm/brain/tm_ch04.json#skill_cards/M-STU-11",
+   "tm/brain/misconceptions/math.json#MC-MATH-150"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "f_m(2) = 2^2 + m(2-2) equals 4 for every m",
+    "lhs": "2**2 + m*(2-2)",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "B(x) = x - 2 equals zero at x = 2",
+    "lhs": "2 - 2",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "A(2) = 2^2 equals 4 (y-coordinate of the fixed point)",
+    "lhs": "2**2",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The pack's bac count for M-STU-11 is 0 scored questions, so no bac-index claim is made in this video.",
+   "No real bac item exists in the pack for this skill, so none is quoted.",
+   "The curve drawn in the graph scenes is only an illustration of the family f_m, with no specific value of m."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 137,
+  "est_seconds": 60,
+  "declared_seconds": 64,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "f_m(2) = 2^2 + m(2-2) equals 4 for every m",
+    "lhs": "2**2 + m*(2-2)",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4",
+     "rhs": "4"
+    }
+   },
+   {
+    "claim_en": "B(x) = x - 2 equals zero at x = 2",
+    "lhs": "2 - 2",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "A(2) = 2^2 equals 4 (y-coordinate of the fixed point)",
+    "lhs": "2**2",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4",
+     "rhs": "4"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2560,
+  "output_tokens": 12172,
+  "output_tokens_details": {
+   "thinking_tokens": 8465
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.064072,
+ "batch_price": true,
+ "fails": []
+}

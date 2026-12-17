@@ -1,0 +1,335 @@
+{
+ "id": "MIST-3004-MC-MATH-137",
+ "job": {
+  "id": "MIST-3004-MC-MATH-137",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "v2/math_ch04",
+  "module": "3004",
+  "chapter": "chapter_04",
+  "also_modules": [
+   "3014"
+  ],
+  "misconception": "MC-MATH-137",
+  "quiz_options_using_it": 13,
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: أي عامل نحذف من جدول الإشارة؟",
+   "en": "Common mistake: which factor do we drop from the sign table?"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "نحذف $e^{x}-1$"
+    },
+    {
+     "name": "right",
+     "value": "نحذف $2e^{x}+1$"
+    },
+    {
+     "name": "cross_out",
+     "value": "$e^{x}-1$"
+    },
+    {
+     "name": "fix",
+     "value": "$2e^{x}+1$"
+    }
+   ],
+   "voice_ar": "أَيُّ عَامِلٍ نَحْذِفُ مِنْ جَدْوَلِ الإِشَارَةِ؟",
+   "voice_en": "Which factor do we drop from the sign table?",
+   "caption_ar": "أي عامل نحذف؟",
+   "caption_en": "Which factor do we drop?",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-137",
+    "v2/out/3004/chapter_04/extras.json#q_010"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "خطأ شائع || حذف عامل || إشارته تتغير"
+     },
+     {
+      "name": "accent",
+      "value": "إشارته تتغير"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "خَطَأٌ شَائِعٌ: حَذْفُ عَامِلٍ تَتَغَيَّرُ إِشَارَتُهُ. هَذَا العَامِلُ يَجِبُ أَنْ يَدْخُلَ فِي جَدْوَلِ الإِشَارَةِ.",
+    "voice_en": "A common mistake: dropping a factor whose sign changes. This factor must go into the sign table.",
+    "caption_ar": "لا نحذف عاملا تتغير إشارته",
+    "caption_en": "Don't drop a factor whose sign changes",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-137"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "f'(x)=(e^{x}-1)(2e^{x}+1)"
+     },
+     {
+      "name": "cancel",
+      "value": "2e^{x}+1"
+     },
+     {
+      "name": "result",
+      "value": "e^{x}-1"
+     }
+    ],
+    "voice_ar": "لِنَرَ مِثَالًا. المُشْتَقَّةُ جُدَاءُ عَامِلَيْنِ. العَامِلُ الثَّانِي، اثْنَانِ إِ أُسْ إِكْس زَائِدُ وَاحِدٍ، مُوجَبٌ تَمَامًا، فَنَحْذِفُهُ.",
+    "voice_en": "Let's see an example. The derivative is a product of two factors. The second factor, 2e^x + 1, is strictly positive, so we drop it.",
+    "caption_ar": "نحذف العامل الموجب تماما",
+    "caption_en": "Drop the strictly positive factor",
+    "source_ids": [
+     "v2/out/3004/chapter_04/extras.json#q_010",
+     "v2/brain/math_ch04.json#skill_cards/M-STU-05"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "e^{x}-1<0"
+     },
+     {
+      "name": "to",
+      "value": "x<0"
+     },
+     {
+      "name": "accent",
+      "value": "x<0"
+     }
+    ],
+    "voice_ar": "إِشَارَةُ المُشْتَقَّةِ هِيَ إِشَارَةُ إِ أُسْ إِكْس نَاقِصُ وَاحِدٍ. وَهُوَ سَالِبٌ عِنْدَمَا يَكُونُ إِكْس أَصْغَرَ مِنْ صِفْرٍ.",
+    "voice_en": "The sign of the derivative is the sign of e^x − 1. It is negative when x is less than zero.",
+    "caption_ar": "سالب عندما x < 0",
+    "caption_en": "Negative when x < 0",
+    "source_ids": [
+     "v2/out/3004/chapter_04/extras.json#q_010"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "الإشارة من $2e^{x}+1$"
+     },
+     {
+      "name": "right",
+      "value": "الإشارة من $e^{x}-1$"
+     },
+     {
+      "name": "cross_out",
+      "value": "$2e^{x}+1$"
+     },
+     {
+      "name": "fix",
+      "value": "$e^{x}-1$"
+     }
+    ],
+    "voice_ar": "إِذَنْ إِفْ مُتَنَاقِصَةٌ عَلَى المَجَالِ مِنْ نَاقِصِ مَا لَا نِهَايَةَ إِلَى صِفْرٍ.",
+    "voice_en": "So f is decreasing on the interval from minus infinity to zero.",
+    "caption_ar": "f متناقصة على ]−∞;0]",
+    "caption_en": "f is decreasing on ]−∞;0]",
+    "source_ids": [
+     "v2/out/3004/chapter_04/extras.json#q_010",
+     "v2/brain/misconceptions/math.json#MC-MATH-137"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "نحذف || الموجب تماما || فقط"
+     },
+     {
+      "name": "accent",
+      "value": "الموجب تماما"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: نَحْذِفُ فَقَطْ العَوَامِلَ المُوجَبَةَ تَمَامًا، كَالمُرَبَّعِ وَالأُسِّيَّةِ.",
+    "voice_en": "Remember: we drop only the strictly positive factors, like a square or an exponential.",
+    "caption_ar": "نحذف الموجب تماما فقط",
+    "caption_en": "Drop only the strictly positive",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-137",
+     "v2/brain/math_ch04.json#skill_cards/M-STU-05"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا لمزيد من الأخطاء الشائعة"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِمَزِيدٍ مِنَ الأَخْطَاءِ الشَّائِعَةِ.",
+   "voice_en": "Follow Fhemt for more common mistakes.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/brain/misconceptions/math.json#MC-MATH-137",
+   "v2/brain/math_ch04.json#skill_cards/M-STU-05",
+   "v2/out/3004/chapter_04/extras.json#q_010"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The product (e^x − 1)(2e^x + 1) is not the same as the single factor 2e^x + 1 (dropping the sign-changing factor is wrong)",
+    "lhs": "(exp(x)-1)*(2*exp(x)+1)",
+    "rhs": "2*exp(x)+1",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "e^x − 1 equals zero at x = 0, where the sign changes",
+    "lhs": "exp(0)-1",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "f'(0) = (e^0 − 1)(2e^0 + 1) = 0",
+    "lhs": "(exp(0)-1)*(2*exp(0)+1)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The exact wording of the wrong move in the hook (dropping e^x − 1) is an illustration of the registry mistake, not a quoted student answer"
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 79,
+  "est_seconds": 34,
+  "declared_seconds": 40,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The product (e^x − 1)(2e^x + 1) is not the same as the single factor 2e^x + 1 (dropping the sign-changing factor is wrong)",
+    "lhs": "(exp(x)-1)*(2*exp(x)+1)",
+    "rhs": "2*exp(x)+1",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "(exp(x) - 1)*(2*exp(x) + 1)",
+     "rhs": "2*exp(x) + 1"
+    }
+   },
+   {
+    "claim_en": "e^x − 1 equals zero at x = 0, where the sign changes",
+    "lhs": "exp(0)-1",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "f'(0) = (e^0 − 1)(2e^0 + 1) = 0",
+    "lhs": "(exp(0)-1)*(2*exp(0)+1)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3913,
+  "output_tokens": 7181,
+  "output_tokens_details": {
+   "thinking_tokens": 4421
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.04047,
+ "batch_price": true,
+ "fails": []
+}

@@ -1,0 +1,395 @@
+{
+ "id": "MIST-3016-MC-TECH-0092",
+ "job": {
+  "id": "MIST-3016-MC-TECH-0092",
+  "kind": "mistake",
+  "subject": "tech",
+  "batch": "tm/civ_ch02",
+  "module": "3016",
+  "chapter": "chapter_02",
+  "also_modules": [],
+  "misconception": "MC-TECH-0092",
+  "quiz_options_using_it": 11,
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "kinetic"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "فَخُّ حِسَابِ مُعَامِلِ المُرُونَةِ E",
+   "en": "The trap in computing the elastic modulus E"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "Ea = 2100 N/mm²"
+    },
+    {
+     "name": "right",
+     "value": "Ea = 210000 N/mm²"
+    },
+    {
+     "name": "cross_out",
+     "value": "2100"
+    },
+    {
+     "name": "fix",
+     "value": "210000"
+    }
+   ],
+   "voice_ar": "اِنْتَبِهُوا، فَخٌّ كَلَاسِيكِيٌّ فِي حِسَابِ مُعَامِلِ المُرُونَةِ.",
+   "voice_en": "Watch out, a classic trap in computing the elastic modulus.",
+   "caption_ar": "فخ كلاسيكي في حساب E",
+   "caption_en": "A classic trap in computing E",
+   "source_ids": [
+    "tm/brain/misconceptions/tech.json#MC-TECH-0092",
+    "tm/out/3016/chapter_02/extras.json#q_t08"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3016/chapter_02/svg/civ_ch02_tensile.svg"
+     },
+     {
+      "name": "caption",
+      "value": "تجربة الشد"
+     }
+    ],
+    "voice_ar": "فِي تَجْرِبَةِ الشَّدِّ نَحْسُبُ مُعَامِلَ المُرُونَةِ مِنْ نِهَايَةِ المَجَالِ المَرِنِ.",
+    "voice_en": "In the tensile test we compute the elastic modulus from the end of the elastic zone.",
+    "caption_ar": "تجربة الشد",
+    "caption_en": "The tensile test",
+    "source_ids": [
+     "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-03"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "القسمة على النسبة مباشرة || نتيجة خاطئة"
+     },
+     {
+      "name": "accent",
+      "value": "نتيجة خاطئة"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "الخَطَأُ: القِسْمَةُ عَلَى النِّسْبَةِ المِئَوِيَّةِ كَمَا هِيَ، أَوْ خَلْطُ الوَحَدَاتِ.",
+    "voice_en": "The mistake: dividing by the percentage as it is, or mixing units.",
+    "caption_ar": "الخطأ: نسبة غير محوّلة",
+    "caption_en": "The mistake: unconverted percent",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0092",
+     "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-03"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "ε = 0.28% = 0.0028"
+     },
+     {
+      "name": "highlight",
+      "value": "0.0028"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "الحَلُّ: حَوِّلُوا النِّسْبَةَ المِئَوِيَّةَ قَبْلَ القِسْمَةِ. صِفْرٌ فَاصِلٌ ثَمَانِيَةٌ وَعِشْرُونَ بِالمِائَةِ تُسَاوِي صِفْرًا فَاصِلًا صِفْرًا صِفْرًا ثَمَانِيَةً وَعِشْرِينَ.",
+    "voice_en": "The fix: convert the percent before dividing. 0.28 percent equals 0.0028.",
+    "caption_ar": "حوّلوا ε قبل القسمة",
+    "caption_en": "Convert ε before dividing",
+    "source_ids": [
+     "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-03"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "E = 2520 / 0.28"
+     },
+     {
+      "name": "right",
+      "value": "E = 2520 / 0.0028 = 900000 daN/cm²"
+     },
+     {
+      "name": "cross_out",
+      "value": "0.28"
+     },
+     {
+      "name": "fix",
+      "value": "0.0028"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: أَلْفَانِ وَخَمْسُمِائَةٍ وَعِشْرُونَ عَلَى صِفْرٍ فَاصِلٍ صِفْرٍ صِفْرٍ ثَمَانِيَةٍ وَعِشْرِينَ تُسَاوِي تِسْعَمِائَةِ أَلْفٍ. إِذَنْ هِيَ النُّحَاسُ.",
+    "voice_en": "Example: 2520 over 0.0028 equals 900000. So it is copper.",
+    "caption_ar": "المثال: النحاس",
+    "caption_en": "The example: copper",
+    "source_ids": [
+     "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-03"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "وحدات متجانسة || ثم قارنوا E بالجدول"
+     },
+     {
+      "name": "accent",
+      "value": "وحدات متجانسة"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "ثُمَّ وَحِّدُوا الوَحَدَاتِ، وَقَارِنُوا مُعَامِلَ المُرُونَةِ بِجَدْوَلِ المَوَادِّ.",
+    "voice_en": "Then use consistent units, and compare the elastic modulus with the materials table.",
+    "caption_ar": "وحدات متجانسة ثم الجدول",
+    "caption_en": "Consistent units, then the table",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0092"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَابِعُونَا فِي فْهِمْتْ لِلمَزِيدِ مِنَ الأَخْطَاءِ الشَّائِعَةِ.",
+   "voice_en": "Follow us on Fhemt for more common mistakes.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3016/chapter_02/source.json#chapter.title",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0092",
+   "tm/brain/civ_ch02.json#skill_cards/T-CIV-02-03",
+   "tm/out/3016/chapter_02/extras.json#q_t08"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Ea = 420/0.002 = 210000 N/mm²",
+    "lhs": "420/Rational(2,1000)",
+    "rhs": "210000",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Eb = 210/0.003 = 70000 N/mm²",
+    "lhs": "210/Rational(3,1000)",
+    "rhs": "70000",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "0.28% = 0.0028",
+    "lhs": "Rational(28,100)/100",
+    "rhs": "Rational(28,10000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "E = 2520/(0.28×10^-2) = 900000 daN/cm²",
+    "lhs": "2520/(Rational(28,100)*Rational(1,100))",
+    "rhs": "900000",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version: dividing 420 by 0.2 (unconverted percent) does NOT give 210000",
+    "lhs": "420/Rational(2,10)",
+    "rhs": "210000",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version: dividing 2520 by 0.28 does NOT give 900000",
+    "lhs": "2520/Rational(28,100)",
+    "rhs": "900000",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "No explanation of how many times too small the wrong result is (not in the pack).",
+   "The wrong value 2100 is taken from option c of quiz item q_t08; the pack does not flag it as the misconception's wrong option, so it is shown only as an example of the classic trap.",
+   "Units in the voice line for the copper example (daN/cm²) are left out of the voice because the pronunciation file has no reading for them."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 77,
+  "est_seconds": 33,
+  "declared_seconds": 43,
+  "styles_used": [
+   "kinetic",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Ea = 420/0.002 = 210000 N/mm²",
+    "lhs": "420/Rational(2,1000)",
+    "rhs": "210000",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "210000",
+     "rhs": "210000"
+    }
+   },
+   {
+    "claim_en": "Eb = 210/0.003 = 70000 N/mm²",
+    "lhs": "210/Rational(3,1000)",
+    "rhs": "70000",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "70000",
+     "rhs": "70000"
+    }
+   },
+   {
+    "claim_en": "0.28% = 0.0028",
+    "lhs": "Rational(28,100)/100",
+    "rhs": "Rational(28,10000)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "7/2500",
+     "rhs": "7/2500"
+    }
+   },
+   {
+    "claim_en": "E = 2520/(0.28×10^-2) = 900000 daN/cm²",
+    "lhs": "2520/(Rational(28,100)*Rational(1,100))",
+    "rhs": "900000",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "900000",
+     "rhs": "900000"
+    }
+   },
+   {
+    "claim_en": "Wrong version: dividing 420 by 0.2 (unconverted percent) does NOT give 210000",
+    "lhs": "420/Rational(2,10)",
+    "rhs": "210000",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 2.08e+05)",
+     "lhs": "2100",
+     "rhs": "210000"
+    }
+   },
+   {
+    "claim_en": "Wrong version: dividing 2520 by 0.28 does NOT give 900000",
+    "lhs": "2520/Rational(28,100)",
+    "rhs": "900000",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 8.91e+05)",
+     "lhs": "9000",
+     "rhs": "900000"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3380,
+  "output_tokens": 7996,
+  "output_tokens_details": {
+   "thinking_tokens": 4963
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.044012,
+ "batch_price": true
+}

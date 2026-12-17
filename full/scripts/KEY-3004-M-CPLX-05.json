@@ -1,0 +1,756 @@
+{
+ "id": "KEY-3004-M-CPLX-05",
+ "job": {
+  "id": "KEY-3004-M-CPLX-05",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_cplx",
+  "module": "3004",
+  "chapter": "chapter_08",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-CPLX-05",
+  "bac_count": 4,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "كثيرات الحدود في الأعداد المركبة",
+   "en": "Polynomial equations in complex numbers"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "P(z)=z^3-3z^2+4z-2"
+    },
+    {
+     "name": "to",
+     "value": "P(z)=(z-1)(z^2-2z+2)"
+    },
+    {
+     "name": "accent",
+     "value": "(z-1)"
+    }
+   ],
+   "voice_ar": "مُعَادَلَةٌ مِنَ الدَّرَجَةِ الثَّالِثَةِ فِي الأَعْدَادِ المُرَكَّبَةِ؟ لِنَحُلَّهَا مَعًا.",
+   "voice_en": "A third-degree equation in complex numbers? Let's solve it together.",
+   "caption_ar": "معادلة من الدرجة الثالثة",
+   "caption_en": "A third-degree equation",
+   "source_ids": [
+    "v2/brain/math_cplx.json#skill_cards/M-CPLX-05"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "P(1)=1-3+4-2"
+     },
+     {
+      "name": "cancel",
+      "value": "1-3 || 4-2"
+     },
+     {
+      "name": "result",
+      "value": "P(1)=0"
+     }
+    ],
+    "voice_ar": "نَتَحَقَّقُ أَوَّلًا: وَاحِدٌ نَاقِصُ ثَلَاثَةٍ زَائِدُ أَرْبَعَةٍ نَاقِصُ اثْنَيْنِ يُسَاوِي صِفْرًا.",
+    "voice_en": "First we check: 1 - 3 + 4 - 2 equals zero.",
+    "caption_ar": "نتحقق أولا أن الجذر يعدم P",
+    "caption_en": "First check that the root makes P zero",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-05"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "P(a)=0"
+     },
+     {
+      "name": "to",
+      "value": "P(z)=(z-a)Q(z)"
+     },
+     {
+      "name": "accent",
+      "value": "(z-a)"
+     }
+    ],
+    "voice_ar": "إِذَا كَانَ كَثِيرُ الحُدُودِ يُعْدَمُ عِنْدَ العَدَدِ أَ، فَإِنَّهُ يُكْتَبُ: زِيدْ نَاقِصُ أَ، ضَرْبُ كِيو مِنْ زِيدْ.",
+    "voice_en": "If the polynomial is zero at a, it is written: (z - a) times Q(z).",
+    "caption_ar": "إذا كان P(a) = 0",
+    "caption_en": "If P(a) = 0",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-05"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "P(1)=0 ⇒ (z+1)Q(z)"
+     },
+     {
+      "name": "right",
+      "value": "P(1)=0 ⇒ (z−1)Q(z)"
+     },
+     {
+      "name": "cross_out",
+      "value": "(z+1)"
+     },
+     {
+      "name": "fix",
+      "value": "(z−1)"
+     }
+    ],
+    "voice_ar": "انْتَبِهُوا لِلْإِشَارَةِ: الجَذْرُ وَاحِدٌ، فَالعَامِلُ هُوَ زِيدْ نَاقِصُ وَاحِدٍ، لَا زِيدْ زَائِدُ وَاحِدٍ.",
+    "voice_en": "Watch the sign: the root is 1, so the factor is z - 1, not z + 1.",
+    "caption_ar": "انتبهوا لإشارة الجذر",
+    "caption_en": "Watch the sign of the root",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-252"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "(z-1)(z^2-2z+2)"
+     },
+     {
+      "name": "to",
+      "value": "z^3-3z^2+4z-2"
+     },
+     {
+      "name": "accent",
+      "value": "z^2-2z+2"
+     }
+    ],
+    "voice_ar": "نُطَابِقُ مُعَامِلَاتِ القُوَى نَفْسِهَا، فَنَجِدُ كِيو مِنْ زِيدْ: زِيدْ تَرْبِيعٌ نَاقِصُ اثْنَيْنِ زِيدْ زَائِدُ اثْنَيْنِ. وَالنَّشْرُ يُؤَكِّدُ ذَلِكَ.",
+    "voice_en": "We match the coefficients of equal powers and find Q(z) = z² - 2z + 2. Expanding confirms it.",
+    "caption_ar": "نطابق معاملات نفس القوى",
+    "caption_en": "Match the coefficients of equal powers",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-05",
+     "v2/brain/misconceptions/math.json#MC-MATH-252"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\Delta=4-8"
+     },
+     {
+      "name": "term",
+      "value": "8"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "\\Delta=-4"
+     }
+    ],
+    "voice_ar": "الآنَ نَحُلُّ المُعَادَلَةَ مِنَ الدَّرَجَةِ الثَّانِيَةِ. المُمَيِّزُ دِلْتَا يُسَاوِي أَرْبَعَةً نَاقِصَ ثَمَانِيَةٍ، أَيْ نَاقِصَ أَرْبَعَةٍ.",
+    "voice_en": "Now we solve the quadratic. The discriminant Δ equals 4 - 8, that is -4.",
+    "caption_ar": "نحل Q(z) = 0",
+    "caption_en": "Solve Q(z) = 0",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-05"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "z=\\frac{2+2i}{2}"
+     },
+     {
+      "name": "to",
+      "value": "z=1+i"
+     },
+     {
+      "name": "accent",
+      "value": "1+i"
+     }
+    ],
+    "voice_ar": "المُمَيِّزُ سَالِبٌ، فَالحَلَّانِ مُرَكَّبَانِ: وَاحِدٌ زَائِدُ إِي، وَوَاحِدٌ نَاقِصُ إِي. وَمَعَ الجَذْرِ وَاحِدٍ تَكْتَمِلُ الحُلُولُ الثَّلَاثَةُ.",
+    "voice_en": "The discriminant is negative, so the two solutions are complex: 1 + i and 1 - i. With the root 1, the three solutions are complete.",
+    "caption_ar": "S = {1 ; 1 − i ; 1 + i}",
+    "caption_en": "S = {1 ; 1 − i ; 1 + i}",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-05"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "(iα)² = α²"
+     },
+     {
+      "name": "right",
+      "value": "(iα)² = −α²"
+     },
+     {
+      "name": "cross_out",
+      "value": "α²"
+     },
+     {
+      "name": "fix",
+      "value": "−α²"
+     }
+    ],
+    "voice_ar": "وَلِجَذْرٍ تَخَيُّلِيٍّ صِرْفٍ إِي أَلْفَا: مُرَبَّعُهُ يُسَاوِي نَاقِصَ أَلْفَا تَرْبِيعٍ. وَنَجْعَلُ الجُزْءَيْنِ الحَقِيقِيَّ وَالتَّخَيُّلِيَّ مَعْدُومَيْنِ مَعًا.",
+    "voice_en": "For a purely imaginary root iα: its square equals -α². We make the real part and the imaginary part both zero together.",
+    "caption_ar": "الجزءان معدومان معا",
+    "caption_en": "Both parts are zero together",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-253"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2016 - علوم تجريبية - الموضوع الأول - التمرين 1"
+     },
+     {
+      "name": "question",
+      "value": "نضع من أجل كل عدد مركب z : P(z) = z³ − 24√3 . حل في ℂ المعادلة P(z) = 0 ."
+     }
+    ],
+    "voice_ar": "هَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، سَنَةَ أَلْفَيْنِ وَسِتَّةَ عَشَرَ. نَحُلُّ المُعَادَلَةَ.",
+    "voice_en": "This is a real question from the Bac, year 2016. We solve the equation.",
+    "caption_ar": "سؤال حقيقي من البكالوريا 2016",
+    "caption_en": "A real Bac 2016 question",
+    "source_ids": [
+     "v2/out/3004/chapter_08/practice.json#p_02"
+    ]
+   },
+   {
+    "seconds": 4,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال 1جـ"
+     },
+     {
+      "name": "points",
+      "value": "0.75"
+     }
+    ],
+    "voice_ar": "وَعَلَامَةُ هَذَا الجُزْءِ: صِفْرٌ فَاصِلٌ خَمْسَةٌ وَسَبْعُونَ.",
+    "voice_en": "The mark for this part: 0.75.",
+    "caption_ar": "علامة هذا الجزء",
+    "caption_en": "The mark for this part",
+    "source_ids": [
+     "v2/out/3004/chapter_08/practice.json#p_02"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "z^3-24\\sqrt{3}=0"
+     },
+     {
+      "name": "to",
+      "value": "(z-2\\sqrt{3})(z^2+2\\sqrt{3}z+12)=0"
+     },
+     {
+      "name": "accent",
+      "value": "z^2+2\\sqrt{3}z+12"
+     }
+    ],
+    "voice_ar": "نَجِدُ: زِيدْ نَاقِصُ اثْنَيْنِ جَذْرُ ثَلَاثَةٍ، ضَرْبُ زِيدْ تَرْبِيعٍ زَائِدِ اثْنَيْنِ جَذْرُ ثَلَاثَةٍ زِيدْ زَائِدِ اثْنَيْ عَشَرَ.",
+    "voice_en": "We find: (z - 2√3) times (z² + 2√3 z + 12).",
+    "caption_ar": "التحليل إلى عاملين",
+    "caption_en": "Factorising into two factors",
+    "source_ids": [
+     "v2/out/3004/chapter_08/practice.json#p_02"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\Delta=12-48"
+     },
+     {
+      "name": "term",
+      "value": "48"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "\\Delta=-36"
+     }
+    ],
+    "voice_ar": "المُمَيِّزُ: اثْنَا عَشَرَ نَاقِصُ ثَمَانِيَةٍ وَأَرْبَعِينَ، يُسَاوِي نَاقِصَ سِتَّةٍ وَثَلَاثِينَ. وَهُوَ يُسَاوِي مُرَبَّعَ سِتَّةِ إِي.",
+    "voice_en": "The discriminant: 12 - 48 = -36. It equals (6i)².",
+    "caption_ar": "Δ = −36",
+    "caption_en": "Δ = −36",
+    "source_ids": [
+     "v2/out/3004/chapter_08/practice.json#p_02"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "z=\\frac{-2\\sqrt{3}+6i}{2}"
+     },
+     {
+      "name": "to",
+      "value": "z=-\\sqrt{3}+3i"
+     },
+     {
+      "name": "accent",
+      "value": "-\\sqrt{3}+3i"
+     }
+    ],
+    "voice_ar": "الحَلَّانِ: نَاقِصُ جَذْرِ ثَلَاثَةٍ زَائِدُ ثَلَاثَةِ إِي، وَنَاقِصُ جَذْرِ ثَلَاثَةٍ نَاقِصُ ثَلَاثَةِ إِي.",
+    "voice_en": "The two solutions: -√3 + 3i and -√3 - 3i.",
+    "caption_ar": "S = {2√3 ; −√3 ± 3i}",
+    "caption_en": "S = {2√3 ; −√3 ± 3i}",
+    "source_ids": [
+     "v2/out/3004/chapter_08/practice.json#p_02"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "v2/brain/math_cplx.json#skill_cards/M-CPLX-05"
+   ]
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_08/source.json#chapter.title",
+   "v2/brain/math_cplx.json#skill_cards/M-CPLX-05",
+   "v2/brain/misconceptions/math.json#MC-MATH-252",
+   "v2/brain/misconceptions/math.json#MC-MATH-253",
+   "v2/out/3004/chapter_08/practice.json#p_02"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "P(1) = 1 - 3 + 4 - 2 = 0",
+    "lhs": "1-3+4-2",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(z-1)(z^2-2z+2) expands to z^3-3z^2+4z-2",
+    "lhs": "(z-1)*(z**2-2*z+2)-(z**3-3*z**2+4*z-2)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong factor (z+1) does not give P(z)",
+    "lhs": "(z+1)*(z**2-2*z+2)",
+    "rhs": "z**3-3*z**2+4*z-2",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Discriminant 4 - 8 = -4",
+    "lhs": "4-8",
+    "rhs": "-4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Discriminant of z^2-2z+2: b^2-4ac = -4",
+    "lhs": "(-2)**2-4*1*2",
+    "rhs": "-4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Real part of (2+2i)/2 is 1",
+    "lhs": "2/2",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Imaginary part of (2+2i)/2 is 1 (sqrt(4)/2)",
+    "lhs": "sqrt(4)/2",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The sign trap: minus alpha squared is not alpha squared for alpha > 0",
+    "lhs": "-a**2",
+    "rhs": "a**2",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(2 sqrt3)^3 = 24 sqrt3",
+    "lhs": "(2*sqrt(3))**3",
+    "rhs": "24*sqrt(3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(z - 2 sqrt3)(z^2 + 2 sqrt3 z + 12) = z^3 - 24 sqrt3",
+    "lhs": "(z-2*sqrt(3))*(z**2+2*sqrt(3)*z+12)-(z**3-24*sqrt(3))",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Discriminant 12 - 48 = -36",
+    "lhs": "12-48",
+    "rhs": "-36",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Discriminant (2 sqrt3)^2 - 4*12 = -36",
+    "lhs": "(2*sqrt(3))**2-4*12",
+    "rhs": "-36",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Real part of (-2 sqrt3 + 6i)/2 is -sqrt3",
+    "lhs": "-2*sqrt(3)/2",
+    "rhs": "-sqrt(3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Imaginary part of (-2 sqrt3 + 6i)/2 is 3",
+    "lhs": "6/2",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The intermediate step z = (2 + 2i)/2 is derived from the pack's Δ = -4 and is not written literally in the pack.",
+   "The number-count fact (bac_fact) was left out of this video to respect the target length."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 6 caption_ar 11 words",
+   "long text: scene 8 bac_paper.exam_sheet.header 58 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 185,
+  "est_seconds": 80,
+  "declared_seconds": 84,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "P(1) = 1 - 3 + 4 - 2 = 0",
+    "lhs": "1-3+4-2",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "(z-1)(z^2-2z+2) expands to z^3-3z^2+4z-2",
+    "lhs": "(z-1)*(z**2-2*z+2)-(z**3-3*z**2+4*z-2)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-z**3 + 3*z**2 - 4*z + (z - 1)*(z**2 - 2*z + 2) + 2",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "The wrong factor (z+1) does not give P(z)",
+    "lhs": "(z+1)*(z**2-2*z+2)",
+    "rhs": "z**3-3*z**2+4*z-2",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "(z + 1)*(z**2 - 2*z + 2)",
+     "rhs": "z**3 - 3*z**2 + 4*z - 2"
+    }
+   },
+   {
+    "claim_en": "Discriminant 4 - 8 = -4",
+    "lhs": "4-8",
+    "rhs": "-4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-4",
+     "rhs": "-4"
+    }
+   },
+   {
+    "claim_en": "Discriminant of z^2-2z+2: b^2-4ac = -4",
+    "lhs": "(-2)**2-4*1*2",
+    "rhs": "-4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-4",
+     "rhs": "-4"
+    }
+   },
+   {
+    "claim_en": "Real part of (2+2i)/2 is 1",
+    "lhs": "2/2",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "Imaginary part of (2+2i)/2 is 1 (sqrt(4)/2)",
+    "lhs": "sqrt(4)/2",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "The sign trap: minus alpha squared is not alpha squared for alpha > 0",
+    "lhs": "-a**2",
+    "rhs": "a**2",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "-a**2",
+     "rhs": "a**2"
+    }
+   },
+   {
+    "claim_en": "(2 sqrt3)^3 = 24 sqrt3",
+    "lhs": "(2*sqrt(3))**3",
+    "rhs": "24*sqrt(3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "24*sqrt(3)",
+     "rhs": "24*sqrt(3)"
+    }
+   },
+   {
+    "claim_en": "(z - 2 sqrt3)(z^2 + 2 sqrt3 z + 12) = z^3 - 24 sqrt3",
+    "lhs": "(z-2*sqrt(3))*(z**2+2*sqrt(3)*z+12)-(z**3-24*sqrt(3))",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-z**3 + (z - 2*sqrt(3))*(z**2 + 2*sqrt(3)*z + 12) + 24*sqrt(3)",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "Discriminant 12 - 48 = -36",
+    "lhs": "12-48",
+    "rhs": "-36",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-36",
+     "rhs": "-36"
+    }
+   },
+   {
+    "claim_en": "Discriminant (2 sqrt3)^2 - 4*12 = -36",
+    "lhs": "(2*sqrt(3))**2-4*12",
+    "rhs": "-36",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-36",
+     "rhs": "-36"
+    }
+   },
+   {
+    "claim_en": "Real part of (-2 sqrt3 + 6i)/2 is -sqrt3",
+    "lhs": "-2*sqrt(3)/2",
+    "rhs": "-sqrt(3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-sqrt(3)",
+     "rhs": "-sqrt(3)"
+    }
+   },
+   {
+    "claim_en": "Imaginary part of (-2 sqrt3 + 6i)/2 is 3",
+    "lhs": "6/2",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3",
+     "rhs": "3"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3919,
+  "output_tokens": 21149,
+  "output_tokens_details": {
+   "thinking_tokens": 14934
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.110316,
+ "batch_price": true
+}

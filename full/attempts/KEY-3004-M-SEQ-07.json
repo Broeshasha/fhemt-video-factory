@@ -1,0 +1,501 @@
+{
+ "id": "KEY-3004-M-SEQ-07",
+ "job": {
+  "id": "KEY-3004-M-SEQ-07",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch05",
+  "module": "3004",
+  "chapter": "chapter_05",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-SEQ-07",
+  "bac_count": 8,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "الحصر والمقارنة في المتتاليات",
+   "en": "Squeeze and comparison for sequences"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "lim uₙ = 2/3"
+    },
+    {
+     "name": "right",
+     "value": "lim uₙ = 3"
+    },
+    {
+     "name": "cross_out",
+     "value": "2/3"
+    },
+    {
+     "name": "fix",
+     "value": "3"
+    }
+   ],
+   "voice_ar": "هَلْ تَقْرَؤُونَ نِهَايَةَ الحَصْرِ قِرَاءَةً صَحِيحَةً؟ هُنَاكَ فَخٌّ كَلَاسِيكِيٌّ.",
+   "voice_en": "Do you read the limit from a squeeze correctly? There is a classic trap.",
+   "caption_ar": "فخ كلاسيكي في الحصر",
+   "caption_en": "A classic trap in the squeeze",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-171",
+    "v2/brain/math_ch05.json#skill_cards/M-SEQ-07"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\left|u_n-\\ell\\right|\\le v_n"
+     },
+     {
+      "name": "to",
+      "value": "u_n\\to\\ell"
+     },
+     {
+      "name": "accent",
+      "value": "v_n\\to 0"
+     }
+    ],
+    "voice_ar": "إِذَا كَانَ الفَرْقُ بَيْنَ الحَدِّ وَالنِّهَايَةِ لَا يَتَجَاوَزُ حَدًّا يَؤُولُ إِلَى صِفْرٍ، فَالمُتَتَالِيَةُ تَؤُولُ إِلَى تِلْكَ النِّهَايَةِ.",
+    "voice_en": "If the gap between the term and the limit does not exceed a term that tends to zero, the sequence tends to that limit.",
+    "caption_ar": "الفرق يؤول إلى 0 إذن النهاية ℓ",
+    "caption_en": "The gap tends to 0, so the limit is ℓ",
+    "source_ids": [
+     "v2/brain/math_ch05.json#skill_cards/M-SEQ-07"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "0 ≤ 3 − uₙ ≤ 3(2/3)ⁿ لكل n. احسب lim uₙ."
+     },
+     {
+      "name": "circle",
+      "value": "3(2/3)ⁿ"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: ثَلَاثَةٌ نَاقِصَ يُو إِنْ مَحْصُورٌ بَيْنَ صِفْرٍ وَثَلَاثَةٍ ضَرْبِ اِثْنَيْنِ عَلَى ثَلَاثَةٍ أُسْ إِنْ. مَا نِهَايَةُ يُو إِنْ؟",
+    "voice_en": "Example: 3 − uₙ is squeezed between 0 and 3 times (2/3) to the n. What is the limit of uₙ?",
+    "caption_ar": "مثال: احسبوا النهاية",
+    "caption_en": "Example: compute the limit",
+    "source_ids": [
+     "v2/brain/math_ch05.json#skill_cards/M-SEQ-07"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "3\\left(\\frac{2}{3}\\right)^{n}"
+     },
+     {
+      "name": "to",
+      "value": "0"
+     },
+     {
+      "name": "accent",
+      "value": "-1<\\frac{2}{3}<1"
+     }
+    ],
+    "voice_ar": "اِثْنَانِ عَلَى ثَلَاثَةٍ بَيْنَ سَالِبِ وَاحِدٍ وَوَاحِدٍ، إِذَنْ ثَلَاثَةٌ ضَرْبُ اِثْنَيْنِ عَلَى ثَلَاثَةٍ أُسْ إِنْ يَؤُولُ إِلَى صِفْرٍ.",
+    "voice_en": "2/3 is between −1 and 1, so 3 times (2/3) to the n tends to zero.",
+    "caption_ar": "الأساس بين −1 و 1",
+    "caption_en": "The ratio is between −1 and 1",
+    "source_ids": [
+     "v2/brain/math_ch05.json#skill_cards/M-SEQ-07"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "3-u_n\\to 0"
+     },
+     {
+      "name": "term",
+      "value": "3"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "u_n\\to 3"
+     }
+    ],
+    "voice_ar": "بِالحَصْرِ، ثَلَاثَةٌ نَاقِصَ يُو إِنْ يَؤُولُ إِلَى صِفْرٍ. إِذَنْ يُو إِنْ يَؤُولُ إِلَى ثَلَاثَةٍ.",
+    "voice_en": "By the squeeze, 3 − uₙ tends to zero. So uₙ tends to 3.",
+    "caption_ar": "النهاية تساوي 3",
+    "caption_en": "The limit is 3",
+    "source_ids": [
+     "v2/brain/math_ch05.json#skill_cards/M-SEQ-07"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "النهاية = الأساس 2/3"
+     },
+     {
+      "name": "right",
+      "value": "الفرق → 0 إذن uₙ → 3"
+     },
+     {
+      "name": "cross_out",
+      "value": "الأساس 2/3"
+     },
+     {
+      "name": "fix",
+      "value": "uₙ → 3"
+     }
+    ],
+    "voice_ar": "الفَخُّ: أَخْذُ الأَسَاسِ أَوِ المُعَامِلِ بَدَلَ النِّهَايَةِ. الأَسَاسُ يَجْعَلُ الفَرْقَ يَؤُولُ إِلَى صِفْرٍ فَقَطْ.",
+    "voice_en": "The trap: taking the ratio or the coefficient instead of the limit. The ratio only makes the gap tend to zero.",
+    "caption_ar": "لا تأخذوا الأساس بدل النهاية",
+    "caption_en": "Do not take the ratio as the limit",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-171",
+     "v2/brain/math_ch05.json#skill_cards/M-SEQ-07"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2009 - دورة جوان - شعبة الرياضيات - التمرين 4"
+     },
+     {
+      "name": "question",
+      "value": "U₀ = 5 و Uₙ₊₁ = (1/2)(Uₙ + 5/Uₙ). استنتج أن (Uₙ − √5) ≤ (1/2)ⁿ(U₀ − √5). ما هي lim Uₙ ؟"
+     }
+    ],
+    "voice_ar": "وَهَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، دَوْرَةِ جُوَانْ أَلْفَيْنِ وَتِسْعَةٍ، شُعْبَةِ الرِّيَاضِيَّاتِ.",
+    "voice_en": "This is a real bac question, June 2009 session, Mathematics stream.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "v2/out/3014/chapter_05/practice.json#p_04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "0\\le U_n-\\sqrt{5}\\le\\left(\\frac{1}{2}\\right)^{n}(5-\\sqrt{5})"
+     },
+     {
+      "name": "to",
+      "value": "U_n\\to\\sqrt{5}"
+     },
+     {
+      "name": "accent",
+      "value": "\\left(\\frac{1}{2}\\right)^{n}\\to 0"
+     }
+    ],
+    "voice_ar": "بِالحَصْرِ، لِأَنَّ وَاحِدًا عَلَى اثْنَيْنِ أُسْ إِنْ يَؤُولُ إِلَى صِفْرٍ، فَإِنَّ يُو إِنْ نَاقِصَ جَذْرِ خَمْسَةٍ يَؤُولُ إِلَى صِفْرٍ.",
+    "voice_en": "By the squeeze, since (1/2)ⁿ tends to zero, Uₙ − √5 tends to zero.",
+    "caption_ar": "بالحصر: الفرق يؤول إلى 0",
+    "caption_en": "By squeezing: the gap tends to 0",
+    "source_ids": [
+     "v2/out/3014/chapter_05/practice.json#p_04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال 4ب"
+     },
+     {
+      "name": "points",
+      "value": "1"
+     }
+    ],
+    "voice_ar": "سُؤَالُ المِثَالِ بِنُقْطَةٍ وَاحِدَةٍ. وَفِي فَهْرَسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ ثَمَانِيَةُ أَسْئِلَةٍ مُنَقَّطَةٍ تَخُصُّ هَذِهِ المَهَارَةَ فِي سِتِّ سَنَوَاتٍ مُخْتَلِفَةٍ.",
+    "voice_en": "The example question is worth one point. In our index of real bac papers, eight scored questions use this skill, in six different years.",
+    "caption_ar": "نقطة واحدة للسؤال 4ب",
+    "caption_en": "One point for question 4b",
+    "source_ids": [
+     "v2/out/3014/chapter_05/practice.json#p_04",
+     "v2/brain/math/bac_steps.json#3004/count/M-SEQ-07"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "lim Uₙ = 5 − √5"
+     },
+     {
+      "name": "right",
+      "value": "lim Uₙ = √5"
+     },
+     {
+      "name": "cross_out",
+      "value": "5 − √5"
+     },
+     {
+      "name": "fix",
+      "value": "√5"
+     }
+    ],
+    "voice_ar": "لَيْسَتِ النِّهَايَةُ هِيَ المُعَامِلَ خَمْسَةً نَاقِصَ جَذْرِ خَمْسَةٍ. النِّهَايَةُ هِيَ جَذْرُ خَمْسَةٍ.",
+    "voice_en": "The limit is not the coefficient 5 − √5. The limit is √5.",
+    "caption_ar": "النهاية √5 وليست المعامل",
+    "caption_en": "The limit is √5, not the coefficient",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-171",
+     "v2/out/3014/chapter_05/practice.json#p_04"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالْآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/brain/math_ch05.json#skill_cards/M-SEQ-07",
+   "v2/brain/misconceptions/math.json#MC-MATH-171",
+   "v2/brain/math/bac_steps.json#3004/count/M-SEQ-07",
+   "v2/out/3014/chapter_05/practice.json#p_04"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "3(2/3)^n tends to 0",
+    "lhs": "limit(3*Rational(2,3)**n, n, oo)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "With 3-u_n = 3(2/3)^n, u_n tends to 3",
+    "lhs": "limit(3 - 3*Rational(2,3)**n, n, oo)",
+    "rhs": "3",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong reading: the limit is NOT the ratio 2/3",
+    "lhs": "Rational(2,3)",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(1/2)^n (5 - sqrt(5)) tends to 0",
+    "lhs": "limit(Rational(1,2)**n*(5 - sqrt(5)), n, oo)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Uₙ squeezed by sqrt(5) + (1/2)^n (5 - sqrt(5)) tends to sqrt(5)",
+    "lhs": "limit(sqrt(5) + Rational(1,2)**n*(5 - sqrt(5)), n, oo)",
+    "rhs": "sqrt(5)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong reading: the limit is NOT the coefficient 5 - sqrt(5)",
+    "lhs": "5 - sqrt(5)",
+    "rhs": "sqrt(5)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The pack gives no data on how many students make this mistake, so none is claimed.",
+   "The total of 1140 scored questions and the year range of the count are not shown in the video."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 6 bac_paper.exam_sheet.header 56 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 159,
+  "est_seconds": 69,
+  "declared_seconds": 74,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "3(2/3)^n tends to 0",
+    "lhs": "limit(3*Rational(2,3)**n, n, oo)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "With 3-u_n = 3(2/3)^n, u_n tends to 3",
+    "lhs": "limit(3 - 3*Rational(2,3)**n, n, oo)",
+    "rhs": "3",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3",
+     "rhs": "3"
+    }
+   },
+   {
+    "claim_en": "Wrong reading: the limit is NOT the ratio 2/3",
+    "lhs": "Rational(2,3)",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 2.33)",
+     "lhs": "2/3",
+     "rhs": "3"
+    }
+   },
+   {
+    "claim_en": "(1/2)^n (5 - sqrt(5)) tends to 0",
+    "lhs": "limit(Rational(1,2)**n*(5 - sqrt(5)), n, oo)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "Uₙ squeezed by sqrt(5) + (1/2)^n (5 - sqrt(5)) tends to sqrt(5)",
+    "lhs": "limit(sqrt(5) + Rational(1,2)**n*(5 - sqrt(5)), n, oo)",
+    "rhs": "sqrt(5)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "sqrt(5)",
+     "rhs": "sqrt(5)"
+    }
+   },
+   {
+    "claim_en": "Wrong reading: the limit is NOT the coefficient 5 - sqrt(5)",
+    "lhs": "5 - sqrt(5)",
+    "rhs": "sqrt(5)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0.528)",
+     "lhs": "5 - sqrt(5)",
+     "rhs": "sqrt(5)"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4016,
+  "output_tokens": 17436,
+  "output_tokens_details": {
+   "thinking_tokens": 12600
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.091848,
+ "batch_price": true,
+ "fails": []
+}

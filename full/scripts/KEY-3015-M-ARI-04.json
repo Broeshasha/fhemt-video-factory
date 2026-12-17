@@ -1,0 +1,539 @@
+{
+ "id": "KEY-3015-M-ARI-04",
+ "job": {
+  "id": "KEY-3015-M-ARI-04",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch07",
+  "module": "3015",
+  "chapter": "chapter_07",
+  "also_modules": [],
+  "skill": "M-ARI-04",
+  "bac_count": 14,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "الموافقات في ℤ: الفكرة الأساسية",
+   "en": "Congruences in ℤ: the key idea"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "3^{2n} - 2^{n}"
+    },
+    {
+     "name": "to",
+     "value": "7 \\mid 3^{2n} - 2^{n}"
+    },
+    {
+     "name": "accent",
+     "value": "7 \\mid"
+    }
+   ],
+   "voice_ar": "هَلْ نُبَيِّنُ أَنَّ سَبْعَةً تَقْسِمُ هَذَا العَدَدَ لِكُلِّ إِنْ؟ لِنَرَ ذَلِكَ.",
+   "voice_en": "Can we show that seven divides this number for every n? Let's see.",
+   "caption_ar": "هل يقسم 7 هذا العدد؟",
+   "caption_en": "Does 7 divide this number?",
+   "source_ids": [
+    "tm/brain/tm_ch07.json#skill_cards/M-ARI-04"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 9,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "n | a + b"
+     },
+     {
+      "name": "right",
+      "value": "n | a − b"
+     },
+     {
+      "name": "cross_out",
+      "value": "a + b"
+     },
+     {
+      "name": "fix",
+      "value": "a − b"
+     }
+    ],
+    "voice_ar": "المُوَافَقَةُ أَ تُوَافِقُ بِي بِتَرْدِيدِ إِنْ تَعْنِي أَنَّ إِنْ يَقْسِمُ الفَرْقَ أَ نَاقِصْ بِي، وَأَنَّ لَهُمَا نَفْسَ البَاقِي. وَلَيْسَ المَجْمُوعَ.",
+    "voice_en": "a congruent to b modulo n means that n divides the difference a minus b, and that they have the same remainder. Not the sum.",
+    "caption_ar": "نفس الباقي، والفرق لا المجموع",
+    "caption_en": "Same remainder; the difference, not the sum",
+    "source_ids": [
+     "tm/brain/tm_ch07.json#skill_cards/M-ARI-04",
+     "tm/brain/misconceptions/math.json#MC-MATH-332"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "3^{2n}"
+     },
+     {
+      "name": "to",
+      "value": "9^{n}"
+     },
+     {
+      "name": "accent",
+      "value": "9^{n}"
+     }
+    ],
+    "voice_ar": "نَبْدَأُ بِكِتَابَةِ ثَلَاثَةٍ أُسْ اثْنَانِ إِنْ عَلَى الشَّكْلِ: تِسْعَةٌ أُسْ إِنْ. فَالقُوَّةُ تَصِيرُ أَبْسَطَ.",
+    "voice_en": "We start by writing three to the power 2n as nine to the power n. The power becomes simpler.",
+    "caption_ar": "نكتب 3^{2n} على الشكل 9ⁿ",
+    "caption_en": "Write 3^{2n} as 9ⁿ",
+    "source_ids": [
+     "tm/brain/tm_ch07.json#skill_cards/M-ARI-04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نحسب القوة قبل اختزال الأساس"
+     },
+     {
+      "name": "right",
+      "value": "9 ≡ 2 [7] ⇒ 9ⁿ ≡ 2ⁿ [7]"
+     },
+     {
+      "name": "cross_out",
+      "value": "قبل اختزال الأساس"
+     },
+     {
+      "name": "fix",
+      "value": "9 ≡ 2 [7]"
+     }
+    ],
+    "voice_ar": "لَا نَحْسُبُ القُوَّةَ قَبْلَ اخْتِزَالِ الأَسَاسِ. تِسْعَةٌ تُوَافِقُ اثْنَيْنِ بِتَرْدِيدِ سَبْعَةٍ، فَتِسْعَةٌ أُسْ إِنْ تُوَافِقُ اثْنَيْنِ أُسْ إِنْ.",
+    "voice_en": "We do not compute the power before reducing the base. Nine is congruent to two modulo seven, so nine to the n is congruent to two to the n.",
+    "caption_ar": "اختزل الأساس أولا",
+    "caption_en": "Reduce the base first",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-334",
+     "tm/brain/tm_ch07.json#skill_cards/M-ARI-04"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "9^{n} - 2^{n} \\equiv 2^{n} - 2^{n} [7]"
+     },
+     {
+      "name": "cancel",
+      "value": "2^{n} || 2^{n}"
+     },
+     {
+      "name": "result",
+      "value": "3^{2n} - 2^{n} \\equiv 0 [7]"
+     }
+    ],
+    "voice_ar": "نَطْرَحُ اثْنَيْنِ أُسْ إِنْ مِنَ الطَّرَفَيْنِ، فَيَبْقَى صِفْرٌ. إِذَنْ سَبْعَةٌ تَقْسِمُ ثَلَاثَةً أُسْ اثْنَانِ إِنْ نَاقِصْ اثْنَيْنِ أُسْ إِنْ.",
+    "voice_en": "We subtract two to the n from both sides, and zero remains. So seven divides three to the 2n minus two to the n.",
+    "caption_ar": "الباقي صفر، إذن 7 يقسم العدد",
+    "caption_en": "Remainder zero, so 7 divides it",
+    "source_ids": [
+     "tm/brain/tm_ch07.json#skill_cards/M-ARI-04"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "2x ≡ 2y [4] ⇒ x ≡ y [4]"
+     },
+     {
+      "name": "right",
+      "value": "x = 1 ، y = 3 : 2 ≡ 6 [4] ، لا نقسم الطرفين"
+     },
+     {
+      "name": "cross_out",
+      "value": "x ≡ y [4]"
+     },
+     {
+      "name": "fix",
+      "value": "لا نقسم الطرفين"
+     }
+    ],
+    "voice_ar": "وَانْتَبِهُوا: يُسْمَحُ بِالجَمْعِ وَالضَّرْبِ وَالقُوَّةِ، وَلَا يُسْمَحُ بِقِسْمَةِ الطَّرَفَيْنِ. اثْنَانِ يُوَافِقُ سِتَّةً بِتَرْدِيدِ أَرْبَعَةٍ.",
+    "voice_en": "Watch out: adding, multiplying and raising to a power are allowed, dividing both sides is not. Two is congruent to six modulo four.",
+    "caption_ar": "ممنوع: قسمة طرفي الموافقة",
+    "caption_en": "Forbidden: dividing both sides",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-333"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2022 - تقني رياضي"
+     },
+     {
+      "name": "question",
+      "value": "نضع ، من أجل كل عدد طبيعي n ، Aₙ = 2021ⁿ + 2022ⁿ + 2023ⁿ + 2024ⁿ . بيّن أنّ Aₙ ≡ 1 + 5ⁿ + 6ⁿ [7]"
+     }
+    ],
+    "voice_ar": "وَهَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، دَوْرَةِ جُوَان، سَنَةَ أَلْفَيْنِ وَاثْنَيْنِ وَعِشْرِينَ، شُعْبَةِ تِقْنِيٍّ رِيَاضِيٍّ.",
+    "voice_en": "And this is a real question from the Baccalaureate, June session, year 2022, Technical Maths stream.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "tm/out/3015/chapter_07/practice.json#tp_02"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "2021^{n} + 2022^{n} + 2023^{n} + 2024^{n} [7]"
+     },
+     {
+      "name": "to",
+      "value": "5^{n} + 6^{n} + 0 + 1^{n} [7]"
+     },
+     {
+      "name": "accent",
+      "value": "0"
+     }
+    ],
+    "voice_ar": "نَخْتَزِلُ كُلَّ أَسَاسٍ بِتَرْدِيدِ سَبْعَةٍ: خَمْسَةٌ، سِتَّةٌ، صِفْرٌ، وَاحِدٌ. وَهَذَا صَحِيحٌ مِنْ أَجْلِ إِنْ أَكْبَرَ مِنْ أَوْ يُسَاوِي وَاحِدًا.",
+    "voice_en": "We reduce each base modulo seven: five, six, zero, one. This is valid for n greater than or equal to one.",
+    "caption_ar": "نختزل كل أساس، من أجل n ≥ 1",
+    "caption_en": "Reduce each base, for n ≥ 1",
+    "source_ids": [
+     "tm/out/3015/chapter_07/practice.json#tp_02",
+     "tm/brain/misconceptions/math.json#MC-MATH-T004"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال 4"
+     },
+     {
+      "name": "points",
+      "value": "0.5"
+     }
+    ],
+    "voice_ar": "وَهَذَا الجُزْءُ يُقَدَّرُ بِنِصْفِ نُقْطَةٍ. وَتَذَكَّرُوا: اخْتَزِلُوا الأَسَاسَ أَوَّلًا.",
+    "voice_en": "This part is worth half a point. And remember: reduce the base first.",
+    "caption_ar": "نصف نقطة، واختزل الأساس أولا",
+    "caption_en": "Half a point; reduce the base first",
+    "source_ids": [
+     "tm/out/3015/chapter_07/practice.json#tp_02",
+     "tm/brain/tm_ch07.json#skill_cards/M-ARI-04"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة في تطبيق فهمت"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/tm_ch07.json#skill_cards/M-ARI-04",
+   "tm/brain/misconceptions/math.json#MC-MATH-332",
+   "tm/brain/misconceptions/math.json#MC-MATH-333",
+   "tm/brain/misconceptions/math.json#MC-MATH-334",
+   "tm/brain/misconceptions/math.json#MC-MATH-T004",
+   "tm/out/3015/chapter_07/practice.json#tp_02"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "3^(2n) = 9^n",
+    "lhs": "3**(2*n)",
+    "rhs": "9**n",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "9 - 2 = 7 so 9 is congruent to 2 modulo 7",
+    "lhs": "9-2",
+    "rhs": "7*1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "9^n - 2^n minus (2^n - 2^n) equals 3^(2n) - 2^n (the difference reduces to 3^(2n) - 2^n)",
+    "lhs": "9**n - 2**n",
+    "rhs": "3**(2*n) - 2**n",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2021 is congruent to 5 modulo 7: 2021 - 5 = 7*288",
+    "lhs": "2021-5",
+    "rhs": "7*288",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2022 is congruent to 6 modulo 7: 2022 - 6 = 7*288",
+    "lhs": "2022-6",
+    "rhs": "7*288",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2023 is a multiple of 7: 2023 = 7*289",
+    "lhs": "2023",
+    "rhs": "7*289",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2024 is congruent to 1 modulo 7: 2024 - 1 = 7*289",
+    "lhs": "2024-1",
+    "rhs": "7*289",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2 is congruent to 6 modulo 4: 6 - 2 = 4*1",
+    "lhs": "6-2",
+    "rhs": "4*1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "1 and 3 are not congruent modulo 4: 1 - 3 = -2 is not the multiple 4*(-1)",
+    "lhs": "1-3",
+    "rhs": "4*(-1)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count (14 scored questions for M-ARI-04) was not used in this video.",
+   "The second part of the 2022 question (values n = 6k + 2 or 6k + 3) is not shown; only the first part is treated."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 145,
+  "est_seconds": 63,
+  "declared_seconds": 73,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "3^(2n) = 9^n",
+    "lhs": "3**(2*n)",
+    "rhs": "9**n",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3**(2*n)",
+     "rhs": "9**n"
+    }
+   },
+   {
+    "claim_en": "9 - 2 = 7 so 9 is congruent to 2 modulo 7",
+    "lhs": "9-2",
+    "rhs": "7*1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "7",
+     "rhs": "7"
+    }
+   },
+   {
+    "claim_en": "9^n - 2^n minus (2^n - 2^n) equals 3^(2n) - 2^n (the difference reduces to 3^(2n) - 2^n)",
+    "lhs": "9**n - 2**n",
+    "rhs": "3**(2*n) - 2**n",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-2**n + 9**n",
+     "rhs": "-2**n + 3**(2*n)"
+    }
+   },
+   {
+    "claim_en": "2021 is congruent to 5 modulo 7: 2021 - 5 = 7*288",
+    "lhs": "2021-5",
+    "rhs": "7*288",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2016",
+     "rhs": "2016"
+    }
+   },
+   {
+    "claim_en": "2022 is congruent to 6 modulo 7: 2022 - 6 = 7*288",
+    "lhs": "2022-6",
+    "rhs": "7*288",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2016",
+     "rhs": "2016"
+    }
+   },
+   {
+    "claim_en": "2023 is a multiple of 7: 2023 = 7*289",
+    "lhs": "2023",
+    "rhs": "7*289",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2023",
+     "rhs": "2023"
+    }
+   },
+   {
+    "claim_en": "2024 is congruent to 1 modulo 7: 2024 - 1 = 7*289",
+    "lhs": "2024-1",
+    "rhs": "7*289",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2023",
+     "rhs": "2023"
+    }
+   },
+   {
+    "claim_en": "2 is congruent to 6 modulo 4: 6 - 2 = 4*1",
+    "lhs": "6-2",
+    "rhs": "4*1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4",
+     "rhs": "4"
+    }
+   },
+   {
+    "claim_en": "1 and 3 are not congruent modulo 4: 1 - 3 = -2 is not the multiple 4*(-1)",
+    "lhs": "1-3",
+    "rhs": "4*(-1)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 2)",
+     "lhs": "-2",
+     "rhs": "-4"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 5040,
+  "output_tokens": 19403,
+  "output_tokens_details": {
+   "thinking_tokens": 14561
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.102707,
+ "batch_price": true
+}

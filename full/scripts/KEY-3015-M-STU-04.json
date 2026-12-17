@@ -1,0 +1,478 @@
+{
+ "id": "KEY-3015-M-STU-04",
+ "job": {
+  "id": "KEY-3015-M-STU-04",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch04",
+  "module": "3015",
+  "chapter": "chapter_04",
+  "also_modules": [],
+  "skill": "M-STU-04",
+  "bac_count": 0,
+  "styles": [
+   "wrong_right",
+   "notebook",
+   "math_motion"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "حساب f(α) وحصره",
+   "en": "Computing and bounding f(α)"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "wrong_right",
+   "notebook",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "نترك ln α في f(α)"
+    },
+    {
+     "name": "right",
+     "value": "نعوّض ln α = α − 2"
+    },
+    {
+     "name": "cross_out",
+     "value": "ln α"
+    },
+    {
+     "name": "fix",
+     "value": "ln α = α − 2"
+    }
+   ],
+   "voice_ar": "هَلْ نَتْرُكُ الحَدَّ الصَّعْبَ كَمَا هُوَ؟ لَا، بَلْ نَسْتَبْدِلُهُ.",
+   "voice_en": "Do we leave the hard term as it is? No, we replace it.",
+   "caption_ar": "لا نترك الحد الصعب",
+   "caption_en": "Don't leave the hard term",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-135"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 9,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "α − 2 − ln α = 0 || 3,14 < α < 3,15"
+     }
+    ],
+    "voice_ar": "أَلْفَا يُحَقِّقُ: أَلْفَا نَاقِصَ اثْنَيْنِ نَاقِصَ لُوغَارِيتْمِ أَلْفَا يُسَاوِي صِفْرًا، وَأَلْفَا بَيْنَ ثَلَاثَةٍ فَاصِل أَرْبَعَةَ عَشَرَ وَثَلَاثَةٍ فَاصِل خَمْسَةَ عَشَرَ.",
+    "voice_en": "α satisfies: α minus 2 minus ln α equals zero, and α is between 3.14 and 3.15.",
+    "caption_ar": "المعطيات",
+    "caption_en": "The given data",
+    "source_ids": [
+     "tm/brain/tm_ch04.json#skill_cards/M-STU-04"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\alpha - 2 - \\ln \\alpha = 0"
+     },
+     {
+      "name": "term",
+      "value": "\\ln \\alpha"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "\\ln \\alpha = \\alpha - 2"
+     }
+    ],
+    "voice_ar": "نَنْقُلُ لُوغَارِيتْمَ أَلْفَا إِلَى الطَّرَفِ الآخَرِ. فَيَصِيرُ لُوغَارِيتْمُ أَلْفَا يُسَاوِي أَلْفَا نَاقِصَ اثْنَيْنِ.",
+    "voice_en": "We move ln α to the other side. So ln α equals α minus 2.",
+    "caption_ar": "نستخرج ln α",
+    "caption_en": "Extract ln α",
+    "source_ids": [
+     "tm/brain/tm_ch04.json#skill_cards/M-STU-04"
+    ]
+   },
+   {
+    "seconds": 5.5,
+    "template": "notebook.highlighter",
+    "params": [
+     {
+      "name": "text",
+      "value": "f(α) = α ln α − α²"
+     },
+     {
+      "name": "highlight",
+      "value": "ln α"
+     }
+    ],
+    "voice_ar": "فِي إِفْ أَلْفَا، الحَدُّ الصَّعْبُ هُوَ لُوغَارِيتْمُ أَلْفَا. وَقَدْ وَجَدْنَا قِيمَتَهُ فِي المُعَادَلَةِ.",
+    "voice_en": "In f(α), the hard term is ln α. And we found its value in the equation.",
+    "caption_ar": "الحد الصعب",
+    "caption_en": "The hard term",
+    "source_ids": [
+     "tm/brain/tm_ch04.json#skill_cards/M-STU-04"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f(\\alpha) = \\alpha \\ln \\alpha - \\alpha^{2}"
+     },
+     {
+      "name": "to",
+      "value": "f(\\alpha) = \\alpha(\\alpha - 2) - \\alpha^{2}"
+     },
+     {
+      "name": "accent",
+      "value": "\\alpha - 2"
+     }
+    ],
+    "voice_ar": "نُعَوِّضُ فِي إِفْ أَلْفَا. فَنَحْصُلُ عَلَى أَلْفَا ضَرْبِ أَلْفَا نَاقِصَ اثْنَيْنِ، نَاقِصِ أَلْفَا تَرْبِيع.",
+    "voice_en": "We substitute in f(α). We get α times (α minus 2), minus α squared.",
+    "caption_ar": "نعوّض في f(α)",
+    "caption_en": "Substitute in f(α)",
+    "source_ids": [
+     "tm/brain/tm_ch04.json#skill_cards/M-STU-04"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\alpha^{2} - 2\\alpha - \\alpha^{2}"
+     },
+     {
+      "name": "cancel",
+      "value": "\\alpha^{2} || \\alpha^{2}"
+     },
+     {
+      "name": "result",
+      "value": "-2\\alpha"
+     }
+    ],
+    "voice_ar": "نَنْشُرُ وَنُبَسِّطُ. أَلْفَا تَرْبِيع يُلْغِي أَلْفَا تَرْبِيع، فَيَبْقَى نَاقِصُ اثْنَيْنِ ضَرْبِ أَلْفَا.",
+    "voice_en": "We expand and simplify. α squared cancels α squared, leaving minus 2 times α.",
+    "caption_ar": "f(α) = −2α",
+    "caption_en": "f(α) = −2α",
+    "source_ids": [
+     "tm/brain/tm_ch04.json#skill_cards/M-STU-04"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نحتفظ بالترتيب: −6,28 < −2α < −6,3"
+     },
+     {
+      "name": "right",
+      "value": "نعكس الترتيب: −6,3 < −2α < −6,28"
+     },
+     {
+      "name": "cross_out",
+      "value": "−6,28 < −2α < −6,3"
+     },
+     {
+      "name": "fix",
+      "value": "−6,3 < −2α < −6,28"
+     }
+    ],
+    "voice_ar": "وَالفَخُّ الثَّانِي فِي الحَصْرِ. الضَّرْبُ فِي عَدَدٍ سَالِبٍ يَعْكِسُ اتِّجَاهَ التَّرْتِيبِ. لَا نُبْقِيهِ كَمَا هُوَ.",
+    "voice_en": "The second trap is in the bounding. Multiplying by a negative number reverses the order. We don't keep it as it is.",
+    "caption_ar": "السالب يعكس الترتيب",
+    "caption_en": "A negative reverses the order",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-136"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "3,14 < \\alpha < 3,15"
+     },
+     {
+      "name": "to",
+      "value": "-6,3 < -2\\alpha < -6,28"
+     },
+     {
+      "name": "accent",
+      "value": "-2"
+     }
+    ],
+    "voice_ar": "نَضْرِبُ كُلَّ الأَطْرَافِ فِي سَالِبِ اثْنَيْنِ. فَيَنْعَكِسُ التَّرْتِيبُ.",
+    "voice_en": "We multiply every part by minus 2. So the order reverses.",
+    "caption_ar": "الضرب في −2",
+    "caption_en": "Multiply by −2",
+    "source_ids": [
+     "tm/brain/tm_ch04.json#skill_cards/M-STU-04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "f(α) = −2α || −6,3 < f(α) < −6,28"
+     }
+    ],
+    "voice_ar": "إِفْ أَلْفَا يُسَاوِي سَالِبَ اثْنَيْنِ أَلْفَا، وَيَقَعُ بَيْنَ سَالِبِ سِتَّةٍ فَاصِل ثَلَاثَةٍ وَسَالِبِ سِتَّةٍ فَاصِل ثَمَانِيَةٍ وَعِشْرِينَ.",
+    "voice_en": "f(α) equals minus 2α, and lies between −6.3 and −6.28.",
+    "caption_ar": "الجواب النهائي",
+    "caption_en": "The final answer",
+    "source_ids": [
+     "tm/brain/tm_ch04.json#skill_cards/M-STU-04"
+    ]
+   },
+   {
+    "seconds": 5.5,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "استخرجوا الحد الصعب ثم انتبهوا للاتجاه"
+     },
+     {
+      "name": "color",
+      "value": "amber"
+     }
+    ],
+    "voice_ar": "نَسْتَخْرِجُ الحَدَّ الصَّعْبَ مِنَ المُعَادَلَةِ، ثُمَّ نَنْتَبِهُ لِاتِّجَاهِ الحَصْرِ.",
+    "voice_en": "We extract the hard term from the equation, then watch the direction of the bounding.",
+    "caption_ar": "تذكّروا الخطوتين",
+    "caption_en": "Remember the two steps",
+    "source_ids": [
+     "tm/brain/tm_ch04.json#skill_cards/M-STU-04",
+     "tm/brain/misconceptions/math.json#MC-MATH-135",
+     "tm/brain/misconceptions/math.json#MC-MATH-136"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3015/chapter_04/source.json#chapter.title",
+   "tm/brain/tm_ch04.json#skill_cards/M-STU-04",
+   "tm/brain/misconceptions/math.json#MC-MATH-135",
+   "tm/brain/misconceptions/math.json#MC-MATH-136"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "From a - 2 - ln a = 0 we get ln a = a - 2 (rearrangement)",
+    "lhs": "(a - 2 - log(a)) + log(a)",
+    "rhs": "a - 2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Substituting ln a = a - 2: a(a - 2) - a^2 = -2a",
+    "lhs": "a*(a-2) - a**2",
+    "rhs": "-2*a",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "After simplification a^2 - 2a - a^2 = -2a",
+    "lhs": "a**2 - 2*a - a**2",
+    "rhs": "-2*a",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "-2 times 3.14 equals -6.28",
+    "lhs": "-2*Rational(314,100)",
+    "rhs": "-Rational(628,100)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "-2 times 3.15 equals -6.3",
+    "lhs": "-2*Rational(315,100)",
+    "rhs": "-Rational(63,10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version: keeping the order would make -2 times 3.15 equal -6.28, which is false",
+    "lhs": "-2*Rational(315,100)",
+    "rhs": "-Rational(628,100)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count for this skill is 0 scored questions, so it was not used in the video",
+   "No real bac item for this skill is in the pack, so none is quoted"
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 137,
+  "est_seconds": 60,
+  "declared_seconds": 70,
+  "styles_used": [
+   "math_motion",
+   "notebook",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "From a - 2 - ln a = 0 we get ln a = a - 2 (rearrangement)",
+    "lhs": "(a - 2 - log(a)) + log(a)",
+    "rhs": "a - 2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "a - 2",
+     "rhs": "a - 2"
+    }
+   },
+   {
+    "claim_en": "Substituting ln a = a - 2: a(a - 2) - a^2 = -2a",
+    "lhs": "a*(a-2) - a**2",
+    "rhs": "-2*a",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-a**2 + a*(a - 2)",
+     "rhs": "-2*a"
+    }
+   },
+   {
+    "claim_en": "After simplification a^2 - 2a - a^2 = -2a",
+    "lhs": "a**2 - 2*a - a**2",
+    "rhs": "-2*a",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-2*a",
+     "rhs": "-2*a"
+    }
+   },
+   {
+    "claim_en": "-2 times 3.14 equals -6.28",
+    "lhs": "-2*Rational(314,100)",
+    "rhs": "-Rational(628,100)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-157/25",
+     "rhs": "-157/25"
+    }
+   },
+   {
+    "claim_en": "-2 times 3.15 equals -6.3",
+    "lhs": "-2*Rational(315,100)",
+    "rhs": "-Rational(63,10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-63/10",
+     "rhs": "-63/10"
+    }
+   },
+   {
+    "claim_en": "Wrong version: keeping the order would make -2 times 3.15 equal -6.28, which is false",
+    "lhs": "-2*Rational(315,100)",
+    "rhs": "-Rational(628,100)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0.02)",
+     "lhs": "-63/10",
+     "rhs": "-157/25"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2400,
+  "output_tokens": 12428,
+  "output_tokens_details": {
+   "thinking_tokens": 8183
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.065192,
+ "batch_price": true
+}

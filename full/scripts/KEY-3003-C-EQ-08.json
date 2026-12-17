@@ -1,0 +1,468 @@
+{
+ "id": "KEY-3003-C-EQ-08",
+ "job": {
+  "id": "KEY-3003-C-EQ-08",
+  "kind": "key_idea",
+  "subject": "chem",
+  "batch": "v2/chem_ch02",
+  "module": "3003",
+  "chapter": "chapter_02",
+  "also_modules": [
+   "3013"
+  ],
+  "skill": "C-EQ-08",
+  "bac_count": 9,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "notebook"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "الصفة الغالبة: الحمض أم الأساس؟",
+   "en": "Predominant form: the acid or the base?"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "notebook"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\mathrm{pH} = \\mathrm{p}K_a + \\log\\frac{[\\mathrm{A^-}]}{[\\mathrm{HA}]}"
+    },
+    {
+     "name": "to",
+     "value": "\\frac{[\\mathrm{A^-}]}{[\\mathrm{HA}]} = 10^{\\mathrm{pH}-\\mathrm{p}K_a}"
+    },
+    {
+     "name": "accent",
+     "value": "10^{\\mathrm{pH}-\\mathrm{p}K_a}"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَعْرِفُ الصِّفَةَ الغَالِبَةَ فِي المَحْلُولِ؟ لِنَرَ ذَلِكَ.",
+   "voice_en": "How do we know which form predominates in the solution? Let's see.",
+   "caption_ar": "كيف نعرف الصفة الغالبة؟",
+   "caption_en": "How do we know the predominant form?",
+   "source_ids": [
+    "v2/brain/chem_ch02.json#skill_cards/C-EQ-08"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "pH = pKa + log([A⁻]/[HA]) || الأساس في البسط"
+     }
+    ],
+    "voice_ar": "هَذِهِ هِيَ العَلَاقَةُ. لَاحِظُوا: الأَسَاسُ فِي البَسْطِ، وَالحَمْضُ فِي المَقَامِ.",
+    "voice_en": "This is the relation. Notice: the base is on top, the acid is on the bottom.",
+    "caption_ar": "الأساس في البسط",
+    "caption_en": "The base is on top",
+    "source_ids": [
+     "v2/brain/chem_ch02.json#skill_cards/C-EQ-08",
+     "v2/brain/misconceptions/chem.json#MC-CHEM-049"
+    ]
+   },
+   {
+    "seconds": 5.5,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\mathrm{pH} = \\mathrm{p}K_a + \\log\\frac{[\\mathrm{A^-}]}{[\\mathrm{HA}]}"
+     },
+     {
+      "name": "term",
+      "value": "\\mathrm{p}K_a"
+     },
+     {
+      "name": "direction",
+      "value": "left"
+     },
+     {
+      "name": "result",
+      "value": "\\mathrm{pH}-\\mathrm{p}K_a = \\log\\frac{[\\mathrm{A^-}]}{[\\mathrm{HA}]}"
+     }
+    ],
+    "voice_ar": "نَنْقُلُ بِي كَا إِلَى الطَّرَفِ الآخَرِ، فَيَبْقَى لُوغَارِيتْمُ النِّسْبَةِ وَحْدَهُ.",
+    "voice_en": "We move pKa to the other side, so the logarithm of the ratio stays alone.",
+    "caption_ar": "ننقل pKa إلى الطرف الآخر",
+    "caption_en": "Move pKa to the other side",
+    "source_ids": [
+     "v2/brain/chem_ch02.json#skill_cards/C-EQ-08"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\mathrm{pH}-\\mathrm{p}K_a = \\log\\frac{[\\mathrm{A^-}]}{[\\mathrm{HA}]}"
+     },
+     {
+      "name": "to",
+      "value": "\\frac{[\\mathrm{A^-}]}{[\\mathrm{HA}]} = 10^{\\mathrm{pH}-\\mathrm{p}K_a}"
+     },
+     {
+      "name": "accent",
+      "value": "10^{\\mathrm{pH}-\\mathrm{p}K_a}"
+     }
+    ],
+    "voice_ar": "وَمِنْهُ تُسَاوِي النِّسْبَةُ عَشَرَةً أُسْ بِي آشْ نَاقِصَ بِي كَا.",
+    "voice_en": "Hence the ratio equals 10 to the power pH minus pKa.",
+    "caption_ar": "النسبة = 10 أس pH − pKa",
+    "caption_en": "Ratio = 10^(pH − pKa)",
+    "source_ids": [
+     "v2/brain/chem_ch02.json#skill_cards/C-EQ-08"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "pH < pKa: الحمض غالب || pH > pKa: الأساس غالب || pH = pKa: التركيزان متساويان"
+     }
+    ],
+    "voice_ar": "إِذَا كَانَ بِي آشْ أَصْغَرَ مِنْ بِي كَا، فَالحَمْضُ غَالِبٌ. وَإِذَا كَانَ أَكْبَرَ، فَالأَسَاسُ غَالِبٌ. وَعِنْدَ التَّسَاوِي يَتَسَاوَى التَّرْكِيزَانِ.",
+    "voice_en": "If pH is smaller than pKa, the acid predominates. If it is bigger, the base predominates. When they are equal, the two concentrations are equal.",
+    "caption_ar": "ثلاث حالات للمقارنة",
+    "caption_en": "Three cases of comparison",
+    "source_ids": [
+     "v2/brain/chem_ch02.json#skill_cards/C-EQ-08"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "notebook.highlighter",
+    "params": [
+     {
+      "name": "text",
+      "value": "\\(\\mathrm{p}K_a = 4{,}8\\) و \\(\\mathrm{pH} = 5{,}8\\): ما الصفة الغالبة؟"
+     },
+     {
+      "name": "highlight",
+      "value": "\\(\\mathrm{pH} = 5{,}8\\)"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: بِي كَا يُسَاوِي أَرْبَعَةٌ فَاصِلٌ ثَمَانِيَةٌ، وَبِي آشْ يُسَاوِي خَمْسَةٌ فَاصِلٌ ثَمَانِيَةٌ. نُرِيدُ النِّسْبَةَ وَالصِّفَةَ الغَالِبَةَ.",
+    "voice_en": "Example: pKa equals 4.8 and pH equals 5.8. We want the ratio and the predominant form.",
+    "caption_ar": "مثال: pKa = 4,8 و pH = 5,8",
+    "caption_en": "Example: pKa = 4.8, pH = 5.8",
+    "source_ids": [
+     "v2/brain/chem_ch02.json#skill_cards/C-EQ-08"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\frac{[\\mathrm{A^-}]}{[\\mathrm{HA}]} = 10^{5{,}8-4{,}8}"
+     },
+     {
+      "name": "to",
+      "value": "\\frac{[\\mathrm{A^-}]}{[\\mathrm{HA}]} = 10"
+     },
+     {
+      "name": "accent",
+      "value": "10"
+     }
+    ],
+    "voice_ar": "النِّسْبَةُ تُسَاوِي عَشَرَةً أُسْ خَمْسَةٍ فَاصِلٍ ثَمَانِيَةٍ نَاقِصَ أَرْبَعَةٍ فَاصِلٍ ثَمَانِيَةٍ، أَيْ عَشَرَةٌ.",
+    "voice_en": "The ratio equals 10 to the power 5.8 minus 4.8, that is 10.",
+    "caption_ar": "النسبة = 10",
+    "caption_en": "Ratio = 10",
+    "source_ids": [
+     "v2/brain/chem_ch02.json#skill_cards/C-EQ-08"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "\\(\\mathrm{pH} > \\mathrm{p}K_a\\): الأساس غالب"
+     },
+     {
+      "name": "color",
+      "value": "amber"
+     }
+    ],
+    "voice_ar": "وَلِأَنَّ بِي آشْ أَكْبَرُ مِنْ بِي كَا، فَالأَسَاسُ هُوَ الغَالِبُ. الجَوَابُ: عَشَرَةٌ، وَالأَسَاسُ غَالِبٌ.",
+    "voice_en": "Since pH is bigger than pKa, the base predominates. Answer: 10, and the base predominates.",
+    "caption_ar": "الجواب: 10 والأساس غالب",
+    "caption_en": "Answer: 10, the base predominates",
+    "source_ids": [
+     "v2/brain/chem_ch02.json#skill_cards/C-EQ-08"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "\\(\\mathrm{pH} > \\mathrm{p}K_a\\): الحمض غالب"
+     },
+     {
+      "name": "right",
+      "value": "\\(\\mathrm{pH} > \\mathrm{p}K_a\\): الأساس غالب"
+     },
+     {
+      "name": "cross_out",
+      "value": "الحمض غالب"
+     },
+     {
+      "name": "fix",
+      "value": "الأساس غالب"
+     }
+    ],
+    "voice_ar": "فَخٌّ مَعْرُوفٌ: اعْتِبَارُ الحَمْضِ غَالِبًا عِنْدَمَا بِي آشْ أَكْبَرُ مِنْ بِي كَا. الصَّحِيحُ: الأَسَاسُ غَالِبٌ.",
+    "voice_en": "A classic trap: taking the acid as predominant when pH is bigger than pKa. The right answer: the base predominates.",
+    "caption_ar": "فخ معروف في الصفة الغالبة",
+    "caption_en": "A classic trap with the predominant form",
+    "source_ids": [
+     "v2/brain/misconceptions/chem.json#MC-CHEM-048"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "notebook.highlighter",
+    "params": [
+     {
+      "name": "text",
+      "value": "الأساس في البسط؛ عند التساوي \\(\\mathrm{pH} = \\mathrm{p}K_a\\)"
+     },
+     {
+      "name": "highlight",
+      "value": "الأساس في البسط"
+     }
+    ],
+    "voice_ar": "وَتَذَكَّرُوا: الأَسَاسُ فِي البَسْطِ. وَعِنْدَ تَسَاوِي التَّرْكِيزَيْنِ، يَكُونُ بِي آشْ مُسَاوِيًا بِي كَا.",
+    "voice_en": "And remember: the base is on top. When the two concentrations are equal, pH equals pKa.",
+    "caption_ar": "الأساس في البسط",
+    "caption_en": "The base is on top",
+    "source_ids": [
+     "v2/brain/misconceptions/chem.json#MC-CHEM-049"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "9 أسئلة منقطة من البكالوريا || 6 سنوات مختلفة: 2012-2021"
+     }
+    ],
+    "voice_ar": "فِي فِهْرِسِنَا لِأَسْئِلَةِ البَكَالُورْيَا الحَقِيقِيَّةِ، تِسْعَةُ أَسْئِلَةٍ مُنَقَّطَةٍ تَخُصُّ هَذِهِ المَهَارَةَ، فِي سِتِّ سَنَوَاتٍ مُخْتَلِفَةٍ.",
+    "voice_en": "In our index of real bac papers, 9 scored questions use this skill, in 6 different years.",
+    "caption_ar": "9 أسئلة في 6 سنوات مختلفة",
+    "caption_en": "9 questions in 6 different years",
+    "source_ids": [
+     "v2/brain/chem/bac_steps.json#3003/count/C-EQ-08"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3003/chapter_02/source.json#chapter.title",
+   "v2/brain/chem_ch02.json#skill_cards/C-EQ-08",
+   "v2/brain/misconceptions/chem.json#MC-CHEM-048",
+   "v2/brain/misconceptions/chem.json#MC-CHEM-049",
+   "v2/brain/chem/bac_steps.json#3003/count/C-EQ-08"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Worked example: ratio = 10^(5.8 - 4.8) = 10",
+    "lhs": "10**(Rational(58,10)-Rational(48,10))",
+    "rhs": "10",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Check of pH = pKa + log(ratio) with pKa = 4.8 and ratio 10 gives pH = 5.8",
+    "lhs": "Rational(48,10)+log(10,10)",
+    "rhs": "Rational(58,10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The inverted ratio (1/10) is NOT the ratio of the worked example",
+    "lhs": "10**(Rational(58,10)-Rational(48,10))",
+    "rhs": "Rational(1,10)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "When pH = pKa the ratio is 10^0 = 1 (equal concentrations)",
+    "lhs": "10**(Rational(48,10)-Rational(48,10))",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "pH - pKa = 5.8 - 4.8 = 1 is positive, so pH > pKa",
+    "lhs": "Rational(58,10)-Rational(48,10)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The rearrangement step pH − pKa = log([A-]/[HA]) is a direct algebraic rearrangement of the pack's formula, not quoted literally in the pack.",
+   "The pack hint 'place pH and pKa on one axis' was not used.",
+   "No real bac item exists in the pack, so none is quoted."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 151,
+  "est_seconds": 66,
+  "declared_seconds": 76,
+  "styles_used": [
+   "math_motion",
+   "notebook",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Worked example: ratio = 10^(5.8 - 4.8) = 10",
+    "lhs": "10**(Rational(58,10)-Rational(48,10))",
+    "rhs": "10",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "10",
+     "rhs": "10"
+    }
+   },
+   {
+    "claim_en": "Check of pH = pKa + log(ratio) with pKa = 4.8 and ratio 10 gives pH = 5.8",
+    "lhs": "Rational(48,10)+log(10,10)",
+    "rhs": "Rational(58,10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "29/5",
+     "rhs": "29/5"
+    }
+   },
+   {
+    "claim_en": "The inverted ratio (1/10) is NOT the ratio of the worked example",
+    "lhs": "10**(Rational(58,10)-Rational(48,10))",
+    "rhs": "Rational(1,10)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 9.9)",
+     "lhs": "10",
+     "rhs": "1/10"
+    }
+   },
+   {
+    "claim_en": "When pH = pKa the ratio is 10^0 = 1 (equal concentrations)",
+    "lhs": "10**(Rational(48,10)-Rational(48,10))",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "pH - pKa = 5.8 - 4.8 = 1 is positive, so pH > pKa",
+    "lhs": "Rational(58,10)-Rational(48,10)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3348,
+  "output_tokens": 13880,
+  "output_tokens_details": {
+   "thinking_tokens": 8764
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.0734,
+ "batch_price": true
+}

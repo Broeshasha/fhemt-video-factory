@@ -1,0 +1,431 @@
+{
+ "id": "KEY-3018-T-MEC-04-08",
+ "job": {
+  "id": "KEY-3018-T-MEC-04-08",
+  "kind": "key_idea",
+  "subject": "tech",
+  "batch": "tm/mec_ch04",
+  "module": "3018",
+  "chapter": "chapter_04",
+  "also_modules": [],
+  "skill": "T-MEC-04-08",
+  "bac_count": 0,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "البكرات والسيور: من يدور أبطأ؟",
+   "en": "Pulleys and belts: which one turns slower?"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\frac{N_2}{N_1}=\\frac{d_2}{d_1}"
+    },
+    {
+     "name": "to",
+     "value": "\\frac{N_2}{N_1}=\\frac{d_1}{d_2}"
+    },
+    {
+     "name": "accent",
+     "value": "\\frac{d_1}{d_2}"
+    }
+   ],
+   "voice_ar": "أَيُّ بَكَرَةٍ تَدُورُ أَبْطَأَ، الكَبِيرَةُ أَمِ الصَّغِيرَةُ؟",
+   "voice_en": "Which pulley turns slower, the big one or the small one?",
+   "caption_ar": "من تدور أبطأ؟",
+   "caption_en": "Which one turns slower?",
+   "source_ids": [
+    "tm/brain/mec_ch04.json#skill_cards/T-MEC-04-08"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3018/chapter_04/svg/mec_ch04_belt.svg"
+     },
+     {
+      "name": "labels",
+      "value": "البكرة الصغيرة || البكرة الكبيرة || السير"
+     },
+     {
+      "name": "accent_label",
+      "value": "السير"
+     }
+    ],
+    "voice_ar": "فِي نَقْلِ الحَرَكَةِ بِالسَّيْرِ، يَمُرُّ السَّيْرُ بِالبَكَرَتَيْنِ وَلَهُ سُرْعَةٌ خَطِّيَّةٌ وَاحِدَةٌ. هِيَ الَّتِي تَتَسَاوَى عِنْدَ البَكَرَتَيْنِ، لَا سُرْعَةُ الدَّوَرَانِ.",
+    "voice_en": "In belt transmission, the belt passes over both pulleys and has one linear speed. It is the linear speed that is the same at both pulleys, not the rotation speed.",
+    "caption_ar": "سرعة خطية واحدة للسير",
+    "caption_en": "One linear speed for the belt",
+    "source_ids": [
+     "tm/brain/mec_ch04.json#skill_cards/T-MEC-04-08",
+     "tm/brain/misconceptions/tech.json#MC-TECH-0272"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\frac{N_2}{N_1}=\\frac{d_1}{d_2}"
+     },
+     {
+      "name": "term",
+      "value": "N_1"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "N_2=N_1\\times\\frac{d_1}{d_2}"
+     }
+    ],
+    "voice_ar": "نَكْتُبُ: إِنْ اثْنَانِ عَلَى إِنْ وَاحِدٍ يُسَاوِي دِي وَاحِدٍ عَلَى دِي اثْنَيْنِ. ثُمَّ نَنْقُلُ إِنْ وَاحِدًا إِلَى الطَّرَفِ الآخَرِ.",
+    "voice_en": "We write: N2 over N1 equals d1 over d2. Then we move N1 to the other side.",
+    "caption_ar": "نسبة السرعتين = نسبة الأقطار",
+    "caption_en": "Speed ratio = diameter ratio",
+    "source_ids": [
+     "tm/brain/mec_ch04.json#skill_cards/T-MEC-04-08"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "N2/N1 = d2/d1"
+     },
+     {
+      "name": "right",
+      "value": "N2/N1 = d1/d2 ← الكبيرة أبطأ"
+     },
+     {
+      "name": "cross_out",
+      "value": "d2/d1"
+     },
+     {
+      "name": "fix",
+      "value": "d1/d2"
+     }
+    ],
+    "voice_ar": "تَنْبِيهٌ: مِنَ الأَخْطَاءِ الكَلَاسِيكِيَّةِ قَلْبُ نِسْبَةِ الأَقْطَارِ. تَذَكَّرُوا: البَكَرَةُ الكَبِيرَةُ تَدُورُ أَبْطَأَ، وَلَيْسَ العَكْسَ.",
+    "voice_en": "Careful: a classic mistake is inverting the diameter ratio. Remember: the big pulley turns slower, not the opposite.",
+    "caption_ar": "البكرة الكبيرة تدور أبطأ",
+    "caption_en": "The big pulley turns slower",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0271",
+     "tm/brain/mec_ch04.json#skill_cards/T-MEC-04-08"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "N_2=1500\\times\\frac{100}{300}"
+     },
+     {
+      "name": "to",
+      "value": "N_2=500"
+     },
+     {
+      "name": "accent",
+      "value": "500"
+     }
+    ],
+    "voice_ar": "لِنُطَبِّقْ: القُطْرُ الأَوَّلُ مِائَةُ مِيلِيمِتْر وَسُرْعَتُهُ أَلْفٌ وَخَمْسُمِائَةٍ، وَالثَّانِي ثَلَاثُمِائَةِ مِيلِيمِتْر. فَيَكُونُ إِنْ اثْنَانِ خَمْسَمِائَةِ دَوْرَةٍ فِي الدَّقِيقَةِ.",
+    "voice_en": "Let's apply it: the first diameter is 100 mm and its speed is 1500, the second is 300 mm. So N2 is 500 revolutions per minute.",
+    "caption_ar": "N2 = 500 tr/mn",
+    "caption_en": "N2 = 500 tr/mn",
+    "source_ids": [
+     "tm/brain/mec_ch04.json#skill_cards/T-MEC-04-08"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "v=\\pi\\times0.1\\times\\frac{1500}{60}"
+     },
+     {
+      "name": "term",
+      "value": "\\frac{1500}{60}"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "v\\approx7.85"
+     }
+    ],
+    "voice_ar": "نَحْسِبُ السُّرْعَةَ الخَطِّيَّةَ: بِي ضَرْب صِفْر فَاصِل وَاحِد ضَرْب أَلْفٍ وَخَمْسِمِائَةٍ عَلَى سِتِّينَ. النَّاتِجُ تَقْرِيبًا سَبْعَةٌ فَاصِل خَمْسَةٌ وَثَمَانُونَ.",
+    "voice_en": "We compute the linear speed: pi times 0.1 times 1500 over 60. The result is about 7.85.",
+    "caption_ar": "v ≈ 7.85 m/s",
+    "caption_en": "v ≈ 7.85 m/s",
+    "source_ids": [
+     "tm/brain/mec_ch04.json#skill_cards/T-MEC-04-08"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2022 - دورة جوان - تقني رياضي (هندسة ميكانيكية)"
+     },
+     {
+      "name": "question",
+      "value": "نقل الحركة من عمود الخروج إلى طبل البساط يتم بواسطة بكرتين وسير شبه منحرف. هل النقل يكون بالحواجز أو بالالتصاق؟"
+     }
+    ],
+    "voice_ar": "سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، دَوْرَةِ جُوَانْ أَلْفَيْنِ وَاثْنَيْنِ وَعِشْرِينَ: النَّقْلُ بِسَيْرٍ شِبْهِ مُنْحَرِفٍ. بِالحَوَاجِزِ أَمْ بِالِالْتِصَاقِ؟",
+    "voice_en": "A real Bac question, June 2022 session: the transmission uses a V-belt. By obstacles or by adhesion?",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real Bac question",
+    "source_ids": [
+     "tm/out/3018/chapter_04/practice.json#p_r02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "الجواب: بالالتصاق"
+     },
+     {
+      "name": "points",
+      "value": "0.2"
+     }
+    ],
+    "voice_ar": "الجَوَابُ: بِالِالْتِصَاقِ. فَالسُّيُورُ المَلْسَاءُ تَنْقُلُ بِالِالْتِصَاقِ، وَالسَّيْرُ المُسَنَّنُ بِالحَوَاجِزِ. تُسَاوِي هَذِهِ الفِقْرَةُ فِي التَّصْحِيحِ الرَّسْمِيِّ صِفْر فَاصِل اثْنَان نُقْطَة.",
+    "voice_en": "The answer: by adhesion. Smooth belts drive by adhesion, the toothed belt by obstacles. This part is worth 0.2 points in the official key.",
+    "caption_ar": "بالالتصاق: 0.2 نقطة",
+    "caption_en": "By adhesion: 0.2 pt",
+    "source_ids": [
+     "tm/out/3018/chapter_04/practice.json#p_r02",
+     "tm/brain/misconceptions/tech.json#MC-TECH-0273",
+     "tm/brain/mec_ch04.json#skill_cards/T-MEC-04-08"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "And now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "tm/brain/mec_ch04.json#skill_cards/T-MEC-04-08"
+   ]
+  },
+  "source_ids": [
+   "tm/brain/mec_ch04.json#skill_cards/T-MEC-04-08",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0271",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0272",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0273",
+   "tm/out/3018/chapter_04/practice.json#p_r02"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Moving N1 across: (N1*d1/d2)/N1 = d1/d2, i.e. N2 = N1*d1/d2 follows from N2/N1 = d1/d2",
+    "lhs": "(N1*d1/d2)/N1",
+    "rhs": "d1/d2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The inverted ratio d2/d1 is NOT equal to d1/d2 (the wrong move)",
+    "lhs": "d2/d1",
+    "rhs": "d1/d2",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "N2 = 1500 x 100/300 = 500",
+    "lhs": "1500*Rational(100,300)",
+    "rhs": "500",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The worked example respects N2/N1 = d1/d2: 500/1500 = 100/300",
+    "lhs": "Rational(500,1500)",
+    "rhs": "Rational(100,300)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "v = pi x 0.1 x 1500/60 is about 7.85 m/s",
+    "lhs": "pi*Rational(1,10)*1500/60",
+    "rhs": "Float(7.85)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005
+   }
+  ],
+  "not_sourced": [
+   "The pack has no bac_fact (null), so no bac-index count is given.",
+   "The pack gives no fix-by-fix explanation of why the belt speed is the same; the video only states it as the key idea.",
+   "Spoken readings of the letters d and N in Arabic follow the shared pronunciation file (French letter names)."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 6 bac_paper.exam_sheet.header 58 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 138,
+  "est_seconds": 60,
+  "declared_seconds": 62,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Moving N1 across: (N1*d1/d2)/N1 = d1/d2, i.e. N2 = N1*d1/d2 follows from N2/N1 = d1/d2",
+    "lhs": "(N1*d1/d2)/N1",
+    "rhs": "d1/d2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "d1/d2",
+     "rhs": "d1/d2"
+    }
+   },
+   {
+    "claim_en": "The inverted ratio d2/d1 is NOT equal to d1/d2 (the wrong move)",
+    "lhs": "d2/d1",
+    "rhs": "d1/d2",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "d2/d1",
+     "rhs": "d1/d2"
+    }
+   },
+   {
+    "claim_en": "N2 = 1500 x 100/300 = 500",
+    "lhs": "1500*Rational(100,300)",
+    "rhs": "500",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "500",
+     "rhs": "500"
+    }
+   },
+   {
+    "claim_en": "The worked example respects N2/N1 = d1/d2: 500/1500 = 100/300",
+    "lhs": "Rational(500,1500)",
+    "rhs": "Rational(100,300)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/3",
+     "rhs": "1/3"
+    }
+   },
+   {
+    "claim_en": "v = pi x 0.1 x 1500/60 is about 7.85 m/s",
+    "lhs": "pi*Rational(1,10)*1500/60",
+    "rhs": "Float(7.85)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.005 (|diff| = 0.00398)",
+     "lhs": "5*pi/2",
+     "rhs": "7.85000000000000"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 5327,
+  "output_tokens": 16358,
+  "output_tokens_details": {
+   "thinking_tokens": 11960
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.087769,
+ "batch_price": true,
+ "fails": []
+}

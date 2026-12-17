@@ -1,0 +1,474 @@
+{
+ "id": "KEY-3004-M-INT-06",
+ "job": {
+  "id": "KEY-3004-M-INT-06",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch06",
+  "module": "3004",
+  "chapter": "chapter_06",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-INT-06",
+  "bac_count": 22,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "المساحة بين منحنيين: ادرسوا الوضع النسبي أولاً",
+   "en": "Area between two curves: study the relative position first"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "math_motion.graph_draw",
+   "params": [
+    {
+     "name": "curve",
+     "value": "x - x^{2}"
+    },
+    {
+     "name": "x_min",
+     "value": "0"
+    },
+    {
+     "name": "x_max",
+     "value": "1"
+    },
+    {
+     "name": "marks",
+     "value": "y = x || y = x^{2}"
+    },
+    {
+     "name": "accent",
+     "value": "المساحة بين المنحنيين"
+    }
+   ],
+   "voice_ar": "هَلْ تَعْلَمُونَ كَيْفَ نَحْسُبُ المِسَاحَةَ بَيْنَ مُنْحَنَيَيْنِ؟",
+   "voice_en": "Do you know how to compute the area between two curves?",
+   "caption_ar": "كيف نحسب المساحة بين منحنيين؟",
+   "caption_en": "How do we compute the area between two curves?",
+   "source_ids": [
+    "v2/brain/math_ch06.json#skill_cards/M-INT-06"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3004/chapter_06/svg/fig_02_area_def.svg"
+     },
+     {
+      "name": "labels",
+      "value": "الأعلى || الأسفل || المساحة"
+     },
+     {
+      "name": "accent_label",
+      "value": "الأعلى"
+     }
+    ],
+    "voice_ar": "المِسَاحَةُ بَيْنَ مُنْحَنَيَيْنِ هِيَ تَكَامُلُ الأَعْلَى نَاقِصَ الأَسْفَلِ. وَالتَّرْتِيبُ مُهِمٌّ، فَالأَعْلَى أَوَّلًا.",
+    "voice_en": "The area between two curves is the integral of the top minus the bottom. The order matters: the top comes first.",
+    "caption_ar": "التكامل: الأعلى − الأسفل",
+    "caption_en": "Integral: top − bottom",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-06",
+     "v2/brain/misconceptions/math.json#MC-MATH-196"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "x - x^{2}"
+     },
+     {
+      "name": "to",
+      "value": "x(1 - x) \\ge 0"
+     },
+     {
+      "name": "accent",
+      "value": "x(1 - x)"
+     }
+    ],
+    "voice_ar": "عَلَى المَجَالِ مِنْ صِفْرٍ إِلَى وَاحِدٍ، الفَرْقُ إِكْس فِي وَاحِدٍ نَاقِصَ إِكْس مُوجَبٌ. إِذَنْ المُنْحَنَى إِكْس فَوْقُ.",
+    "voice_en": "On the interval from zero to one, the difference x times (one minus x) is positive. So the curve y = x is on top.",
+    "caption_ar": "الفرق موجب، إذن y = x فوق",
+    "caption_en": "The difference is positive, so y = x is on top",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-06"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\int_0^1 (x - x^{2})dx = 1/2 - 1/3"
+     },
+     {
+      "name": "term",
+      "value": "1/3"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "1/6"
+     }
+    ],
+    "voice_ar": "ثُمَّ نَحْسُبُ التَّكَامُلَ: وَاحِدٌ عَلَى اثْنَيْنِ نَاقِصَ وَاحِدٍ عَلَى ثَلَاثَةٍ يُسَاوِي وَاحِدًا عَلَى سِتَّةٍ. هَذِهِ بِوَحْدَةِ المِسَاحَةِ.",
+    "voice_en": "Then we compute the integral: one half minus one third equals one sixth. This is in area units.",
+    "caption_ar": "التكامل يساوي 1/6 ua",
+    "caption_en": "The integral equals 1/6 au",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-06"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "1/6 × 2 = 1/3 cm²"
+     },
+     {
+      "name": "right",
+      "value": "1/6 × 4 = 2/3 cm²"
+     },
+     {
+      "name": "cross_out",
+      "value": "× 2"
+     },
+     {
+      "name": "fix",
+      "value": "× 4"
+     }
+    ],
+    "voice_ar": "وَحْدَةُ الطُّولِ هُنَا اثْنَانِ سَنْتِيمِتْر. فَخٌّ كَلَاسِيكِيٌّ: أَنْ نَضْرِبَ فِي اثْنَيْنِ. الصَّحِيحُ أَنْ نَضْرِبَ فِي مُرَبَّعِ الوَحْدَةِ، أَيْ أَرْبَعَةٍ.",
+    "voice_en": "The unit of length here is 2 cm. A classic trap: multiplying by two. The right way is to multiply by the square of the unit, which is four.",
+    "caption_ar": "اضربوا في مربع الوحدة",
+    "caption_en": "Multiply by the square of the unit",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-195",
+     "v2/brain/math_ch06.json#skill_cards/M-INT-06"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "1/6 \\times 4"
+     },
+     {
+      "name": "to",
+      "value": "2/3"
+     },
+     {
+      "name": "accent",
+      "value": "2/3"
+     }
+    ],
+    "voice_ar": "إِذَنْ وَاحِدٌ عَلَى سِتَّةٍ ضَرْبَ أَرْبَعَةٍ يُسَاوِي اثْنَيْنِ عَلَى ثَلَاثَةٍ سَنْتِيمِتْر مُرَبَّع. وَهَذَا هُوَ الجَوَابُ النِّهَائِيُّ.",
+    "voice_en": "So one sixth times four equals two thirds cm². This is the final answer.",
+    "caption_ar": "المساحة = 2/3 cm²",
+    "caption_en": "Area = 2/3 cm²",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-06"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2016 - علوم تجريبية - الموضوع الأول - التمرين 4 - II2ب"
+     },
+     {
+      "name": "question",
+      "value": "احسب مساحة الحيّز المستوي المحدّد بالمنحنى (C_f) وحامل محور الفواصل والمستقيمين: x = 0 و x = 1"
+     }
+    ],
+    "voice_ar": "وَهَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، سَنَةَ أَلْفَيْنِ وَسِتَّةَ عَشَرَ: احْسُبُوا مِسَاحَةَ الحَيِّزِ المُحَدَّدِ بِالمُنْحَنَى وَمِحْوَرِ الفَوَاصِلِ.",
+    "voice_en": "And here is a real Bac question, from 2016: compute the area of the region bounded by the curve and the x-axis.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real Bac question",
+    "source_ids": [
+     "v2/out/3004/chapter_06/practice.json#p_05"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "المنحنى (C_f) وحامل محور الفواصل والمستقيمين x = 0 و x = 1"
+     },
+     {
+      "name": "circle",
+      "value": "حامل محور الفواصل"
+     }
+    ],
+    "voice_ar": "لِنُلَاحِظْ: الحَيِّزُ يَقَعُ بَيْنَ المُنْحَنَى وَمِحْوَرِ الفَوَاصِلِ، مِنْ إِكْس يُسَاوِي صِفْرًا إِلَى إِكْس يُسَاوِي وَاحِدًا.",
+    "voice_en": "Let's notice: the region lies between the curve and the x-axis, from x = 0 to x = 1.",
+    "caption_ar": "الحيّز بين المنحنى ومحور الفواصل",
+    "caption_en": "The region between the curve and the x-axis",
+    "source_ids": [
+     "v2/out/3004/chapter_06/practice.json#p_05"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال II2ب"
+     },
+     {
+      "name": "points",
+      "value": "0.5"
+     }
+    ],
+    "voice_ar": "وَفِي سُلَّمِ التَّنْقِيطِ، هَذَا الجُزْءُ يُسَاوِي نِصْفَ نُقْطَةٍ. فَتَذَكَّرُوا: نَدْرُسُ الوَضْعَ النِّسْبِيَّ قَبْلَ أَيِّ تَكَامُلٍ.",
+    "voice_en": "In the marking grid, this part is worth half a point. So remember: we study the relative position before any integral.",
+    "caption_ar": "ادرسوا الوضع النسبي أولاً",
+    "caption_en": "Study the relative position first",
+    "source_ids": [
+     "v2/out/3004/chapter_06/practice.json#p_05",
+     "v2/brain/math_ch06.json#skill_cards/M-INT-06"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "v2/brain/math_ch06.json#skill_cards/M-INT-06"
+   ]
+  },
+  "source_ids": [
+   "v2/brain/math_ch06.json#skill_cards/M-INT-06",
+   "v2/brain/misconceptions/math.json#MC-MATH-195",
+   "v2/brain/misconceptions/math.json#MC-MATH-196",
+   "v2/out/3004/chapter_06/practice.json#p_05"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "1/2 - 1/3 = 1/6",
+    "lhs": "Rational(1,2) - Rational(1,3)",
+    "rhs": "Rational(1,6)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "x - x^2 = x(1 - x)",
+    "lhs": "x - x**2",
+    "rhs": "x*(1 - x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "An antiderivative of x - x^2 is x^2/2 - x^3/3",
+    "lhs": "diff(x**2/2 - x**3/3, x)",
+    "rhs": "x - x**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "With unit 2 cm, 1 au = 2^2 = 4 cm²",
+    "lhs": "2**2",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(1/6) x 4 = 2/3",
+    "lhs": "Rational(1,6)*4",
+    "rhs": "Rational(2,3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong conversion (1/6) x 2 does not give the correct area 2/3",
+    "lhs": "Rational(1,6)*2",
+    "rhs": "Rational(2,3)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 6 bac_paper.exam_sheet.header 65 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 141,
+  "est_seconds": 61,
+  "declared_seconds": 64,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "1/2 - 1/3 = 1/6",
+    "lhs": "Rational(1,2) - Rational(1,3)",
+    "rhs": "Rational(1,6)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/6",
+     "rhs": "1/6"
+    }
+   },
+   {
+    "claim_en": "x - x^2 = x(1 - x)",
+    "lhs": "x - x**2",
+    "rhs": "x*(1 - x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-x**2 + x",
+     "rhs": "x*(1 - x)"
+    }
+   },
+   {
+    "claim_en": "An antiderivative of x - x^2 is x^2/2 - x^3/3",
+    "lhs": "diff(x**2/2 - x**3/3, x)",
+    "rhs": "x - x**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-x**2 + x",
+     "rhs": "-x**2 + x"
+    }
+   },
+   {
+    "claim_en": "With unit 2 cm, 1 au = 2^2 = 4 cm²",
+    "lhs": "2**2",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4",
+     "rhs": "4"
+    }
+   },
+   {
+    "claim_en": "(1/6) x 4 = 2/3",
+    "lhs": "Rational(1,6)*4",
+    "rhs": "Rational(2,3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2/3",
+     "rhs": "2/3"
+    }
+   },
+   {
+    "claim_en": "The wrong conversion (1/6) x 2 does not give the correct area 2/3",
+    "lhs": "Rational(1,6)*2",
+    "rhs": "Rational(2,3)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0.333)",
+     "lhs": "1/3",
+     "rhs": "2/3"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4535,
+  "output_tokens": 16264,
+  "output_tokens_details": {
+   "thinking_tokens": 12004
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.086507,
+ "batch_price": true,
+ "fails": []
+}

@@ -1,0 +1,632 @@
+{
+ "id": "KEY-3015-M-DER-02",
+ "job": {
+  "id": "KEY-3015-M-DER-02",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch01",
+  "module": "3015",
+  "chapter": "chapter_01",
+  "also_modules": [],
+  "skill": "M-DER-02",
+  "bac_count": 27,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "معادلة المماس",
+   "en": "The tangent line equation"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.graph_draw",
+   "params": [
+    {
+     "name": "curve",
+     "value": "x^{2}"
+    },
+    {
+     "name": "x_min",
+     "value": "-2"
+    },
+    {
+     "name": "x_max",
+     "value": "2"
+    },
+    {
+     "name": "marks",
+     "value": "المماس || الفاصلة a"
+    },
+    {
+     "name": "accent",
+     "value": "كيف نكتب معادلة المماس؟"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَكْتُبُ مُعَادَلَةَ المُمَاسِّ بِسُهُولَةٍ؟ لِنَرَ.",
+   "voice_en": "How do we write the tangent line equation easily? Let's see.",
+   "caption_ar": "كيف نكتب معادلة المماس؟",
+   "caption_en": "How do we write the tangent equation?",
+   "source_ids": [
+    "tm/brain/tm_ch01.json#skill_cards/M-DER-02"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3015/chapter_01/svg/card_01_tangent_x2.svg"
+     },
+     {
+      "name": "labels",
+      "value": "المماس || المنحنى"
+     },
+     {
+      "name": "accent_label",
+      "value": "المماس"
+     }
+    ],
+    "voice_ar": "المُمَاسُّ لِمُنْحَنَى الدَّالَّةِ إِفْ، فِي النُّقْطَةِ ذَاتِ الفَاصِلَةِ أَ.",
+    "voice_en": "The tangent to the curve of the function f, at the point of abscissa a.",
+    "caption_ar": "المماس عند الفاصلة a",
+    "caption_en": "Tangent at abscissa a",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-02"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "y - f(a) = f'(a)(x - a)"
+     },
+     {
+      "name": "term",
+      "value": "f(a)"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "y = f'(a)(x - a) + f(a)"
+     }
+    ],
+    "voice_ar": "المُعَادَلَةُ هِيَ: إِيغْرِيك يُسَاوِي إِفْ بْرِيم أَ، ضَرْبَ إِكْس نَاقِص أَ، زَائِد إِفْ أَ.",
+    "voice_en": "The equation is: y equals f prime of a, times (x minus a), plus f of a.",
+    "caption_ar": "معادلة المماس",
+    "caption_en": "The tangent equation",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-02"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "مثال من الدرس"
+     },
+     {
+      "name": "question",
+      "value": "f(x) = 1 + 2 ln x / x. اكتب معادلة المماس في النقطة ذات الفاصلة 1."
+     }
+    ],
+    "voice_ar": "الدَّالَّةُ: إِفْ إِكْس يُسَاوِي وَاحِدًا زَائِدَ اثْنَيْنِ لُوغَارِيتْم إِكْس عَلَى إِكْس. المَطْلُوبُ: المُمَاسُّ عِنْدَ الفَاصِلَةِ وَاحِدٍ.",
+    "voice_en": "The function: f(x) equals 1 plus 2 ln x over x. Required: the tangent at abscissa 1.",
+    "caption_ar": "مثال: المماس عند الفاصلة 1",
+    "caption_en": "Example: tangent at abscissa 1",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-02"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "1 + \\frac{2 \\ln 1}{1}"
+     },
+     {
+      "name": "cancel",
+      "value": "\\frac{2 \\ln 1}{1}"
+     },
+     {
+      "name": "result",
+      "value": "1"
+     }
+    ],
+    "voice_ar": "أَوَّلًا: إِفْ وَاحِدٍ. لُوغَارِيتْم وَاحِدٍ يُسَاوِي صِفْرًا، إِذَنْ إِفْ وَاحِدٍ يُسَاوِي وَاحِدًا.",
+    "voice_en": "First: f(1). ln 1 equals zero, so f(1) equals 1.",
+    "caption_ar": "أولا: f(1) = 1",
+    "caption_en": "First: f(1) = 1",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-02"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f'(x) = \\frac{2(1 - \\ln x)}{x^{2}}"
+     },
+     {
+      "name": "to",
+      "value": "f'(1) = 2"
+     },
+     {
+      "name": "accent",
+      "value": "2"
+     }
+    ],
+    "voice_ar": "ثَانِيًا: إِفْ بْرِيم إِكْس يُسَاوِي اثْنَيْنِ فِي وَاحِدٍ نَاقِصِ لُوغَارِيتْم إِكْس، عَلَى إِكْس تَرْبِيع. وَإِفْ بْرِيم وَاحِدٍ يُسَاوِي اثْنَيْنِ.",
+    "voice_en": "Second: f'(x) equals 2 times (1 minus ln x) over x squared. And f'(1) equals 2.",
+    "caption_ar": "ثانيا: الميل f'(1) = 2",
+    "caption_en": "Second: slope f'(1) = 2",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-02"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "y = 2x - 2 + 1"
+     },
+     {
+      "name": "term",
+      "value": "-2"
+     },
+     {
+      "name": "direction",
+      "value": "down"
+     },
+     {
+      "name": "result",
+      "value": "y = 2x - 1"
+     }
+    ],
+    "voice_ar": "نُعَوِّضُ: إِيغْرِيك يُسَاوِي اثْنَيْنِ فِي إِكْس نَاقِص وَاحِدٍ، زَائِد وَاحِدٍ. النَّتِيجَةُ: إِيغْرِيك يُسَاوِي اثْنَيْنِ إِكْس نَاقِص وَاحِدٍ.",
+    "voice_en": "Substitute: y equals 2 times (x minus 1), plus 1. Result: y equals 2x minus 1.",
+    "caption_ar": "y = 2x − 1",
+    "caption_en": "y = 2x − 1",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-02"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "الميل = f(a)"
+     },
+     {
+      "name": "right",
+      "value": "الميل = f'(a)"
+     },
+     {
+      "name": "cross_out",
+      "value": "f(a)"
+     },
+     {
+      "name": "fix",
+      "value": "f'(a)"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: خَلْطُ المَيْلِ مَعَ التَّرْتِيبَةِ. المَيْلُ هُوَ إِفْ بْرِيم أَ، وَإِفْ أَ هِيَ تَرْتِيبَةُ النُّقْطَةِ.",
+    "voice_en": "A classic trap: mixing up the slope with the ordinate. The slope is f'(a), and f(a) is the ordinate of the point.",
+    "caption_ar": "فخ كلاسيكي: الميل والترتيبة",
+    "caption_en": "Classic trap: slope vs ordinate",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-077"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2022 - جوان - تقني رياضي - التمرين 4 - السؤال 3جـ"
+     },
+     {
+      "name": "question",
+      "value": "f(x) = 1 + (x − 1)ln x ، (C_f) تمثيلها البياني. بيّن أنّ y = ((−α² + 3α − 1)/α)x معادلة لـ (T) مماس (C_f) في النقطة ذات الفاصلة α"
+     }
+    ],
+    "voice_ar": "هَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا أَلْفَيْنِ وَاثْنَيْنِ وَعِشْرِينَ، دَوْرَةِ جُوَانَ، شُعْبَةِ تِقْنِيٍّ رِيَاضِيٍّ. المَطْلُوبُ: مُعَادَلَةُ المُمَاسِّ عِنْدَ الفَاصِلَةِ أَلْفَا.",
+    "voice_en": "This is a real bac question, 2022, June session, Technical Maths stream. Required: the tangent equation at abscissa alpha.",
+    "caption_ar": "سؤال حقيقي من البكالوريا 2022",
+    "caption_en": "A real bac question, 2022",
+    "source_ids": [
+     "tm/out/3015/chapter_01/practice.json#tp_04"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "(T): y = f'(α)(x − α) + f(α)"
+     },
+     {
+      "name": "circle",
+      "value": "f'(α)(x − α) + f(α)"
+     }
+    ],
+    "voice_ar": "الجَوَابُ يَبْدَأُ بِالقَاعِدَةِ نَفْسِهَا: إِيغْرِيك يُسَاوِي إِفْ بْرِيم أَلْفَا، فِي إِكْس نَاقِص أَلْفَا، زَائِد إِفْ أَلْفَا.",
+    "voice_en": "The answer starts with the same rule: y equals f'(alpha) times (x minus alpha), plus f(alpha).",
+    "caption_ar": "نفس القاعدة تماما",
+    "caption_en": "Exactly the same rule",
+    "source_ids": [
+     "tm/out/3015/chapter_01/practice.json#tp_04"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال 3جـ"
+     },
+     {
+      "name": "points",
+      "value": "0.5"
+     }
+    ],
+    "voice_ar": "فِي فَهْرَسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ، سَبْعَةٌ وَعِشْرُونَ سُؤَالًا مُنَقَّطًا يَسْتَعْمِلُ هَذِهِ المَهَارَةَ، بَيْنَ أَلْفَيْنِ وَثَمَانِيَةَ عَشَرَ وَأَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ.",
+    "voice_en": "In our index of real bac papers, 27 scored questions use this skill, between 2018 and 2026.",
+    "caption_ar": "27 سؤالا منقطا (2018-2026)",
+    "caption_en": "27 scored questions (2018-2026)",
+    "source_ids": [
+     "tm/brain/math/bac_steps.json#3015/count/M-DER-02",
+     "tm/out/3015/chapter_01/practice.json#tp_04"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3015/chapter_01/source.json#chapter.title",
+   "tm/brain/tm_ch01.json#skill_cards/M-DER-02",
+   "tm/brain/misconceptions/math.json#MC-MATH-077",
+   "tm/brain/math/bac_steps.json#3015/count/M-DER-02",
+   "tm/out/3015/chapter_01/practice.json#tp_04"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Rearranging y - f(a) = f'(a)(x - a) gives the tangent form with f(a) added",
+    "lhs": "(fpa*(x-a)+fa) - fa",
+    "rhs": "fpa*(x-a)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "f(1) = 1 for f(x) = 1 + 2 ln x / x",
+    "lhs": "limit(1 + 2*log(x)/x, x, 1)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Derivative of 1 + 2 ln x / x is 2(1 - ln x)/x^2",
+    "lhs": "diff(1 + 2*log(x)/x, x)",
+    "rhs": "2*(1 - log(x))/x**2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "f'(1) = 2",
+    "lhs": "limit(diff(1 + 2*log(x)/x, x), x, 1)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2(x - 1) + 1 expands to 2x - 2 + 1",
+    "lhs": "2*(x-1)+1",
+    "rhs": "2*x-2+1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2(x - 1) + 1 = 2x - 1",
+    "lhs": "2*(x-1)+1",
+    "rhs": "2*x-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version: slope f(1) = 1 is not the slope f'(1) = 2",
+    "lhs": "limit(1 + 2*log(x)/x, x, 1)",
+    "rhs": "limit(diff(1 + 2*log(x)/x, x), x, 1)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac item: derivative of 1 + (x-1)ln x is ln x + (x-1)/x",
+    "lhs": "diff(1 + (x-1)*log(x), x)",
+    "rhs": "log(x) + (x-1)/x",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac item: with ln a = 2 - a, f'(a) = (-a^2+3a-1)/a",
+    "lhs": "(2-a) + (a-1)/a",
+    "rhs": "(-a**2+3*a-1)/a",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac item: with ln a = 2 - a, f(a) = -a^2+3a-1",
+    "lhs": "1 + (a-1)*(2-a)",
+    "rhs": "-a**2+3*a-1",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac item: tangent simplifies to y = ((-a^2+3a-1)/a)x",
+    "lhs": "((-a**2+3*a-1)/a)*(x-a) + (-a**2+3*a-1)",
+    "rhs": "((-a**2+3*a-1)/a)*x",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The curve x^2 in the hook is only a layout illustration, not a pack fact",
+   "Why the tangent formula holds is not explained in the pack, so it is left out",
+   "The slope/intercept trap MC-MATH-T001 and the affine approximation were not included to keep the video within its length"
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 8 bac_paper.exam_sheet.header 60 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 170,
+  "est_seconds": 74,
+  "declared_seconds": 84,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Rearranging y - f(a) = f'(a)(x - a) gives the tangent form with f(a) added",
+    "lhs": "(fpa*(x-a)+fa) - fa",
+    "rhs": "fpa*(x-a)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "fpa*(-a + x)",
+     "rhs": "fpa*(-a + x)"
+    }
+   },
+   {
+    "claim_en": "f(1) = 1 for f(x) = 1 + 2 ln x / x",
+    "lhs": "limit(1 + 2*log(x)/x, x, 1)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "Derivative of 1 + 2 ln x / x is 2(1 - ln x)/x^2",
+    "lhs": "diff(1 + 2*log(x)/x, x)",
+    "rhs": "2*(1 - log(x))/x**2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-2*log(x)/x**2 + 2/x**2",
+     "rhs": "(2 - 2*log(x))/x**2"
+    }
+   },
+   {
+    "claim_en": "f'(1) = 2",
+    "lhs": "limit(diff(1 + 2*log(x)/x, x), x, 1)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "2(x - 1) + 1 expands to 2x - 2 + 1",
+    "lhs": "2*(x-1)+1",
+    "rhs": "2*x-2+1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*x - 1",
+     "rhs": "2*x - 1"
+    }
+   },
+   {
+    "claim_en": "2(x - 1) + 1 = 2x - 1",
+    "lhs": "2*(x-1)+1",
+    "rhs": "2*x-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*x - 1",
+     "rhs": "2*x - 1"
+    }
+   },
+   {
+    "claim_en": "Wrong version: slope f(1) = 1 is not the slope f'(1) = 2",
+    "lhs": "limit(1 + 2*log(x)/x, x, 1)",
+    "rhs": "limit(diff(1 + 2*log(x)/x, x), x, 1)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 1)",
+     "lhs": "1",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "Bac item: derivative of 1 + (x-1)ln x is ln x + (x-1)/x",
+    "lhs": "diff(1 + (x-1)*log(x), x)",
+    "rhs": "log(x) + (x-1)/x",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "log(x) + (x - 1)/x",
+     "rhs": "log(x) + (x - 1)/x"
+    }
+   },
+   {
+    "claim_en": "Bac item: with ln a = 2 - a, f'(a) = (-a^2+3a-1)/a",
+    "lhs": "(2-a) + (a-1)/a",
+    "rhs": "(-a**2+3*a-1)/a",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-a + 2 + (a - 1)/a",
+     "rhs": "(-a**2 + 3*a - 1)/a"
+    }
+   },
+   {
+    "claim_en": "Bac item: with ln a = 2 - a, f(a) = -a^2+3a-1",
+    "lhs": "1 + (a-1)*(2-a)",
+    "rhs": "-a**2+3*a-1",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(2 - a)*(a - 1) + 1",
+     "rhs": "-a**2 + 3*a - 1"
+    }
+   },
+   {
+    "claim_en": "Bac item: tangent simplifies to y = ((-a^2+3a-1)/a)x",
+    "lhs": "((-a**2+3*a-1)/a)*(x-a) + (-a**2+3*a-1)",
+    "rhs": "((-a**2+3*a-1)/a)*x",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-a**2 + 3*a - 1 + (-a + x)*(-a**2 + 3*a - 1)/a",
+     "rhs": "x*(-a**2 + 3*a - 1)/a"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4780,
+  "output_tokens": 17400,
+  "output_tokens_details": {
+   "thinking_tokens": 11821
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.092432,
+ "batch_price": true
+}

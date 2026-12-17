@@ -1,0 +1,443 @@
+{
+ "id": "MIST-3002-MC-PHY-014",
+ "job": {
+  "id": "MIST-3002-MC-PHY-014",
+  "kind": "mistake",
+  "subject": "phy",
+  "batch": "v2/phy_ch01",
+  "module": "3002",
+  "chapter": "chapter_01",
+  "also_modules": [
+   "3012"
+  ],
+  "misconception": "MC-PHY-014",
+  "quiz_options_using_it": 9,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: ثابت الزمن ونصف العمر",
+   "en": "Common mistake: time constant vs half-life"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\tau = \\frac{1}{\\lambda}"
+    },
+    {
+     "name": "to",
+     "value": "t_{1/2} = \\frac{\\ln 2}{\\lambda}"
+    },
+    {
+     "name": "accent",
+     "value": "\\ln 2"
+    }
+   ],
+   "voice_ar": "هَلْ يَبْدُو لَكُمْ ثَابِتُ الزَّمَنِ وَزَمَنُ نِصْفِ العُمُرِ مُتَشَابِهَيْنِ؟",
+   "voice_en": "Do the time constant and the half-life look alike to you?",
+   "caption_ar": "هل هما الشيء نفسه؟",
+   "caption_en": "Are they the same thing?",
+   "source_ids": [
+    "v2/brain/misconceptions/phy.json#MC-PHY-014"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "\\(t_{1/2} = 1/\\lambda\\)"
+     },
+     {
+      "name": "right",
+      "value": "\\(t_{1/2} = \\ln 2/\\lambda\\)"
+     },
+     {
+      "name": "cross_out",
+      "value": "1/\\lambda"
+     },
+     {
+      "name": "fix",
+      "value": "\\ln 2/\\lambda"
+     }
+    ],
+    "voice_ar": "خَطَأٌ شَائِعٌ: كِتَابَةُ زَمَنِ نِصْفِ العُمُرِ يُسَاوِي وَاحِدًا عَلَى لَامْدَا. هَذَا هُوَ ثَابِتُ الزَّمَنِ تُو.",
+    "voice_en": "A common mistake: writing the half-life as one over lambda. That is the time constant tau.",
+    "caption_ar": "خطأ شائع في نصف العمر",
+    "caption_en": "A common mistake with the half-life",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-014",
+     "v2/brain/phy_ch01.json#skill_cards/P-NUC-05"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "t_{1/2} = \\frac{\\ln 2}{\\lambda}"
+     },
+     {
+      "name": "to",
+      "value": "t_{1/2} = 0{,}693\\,\\tau"
+     },
+     {
+      "name": "accent",
+      "value": "0{,}693"
+     }
+    ],
+    "voice_ar": "الصَّحِيحُ: لُوغَارِيتْم اثْنَيْنِ عَلَى لَامْدَا، أَيْ صِفْر فَاصِل سِتُّمِائَةٍ وَثَلَاثَةٌ وَتِسْعُونَ تُو.",
+    "voice_en": "The right way: ln 2 over lambda, that is 0.693 tau.",
+    "caption_ar": "لوغاريتم 2 في البسط",
+    "caption_en": "ln 2 goes on top",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-014",
+     "v2/brain/phy_ch01.json#skill_cards/P-NUC-05"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "ثابت الزمن: يبقى 37 % || نصف العمر: يبقى 50 %"
+     },
+     {
+      "name": "accent",
+      "value": "نصف العمر: يبقى 50 %"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "عِنْدَ ثَابِتِ الزَّمَنِ يَبْقَى سَبْعَةٌ وَثَلَاثُونَ بِالمِائَةِ. وَعِنْدَ نِصْفِ العُمُرِ يَبْقَى خَمْسُونَ بِالمِائَةِ.",
+    "voice_en": "At the time constant, 37 % remains. At the half-life, 50 % remains.",
+    "caption_ar": "37 % مقابل 50 %",
+    "caption_en": "37 % versus 50 %",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-014"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "t_{1/2} = \\frac{0{,}693}{0{,}0693}"
+     },
+     {
+      "name": "to",
+      "value": "t_{1/2} = 10"
+     },
+     {
+      "name": "accent",
+      "value": "10"
+     }
+    ],
+    "voice_ar": "فِي المِثَالِ، نَقْسِمُ لُوغَارِيتْم اثْنَيْنِ عَلَى لَامْدَا، فَنَجِدُ عَشَرَةَ أَيَّامٍ.",
+    "voice_en": "In the example, we divide ln 2 by lambda and find 10 days.",
+    "caption_ar": "نصف العمر = 10 أيام",
+    "caption_en": "Half-life = 10 days",
+    "source_ids": [
+     "v2/brain/phy_ch01.json#skill_cards/P-NUC-05",
+     "v2/out/3002/chapter_01/extras.json#q_009"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "14,4 يوما"
+     },
+     {
+      "name": "right",
+      "value": "10 أيام"
+     },
+     {
+      "name": "cross_out",
+      "value": "14,4"
+     },
+     {
+      "name": "fix",
+      "value": "10"
+     }
+    ],
+    "voice_ar": "أَمَّا أَرْبَعَةَ عَشَرَ فَاصِل أَرْبَعَةٌ يَوْمًا فَهِيَ ثَابِتُ الزَّمَنِ. تَذَكَّرُوا: نِصْفُ العُمُرِ أَصْغَرُ مِنْ ثَابِتِ الزَّمَنِ.",
+    "voice_en": "As for 14.4 days, that is the time constant. Remember: the half-life is smaller than the time constant.",
+    "caption_ar": "نصف العمر أصغر من ثابت الزمن",
+    "caption_en": "Half-life is smaller than the time constant",
+    "source_ids": [
+     "v2/out/3002/chapter_01/extras.json#q_009",
+     "v2/brain/phy_ch01.json#skill_cards/P-NUC-05"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 3,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعونا للمزيد من الأخطاء الشائعة"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِلْمَزِيدِ.",
+   "voice_en": "Follow Fhemt for more.",
+   "caption_ar": "تابعونا للمزيد",
+   "caption_en": "Follow us for more",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/brain/misconceptions/phy.json#MC-PHY-014",
+   "v2/brain/phy_ch01.json#skill_cards/P-NUC-05",
+   "v2/out/3002/chapter_01/extras.json#q_009"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "t_half = ln2/lambda equals ln2 times tau, where tau = 1/lambda",
+    "lhs": "log(2)/lam",
+    "rhs": "log(2)*(1/lam)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "ln 2 is about 0.693",
+    "lhs": "log(2)",
+    "rhs": "Float(0.693)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.001
+   },
+   {
+    "claim_en": "The wrong version t_half = 1/lambda is not equal to ln2/lambda",
+    "lhs": "1/lam",
+    "rhs": "log(2)/lam",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "0.693/0.0693 = 10 days",
+    "lhs": "Float(0.693)/Float(0.0693)",
+    "rhs": "Integer(10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.001
+   },
+   {
+    "claim_en": "tau = 1/0.0693 is about 14.4 days",
+    "lhs": "1/Float(0.0693)",
+    "rhs": "Float(14.4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.05
+   },
+   {
+    "claim_en": "The wrong value 14.4 is not the half-life 10",
+    "lhs": "1/Float(0.0693)",
+    "rhs": "log(2)/Float(0.0693)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0.5
+   },
+   {
+    "claim_en": "At t = tau, about 37 % remains: exp(-1) is about 0.37",
+    "lhs": "exp(-1)",
+    "rhs": "Float(0.37)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005
+   },
+   {
+    "claim_en": "At t = t_half, 50 % remains: exp(-ln2) = 1/2",
+    "lhs": "exp(-log(2))",
+    "rhs": "Rational(1,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 78,
+  "est_seconds": 34,
+  "declared_seconds": 41,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "t_half = ln2/lambda equals ln2 times tau, where tau = 1/lambda",
+    "lhs": "log(2)/lam",
+    "rhs": "log(2)*(1/lam)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "log(2)/lam",
+     "rhs": "log(2)/lam"
+    }
+   },
+   {
+    "claim_en": "ln 2 is about 0.693",
+    "lhs": "log(2)",
+    "rhs": "Float(0.693)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.001,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.001 (|diff| = 0.000147)",
+     "lhs": "log(2)",
+     "rhs": "0.693000000000000"
+    }
+   },
+   {
+    "claim_en": "The wrong version t_half = 1/lambda is not equal to ln2/lambda",
+    "lhs": "1/lam",
+    "rhs": "log(2)/lam",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "1/lam",
+     "rhs": "log(2)/lam"
+    }
+   },
+   {
+    "claim_en": "0.693/0.0693 = 10 days",
+    "lhs": "Float(0.693)/Float(0.0693)",
+    "rhs": "Integer(10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.001,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.001 (|diff| = 0)",
+     "lhs": "10.0000000000000",
+     "rhs": "10"
+    }
+   },
+   {
+    "claim_en": "tau = 1/0.0693 is about 14.4 days",
+    "lhs": "1/Float(0.0693)",
+    "rhs": "Float(14.4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.05,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.05 (|diff| = 0.03)",
+     "lhs": "14.4300144300144",
+     "rhs": "14.4000000000000"
+    }
+   },
+   {
+    "claim_en": "The wrong value 14.4 is not the half-life 10",
+    "lhs": "1/Float(0.0693)",
+    "rhs": "log(2)/Float(0.0693)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0.5,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.5 (|diff| = 4.43)",
+     "lhs": "14.4300144300144",
+     "rhs": "14.4300144300144*log(2)"
+    }
+   },
+   {
+    "claim_en": "At t = tau, about 37 % remains: exp(-1) is about 0.37",
+    "lhs": "exp(-1)",
+    "rhs": "Float(0.37)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.005 (|diff| = 0.00212)",
+     "lhs": "exp(-1)",
+     "rhs": "0.370000000000000"
+    }
+   },
+   {
+    "claim_en": "At t = t_half, 50 % remains: exp(-ln2) = 1/2",
+    "lhs": "exp(-log(2))",
+    "rhs": "Rational(1,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/2",
+     "rhs": "1/2"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3169,
+  "output_tokens": 8197,
+  "output_tokens_details": {
+   "thinking_tokens": 5057
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.044806,
+ "batch_price": true,
+ "fails": []
+}

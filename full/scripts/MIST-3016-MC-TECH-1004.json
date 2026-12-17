@@ -1,0 +1,301 @@
+{
+ "id": "MIST-3016-MC-TECH-1004",
+ "job": {
+  "id": "MIST-3016-MC-TECH-1004",
+  "kind": "mistake",
+  "subject": "tech",
+  "batch": "tm/civ_ch05",
+  "module": "3016",
+  "chapter": "chapter_05",
+  "also_modules": [],
+  "misconception": "MC-TECH-1004",
+  "quiz_options_using_it": 8,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: علاقة σ̄st لحالة تشققات أخرى",
+   "en": "Common mistake: using the σ̄st formula of another cracking case"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\frac{2}{3} f_e"
+    },
+    {
+     "name": "to",
+     "value": "\\frac{1}{2} f_e"
+    },
+    {
+     "name": "accent",
+     "value": "\\frac{1}{2} f_e"
+    }
+   ],
+   "voice_ar": "اِنْتَبِهُوا، حَالَةُ التَّشَقُّقَاتِ تُغَيِّرُ العَلَاقَةَ!",
+   "voice_en": "Watch out, the cracking case changes the formula!",
+   "caption_ar": "الحالة تغيّر العلاقة",
+   "caption_en": "The case changes the formula",
+   "source_ids": [
+    "tm/brain/misconceptions/tech.json#MC-TECH-1004",
+    "tm/brain/civ_ch05.json#skill_cards/T-CIV-05-01"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "اقرأوا || حالة التشققات || ثم اختاروا العلاقة"
+     },
+     {
+      "name": "accent",
+      "value": "حالة التشققات"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "خَطَأٌ كَلَاسِيكِيٌّ: اِسْتِعْمَالُ عَلَاقَةِ حَالَةٍ أُخْرَى. لِنَقْرَأْ حَالَةَ التَّشَقُّقَاتِ أَوَّلًا.",
+    "voice_en": "A classic mistake: using the formula of another case. Let's read the cracking case first.",
+    "caption_ar": "اقرأوا الحالة أولا",
+    "caption_en": "Read the case first",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-1004",
+     "tm/brain/civ_ch05.json#skill_cards/T-CIV-05-01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "ضارة جدا: 2/3 fe"
+     },
+     {
+      "name": "right",
+      "value": "ضارة جدا: 1/2 fe"
+     },
+     {
+      "name": "cross_out",
+      "value": "2/3 fe"
+     },
+     {
+      "name": "fix",
+      "value": "1/2 fe"
+     }
+    ],
+    "voice_ar": "فِي حَالَةٍ ضَارَّةٍ جِدًّا، لَا نَأْخُذُ ثُلُثَيْنِ إِفْ إِي. نَأْخُذُ نِصْفَ إِفْ إِي.",
+    "voice_en": "In the very harmful case, we do not take 2/3 fe. We take 1/2 fe.",
+    "caption_ar": "ضارة جدا: نصف fe",
+    "caption_en": "Very harmful: half of fe",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-1004"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\min\\{\\frac{1}{2}\\times 400 ; 90\\sqrt{1.6\\times 2.4}\\}"
+     },
+     {
+      "name": "to",
+      "value": "\\min\\{200 ; 176.36\\}"
+     },
+     {
+      "name": "accent",
+      "value": "176.36"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: تَشَقُّقَاتٌ ضَارَّةٌ جِدًّا، وَإِفْ إِي أَرْبَعُمِائَةٍ. نُقَارِنُ مِائَتَيْنِ مَعَ مِئَةٍ وَسِتَّةٍ وَسَبْعِينَ فَاصِل سِتَّةٍ وَثَلَاثِينَ.",
+    "voice_en": "Example: very harmful cracking, fe is 400. We compare 200 with 176.36.",
+    "caption_ar": "نقارن القيمتين",
+    "caption_en": "We compare the two values",
+    "source_ids": [
+     "tm/brain/civ_ch05.json#skill_cards/T-CIV-05-01",
+     "tm/out/3016/chapter_05/extras.json#q_a06"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "نأخذ الأصغر || 176.36 MPa"
+     },
+     {
+      "name": "accent",
+      "value": "176.36 MPa"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "نَأْخُذُ الأَصْغَرَ: مِئَةٌ وَسِتَّةٌ وَسَبْعُونَ فَاصِل سِتَّةٌ وَثَلَاثُونَ مِيغَا بَاسْكَال.",
+    "voice_en": "We take the smaller one: 176.36 MPa.",
+    "caption_ar": "الجواب هو الأصغر",
+    "caption_en": "The answer is the smaller one",
+    "source_ids": [
+     "tm/out/3016/chapter_05/extras.json#q_a06",
+     "tm/brain/civ_ch05.json#skill_cards/T-CIV-05-01"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "وَتَابِعُوا فْهِمْتْ لِمَزِيدٍ مِنَ الأَخْطَاءِ الكَلَاسِيكِيَّةِ.",
+   "voice_en": "And follow Fhemt for more classic mistakes.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/misconceptions/tech.json#MC-TECH-1004",
+   "tm/brain/civ_ch05.json#skill_cards/T-CIV-05-01",
+   "tm/out/3016/chapter_05/extras.json#q_a06"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Very harmful: 1/2 of fe = 400 gives 200",
+    "lhs": "Rational(1,2)*400",
+    "rhs": "200",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2/3 fe is NOT the same as 1/2 fe (for fe = 400)",
+    "lhs": "Rational(2,3)*400",
+    "rhs": "Rational(1,2)*400",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "90*sqrt(1.6*2.4) is about 176.36",
+    "lhs": "90*sqrt(Float(1.6)*Float(2.4))",
+    "rhs": "176.36",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 60,
+  "est_seconds": 26,
+  "declared_seconds": 34,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Very harmful: 1/2 of fe = 400 gives 200",
+    "lhs": "Rational(1,2)*400",
+    "rhs": "200",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "200",
+     "rhs": "200"
+    }
+   },
+   {
+    "claim_en": "2/3 fe is NOT the same as 1/2 fe (for fe = 400)",
+    "lhs": "Rational(2,3)*400",
+    "rhs": "Rational(1,2)*400",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 66.7)",
+     "lhs": "800/3",
+     "rhs": "200"
+    }
+   },
+   {
+    "claim_en": "90*sqrt(1.6*2.4) is about 176.36",
+    "lhs": "90*sqrt(Float(1.6)*Float(2.4))",
+    "rhs": "176.36",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.005 (|diff| = 0.00326)",
+     "lhs": "176.363261480389",
+     "rhs": "176.360000000000"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2968,
+  "output_tokens": 5669,
+  "output_tokens_details": {
+   "thinking_tokens": 3291
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.031965,
+ "batch_price": true
+}

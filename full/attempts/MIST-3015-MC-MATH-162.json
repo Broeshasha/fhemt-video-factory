@@ -1,0 +1,392 @@
+{
+ "id": "MIST-3015-MC-MATH-162",
+ "job": {
+  "id": "MIST-3015-MC-MATH-162",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "tm/tm_ch05",
+  "module": "3015",
+  "chapter": "chapter_05",
+  "also_modules": [],
+  "misconception": "MC-MATH-162",
+  "quiz_options_using_it": 17,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: تحويل المتباينات",
+   "en": "Common mistake: transforming inequalities"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "-2 \\le v_n < 0"
+    },
+    {
+     "name": "to",
+     "value": "0 < v_n^2 \\le 4"
+    },
+    {
+     "name": "accent",
+     "value": "v_n^2"
+    }
+   ],
+   "voice_ar": "هَلْ يَبْقَى التَّرْتِيبُ عِنْدَ تَرْبِيعِ الأَعْدَادِ السَّالِبَةِ؟",
+   "voice_en": "Does the order stay when we square negative numbers?",
+   "caption_ar": "هل يبقى الترتيب عند التربيع؟",
+   "caption_en": "Does the order stay when squaring?",
+   "source_ids": [
+    "tm/out/3015/chapter_05/extras.json#q_016",
+    "tm/brain/misconceptions/math.json#MC-MATH-162"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "الجمع || الجذر || الضرب في موجب || الترتيب يبقى"
+     },
+     {
+      "name": "accent",
+      "value": "الترتيب يبقى"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "الْقَاعِدَةُ: طَبِّقُوا كُلَّ عَمَلِيَّةٍ عَلَى كُلِّ الأَطْرَافِ. الجَمْعُ وَالجَذْرُ وَالضَّرْبُ فِي مُوجَبٍ تَحْفَظُ التَّرْتِيبَ.",
+    "voice_en": "The rule: apply every operation to every side. Adding, the root and multiplying by a positive keep the order.",
+    "caption_ar": "كل عملية على كل الأطراف",
+    "caption_en": "Every operation on every side",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-162"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "−2 ≤ vₙ < 0 ⇒ vₙ² ∈ [−4;0["
+     },
+     {
+      "name": "right",
+      "value": "−2 ≤ vₙ < 0 ⇒ vₙ² ∈ ]0;4]"
+     },
+     {
+      "name": "cross_out",
+      "value": "[−4;0["
+     },
+     {
+      "name": "fix",
+      "value": "]0;4]"
+     }
+    ],
+    "voice_ar": "خَطَأٌ كَلَاسِيكِيٌّ: المُرَبَّعُ بَيْنَ سَالِبِ أَرْبَعَةٍ وَصِفْرٍ. الصَّحِيحُ: التَّرْبِيعُ يَقْلِبُ التَّرْتِيبَ، فَهُوَ بَيْنَ صِفْرٍ وَأَرْبَعَةٍ.",
+    "voice_en": "A classic mistake: the square is between minus four and zero. Correct: squaring reverses the order, so it is between zero and four.",
+    "caption_ar": "تربيع السوالب يقلب الترتيب",
+    "caption_en": "Squaring negatives reverses the order",
+    "source_ids": [
+     "tm/out/3015/chapter_05/extras.json#q_016",
+     "tm/brain/misconceptions/math.json#MC-MATH-162"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "0 < u_n < 3"
+     },
+     {
+      "name": "to",
+      "value": "\\sqrt{6} < u_{n+1} < 3"
+     },
+     {
+      "name": "accent",
+      "value": "\\sqrt{6}"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: نَجْمَعُ سِتَّةً إِلَى كُلِّ الأَطْرَافِ، ثُمَّ نَأْخُذُ الجَذْرَ. فَيَبْقَى التَّرْتِيبُ: جَذْرُ سِتَّةٍ أَصْغَرُ مِنْ ثَلَاثَةٍ.",
+    "voice_en": "Example: we add six to every side, then take the root. The order stays: root of six is less than three.",
+    "caption_ar": "نجمع 6 ثم نأخذ الجذر",
+    "caption_en": "Add 6, then take the root",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-03"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "الضرب في سالب || يقلب الترتيب"
+     },
+     {
+      "name": "accent",
+      "value": "يقلب الترتيب"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: الضَّرْبُ فِي سَالِبٍ يَقْلِبُ التَّرْتِيبَ أَيْضًا. ابْدَؤُوا بِالتَّحَقُّقِ، ثُمَّ طَبِّقُوا العَمَلِيَّاتِ نَفْسَهَا عَلَى كُلِّ الأَطْرَافِ.",
+    "voice_en": "Remember: multiplying by a negative also reverses the order. Start with the initial check, then apply the same operations to every side.",
+    "caption_ar": "الضرب في سالب يقلب الترتيب",
+    "caption_en": "Multiplying by a negative reverses the order",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-162",
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-03"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا لمزيد من الأخطاء الشائعة"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِلْمَزِيدِ مِنَ الأَخْطَاءِ الشَّائِعَةِ.",
+   "voice_en": "Follow Fhemt for more common mistakes.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/misconceptions/math.json#MC-MATH-162",
+   "tm/brain/tm_ch05.json#skill_cards/M-SEQ-03",
+   "tm/out/3015/chapter_05/extras.json#q_016",
+   "tm/out/3015/chapter_05/source.json#chapter.title"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The square of -2 is 4 (upper bound of the squared interval)",
+    "lhs": "Integer(-2)**2",
+    "rhs": "Integer(4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong version: the square of -2 is -4 must be false",
+    "lhs": "Integer(-2)**2",
+    "rhs": "Integer(-4)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Adding 6 to 0 gives 6",
+    "lhs": "Integer(0)+6",
+    "rhs": "Integer(6)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Adding 6 to 3 gives 9",
+    "lhs": "Integer(3)+6",
+    "rhs": "Integer(9)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The square root of 9 is 3",
+    "lhs": "sqrt(9)",
+    "rhs": "Integer(3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The square of sqrt(6) is 6",
+    "lhs": "sqrt(6)**2",
+    "rhs": "Integer(6)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "sqrt(6) is not equal to 3 (it is strictly less than 3)",
+    "lhs": "sqrt(6)",
+    "rhs": "Integer(3)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count for M-SEQ-03 (13 scored questions) was left out to keep the video short."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 74,
+  "est_seconds": 32,
+  "declared_seconds": 38,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The square of -2 is 4 (upper bound of the squared interval)",
+    "lhs": "Integer(-2)**2",
+    "rhs": "Integer(4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4",
+     "rhs": "4"
+    }
+   },
+   {
+    "claim_en": "The wrong version: the square of -2 is -4 must be false",
+    "lhs": "Integer(-2)**2",
+    "rhs": "Integer(-4)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 8)",
+     "lhs": "4",
+     "rhs": "-4"
+    }
+   },
+   {
+    "claim_en": "Adding 6 to 0 gives 6",
+    "lhs": "Integer(0)+6",
+    "rhs": "Integer(6)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "6",
+     "rhs": "6"
+    }
+   },
+   {
+    "claim_en": "Adding 6 to 3 gives 9",
+    "lhs": "Integer(3)+6",
+    "rhs": "Integer(9)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "9",
+     "rhs": "9"
+    }
+   },
+   {
+    "claim_en": "The square root of 9 is 3",
+    "lhs": "sqrt(9)",
+    "rhs": "Integer(3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3",
+     "rhs": "3"
+    }
+   },
+   {
+    "claim_en": "The square of sqrt(6) is 6",
+    "lhs": "sqrt(6)**2",
+    "rhs": "Integer(6)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "6",
+     "rhs": "6"
+    }
+   },
+   {
+    "claim_en": "sqrt(6) is not equal to 3 (it is strictly less than 3)",
+    "lhs": "sqrt(6)",
+    "rhs": "Integer(3)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0.551)",
+     "lhs": "sqrt(6)",
+     "rhs": "3"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2996,
+  "output_tokens": 10053,
+  "output_tokens_details": {
+   "thinking_tokens": 7202
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.053913,
+ "batch_price": true,
+ "fails": []
+}

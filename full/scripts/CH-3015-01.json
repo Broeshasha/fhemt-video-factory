@@ -1,0 +1,449 @@
+{
+ "id": "CH-3015-01",
+ "job": {
+  "id": "CH-3015-01",
+  "kind": "chapter",
+  "subject": "math",
+  "batch": "tm/tm_ch01",
+  "module": "3015",
+  "chapter": "chapter_01",
+  "also_modules": [],
+  "example_skill": "M-DER-02",
+  "styles": [
+   "math_motion",
+   "big_numbers",
+   "kinetic"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   120
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "الاستمرارية والاشتقاق",
+   "en": "Continuity & derivatives"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "big_numbers",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\lim_{h \\to 0} \\frac{f(a+h)-f(a)}{h}"
+    },
+    {
+     "name": "to",
+     "value": "f'(a)"
+    },
+    {
+     "name": "accent",
+     "value": "f'(a)"
+    }
+   ],
+   "voice_ar": "كَيْفَ يَصِيرُ هَذَا الكَسْرُ عَدَدًا مُشْتَقًّا؟ لِنَرَ الفَصْلَ فِي دَقَائِقَ.",
+   "voice_en": "How does this fraction become a derivative number? Let's see the chapter in a few minutes.",
+   "caption_ar": "العدد المشتق",
+   "caption_en": "The derivative number",
+   "source_ids": [
+    "tm/brain/tm_ch01.json#skill_cards/M-DER-01"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "الاستمرارية || النهاية = القيمة"
+     },
+     {
+      "name": "accent",
+      "value": "النهاية = القيمة"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "الدَّالَّةُ مُسْتَمِرَّةٌ عِنْدَ أَ إِذَا كَانَتْ نِهَايَتُهَا عِنْدَ أَ تُسَاوِي قِيمَتَهَا فِي أَ.",
+    "voice_en": "A function is continuous at a when its limit at a equals its value at a.",
+    "caption_ar": "النهاية = القيمة",
+    "caption_en": "Limit = value",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-CONT-01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3015/chapter_01/svg/fig_05_ivt.svg"
+     },
+     {
+      "name": "labels",
+      "value": "f(a) || k || f(b)"
+     },
+     {
+      "name": "accent_label",
+      "value": "k"
+     }
+    ],
+    "voice_ar": "مَبْرَهَنَةُ القِيَمِ المُتَوَسِّطَةِ: إِذَا اسْتَمَرَّتِ الدَّالَّةُ عَلَى مَجَالٍ، أَخَذَتْ كُلَّ قِيمَةٍ بَيْنَ قِيمَتَيْ طَرَفَيْهِ.",
+    "voice_en": "Intermediate value theorem: if a function is continuous on an interval, it takes every value between the values at its ends.",
+    "caption_ar": "مبرهنة القيم المتوسطة",
+    "caption_en": "Intermediate value theorem",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-CONT-02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "تقبل الاشتقاق || نهاية حقيقية || لا تنس u'"
+     },
+     {
+      "name": "accent",
+      "value": "نهاية حقيقية"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "تَقْبَلُ الدَّالَّةُ الِاشْتِقَاقَ إِذَا كَانَتْ نِهَايَةُ الكَسْرِ عَدَدًا حَقِيقِيًّا. وَفِي الدَّالَّةِ المُرَكَّبَةِ: لَا تَنْسَوْا مُشْتَقَّ الدَّاخِلِ!",
+    "voice_en": "A function is differentiable if the limit of the fraction is a real number. And for a composite function: don't forget the derivative of the inside!",
+    "caption_ar": "نهاية حقيقية، ولا تنس u'",
+    "caption_en": "A real limit, and don't forget u'",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-01",
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-04"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f(x) = 1 + \\frac{2\\ln x}{x}"
+     },
+     {
+      "name": "to",
+      "value": "f'(x) = \\frac{2(1-\\ln x)}{x^{2}}"
+     },
+     {
+      "name": "accent",
+      "value": "2(1-\\ln x)"
+     }
+    ],
+    "voice_ar": "إِفْ إِكْس يُسَاوِي وَاحِدًا زَائِدَ اثْنَيْنِ لُوغَارِيتْم إِكْس عَلَى إِكْس. وَمُشْتَقُّهَا اثْنَانِ فِي وَاحِدٍ نَاقِصِ لُوغَارِيتْم إِكْس، عَلَى إِكْس تَرْبِيع.",
+    "voice_en": "f(x) = 1 + 2 ln x / x. Its derivative is 2(1 − ln x) over x squared.",
+    "caption_ar": "مثال: مشتق الدالة",
+    "caption_en": "Example: the derivative",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-02"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "y + 1 = 2x"
+     },
+     {
+      "name": "term",
+      "value": "+1"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "y = 2x - 1"
+     }
+    ],
+    "voice_ar": "عِنْدَ الفَاصِلَةِ وَاحِدٍ: إِفْ وَاحِدٍ يُسَاوِي وَاحِدًا، وَإِفْ بْرِيم وَاحِدٍ يُسَاوِي اثْنَيْنِ. إِذَنِ المُمَاسُّ: إِيغْرِيك يُسَاوِي اثْنَيْنِ إِكْس نَاقِصَ وَاحِدٍ.",
+    "voice_en": "At abscissa 1: f(1) = 1 and f′(1) = 2. So the tangent is y = 2x − 1.",
+    "caption_ar": "المماس: y = 2x − 1",
+    "caption_en": "Tangent: y = 2x − 1",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.graph_draw",
+    "params": [
+     {
+      "name": "curve",
+      "value": "x^{3}"
+     },
+     {
+      "name": "x_min",
+      "value": "-2"
+     },
+     {
+      "name": "x_max",
+      "value": "2"
+     },
+     {
+      "name": "marks",
+      "value": "f'(0) = 0"
+     },
+     {
+      "name": "accent",
+      "value": "انعدام المشتق لا يكفي"
+     }
+    ],
+    "voice_ar": "إِشَارَةُ المُشْتَقِّ تُحَدِّدُ اتِّجَاهَ التَّغَيُّرِ. لَكِنَّ انْعِدَامَهُ وَحْدَهُ لَا يَكْفِي، كَمَا فِي إِكْس مُكَعَّب عِنْدَ صِفْرٍ.",
+    "voice_en": "The sign of the derivative gives the direction of variation. But a zero derivative alone is not enough, as with x cubed at zero.",
+    "caption_ar": "انعدام المشتق لا يكفي",
+    "caption_en": "A zero derivative is not enough",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-06"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "big_numbers.growing_bars",
+    "params": [
+     {
+      "name": "bars",
+      "value": "المماس=27 || القيم المتوسطة=15"
+     }
+    ],
+    "voice_ar": "أَسْئِلَةٌ مُنَقَّطَةٌ فِي فَهْرَسِنَا لِلْبَكَالُورْيَا، مِنْ أَلْفَيْنِ وَثَمَانِيَةَ عَشَرَ إِلَى أَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ: المُمَاسُّ سَبْعَةٌ وَعِشْرُونَ، وَالقِيَمُ المُتَوَسِّطَةُ خَمْسَةَ عَشَرَ.",
+    "voice_en": "Scored questions in our index of bac papers, 2018-2026: tangent 27, intermediate values 15.",
+    "caption_ar": "أسئلة مُنقّطة، 2018-2026",
+    "caption_en": "Scored questions, 2018-2026",
+    "source_ids": [
+     "tm/brain/math/bac_steps.json#3015/count/M-DER-02",
+     "tm/brain/math/bac_steps.json#3015/count/M-CONT-02"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ، وَخُطْوَةً بِخُطْوَةٍ سَنَفْهَمُ مَعًا.",
+   "voice_en": "Follow Fhemt, and step by step we will understand together.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3015/chapter_01/source.json#chapter.title",
+   "tm/brain/tm_ch01.json#skill_cards/M-CONT-01",
+   "tm/brain/tm_ch01.json#skill_cards/M-CONT-02",
+   "tm/brain/tm_ch01.json#skill_cards/M-DER-01",
+   "tm/brain/tm_ch01.json#skill_cards/M-DER-02",
+   "tm/brain/tm_ch01.json#skill_cards/M-DER-04",
+   "tm/brain/tm_ch01.json#skill_cards/M-DER-06",
+   "tm/brain/math/bac_steps.json#3015/count/M-DER-02",
+   "tm/brain/math/bac_steps.json#3015/count/M-CONT-02"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Derivative of f(x) = 1 + 2 ln x / x equals 2(1 - ln x)/x^2",
+    "lhs": "diff(1 + 2*log(x)/x, x)",
+    "rhs": "2*(1 - log(x))/x**2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "f(1) = 1 for f(x) = 1 + 2 ln x / x",
+    "lhs": "1 + 2*log(1)/1",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "f'(1) = 2 for f'(x) = 2(1 - ln x)/x^2",
+    "lhs": "2*(1 - log(1))/1**2",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Tangent y = f'(1)(x-1) + f(1) = 2(x-1) + 1 simplifies to 2x - 1",
+    "lhs": "2*(x - 1) + 1",
+    "rhs": "2*x - 1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Moving +1 across the equals sign: y + 1 = 2x gives y = 2x - 1",
+    "lhs": "(2*x - 1) + 1",
+    "rhs": "2*x",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "For x^3 the derivative is 0 at 0 (yet there is no extremum there)",
+    "lhs": "limit(diff(x**3, x), x, 0)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "Skills M-DER-05 (successive derivatives), M-DER-07 (inflection point) and M-DER-08 (solving y' = f(x)) are not covered in this video (key ideas only, duration).",
+   "The derivative-quotient scene and the composite-derivative reminder are short summaries of the skill cards; the product and quotient rules are not shown.",
+   "Counts for M-DER-03 (10 questions) and the other skills are not shown, only tangent (27) and intermediate values (15), both for 2018-2026."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 135,
+  "est_seconds": 59,
+  "declared_seconds": 65,
+  "styles_used": [
+   "big_numbers",
+   "kinetic",
+   "math_motion"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Derivative of f(x) = 1 + 2 ln x / x equals 2(1 - ln x)/x^2",
+    "lhs": "diff(1 + 2*log(x)/x, x)",
+    "rhs": "2*(1 - log(x))/x**2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-2*log(x)/x**2 + 2/x**2",
+     "rhs": "(2 - 2*log(x))/x**2"
+    }
+   },
+   {
+    "claim_en": "f(1) = 1 for f(x) = 1 + 2 ln x / x",
+    "lhs": "1 + 2*log(1)/1",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "f'(1) = 2 for f'(x) = 2(1 - ln x)/x^2",
+    "lhs": "2*(1 - log(1))/1**2",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "Tangent y = f'(1)(x-1) + f(1) = 2(x-1) + 1 simplifies to 2x - 1",
+    "lhs": "2*(x - 1) + 1",
+    "rhs": "2*x - 1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*x - 1",
+     "rhs": "2*x - 1"
+    }
+   },
+   {
+    "claim_en": "Moving +1 across the equals sign: y + 1 = 2x gives y = 2x - 1",
+    "lhs": "(2*x - 1) + 1",
+    "rhs": "2*x",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*x",
+     "rhs": "2*x"
+    }
+   },
+   {
+    "claim_en": "For x^3 the derivative is 0 at 0 (yet there is no extremum there)",
+    "lhs": "limit(diff(x**3, x), x, 0)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 8684,
+  "output_tokens": 24446,
+  "output_tokens_details": {
+   "thinking_tokens": 20198
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.131566,
+ "batch_price": true
+}

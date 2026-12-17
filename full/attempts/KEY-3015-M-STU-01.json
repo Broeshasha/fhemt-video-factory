@@ -1,0 +1,621 @@
+{
+ "id": "KEY-3015-M-STU-01",
+ "job": {
+  "id": "KEY-3015-M-STU-01",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch04",
+  "module": "3015",
+  "chapter": "chapter_04",
+  "also_modules": [],
+  "skill": "M-STU-01",
+  "bac_count": 0,
+  "styles": [
+   "wrong_right",
+   "kinetic",
+   "math_motion"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "الدوال القوى: الجذر أولا ثم القوة",
+   "en": "Power functions: root first, then power"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "wrong_right",
+   "kinetic",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "$8^{2/3} = 8 \\times \\frac{2}{3}$"
+    },
+    {
+     "name": "right",
+     "value": "$8^{2/3} = (\\sqrt[3]{8})^{2} = 4$"
+    },
+    {
+     "name": "cross_out",
+     "value": "8 \\times \\frac{2}{3}"
+    },
+    {
+     "name": "fix",
+     "value": "(\\sqrt[3]{8})^{2} = 4"
+    }
+   ],
+   "voice_ar": "ثَمَانِيَةٌ أُسُّ ثُلُثَيْنِ: هَلْ هِيَ ثَمَانِيَةٌ ضَرْبَ ثُلُثَيْنِ؟ لَا! لِنَفْهَمِ السَّبَبَ.",
+   "voice_en": "Eight to the power two thirds: is it eight times two thirds? No! Let's understand why.",
+   "caption_ar": "هل هي 8 × 2/3؟ لا!",
+   "caption_en": "Is it 8 × 2/3? No!",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-125",
+    "tm/brain/tm_ch04.json#skill_cards/M-STU-01"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "الجذر أولا || ثم القوة"
+     },
+     {
+      "name": "accent",
+      "value": "الجذر أولا"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا هَذِهِ القَاعِدَةَ البَسِيطَةَ: عِنْدَمَا يَكُونُ الأُسُّ كَسْرًا، نَأْخُذُ الجَذْرَ أَوَّلًا، ثُمَّ القُوَّةَ.",
+    "voice_en": "Remember this simple rule: when the exponent is a fraction, we take the root first, then the power.",
+    "caption_ar": "الجذر أولا ثم القوة",
+    "caption_en": "Root first, then power",
+    "source_ids": [
+     "tm/brain/tm_ch04.json#skill_cards/M-STU-01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "a^{p/q}"
+     },
+     {
+      "name": "to",
+      "value": "(\\sqrt[q]{a})^{p}"
+     },
+     {
+      "name": "accent",
+      "value": "\\sqrt[q]{a}"
+     }
+    ],
+    "voice_ar": "لِنَكْتُبْهَا بِالرُّمُوزِ، مَعَ أَسَاسٍ مُوجَبٍ: الأُسُّ كَسْرٌ، مَقَامُهُ رُتْبَةُ الجَذْرِ، وَبَسْطُهُ القُوَّةُ.",
+    "voice_en": "Let's write it in symbols, with a positive base: the exponent is a fraction, its denominator is the root order, its numerator is the power.",
+    "caption_ar": "بالرموز، من أجل a > 0",
+    "caption_en": "In symbols, for a > 0",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-125",
+     "tm/brain/tm_ch04.json#skill_cards/M-STU-01"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "مثال || احسب خطوة بخطوة"
+     },
+     {
+      "name": "accent",
+      "value": "مثال"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "الآنَ مِثَالٌ: نَحْسُبُ ثَمَانِيَةً أُسَّ ثُلُثَيْنِ، ثُمَّ مُشْتَقَّةَ الدَّالَّةِ إِكْس أُسِّ ثُلُثٍ عِنْدَ ثَمَانِيَةٍ.",
+    "voice_en": "Now an example: we compute eight to the power two thirds, then the derivative of x to the power one third at eight.",
+    "caption_ar": "مثال: خطوة بخطوة",
+    "caption_en": "Example: step by step",
+    "source_ids": [
+     "tm/brain/tm_ch04.json#skill_cards/M-STU-01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "8^{2/3}"
+     },
+     {
+      "name": "to",
+      "value": "(\\sqrt[3]{8})^{2}"
+     },
+     {
+      "name": "accent",
+      "value": "\\sqrt[3]{8}"
+     }
+    ],
+    "voice_ar": "الخُطْوَةُ الأُولَى: ثَمَانِيَةٌ أُسُّ ثُلُثَيْنِ تَعْنِي الجَذْرَ التَّكْعِيبِيَّ لِثَمَانِيَةٍ، ثُمَّ نُرَبِّعُ النَّاتِجَ.",
+    "voice_en": "Step one: eight to the power two thirds means the cube root of eight, then we square the result.",
+    "caption_ar": "الجذر التكعيبي ثم التربيع",
+    "caption_en": "Cube root, then square",
+    "source_ids": [
+     "tm/brain/tm_ch04.json#skill_cards/M-STU-01"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "جذر 8 التكعيبي هو 2 || 2² = 4"
+     },
+     {
+      "name": "accent",
+      "value": "2² = 4"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "الجَذْرُ التَّكْعِيبِيُّ لِثَمَانِيَةٍ هُوَ اثْنَانِ، وَاثْنَانِ تَرْبِيعٌ يُسَاوِي أَرْبَعَةً. إِذَنِ الجَوَابُ الأَوَّلُ أَرْبَعَةٌ.",
+    "voice_en": "The cube root of eight is two, and two squared equals four. So the first answer is four.",
+    "caption_ar": "2² = 4",
+    "caption_en": "2² = 4",
+    "source_ids": [
+     "tm/brain/tm_ch04.json#skill_cards/M-STU-01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f(x) = x^{1/3}"
+     },
+     {
+      "name": "to",
+      "value": "f'(x) = \\frac{1}{3}x^{-2/3}"
+     },
+     {
+      "name": "accent",
+      "value": "x^{-2/3}"
+     }
+    ],
+    "voice_ar": "الآنَ المُشْتَقَّةُ: إِفْ بْرِيم إِكْس تُسَاوِي ثُلُثًا ضَرْبَ إِكْس أُسِّ نَاقِصِ ثُلُثَيْنِ.",
+    "voice_en": "Now the derivative: f prime of x equals one third times x to the power minus two thirds.",
+    "caption_ar": "نشتق الدالة القوى",
+    "caption_en": "We differentiate the power function",
+    "source_ids": [
+     "tm/brain/tm_ch04.json#skill_cards/M-STU-01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "f'(8) = \\frac{1}{3} \\times 8^{-2/3}"
+     },
+     {
+      "name": "term",
+      "value": "8^{-2/3}"
+     },
+     {
+      "name": "direction",
+      "value": "down"
+     },
+     {
+      "name": "result",
+      "value": "\\frac{1}{4}"
+     }
+    ],
+    "voice_ar": "نُعَوِّضُ إِكْس بِثَمَانِيَةٍ: ثَمَانِيَةٌ أُسُّ نَاقِصِ ثُلُثَيْنِ تُسَاوِي رُبْعًا، لِأَنَّ الأُسَّ السَّالِبَ يَقْلِبُ النَّتِيجَةَ.",
+    "voice_en": "We replace x by eight: eight to the power minus two thirds equals one quarter, because a negative exponent inverts the result.",
+    "caption_ar": "8^{-2/3} = 1/4",
+    "caption_en": "8^{-2/3} = 1/4",
+    "source_ids": [
+     "tm/brain/tm_ch04.json#skill_cards/M-STU-01",
+     "tm/brain/misconceptions/math.json#MC-MATH-126"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "الجواب || الأول: 4 || الثاني: 1/12"
+     },
+     {
+      "name": "accent",
+      "value": "الثاني: 1/12"
+     },
+     {
+      "name": "rhythm",
+      "value": "fast"
+     }
+    ],
+    "voice_ar": "النَّتِيجَةُ: ثَمَانِيَةٌ أُسُّ ثُلُثَيْنِ تُسَاوِي أَرْبَعَةً، وَإِفْ بْرِيم ثَمَانِيَةٍ تُسَاوِي وَاحِدًا عَلَى اثْنَيْ عَشَرَ.",
+    "voice_en": "The result: eight to the power two thirds equals four, and f prime of eight equals one over twelve.",
+    "caption_ar": "4 و 1/12",
+    "caption_en": "4 and 1/12",
+    "source_ids": [
+     "tm/brain/tm_ch04.json#skill_cards/M-STU-01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "x^{\\alpha}"
+     },
+     {
+      "name": "to",
+      "value": "\\alpha x^{\\alpha-1}"
+     },
+     {
+      "name": "accent",
+      "value": "\\alpha x^{\\alpha-1}"
+     }
+    ],
+    "voice_ar": "وَبِشَكْلٍ عَامٍّ، مُشْتَقَّةُ إِكْس أُسِّ أَلْفَا هِيَ أَلْفَا ضَرْبَ إِكْس أُسِّ أَلْفَا نَاقِصِ وَاحِدٍ.",
+    "voice_en": "In general, the derivative of x to the power alpha is alpha times x to the power alpha minus one.",
+    "caption_ar": "مشتقة الدالة القوى",
+    "caption_en": "Derivative of a power function",
+    "source_ids": [
+     "tm/brain/tm_ch04.json#skill_cards/M-STU-01"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "$a^b = e^{b \\ln a}$ مع $a \\le 0$"
+     },
+     {
+      "name": "right",
+      "value": "$a^b = e^{b \\ln a}$ لما $a > 0$"
+     },
+     {
+      "name": "cross_out",
+      "value": "$a \\le 0$"
+     },
+     {
+      "name": "fix",
+      "value": "$a > 0$"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: الأَسَاسُ السَّالِبُ أَوِ المُنْعَدِمُ. اللُّوغَارِيتْمُ غَيْرُ مُعَرَّفٍ، فَالشَّرْطُ أَ أَكْبَرُ تَمَامًا مِنْ صِفْرٍ.",
+    "voice_en": "A classic trap: a negative or zero base. The logarithm is not defined, so the condition is a greater than zero.",
+    "caption_ar": "الشرط a > 0 ضروري",
+    "caption_en": "The condition a > 0 is required",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-128"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "ثلاثة أسئلة تطبيقية"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا 3 أسئلة",
+   "caption_en": "Try 3 questions",
+   "source_ids": [
+    "tm/brain/tm_ch04.json#skill_cards/M-STU-01"
+   ]
+  },
+  "source_ids": [
+   "tm/out/3015/chapter_04/source.json#chapter.title",
+   "tm/brain/tm_ch04.json#skill_cards/M-STU-01",
+   "tm/brain/misconceptions/math.json#MC-MATH-125",
+   "tm/brain/misconceptions/math.json#MC-MATH-126",
+   "tm/brain/misconceptions/math.json#MC-MATH-128"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Wrong version: 8^(2/3) is NOT 8 times 2/3",
+    "lhs": "8**Rational(2,3)",
+    "rhs": "8*Rational(2,3)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "8^(2/3) = 4",
+    "lhs": "8**Rational(2,3)",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Cube root of 8 is 2",
+    "lhs": "8**Rational(1,3)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(cube root of 8) squared = 4",
+    "lhs": "(8**Rational(1,3))**2",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "a^(p/q) = (q-th root of a)^p for a > 0",
+    "lhs": "a**(p/q)",
+    "rhs": "(a**(1/q))**p",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Derivative of x^(1/3) is (1/3) x^(-2/3)",
+    "lhs": "diff(x**Rational(1,3), x)",
+    "rhs": "Rational(1,3)*x**Rational(-2,3)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "8^(-2/3) = 1/4",
+    "lhs": "8**Rational(-2,3)",
+    "rhs": "Rational(1,4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "f'(8) = (1/3)(1/4) = 1/12",
+    "lhs": "Rational(1,3)*Rational(1,4)",
+    "rhs": "Rational(1,12)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Derivative of x^alpha is alpha x^(alpha-1)",
+    "lhs": "diff(x**alpha, x)",
+    "rhs": "alpha*x**(alpha-1)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "a^b = e^(b ln a) for a > 0",
+    "lhs": "a**b",
+    "rhs": "exp(b*log(a))",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count for this skill is 0 scored questions out of 494 (2018-2026); it was deliberately not mentioned in the video.",
+   "The wording 'denominator is the root order, numerator is the power' is a plain-language reading of a^{p/q} = (q-th root of a)^p, not a literal pack sentence.",
+   "Domain of the general derivative formula (]0;+∞[) and the increasing/decreasing rule by the sign of alpha are in the pack but were left out to keep the video short."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 151,
+  "est_seconds": 66,
+  "declared_seconds": 74,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Wrong version: 8^(2/3) is NOT 8 times 2/3",
+    "lhs": "8**Rational(2,3)",
+    "rhs": "8*Rational(2,3)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 1.33)",
+     "lhs": "4",
+     "rhs": "16/3"
+    }
+   },
+   {
+    "claim_en": "8^(2/3) = 4",
+    "lhs": "8**Rational(2,3)",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4",
+     "rhs": "4"
+    }
+   },
+   {
+    "claim_en": "Cube root of 8 is 2",
+    "lhs": "8**Rational(1,3)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "(cube root of 8) squared = 4",
+    "lhs": "(8**Rational(1,3))**2",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4",
+     "rhs": "4"
+    }
+   },
+   {
+    "claim_en": "a^(p/q) = (q-th root of a)^p for a > 0",
+    "lhs": "a**(p/q)",
+    "rhs": "(a**(1/q))**p",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "a**(p/q)",
+     "rhs": "a**(p/q)"
+    }
+   },
+   {
+    "claim_en": "Derivative of x^(1/3) is (1/3) x^(-2/3)",
+    "lhs": "diff(x**Rational(1,3), x)",
+    "rhs": "Rational(1,3)*x**Rational(-2,3)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/(3*x**(2/3))",
+     "rhs": "1/(3*x**(2/3))"
+    }
+   },
+   {
+    "claim_en": "8^(-2/3) = 1/4",
+    "lhs": "8**Rational(-2,3)",
+    "rhs": "Rational(1,4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/4",
+     "rhs": "1/4"
+    }
+   },
+   {
+    "claim_en": "f'(8) = (1/3)(1/4) = 1/12",
+    "lhs": "Rational(1,3)*Rational(1,4)",
+    "rhs": "Rational(1,12)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/12",
+     "rhs": "1/12"
+    }
+   },
+   {
+    "claim_en": "Derivative of x^alpha is alpha x^(alpha-1)",
+    "lhs": "diff(x**alpha, x)",
+    "rhs": "alpha*x**(alpha-1)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "alpha*x**alpha/x",
+     "rhs": "alpha*x**(alpha - 1)"
+    }
+   },
+   {
+    "claim_en": "a^b = e^(b ln a) for a > 0",
+    "lhs": "a**b",
+    "rhs": "exp(b*log(a))",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "a**b",
+     "rhs": "exp(b*log(a))"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2937,
+  "output_tokens": 14750,
+  "output_tokens_details": {
+   "thinking_tokens": 9403
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.077339,
+ "batch_price": true,
+ "fails": []
+}

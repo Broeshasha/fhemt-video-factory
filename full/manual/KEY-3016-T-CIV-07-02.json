@@ -1,0 +1,319 @@
+{
+ "title": {
+  "ar": "إحداثيات نقطة من السمت والمسافة",
+  "en": "Coordinates of a point from bearing and distance"
+ },
+ "skin": "soft_gradient",
+ "styles": [
+  "whiteboard",
+  "wrong_right",
+  "bac_paper"
+ ],
+ "hook": {
+  "seconds": 3,
+  "template": "whiteboard.marker_highlight",
+  "params": [
+   {
+    "name": "text",
+    "value": "كيف نجد إحداثيات نقطة من سمت ومسافة؟"
+   },
+   {
+    "name": "highlight",
+    "value": "إحداثيات"
+   },
+   {
+    "name": "mark",
+    "value": "underline"
+   }
+  ],
+  "voice_ar": "كَيْفَ نَجِدُ إِحْدَاثِيَّاتِ نُقْطَةٍ مِنْ سَمْتٍ وَمَسَافَةٍ؟",
+  "voice_en": "How do we find the coordinates of a point from a bearing and a distance?",
+  "caption_ar": "كيف نجد إحداثيات نقطة؟",
+  "caption_en": "How do we find a point's coordinates?",
+  "source_ids": [
+   "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-02"
+  ]
+ },
+ "scenes": [
+  {
+   "seconds": 5,
+   "template": "whiteboard.diagram_draw",
+   "params": [
+    {
+     "name": "figure",
+     "value": "tm/out/3016/chapter_07/svg/civ_ch07_bearing.svg"
+    },
+    {
+     "name": "caption",
+     "value": "السمت والمسافة من المحطة"
+    }
+   ],
+   "voice_ar": "نَنْطَلِقُ مِنْ مَحَطَّةٍ مَعْلُومَةٍ، وَنَعْرِفُ السَّمْتَ بِالغْرَادِ وَالمَسَافَةَ إِلَى النُّقْطَةِ.",
+   "voice_en": "We start from a known station, and we know the bearing in grades and the distance to the point.",
+   "caption_ar": "محطة، سمت، مسافة",
+   "caption_en": "Station, bearing, distance",
+   "source_ids": [
+    "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-02"
+   ]
+  },
+  {
+   "seconds": 6,
+   "template": "whiteboard.marker_highlight",
+   "params": [
+    {
+     "name": "text",
+     "value": "$X_B = X_A + L\\sin G$ ، $Y_B = Y_A + L\\cos G$"
+    },
+    {
+     "name": "highlight",
+     "value": "L\\sin G"
+    },
+    {
+     "name": "mark",
+     "value": "box"
+    }
+   ],
+   "voice_ar": "إِكْس مَعَ سِينُوس، وَإِيغْرِيك مَعَ كُوسِينُوس. وَلَا تَنْسَوْا إِضَافَةَ إِكْس أَ وَإِيغْرِيك أَ.",
+   "voice_en": "X goes with sin, and Y goes with cos. And do not forget to add XA and YA.",
+   "caption_ar": "X مع sin وY مع cos",
+   "caption_en": "X with sin, Y with cos",
+   "source_ids": [
+    "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-02"
+   ]
+  },
+  {
+   "seconds": 6,
+   "template": "bac_paper.exam_sheet",
+   "params": [
+    {
+     "name": "header",
+     "value": "مثال محلول"
+    },
+    {
+     "name": "question",
+     "value": "$A(500 ; 300)$ ، السمت 150 gr ، المسافة 80 m. أوجد $B$."
+    }
+   ],
+   "voice_ar": "لِنُطَبِّقْ. المَحَطَّةُ أَ إِحْدَاثِيَّاتُهَا خَمْسُمِائَةٍ وَثَلَاثُمِائَةٍ. السَّمْتُ مِئَةٌ وَخَمْسُونَ غْرَادًا، وَالمَسَافَةُ ثَمَانُونَ مِتْرًا.",
+   "voice_en": "Let's apply it. Station A has coordinates 500 and 300. The bearing is 150 grades and the distance is 80 metres.",
+   "caption_ar": "مثال: أوجد النقطة B",
+   "caption_en": "Example: find point B",
+   "source_ids": [
+    "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-02"
+   ]
+  },
+  {
+   "seconds": 8,
+   "template": "whiteboard.marker_highlight",
+   "params": [
+    {
+     "name": "text",
+     "value": "$X_B = 500 + 80\\sin 150 = 556.57$"
+    },
+    {
+     "name": "highlight",
+     "value": "556.57"
+    },
+    {
+     "name": "mark",
+     "value": "circle"
+    }
+   ],
+   "voice_ar": "إِكْس بِي يُسَاوِي خَمْسَمِائَةٍ زَائِدَ ثَمَانِينَ ضَرْبَ سِينُوس مِئَةٍ وَخَمْسِينَ. هَذَا يُعْطِي خَمْسَمِائَةٍ وَسِتَّةً وَخَمْسِينَ فَاصِل سَبْعَةً وَخَمْسِينَ.",
+   "voice_en": "XB equals 500 plus 80 times sin 150. This gives 556.57.",
+   "caption_ar": "حساب X للنقطة B",
+   "caption_en": "Computing X of B",
+   "source_ids": [
+    "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-02"
+   ]
+  },
+  {
+   "seconds": 8,
+   "template": "bac_paper.marker_circle",
+   "params": [
+    {
+     "name": "text",
+     "value": "$Y_B = 300 + 80\\cos 150 = 243.43$"
+    },
+    {
+     "name": "circle",
+     "value": "243.43"
+    }
+   ],
+   "voice_ar": "وَإِيغْرِيك بِي ثَلَاثُمِائَةٍ زَائِدَ ثَمَانِينَ ضَرْبَ كُوسِينُوس مِئَةٍ وَخَمْسِينَ، وَهُوَ سَالِبٌ. النَّتِيجَةُ مِئَتَانِ وَثَلَاثَةٌ وَأَرْبَعُونَ فَاصِل ثَلَاثَةٌ وَأَرْبَعُونَ.",
+   "voice_en": "YB is 300 plus 80 times cos 150, which is negative. The result is 243.43.",
+   "caption_ar": "حساب Y للنقطة B",
+   "caption_en": "Computing Y of B",
+   "source_ids": [
+    "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-02"
+   ]
+  },
+  {
+   "seconds": 5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "$X_B = X_A + L\\cos G$"
+    },
+    {
+     "name": "right",
+     "value": "$X_B = X_A + L\\sin G$"
+    },
+    {
+     "name": "cross_out",
+     "value": "L\\cos G"
+    },
+    {
+     "name": "fix",
+     "value": "L\\sin G"
+    }
+   ],
+   "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: وَضْعُ كُوسِينُوس مَعَ إِكْس. الصَّحِيحُ: إِكْس مَعَ سِينُوس.",
+   "voice_en": "A classic trap: putting cos with X. The correct way: X with sin.",
+   "caption_ar": "فخ: تبديل sin وcos",
+   "caption_en": "Trap: swapping sin and cos",
+   "source_ids": [
+    "tm/brain/misconceptions/tech.json#MC-TECH-1046"
+   ]
+  },
+  {
+   "seconds": 5,
+   "template": "whiteboard.marker_highlight",
+   "params": [
+    {
+     "name": "text",
+     "value": "السمت بالغراد: اضبط الآلة على الغراد"
+    },
+    {
+     "name": "highlight",
+     "value": "اضبط الآلة على الغراد"
+    },
+    {
+     "name": "mark",
+     "value": "underline"
+    }
+   ],
+   "voice_ar": "وَانْتَبِهُوا: السَّمْتُ بِالغْرَادِ. اضْبِطُوا الآلَةَ عَلَى غْرَادٍ قَبْلَ حِسَابِ سِينُوس وَكُوسِينُوس.",
+   "voice_en": "Watch out: the bearing is in grades. Set the calculator to grades before computing sin and cos.",
+   "caption_ar": "الآلة على الغراد",
+   "caption_en": "Calculator on grades",
+   "source_ids": [
+    "tm/brain/misconceptions/tech.json#MC-TECH-1048"
+   ]
+  },
+  {
+   "seconds": 7,
+   "template": "bac_paper.exam_sheet",
+   "params": [
+    {
+     "name": "header",
+     "value": "بكالوريا 2025 - جوان - تقني رياضي (هندسة مدنية)"
+    },
+    {
+     "name": "question",
+     "value": "احسب الإحداثيات القائمة للنقطة $D$ من المحطة $B(232 ; 199)$ : الطول 60.01 m ، السمت 226.19 gr."
+    }
+   ],
+   "voice_ar": "وَهَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، دَوْرَةِ جُوَان أَلْفَيْنِ وَخَمْسَةٍ وَعِشْرِينَ. احْسُبُوا إِحْدَاثِيَّاتِ النُّقْطَةِ دِي.",
+   "voice_en": "And this is a real bac question, June 2025 session. Calculate the coordinates of point D.",
+   "caption_ar": "سؤال حقيقي من البكالوريا 2025",
+   "caption_en": "A real bac 2025 question",
+   "source_ids": [
+    "tm/out/3016/chapter_07/practice.json#p_r02"
+   ]
+  },
+  {
+   "seconds": 8,
+   "template": "bac_paper.marks",
+   "params": [
+    {
+     "name": "part",
+     "value": "الإحداثيات القائمة للنقطة D"
+    },
+    {
+     "name": "points",
+     "value": "0.5"
+    }
+   ],
+   "voice_ar": "نَسْتَعْمِلُ الصِّيغَتَيْنِ نَفْسَيْهِمَا. وَنَجِدُ فِي التَّصْحِيحِ الرَّسْمِيِّ: النُّقْطَةُ دِي مِئَتَانِ وَثَمَانِيَةٌ، وَمِئَةٌ وَأَرْبَعَةٌ وَأَرْبَعُونَ. هَذَا الجُزْءُ نِصْفُ نُقْطَةٍ.",
+   "voice_en": "We use the same two formulas. And in the official key we find: point D is (208; 144). This part is worth half a point.",
+   "caption_ar": "D(208 ; 144) — نصف نقطة",
+   "caption_en": "D(208; 144) — half a point",
+   "source_ids": [
+    "tm/out/3016/chapter_07/practice.json#p_r02"
+   ]
+  }
+ ],
+ "end_card": {
+  "seconds": 4,
+  "template": "universal.end_card",
+  "params": [
+   {
+    "name": "cta",
+    "value": "try_3_questions"
+   },
+   {
+    "name": "line",
+    "value": "جربوا ثلاثة أسئلة في فهمت"
+   }
+  ],
+  "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+  "voice_en": "Now try three questions in the Fhemt app.",
+  "caption_ar": "جربوا ثلاثة أسئلة",
+  "caption_en": "Try three questions",
+  "source_ids": []
+ },
+ "source_ids": [
+  "tm/brain/civ_ch07.json#skill_cards/T-CIV-07-02",
+  "tm/brain/misconceptions/tech.json#MC-TECH-1046",
+  "tm/brain/misconceptions/tech.json#MC-TECH-1048",
+  "tm/out/3016/chapter_07/practice.json#p_r02"
+ ],
+ "math_checks": [
+  {
+   "claim_en": "XB = 500 + 80 sin(150 gr) is about 556.57",
+   "lhs": "500 + 80*sin(150*pi/200)",
+   "rhs": "556.57",
+   "assume_positive": false,
+   "expect": "equal",
+   "tolerance": 0.005
+  },
+  {
+   "claim_en": "YB = 300 + 80 cos(150 gr) is about 243.43",
+   "lhs": "300 + 80*cos(150*pi/200)",
+   "rhs": "243.43",
+   "assume_positive": false,
+   "expect": "equal",
+   "tolerance": 0.005
+  },
+  {
+   "claim_en": "Wrong version: using cos for X gives a different value than using sin for X",
+   "lhs": "500 + 80*cos(150*pi/200)",
+   "rhs": "500 + 80*sin(150*pi/200)",
+   "assume_positive": false,
+   "expect": "not_equal",
+   "tolerance": 0
+  },
+  {
+   "claim_en": "Bac 2025: XD = 232 + 60.01 sin(226.19 gr) is about 208",
+   "lhs": "232 + 60.01*sin(226.19*pi/200)",
+   "rhs": "208",
+   "assume_positive": false,
+   "expect": "equal",
+   "tolerance": 0.05
+  },
+  {
+   "claim_en": "Bac 2025: YD = 199 + 60.01 cos(226.19 gr) is about 144",
+   "lhs": "199 + 60.01*cos(226.19*pi/200)",
+   "rhs": "144",
+   "assume_positive": false,
+   "expect": "equal",
+   "tolerance": 0.05
+  }
+ ],
+ "not_sourced": [
+  "The remark that cos 150 gr is negative is deduced from the pack's worked-example step (300 − 56.57), not stated as a separate rule"
+ ],
+ "job_id": "KEY-3016-T-CIV-07-02"
+}

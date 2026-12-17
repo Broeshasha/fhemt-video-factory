@@ -1,0 +1,549 @@
+{
+ "id": "KEY-3015-M-PROB-02",
+ "job": {
+  "id": "KEY-3015-M-PROB-02",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch09",
+  "module": "3015",
+  "chapter": "chapter_09",
+  "also_modules": [],
+  "skill": "M-PROB-02",
+  "bac_count": 17,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "قانون الاحتمال",
+   "en": "Probability law"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "قانون مجموع احتمالاته لا يساوي 1"
+    },
+    {
+     "name": "right",
+     "value": "قانون مجموع احتمالاته يساوي 1"
+    },
+    {
+     "name": "cross_out",
+     "value": "لا يساوي 1"
+    },
+    {
+     "name": "fix",
+     "value": "يساوي 1"
+    }
+   ],
+   "voice_ar": "قَانُونُ الِاحْتِمَالِ لَا يَكْتَمِلُ، حَتَّى نَتَحَقَّقَ مِنَ المَجْمُوعِ. لِنَرَ كَيْفَ.",
+   "voice_en": "A probability law is not complete until we check the sum. Let's see how.",
+   "caption_ar": "المجموع يجب أن يساوي 1",
+   "caption_en": "The sum must equal 1",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-211"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "p_i \\ge 0"
+     },
+     {
+      "name": "to",
+      "value": "\\sum p_i = 1"
+     },
+     {
+      "name": "accent",
+      "value": "\\sum p_i = 1"
+     }
+    ],
+    "voice_ar": "إِكْسْ يُرْفِقُ عَدَدًا بِكُلِّ نَتِيجَةٍ. ثُمَّ نَحْسُبُ احْتِمَالَ كُلِّ قِيمَةٍ. كُلُّ احْتِمَالٍ لَا يَقِلُّ عَنْ صِفْرٍ، وَالمَجْمُوعُ يُسَاوِي وَاحِدًا.",
+    "voice_en": "X gives a number to each outcome. Then we compute the probability of each value. Every probability is at least zero, and the sum equals one.",
+    "caption_ar": "X يرفق عددا بكل نتيجة",
+    "caption_en": "X gives a number to each outcome",
+    "source_ids": [
+     "tm/brain/tm_ch09.json#skill_cards/M-PROB-02"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "X(Ω) = {1 ; 2}"
+     },
+     {
+      "name": "right",
+      "value": "X(Ω) = {0 ; 1 ; 2}"
+     },
+     {
+      "name": "cross_out",
+      "value": "{1 ; 2}"
+     },
+     {
+      "name": "fix",
+      "value": "{0 ; 1 ; 2}"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: كِيسٌ فِيهِ ثَلَاثُ كُرِيَّاتٍ حَمْرَاءَ وَكُرِيَّتَانِ خَضْرَاوَانِ. نَسْحَبُ كُرِيَّتَيْنِ مَعًا. إِكْسْ عَدَدُ الحَمْرَاءِ. لَا نَنْسَى القِيمَةَ صِفْرًا!",
+    "voice_en": "Example: a bag with 3 red balls and 2 green balls. We draw 2 balls at once. X is the number of red balls. Let's not forget the value zero!",
+    "caption_ar": "لا ننسى القيمة 0",
+    "caption_en": "Don't forget the value 0",
+    "source_ids": [
+     "tm/brain/tm_ch09.json#skill_cards/M-PROB-02",
+     "tm/brain/misconceptions/math.json#MC-MATH-212"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "P(X=1)=\\frac{3 \\times 2}{10}"
+     },
+     {
+      "name": "to",
+      "value": "P(X=1)=\\frac{6}{10}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{6}{10}"
+     }
+    ],
+    "voice_ar": "عَدَدُ الحَالَاتِ يُسَاوِي عَشْرَةً. احْتِمَالُ إِكْسْ يُسَاوِي وَاحِدًا هُوَ ثَلَاثَةٌ ضَرْبَ اثْنَيْنِ عَلَى عَشْرَةٍ، أَيْ سِتَّةٌ عَلَى عَشْرَةٍ.",
+    "voice_en": "The number of cases is ten. The probability that X equals one is three times two over ten, that is six over ten.",
+    "caption_ar": "احتمال X = 1",
+    "caption_en": "Probability that X = 1",
+    "source_ids": [
+     "tm/brain/tm_ch09.json#skill_cards/M-PROB-02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\frac{1}{10}+\\frac{6}{10}+\\frac{3}{10}=\\frac{10}{10}"
+     },
+     {
+      "name": "cancel",
+      "value": "\\frac{10}{10}"
+     },
+     {
+      "name": "result",
+      "value": "1"
+     }
+    ],
+    "voice_ar": "وَالِاحْتِمَالَانِ الآخَرَانِ: وَاحِدٌ عَلَى عَشْرَةٍ، وَثَلَاثَةٌ عَلَى عَشْرَةٍ. نَتَحَقَّقُ: المَجْمُوعُ عَشْرَةٌ عَلَى عَشْرَةٍ، أَيْ وَاحِدٌ.",
+    "voice_en": "The other two probabilities: one over ten, and three over ten. We check: the sum is ten over ten, that is one.",
+    "caption_ar": "نتحقق: المجموع يساوي 1",
+    "caption_en": "Check: the sum equals 1",
+    "source_ids": [
+     "tm/brain/tm_ch09.json#skill_cards/M-PROB-02"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "بكالوريا 2018 - تقني رياضي - التمرين 2"
+     },
+     {
+      "name": "question",
+      "value": "كيس به 3 كريات بيضاء و 4 خضراء. نسحب كريتين في آن واحد. X ربح أو خسارة اللاعب بدلالة α. برّر قيم X ثم عرّف قانون احتماله."
+     }
+    ],
+    "voice_ar": "الآنَ سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، دَوْرَةُ جُوَانَ، سَنَةَ أَلْفَيْنِ وَثَمَانِيَةَ عَشَرَ. كِيسٌ فِيهِ ثَلَاثُ كُرِيَّاتٍ بَيْضَاءَ وَأَرْبَعُ كُرِيَّاتٍ خَضْرَاءَ.",
+    "voice_en": "Now a real question from the bac, June session, 2018. A bag with 3 white balls and 4 green balls.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "tm/out/3015/chapter_09/practice.json#tp_02"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "P(X=100-\\alpha)=\\frac{C_3^2}{21}"
+     },
+     {
+      "name": "to",
+      "value": "P(X=100-\\alpha)=\\frac{3}{21}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{3}{21}"
+     }
+    ],
+    "voice_ar": "عَدَدُ الحَالَاتِ وَاحِدٌ وَعِشْرُونَ. كُرِيَّتَانِ بَيْضَاوَانِ: احْتِمَالُهُمَا ثَلَاثَةٌ عَلَى وَاحِدٍ وَعِشْرِينَ.",
+    "voice_en": "The number of cases is twenty-one. Two white balls: their probability is three over twenty-one.",
+    "caption_ar": "كريتان بيضاوان: 3/21",
+    "caption_en": "Two white balls: 3/21",
+    "source_ids": [
+     "tm/out/3015/chapter_09/practice.json#tp_02"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "الجزء الثاني - السؤال 1"
+     },
+     {
+      "name": "points",
+      "value": "1.5"
+     }
+    ],
+    "voice_ar": "وَالِاحْتِمَالَانِ الآخَرَانِ: اثْنَا عَشَرَ عَلَى وَاحِدٍ وَعِشْرِينَ، وَسِتَّةٌ عَلَى وَاحِدٍ وَعِشْرِينَ. المَجْمُوعُ وَاحِدٌ. عَلَامَةُ هَذَا السُّؤَالِ: وَاحِدٌ فَاصِل خَمْسَةٌ.",
+    "voice_en": "The other two probabilities: twelve over twenty-one and six over twenty-one. The sum is one. The mark of this question: 1.5.",
+    "caption_ar": "علامة السؤال 1,5",
+    "caption_en": "Mark of the question: 1.5",
+    "source_ids": [
+     "tm/out/3015/chapter_09/practice.json#tp_02"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/tm_ch09.json#skill_cards/M-PROB-02",
+   "tm/brain/misconceptions/math.json#MC-MATH-211",
+   "tm/brain/misconceptions/math.json#MC-MATH-212",
+   "tm/out/3015/chapter_09/practice.json#tp_02"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Number of cases when drawing 2 balls from 5: C(5,2) = 10",
+    "lhs": "5*4/2",
+    "rhs": "10",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "P(X=1) numerator: 3 red times 2 green = 6",
+    "lhs": "3*2",
+    "rhs": "6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "C(2,2) = 1 so P(X=0) = 1/10",
+    "lhs": "2*1/2",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "C(3,2) = 3 so P(X=2) = 3/10",
+    "lhs": "3*2/2",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "6/10 = 3/5 (answer form in the pack)",
+    "lhs": "Rational(6,10)",
+    "rhs": "Rational(3,5)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Check: 1/10 + 6/10 + 3/10 = 1",
+    "lhs": "Rational(1,10)+Rational(6,10)+Rational(3,10)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2018: number of cases C(7,2) = 21",
+    "lhs": "7*6/2",
+    "rhs": "21",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2018: C(3,2) = 3",
+    "lhs": "3*2/2",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2018: C(3,1) x C(4,1) = 12",
+    "lhs": "3*4",
+    "rhs": "12",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2018: C(4,2) = 6",
+    "lhs": "4*3/2",
+    "rhs": "6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2018: 3/21 + 12/21 + 6/21 = 1",
+    "lhs": "Rational(3,21)+Rational(12,21)+Rational(6,21)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count (17 scored questions out of 494) was not used in this video."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 136,
+  "est_seconds": 59,
+  "declared_seconds": 69,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Number of cases when drawing 2 balls from 5: C(5,2) = 10",
+    "lhs": "5*4/2",
+    "rhs": "10",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "10",
+     "rhs": "10"
+    }
+   },
+   {
+    "claim_en": "P(X=1) numerator: 3 red times 2 green = 6",
+    "lhs": "3*2",
+    "rhs": "6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "6",
+     "rhs": "6"
+    }
+   },
+   {
+    "claim_en": "C(2,2) = 1 so P(X=0) = 1/10",
+    "lhs": "2*1/2",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "C(3,2) = 3 so P(X=2) = 3/10",
+    "lhs": "3*2/2",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3",
+     "rhs": "3"
+    }
+   },
+   {
+    "claim_en": "6/10 = 3/5 (answer form in the pack)",
+    "lhs": "Rational(6,10)",
+    "rhs": "Rational(3,5)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3/5",
+     "rhs": "3/5"
+    }
+   },
+   {
+    "claim_en": "Check: 1/10 + 6/10 + 3/10 = 1",
+    "lhs": "Rational(1,10)+Rational(6,10)+Rational(3,10)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "Bac 2018: number of cases C(7,2) = 21",
+    "lhs": "7*6/2",
+    "rhs": "21",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "21",
+     "rhs": "21"
+    }
+   },
+   {
+    "claim_en": "Bac 2018: C(3,2) = 3",
+    "lhs": "3*2/2",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3",
+     "rhs": "3"
+    }
+   },
+   {
+    "claim_en": "Bac 2018: C(3,1) x C(4,1) = 12",
+    "lhs": "3*4",
+    "rhs": "12",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "12",
+     "rhs": "12"
+    }
+   },
+   {
+    "claim_en": "Bac 2018: C(4,2) = 6",
+    "lhs": "4*3/2",
+    "rhs": "6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "6",
+     "rhs": "6"
+    }
+   },
+   {
+    "claim_en": "Bac 2018: 3/21 + 12/21 + 6/21 = 1",
+    "lhs": "Rational(3,21)+Rational(12,21)+Rational(6,21)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4091,
+  "output_tokens": 14382,
+  "output_tokens_details": {
+   "thinking_tokens": 9988
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.076653,
+ "batch_price": true,
+ "fails": []
+}

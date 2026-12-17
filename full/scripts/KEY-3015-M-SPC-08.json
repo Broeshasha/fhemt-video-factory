@@ -1,0 +1,402 @@
+{
+ "id": "KEY-3015-M-SPC-08",
+ "job": {
+  "id": "KEY-3015-M-SPC-08",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch12",
+  "module": "3015",
+  "chapter": "chapter_12",
+  "also_modules": [],
+  "skill": "M-SPC-08",
+  "bac_count": 1,
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "math_motion"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "المستوي الوسيطي والمرجح",
+   "en": "Parametric plane and barycentre"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "وسيطان يعطيان مستويا دائما"
+    },
+    {
+     "name": "right",
+     "value": "نشترط أن يكون u⃗ و v⃗ غير مرتبطين"
+    },
+    {
+     "name": "cross_out",
+     "value": "دائما"
+    },
+    {
+     "name": "fix",
+     "value": "غير مرتبطين"
+    }
+   ],
+   "voice_ar": "هَلْ وَسِيطَانِ يُعْطِيَانِ مُسْتَوِيًا دَائِمًا؟ لَا، لَيْسَ دَائِمًا!",
+   "voice_en": "Do two parameters always give a plane? No, not always!",
+   "caption_ar": "وسيطان: مستوٍ دائما؟",
+   "caption_en": "Two parameters: always a plane?",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-309",
+    "tm/brain/tm_ch12.json#skill_cards/M-SPC-08"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "M = A + tu⃗ + t′v⃗ ، مع u⃗ و v⃗ غير مرتبطين"
+     },
+     {
+      "name": "highlight",
+      "value": "غير مرتبطين"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "المُسْتَوِي يَشْمَلُ النُّقْطَةَ أَ، وَيُوَجِّهُهُ الشُّعَاعَانِ يُو وَفِي. شَرْطُهُ: أَنْ يَكُونَا غَيْرَ مُرْتَبِطَيْنِ خَطِّيًّا.",
+    "voice_en": "The plane passes through the point A and is directed by the vectors u and v. Its condition: they must be non-collinear.",
+    "caption_ar": "الشرط: شعاعان غير مرتبطين",
+    "caption_en": "Condition: non-collinear vectors",
+    "source_ids": [
+     "tm/brain/tm_ch12.json#skill_cards/M-SPC-08"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "x = 1 + t \\; , \\; y = t + t' \\; , \\; z = t'"
+     },
+     {
+      "name": "to",
+      "value": "t = x - 1 \\; , \\; t' = z"
+     },
+     {
+      "name": "accent",
+      "value": "t = x - 1"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: إِكْس يُسَاوِي وَاحِدًا زَائِدَ تِي، وَإِيغْرِيك يُسَاوِي تِي زَائِدَ تِي بْرِيم، وَزِدْ يُسَاوِي تِي بْرِيم. نُحَرِّرُ الوَسِيطَيْنِ.",
+    "voice_en": "Example: x equals 1 plus t, y equals t plus t prime, and z equals t prime. We isolate the two parameters.",
+    "caption_ar": "مثال: نعزل الوسيطين",
+    "caption_en": "Example: isolate the parameters",
+    "source_ids": [
+     "tm/brain/tm_ch12.json#skill_cards/M-SPC-08"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "الوسيطان: t = x − 1 و t′ = z"
+     },
+     {
+      "name": "highlight",
+      "value": "t′ = z"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "نَجِدُ: تِي يُسَاوِي إِكْس نَاقِص وَاحِد، وَتِي بْرِيم يُسَاوِي زِدْ. نُعَوِّضُ الآنَ فِي مُعَادَلَةِ إِيغْرِيك.",
+    "voice_en": "We find: t equals x minus 1, and t prime equals z. Now we substitute in the equation of y.",
+    "caption_ar": "نعوّض في معادلة y",
+    "caption_en": "Substitute in the equation of y",
+    "source_ids": [
+     "tm/brain/tm_ch12.json#skill_cards/M-SPC-08"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "y = (x - 1) + z"
+     },
+     {
+      "name": "to",
+      "value": "x - y + z - 1 = 0"
+     },
+     {
+      "name": "accent",
+      "value": "x - y + z - 1 = 0"
+     }
+    ],
+    "voice_ar": "إِيغْرِيك يُسَاوِي إِكْس نَاقِص وَاحِد زَائِد زِدْ. بِنَقْلِ الحُدُودِ نَجِدُ: إِكْس نَاقِص إِيغْرِيك زَائِد زِدْ نَاقِص وَاحِد يُسَاوِي صِفْر.",
+    "voice_en": "y equals x minus 1 plus z. By moving the terms we find: x minus y plus z minus 1 equals zero.",
+    "caption_ar": "ننقل الحدود إلى طرف واحد",
+    "caption_en": "Move the terms to one side",
+    "source_ids": [
+     "tm/brain/tm_ch12.json#skill_cards/M-SPC-08"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "الجواب: x − y + z − 1 = 0"
+     },
+     {
+      "name": "highlight",
+      "value": "x − y + z − 1 = 0"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "هَذِهِ هِيَ المُعَادَلَةُ الدِّيكَارْتِيَّةُ لِلْمُسْتَوِي. لَاحِظُوا: عَيَّنَّا الوَسِيطَيْنِ أَوَّلًا، ثُمَّ عَوَّضْنَا فِي المُعَادَلَةِ الثَّانِيَةِ.",
+    "voice_en": "This is the Cartesian equation of the plane. Notice: we found the two parameters first, then substituted in the second equation.",
+    "caption_ar": "المعادلة الديكارتية للمستوي",
+    "caption_en": "The Cartesian equation of the plane",
+    "source_ids": [
+     "tm/brain/tm_ch12.json#skill_cards/M-SPC-08"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "u⃗ و v⃗ مرتبطان ⇒ مستوٍ"
+     },
+     {
+      "name": "right",
+      "value": "u⃗ و v⃗ مرتبطان ⇒ مستقيم"
+     },
+     {
+      "name": "cross_out",
+      "value": "مستوٍ"
+     },
+     {
+      "name": "fix",
+      "value": "مستقيم"
+     }
+    ],
+    "voice_ar": "اِنْتَبِهُوا لِفَخٍّ كَلَاسِيكِيٍّ: وَسِيطَانِ لَا يُعْطِيَانِ مُسْتَوِيًا دَائِمًا. إِذَا كَانَ الشُّعَاعَانِ مُرْتَبِطَيْنِ خَطِّيًّا، فَالمَجْمُوعَةُ مُسْتَقِيمٌ.",
+    "voice_en": "Watch out for a classic trap: two parameters do not always give a plane. If the vectors are collinear, the set is a line.",
+    "caption_ar": "فخ: مرتبطان خطيا يعني مستقيم",
+    "caption_en": "Trap: collinear means a line",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-309"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3015/chapter_12/svg/fig_07_line_param.svg"
+     },
+     {
+      "name": "caption",
+      "value": "مستقيم"
+     }
+    ],
+    "voice_ar": "فِي هَذِهِ الحَالَةِ نَحْصُلُ عَلَى مُسْتَقِيمٍ. لِذَلِكَ نَتَحَقَّقُ أَوَّلًا أَنَّ الشُّعَاعَيْنِ غَيْرُ مُرْتَبِطَيْنِ خَطِّيًّا.",
+    "voice_en": "In that case we get a line. So we first check that the two vectors are not collinear.",
+    "caption_ar": "نتحقق من الشعاعين أولا",
+    "caption_en": "Check the two vectors first",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-309"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "x_G = (αx_A + βx_B + γx_C)/(α + β + γ)"
+     },
+     {
+      "name": "highlight",
+      "value": "(α + β + γ)"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "وَفِي المُرَجَّحِ، نَجْمَعُ كُلَّ مُعَامِلٍ مَضْرُوبًا فِي إِحْدَاثِيَّةِ نُقْطَتِهِ، ثُمَّ نَقْسِمُ عَلَى مَجْمُوعِ المُعَامِلَاتِ. تَذَكَّرُوا: نَقْسِمُ دَائِمًا عَلَى المَجْمُوعِ.",
+    "voice_en": "For the barycentre, we add each weight times the coordinate of its point, then divide by the sum of the weights. Remember: always divide by the sum.",
+    "caption_ar": "قسّموا دائما على مجموع المعاملات",
+    "caption_en": "Always divide by the sum of the weights",
+    "source_ids": [
+     "tm/brain/tm_ch12.json#skill_cards/M-SPC-08",
+     "tm/brain/misconceptions/math.json#MC-MATH-310"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "ثلاثة أسئلة الآن",
+   "caption_en": "Three questions now",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/tm_ch12.json#skill_cards/M-SPC-08",
+   "tm/brain/misconceptions/math.json#MC-MATH-309",
+   "tm/brain/misconceptions/math.json#MC-MATH-310"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Substituting y = (x-1)+z into the plane equation gives zero: x - y + z - 1 = 0",
+    "lhs": "x - ((x - 1) + z) + z - 1",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "From x = 1 + t we get t = x - 1",
+    "lhs": "1 + (x - 1)",
+    "rhs": "x",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The parametrisation x=1+t, y=t+tp, z=tp satisfies x - y + z - 1 = 0 for all parameters",
+    "lhs": "(1 + t) - (t + tp) + tp - 1",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count (1 scored question, 2018) was not used in this key-idea script.",
+   "The figure fig_07_line_param is used only with the generic caption 'line'; no extra claim about it is made."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 143,
+  "est_seconds": 62,
+  "declared_seconds": 70,
+  "styles_used": [
+   "math_motion",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Substituting y = (x-1)+z into the plane equation gives zero: x - y + z - 1 = 0",
+    "lhs": "x - ((x - 1) + z) + z - 1",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "From x = 1 + t we get t = x - 1",
+    "lhs": "1 + (x - 1)",
+    "rhs": "x",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "x",
+     "rhs": "x"
+    }
+   },
+   {
+    "claim_en": "The parametrisation x=1+t, y=t+tp, z=tp satisfies x - y + z - 1 = 0 for all parameters",
+    "lhs": "(1 + t) - (t + tp) + tp - 1",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2946,
+  "output_tokens": 16882,
+  "output_tokens_details": {
+   "thinking_tokens": 12794
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.088008,
+ "batch_price": true
+}

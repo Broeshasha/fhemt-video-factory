@@ -1,0 +1,498 @@
+{
+ "id": "KEY-3004-M-DER-05",
+ "job": {
+  "id": "KEY-3004-M-DER-05",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch01",
+  "module": "3004",
+  "chapter": "chapter_01",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-DER-05",
+  "bac_count": 0,
+  "styles": [
+   "wrong_right",
+   "kinetic",
+   "math_motion"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "المشتقات المتتابعة",
+   "en": "Successive derivatives"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "wrong_right",
+   "kinetic",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "f″ = f × f′"
+    },
+    {
+     "name": "right",
+     "value": "f″ = (f′)′"
+    },
+    {
+     "name": "cross_out",
+     "value": "f × f′"
+    },
+    {
+     "name": "fix",
+     "value": "(f′)′"
+    }
+   ],
+   "voice_ar": "هَلْ نَضْرِبُ فِي الْمُشْتَقَّةِ؟ لَا، بَلْ نَشْتَقُّ مَرَّةً أُخْرَى!",
+   "voice_en": "Do we multiply by the derivative? No, we differentiate once more!",
+   "caption_ar": "نشتق من جديد، لا نضرب",
+   "caption_en": "We differentiate again, we do not multiply",
+   "source_ids": [
+    "v2/brain/math_ch01.json#skill_cards/M-DER-05",
+    "v2/brain/misconceptions/math.json#MC-MATH-088"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "المشتقات المتتابعة || نشتق مرة أخرى"
+     },
+     {
+      "name": "accent",
+      "value": "نشتق مرة أخرى"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "الْمُشْتَقَّاتُ الْمُتَتَابِعَةُ: نَشْتَقُّ، ثُمَّ نَشْتَقُّ مِنْ جَدِيدٍ. كُلُّ مُشْتَقَّةٍ تَأْتِي مِنَ الَّتِي قَبْلَهَا.",
+    "voice_en": "Successive derivatives: we differentiate, then differentiate again. Each derivative comes from the one before it.",
+    "caption_ar": "كل مشتقة من التي قبلها",
+    "caption_en": "Each derivative comes from the one before",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-DER-05"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f''=(f')'"
+     },
+     {
+      "name": "to",
+      "value": "f^{(n+1)}=(f^{(n)})'"
+     },
+     {
+      "name": "accent",
+      "value": "(f^{(n)})'"
+     }
+    ],
+    "voice_ar": "الْمُشْتَقَّةُ الثَّانِيَةُ هِيَ مُشْتَقَّةُ الْمُشْتَقَّةِ الْأُولَى. وَهَكَذَا: مُشْتَقَّةُ الرُّتْبَةِ إِنْ زَائِدِ وَاحِدٍ هِيَ مُشْتَقَّةُ الرُّتْبَةِ إِنْ.",
+    "voice_en": "The second derivative is the derivative of the first derivative. And so on: the derivative of order n + 1 is the derivative of order n.",
+    "caption_ar": "القاعدة: نشتق الرتبة السابقة",
+    "caption_en": "The rule: differentiate the previous order",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-DER-05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "مثال || f(x) = (3x + 4)eˣ || خمّن f⁽ⁿ⁾(x)"
+     },
+     {
+      "name": "accent",
+      "value": "f(x) = (3x + 4)eˣ"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "لِنَأْخُذْ مِثَالًا: إِفْ مِنْ إِكْس يُسَاوِي ثَلَاثَةَ إِكْس زَائِدَ أَرْبَعَةٍ، كُلُّهُ فِي أُسِّيَّةِ إِكْس. نُخَمِّنُ إِفْ رُتْبَةِ إِنْ.",
+    "voice_en": "Let's take an example: f(x) = (3x + 4)eˣ. We guess f⁽ⁿ⁾.",
+    "caption_ar": "مثال: خمّن عبارة المشتقة النونية",
+    "caption_en": "Example: guess the n-th derivative",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-DER-05"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f(x)=(3x+4)e^{x}"
+     },
+     {
+      "name": "to",
+      "value": "f'(x)=(3x+7)e^{x}"
+     },
+     {
+      "name": "accent",
+      "value": "7"
+     }
+    ],
+    "voice_ar": "نَشْتَقُّ مَرَّةً: ثَلَاثَةُ إِكْس زَائِدُ سَبْعَةٍ، فِي أُسِّيَّةِ إِكْس. هَذِهِ هِيَ الْمُشْتَقَّةُ الْأُولَى.",
+    "voice_en": "We differentiate once: (3x + 7)eˣ. This is the first derivative.",
+    "caption_ar": "المشتقة الأولى",
+    "caption_en": "The first derivative",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-DER-05"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "f″(x) = (3x + 7)eˣ"
+     },
+     {
+      "name": "right",
+      "value": "f″(x) = (3x + 10)eˣ"
+     },
+     {
+      "name": "cross_out",
+      "value": "(3x + 7)eˣ"
+     },
+     {
+      "name": "fix",
+      "value": "(3x + 10)eˣ"
+     }
+    ],
+    "voice_ar": "مِنَ الْأَخْطَاءِ الْمَعْرُوفَةِ: إِعْطَاءُ الْمُشْتَقَّةِ الْأُولَى بَدَلَ الثَّانِيَةِ. نَشْتَقُّ مَرَّةً أُخْرَى، فَنَجِدُ ثَلَاثَةَ إِكْس زَائِدَ عَشَرَةٍ.",
+    "voice_en": "A common mistake: giving the first derivative instead of the second. We differentiate once more and get (3x + 10)eˣ.",
+    "caption_ar": "خطأ معروف: خلط الرتبتين",
+    "caption_en": "A common mistake: mixing up the orders",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-088",
+     "v2/brain/math_ch01.json#skill_cards/M-DER-05"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "كل اشتقاق يضيف 3 || f⁽ⁿ⁾(x) = (3x + 3n + 4)eˣ"
+     },
+     {
+      "name": "accent",
+      "value": "f⁽ⁿ⁾(x) = (3x + 3n + 4)eˣ"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "فِي كُلِّ اشْتِقَاقٍ يَزِيدُ الثَّابِتُ ثَلَاثَةً. فَإِفْ رُتْبَةِ إِنْ هِيَ ثَلَاثَةُ إِكْس زَائِدُ ثَلَاثَةِ إِنْ زَائِدُ أَرْبَعَةٍ، فِي أُسِّيَّةِ إِكْس.",
+    "voice_en": "With each derivative the constant grows by 3. So f⁽ⁿ⁾(x) = (3x + 3n + 4)eˣ.",
+    "caption_ar": "الثابت: 4 + 3n",
+    "caption_en": "The constant: 4 + 3n",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-DER-05"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f^{(n)}(x)=(3x+3n+4)e^{x}"
+     },
+     {
+      "name": "to",
+      "value": "f^{(n+1)}(x)=(3x+3(n+1)+4)e^{x}"
+     },
+     {
+      "name": "accent",
+      "value": "3(n+1)"
+     }
+    ],
+    "voice_ar": "نُخَمِّنُ الصِّيغَةَ، ثُمَّ نَبْرَهِنُهَا بِالتَّرَاجُعِ: نَشْتَقُّ إِفْ رُتْبَةِ إِنْ، فَنَجِدُ الصِّيغَةَ نَفْسَهَا بِإِنْ زَائِدِ وَاحِدٍ.",
+    "voice_en": "We guess the formula, then prove it by induction: we differentiate f⁽ⁿ⁾ and get the same formula with n + 1.",
+    "caption_ar": "البرهان بالتراجع: نفس العبارة مع n + 1",
+    "caption_en": "Induction: same formula with n + 1",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-DER-05"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "تحقق عند n = 1 || ثم عند n = 2 || ثم عوّض n بالرتبة"
+     },
+     {
+      "name": "accent",
+      "value": "تحقق عند n = 1"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: نَتَحَقَّقُ مِنَ الْعِبَارَةِ عِنْدَ إِنْ يُسَاوِي وَاحِدًا ثُمَّ اثْنَيْنِ، ثُمَّ نُعَوِّضُ إِنْ بِالرُّتْبَةِ الْمَطْلُوبَةِ.",
+    "voice_en": "Remember: check the formula at n = 1 then n = 2, then replace n by the asked order.",
+    "caption_ar": "تحقق ثم عوّض n بالرتبة",
+    "caption_en": "Check, then replace n by the order",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-089"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/brain/math_ch01.json#skill_cards/M-DER-05",
+   "v2/brain/misconceptions/math.json#MC-MATH-088",
+   "v2/brain/misconceptions/math.json#MC-MATH-089"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The derivative of (3x+4)e^x is (3x+7)e^x",
+    "lhs": "diff((3*x+4)*exp(x), x)",
+    "rhs": "(3*x+7)*exp(x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The derivative of (3x+7)e^x is (3x+10)e^x",
+    "lhs": "diff((3*x+7)*exp(x), x)",
+    "rhs": "(3*x+10)*exp(x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Differentiating (3x+3n+4)e^x gives (3x+3(n+1)+4)e^x (induction step)",
+    "lhs": "diff((3*x+3*n+4)*exp(x), x)",
+    "rhs": "(3*x+3*(n+1)+4)*exp(x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The formula at n = 1 gives the first derivative (3x+7)e^x",
+    "lhs": "(3*x+3*1+4)*exp(x)",
+    "rhs": "diff((3*x+4)*exp(x), x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The formula at n = 2 gives the second derivative (3x+10)e^x",
+    "lhs": "(3*x+3*2+4)*exp(x)",
+    "rhs": "diff(diff((3*x+4)*exp(x), x), x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "WRONG: the second derivative is NOT f times f' (for f = (3x+4)e^x)",
+    "lhs": "diff(diff((3*x+4)*exp(x), x), x)",
+    "rhs": "(3*x+4)*exp(x)*diff((3*x+4)*exp(x), x)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "WRONG: the second derivative is NOT (3x+7)e^x (that is only the first derivative)",
+    "lhs": "diff(diff((3*x+4)*exp(x), x), x)",
+    "rhs": "(3*x+7)*exp(x)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The pack has a bac count of 0 for this skill and no real bac item, so no bac count or bac question is used.",
+   "The wrong move f″ = f × f′ is our illustration of the registry mistake 'multiplies by f′ instead of differentiating again'; the pack gives no written formula for it.",
+   "The pack gives no value for f‴, so it is not computed on screen."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 142,
+  "est_seconds": 62,
+  "declared_seconds": 67,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The derivative of (3x+4)e^x is (3x+7)e^x",
+    "lhs": "diff((3*x+4)*exp(x), x)",
+    "rhs": "(3*x+7)*exp(x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(3*x + 4)*exp(x) + 3*exp(x)",
+     "rhs": "(3*x + 7)*exp(x)"
+    }
+   },
+   {
+    "claim_en": "The derivative of (3x+7)e^x is (3x+10)e^x",
+    "lhs": "diff((3*x+7)*exp(x), x)",
+    "rhs": "(3*x+10)*exp(x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(3*x + 7)*exp(x) + 3*exp(x)",
+     "rhs": "(3*x + 10)*exp(x)"
+    }
+   },
+   {
+    "claim_en": "Differentiating (3x+3n+4)e^x gives (3x+3(n+1)+4)e^x (induction step)",
+    "lhs": "diff((3*x+3*n+4)*exp(x), x)",
+    "rhs": "(3*x+3*(n+1)+4)*exp(x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(3*n + 3*x + 4)*exp(x) + 3*exp(x)",
+     "rhs": "(3*n + 3*x + 7)*exp(x)"
+    }
+   },
+   {
+    "claim_en": "The formula at n = 1 gives the first derivative (3x+7)e^x",
+    "lhs": "(3*x+3*1+4)*exp(x)",
+    "rhs": "diff((3*x+4)*exp(x), x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(3*x + 7)*exp(x)",
+     "rhs": "(3*x + 4)*exp(x) + 3*exp(x)"
+    }
+   },
+   {
+    "claim_en": "The formula at n = 2 gives the second derivative (3x+10)e^x",
+    "lhs": "(3*x+3*2+4)*exp(x)",
+    "rhs": "diff(diff((3*x+4)*exp(x), x), x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(3*x + 10)*exp(x)",
+     "rhs": "(3*x + 4)*exp(x) + 6*exp(x)"
+    }
+   },
+   {
+    "claim_en": "WRONG: the second derivative is NOT f times f' (for f = (3x+4)e^x)",
+    "lhs": "diff(diff((3*x+4)*exp(x), x), x)",
+    "rhs": "(3*x+4)*exp(x)*diff((3*x+4)*exp(x), x)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "(3*x + 4)*exp(x) + 6*exp(x)",
+     "rhs": "(3*x + 4)*((3*x + 4)*exp(x) + 3*exp(x))*exp(x)"
+    }
+   },
+   {
+    "claim_en": "WRONG: the second derivative is NOT (3x+7)e^x (that is only the first derivative)",
+    "lhs": "diff(diff((3*x+4)*exp(x), x), x)",
+    "rhs": "(3*x+7)*exp(x)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "(3*x + 4)*exp(x) + 6*exp(x)",
+     "rhs": "(3*x + 7)*exp(x)"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2907,
+  "output_tokens": 19910,
+  "output_tokens_details": {
+   "thinking_tokens": 15201
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.103109,
+ "batch_price": true,
+ "fails": []
+}

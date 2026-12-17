@@ -1,0 +1,373 @@
+{
+ "id": "KEY-3004-M-STU-02",
+ "job": {
+  "id": "KEY-3004-M-STU-02",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch04",
+  "module": "3004",
+  "chapter": "chapter_04",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-STU-02",
+  "bac_count": 2,
+  "styles": [
+   "wrong_right",
+   "notebook",
+   "math_motion"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "التزايد المقارن: الأسية تغلب القوة",
+   "en": "Comparative growth: exp beats powers"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "wrong_right",
+   "notebook",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "x³/eˣ → +∞"
+    },
+    {
+     "name": "right",
+     "value": "x³/eˣ → 0"
+    },
+    {
+     "name": "cross_out",
+     "value": "+∞"
+    },
+    {
+     "name": "fix",
+     "value": "0"
+    }
+   ],
+   "voice_ar": "أَيُّهُمَا يَغْلِبُ عِنْدَ زَائِدِ مَا لَا نِهَايَةٍ: القُوَّةُ أَمِ الأُسِّيَّةُ؟",
+   "voice_en": "Which one wins at plus infinity: the power or the exponential?",
+   "caption_ar": "من يغلب: القوة أم الأسية؟",
+   "caption_en": "Who wins: the power or the exponential?",
+   "source_ids": [
+    "v2/brain/math_ch04.json#skill_cards/M-STU-02"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "الأسية تغلب كل قوة || eˣ/xⁿ → +∞"
+     }
+    ],
+    "voice_ar": "الأُسِّيَّةُ تَغْلِبُ كُلَّ قُوَّةٍ. إِ أُسْ إِكْس عَلَى إِكْس أُسْ إِنْ تَؤُولُ إِلَى زَائِدِ مَا لَا نِهَايَةٍ.",
+    "voice_en": "The exponential beats every power. e to the x over x to the n tends to plus infinity.",
+    "caption_ar": "الأسية تغلب كل قوة",
+    "caption_en": "The exponential beats every power",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "عند +∞: ln x ثم xⁿ ثم eˣ"
+     },
+     {
+      "name": "color",
+      "value": "amber"
+     }
+    ],
+    "voice_ar": "وَالتَّرْتِيبُ عِنْدَ زَائِدِ مَا لَا نِهَايَةٍ: لُوغَارِيتْم إِكْس، ثُمَّ إِكْس أُسْ إِنْ، ثُمَّ إِ أُسْ إِكْس.",
+    "voice_en": "The order at plus infinity: log x, then x to the n, then e to the x.",
+    "caption_ar": "الترتيب عند +∞",
+    "caption_en": "The order at +∞",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "notebook.highlighter",
+    "params": [
+     {
+      "name": "text",
+      "value": "احسب lim (eˣ − x³) عند +∞"
+     },
+     {
+      "name": "highlight",
+      "value": "eˣ − x³"
+     }
+    ],
+    "voice_ar": "لِنَحْسُبْ نِهَايَةَ إِ أُسْ إِكْس نَاقِص إِكْس مُكَعَّب. إِنَّهَا حَالَةُ مَا لَا نِهَايَةٍ نَاقِص مَا لَا نِهَايَةٍ.",
+    "voice_en": "Let's compute the limit of e to the x minus x cubed. It is the form infinity minus infinity.",
+    "caption_ar": "حالة ∞ − ∞",
+    "caption_en": "Form ∞ − ∞",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "e^{x}-x^{3}"
+     },
+     {
+      "name": "to",
+      "value": "e^{x}\\left(1-\\frac{x^{3}}{e^{x}}\\right)"
+     },
+     {
+      "name": "accent",
+      "value": "e^{x}"
+     }
+    ],
+    "voice_ar": "نُخْرِجُ الحَدَّ الغَالِبَ عَامِلًا: إِ أُسْ إِكْس فِي القَوْسِ، وَاحِدٌ نَاقِص إِكْس مُكَعَّب عَلَى إِ أُسْ إِكْس.",
+    "voice_en": "We factor out the dominant term: e to the x times the bracket, one minus x cubed over e to the x.",
+    "caption_ar": "نُخرج الحد الغالب عاملا",
+    "caption_en": "Factor out the dominant term",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-02"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "e^{x}\\left(1-\\frac{x^{3}}{e^{x}}\\right)"
+     },
+     {
+      "name": "cancel",
+      "value": "\\frac{x^{3}}{e^{x}}"
+     },
+     {
+      "name": "result",
+      "value": "e^{x}\\times 1"
+     }
+    ],
+    "voice_ar": "إِكْس مُكَعَّب عَلَى إِ أُسْ إِكْس يَؤُولُ إِلَى صِفْرٍ، بِالتَّزَايُدِ المُقَارَنِ. إِذَنِ القَوْسُ يَؤُولُ إِلَى وَاحِدٍ.",
+    "voice_en": "x cubed over e to the x tends to zero, by comparative growth. So the bracket tends to one.",
+    "caption_ar": "الكسر → 0 فالقوس → 1",
+    "caption_en": "The fraction → 0, so the bracket → 1",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-02"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "القوس → 1 || eˣ → +∞ || النتيجة: +∞"
+     }
+    ],
+    "voice_ar": "وَإِ أُسْ إِكْس يَؤُولُ إِلَى زَائِدِ مَا لَا نِهَايَةٍ. فَالنَّتِيجَةُ: زَائِدُ مَا لَا نِهَايَةٍ.",
+    "voice_en": "And e to the x tends to plus infinity. So the result is plus infinity.",
+    "caption_ar": "النتيجة: +∞",
+    "caption_en": "Result: +∞",
+    "source_ids": [
+     "v2/brain/math_ch04.json#skill_cards/M-STU-02"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "في فهرسنا: سؤالان في البكالوريا الحقيقية (2009-2010)"
+     },
+     {
+      "name": "color",
+      "value": "soft"
+     }
+    ],
+    "voice_ar": "فِي فِهْرِسِنَا لِأَسْئِلَةِ البَكَالُورْيَا الحَقِيقِيَّةِ، سُؤَالَانِ مُنَقَّطَانِ يَسْتَعْمِلَانِ هَذِهِ المَهَارَةَ، بَيْنَ أَلْفَيْنِ وَتِسْعَةٍ وَأَلْفَيْنِ وَعَشَرَةٍ.",
+    "voice_en": "In our index of real bac questions, two scored questions use this skill, between 2009 and 2010.",
+    "caption_ar": "سؤالان في فهرسنا",
+    "caption_en": "Two questions in our index",
+    "source_ids": [
+     "v2/brain/math/bac_steps.json#3004/count/M-STU-02"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "v2/brain/math_ch04.json#skill_cards/M-STU-02"
+   ]
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_04/source.json#chapter.title",
+   "v2/brain/math_ch04.json#skill_cards/M-STU-02",
+   "v2/brain/math/bac_steps.json#3004/count/M-STU-02"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "x^3/e^x tends to 0 at +infinity (so e^x/x^3 grows without bound)",
+    "lhs": "limit(x**3/exp(x), x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "e^x - x^3 = e^x(1 - x^3/e^x)",
+    "lhs": "exp(x) - x**3",
+    "rhs": "exp(x)*(1 - x**3/exp(x))",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The bracket 1 - x^3/e^x tends to 1 at +infinity",
+    "lhs": "limit(1 - x**3/exp(x), x, oo)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(e^x - x^3)/e^x tends to 1, so e^x - x^3 behaves like e^x and tends to +infinity",
+    "lhs": "limit((exp(x) - x**3)/exp(x), x, oo)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The pack has no misconceptions for this skill, so the hook's wrong side (x³/eˣ → +∞) is only a contrast shown on screen, not a claim about what students do; no separate trap scene was written."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 129,
+  "est_seconds": 56,
+  "declared_seconds": 65,
+  "styles_used": [
+   "math_motion",
+   "notebook",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "x^3/e^x tends to 0 at +infinity (so e^x/x^3 grows without bound)",
+    "lhs": "limit(x**3/exp(x), x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "e^x - x^3 = e^x(1 - x^3/e^x)",
+    "lhs": "exp(x) - x**3",
+    "rhs": "exp(x)*(1 - x**3/exp(x))",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-x**3 + exp(x)",
+     "rhs": "(-x**3*exp(-x) + 1)*exp(x)"
+    }
+   },
+   {
+    "claim_en": "The bracket 1 - x^3/e^x tends to 1 at +infinity",
+    "lhs": "limit(1 - x**3/exp(x), x, oo)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "(e^x - x^3)/e^x tends to 1, so e^x - x^3 behaves like e^x and tends to +infinity",
+    "lhs": "limit((exp(x) - x**3)/exp(x), x, oo)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2791,
+  "output_tokens": 8324,
+  "output_tokens_details": {
+   "thinking_tokens": 4910
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.045063,
+ "batch_price": true,
+ "fails": []
+}

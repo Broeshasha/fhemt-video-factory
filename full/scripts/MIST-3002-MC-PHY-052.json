@@ -1,0 +1,373 @@
+{
+ "id": "MIST-3002-MC-PHY-052",
+ "job": {
+  "id": "MIST-3002-MC-PHY-052",
+  "kind": "mistake",
+  "subject": "phy",
+  "batch": "v2/phy_ch02",
+  "module": "3002",
+  "chapter": "chapter_02",
+  "also_modules": [
+   "3012"
+  ],
+  "misconception": "MC-PHY-052",
+  "quiz_options_using_it": 8,
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "kinetic"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: القيمة النهائية لشحن المكثفة",
+   "en": "Common mistake: the final value when charging a capacitor"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "القيمة النهائية u_C = E/R"
+    },
+    {
+     "name": "right",
+     "value": "القيمة النهائية u_C = E"
+    },
+    {
+     "name": "cross_out",
+     "value": "u_C = E/R"
+    },
+    {
+     "name": "fix",
+     "value": "u_C = E"
+    }
+   ],
+   "voice_ar": "هَلْ تَعْرِفُونَ فَخًّا كَلَاسِيكِيًّا فِي شَحْنِ المُكَثِّفَةِ؟",
+   "voice_en": "Do you know a classic trap in charging a capacitor?",
+   "caption_ar": "فخ كلاسيكي في شحن المكثفة",
+   "caption_en": "A classic trap in charging a capacitor",
+   "source_ids": [
+    "v2/brain/misconceptions/phy.json#MC-PHY-052",
+    "v2/out/3002/chapter_02/extras.json#q_e04"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3002/chapter_02/svg/ch02_rc_circuit.svg"
+     },
+     {
+      "name": "caption",
+      "value": "مكثفة فارغة تُشحن عبر ناقل أومي"
+     }
+    ],
+    "voice_ar": "مُكَثِّفَةٌ فَارِغَةٌ تُشْحَنُ عَبْرَ نَاقِلٍ أُومِيٍّ، بِمُوَلِّدٍ تَوَتُّرُهُ إِي.",
+    "voice_en": "An empty capacitor is charged through a resistor, by a generator of voltage E.",
+    "caption_ar": "شحن مكثفة فارغة",
+    "caption_en": "Charging an empty capacitor",
+    "source_ids": [
+     "v2/out/3002/chapter_02/extras.json#q_e04",
+     "v2/out/3002/chapter_02/svg/ch02_rc_circuit.svg"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "u_C النهائي = E || دائما || R يغير السرعة فقط"
+     },
+     {
+      "name": "accent",
+      "value": "R يغير السرعة فقط"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "التَّوَتُّرُ النِّهَائِيُّ بَيْنَ طَرَفَيِ المُكَثِّفَةِ يُسَاوِي إِي دَائِمًا. وَإِرْ يُغَيِّرُ السُّرْعَةَ فَقَطْ.",
+    "voice_en": "The final voltage across the capacitor always equals E. And R only changes the speed.",
+    "caption_ar": "إِرْ يغير السرعة فقط",
+    "caption_en": "R only changes the speed",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-052",
+     "v2/brain/phy_ch02.json#skill_cards/P-RC-03"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "A = RC"
+     },
+     {
+      "name": "right",
+      "value": "A = E ، B = RC"
+     },
+     {
+      "name": "cross_out",
+      "value": "A = RC"
+     },
+     {
+      "name": "fix",
+      "value": "A = E"
+     }
+    ],
+    "voice_ar": "الخَطَأُ: أَ يُسَاوِي إِرْ سِي. الصَّحِيحُ: أَ يُسَاوِي إِي، وَبِي يُسَاوِي إِرْ سِي.",
+    "voice_en": "The mistake: A equals RC. The right answer: A equals E, and B equals RC.",
+    "caption_ar": "الحد الثابت E والأسي RC",
+    "caption_en": "Constant term E, exponential term RC",
+    "source_ids": [
+     "v2/out/3002/chapter_02/extras.json#q_006",
+     "v2/brain/misconceptions/phy.json#MC-PHY-052"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "E = 12 V ، τ = 0,1 s ، عند t = 2τ : u_C ≈ 10,4 V"
+     },
+     {
+      "name": "highlight",
+      "value": "u_C ≈ 10,4 V"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: إِي يُسَاوِي اِثْنَيْ عَشَرَ فُولْط. عِنْدَ ضِعْفِ ثَابِتِ الزَّمَنِ، يَصِلُ التَّوَتُّرُ إِلَى عَشَرَةٍ فَاصِل أَرْبَعَةٍ فُولْط تَقْرِيبًا.",
+    "voice_en": "Example: E equals 12 volts. At twice the time constant, the voltage reaches about 10.4 volts.",
+    "caption_ar": "أقل من E، يقترب منها",
+    "caption_en": "Below E, approaching it",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RC-03"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا للمزيد من الأخطاء الشائعة"
+    }
+   ],
+   "voice_ar": "تَذَكَّرُوا: إِي لِلْقِيمَةِ النِّهَائِيَّةِ، وَإِرْ سِي لِلسُّرْعَةِ. تَابِعُوا فْهِمْتْ لِلْمَزِيدِ.",
+   "voice_en": "Remember: E for the final value, RC for the speed. Follow Fhemt for more.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": [
+    "v2/brain/misconceptions/phy.json#MC-PHY-052"
+   ]
+  },
+  "source_ids": [
+   "v2/brain/misconceptions/phy.json#MC-PHY-052",
+   "v2/brain/phy_ch02.json#skill_cards/P-RC-03",
+   "v2/out/3002/chapter_02/extras.json#q_006",
+   "v2/out/3002/chapter_02/extras.json#q_e04",
+   "v2/out/3002/chapter_02/svg/ch02_rc_circuit.svg"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Final value of u_C = Eg(1 - e^(-t/RC)) as t tends to infinity is Eg",
+    "lhs": "limit(Eg*(1-exp(-t/(R*C))), t, oo)",
+    "rhs": "Eg",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong claim: final value equals Eg/R is false",
+    "lhs": "limit(Eg*(1-exp(-t/(R*C))), t, oo)",
+    "rhs": "Eg/R",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "u_C(0) = 0 for the charging solution",
+    "lhs": "limit(Eg*(1-exp(-t/(R*C))), t, 0)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "tau = RC = 1000 ohm x 100 microfarad = 0.1 s",
+    "lhs": "1000*Rational(1,10000)",
+    "rhs": "Rational(1,10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "t = 0.2 s equals 2 tau",
+    "lhs": "Rational(2,10)/Rational(1,10)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "u_C at t = 2 tau: 12(1 - e^-2) is about 10.4 V",
+    "lhs": "12*(1-exp(-2))",
+    "rhs": "Float(10.4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.05
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 69,
+  "est_seconds": 30,
+  "declared_seconds": 35,
+  "styles_used": [
+   "kinetic",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Final value of u_C = Eg(1 - e^(-t/RC)) as t tends to infinity is Eg",
+    "lhs": "limit(Eg*(1-exp(-t/(R*C))), t, oo)",
+    "rhs": "Eg",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "Eg",
+     "rhs": "Eg"
+    }
+   },
+   {
+    "claim_en": "The wrong claim: final value equals Eg/R is false",
+    "lhs": "limit(Eg*(1-exp(-t/(R*C))), t, oo)",
+    "rhs": "Eg/R",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "Eg",
+     "rhs": "Eg/R"
+    }
+   },
+   {
+    "claim_en": "u_C(0) = 0 for the charging solution",
+    "lhs": "limit(Eg*(1-exp(-t/(R*C))), t, 0)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "tau = RC = 1000 ohm x 100 microfarad = 0.1 s",
+    "lhs": "1000*Rational(1,10000)",
+    "rhs": "Rational(1,10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/10",
+     "rhs": "1/10"
+    }
+   },
+   {
+    "claim_en": "t = 0.2 s equals 2 tau",
+    "lhs": "Rational(2,10)/Rational(1,10)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "u_C at t = 2 tau: 12(1 - e^-2) is about 10.4 V",
+    "lhs": "12*(1-exp(-2))",
+    "rhs": "Float(10.4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.05,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.05 (|diff| = 0.024)",
+     "lhs": "12 - 12*exp(-2)",
+     "rhs": "10.4000000000000"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3492,
+  "output_tokens": 7124,
+  "output_tokens_details": {
+   "thinking_tokens": 4317
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.039764,
+ "batch_price": true
+}

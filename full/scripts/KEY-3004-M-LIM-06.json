@@ -1,0 +1,563 @@
+{
+ "id": "KEY-3004-M-LIM-06",
+ "job": {
+  "id": "KEY-3004-M-LIM-06",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch03",
+  "module": "3004",
+  "chapter": "chapter_03",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-LIM-06",
+  "bac_count": 4,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "نهايات اللوغاريتم: من يغلب؟",
+   "en": "Limits with ln: who wins?"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.graph_draw",
+   "params": [
+    {
+     "name": "curve",
+     "value": "\\ln x"
+    },
+    {
+     "name": "x_min",
+     "value": "0"
+    },
+    {
+     "name": "x_max",
+     "value": "10"
+    },
+    {
+     "name": "marks",
+     "value": "x \\to 0^+ : -\\infty || x \\to +\\infty : +\\infty"
+    },
+    {
+     "name": "accent",
+     "value": "من يغلب؟"
+    }
+   ],
+   "voice_ar": "مَنْ يَغْلِبُ عِنْدَ النِّهَايَاتِ: إِكْس أَمْ لُوغَارِيتْم إِكْس؟",
+   "voice_en": "Who wins at limits: x or ln x?",
+   "caption_ar": "من يغلب: x أم ln x؟",
+   "caption_en": "Who wins: x or ln x?",
+   "source_ids": [
+    "v2/brain/math_ch03.json#skill_cards/M-LIM-06"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "(ln x)/x → ∞ عند +∞"
+     },
+     {
+      "name": "right",
+      "value": "(ln x)/x → 0 عند +∞"
+     },
+     {
+      "name": "cross_out",
+      "value": "→ ∞"
+     },
+     {
+      "name": "fix",
+      "value": "→ 0"
+     }
+    ],
+    "voice_ar": "هَذَا فَخٌّ كَلَاسِيكِيٌّ. إِكْس يَغْلِبُ لُوغَارِيتْم إِكْس، وَالنِّهَايَةُ عِنْدَ زَائِدِ مَا لَا نِهَايَةَ صِفْر.",
+    "voice_en": "This is a classic trap. x beats ln x, and the limit at plus infinity is zero.",
+    "caption_ar": "x يغلب ln x",
+    "caption_en": "x beats ln x",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-114",
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-06"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "x-3\\ln x"
+     },
+     {
+      "name": "to",
+      "value": "x\\left(1-3\\frac{\\ln x}{x}\\right)"
+     },
+     {
+      "name": "accent",
+      "value": "x"
+     }
+    ],
+    "voice_ar": "نُرِيدُ نِهَايَةَ إِكْس نَاقِص ثَلَاثَة لُوغَارِيتْم إِكْس عِنْدَ مَا لَا نِهَايَةَ: نُخْرِجُ إِكْس عَامِلًا.",
+    "voice_en": "We want the limit of x minus 3 ln x at infinity: factor out x.",
+    "caption_ar": "نخرج x عاملا",
+    "caption_en": "Factor out x",
+    "source_ids": [
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-06"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "x\\left(1-3\\frac{\\ln x}{x}\\right)"
+     },
+     {
+      "name": "cancel",
+      "value": "3\\frac{\\ln x}{x}"
+     },
+     {
+      "name": "result",
+      "value": "+\\infty"
+     }
+    ],
+    "voice_ar": "لُوغَارِيتْم إِكْس عَلَى إِكْس يَؤُولُ إِلَى صِفْر، فَالقَوْسُ يَؤُولُ إِلَى وَاحِد وَالنِّهَايَةُ زَائِد مَا لَا نِهَايَةَ.",
+    "voice_en": "(ln x)/x tends to zero, so the bracket tends to one and the limit is plus infinity.",
+    "caption_ar": "القوس → 1 والنهاية +∞",
+    "caption_en": "Bracket → 1, limit +∞",
+    "source_ids": [
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-06"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "ln x → 0 عند 0⁺"
+     },
+     {
+      "name": "right",
+      "value": "ln x → −∞ عند 0⁺"
+     },
+     {
+      "name": "cross_out",
+      "value": "→ 0"
+     },
+     {
+      "name": "fix",
+      "value": "→ −∞"
+     }
+    ],
+    "voice_ar": "وَعِنْدَ صِفْر مِنَ اليَمِينِ، لُوغَارِيتْم إِكْس لَا يَؤُولُ إِلَى صِفْر، بَلْ إِلَى نَاقِص مَا لَا نِهَايَةَ.",
+    "voice_en": "At zero from the right, ln x does not tend to zero, but to minus infinity.",
+    "caption_ar": "عند 0⁺: ln x → −∞",
+    "caption_en": "At 0⁺: ln x → −∞",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-115"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\ln x \\to -\\infty"
+     },
+     {
+      "name": "to",
+      "value": "-3\\ln x \\to +\\infty"
+     },
+     {
+      "name": "accent",
+      "value": "+\\infty"
+     }
+    ],
+    "voice_ar": "إِذَنْ نَاقِص ثَلَاثَة لُوغَارِيتْم إِكْس يَؤُولُ إِلَى زَائِد مَا لَا نِهَايَةَ، وَالنِّهَايَةُ زَائِد مَا لَا نِهَايَةَ فِي الحَالَتَيْنِ.",
+    "voice_en": "So -3 ln x tends to plus infinity, and the limit is plus infinity in both cases.",
+    "caption_ar": "النهاية +∞ في الحالتين",
+    "caption_en": "Limit is +∞ in both cases",
+    "source_ids": [
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-06"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2014 - علوم تجريبية - التمرين 4"
+     },
+     {
+      "name": "question",
+      "value": "f(x) = 1 + 2ln x/x على ]0;+∞[. احسب نهايتي f عند 0⁺ وعند +∞ وفسّر النتيجتين هندسيا."
+     }
+    ],
+    "voice_ar": "هَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا أَلْفَيْنِ وَأَرْبَعَةَ عَشَرَ: احْسِبُوا نِهَايَتَيْ إِفْ.",
+    "voice_en": "This is a real question from the Bac 2014: compute the two limits of f.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "v2/out/3004/chapter_03/practice.json#p_02"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "1+\\frac{2\\ln x}{x}"
+     },
+     {
+      "name": "to",
+      "value": "1+0=1"
+     },
+     {
+      "name": "accent",
+      "value": "1"
+     }
+    ],
+    "voice_ar": "عِنْدَ مَا لَا نِهَايَةَ: لُوغَارِيتْم إِكْس عَلَى إِكْس يَؤُولُ إِلَى صِفْر، فَالنِّهَايَةُ وَاحِد، وَالمُسْتَقِيمُ إِيغْرِيك يُسَاوِي وَاحِد مُقَارِبٌ.",
+    "voice_en": "At infinity: (ln x)/x tends to zero, so the limit is 1 and the line y = 1 is an asymptote.",
+    "caption_ar": "النهاية 1 والمقارب y = 1",
+    "caption_en": "Limit 1, asymptote y = 1",
+    "source_ids": [
+     "v2/out/3004/chapter_03/practice.json#p_02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال 1أ"
+     },
+     {
+      "name": "points",
+      "value": "1"
+     }
+    ],
+    "voice_ar": "وَعِنْدَ صِفْر مِنَ اليَمِينِ: النِّهَايَةُ نَاقِص مَا لَا نِهَايَةَ، وَالمُسْتَقِيمُ إِكْس يُسَاوِي صِفْر مُقَارِبٌ. الجُزْءُ بِنُقْطَةٍ وَاحِدَةٍ.",
+    "voice_en": "At zero from the right: the limit is minus infinity and the line x = 0 is an asymptote. This part is worth one point.",
+    "caption_ar": "x = 0 مقارب، والجزء بنقطة",
+    "caption_en": "x = 0 asymptote; part worth 1 point",
+    "source_ids": [
+     "v2/out/3004/chapter_03/practice.json#p_02"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 6,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "v2/brain/math_ch03.json#skill_cards/M-LIM-06"
+   ]
+  },
+  "source_ids": [
+   "v2/brain/math_ch03.json#skill_cards/M-LIM-06",
+   "v2/brain/misconceptions/math.json#MC-MATH-114",
+   "v2/brain/misconceptions/math.json#MC-MATH-115",
+   "v2/out/3004/chapter_03/practice.json#p_02"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "(ln x)/x tends to 0 at +infinity",
+    "lhs": "limit(log(x)/x, x, oo)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "x ln x tends to 0 at 0+",
+    "lhs": "limit(x*log(x), x, 0)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "x - 3 ln x = x(1 - 3 (ln x)/x)",
+    "lhs": "x - 3*log(x)",
+    "rhs": "x*(1 - 3*log(x)/x)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "the bracket 1 - 3(ln x)/x tends to 1 at +infinity",
+    "lhs": "limit(1 - 3*log(x)/x, x, oo)",
+    "rhs": "1",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "x - 3 ln x tends to +infinity at +infinity (its reciprocal tends to 0)",
+    "lhs": "limit(1/(x - 3*log(x)), x, oo)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "x - 3 ln x tends to +infinity at 0+ (its reciprocal tends to 0)",
+    "lhs": "limit(1/(x - 3*log(x)), x, 0)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "ln x is unbounded at +infinity (1/ln x tends to 0)",
+    "lhs": "limit(1/log(x), x, oo)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "ln x is unbounded at 0+ (1/ln x tends to 0)",
+    "lhs": "limit(1/log(x), x, 0)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "bac 2014: f(x) = 1 + 2 ln x/x tends to 1 at +infinity",
+    "lhs": "limit(1 + 2*log(x)/x, x, oo)",
+    "rhs": "1",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "bac 2014: f tends to -infinity at 0+ (1/f tends to 0)",
+    "lhs": "limit(x/(x + 2*log(x)), x, 0)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 6 bac_paper.exam_sheet.header 42 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 139,
+  "est_seconds": 60,
+  "declared_seconds": 78,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "(ln x)/x tends to 0 at +infinity",
+    "lhs": "limit(log(x)/x, x, oo)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "x ln x tends to 0 at 0+",
+    "lhs": "limit(x*log(x), x, 0)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "x - 3 ln x = x(1 - 3 (ln x)/x)",
+    "lhs": "x - 3*log(x)",
+    "rhs": "x*(1 - 3*log(x)/x)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "x - 3*log(x)",
+     "rhs": "x*(1 - 3*log(x)/x)"
+    }
+   },
+   {
+    "claim_en": "the bracket 1 - 3(ln x)/x tends to 1 at +infinity",
+    "lhs": "limit(1 - 3*log(x)/x, x, oo)",
+    "rhs": "1",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "x - 3 ln x tends to +infinity at +infinity (its reciprocal tends to 0)",
+    "lhs": "limit(1/(x - 3*log(x)), x, oo)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "x - 3 ln x tends to +infinity at 0+ (its reciprocal tends to 0)",
+    "lhs": "limit(1/(x - 3*log(x)), x, 0)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "ln x is unbounded at +infinity (1/ln x tends to 0)",
+    "lhs": "limit(1/log(x), x, oo)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "ln x is unbounded at 0+ (1/ln x tends to 0)",
+    "lhs": "limit(1/log(x), x, 0)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "bac 2014: f(x) = 1 + 2 ln x/x tends to 1 at +infinity",
+    "lhs": "limit(1 + 2*log(x)/x, x, oo)",
+    "rhs": "1",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "bac 2014: f tends to -infinity at 0+ (1/f tends to 0)",
+    "lhs": "limit(x/(x + 2*log(x)), x, 0)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4292,
+  "output_tokens": 10252,
+  "output_tokens_details": {
+   "thinking_tokens": 5860
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.056204,
+ "batch_price": true
+}

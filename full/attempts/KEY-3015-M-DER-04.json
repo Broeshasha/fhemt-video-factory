@@ -1,0 +1,450 @@
+{
+ "id": "KEY-3015-M-DER-04",
+ "job": {
+  "id": "KEY-3015-M-DER-04",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch01",
+  "module": "3015",
+  "chapter": "chapter_01",
+  "also_modules": [],
+  "skill": "M-DER-04",
+  "bac_count": 0,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "whiteboard"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "مشتق دالة مركبة",
+   "en": "Composite derivative"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "whiteboard"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "(f(u))' = f'(u)"
+    },
+    {
+     "name": "to",
+     "value": "(f(u))' = u' \\times f'(u)"
+    },
+    {
+     "name": "accent",
+     "value": "u'"
+    }
+   ],
+   "voice_ar": "مَاذَا يَنْقُصُ هَذِهِ القَاعِدَةَ؟ لِنَرَ مَعًا.",
+   "voice_en": "What is missing from this rule? Let's see together.",
+   "caption_ar": "ماذا ينقص هذه القاعدة؟",
+   "caption_en": "What is missing from this rule?",
+   "source_ids": [
+    "tm/brain/tm_ch01.json#skill_cards/M-DER-04"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7.5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "القاعدة: (f(u))′ = u′ × f′(u)"
+     },
+     {
+      "name": "highlight",
+      "value": "u′"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "مُشْتَقُّ إِفْ يُو يُسَاوِي: يُو بْرِيم، ضَرْبَ إِفْ بْرِيم يُو. فَالدَّاخِلُ لَهُ مُشْتَقٌّ أَيْضًا.",
+    "voice_en": "The derivative of f(u) equals: u prime times f prime of u. The inner function has a derivative too.",
+    "caption_ar": "للدالة الداخلية مشتق أيضا",
+    "caption_en": "The inner function has a derivative too",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-04"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "(f(u))' = u' \\times f'(u)"
+     },
+     {
+      "name": "to",
+      "value": "(\\sqrt{u})' = \\frac{u'}{2\\sqrt{u}}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{u'}{2\\sqrt{u}}"
+     }
+    ],
+    "voice_ar": "وَمِنْ حَالَاتِهَا الخَاصَّةِ الجَذْرُ: مُشْتَقُّ جَذْرِ يُو يُسَاوِي يُو بْرِيم عَلَى اثْنَيْنِ جَذْرِ يُو.",
+    "voice_en": "One special case is the square root: the derivative of the square root of u equals u prime over 2 times the square root of u.",
+    "caption_ar": "حالة خاصة: الجذر",
+    "caption_en": "Special case: the square root",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-04"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "احسب مشتق h(x) = √(x² + 1)"
+     },
+     {
+      "name": "highlight",
+      "value": "√(x² + 1)"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "لِنُطَبِّقْ عَلَى مِثَالٍ: نَحْسُبُ مُشْتَقَّ هَاشْ إِكْس يُسَاوِي جَذْرَ إِكْس تَرْبِيع زَائِد وَاحِدٍ.",
+    "voice_en": "Let's apply it to an example: we compute the derivative of h(x) = square root of x squared plus one.",
+    "caption_ar": "مثال: مشتق h(x)",
+    "caption_en": "Example: the derivative of h(x)",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "u = x^{2} + 1"
+     },
+     {
+      "name": "to",
+      "value": "u' = 2x"
+     },
+     {
+      "name": "accent",
+      "value": "2x"
+     }
+    ],
+    "voice_ar": "أَوَّلًا نُحَدِّدُ الدَّاخِلَ: يُو يُسَاوِي إِكْس تَرْبِيع زَائِد وَاحِدٍ. وَنَشْتَقُّهُ: يُو بْرِيم يُسَاوِي اثْنَانِ إِكْس.",
+    "voice_en": "First we spot the inside: u = x squared plus one. Then we differentiate it: u prime = 2x.",
+    "caption_ar": "نحدد الداخل ونشتقه",
+    "caption_en": "Spot the inside and differentiate it",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-04"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "h'(x) = \\frac{u'}{2\\sqrt{u}}"
+     },
+     {
+      "name": "term",
+      "value": "2x"
+     },
+     {
+      "name": "direction",
+      "value": "up"
+     },
+     {
+      "name": "result",
+      "value": "h'(x) = \\frac{2x}{2\\sqrt{x^{2}+1}}"
+     }
+    ],
+    "voice_ar": "نُعَوِّضُ: يُو بْرِيم عَلَى اثْنَيْنِ جَذْرِ يُو، يُصْبِحُ اثْنَانِ إِكْس عَلَى اثْنَيْنِ جَذْرِ إِكْس تَرْبِيع زَائِد وَاحِدٍ.",
+    "voice_en": "We substitute: u prime over 2 root u becomes 2x over 2 times the square root of x squared plus one.",
+    "caption_ar": "نعوض في القاعدة",
+    "caption_en": "Substitute in the rule",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-04"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\frac{2x}{2\\sqrt{x^{2}+1}}"
+     },
+     {
+      "name": "cancel",
+      "value": "2 || 2"
+     },
+     {
+      "name": "result",
+      "value": "\\frac{x}{\\sqrt{x^{2}+1}}"
+     }
+    ],
+    "voice_ar": "نَخْتَصِرُ العَدَدَ اثْنَيْنِ. فَالنَّاتِجُ: إِكْس عَلَى جَذْرِ إِكْس تَرْبِيع زَائِد وَاحِدٍ.",
+    "voice_en": "We cancel the 2. The result: x over the square root of x squared plus one.",
+    "caption_ar": "نختصر فنحصل على الناتج",
+    "caption_en": "Simplify to get the answer",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "المشتق: (f(u))′ = f′(u)"
+     },
+     {
+      "name": "right",
+      "value": "المشتق: (f(u))′ = u′ × f′(u)"
+     },
+     {
+      "name": "cross_out",
+      "value": "f′(u)"
+     },
+     {
+      "name": "fix",
+      "value": "u′ ×"
+     }
+    ],
+    "voice_ar": "فَخٌّ مَعْرُوفٌ: نِسْيَانُ مُشْتَقِّ الدَّاخِلِ. لَا نَكْتُبُ إِفْ بْرِيم يُو فَقَطْ، بَلْ نَضْرِبُ فِي يُو بْرِيم.",
+    "voice_en": "A classic trap: forgetting the inner derivative. We do not write only f prime of u, we multiply by u prime.",
+    "caption_ar": "فخ معروف: نسيان u′",
+    "caption_en": "A classic trap: forgetting u′",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-083"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "حدّد الدالة الداخلية u واشتقها أولا"
+     },
+     {
+      "name": "highlight",
+      "value": "الدالة الداخلية"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: حَدِّدُوا الدَّالَّةَ الدَّاخِلِيَّةَ يُو، وَاشْتَقُّوهَا أَوَّلًا. وَلَا تَنْسَوْا يُو بْرِيم!",
+    "voice_en": "Remember: spot the inner function u and differentiate it first. And don't forget u prime!",
+    "caption_ar": "حدّدوا الداخل واشتقوه أولا",
+    "caption_en": "Spot the inside, differentiate it first",
+    "source_ids": [
+     "tm/brain/tm_ch01.json#skill_cards/M-DER-04"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4.5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "tm/brain/tm_ch01.json#skill_cards/M-DER-04"
+   ]
+  },
+  "source_ids": [
+   "tm/brain/tm_ch01.json#skill_cards/M-DER-04",
+   "tm/brain/misconceptions/math.json#MC-MATH-083"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The derivative of sqrt(x^2+1) equals x/sqrt(x^2+1)",
+    "lhs": "diff(sqrt(x**2+1), x)",
+    "rhs": "x/sqrt(x**2+1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "u = x^2 + 1 has derivative u' = 2x",
+    "lhs": "diff(x**2+1, x)",
+    "rhs": "2*x",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2x/(2 sqrt(x^2+1)) simplifies to x/sqrt(x^2+1)",
+    "lhs": "(2*x)/(2*sqrt(x**2+1))",
+    "rhs": "x/sqrt(x**2+1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Special case: (sqrt(u))' = u'/(2 sqrt(u))",
+    "lhs": "diff(sqrt(u(x)), x)",
+    "rhs": "diff(u(x), x)/(2*sqrt(u(x)))",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong rule (f(u))' = f'(u) is false (checked with f = sin, u = x^2)",
+    "lhs": "diff(sin(x**2), x)",
+    "rhs": "cos(x**2)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac index count for this skill (0 scored questions out of 494) was left out on purpose, to avoid a misleading impression.",
+   "Special cases (f(ax+b))', (u^n)', (sin u)' from the pack were not used, to keep the video short."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 124,
+  "est_seconds": 54,
+  "declared_seconds": 68,
+  "styles_used": [
+   "math_motion",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The derivative of sqrt(x^2+1) equals x/sqrt(x^2+1)",
+    "lhs": "diff(sqrt(x**2+1), x)",
+    "rhs": "x/sqrt(x**2+1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "x/sqrt(x**2 + 1)",
+     "rhs": "x/sqrt(x**2 + 1)"
+    }
+   },
+   {
+    "claim_en": "u = x^2 + 1 has derivative u' = 2x",
+    "lhs": "diff(x**2+1, x)",
+    "rhs": "2*x",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*x",
+     "rhs": "2*x"
+    }
+   },
+   {
+    "claim_en": "2x/(2 sqrt(x^2+1)) simplifies to x/sqrt(x^2+1)",
+    "lhs": "(2*x)/(2*sqrt(x**2+1))",
+    "rhs": "x/sqrt(x**2+1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "x/sqrt(x**2 + 1)",
+     "rhs": "x/sqrt(x**2 + 1)"
+    }
+   },
+   {
+    "claim_en": "Special case: (sqrt(u))' = u'/(2 sqrt(u))",
+    "lhs": "diff(sqrt(u(x)), x)",
+    "rhs": "diff(u(x), x)/(2*sqrt(u(x)))",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(2*x + 3)/(2*sqrt(x**2 + 3*x + 1))",
+     "rhs": "(2*x + 3)/(2*sqrt(x**2 + 3*x + 1))"
+    }
+   },
+   {
+    "claim_en": "The wrong rule (f(u))' = f'(u) is false (checked with f = sin, u = x^2)",
+    "lhs": "diff(sin(x**2), x)",
+    "rhs": "cos(x**2)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "2*x*cos(x**2)",
+     "rhs": "cos(x**2)"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2916,
+  "output_tokens": 11554,
+  "output_tokens_details": {
+   "thinking_tokens": 7603
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.061338,
+ "batch_price": true,
+ "fails": []
+}

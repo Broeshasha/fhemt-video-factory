@@ -1,0 +1,485 @@
+{
+ "id": "MIST-3015-MC-MATH-245",
+ "job": {
+  "id": "MIST-3015-MC-MATH-245",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "tm/tm_ch10",
+  "module": "3015",
+  "chapter": "chapter_10",
+  "also_modules": [],
+  "misconception": "MC-MATH-245",
+  "quiz_options_using_it": 12,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: الجذران التربيعيان",
+   "en": "Common mistake: the square roots"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\delta"
+    },
+    {
+     "name": "to",
+     "value": "\\delta \\; , \\; -\\delta"
+    },
+    {
+     "name": "accent",
+     "value": "-\\delta"
+    }
+   ],
+   "voice_ar": "هَلِ الجَذْرَانِ التَّرْبِيعِيَّانِ مُتَرَافِقَانِ؟ لَا، بَلْ مُتَعَاكِسَانِ.",
+   "voice_en": "Are the two square roots conjugates? No, they are opposites.",
+   "caption_ar": "مترافقان أم متعاكسان؟",
+   "caption_en": "Conjugate or opposite?",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-245",
+    "tm/brain/tm_ch10.json#skill_cards/M-CPLX-03"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "الجذران مترافقان أو جذر واحد"
+     },
+     {
+      "name": "right",
+      "value": "الجذران δ و −δ متعاكسان"
+     },
+     {
+      "name": "cross_out",
+      "value": "مترافقان"
+     },
+     {
+      "name": "fix",
+      "value": "متعاكسان"
+     }
+    ],
+    "voice_ar": "الخَطَأُ الشَّائِعُ: نَكْتُبُ جَذْرَيْنِ مُتَرَافِقَيْنِ أَوْ جَذْرًا وَاحِدًا فَقَطْ.",
+    "voice_en": "The common mistake: writing two conjugate roots or only one root.",
+    "caption_ar": "خطأ شائع في الجذرين",
+    "caption_en": "A common mistake with the roots",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-245"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "الجذران || δ و −δ || متعاكسان دائما"
+     },
+     {
+      "name": "accent",
+      "value": "متعاكسان دائما"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "الصَّحِيحُ: الجَذْرَانِ دِلْتَا وَسَالِبُ دِلْتَا. هُمَا مُتَعَاكِسَانِ دَائِمًا.",
+    "voice_en": "The right way: the two roots are delta and minus delta. They are always opposite.",
+    "caption_ar": "δ و −δ متعاكسان",
+    "caption_en": "δ and −δ are opposite",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-245",
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-03"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "x^2-y^2=-3 \\; , \\; x^2+y^2=5"
+     },
+     {
+      "name": "to",
+      "value": "x^2=1 \\; , \\; y^2=4"
+     },
+     {
+      "name": "accent",
+      "value": "y^2=4"
+     }
+    ],
+    "voice_ar": "فِي مِثَالِ سَالِبِ ثَلَاثَةٍ وَأَرْبَعَةٍ فِي الجُزْءِ التَّخَيُّلِيِّ، نَجِدُ إِكْس تَرْبِيع يُسَاوِي وَاحِدًا وَإِيغْرِيك تَرْبِيع يُسَاوِي أَرْبَعَةً.",
+    "voice_en": "In the example −3 + 4i, we find x² = 1 and y² = 4.",
+    "caption_ar": "مثال: −3 + 4i",
+    "caption_en": "Example: −3 + 4i",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-03"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "2xy = 4"
+     },
+     {
+      "name": "term",
+      "value": "2"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "xy = 2"
+     }
+    ],
+    "voice_ar": "اثْنَانِ إِكْس إِيغْرِيك يُسَاوِي أَرْبَعَةً. إِشَارَةُ إِكْس إِيغْرِيك هِيَ إِشَارَةُ بِي.",
+    "voice_en": "2xy = 4. The sign of xy is the sign of b.",
+    "caption_ar": "إشارة xy هي إشارة b",
+    "caption_en": "The sign of xy is the sign of b",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-03",
+     "tm/brain/misconceptions/math.json#MC-MATH-245"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "1 + 2i || −1 − 2i || جذران متعاكسان"
+     },
+     {
+      "name": "accent",
+      "value": "−1 − 2i"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "إِكْس وَإِيغْرِيك مِنْ نَفْسِ الإِشَارَةِ، فَنَكْتُبُ الجَذْرَيْنِ المُتَعَاكِسَيْنِ كَمَا تَرَوْنَ.",
+    "voice_en": "x and y have the same sign, so we write the two opposite roots as you see.",
+    "caption_ar": "الجواب: جذران متعاكسان",
+    "caption_en": "The answer: two opposite roots",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-03"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِتَفْهَمُوا أَكْثَرَ.",
+   "voice_en": "Follow Fhemt to understand more.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/misconceptions/math.json#MC-MATH-245",
+   "tm/brain/tm_ch10.json#skill_cards/M-CPLX-03"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "x² from the system x²−y²=−3 and x²+y²=5 is (5−3)/2 = 1",
+    "lhs": "(5+(-3))/2",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "y² from the same system is (5+3)/2 = 4",
+    "lhs": "(5-(-3))/2",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "|−3+4i| = 5",
+    "lhs": "sqrt(3**2+4**2)",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2xy = 4 gives xy = 2",
+    "lhs": "4/2",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "root 1+2i: x²−y² = −3",
+    "lhs": "1**2-2**2",
+    "rhs": "-3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "root 1+2i: 2xy = 4",
+    "lhs": "2*1*2",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "root −1−2i: 2xy = 4",
+    "lhs": "2*(-1)*(-2)",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "root −1−2i: x²−y² = −3",
+    "lhs": "(-1)**2-(-2)**2",
+    "rhs": "-3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Opposite roots: real parts 1 and −1 add to 0",
+    "lhs": "1+(-1)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Conjugate roots (the wrong version) would have real parts adding to 2, not 0",
+    "lhs": "1+1",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "No wrong-answer example for −3 + 4i is shown, because the pack gives wrong options only for other numbers.",
+   "No claim about how many students make this mistake (the pack has no data)."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 66,
+  "est_seconds": 29,
+  "declared_seconds": 38,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "x² from the system x²−y²=−3 and x²+y²=5 is (5−3)/2 = 1",
+    "lhs": "(5+(-3))/2",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "y² from the same system is (5+3)/2 = 4",
+    "lhs": "(5-(-3))/2",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4",
+     "rhs": "4"
+    }
+   },
+   {
+    "claim_en": "|−3+4i| = 5",
+    "lhs": "sqrt(3**2+4**2)",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5",
+     "rhs": "5"
+    }
+   },
+   {
+    "claim_en": "2xy = 4 gives xy = 2",
+    "lhs": "4/2",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "root 1+2i: x²−y² = −3",
+    "lhs": "1**2-2**2",
+    "rhs": "-3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-3",
+     "rhs": "-3"
+    }
+   },
+   {
+    "claim_en": "root 1+2i: 2xy = 4",
+    "lhs": "2*1*2",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4",
+     "rhs": "4"
+    }
+   },
+   {
+    "claim_en": "root −1−2i: 2xy = 4",
+    "lhs": "2*(-1)*(-2)",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4",
+     "rhs": "4"
+    }
+   },
+   {
+    "claim_en": "root −1−2i: x²−y² = −3",
+    "lhs": "(-1)**2-(-2)**2",
+    "rhs": "-3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-3",
+     "rhs": "-3"
+    }
+   },
+   {
+    "claim_en": "Opposite roots: real parts 1 and −1 add to 0",
+    "lhs": "1+(-1)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "Conjugate roots (the wrong version) would have real parts adding to 2, not 0",
+    "lhs": "1+1",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 2)",
+     "lhs": "2",
+     "rhs": "0"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2681,
+  "output_tokens": 8126,
+  "output_tokens_details": {
+   "thinking_tokens": 5105
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.043963,
+ "batch_price": true
+}

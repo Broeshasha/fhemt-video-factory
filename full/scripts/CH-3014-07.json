@@ -1,0 +1,363 @@
+{
+ "id": "CH-3014-07",
+ "job": {
+  "id": "CH-3014-07",
+  "kind": "chapter",
+  "subject": "math",
+  "batch": "v2/math_ari1",
+  "module": "3014",
+  "chapter": "chapter_07",
+  "also_modules": [],
+  "example_skill": "M-ARI-03",
+  "styles": [
+   "math_motion",
+   "big_numbers",
+   "whiteboard"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   120
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "الحساب 1: القسمة والموافقات في دقيقتين",
+   "en": "Arithmetic 1: divisibility and congruences in 2 minutes"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "big_numbers",
+   "whiteboard"
+  ],
+  "hook": {
+   "seconds": 6,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "462 = 210 \\times 2 + 42"
+    },
+    {
+     "name": "to",
+     "value": "210 = 42 \\times 5 + 0"
+    },
+    {
+     "name": "accent",
+     "value": "42"
+    }
+   ],
+   "voice_ar": "هَلْ تَعْرِفُونَ كَيْفَ نَجِدُ القَاسِمَ المُشْتَرَكَ الأَكْبَرَ لِعَدَدَيْنِ فِي خُطْوَتَيْنِ فَقَطْ؟",
+   "voice_en": "Do you know how to find the greatest common divisor of two numbers in just two steps?",
+   "caption_ar": "القاسم المشترك الأكبر في خطوتين",
+   "caption_en": "The PGCD in two steps",
+   "source_ids": [
+    "v2/brain/math_ari1.json#skill_cards/M-ARI-03"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3014/chapter_07/svg/fig_01_multiples.svg"
+     },
+     {
+      "name": "caption",
+      "value": "قابلية القسمة: المضاعفات"
+     }
+    ],
+    "voice_ar": "نَبْدَأُ بِقَابِلِيَّةِ القِسْمَةِ. عَدَدٌ يَقْسِمُ عَدَدًا آخَرَ، إِذَا كَانَ الثَّانِي مِنْ مُضَاعَفَاتِ الأَوَّلِ.",
+    "voice_en": "We start with divisibility. One number divides another if the second is a multiple of the first.",
+    "caption_ar": "قابلية القسمة",
+    "caption_en": "Divisibility",
+    "source_ids": [
+     "v2/brain/math_ari1.json#skill_cards/M-ARI-01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "a = bq + r مع 0 ≤ r < b"
+     },
+     {
+      "name": "highlight",
+      "value": "0 ≤ r < b"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "ثُمَّ القِسْمَةُ الإِقْلِيدِيَّةُ: المَقْسُومُ يُسَاوِي القَاسِمَ ضَرْبَ الخَارِجِ زَائِدَ البَاقِي. وَالبَاقِي لَا يَكُونُ سَالِبًا أَبَدًا.",
+    "voice_en": "Then Euclidean division: the dividend equals the divisor times the quotient plus the remainder. And the remainder is never negative.",
+    "caption_ar": "القسمة الإقليدية",
+    "caption_en": "Euclidean division",
+    "source_ids": [
+     "v2/brain/math_ari1.json#skill_cards/M-ARI-02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "(a ; b)"
+     },
+     {
+      "name": "to",
+      "value": "(b ; r)"
+     },
+     {
+      "name": "accent",
+      "value": "r"
+     }
+    ],
+    "voice_ar": "نَقْسِمُ ثُمَّ نَسْتَبْدِلُ الزَّوْجَ الأَوَّلَ بِالقَاسِمِ وَالبَاقِي. وَالقَاسِمُ المُشْتَرَكُ الأَكْبَرُ هُوَ آخِرُ بَاقٍ غَيْرِ مَعْدُومٍ.",
+    "voice_en": "We divide, then replace the first pair by the divisor and the remainder. The PGCD is the last non-zero remainder.",
+    "caption_ar": "خوارزمية إقليدس",
+    "caption_en": "Euclid's algorithm",
+    "source_ids": [
+     "v2/brain/math_ari1.json#skill_cards/M-ARI-03"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "big_numbers.count_up",
+    "params": [
+     {
+      "name": "value",
+      "value": "42"
+     },
+     {
+      "name": "label",
+      "value": "القاسم المشترك الأكبر لـ 462 و 210"
+     }
+    ],
+    "voice_ar": "نَقْسِمُ أَرْبَعَمِائَةٍ وَاثْنَيْنِ وَسِتِّينَ عَلَى مِائَتَيْنِ وَعَشَرَةٍ، فَيَبْقَى اثْنَانِ وَأَرْبَعُونَ. ثُمَّ يَنْقَسِمُ مِائَتَانِ وَعَشَرَةٌ عَلَيْهِ تَمَامًا، فَهُوَ القَاسِمُ المُشْتَرَكُ الأَكْبَرُ.",
+    "voice_en": "We divide 462 by 210, which leaves 42. Then 210 is exactly divisible by it, so it is the PGCD.",
+    "caption_ar": "النتيجة: 42",
+    "caption_en": "Result: 42",
+    "source_ids": [
+     "v2/brain/math_ari1.json#skill_cards/M-ARI-03"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "نجمع ونضرب ولا نقسم"
+     },
+     {
+      "name": "highlight",
+      "value": "ولا نقسم"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "فِي المُوَافَقَاتِ نَجْمَعُ وَنَضْرِبُ وَنَرْفَعُ إِلَى قُوَّةٍ، لَكِنْ لَا نَقْسِمُ. وَفِي البَوَاقِي الدَّوْرِيَّةِ نَخْتَزِلُ الأُسَّ بِتَرْدِيدِ الدَّوْرِ.",
+    "voice_en": "In congruences we add, multiply and raise to a power, but we never divide. For periodic remainders we reduce the exponent modulo the period.",
+    "caption_ar": "الموافقات والبواقي الدورية",
+    "caption_en": "Congruences and periodic remainders",
+    "source_ids": [
+     "v2/brain/math_ari1.json#skill_cards/M-ARI-04",
+     "v2/brain/math_ari1.json#skill_cards/M-ARI-05"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "big_numbers.growing_bars",
+    "params": [
+     {
+      "name": "bars",
+      "value": "قابلية القسمة=19 || القسمة الإقليدية=34 || القاسم المشترك الأكبر=37 || الموافقات=33 || بواقي القوى=31"
+     }
+    ],
+    "voice_ar": "فِي فِهْرِسِ أَسْئِلَةِ البَكَالُورْيَا الحَقِيقِيَّةِ، مِنْ أَلْفَيْنِ وَثَمَانِيَةٍ إِلَى أَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ: سَبْعَةٌ وَثَلَاثُونَ سُؤَالًا مُنَقَّطًا عَنِ القَاسِمِ المُشْتَرَكِ.",
+    "voice_en": "In our index of real bac papers, 2008-2026: 37 scored questions on the PGCD.",
+    "caption_ar": "أسئلة منقطة في فهرس البكالوريا",
+    "caption_en": "Scored questions in the bac index",
+    "source_ids": [
+     "v2/brain/math/bac_steps.json#3014/count/M-ARI-01",
+     "v2/brain/math/bac_steps.json#3014/count/M-ARI-02",
+     "v2/brain/math/bac_steps.json#3014/count/M-ARI-03",
+     "v2/brain/math/bac_steps.json#3014/count/M-ARI-04",
+     "v2/brain/math/bac_steps.json#3014/count/M-ARI-05"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3014/chapter_07/svg/fig_06_place_value_2013.svg"
+     },
+     {
+      "name": "caption",
+      "value": "أنظمة التعداد: القيمة المكانية"
+     }
+    ],
+    "voice_ar": "وَفِي أَنْظِمَةِ التَّعْدَادِ نُحَوِّلُ بِقِسْمَاتٍ مُتَتَابِعَةٍ عَلَى الأَسَاسِ، وَنَقْرَأُ البَوَاقِيَ مِنَ الأَخِيرِ.",
+    "voice_en": "In numeral systems we convert with successive divisions by the base and read the remainders from the last.",
+    "caption_ar": "أنظمة التعداد",
+    "caption_en": "Numeral systems",
+    "source_ids": [
+     "v2/brain/math_ari1.json#skill_cards/M-ARI-07"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "شُكْرًا لِمُتَابَعَتِكُمْ. تَابِعُوا فْهِمْتْ، وَتَعَلَّمُوا خُطْوَةً بِخُطْوَةٍ.",
+   "voice_en": "Thanks for watching. Follow Fhemt and learn step by step.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3014/chapter_07/source.json#chapter.title",
+   "v2/brain/math_ari1.json#skill_cards/M-ARI-01",
+   "v2/brain/math_ari1.json#skill_cards/M-ARI-02",
+   "v2/brain/math_ari1.json#skill_cards/M-ARI-03",
+   "v2/brain/math_ari1.json#skill_cards/M-ARI-04",
+   "v2/brain/math_ari1.json#skill_cards/M-ARI-05",
+   "v2/brain/math_ari1.json#skill_cards/M-ARI-07",
+   "v2/brain/math/bac_steps.json#3014/count/M-ARI-01",
+   "v2/brain/math/bac_steps.json#3014/count/M-ARI-02",
+   "v2/brain/math/bac_steps.json#3014/count/M-ARI-03",
+   "v2/brain/math/bac_steps.json#3014/count/M-ARI-04",
+   "v2/brain/math/bac_steps.json#3014/count/M-ARI-05"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "First Euclid step: 462 = 210 x 2 + 42",
+    "lhs": "462",
+    "rhs": "210*2+42",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Second Euclid step: 210 = 42 x 5 + 0",
+    "lhs": "210",
+    "rhs": "42*5+0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "42 divides 462 (462 = 42 x 11)",
+    "lhs": "462",
+    "rhs": "42*11",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "Explanation of the other skills (M-ARI-06 congruence equations and systems, M-ARI-08 divisibility criteria) was left out for time; no outside facts were added."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 129,
+  "est_seconds": 56,
+  "declared_seconds": 65,
+  "styles_used": [
+   "big_numbers",
+   "math_motion",
+   "whiteboard"
+  ],
+  "sympy": [
+   {
+    "claim_en": "First Euclid step: 462 = 210 x 2 + 42",
+    "lhs": "462",
+    "rhs": "210*2+42",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "462",
+     "rhs": "462"
+    }
+   },
+   {
+    "claim_en": "Second Euclid step: 210 = 42 x 5 + 0",
+    "lhs": "210",
+    "rhs": "42*5+0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "210",
+     "rhs": "210"
+    }
+   },
+   {
+    "claim_en": "42 divides 462 (462 = 42 x 11)",
+    "lhs": "462",
+    "rhs": "42*11",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "462",
+     "rhs": "462"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 6947,
+  "output_tokens": 13393,
+  "output_tokens_details": {
+   "thinking_tokens": 9472
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.074564,
+ "batch_price": true
+}

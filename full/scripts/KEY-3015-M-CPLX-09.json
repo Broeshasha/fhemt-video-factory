@@ -1,0 +1,434 @@
+{
+ "id": "KEY-3015-M-CPLX-09",
+ "job": {
+  "id": "KEY-3015-M-CPLX-09",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch10",
+  "module": "3015",
+  "chapter": "chapter_10",
+  "also_modules": [],
+  "skill": "M-CPLX-09",
+  "bac_count": 3,
+  "styles": [
+   "wrong_right",
+   "notebook",
+   "math_motion"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "مجموعات النقط في الأعداد المركبة",
+   "en": "Point sets in complex numbers"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "wrong_right",
+   "notebook",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "|z − 1 + 2i| = r : المركز −1 + 2i"
+    },
+    {
+     "name": "right",
+     "value": "|z − 1 + 2i| = r : المركز 1 − 2i"
+    },
+    {
+     "name": "cross_out",
+     "value": "−1 + 2i"
+    },
+    {
+     "name": "fix",
+     "value": "1 − 2i"
+    }
+   ],
+   "voice_ar": "هَلْ تَقْرَؤُونَ مَرْكَزَ الدَّائِرَةِ بِالإِشَارَةِ الصَّحِيحَةِ؟",
+   "voice_en": "Do you read the centre of the circle with the right sign?",
+   "caption_ar": "انتبهوا لإشارة المركز",
+   "caption_en": "Watch the sign of the centre",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-266"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "|z − z_Ω| = r : دائرة || |z − z_A| = |z − z_B| : محور [AB] || arg(z − z_A) = θ : نصف مستقيم"
+     }
+    ],
+    "voice_ar": "فِي الأَعْدَادِ المُرَكَّبَةِ ثَلَاثُ مَجْمُوعَاتٍ مُهِمَّةٌ. الأُولَى دَائِرَةٌ، وَالثَّانِيَةُ مِحْوَرُ قِطْعَةٍ، وَالثَّالِثَةُ نِصْفُ مُسْتَقِيمٍ.",
+    "voice_en": "In complex numbers there are three important sets. The first is a circle, the second is the perpendicular bisector of a segment, and the third is a half-line.",
+    "caption_ar": "ثلاث مجموعات للنقط",
+    "caption_en": "Three point sets",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-09"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "notebook.highlighter",
+    "params": [
+     {
+      "name": "text",
+      "value": "عيّن مجموعة النقط: |2z − 4 + 2i| = 6"
+     },
+     {
+      "name": "highlight",
+      "value": "|2z − 4 + 2i| = 6"
+     }
+    ],
+    "voice_ar": "لِنُعَيِّنْ مَجْمُوعَةَ النِّقَاطِ: طُوَيْلَةُ اثْنَيْنِ زِدْ نَاقِصِ أَرْبَعَةٍ زَائِدِ اثْنَيْنِ إِي تُسَاوِي سِتَّةً.",
+    "voice_en": "Let's find the set of points: the modulus of 2z − 4 + 2i equals 6.",
+    "caption_ar": "مثال: عيّنوا المجموعة",
+    "caption_en": "Example: find the set",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-09"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "|2z-4+2i|=6"
+     },
+     {
+      "name": "to",
+      "value": "2|z-(2-i)|=6"
+     },
+     {
+      "name": "accent",
+      "value": "2|z-(2-i)|"
+     }
+    ],
+    "voice_ar": "أَخْرِجُوا مُعَامِلَ زِدْ أَوَّلًا، وَهُوَ هُنَا اثْنَانِ. نَكْتُبُ اثْنَيْنِ ضَرْبَ طُوَيْلَةِ زِدْ نَاقِصِ العَدَدِ اثْنَيْنِ نَاقِصِ إِي.",
+    "voice_en": "First factor out the coefficient of z, here 2. We write 2 times the modulus of z minus (2 − i).",
+    "caption_ar": "أخرجوا المعامل أولا",
+    "caption_en": "Factor out the coefficient first",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-09"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "2|z-(2-i)|=6"
+     },
+     {
+      "name": "term",
+      "value": "2"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "|z-(2-i)|=3"
+     }
+    ],
+    "voice_ar": "ثُمَّ نَقْسِمُ الطَّرَفَيْنِ عَلَى اثْنَيْنِ، فَنَجِدُ طُوَيْلَةَ زِدْ نَاقِصِ العَدَدِ اثْنَيْنِ نَاقِصِ إِي تُسَاوِي ثَلَاثَةً.",
+    "voice_en": "Then we divide both sides by 2 and find the modulus of z minus (2 − i) equals 3.",
+    "caption_ar": "نقسم على المعامل",
+    "caption_en": "Divide by the coefficient",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-09"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "دائرة مركزها Ω(2 − i) ونصف قطرها 3"
+     },
+     {
+      "name": "color",
+      "value": "amber"
+     }
+    ],
+    "voice_ar": "الجَوَابُ: دَائِرَةٌ مَرْكَزُهَا أُومِيغَا، لَاحِقَتُهَا اثْنَانِ نَاقِصُ إِي، وَنِصْفُ قُطْرِهَا ثَلَاثَةٌ.",
+    "voice_en": "The answer: a circle whose centre is Ω, with affix 2 − i, and whose radius is 3.",
+    "caption_ar": "الجواب: دائرة",
+    "caption_en": "The answer: a circle",
+    "source_ids": [
+     "tm/brain/tm_ch10.json#skill_cards/M-CPLX-09"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "|2z − 4 + 2i| = 6 ⟹ نصف القطر 6"
+     },
+     {
+      "name": "right",
+      "value": "|z − (2 − i)| = 3 ⟹ نصف القطر 3"
+     },
+     {
+      "name": "cross_out",
+      "value": "نصف القطر 6"
+     },
+     {
+      "name": "fix",
+      "value": "نصف القطر 3"
+     }
+    ],
+    "voice_ar": "فَخٌّ مَعْرُوفٌ: قِرَاءَةُ سِتَّةٍ كَنِصْفِ قُطْرٍ دُونَ إِخْرَاجِ المُعَامِلِ. الصَّحِيحُ أَنَّ نِصْفَ القُطْرِ ثَلَاثَةٌ.",
+    "voice_en": "A classic trap: reading 6 as the radius without factoring out the coefficient. The right radius is 3.",
+    "caption_ar": "فخ: نصف القطر",
+    "caption_en": "Trap: the radius",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-266",
+     "tm/brain/misconceptions/math.json#MC-MATH-269"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "|z-1+2i|"
+     },
+     {
+      "name": "to",
+      "value": "|z-(1-2i)|"
+     },
+     {
+      "name": "accent",
+      "value": "(1-2i)"
+     }
+    ],
+    "voice_ar": "وَلِقِرَاءَةِ المَرْكَزِ بِإِشَارَةٍ صَحِيحَةٍ نَكْتُبُ: طُوَيْلَةَ زِدْ نَاقِصِ العَدَدِ وَاحِدٍ نَاقِصِ اثْنَيْنِ إِي.",
+    "voice_en": "To read the centre with the right sign we write: the modulus of z minus (1 − 2i).",
+    "caption_ar": "اكتبوا z − z_Ω بالضبط",
+    "caption_en": "Write z − z_Ω exactly",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-266"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "arg(z − a) = θ : نصف مستقيم دون a"
+     },
+     {
+      "name": "color",
+      "value": "soft"
+     }
+    ],
+    "voice_ar": "وَانْتَبِهُوا لِطَرَفِ نِصْفِ المُسْتَقِيمِ: العُمْدَةُ غَيْرُ مُعَرَّفَةٍ عِنْدَمَا زِدْ يُسَاوِي أَ، فَالمَبْدَأُ مُسْتَثْنًى.",
+    "voice_en": "Watch the end of a half-line: the argument is not defined when z equals a, so the origin is excluded.",
+    "caption_ar": "المبدأ مستثنى",
+    "caption_en": "The origin is excluded",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-268"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/tm_ch10.json#skill_cards/M-CPLX-09",
+   "tm/brain/misconceptions/math.json#MC-MATH-266",
+   "tm/brain/misconceptions/math.json#MC-MATH-268",
+   "tm/brain/misconceptions/math.json#MC-MATH-269"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "2z − 4 + 2i = 2(z − (2 − i))",
+    "lhs": "2*z - 4 + 2*i",
+    "rhs": "2*(z - (2 - i))",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "6 divided by 2 equals 3",
+    "lhs": "Rational(6,2)",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "z − 1 + 2i = z − (1 − 2i)",
+    "lhs": "z - 1 + 2*i",
+    "rhs": "z - (1 - 2*i)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong centre −1 + 2i is not the right centre 1 − 2i",
+    "lhs": "-1 + 2*i",
+    "rhs": "1 - 2*i",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong radius 6 is not the right radius 3",
+    "lhs": "6",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The pack gives no concrete wrong numbers: the wrong centre −1 + 2i (sign flipped) and the wrong radius 6 are illustrations of the registry mistakes MC-MATH-266 (wrong sign, coefficient not factored out).",
+   "The bac_fact count (3 scored questions, 2018-2019) was not used, since a key_idea video does not require it."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 123,
+  "est_seconds": 53,
+  "declared_seconds": 63,
+  "styles_used": [
+   "math_motion",
+   "notebook",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "2z − 4 + 2i = 2(z − (2 − i))",
+    "lhs": "2*z - 4 + 2*i",
+    "rhs": "2*(z - (2 - i))",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*i + 2*z - 4",
+     "rhs": "2*i + 2*z - 4"
+    }
+   },
+   {
+    "claim_en": "6 divided by 2 equals 3",
+    "lhs": "Rational(6,2)",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3",
+     "rhs": "3"
+    }
+   },
+   {
+    "claim_en": "z − 1 + 2i = z − (1 − 2i)",
+    "lhs": "z - 1 + 2*i",
+    "rhs": "z - (1 - 2*i)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*i + z - 1",
+     "rhs": "2*i + z - 1"
+    }
+   },
+   {
+    "claim_en": "The wrong centre −1 + 2i is not the right centre 1 − 2i",
+    "lhs": "-1 + 2*i",
+    "rhs": "1 - 2*i",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "2*i - 1",
+     "rhs": "1 - 2*i"
+    }
+   },
+   {
+    "claim_en": "The wrong radius 6 is not the right radius 3",
+    "lhs": "6",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 3)",
+     "lhs": "6",
+     "rhs": "3"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3102,
+  "output_tokens": 13703,
+  "output_tokens_details": {
+   "thinking_tokens": 9685
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.072269,
+ "batch_price": true
+}

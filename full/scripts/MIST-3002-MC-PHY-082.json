@@ -1,0 +1,309 @@
+{
+ "id": "MIST-3002-MC-PHY-082",
+ "job": {
+  "id": "MIST-3002-MC-PHY-082",
+  "kind": "mistake",
+  "subject": "phy",
+  "batch": "v2/phy_ch03",
+  "module": "3002",
+  "chapter": "chapter_03",
+  "also_modules": [
+   "3012"
+  ],
+  "misconception": "MC-PHY-082",
+  "quiz_options_using_it": 6,
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "kinetic"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-code (written in session, no API)",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: القانون الثاني لنيوتن",
+   "en": "Common mistake: Newton's second law"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "خطأ: \\(\\sum F = m v\\)"
+    },
+    {
+     "name": "right",
+     "value": "صحيح: \\(\\sum F = m a_G\\)"
+    },
+    {
+     "name": "cross_out",
+     "value": "m v"
+    },
+    {
+     "name": "fix",
+     "value": "m a_G"
+    }
+   ],
+   "voice_ar": "هَلْ تَصِحُّ هَذِهِ الصِّيغَةُ؟ المَحْصِلَةُ تُسَاوِي الكُتْلَةَ ضَرْبَ السُّرْعَةِ.",
+   "voice_en": "Is this formula correct? The resultant equals mass times velocity.",
+   "caption_ar": "هل هذه الصيغة صحيحة؟",
+   "caption_en": "Is this formula correct?",
+   "source_ids": [
+    "v2/brain/misconceptions/phy.json#MC-PHY-082"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 4,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "السرعة || ليست || التسارع"
+     },
+     {
+      "name": "accent",
+      "value": "التسارع"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "هُنَا نَضَعُ السُّرْعَةَ بَدَلَ التَّسَارُعِ. وَهَذَا هُوَ الخَطَأُ.",
+    "voice_en": "Here velocity is put in place of acceleration. That is the mistake.",
+    "caption_ar": "السرعة بدل التسارع",
+    "caption_en": "Velocity instead of acceleration",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-082"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "في مرجع غاليلي: \\(\\sum F = m a_G\\)"
+     },
+     {
+      "name": "highlight",
+      "value": "مرجع غاليلي"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "الصَّوَابُ: مَجْمُوعُ القُوَى الخَارِجِيَّةِ يُسَاوِي الكُتْلَةَ ضَرْبَ التَّسَارُعِ، فِي مَرْجِعٍ غَالِيلِيٍّ.",
+    "voice_en": "The right form: the sum of external forces equals mass times acceleration, in a Galilean frame.",
+    "caption_ar": "المحصلة = الكتلة × التسارع",
+    "caption_en": "Resultant = mass × acceleration",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-082",
+     "v2/brain/phy_ch03.json#skill_cards/P-MEC-03"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "الكتلة 2 kg || المحصلة 6 N || نحسب التسارع"
+     },
+     {
+      "name": "accent",
+      "value": "المحصلة 6 N"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "لِنُطَبِّقْ: جِسْمٌ كُتْلَتُهُ كِيلُوغْرَامَانِ، وَالمَحْصِلَةُ سِتَّةُ نِيُوتُنْ. مَا تَسَارُعُهُ؟",
+    "voice_en": "Let's apply it: a body of mass two kilograms, resultant six newtons. What is its acceleration?",
+    "caption_ar": "مثال: 2 kg و 6 N",
+    "caption_en": "Example: 2 kg and 6 N",
+    "source_ids": [
+     "v2/brain/phy_ch03.json#skill_cards/P-MEC-03"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "التسارع: a = 6/2 = 3 m/s²"
+     },
+     {
+      "name": "highlight",
+      "value": "3 m/s²"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "نَقْسِمُ المَحْصِلَةَ عَلَى الكُتْلَةِ: سِتَّةٌ عَلَى اثْنَيْنِ يُسَاوِي ثَلَاثَةَ أَمْتَارٍ فِي الثَّانِيَةِ التَّرْبِيعِ.",
+    "voice_en": "We divide the resultant by the mass: six over two equals three metres per second squared.",
+    "caption_ar": "التسارع يساوي 3 m/s²",
+    "caption_en": "Acceleration equals 3 m/s²",
+    "source_ids": [
+     "v2/brain/phy_ch03.json#skill_cards/P-MEC-03"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "حدد الجملة || ثم القوى الخارجية || ثم اكتب القانون"
+     },
+     {
+      "name": "accent",
+      "value": "حدد الجملة"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "وَقَبْلَ كُلِّ شَيْءٍ: حَدِّدُوا الجُمْلَةَ، ثُمَّ كُلَّ القُوَى الخَارِجِيَّةِ عَلَيْهَا.",
+    "voice_en": "And first of all: choose the system, then every external force on it.",
+    "caption_ar": "حددوا الجملة أولا",
+    "caption_en": "Choose the system first",
+    "source_ids": [
+     "v2/brain/phy_ch03.json#skill_cards/P-MEC-03"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا للمزيد من الأخطاء الشائعة"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِمَزِيدٍ مِنَ الأَخْطَاءِ الشَّائِعَةِ.",
+   "voice_en": "Follow Fhemt for more common mistakes.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3002/chapter_03/source.json#chapter.title",
+   "v2/brain/misconceptions/phy.json#MC-PHY-082",
+   "v2/brain/phy_ch03.json#skill_cards/P-MEC-03"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The wrong version m*v is not the same as the correct m*a (velocity is not acceleration).",
+    "lhs": "m*w",
+    "rhs": "m*a",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Worked example: a = 6/2 = 3 m/s^2.",
+    "lhs": "Integer(6)/Integer(2)",
+    "rhs": "Integer(3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Consistency: m*a with m = 2 and a = 3 gives the resultant 6 N.",
+    "lhs": "2*3",
+    "rhs": "6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 66,
+  "est_seconds": 29,
+  "declared_seconds": 35,
+  "styles_used": [
+   "kinetic",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The wrong version m*v is not the same as the correct m*a (velocity is not acceleration).",
+    "lhs": "m*w",
+    "rhs": "m*a",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "m*w",
+     "rhs": "a*m"
+    }
+   },
+   {
+    "claim_en": "Worked example: a = 6/2 = 3 m/s^2.",
+    "lhs": "Integer(6)/Integer(2)",
+    "rhs": "Integer(3)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3",
+     "rhs": "3"
+    }
+   },
+   {
+    "claim_en": "Consistency: m*a with m = 2 and a = 3 gives the resultant 6 N.",
+    "lhs": "2*3",
+    "rhs": "6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "6",
+     "rhs": "6"
+    }
+   }
+  ]
+ },
+ "usage": {},
+ "cost_usd": 0.0,
+ "batch_price": false
+}

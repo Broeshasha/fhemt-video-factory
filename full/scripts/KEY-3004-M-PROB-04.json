@@ -1,0 +1,463 @@
+{
+ "id": "KEY-3004-M-PROB-04",
+ "job": {
+  "id": "KEY-3004-M-PROB-04",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_prob",
+  "module": "3004",
+  "chapter": "chapter_07",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-PROB-04",
+  "bac_count": 3,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "القوائم والترتيبات",
+   "en": "Lists and arrangements"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "10^{4}"
+    },
+    {
+     "name": "to",
+     "value": "A_{10}^{4}"
+    },
+    {
+     "name": "accent",
+     "value": "A_{10}^{4}"
+    }
+   ],
+   "voice_ar": "كَمْ رَمْزًا مُمْكِنًا مِنْ أَرْبَعَةِ أَرْقَامٍ؟",
+   "voice_en": "How many codes are possible with four digits?",
+   "caption_ar": "كم رمزا ممكنا؟",
+   "caption_en": "How many codes are possible?",
+   "source_ids": [
+    "v2/brain/math_prob.json#skill_cards/M-PROB-04"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "هل الترتيب مهم؟ هل التكرار ممكن؟"
+     },
+     {
+      "name": "circle",
+      "value": "الترتيب مهم"
+     }
+    ],
+    "voice_ar": "اِسْأَلُوا أَوَّلًا: هَلِ التَّرْتِيبُ مُهِمٌّ؟ وَهَلِ التَّكْرَارُ مُمْكِنٌ؟",
+    "voice_en": "First ask: does order matter? Is repetition possible?",
+    "caption_ar": "سؤالان قبل أي حساب",
+    "caption_en": "Two questions before any calculation",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "10 \\times 10 \\times 10 \\times 10"
+     },
+     {
+      "name": "to",
+      "value": "10^{4} = 10000"
+     },
+     {
+      "name": "accent",
+      "value": "10^{4}"
+     }
+    ],
+    "voice_ar": "مَعَ الإِرْجَاعِ، لِكُلِّ خَانَةٍ عَشَرَةُ اخْتِيَارَاتٍ. نَضْرِبُ عَشَرَةً فِي نَفْسِهَا أَرْبَعَ مَرَّاتٍ. عَشَرَةٌ أُسْ أَرْبَعَةٍ تُسَاوِي عَشَرَةَ آلَافٍ.",
+    "voice_en": "With replacement, each place has ten choices. We multiply ten by itself four times. Ten to the power four equals ten thousand.",
+    "caption_ar": "مع التكرار: 10⁴ = 10000",
+    "caption_en": "With repetition: 10⁴ = 10000",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-04"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\frac{10 \\times 9 \\times 8 \\times 7 \\times 6!}{6!}"
+     },
+     {
+      "name": "cancel",
+      "value": "6!"
+     },
+     {
+      "name": "result",
+      "value": "10 \\times 9 \\times 8 \\times 7 = 5040"
+     }
+    ],
+    "voice_ar": "دُونَ إِرْجَاعٍ، يَنْقُصُ عَدَدُ الاِخْتِيَارَاتِ بِوَاحِدٍ فِي كُلِّ مَرْحَلَةٍ. عَشَرَةٌ فِي تِسْعَةٍ فِي ثَمَانِيَةٍ فِي سَبْعَةٍ تُسَاوِي خَمْسَةَ آلَافٍ وَأَرْبَعِينَ.",
+    "voice_en": "Without replacement, the number of choices drops by one at each step. Ten times nine times eight times seven equals five thousand and forty.",
+    "caption_ar": "دون تكرار: 5040",
+    "caption_en": "Without repetition: 5040",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "على التوالي دون إرجاع: $C_{10}^{4}$"
+     },
+     {
+      "name": "right",
+      "value": "على التوالي دون إرجاع: $A_{10}^{4}$"
+     },
+     {
+      "name": "cross_out",
+      "value": "$C_{10}^{4}$"
+     },
+     {
+      "name": "fix",
+      "value": "$A_{10}^{4}$"
+     }
+    ],
+    "voice_ar": "فَخٌّ مَعْرُوفٌ: اخْتِيَارُ نَمُوذَجِ العَدِّ الخَاطِئِ. فِي آنٍ وَاحِدٍ نَسْتَعْمِلُ سِي. عَلَى التَّوَالِي دُونَ إِرْجَاعٍ نَسْتَعْمِلُ أَ.",
+    "voice_en": "A classic trap: choosing the wrong counting model. At once we use C. Successively without replacement we use A.",
+    "caption_ar": "فخ: اختيار النموذج الخطأ",
+    "caption_en": "Trap: the wrong counting model",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-217"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "بكالوريا 2021 - دورة جوان - شعبة الرياضيات - الموضوع 2 - التمرين 2"
+     },
+     {
+      "name": "question",
+      "value": "يُراد عشوائيا تشكيل لجنة تضمّ رئيسا ونائبا له من بين ثلاثة رجال و أربع نساء. X عدد الرجال في اللجنة. عيّن قانون احتمال X ثم احسب E(X)."
+     }
+    ],
+    "voice_ar": "هَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، سَنَةَ أَلْفَيْنِ وَوَاحِدٍ وَعِشْرِينَ. لَجْنَةٌ مِنْ رَئِيسٍ وَنَائِبٍ، وَالحَلُّ الرَّسْمِيُّ يَسْتَعْمِلُ أَ.",
+    "voice_en": "This is a real bac question, from 2021. A committee of a president and a vice-president, and the official solution uses A.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "v2/out/3014/chapter_09/practice.json#p_05"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "A_{4}^{2} = 4 \\times 3"
+     },
+     {
+      "name": "to",
+      "value": "A_{4}^{2} = 12"
+     },
+     {
+      "name": "accent",
+      "value": "12"
+     }
+    ],
+    "voice_ar": "لِنُطَبِّقْ: لَجْنَةٌ مِنِ امْرَأَتَيْنِ. أَ أَرْبَعَةٍ اثْنَانِ يُسَاوِي أَرْبَعَةً فِي ثَلَاثَةٍ، أَيِ اثْنَا عَشَرَ.",
+    "voice_en": "Let's apply it: a committee of two women. A of four, two equals four times three, which is twelve.",
+    "caption_ar": "امرأتان: 12 لجنة",
+    "caption_en": "Two women: 12 committees",
+    "source_ids": [
+     "v2/out/3014/chapter_09/practice.json#p_05"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "قانون احتمال X والأمل الرياضياتي"
+     },
+     {
+      "name": "points",
+      "value": "1.5"
+     }
+    ],
+    "voice_ar": "وَلِلرَّجُلَيْنِ: أَ ثَلَاثَةٍ اثْنَانِ يُسَاوِي سِتَّةً. هَذَا الجُزْءُ كَامِلًا فِي البَكَالُورْيَا: وَاحِدٌ فَاصِلٌ خَمْسَةٌ نِقَاطٍ.",
+    "voice_en": "And for two men: A of three, two equals six. This whole part in the bac: one point five points.",
+    "caption_ar": "رجلان: 6 لجان",
+    "caption_en": "Two men: 6 committees",
+    "source_ids": [
+     "v2/out/3014/chapter_09/practice.json#p_05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "الأس والأساس معكوسان: $4^{10}$"
+     },
+     {
+      "name": "right",
+      "value": "الأساس n والأس p: $10^{4}$"
+     },
+     {
+      "name": "cross_out",
+      "value": "$4^{10}$"
+     },
+     {
+      "name": "fix",
+      "value": "$10^{4}$"
+     }
+    ],
+    "voice_ar": "وَانْتَبِهُوا: عَشَرَةٌ أُسْ أَرْبَعَةٍ، لَا أَرْبَعَةٌ أُسْ عَشَرَةٍ. نَضْرِبُ عَدَدَ الاِخْتِيَارَاتِ فِي كُلِّ مَرْحَلَةٍ.",
+    "voice_en": "And be careful: ten to the power four, not four to the power ten. We multiply the number of choices at each step.",
+    "caption_ar": "انتبهوا لموضع الأس",
+    "caption_en": "Watch the exponent's place",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-218"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "And now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/brain/math_prob.json#skill_cards/M-PROB-04",
+   "v2/brain/misconceptions/math.json#MC-MATH-217",
+   "v2/brain/misconceptions/math.json#MC-MATH-218",
+   "v2/out/3014/chapter_09/practice.json#p_05"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "10^4 = 10000 (successive draws with replacement)",
+    "lhs": "10**4",
+    "rhs": "10000",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "10*9*8*7 = 5040 (A_10^4, without replacement)",
+    "lhs": "10*9*8*7",
+    "rhs": "5040",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "10*9*8*7*6!/6! = 5040 (6! = 720, cancelled)",
+    "lhs": "10*9*8*7*720/720",
+    "rhs": "5040",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "A_4^2 = 4*3 = 12",
+    "lhs": "4*3",
+    "rhs": "12",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "A_3^2 = 3*2 = 6",
+    "lhs": "3*2",
+    "rhs": "6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong version 4^10 is NOT equal to 10^4",
+    "lhs": "4**10",
+    "rhs": "10**4",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The count of scored bac questions for this skill was left out to keep the video short.",
+   "The remark that each digit place has ten choices is our reading of the digits 0 to 9 in the worked example."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 5 bac_paper.exam_sheet.header 66 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 136,
+  "est_seconds": 59,
+  "declared_seconds": 70,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "10^4 = 10000 (successive draws with replacement)",
+    "lhs": "10**4",
+    "rhs": "10000",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "10000",
+     "rhs": "10000"
+    }
+   },
+   {
+    "claim_en": "10*9*8*7 = 5040 (A_10^4, without replacement)",
+    "lhs": "10*9*8*7",
+    "rhs": "5040",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5040",
+     "rhs": "5040"
+    }
+   },
+   {
+    "claim_en": "10*9*8*7*6!/6! = 5040 (6! = 720, cancelled)",
+    "lhs": "10*9*8*7*720/720",
+    "rhs": "5040",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5040",
+     "rhs": "5040"
+    }
+   },
+   {
+    "claim_en": "A_4^2 = 4*3 = 12",
+    "lhs": "4*3",
+    "rhs": "12",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "12",
+     "rhs": "12"
+    }
+   },
+   {
+    "claim_en": "A_3^2 = 3*2 = 6",
+    "lhs": "3*2",
+    "rhs": "6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "6",
+     "rhs": "6"
+    }
+   },
+   {
+    "claim_en": "The wrong version 4^10 is NOT equal to 10^4",
+    "lhs": "4**10",
+    "rhs": "10**4",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 1.04e+06)",
+     "lhs": "1048576",
+     "rhs": "10000"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4302,
+  "output_tokens": 13000,
+  "output_tokens_details": {
+   "thinking_tokens": 8883
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.069954,
+ "batch_price": true
+}

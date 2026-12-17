@@ -1,0 +1,332 @@
+{
+ "id": "MIST-3004-MC-MATH-107",
+ "job": {
+  "id": "MIST-3004-MC-MATH-107",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "v2/math_ch03",
+  "module": "3004",
+  "chapter": "chapter_03",
+  "also_modules": [
+   "3014"
+  ],
+  "misconception": "MC-MATH-107",
+  "quiz_options_using_it": 16,
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: حالات عدم التعيين",
+   "en": "Common mistake: indeterminate forms"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "∞ − ∞ = 0"
+    },
+    {
+     "name": "right",
+     "value": "∞ − ∞ : حالة عدم تعيين"
+    },
+    {
+     "name": "cross_out",
+     "value": "= 0"
+    },
+    {
+     "name": "fix",
+     "value": "حالة عدم تعيين"
+    }
+   ],
+   "voice_ar": "هَلْ لَا نِهَايَةَ نَاقِصَ لَا نِهَايَةَ يُسَاوِي صِفْرًا؟ لَا! إِنَّهَا حَالَةُ عَدَمِ تَعْيِينٍ.",
+   "voice_en": "Does infinity minus infinity equal zero? No! It is an indeterminate form.",
+   "caption_ar": "هل ∞ − ∞ = 0؟",
+   "caption_en": "Is ∞ − ∞ = 0?",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-107"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "∞ − ∞ || 0 × ∞ || ∞/∞ || 0/0"
+     },
+     {
+      "name": "accent",
+      "value": "0 × ∞"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "أَرْبَعُ حَالَاتٍ فَقَطْ غَيْرُ مُعَيَّنَةٍ. فِيهَا نُحَوِّلُ العِبَارَةَ.",
+    "voice_en": "Only four forms are indeterminate. In them, we transform the expression.",
+    "caption_ar": "أربع حالات فقط",
+    "caption_en": "Only four forms",
+    "source_ids": [
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-03",
+     "v2/brain/misconceptions/math.json#MC-MATH-107"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "(+\\infty)\\times(-2)"
+     },
+     {
+      "name": "to",
+      "value": "-\\infty"
+     },
+     {
+      "name": "accent",
+      "value": "-\\infty"
+     }
+    ],
+    "voice_ar": "فِي المِثَالِ، العَامِلُ الأَوَّلُ يَؤُولُ إِلَى زَائِدِ مَا لَا نِهَايَةَ، وَالثَّانِي يَؤُولُ إِلَى سَالِبِ اثْنَيْنِ.",
+    "voice_en": "In the example, the first factor tends to plus infinity, and the second tends to minus two.",
+    "caption_ar": "نحسب نهاية كل جزء",
+    "caption_en": "Find the limit of each part",
+    "source_ids": [
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-03"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "(+∞) × (−2) حالة عدم تعيين"
+     },
+     {
+      "name": "right",
+      "value": "(+∞) × (−2) = −∞"
+     },
+     {
+      "name": "cross_out",
+      "value": "حالة عدم تعيين"
+     },
+     {
+      "name": "fix",
+      "value": "= −∞"
+     }
+    ],
+    "voice_ar": "اَلْحَاصِلُ يُسَاوِي سَالِبَ مَا لَا نِهَايَةَ. لَيْسَتْ حَالَةَ عَدَمِ تَعْيِينٍ، فَلَا نَحْتَاجُ إِلَى تَحْوِيلٍ.",
+    "voice_en": "The product equals minus infinity. It is not an indeterminate form, so no transformation is needed.",
+    "caption_ar": "ليست حالة عدم تعيين",
+    "caption_en": "Not an indeterminate form",
+    "source_ids": [
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-03",
+     "v2/brain/misconceptions/math.json#MC-MATH-107"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "∞ + ∞ || معيّنة || +∞"
+     },
+     {
+      "name": "accent",
+      "value": "+∞"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "مَجْمُوعُ لَا نِهَايَتَيْنِ مُوجَبَتَيْنِ مُعَيَّنٌ أَيْضًا، وَيُسَاوِي زَائِدَ مَا لَا نِهَايَةَ.",
+    "voice_en": "The sum of two positive infinities is also determined, and equals plus infinity.",
+    "caption_ar": "∞ + ∞ معيّنة",
+    "caption_en": "∞ + ∞ is determined",
+    "source_ids": [
+     "v2/brain/math_ch03.json#skill_cards/M-LIM-03",
+     "v2/out/3004/chapter_03/extras.json#q_006"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 7,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "احسبوا نهاية كل جزء أولا"
+    }
+   ],
+   "voice_ar": "اِحْسِبُوا نِهَايَةَ كُلِّ جُزْءٍ أَوَّلًا، ثُمَّ اسْأَلُوا: هَلْ هِيَ حَالَةُ عَدَمِ تَعْيِينٍ؟ تَابِعُونَا لِلْمَزِيدِ.",
+   "voice_en": "Find the limit of each part first, then ask: is it an indeterminate form? Follow us for more.",
+   "caption_ar": "تابعونا لمزيد",
+   "caption_en": "Follow us for more",
+   "source_ids": [
+    "v2/brain/math_ch03.json#skill_cards/M-LIM-03"
+   ]
+  },
+  "source_ids": [
+   "v2/brain/misconceptions/math.json#MC-MATH-107",
+   "v2/brain/math_ch03.json#skill_cards/M-LIM-03",
+   "v2/out/3004/chapter_03/extras.json#q_006",
+   "v2/out/3004/chapter_03/source.json#chapter.title"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "x^2+1 tends to +infinity: its reciprocal 1/(x^2+1) tends to 0",
+    "lhs": "limit(1/(x**2+1), x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "1/x - 2 tends to -2 as x tends to +infinity",
+    "lhs": "limit(1/x - 2, x, oo)",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The product (x^2+1)(1/x-2) tends to infinity in absolute value: its reciprocal tends to 0",
+    "lhs": "limit(1/((x**2+1)*(1/x-2)), x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Sum of two positive infinities, e.g. x^2 + x, tends to +infinity: its reciprocal tends to 0",
+    "lhs": "limit(1/(x**2+x), x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 75,
+  "est_seconds": 33,
+  "declared_seconds": 39,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "x^2+1 tends to +infinity: its reciprocal 1/(x^2+1) tends to 0",
+    "lhs": "limit(1/(x**2+1), x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "1/x - 2 tends to -2 as x tends to +infinity",
+    "lhs": "limit(1/x - 2, x, oo)",
+    "rhs": "-2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-2",
+     "rhs": "-2"
+    }
+   },
+   {
+    "claim_en": "The product (x^2+1)(1/x-2) tends to infinity in absolute value: its reciprocal tends to 0",
+    "lhs": "limit(1/((x**2+1)*(1/x-2)), x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "Sum of two positive infinities, e.g. x^2 + x, tends to +infinity: its reciprocal tends to 0",
+    "lhs": "limit(1/(x**2+x), x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3103,
+  "output_tokens": 6072,
+  "output_tokens_details": {
+   "thinking_tokens": 3520
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.034115,
+ "batch_price": true,
+ "fails": []
+}

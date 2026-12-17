@@ -1,0 +1,472 @@
+{
+ "id": "KEY-3015-M-TRF-05",
+ "job": {
+  "id": "KEY-3015-M-TRF-05",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch11",
+  "module": "3015",
+  "chapter": "chapter_11",
+  "also_modules": [],
+  "skill": "M-TRF-05",
+  "bac_count": 2,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "من نقطة إلى صورتها: الصورة في البسط",
+   "en": "From a point to its image: the image goes on top"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "q = (z_B − z_A)/(z_C − z_A)"
+    },
+    {
+     "name": "right",
+     "value": "q = (z_C − z_A)/(z_B − z_A)"
+    },
+    {
+     "name": "cross_out",
+     "value": "(z_B − z_A)/(z_C − z_A)"
+    },
+    {
+     "name": "fix",
+     "value": "(z_C − z_A)/(z_B − z_A)"
+    }
+   ],
+   "voice_ar": "أَيْنَ تُكْتَبُ الصُّورَةُ: فِي البَسْطِ أَمْ فِي المَقَامِ؟",
+   "voice_en": "Where is the image written: on top or at the bottom?",
+   "caption_ar": "البسط أم المقام؟",
+   "caption_en": "Top or bottom?",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-279",
+    "tm/brain/tm_ch11.json#skill_cards/M-TRF-05"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\frac{z_B-z_A}{z_C-z_A}"
+     },
+     {
+      "name": "to",
+      "value": "\\frac{z_C-z_A}{z_B-z_A}"
+     },
+     {
+      "name": "accent",
+      "value": "z_C-z_A"
+     }
+    ],
+    "voice_ar": "إِذَا كَانَتْ سِي صُورَةَ بِي بِتَشَابُهٍ مَرْكَزُهُ أَ، فَالصُّورَةُ تَكُونُ فِي البَسْطِ.",
+    "voice_en": "If C is the image of B by a similarity of centre A, the image goes on top.",
+    "caption_ar": "الصورة في البسط",
+    "caption_en": "The image goes on top",
+    "source_ids": [
+     "tm/brain/tm_ch11.json#skill_cards/M-TRF-05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "الزاوية (OB⃗ ; OA⃗)"
+     },
+     {
+      "name": "right",
+      "value": "الزاوية (AB⃗ ; AC⃗)"
+     },
+     {
+      "name": "cross_out",
+      "value": "(OB⃗ ; OA⃗)"
+     },
+     {
+      "name": "fix",
+      "value": "(AB⃗ ; AC⃗)"
+     }
+    ],
+    "voice_ar": "وَمِنَ الأَخْطَاءِ الشَّائِعَةِ قَلْبُ الزَّاوِيَةِ. الزَّاوِيَةُ الصَّحِيحَةُ مِنْ أَ بِي إِلَى أَ سِي.",
+    "voice_en": "A common mistake is flipping the angle. The right angle goes from AB to AC.",
+    "caption_ar": "لا نقلب الزاوية",
+    "caption_en": "Don't flip the angle",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-279",
+     "tm/brain/tm_ch11.json#skill_cards/M-TRF-05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "q=\\frac{1+2i-i}{2+i-i}"
+     },
+     {
+      "name": "to",
+      "value": "q=\\frac{1+i}{2}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{1+i}{2}"
+     }
+    ],
+    "voice_ar": "فِي المِثَالِ نَطْرَحُ لَاحِقَةَ المَرْكَزِ مِنَ الِاثْنَيْنِ، فَنَجِدُ وَاحِدًا زَائِدَ العَدَدِ التَّخَيُّلِيِّ، عَلَى اثْنَيْنِ.",
+    "voice_en": "In the example we subtract the centre's affix from both, and get one plus the imaginary unit, over two.",
+    "caption_ar": "نطرح المركز من الاثنين",
+    "caption_en": "Subtract the centre from both",
+    "source_ids": [
+     "tm/brain/tm_ch11.json#skill_cards/M-TRF-05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "|q|=\\frac{|1+i|}{2}"
+     },
+     {
+      "name": "term",
+      "value": "|1+i|"
+     },
+     {
+      "name": "direction",
+      "value": "down"
+     },
+     {
+      "name": "result",
+      "value": "\\frac{\\sqrt{2}}{2}"
+     }
+    ],
+    "voice_ar": "إِذَنِ النِّسْبَةُ جَذْرُ اثْنَيْنِ عَلَى اثْنَيْنِ، وَالزَّاوِيَةُ بِي عَلَى أَرْبَعَةٍ. وَهَذَا هُوَ الجَوَابُ.",
+    "voice_en": "So the ratio is root two over two and the angle is pi over four. That is the answer.",
+    "caption_ar": "النسبة √2/2 والزاوية π/4",
+    "caption_en": "Ratio √2/2, angle π/4",
+    "source_ids": [
+     "tm/brain/tm_ch11.json#skill_cards/M-TRF-05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2018 - جوان - تقني رياضي - التمرين 3"
+     },
+     {
+      "name": "question",
+      "value": "A(4) ، B(1 + i√3) ، C(1 − i√3). علماً أن (z_B − z_A)/(z_C − z_A) = e^{−iπ/3}: استنتج أن B صورة C بدوران مركزه A."
+     }
+    ],
+    "voice_ar": "وَهَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، دَوْرَةِ جُوَان أَلْفَيْنِ وَثَمَانِيَةَ عَشَرَ، شُعْبَةِ التِّقْنِيِّ الرِّيَاضِيِّ.",
+    "voice_en": "And here is a real bac question, June 2018 session, Technical Maths stream.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "tm/out/3015/chapter_11/practice.json#tp_02"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "استنتج أن B هي صورة C بدوران مركزه A"
+     },
+     {
+      "name": "circle",
+      "value": "B هي صورة C"
+     }
+    ],
+    "voice_ar": "لِنَنْتَبِهْ إِلَى المَطْلُوبِ: بِي هِيَ صُورَةُ سِي. إِذَنْ بِي فِي البَسْطِ.",
+    "voice_en": "Let's notice what is asked: B is the image of C. So B goes on top.",
+    "caption_ar": "B صورة C",
+    "caption_en": "B is the image of C",
+    "source_ids": [
+     "tm/out/3015/chapter_11/practice.json#tp_02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\frac{z_B-z_A}{z_C-z_A}=e^{-i\\pi/3}"
+     },
+     {
+      "name": "term",
+      "value": "z_C-z_A"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "z_B-z_A=e^{-i\\pi/3}(z_C-z_A)"
+     }
+    ],
+    "voice_ar": "المُعْطَى حَاصِلُ قِسْمَةٍ، فَنَنْقُلُ المَقَامَ إِلَى الطَّرَفِ الآخَرِ، وَتَظْهَرُ العَلَاقَةُ المَطْلُوبَةُ.",
+    "voice_en": "The given is a quotient, so we move the denominator to the other side and the required relation appears.",
+    "caption_ar": "ننقل المقام",
+    "caption_en": "Move the denominator",
+    "source_ids": [
+     "tm/out/3015/chapter_11/practice.json#tp_02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "الجواب: دوران مركزه A"
+     },
+     {
+      "name": "points",
+      "value": "0.5"
+     }
+    ],
+    "voice_ar": "إِذَنْ بِي صُورَةُ سِي بِالدَّوَرَانِ الَّذِي مَرْكَزُهُ أَ، وَزَاوِيَتُهُ نَاقِصُ بِي عَلَى ثَلَاثَةٍ. وَهَذَا نِصْفُ نُقْطَةٍ.",
+    "voice_en": "So B is the image of C by the rotation of centre A and angle minus pi over three. That is half a point.",
+    "caption_ar": "الزاوية −π/3",
+    "caption_en": "Angle −π/3",
+    "source_ids": [
+     "tm/out/3015/chapter_11/practice.json#tp_02"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3015/chapter_11/source.json#chapter.title",
+   "tm/brain/tm_ch11.json#skill_cards/M-TRF-05",
+   "tm/brain/misconceptions/math.json#MC-MATH-279",
+   "tm/out/3015/chapter_11/practice.json#tp_02"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Swapping point and image gives a different quotient (the wrong version is not equal)",
+    "lhs": "(zB-zA)/(zC-zA)",
+    "rhs": "(zC-zA)/(zB-zA)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Example: q = (1+2i-i)/(2+i-i) = (1+i)/2",
+    "lhs": "(1+2*i-i)/(2+i-i)",
+    "rhs": "(1+i)/2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Example: q times (z_B - z_A) gives z_C - z_A",
+    "lhs": "((1+i)/2)*(2+i-i)",
+    "rhs": "1+2*i-i",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Modulus of q: sqrt(1+1)/2 = sqrt(2)/2",
+    "lhs": "sqrt(1**2+1**2)/2",
+    "rhs": "sqrt(2)/2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Argument of 1+i is pi/4 since tan(pi/4) = 1/1",
+    "lhs": "sin(pi/4)/cos(pi/4)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Moving the denominator: quotient times (z_C - z_A) equals z_B - z_A",
+    "lhs": "((zB-zA)/(zC-zA))*(zC-zA)",
+    "rhs": "zB-zA",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac_fact count (2 scored questions for this skill) was not used in this video.",
+   "The voice reads pi as «بِي» following the pronunciation file; the voice avoids reading the letters z and i directly."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 5 bac_paper.exam_sheet.header 47 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 118,
+  "est_seconds": 51,
+  "declared_seconds": 70,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Swapping point and image gives a different quotient (the wrong version is not equal)",
+    "lhs": "(zB-zA)/(zC-zA)",
+    "rhs": "(zC-zA)/(zB-zA)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "(-zA + zB)/(-zA + zC)",
+     "rhs": "(-zA + zC)/(-zA + zB)"
+    }
+   },
+   {
+    "claim_en": "Example: q = (1+2i-i)/(2+i-i) = (1+i)/2",
+    "lhs": "(1+2*i-i)/(2+i-i)",
+    "rhs": "(1+i)/2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "i/2 + 1/2",
+     "rhs": "i/2 + 1/2"
+    }
+   },
+   {
+    "claim_en": "Example: q times (z_B - z_A) gives z_C - z_A",
+    "lhs": "((1+i)/2)*(2+i-i)",
+    "rhs": "1+2*i-i",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "i + 1",
+     "rhs": "i + 1"
+    }
+   },
+   {
+    "claim_en": "Modulus of q: sqrt(1+1)/2 = sqrt(2)/2",
+    "lhs": "sqrt(1**2+1**2)/2",
+    "rhs": "sqrt(2)/2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "sqrt(2)/2",
+     "rhs": "sqrt(2)/2"
+    }
+   },
+   {
+    "claim_en": "Argument of 1+i is pi/4 since tan(pi/4) = 1/1",
+    "lhs": "sin(pi/4)/cos(pi/4)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "Moving the denominator: quotient times (z_C - z_A) equals z_B - z_A",
+    "lhs": "((zB-zA)/(zC-zA))*(zC-zA)",
+    "rhs": "zB-zA",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-zA + zB",
+     "rhs": "-zA + zB"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3693,
+  "output_tokens": 12291,
+  "output_tokens_details": {
+   "thinking_tokens": 8194
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.0658,
+ "batch_price": true,
+ "fails": []
+}

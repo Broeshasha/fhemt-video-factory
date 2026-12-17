@@ -1,0 +1,651 @@
+{
+ "id": "KEY-3015-M-EXP-01",
+ "job": {
+  "id": "KEY-3015-M-EXP-01",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch02",
+  "module": "3015",
+  "chapter": "chapter_02",
+  "also_modules": [],
+  "skill": "M-EXP-01",
+  "bac_count": 1,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "notebook"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "قواعد الدالة الأسية",
+   "en": "Exp rules"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "notebook"
+  ],
+  "hook": {
+   "seconds": 4.5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "e^{a} \\times e^{b}"
+    },
+    {
+     "name": "to",
+     "value": "e^{a+b}"
+    },
+    {
+     "name": "accent",
+     "value": "a+b"
+    }
+   ],
+   "voice_ar": "هَلْ تَعْرِفُونَ مَاذَا يَحْدُثُ لِلْأُسُسِ فِي الْجُدَاءِ؟ لِنَرَ.",
+   "voice_en": "Do you know what happens to the exponents in a product? Let's see.",
+   "caption_ar": "ماذا يحدث للأسس؟",
+   "caption_en": "What happens to the exponents?",
+   "source_ids": [
+    "tm/brain/tm_ch02.json#skill_cards/M-EXP-01"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 4.5,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "e⁰ = 1 || eᵃ × eᵇ = e^{a+b} || eᵃ / eᵇ = e^{a−b} || (eᵃ)ⁿ = e^{na}"
+     }
+    ],
+    "voice_ar": "هَذِهِ قَوَاعِدُ الدَّالَّةِ الْأُسِّيَّةِ. لِنَكْتُبْهَا فِي دَفْتَرِنَا، قَاعِدَةً قَاعِدَةً.",
+    "voice_en": "These are the rules of the exponential function. Let's write them in our notebook, rule by rule.",
+    "caption_ar": "قواعد الدالة الأسية",
+    "caption_en": "Rules of the exponential function",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "اكتبوا كل عبارة جداء أو قسمة لقوى e"
+     },
+     {
+      "name": "color",
+      "value": "soft"
+     }
+    ],
+    "voice_ar": "نَصِيحَةٌ: اكْتُبُوا الْعِبَارَةَ جُدَاءً أَوْ حَاصِلَ قِسْمَةٍ لِقُوَى إِ، ثُمَّ اجْمَعُوا الْأُسُسَ أَوِ اطْرَحُوهَا.",
+    "voice_en": "Tip: write the expression as a product or a quotient of powers of e, then add or subtract the exponents.",
+    "caption_ar": "جداء أو قسمة لقوى e",
+    "caption_en": "A product or quotient of powers of e",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-01"
+    ]
+   },
+   {
+    "seconds": 5.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "A = \\frac{e^{2x} \\times e^{1-x}}{e^{x}}"
+     },
+     {
+      "name": "to",
+      "value": "A = \\frac{e^{x+1}}{e^{x}}"
+     },
+     {
+      "name": "accent",
+      "value": "x+1"
+     }
+    ],
+    "voice_ar": "لِنُبَسِّطِ الْعِبَارَةَ أَ. فِي الْبَسْطِ جُدَاءٌ، فَنَجْمَعُ الْأُسُسَ: إِكْس زَائِدَ وَاحِدٍ.",
+    "voice_en": "Let's simplify the expression A. The numerator is a product, so we add the exponents: x plus one.",
+    "caption_ar": "الجداء: نجمع الأسس",
+    "caption_en": "Product: add the exponents",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-01"
+    ]
+   },
+   {
+    "seconds": 5.5,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "x+1-x"
+     },
+     {
+      "name": "cancel",
+      "value": "x || -x"
+     },
+     {
+      "name": "result",
+      "value": "1"
+     }
+    ],
+    "voice_ar": "ثُمَّ الْقِسْمَةُ: نَطْرَحُ الْأُسُسَ. إِكْس زَائِدَ وَاحِدٍ نَاقِصَ إِكْس يُسَاوِي وَاحِدًا.",
+    "voice_en": "Then the quotient: we subtract the exponents. x plus one minus x equals one.",
+    "caption_ar": "القسمة: نطرح الأسس",
+    "caption_en": "Quotient: subtract the exponents",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-01"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "notebook.highlighter",
+    "params": [
+     {
+      "name": "text",
+      "value": "الناتج: A = e"
+     },
+     {
+      "name": "highlight",
+      "value": "A = e"
+     }
+    ],
+    "voice_ar": "وَإِ أُسُّ وَاحِدٍ يُسَاوِي إِ. إِذًا أَ يُسَاوِي إِ.",
+    "voice_en": "And e to the power one equals e. So A equals e.",
+    "caption_ar": "الناتج: A = e",
+    "caption_en": "Result: A = e",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-01"
+    ]
+   },
+   {
+    "seconds": 5.5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "مجموع: eᵃ + eᵇ = e^{a+b}"
+     },
+     {
+      "name": "right",
+      "value": "جداء: eᵃ × eᵇ = e^{a+b}"
+     },
+     {
+      "name": "cross_out",
+      "value": "eᵃ + eᵇ = e^{a+b}"
+     },
+     {
+      "name": "fix",
+      "value": "eᵃ × eᵇ = e^{a+b}"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: جَمْعُ الْأُسُسِ فِي مَجْمُوعٍ. لَا يَصِحُّ هَذَا. الْقَاعِدَةُ لِلْجُدَاءِ فَقَطْ.",
+    "voice_en": "A classic trap: adding exponents in a sum. That is not correct. The rule is for a product only.",
+    "caption_ar": "القاعدة للجداء فقط",
+    "caption_en": "The rule is for a product only",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-001"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "المجموع eᵃ + eᵇ يبقى كما هو"
+     },
+     {
+      "name": "color",
+      "value": "amber"
+     }
+    ],
+    "voice_ar": "أَمَّا الْمَجْمُوعُ فَيَبْقَى كَمَا هُوَ، وَلَا نُبَسِّطُهُ بِهَذِهِ الْقَاعِدَةِ.",
+    "voice_en": "As for the sum, it stays as it is, and we do not simplify it with this rule.",
+    "caption_ar": "المجموع يبقى كما هو",
+    "caption_en": "The sum stays as it is",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-01"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "(e^{a})^{n}"
+     },
+     {
+      "name": "to",
+      "value": "e^{na}"
+     },
+     {
+      "name": "accent",
+      "value": "na"
+     }
+    ],
+    "voice_ar": "فِي قُوَّةِ الْقُوَّةِ نَضْرِبُ الْأُسَّ فِي إِنْ: إِ أُسِّ أَ، كُلُّهَا أُسِّ إِنْ، تُسَاوِي إِ أُسِّ إِنْ أَ.",
+    "voice_en": "In a power of a power we multiply the exponent by n: (e to the a) to the n equals e to the n a.",
+    "caption_ar": "القوة: نضرب الأس في n",
+    "caption_en": "Power: multiply the exponent by n",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-01",
+     "tm/brain/misconceptions/math.json#MC-MATH-004"
+    ]
+   },
+   {
+    "seconds": 6.2,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "قسمة: eᵃ / eᵇ = e^{a+b}"
+     },
+     {
+      "name": "right",
+      "value": "قسمة: eᵃ / eᵇ = e^{a−b}"
+     },
+     {
+      "name": "cross_out",
+      "value": "e^{a+b}"
+     },
+     {
+      "name": "fix",
+      "value": "e^{a−b}"
+     }
+    ],
+    "voice_ar": "وَفِي الْقِسْمَةِ؟ خَطَأٌ شَائِعٌ أَنْ نَجْمَعَ الْأُسُسَ. الصَّحِيحُ أَنْ نَطْرَحَهَا.",
+    "voice_en": "And in a quotient? A common mistake is to add the exponents. The correct way is to subtract them.",
+    "caption_ar": "في القسمة نطرح الأسس",
+    "caption_en": "In a quotient we subtract",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-003"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "e^{-a}"
+     },
+     {
+      "name": "to",
+      "value": "\\frac{1}{e^{a}}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{1}{e^{a}}"
+     }
+    ],
+    "voice_ar": "وَهُنَاكَ قَاعِدَةٌ أُخْرَى: إِ أُسِّ نَاقِصِ أَ يُسَاوِي وَاحِدًا عَلَى إِ أُسِّ أَ.",
+    "voice_en": "And there is another rule: e to the minus a equals one over e to the a.",
+    "caption_ar": "الأس السالب",
+    "caption_en": "The negative exponent",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-01"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "جداء: نجمع الأسس || قسمة: نطرح الأسس || قوة: نضرب الأس في n || مجموع: لا يتغير"
+     }
+    ],
+    "voice_ar": "لِنَتَذَكَّرْ: فِي الْجُدَاءِ نَجْمَعُ، وَفِي الْقِسْمَةِ نَطْرَحُ، وَفِي الْقُوَّةِ نَضْرِبُ. وَالْمَجْمُوعُ يَبْقَى كَمَا هُوَ.",
+    "voice_en": "Let's remember: in a product we add, in a quotient we subtract, in a power we multiply. And a sum stays as it is.",
+    "caption_ar": "نجمع، نطرح، نضرب",
+    "caption_en": "Add, subtract, multiply",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-01"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "And now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3015/chapter_02/source.json#chapter.title",
+   "tm/brain/tm_ch02.json#skill_cards/M-EXP-01",
+   "tm/brain/misconceptions/math.json#MC-MATH-001",
+   "tm/brain/misconceptions/math.json#MC-MATH-003",
+   "tm/brain/misconceptions/math.json#MC-MATH-004"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Product rule: e^a * e^b = e^(a+b)",
+    "lhs": "exp(a)*exp(b)",
+    "rhs": "exp(a+b)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "e^(2x) * e^(1-x) = e^(x+1)",
+    "lhs": "exp(2*x)*exp(1-x)",
+    "rhs": "exp(x+1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Exponent sum 2x + (1-x) = x+1",
+    "lhs": "2*x+(1-x)",
+    "rhs": "x+1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "e^(x+1) / e^x = e",
+    "lhs": "exp(x+1)/exp(x)",
+    "rhs": "E",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "x + 1 - x = 1",
+    "lhs": "x+1-x",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "e^1 = e",
+    "lhs": "exp(1)",
+    "rhs": "E",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "e^0 = 1",
+    "lhs": "exp(0)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "WRONG: e^a + e^b = e^(a+b) must be false",
+    "lhs": "exp(a)+exp(b)",
+    "rhs": "exp(a+b)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Quotient rule: e^a / e^b = e^(a-b)",
+    "lhs": "exp(a)/exp(b)",
+    "rhs": "exp(a-b)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "WRONG: e^a / e^b = e^(a+b) must be false",
+    "lhs": "exp(a)/exp(b)",
+    "rhs": "exp(a+b)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Power of a power: (e^a)^n = e^(n a)",
+    "lhs": "exp(a)**n",
+    "rhs": "exp(n*a)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Negative exponent: e^(-a) = 1/e^a",
+    "lhs": "exp(-a)",
+    "rhs": "1/exp(a)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count (1 scored question using M-EXP-01, year 2021, of 494) was deliberately left out of this key-idea video."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 145,
+  "est_seconds": 63,
+  "declared_seconds": 76,
+  "styles_used": [
+   "math_motion",
+   "notebook",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Product rule: e^a * e^b = e^(a+b)",
+    "lhs": "exp(a)*exp(b)",
+    "rhs": "exp(a+b)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "exp(a)*exp(b)",
+     "rhs": "exp(a + b)"
+    }
+   },
+   {
+    "claim_en": "e^(2x) * e^(1-x) = e^(x+1)",
+    "lhs": "exp(2*x)*exp(1-x)",
+    "rhs": "exp(x+1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "exp(2*x)*exp(1 - x)",
+     "rhs": "exp(x + 1)"
+    }
+   },
+   {
+    "claim_en": "Exponent sum 2x + (1-x) = x+1",
+    "lhs": "2*x+(1-x)",
+    "rhs": "x+1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "x + 1",
+     "rhs": "x + 1"
+    }
+   },
+   {
+    "claim_en": "e^(x+1) / e^x = e",
+    "lhs": "exp(x+1)/exp(x)",
+    "rhs": "E",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "exp(-x)*exp(x + 1)",
+     "rhs": "E"
+    }
+   },
+   {
+    "claim_en": "x + 1 - x = 1",
+    "lhs": "x+1-x",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "e^1 = e",
+    "lhs": "exp(1)",
+    "rhs": "E",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "E",
+     "rhs": "E"
+    }
+   },
+   {
+    "claim_en": "e^0 = 1",
+    "lhs": "exp(0)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "WRONG: e^a + e^b = e^(a+b) must be false",
+    "lhs": "exp(a)+exp(b)",
+    "rhs": "exp(a+b)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "exp(a) + exp(b)",
+     "rhs": "exp(a + b)"
+    }
+   },
+   {
+    "claim_en": "Quotient rule: e^a / e^b = e^(a-b)",
+    "lhs": "exp(a)/exp(b)",
+    "rhs": "exp(a-b)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "exp(a)*exp(-b)",
+     "rhs": "exp(a - b)"
+    }
+   },
+   {
+    "claim_en": "WRONG: e^a / e^b = e^(a+b) must be false",
+    "lhs": "exp(a)/exp(b)",
+    "rhs": "exp(a+b)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "exp(a)*exp(-b)",
+     "rhs": "exp(a + b)"
+    }
+   },
+   {
+    "claim_en": "Power of a power: (e^a)^n = e^(n a)",
+    "lhs": "exp(a)**n",
+    "rhs": "exp(n*a)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "exp(a*n)",
+     "rhs": "exp(a*n)"
+    }
+   },
+   {
+    "claim_en": "Negative exponent: e^(-a) = 1/e^a",
+    "lhs": "exp(-a)",
+    "rhs": "1/exp(a)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "exp(-a)",
+     "rhs": "exp(-a)"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2889,
+  "output_tokens": 16907,
+  "output_tokens_details": {
+   "thinking_tokens": 11817
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.088076,
+ "batch_price": true
+}

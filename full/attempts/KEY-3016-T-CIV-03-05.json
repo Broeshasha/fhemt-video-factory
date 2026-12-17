@@ -1,0 +1,499 @@
+{
+ "id": "KEY-3016-T-CIV-03-05",
+ "job": {
+  "id": "KEY-3016-T-CIV-03-05",
+  "kind": "key_idea",
+  "subject": "tech",
+  "batch": "tm/civ_ch03",
+  "module": "3016",
+  "chapter": "chapter_03",
+  "also_modules": [],
+  "skill": "T-CIV-03-05",
+  "bac_count": 0,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "kinetic"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "طول القضيب وزاويته",
+   "en": "Bar length and angle"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "L = ?"
+    },
+    {
+     "name": "to",
+     "value": "L = \\sqrt{\\Delta x^2 + \\Delta y^2}"
+    },
+    {
+     "name": "accent",
+     "value": "\\sqrt{\\Delta x^2 + \\Delta y^2}"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَجِدُ طُولَ قَضِيبٍ مَائِلٍ؟",
+   "voice_en": "How do we find the length of an inclined bar?",
+   "caption_ar": "كيف نجد طول قضيب مائل؟",
+   "caption_en": "How do we find the length of an inclined bar?",
+   "source_ids": [
+    "tm/brain/civ_ch03.json#skill_cards/T-CIV-03-05"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "Δx : البعد الأفقي || Δy : البعد الشاقولي"
+     },
+     {
+      "name": "accent",
+      "value": "Δx : البعد الأفقي"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "لِنَقْرَأْ مِنَ الأَبْعَادِ المَكْتُوبَةِ: دِلْتَا إِكْس وَدِلْتَا إِيغْرِيك بَيْنَ طَرَفَيِ القَضِيبِ.",
+    "voice_en": "Let's read from the written dimensions: delta x and delta y between the two ends of the bar.",
+    "caption_ar": "الأبعاد بين طرفي القضيب",
+    "caption_en": "The dimensions between the bar ends",
+    "source_ids": [
+     "tm/brain/civ_ch03.json#skill_cards/T-CIV-03-05"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\Delta x \\;,\\; \\Delta y"
+     },
+     {
+      "name": "to",
+      "value": "L = \\sqrt{\\Delta x^2 + \\Delta y^2}"
+     },
+     {
+      "name": "accent",
+      "value": "\\sqrt{\\Delta x^2 + \\Delta y^2}"
+     }
+    ],
+    "voice_ar": "طُولُ القَضِيبِ: إِلْ يُسَاوِي جَذْرَ دِلْتَا إِكْس تَرْبِيع زَائِد دِلْتَا إِيغْرِيك تَرْبِيع.",
+    "voice_en": "The length of the bar: L equals the square root of delta x squared plus delta y squared.",
+    "caption_ar": "قانون طول القضيب",
+    "caption_en": "The bar length formula",
+    "source_ids": [
+     "tm/brain/civ_ch03.json#skill_cards/T-CIV-03-05"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "L = Δx + Δy"
+     },
+     {
+      "name": "right",
+      "value": "L = √(Δx² + Δy²)"
+     },
+     {
+      "name": "cross_out",
+      "value": "Δx + Δy"
+     },
+     {
+      "name": "fix",
+      "value": "√(Δx² + Δy²)"
+     }
+    ],
+    "voice_ar": "خَطَأٌ شَائِعٌ: جَمْعُ دِلْتَا إِكْس وَدِلْتَا إِيغْرِيك. لَا، الصَّحِيحُ هُوَ الجَذْرُ التَّرْبِيعِيُّ لِمَجْمُوعِ المُرَبَّعَيْنِ.",
+    "voice_en": "A common mistake: adding delta x and delta y. No, the right way is the square root of the sum of the squares.",
+    "caption_ar": "لا نجمع Δx و Δy",
+    "caption_en": "Do not add Δx and Δy",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0401"
+    ]
+   },
+   {
+    "seconds": 10,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\cos\\alpha = \\frac{\\Delta x}{L}"
+     },
+     {
+      "name": "to",
+      "value": "\\sin\\alpha = \\frac{\\Delta y}{L}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{\\Delta y}{L}"
+     }
+    ],
+    "voice_ar": "الزَّاوِيَةُ أَلْفَا مِنَ الأُفُقِيِّ. جَيْبُ التَّمَامِ: دِلْتَا إِكْس عَلَى إِلْ. وَالجَيْبُ: دِلْتَا إِيغْرِيك عَلَى إِلْ.",
+    "voice_en": "The angle alpha is measured from the horizontal. Cosine: delta x over L. Sine: delta y over L.",
+    "caption_ar": "α مقيسة من الأفقي",
+    "caption_en": "α is measured from the horizontal",
+    "source_ids": [
+     "tm/brain/civ_ch03.json#skill_cards/T-CIV-03-05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "cos α = Δy/L"
+     },
+     {
+      "name": "right",
+      "value": "α من الأفقي: cos α = Δx/L"
+     },
+     {
+      "name": "cross_out",
+      "value": "cos α = Δy/L"
+     },
+     {
+      "name": "fix",
+      "value": "cos α = Δx/L"
+     }
+    ],
+    "voice_ar": "خَطَأٌ شَائِعٌ: قِيَاسُ الزَّاوِيَةِ مِنَ الشَّاقُولِ. الصَّحِيحُ: أَلْفَا مِنَ الأُفُقِيِّ، وَجَيْبُ التَّمَامِ مَعَ الأُفُقِيِّ.",
+    "voice_en": "A common mistake: measuring the angle from the vertical. The right way: alpha from the horizontal, and cosine goes with the horizontal.",
+    "caption_ar": "cos مع الأفقي",
+    "caption_en": "cos goes with the horizontal",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0402",
+     "tm/brain/civ_ch03.json#skill_cards/T-CIV-03-05"
+    ]
+   },
+   {
+    "seconds": 10,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "A(0 ; 0) || D(3 ; 1)"
+     },
+     {
+      "name": "accent",
+      "value": "D(3 ; 1)"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: قَضِيبٌ مِنَ النُّقْطَةِ أَ صِفْرٌ وَصِفْرٌ، إِلَى النُّقْطَةِ دِي ثَلَاثَةٌ وَوَاحِدٌ. أَوْجِدُوا إِلْ وَجَيْبَ أَلْفَا.",
+    "voice_en": "Example: a bar from point A (zero, zero) to point D (three, one). Find L and sin alpha.",
+    "caption_ar": "قضيب من A إلى D",
+    "caption_en": "A bar from A to D",
+    "source_ids": [
+     "tm/brain/civ_ch03.json#skill_cards/T-CIV-03-05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "L = \\sqrt{9 + 1}"
+     },
+     {
+      "name": "to",
+      "value": "L = \\sqrt{10} = 3.16 m"
+     },
+     {
+      "name": "accent",
+      "value": "\\sqrt{10}"
+     }
+    ],
+    "voice_ar": "نُعَوِّضُ: جَذْرُ تِسْعَةٍ زَائِدِ وَاحِدٍ يُسَاوِي جَذْرَ عَشَرَةٍ، أَيْ ثَلَاثَةٌ فَاصِلٌ سِتَّةَ عَشَرَ مِتْرًا.",
+    "voice_en": "We substitute: the square root of nine plus one equals the square root of ten, that is 3.16 metres.",
+    "caption_ar": "L = √10 = 3.16 m",
+    "caption_en": "L = √10 = 3.16 m",
+    "source_ids": [
+     "tm/brain/civ_ch03.json#skill_cards/T-CIV-03-05"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\sin\\alpha = \\frac{1}{3.16}"
+     },
+     {
+      "name": "term",
+      "value": "3.16"
+     },
+     {
+      "name": "direction",
+      "value": "down"
+     },
+     {
+      "name": "result",
+      "value": "\\sin\\alpha = 0.316"
+     }
+    ],
+    "voice_ar": "ثُمَّ جَيْبُ أَلْفَا يُسَاوِي وَاحِدًا عَلَى ثَلَاثَةٍ فَاصِلٌ سِتَّةَ عَشَرَ، أَيْ صِفْرٌ فَاصِلٌ ثَلَاثُمِائَةٍ وَسِتَّةَ عَشَرَ.",
+    "voice_en": "Then sin alpha equals one over 3.16, that is 0.316.",
+    "caption_ar": "sin α = 0.316",
+    "caption_en": "sin α = 0.316",
+    "source_ids": [
+     "tm/brain/civ_ch03.json#skill_cards/T-CIV-03-05"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 6,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة في فهمت"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3016/chapter_03/source.json#chapter.title",
+   "tm/brain/civ_ch03.json#skill_cards/T-CIV-03-05",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0401",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0402"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "sqrt(9+1) equals sqrt(10)",
+    "lhs": "sqrt(9 + 1)",
+    "rhs": "sqrt(10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "sqrt(10) is about 3.16",
+    "lhs": "sqrt(10)",
+    "rhs": "Float(3.16)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005
+   },
+   {
+    "claim_en": "sin alpha = 1/3.16 is about 0.316",
+    "lhs": "1/Float(3.16)",
+    "rhs": "Float(0.316)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005
+   },
+   {
+    "claim_en": "The wrong version: dx + dy is not the length sqrt(dx^2 + dy^2)",
+    "lhs": "a + b",
+    "rhs": "sqrt(a**2 + b**2)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "In the example, 3 + 1 is not the length sqrt(10)",
+    "lhs": "3 + 1",
+    "rhs": "sqrt(10)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong version: cos alpha = dy/L differs from dx/L",
+    "lhs": "b/sqrt(a**2 + b**2)",
+    "rhs": "a/sqrt(a**2 + b**2)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "cos^2 + sin^2 = 1 with cos = dx/L, sin = dy/L",
+    "lhs": "(a/sqrt(a**2 + b**2))**2 + (b/sqrt(a**2 + b**2))**2",
+    "rhs": "1",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "Arabic terms for sine and cosine (جيب، جيب التمام) are used in the voice and are not in the pack",
+   "tan α = Δy/Δx is in the skill card but left out for time"
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 124,
+  "est_seconds": 54,
+  "declared_seconds": 75,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "sqrt(9+1) equals sqrt(10)",
+    "lhs": "sqrt(9 + 1)",
+    "rhs": "sqrt(10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "sqrt(10)",
+     "rhs": "sqrt(10)"
+    }
+   },
+   {
+    "claim_en": "sqrt(10) is about 3.16",
+    "lhs": "sqrt(10)",
+    "rhs": "Float(3.16)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.005 (|diff| = 0.00228)",
+     "lhs": "sqrt(10)",
+     "rhs": "3.16000000000000"
+    }
+   },
+   {
+    "claim_en": "sin alpha = 1/3.16 is about 0.316",
+    "lhs": "1/Float(3.16)",
+    "rhs": "Float(0.316)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.005 (|diff| = 0.000456)",
+     "lhs": "0.316455696202532",
+     "rhs": "0.316000000000000"
+    }
+   },
+   {
+    "claim_en": "The wrong version: dx + dy is not the length sqrt(dx^2 + dy^2)",
+    "lhs": "a + b",
+    "rhs": "sqrt(a**2 + b**2)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "a + b",
+     "rhs": "sqrt(a**2 + b**2)"
+    }
+   },
+   {
+    "claim_en": "In the example, 3 + 1 is not the length sqrt(10)",
+    "lhs": "3 + 1",
+    "rhs": "sqrt(10)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0.838)",
+     "lhs": "4",
+     "rhs": "sqrt(10)"
+    }
+   },
+   {
+    "claim_en": "The wrong version: cos alpha = dy/L differs from dx/L",
+    "lhs": "b/sqrt(a**2 + b**2)",
+    "rhs": "a/sqrt(a**2 + b**2)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "b/sqrt(a**2 + b**2)",
+     "rhs": "a/sqrt(a**2 + b**2)"
+    }
+   },
+   {
+    "claim_en": "cos^2 + sin^2 = 1 with cos = dx/L, sin = dy/L",
+    "lhs": "(a/sqrt(a**2 + b**2))**2 + (b/sqrt(a**2 + b**2))**2",
+    "rhs": "1",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "a**2/(a**2 + b**2) + b**2/(a**2 + b**2)",
+     "rhs": "1"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3479,
+  "output_tokens": 12282,
+  "output_tokens_details": {
+   "thinking_tokens": 8033
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.065541,
+ "batch_price": true,
+ "fails": []
+}

@@ -1,0 +1,380 @@
+{
+ "id": "MIST-3003-MC-CHEM-063",
+ "job": {
+  "id": "MIST-3003-MC-CHEM-063",
+  "kind": "mistake",
+  "subject": "chem",
+  "batch": "v2/chem_ch03",
+  "module": "3003",
+  "chapter": "chapter_03",
+  "also_modules": [
+   "3013"
+  ],
+  "misconception": "MC-CHEM-063",
+  "quiz_options_using_it": 10,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: الكحول والحمض والأستر",
+   "en": "Common mistake: alcohol, acid and ester"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "R-\\mathrm{COOH}"
+    },
+    {
+     "name": "to",
+     "value": "R-\\mathrm{COO}-R'"
+    },
+    {
+     "name": "accent",
+     "value": "\\mathrm{COO}"
+    }
+   ],
+   "voice_ar": "أَيْنَ الفَرْقُ بَيْنَ الحَمْضِ وَالأُسْتُرِ؟",
+   "voice_en": "Where is the difference between the acid and the ester?",
+   "caption_ar": "حمض أم أستر؟",
+   "caption_en": "Acid or ester?",
+   "source_ids": [
+    "v2/brain/chem_ch03.json#skill_cards/C-EST-01",
+    "v2/brain/misconceptions/chem.json#MC-CHEM-063"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "كحول || حمض || أستر"
+     },
+     {
+      "name": "accent",
+      "value": "أستر"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "هُنَاكَ خَطَأٌ شَائِعٌ بَيْنَ المَجْمُوعَاتِ المُمَيِّزَةِ: الكُحُولِ وَالحَمْضِ وَالأُسْتُرِ.",
+    "voice_en": "There is a common mistake among the characteristic groups: alcohol, acid and ester.",
+    "caption_ar": "خلط بين المجموعات المميزة",
+    "caption_en": "Mixing up the characteristic groups",
+    "source_ids": [
+     "v2/brain/misconceptions/chem.json#MC-CHEM-063"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "الأستر: \\(-\\mathrm{COOH}\\)"
+     },
+     {
+      "name": "right",
+      "value": "الأستر: \\(-\\mathrm{COO}-\\)"
+     },
+     {
+      "name": "cross_out",
+      "value": "\\(-\\mathrm{COOH}\\)"
+     },
+     {
+      "name": "fix",
+      "value": "\\(-\\mathrm{COO}-\\)"
+     }
+    ],
+    "voice_ar": "الخَطَأُ: أَنْ نَكْتُبَ لِلْأُسْتُرِ مَجْمُوعَةَ الحَمْضِ. الصَّحِيحُ: لِلْأُسْتُرِ سِي أُو أُو بَيْنَ طَرَفَيْنِ.",
+    "voice_en": "The mistake: writing the acid's group for the ester. The right one: the ester has C O O between two ends.",
+    "caption_ar": "مجموعة الأستر ليست مجموعة الحمض",
+    "caption_en": "The ester's group is not the acid's group",
+    "source_ids": [
+     "v2/out/3003/chapter_03/extras.json#q_003",
+     "v2/brain/misconceptions/chem.json#MC-CHEM-063"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "كحول: R-OH || حمض: R-COOH || أستر: R-COO-R'"
+     },
+     {
+      "name": "accent",
+      "value": "أستر: R-COO-R'"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: الكُحُولُ فِيهِ أُو أَشْ. الحَمْضُ فِيهِ سِي أُو أُو أَشْ. وَالأُسْتُرُ فِيهِ سِي أُو أُو.",
+    "voice_en": "Remember: the alcohol has O H. The acid has C O O H. And the ester has C O O.",
+    "caption_ar": "ابحثوا عن المجموعة المميزة أولا",
+    "caption_en": "Look for the characteristic group first",
+    "source_ids": [
+     "v2/brain/chem_ch03.json#skill_cards/C-EST-01",
+     "v2/brain/misconceptions/chem.json#MC-CHEM-063"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "14n + 32 = 88"
+     },
+     {
+      "name": "term",
+      "value": "32"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "14n = 56"
+     }
+    ],
+    "voice_ar": "أُسْتُرٌ مُشْبَعٌ كُتْلَتُهُ المُولِيَّةُ ثَمَانِيَةٌ وَثَمَانُونَ. نَكْتُبُ: أَرْبَعَةَ عَشَرَ إِنْ زَائِدُ اثْنَيْنِ وَثَلَاثِينَ يُسَاوِي ثَمَانِيَةً وَثَمَانِينَ.",
+    "voice_en": "A saturated ester has molar mass 88. We write: 14n plus 32 equals 88.",
+    "caption_ar": "أستر مشبع: الكتلة المولية 88",
+    "caption_en": "Saturated ester: M = 88",
+    "source_ids": [
+     "v2/brain/chem_ch03.json#skill_cards/C-EST-01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "14n = 56"
+     },
+     {
+      "name": "to",
+      "value": "n = 4"
+     },
+     {
+      "name": "accent",
+      "value": "n = 4"
+     }
+    ],
+    "voice_ar": "إِذَنْ أَرْبَعَةَ عَشَرَ إِنْ تُسَاوِي سِتَّةً وَخَمْسِينَ، وَإِنْ تُسَاوِي أَرْبَعَةً. الصِّيغَةُ: سِي أَرْبَعَةٌ أَشْ ثَمَانِيَةٌ أُو اثْنَانِ.",
+    "voice_en": "So 14n equals 56, and n equals 4. The formula: C4H8O2.",
+    "caption_ar": "الصيغة: C₄H₈O₂",
+    "caption_en": "The formula: C4H8O2",
+    "source_ids": [
+     "v2/brain/chem_ch03.json#skill_cards/C-EST-01"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِتَتَعَلَّمُوا المَزِيدَ.",
+   "voice_en": "Follow Fhemt to learn more.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3003/chapter_03/source.json#chapter.title",
+   "v2/brain/misconceptions/chem.json#MC-CHEM-063",
+   "v2/brain/chem_ch03.json#skill_cards/C-EST-01",
+   "v2/out/3003/chapter_03/extras.json#q_003"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "M of CnH2nO2 is 12n + 2n + 32 = 14n + 32",
+    "lhs": "12*n + 2*n + 32",
+    "rhs": "14*n + 32",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Moving 32 across: 88 - 32 = 56",
+    "lhs": "88 - 32",
+    "rhs": "56",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "14n = 56 gives n = 4",
+    "lhs": "Rational(56,14)",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "For n = 4, 14n + 32 = 88",
+    "lhs": "14*4 + 32",
+    "rhs": "88",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "C4H8O2 has M = 12*4 + 8 + 2*16 = 88",
+    "lhs": "12*4 + 8*1 + 2*16",
+    "rhs": "88",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "numbers: scene 4 math_motion.term_slide.result 56 is not in the pack but a passing sympy check verifies it",
+   "numbers: scene 5 math_motion.equation_morph.from 56 is not in the pack but a passing sympy check verifies it",
+   "numbers: scene 5 voice_en 56 is not in the pack but a passing sympy check verifies it"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 80,
+  "est_seconds": 35,
+  "declared_seconds": 42,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "M of CnH2nO2 is 12n + 2n + 32 = 14n + 32",
+    "lhs": "12*n + 2*n + 32",
+    "rhs": "14*n + 32",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "14*n + 32",
+     "rhs": "14*n + 32"
+    }
+   },
+   {
+    "claim_en": "Moving 32 across: 88 - 32 = 56",
+    "lhs": "88 - 32",
+    "rhs": "56",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "56",
+     "rhs": "56"
+    }
+   },
+   {
+    "claim_en": "14n = 56 gives n = 4",
+    "lhs": "Rational(56,14)",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4",
+     "rhs": "4"
+    }
+   },
+   {
+    "claim_en": "For n = 4, 14n + 32 = 88",
+    "lhs": "14*4 + 32",
+    "rhs": "88",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "88",
+     "rhs": "88"
+    }
+   },
+   {
+    "claim_en": "C4H8O2 has M = 12*4 + 8 + 2*16 = 88",
+    "lhs": "12*4 + 8*1 + 2*16",
+    "rhs": "88",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "88",
+     "rhs": "88"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3884,
+  "output_tokens": 7590,
+  "output_tokens_details": {
+   "thinking_tokens": 4766
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.042486,
+ "batch_price": true
+}

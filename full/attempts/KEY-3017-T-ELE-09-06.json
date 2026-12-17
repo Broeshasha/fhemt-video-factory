@@ -1,0 +1,483 @@
+{
+ "id": "KEY-3017-T-ELE-09-06",
+ "job": {
+  "id": "KEY-3017-T-ELE-09-06",
+  "kind": "key_idea",
+  "subject": "tech",
+  "batch": "tm/ele_ch09",
+  "module": "3017",
+  "chapter": "chapter_09",
+  "also_modules": [],
+  "skill": "T-ELE-09-06",
+  "bac_count": 0,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "notebook"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "وثائق الصانع: السطر ثم العمود",
+   "en": "Manufacturer data: the row, then the column"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "notebook"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "0.83 = \\frac{P_2}{P_2 + 31.6}"
+    },
+    {
+     "name": "to",
+     "value": "P_2 = 31.6 \\times \\frac{0.83}{0.17}"
+    },
+    {
+     "name": "accent",
+     "value": "\\frac{0.83}{0.17}"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَجِدُ الِاسْتِطَاعَةَ بِي اثْنَيْنِ مِنَ الْمَرْدُودِ؟ لِنَرَ ذَلِكَ مَعًا.",
+   "voice_en": "How do we find the power P2 from the efficiency? Let's see it together.",
+   "caption_ar": "كيف نجد الاستطاعة من المردود؟",
+   "caption_en": "How do we find the power from the efficiency?",
+   "source_ids": [
+    "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-06"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "وثائق الصانع || السطر الصحيح أولا || ثم العمود الصحيح"
+     }
+    ],
+    "voice_ar": "فِي وَثَائِقِ الصَّانِعِ، نَقْرَأُ السَّطْرَ الصَّحِيحَ أَوَّلًا. ثُمَّ نَقْرَأُ الْعَمُودَ الصَّحِيحَ.",
+    "voice_en": "In the manufacturer data, we read the right row first. Then we read the right column.",
+    "caption_ar": "السطر الصحيح ثم العمود الصحيح",
+    "caption_en": "The right row, then the right column",
+    "source_ids": [
+     "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-06"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نختار قيمة أصغر من الحاجة"
+     },
+     {
+      "name": "right",
+      "value": "نختار أصغر قيمة ≥ الحاجة"
+     },
+     {
+      "name": "cross_out",
+      "value": "أصغر من الحاجة"
+     },
+     {
+      "name": "fix",
+      "value": "≥ الحاجة"
+     }
+    ],
+    "voice_ar": "نَخْتَارُ أَصْغَرَ قِيمَةٍ تَكُونُ أَكْبَرَ مِنَ الْحَاجَةِ أَوْ تُسَاوِيهَا. لَا نَخْتَارُ قِيمَةً أَصْغَرَ مِنَ الْحَاجَةِ.",
+    "voice_en": "We choose the smallest value that is greater than or equal to the need. We do not choose a value smaller than the need.",
+    "caption_ar": "أصغر قيمة أكبر من الحاجة أو تساويها",
+    "caption_en": "The smallest value at least equal to the need",
+    "source_ids": [
+     "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-06",
+     "tm/brain/misconceptions/tech.json#MC-TECH-0126"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "notebook.highlighter",
+    "params": [
+     {
+      "name": "text",
+      "value": "نقرأ المردود في عمود الحمولة الصحيح"
+     },
+     {
+      "name": "highlight",
+      "value": "عمود الحمولة"
+     }
+    ],
+    "voice_ar": "الْمَرْدُودُ يُقْرَأُ فِي الْعَمُودِ الْمُوَافِقِ لِمُعَامِلِ اسْتِطَاعَةِ الْحَمُولَةِ. فَلَا نَخْلِطُ بَيْنَ الْأَعْمِدَةِ.",
+    "voice_en": "The efficiency is read in the column matching the load's power factor. So we do not mix up the columns.",
+    "caption_ar": "عمود الحمولة الموافق",
+    "caption_en": "The matching load column",
+    "source_ids": [
+     "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-06",
+     "tm/brain/misconceptions/tech.json#MC-TECH-0127"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\eta = \\frac{P_2}{P_2 + 31.6}"
+     },
+     {
+      "name": "to",
+      "value": "0.83 = \\frac{P_2}{P_2 + 31.6}"
+     },
+     {
+      "name": "accent",
+      "value": "0.83"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: سَطْرُ مِائَتَيْنِ وَخَمْسِينَ فُولْط أَمْبِير، الِاسْتِطَاعَةُ الْكُلِّيَّةُ وَاحِدٌ وَثَلَاثُونَ فَاصِل سِتَّةٌ وَاط، وَالْمَرْدُودُ ثَلَاثَةٌ وَثَمَانُونَ بِالْمِائَةِ.",
+    "voice_en": "Example: the 250 VA row, total power 31.6 W, efficiency 83 %.",
+    "caption_ar": "مثال: سطر 250 فولط أمبير",
+    "caption_en": "Example: the 250 VA row",
+    "source_ids": [
+     "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-06"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "0.17 \\, P_2 = 0.83 \\times 31.6"
+     },
+     {
+      "name": "term",
+      "value": "0.17"
+     },
+     {
+      "name": "direction",
+      "value": "down"
+     },
+     {
+      "name": "result",
+      "value": "P_2 = 31.6 \\times \\frac{0.83}{0.17}"
+     }
+    ],
+    "voice_ar": "عِنْدَ مُعَامِلِ اسْتِطَاعَةٍ صِفْرٌ فَاصِل سِتَّةٌ. نَقْسِمُ عَلَى صِفْرٍ فَاصِل سَبْعَةَ عَشَرَ، فَنَجِدُ بِي اثْنَيْنِ.",
+    "voice_en": "At power factor 0.6. We divide by 0.17, and we find P2.",
+    "caption_ar": "ننقل العدد إلى المقام",
+    "caption_en": "We move the number to the denominator",
+    "source_ids": [
+     "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-06"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "P2 ≈ 154.3 W"
+     },
+     {
+      "name": "color",
+      "value": "amber"
+     }
+    ],
+    "voice_ar": "إِذَنْ بِي اثْنَانِ تُقَارِبُ مِائَةً وَأَرْبَعَةً وَخَمْسِينَ فَاصِل ثَلَاثَةً وَاط. نَقْرَأُ السَّطْرَ ثُمَّ الْعَمُودَ، ثُمَّ نَحْسُبُ.",
+    "voice_en": "So P2 is about 154.3 W. We read the row, then the column, then we calculate.",
+    "caption_ar": "P2 ≈ 154.3 W",
+    "caption_en": "P2 ≈ 154.3 W",
+    "source_ids": [
+     "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-06"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "المقداح حسب القيمة الفعالة V"
+     },
+     {
+      "name": "right",
+      "value": "التوتر العكسي ≥ V√2"
+     },
+     {
+      "name": "cross_out",
+      "value": "القيمة الفعالة V"
+     },
+     {
+      "name": "fix",
+      "value": "V√2"
+     }
+    ],
+    "voice_ar": "لَا نَخْتَارُ الْمِقْدَاحَ بِالْقِيمَةِ الْفَعَّالَةِ لِلتَّوَتُّرِ. نَخْتَارُهُ بِالْقِيمَةِ الْعُظْمَى: التَّوَتُّرُ الْفَعَّالُ ضَرْبَ جَذْرِ اثْنَيْنِ.",
+    "voice_en": "We do not choose the thyristor with the rms voltage. We choose it with the peak value: the rms voltage times root 2.",
+    "caption_ar": "فخ: القيمة الفعالة بدل العظمى",
+    "caption_en": "Trap: rms instead of peak",
+    "source_ids": [
+     "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-06",
+     "tm/brain/misconceptions/tech.json#MC-TECH-0128"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "المقداح: توتر عكسي ≥ V√2 وتيار ≥ تياره"
+     },
+     {
+      "name": "color",
+      "value": "soft"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: لِلْمِقْدَاحِ تَوَتُّرٌ عَكْسِيٌّ لَا يَقِلُّ عَنْ هَذِهِ الْقِيمَةِ، وَتَيَّارٌ لَا يَقِلُّ عَنْ تَيَّارِهِ.",
+    "voice_en": "Remember: the thyristor needs a reverse voltage no less than this value, and a current no less than its own.",
+    "caption_ar": "توتر عكسي وتيار كافيان",
+    "caption_en": "Enough reverse voltage and current",
+    "source_ids": [
+     "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-06"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالْآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-06"
+   ]
+  },
+  "source_ids": [
+   "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-06",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0126",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0127",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0128"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Solving eta = P2/(P2+Ptot) for P2 gives P2 = Ptot*eta/(1-eta)",
+    "lhs": "(Ptot*eta/(1-eta))/((Ptot*eta/(1-eta))+Ptot)",
+    "rhs": "eta",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "1 - 0.83 = 0.17",
+    "lhs": "1-0.83",
+    "rhs": "0.17",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.0001
+   },
+   {
+    "claim_en": "0.17*P2 = 31.6*0.83 when P2 = 31.6*0.83/0.17",
+    "lhs": "0.17*(31.6*0.83/0.17)",
+    "rhs": "31.6*0.83",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.0001
+   },
+   {
+    "claim_en": "31.6*0.83/0.17 is about 154.3",
+    "lhs": "31.6*0.83/0.17",
+    "rhs": "154.3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.05
+   },
+   {
+    "claim_en": "Check: 154.3/(154.3+31.6) is about 0.83",
+    "lhs": "154.3/(154.3+31.6)",
+    "rhs": "0.83",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005
+   },
+   {
+    "claim_en": "Wrong version: P2 = 31.6*0.83 does not give 154.3",
+    "lhs": "31.6*0.83",
+    "rhs": "154.3",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0.05
+   },
+   {
+    "claim_en": "Wrong version: the rms value V is not the peak value V*sqrt(2)",
+    "lhs": "V",
+    "rhs": "V*sqrt(2)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The meaning of the Ptot, Pf and Pj symbols is not explained in the pack, so the video does not name the losses in detail.",
+   "The pack does not describe what a thyristor does, so the video only states the selection rule."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 131,
+  "est_seconds": 57,
+  "declared_seconds": 70,
+  "styles_used": [
+   "math_motion",
+   "notebook",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Solving eta = P2/(P2+Ptot) for P2 gives P2 = Ptot*eta/(1-eta)",
+    "lhs": "(Ptot*eta/(1-eta))/((Ptot*eta/(1-eta))+Ptot)",
+    "rhs": "eta",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "Ptot*eta/((1 - eta)*(Ptot*eta/(1 - eta) + Ptot))",
+     "rhs": "eta"
+    }
+   },
+   {
+    "claim_en": "1 - 0.83 = 0.17",
+    "lhs": "1-0.83",
+    "rhs": "0.17",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.0001,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.0001 (|diff| = 2.78e-17)",
+     "lhs": "0.170000000000000",
+     "rhs": "0.170000000000000"
+    }
+   },
+   {
+    "claim_en": "0.17*P2 = 31.6*0.83 when P2 = 31.6*0.83/0.17",
+    "lhs": "0.17*(31.6*0.83/0.17)",
+    "rhs": "31.6*0.83",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.0001,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.0001 (|diff| = 0)",
+     "lhs": "26.2280000000000",
+     "rhs": "26.2280000000000"
+    }
+   },
+   {
+    "claim_en": "31.6*0.83/0.17 is about 154.3",
+    "lhs": "31.6*0.83/0.17",
+    "rhs": "154.3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.05,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.05 (|diff| = 0.0176)",
+     "lhs": "154.282352941176",
+     "rhs": "154.300000000000"
+    }
+   },
+   {
+    "claim_en": "Check: 154.3/(154.3+31.6) is about 0.83",
+    "lhs": "154.3/(154.3+31.6)",
+    "rhs": "0.83",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.005 (|diff| = 1.61e-05)",
+     "lhs": "0.830016137708445",
+     "rhs": "0.830000000000000"
+    }
+   },
+   {
+    "claim_en": "Wrong version: P2 = 31.6*0.83 does not give 154.3",
+    "lhs": "31.6*0.83",
+    "rhs": "154.3",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0.05,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.05 (|diff| = 128)",
+     "lhs": "26.2280000000000",
+     "rhs": "154.300000000000"
+    }
+   },
+   {
+    "claim_en": "Wrong version: the rms value V is not the peak value V*sqrt(2)",
+    "lhs": "V",
+    "rhs": "V*sqrt(2)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "V",
+     "rhs": "sqrt(2)*V"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3590,
+  "output_tokens": 13131,
+  "output_tokens_details": {
+   "thinking_tokens": 8720
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.069897,
+ "batch_price": true,
+ "fails": []
+}

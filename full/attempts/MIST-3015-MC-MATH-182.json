@@ -1,0 +1,328 @@
+{
+ "id": "MIST-3015-MC-MATH-182",
+ "job": {
+  "id": "MIST-3015-MC-MATH-182",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "tm/tm_ch06",
+  "module": "3015",
+  "chapter": "chapter_06",
+  "also_modules": [],
+  "misconception": "MC-MATH-182",
+  "quiz_options_using_it": 10,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: الدالة الأصلية",
+   "en": "Common mistake: the primitive"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "F'(x) = ?"
+    },
+    {
+     "name": "to",
+     "value": "F'(x) = f(x)"
+    },
+    {
+     "name": "accent",
+     "value": "f(x)"
+    }
+   ],
+   "voice_ar": "مُشْتَقَّةُ الدَّالَّةِ الأَصْلِيَّةِ، مَاذَا تُسَاوِي؟",
+   "voice_en": "The derivative of the primitive: what does it equal?",
+   "caption_ar": "مشتقة الأصلية تساوي ماذا؟",
+   "caption_en": "What does the derivative of a primitive equal?",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-182"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "خطأ: f′ = F"
+     },
+     {
+      "name": "right",
+      "value": "صح: F′ = f"
+     },
+     {
+      "name": "cross_out",
+      "value": "f′ = F"
+     },
+     {
+      "name": "fix",
+      "value": "F′ = f"
+     }
+    ],
+    "voice_ar": "خَطَأٌ شَائِعٌ: كِتَابَةُ مُشْتَقَّةِ الدَّالَّةِ تُسَاوِي أَصْلِيَّتَهَا. هَذَا عَكْسُ الصَّحِيحِ.",
+    "voice_en": "A common mistake: writing that the derivative of the function equals its primitive. This is the opposite of the truth.",
+    "caption_ar": "خطأ شائع: قلب العلاقة",
+    "caption_en": "A common mistake: flipping the relation",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-182"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "نشتق F || نجد f"
+     },
+     {
+      "name": "accent",
+      "value": "نشتق F"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "الصَّحِيحُ: مُشْتَقَّةُ الأَصْلِيَّةِ تُسَاوِي الدَّالَّةَ. لِذَلِكَ نَشْتَقُّ الأَصْلِيَّةَ وَنُقَارِنُ بِالدَّالَّةِ.",
+    "voice_en": "The truth: the derivative of the primitive equals the function. So we differentiate the primitive and compare with the function.",
+    "caption_ar": "نشتق الأصلية ونقارن",
+    "caption_en": "Differentiate the primitive and compare",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-182",
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "خطأ: F = f + c"
+     },
+     {
+      "name": "right",
+      "value": "كل الأصليات: F + c"
+     },
+     {
+      "name": "cross_out",
+      "value": "F = f + c"
+     },
+     {
+      "name": "fix",
+      "value": "F + c"
+     }
+    ],
+    "voice_ar": "وَخَطَأٌ آخَرُ: أَنْ نَظُنَّ أَنَّ الأَصْلِيَّةَ هِيَ الدَّالَّةُ زَائِدَ ثَابِتٍ. بَلْ كُلُّ الأَصْلِيَّاتِ هِيَ أَصْلِيَّةٌ وَاحِدَةٌ زَائِدَ ثَابِتٍ.",
+    "voice_en": "Another mistake: thinking the primitive is the function plus a constant. In fact, all primitives are one primitive plus a constant.",
+    "caption_ar": "الأصليات كلها F + c",
+    "caption_en": "All primitives are F + c",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-182",
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "(x^{3}-x^{2}+5x)'"
+     },
+     {
+      "name": "to",
+      "value": "3x^{2}-2x+5"
+     },
+     {
+      "name": "accent",
+      "value": "3x^{2}-2x+5"
+     }
+    ],
+    "voice_ar": "لِنَتَحَقَّقْ: نَشْتَقُّ إِكْس مُكَعَّب نَاقِص إِكْس تَرْبِيع زَائِد خَمْسَة إِكْس، فَنَجِدُ ثَلَاثَة إِكْس تَرْبِيع نَاقِص اثْنَيْنِ إِكْس زَائِد خَمْسَة.",
+    "voice_en": "Let's check: we differentiate x³ − x² + 5x and get 3x² − 2x + 5.",
+    "caption_ar": "نشتق F فنجد f",
+    "caption_en": "Differentiate F and get f",
+    "source_ids": [
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-01"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "أي دالة مشتقتها f؟ || ثم نشتق للتحقق"
+     },
+     {
+      "name": "accent",
+      "value": "ثم نشتق للتحقق"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "نَسْأَلُ: أَيُّ دَالَّةٍ مُشْتَقَّتُهَا هِيَ الدَّالَّةُ المُعْطَاةُ؟ ثُمَّ نَشْتَقُّ لِلتَّحَقُّقِ.",
+    "voice_en": "We ask: which function has the given function as its derivative? Then we differentiate to check.",
+    "caption_ar": "نسأل ثم نشتق للتحقق",
+    "caption_en": "Ask, then differentiate to check",
+    "source_ids": [
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-01"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِمَزِيدٍ مِنَ الأَخْطَاءِ الشَّائِعَةِ فِي البَكَالُورْيَا.",
+   "voice_en": "Follow Fhemt for more common mistakes in the baccalaureate.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/misconceptions/math.json#MC-MATH-182",
+   "tm/brain/tm_ch06.json#skill_cards/M-INT-01"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The derivative of F(x) = x^3 - x^2 + 5x is 3x^2 - 2x + 5",
+    "lhs": "diff(x**3 - x**2 + 5*x, x)",
+    "rhs": "3*x**2 - 2*x + 5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong version f' = F is false: the derivative of f = 3x^2 - 2x + 5 is not F",
+    "lhs": "diff(3*x**2 - 2*x + 5, x)",
+    "rhs": "x**3 - x**2 + 5*x",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong version F = f + c is false: F is not f plus a constant",
+    "lhs": "x**3 - x**2 + 5*x",
+    "rhs": "3*x**2 - 2*x + 5 + c",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 80,
+  "est_seconds": 35,
+  "declared_seconds": 38,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The derivative of F(x) = x^3 - x^2 + 5x is 3x^2 - 2x + 5",
+    "lhs": "diff(x**3 - x**2 + 5*x, x)",
+    "rhs": "3*x**2 - 2*x + 5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3*x**2 - 2*x + 5",
+     "rhs": "3*x**2 - 2*x + 5"
+    }
+   },
+   {
+    "claim_en": "The wrong version f' = F is false: the derivative of f = 3x^2 - 2x + 5 is not F",
+    "lhs": "diff(3*x**2 - 2*x + 5, x)",
+    "rhs": "x**3 - x**2 + 5*x",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "6*x - 2",
+     "rhs": "x**3 - x**2 + 5*x"
+    }
+   },
+   {
+    "claim_en": "The wrong version F = f + c is false: F is not f plus a constant",
+    "lhs": "x**3 - x**2 + 5*x",
+    "rhs": "3*x**2 - 2*x + 5 + c",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "x**3 - x**2 + 5*x",
+     "rhs": "c + 3*x**2 - 2*x + 5"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2324,
+  "output_tokens": 8075,
+  "output_tokens_details": {
+   "thinking_tokens": 5344
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.043351,
+ "batch_price": true,
+ "fails": []
+}

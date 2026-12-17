@@ -1,0 +1,497 @@
+{
+ "id": "KEY-3004-M-INT-05",
+ "job": {
+  "id": "KEY-3004-M-INT-05",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch06",
+  "module": "3004",
+  "chapter": "chapter_06",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-INT-05",
+  "bac_count": 1,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "حصر تكامل: اِحصروا ثم اضربوا في الطول",
+   "en": "Bounding an integral: bound, then multiply by the length"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 5,
+   "template": "math_motion.graph_draw",
+   "params": [
+    {
+     "name": "curve",
+     "value": "\\frac{1}{1+x}"
+    },
+    {
+     "name": "x_min",
+     "value": "0"
+    },
+    {
+     "name": "x_max",
+     "value": "1"
+    },
+    {
+     "name": "marks",
+     "value": "f(0) = 1 || f(1) = \\frac{1}{2}"
+    },
+    {
+     "name": "accent",
+     "value": "حصر التكامل"
+    }
+   ],
+   "voice_ar": "هَلْ يُمْكِنُ حَصْرُ قِيمَةِ تَكَامُلٍ دُونَ أَنْ نَحْسُبَهُ؟ لِنَرَ مَعًا.",
+   "voice_en": "Can we bound the value of an integral without computing it? Let's see together.",
+   "caption_ar": "هل نحصر تكاملا دون حسابه؟",
+   "caption_en": "Can we bound an integral without computing it?",
+   "source_ids": [
+    "v2/brain/math_ch06.json#skill_cards/M-INT-05"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "مثال من الدرس"
+     },
+     {
+      "name": "question",
+      "value": "بيّن أن 1/2 ≤ ∫₀¹ dx/(1 + x) ≤ 1."
+     }
+    ],
+    "voice_ar": "لِنَبْدَأْ بِمِثَالٍ مِنَ الدَّرْسِ: بَيِّنُوا أَنَّ هَذَا التَّكَامُلَ مَحْصُورٌ بَيْنَ نِصْفٍ وَوَاحِدٍ.",
+    "voice_en": "Let's start with an example from the lesson: show that this integral is bounded between one half and one.",
+    "caption_ar": "مثال: حصر تكامل",
+    "caption_en": "Example: bounding an integral",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-05"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "1 \\le 1+x \\le 2"
+     },
+     {
+      "name": "to",
+      "value": "\\frac{1}{2} \\le \\frac{1}{1+x} \\le 1"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{1}{1+x}"
+     }
+    ],
+    "voice_ar": "أَوَّلًا نَحْصُرُ الدَّالَّةَ: وَاحِدٌ زَائِدُ إِكْس بَيْنَ وَاحِدٍ وَاثْنَيْنِ، فَمَقْلُوبُهُ بَيْنَ نِصْفٍ وَوَاحِدٍ.",
+    "voice_en": "First we bound the function: one plus x is between one and two, so its reciprocal is between one half and one.",
+    "caption_ar": "أولا: نحصر الدالة",
+    "caption_en": "First: bound the function",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\frac{1}{2}(1-0) \\le I \\le 1\\,(1-0)"
+     },
+     {
+      "name": "term",
+      "value": "(1-0)"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "\\frac{1}{2} \\le I \\le 1"
+     }
+    ],
+    "voice_ar": "ثُمَّ نَضْرِبُ فِي طُولِ المَجَالِ، وَهُوَ وَاحِدٌ نَاقِصُ صِفْرٍ. فَيَبْقَى التَّكَامُلُ مَحْصُورًا بَيْنَ نِصْفٍ وَوَاحِدٍ.",
+    "voice_en": "Then we multiply by the length of the interval, which is one minus zero. So the integral stays bounded between one half and one.",
+    "caption_ar": "ثم نضرب في الطول",
+    "caption_en": "Then multiply by the length",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-05"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "ننسى الطول: m ≤ ∫ₐᵇ f ≤ M"
+     },
+     {
+      "name": "right",
+      "value": "نضرب في الطول: m(b − a) ≤ ∫ₐᵇ f ≤ M(b − a)"
+     },
+     {
+      "name": "cross_out",
+      "value": "m ≤ ∫ₐᵇ f ≤ M"
+     },
+     {
+      "name": "fix",
+      "value": "m(b − a) ≤ ∫ₐᵇ f ≤ M(b − a)"
+     }
+    ],
+    "voice_ar": "وَهُنَاكَ خَطَأٌ كَلَاسِيكِيٌّ: نِسْيَانُ الضَّرْبِ فِي الطُّولِ، أَيْ فِي بِي نَاقِصِ أَ.",
+    "voice_en": "And there is a classic mistake: forgetting to multiply by the length, that is by b minus a.",
+    "caption_ar": "خطأ كلاسيكي: نسيان الطول",
+    "caption_en": "Classic mistake: forgetting the length",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-192"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "m \\le f \\le M"
+     },
+     {
+      "name": "to",
+      "value": "m(b-a) \\le \\int_a^b f \\le M(b-a)"
+     },
+     {
+      "name": "accent",
+      "value": "(b-a)"
+     }
+    ],
+    "voice_ar": "الصَّحِيحُ أَنْ نَضْرِبَ فِي بِي نَاقِصِ أَ، بِشَرْطِ أَنْ يَكُونَ أَ أَصْغَرَ مِنْ بِي أَوْ يُسَاوِيهِ.",
+    "voice_en": "The right way is to multiply by b minus a, provided a is less than or equal to b.",
+    "caption_ar": "الصحيح: نضرب في b − a",
+    "caption_en": "Right: multiply by b − a",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-192",
+     "v2/brain/math_ch06.json#skill_cards/M-INT-05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2018 - جوان - رياضيات - التمرين 4 - السؤال 7"
+     },
+     {
+      "name": "question",
+      "value": "بيّن أنّ (1/2)(e² − α²) − ln(α + 1) < 𝒜 < (1/2)(e − α)(e + α + 2)."
+     }
+    ],
+    "voice_ar": "وَهَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، دَوْرَةِ جُوَانَ أَلْفَيْنِ وَثَمَانِيَةَ عَشَرَ، التَّمْرِينِ الرَّابِعِ.",
+    "voice_en": "And this is a real Baccalaureate question, June session 2018, exercise 4.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "v2/out/3014/chapter_06/practice.json#p_08"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "∫_α^e (x − 1/(x ln x))dx < 𝒜 < ∫_α^e (x + 1)dx"
+     },
+     {
+      "name": "circle",
+      "value": "𝒜"
+     }
+    ],
+    "voice_ar": "الحَلُّ يَبْدَأُ بِالمُقَارَنَةِ: تَكَامُلُ الدَّالَّةِ الصُّغْرَى أَصْغَرُ مِنَ المِسَاحَةِ، وَهِيَ أَصْغَرُ مِنْ تَكَامُلِ الكُبْرَى.",
+    "voice_en": "The solution starts with comparison: the integral of the smaller function is less than the area, which is less than the integral of the larger one.",
+    "caption_ar": "نقارن المساحة بتكاملين",
+    "caption_en": "Compare the area with two integrals",
+    "source_ids": [
+     "v2/out/3014/chapter_06/practice.json#p_08"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "f ≤ g ⇒ ∫ₐᵇ f ≥ ∫ₐᵇ g"
+     },
+     {
+      "name": "right",
+      "value": "مع a ≤ b: f ≤ g ⇒ ∫ₐᵇ f ≤ ∫ₐᵇ g"
+     },
+     {
+      "name": "cross_out",
+      "value": "∫ₐᵇ f ≥ ∫ₐᵇ g"
+     },
+     {
+      "name": "fix",
+      "value": "∫ₐᵇ f ≤ ∫ₐᵇ g"
+     }
+    ],
+    "voice_ar": "وَلَا نَقْلِبُ المُقَارَنَةَ: إِذَا كَانَتْ إِفْ أَصْغَرَ مِنْ جِي، فَتَكَامُلُ إِفْ أَصْغَرُ مِنْ تَكَامُلِ جِي.",
+    "voice_en": "And we do not reverse the comparison: if f is less than g, the integral of f is less than the integral of g.",
+    "caption_ar": "لا نقلب المقارنة",
+    "caption_en": "Don't reverse the comparison",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-193"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_06/source.json#chapter.title",
+   "v2/brain/math_ch06.json#skill_cards/M-INT-05",
+   "v2/brain/misconceptions/math.json#MC-MATH-192",
+   "v2/brain/misconceptions/math.json#MC-MATH-193",
+   "v2/out/3014/chapter_06/practice.json#p_08"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "f(0) = 1/(1+0) equals 1",
+    "lhs": "1/(1+0)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "f(1) = 1/(1+1) equals 1/2",
+    "lhs": "1/(1+1)",
+    "rhs": "Rational(1,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "At x = 0, 1 + x equals 1 (lower bound)",
+    "lhs": "1+0",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "At x = 1, 1 + x equals 2 (upper bound)",
+    "lhs": "1+1",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Lower bound times length: (1/2)(1-0) equals 1/2",
+    "lhs": "Rational(1,2)*(1-0)",
+    "rhs": "Rational(1,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Upper bound times length: 1*(1-0) equals 1",
+    "lhs": "1*(1-0)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong version m (forgetting the length) is not equal to m(b-a)",
+    "lhs": "m",
+    "rhs": "m*(b-a)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 6 bac_paper.exam_sheet.header 55 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 126,
+  "est_seconds": 55,
+  "declared_seconds": 70,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "f(0) = 1/(1+0) equals 1",
+    "lhs": "1/(1+0)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "f(1) = 1/(1+1) equals 1/2",
+    "lhs": "1/(1+1)",
+    "rhs": "Rational(1,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/2",
+     "rhs": "1/2"
+    }
+   },
+   {
+    "claim_en": "At x = 0, 1 + x equals 1 (lower bound)",
+    "lhs": "1+0",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "At x = 1, 1 + x equals 2 (upper bound)",
+    "lhs": "1+1",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "Lower bound times length: (1/2)(1-0) equals 1/2",
+    "lhs": "Rational(1,2)*(1-0)",
+    "rhs": "Rational(1,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/2",
+     "rhs": "1/2"
+    }
+   },
+   {
+    "claim_en": "Upper bound times length: 1*(1-0) equals 1",
+    "lhs": "1*(1-0)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "The wrong version m (forgetting the length) is not equal to m(b-a)",
+    "lhs": "m",
+    "rhs": "m*(b-a)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "m",
+     "rhs": "m*(-a + b)"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 5040,
+  "output_tokens": 14115,
+  "output_tokens_details": {
+   "thinking_tokens": 9837
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.076267,
+ "batch_price": true,
+ "fails": []
+}

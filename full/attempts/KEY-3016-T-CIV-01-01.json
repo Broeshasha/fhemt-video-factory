@@ -1,0 +1,430 @@
+{
+ "id": "KEY-3016-T-CIV-01-01",
+ "job": {
+  "id": "KEY-3016-T-CIV-01-01",
+  "kind": "key_idea",
+  "subject": "tech",
+  "batch": "tm/civ_ch01",
+  "module": "3016",
+  "chapter": "chapter_01",
+  "also_modules": [],
+  "skill": "T-CIV-01-01",
+  "bac_count": 0,
+  "styles": [
+   "wrong_right",
+   "kinetic",
+   "whiteboard"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "تحليل القوى: لا نجمع الشدات دائما",
+   "en": "Resolving forces: we don't always add magnitudes"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "wrong_right",
+   "kinetic",
+   "whiteboard"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "R = F₁ + F₂"
+    },
+    {
+     "name": "right",
+     "value": "R = √(F₁² + F₂²)"
+    },
+    {
+     "name": "cross_out",
+     "value": "F₁ + F₂"
+    },
+    {
+     "name": "fix",
+     "value": "√(F₁² + F₂²)"
+    }
+   ],
+   "voice_ar": "هَلْ نَجْمَعُ قُوَّتَيْنِ غَيْرَ مُتَوَازِيَتَيْنِ جَمْعًا عَادِيًّا؟ لِنَرَ الجَوَابَ.",
+   "voice_en": "Do we add two non-parallel forces in the ordinary way? Let's see the answer.",
+   "caption_ar": "هل نجمع القوتين هكذا؟",
+   "caption_en": "Do we add the two forces like this?",
+   "source_ids": [
+    "tm/brain/misconceptions/tech.json#MC-TECH-0049"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "القوة شعاع || الزاوية α من المحور x"
+     },
+     {
+      "name": "accent",
+      "value": "القوة شعاع"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "القُوَّةُ شُعَاعٌ. نَقِيسُ الزَّاوِيَةَ أَلْفَا مِنَ المِحْوَرِ إِكْس، وَنُحَلِّلُ القُوَّةَ إِلَى مُرَكِّبَتَيْنِ.",
+    "voice_en": "A force is a vector. We measure the angle alpha from the x axis, and we resolve the force into two components.",
+    "caption_ar": "القوة شعاع",
+    "caption_en": "A force is a vector",
+    "source_ids": [
+     "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-01"
+    ]
+   },
+   {
+    "seconds": 5.5,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3016/chapter_01/svg/civ_ch01_force.svg"
+     },
+     {
+      "name": "caption",
+      "value": "مركبتا القوة"
+     }
+    ],
+    "voice_ar": "لِنَنْظُرْ إِلَى القُوَّةِ فِي الرَّسْمِ. لِكُلِّ قُوَّةٍ مُرَكِّبَةٌ عَلَى إِكْس، وَمُرَكِّبَةٌ عَلَى إِيغْرِيك.",
+    "voice_en": "Let's look at the force in the drawing. Each force has a component on x and a component on y.",
+    "caption_ar": "مركبتان لكل قوة",
+    "caption_en": "Two components per force",
+    "source_ids": [
+     "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-01",
+     "tm/out/3016/chapter_01/svg/civ_ch01_force.svg"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "Fx = F·cos α || Fy = F·sin α"
+     },
+     {
+      "name": "accent",
+      "value": "Fx = F·cos α"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "عَلَى إِكْس: إِفْ إِكْس يُسَاوِي إِفْ ضَرْبِ جَيْبِ التَّمَامِ أَلْفَا. وَعَلَى إِيغْرِيك: إِفْ ضَرْبُ جَيْبِ أَلْفَا.",
+    "voice_en": "On x: Fx equals F times cos alpha. And on y: F times sin alpha.",
+    "caption_ar": "المركبتان بالجيب وجيب التمام",
+    "caption_en": "The components with cos and sin",
+    "source_ids": [
+     "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "cos للضلع المجاور للزاوية"
+     },
+     {
+      "name": "highlight",
+      "value": "المجاور"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: جَيْبُ التَّمَامِ مَعَ الضِّلْعِ المُجَاوِرِ لِلزَّاوِيَةِ، وَلَا نَقْسِمُ، بَلْ نَضْرِبُ.",
+    "voice_en": "Remember: cos goes with the side next to the angle, and we don't divide, we multiply.",
+    "caption_ar": "cos للضلع المجاور",
+    "caption_en": "cos goes with the adjacent side",
+    "source_ids": [
+     "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-01",
+     "tm/brain/misconceptions/tech.json#MC-TECH-0050"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "F = 10 kN || α = 30° || أوجد Fx و Fy"
+     },
+     {
+      "name": "accent",
+      "value": "α = 30°"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "المِثَالُ: قُوَّةٌ شِدَّتُهَا عَشَرَةُ كِيلُو نِيُوتِن، تَصْنَعُ زَاوِيَةً قَدْرُهَا ثَلَاثُونَ دَرَجَةً مَعَ الأُفُقِيِّ. أَوْجِدُوا المُرَكِّبَتَيْنِ.",
+    "voice_en": "The example: a force of 10 kN making an angle of 30 degrees with the horizontal. Find the two components.",
+    "caption_ar": "مثال: قوة 10 kN بزاوية 30°",
+    "caption_en": "Example: 10 kN force at 30°",
+    "source_ids": [
+     "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-01"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "Fx = 10 × cos 30° ≈ 8.66 kN"
+     },
+     {
+      "name": "highlight",
+      "value": "8.66 kN"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "الخُطْوَةُ الأُولَى: إِفْ إِكْس يُسَاوِي عَشَرَةً ضَرْبَ جَيْبِ التَّمَامِ ثَلَاثِينَ دَرَجَةً. فَنَجِدُ ثَمَانِيَةً فَاصِل سِتَّةً وَسِتِّينَ كِيلُو نِيُوتِن تَقْرِيبًا.",
+    "voice_en": "Step one: Fx equals 10 times cos 30 degrees. So we get about 8.66 kN.",
+    "caption_ar": "Fx ≈ 8.66 kN",
+    "caption_en": "Fx ≈ 8.66 kN",
+    "source_ids": [
+     "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-01"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "Fy = 10 × sin 30° || Fy = 5 kN"
+     },
+     {
+      "name": "accent",
+      "value": "Fy = 5 kN"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "الخُطْوَةُ الثَّانِيَةُ: إِفْ إِيغْرِيك يُسَاوِي عَشَرَةً ضَرْبَ جَيْبِ ثَلَاثِينَ دَرَجَةً. فَنَجِدُ خَمْسَةَ كِيلُو نِيُوتِن.",
+    "voice_en": "Step two: Fy equals 10 times sin 30 degrees. So we get 5 kN.",
+    "caption_ar": "Fy = 5 kN",
+    "caption_en": "Fy = 5 kN",
+    "source_ids": [
+     "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-01"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "R = F₁ + F₂ لقوتين متعامدتين"
+     },
+     {
+      "name": "right",
+      "value": "R = √(F₁² + F₂²) لقوتين متعامدتين"
+     },
+     {
+      "name": "cross_out",
+      "value": "R = F₁ + F₂"
+     },
+     {
+      "name": "fix",
+      "value": "√(F₁² + F₂²)"
+     }
+    ],
+    "voice_ar": "وَالآنَ الفَخُّ: جَمْعُ شِدَّتَيْ قُوَّتَيْنِ غَيْرِ مُتَوَازِيَتَيْنِ جَمْعًا عَادِيًّا خَطَأٌ. لِقُوَّتَيْنِ مُتَعَامِدَتَيْنِ نَسْتَعْمِلُ الجَذْرَ.",
+    "voice_en": "Now the trap: adding the magnitudes of two non-parallel forces in the ordinary way is wrong. For two perpendicular forces we use the square root.",
+    "caption_ar": "فخ: جمع الشدات مباشرة",
+    "caption_en": "Trap: adding magnitudes directly",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0049"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "نجمع الشدات فقط على نفس الحامل"
+     },
+     {
+      "name": "highlight",
+      "value": "على نفس الحامل"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "نَجْمَعُ الشِّدَّاتِ فَقَطْ عَلَى نَفْسِ الحَامِلِ. وَلِقُوَّتَيْنِ مُتَعَامِدَتَيْنِ: إِرْ يُسَاوِي جَذْرَ مَجْمُوعِ مُرَبَّعَيِ الشِّدَّتَيْنِ.",
+    "voice_en": "We add magnitudes only on the same line. For two perpendicular forces: R equals the square root of the sum of the squares of the two magnitudes.",
+    "caption_ar": "الجمع المباشر على نفس الحامل فقط",
+    "caption_en": "Direct addition only on the same line",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0049"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 3.5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3016/chapter_01/source.json#chapter.title",
+   "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-01",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0049",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0050",
+   "tm/out/3016/chapter_01/svg/civ_ch01_force.svg"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Fx = 10 cos 30° ≈ 8.66 kN",
+    "lhs": "10*cos(pi/6)",
+    "rhs": "Float(8.66)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005
+   },
+   {
+    "claim_en": "Fy = 10 sin 30° = 5 kN",
+    "lhs": "10*sin(pi/6)",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong version R = F1 + F2 is not equal to sqrt(F1² + F2²) for perpendicular forces",
+    "lhs": "F1 + F2",
+    "rhs": "sqrt(F1**2 + F2**2)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "Arabic reading names for cos and sin (جيب التمام / جيب) and for kN (كيلو نيوتن) are pronunciation choices, not from the pack",
+   "The figure civ_ch01_force is shown without describing its details because the pack gives only its id"
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 144,
+  "est_seconds": 63,
+  "declared_seconds": 68,
+  "styles_used": [
+   "kinetic",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Fx = 10 cos 30° ≈ 8.66 kN",
+    "lhs": "10*cos(pi/6)",
+    "rhs": "Float(8.66)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.005 (|diff| = 0.000254)",
+     "lhs": "5*sqrt(3)",
+     "rhs": "8.66000000000000"
+    }
+   },
+   {
+    "claim_en": "Fy = 10 sin 30° = 5 kN",
+    "lhs": "10*sin(pi/6)",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5",
+     "rhs": "5"
+    }
+   },
+   {
+    "claim_en": "The wrong version R = F1 + F2 is not equal to sqrt(F1² + F2²) for perpendicular forces",
+    "lhs": "F1 + F2",
+    "rhs": "sqrt(F1**2 + F2**2)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "F1 + F2",
+     "rhs": "sqrt(F1**2 + F2**2)"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2776,
+  "output_tokens": 15082,
+  "output_tokens_details": {
+   "thinking_tokens": 10692
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.078838,
+ "batch_price": true,
+ "fails": []
+}

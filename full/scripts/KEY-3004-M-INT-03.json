@@ -1,0 +1,479 @@
+{
+ "id": "KEY-3004-M-INT-03",
+ "job": {
+  "id": "KEY-3004-M-INT-03",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch06",
+  "module": "3004",
+  "chapter": "chapter_06",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-INT-03",
+  "bac_count": 3,
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "math_motion"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "أصلية بشرط: كيف نعيّن الثابت؟",
+   "en": "A primitive with a condition: how do we fix the constant?"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "أصلية بلا ثابت: x³ − x²"
+    },
+    {
+     "name": "right",
+     "value": "أصلية مع ثابت: x³ − x² + c"
+    },
+    {
+     "name": "cross_out",
+     "value": "بلا ثابت"
+    },
+    {
+     "name": "fix",
+     "value": "+ c"
+    }
+   ],
+   "voice_ar": "هَلْ نَنْسَى الثَّابِتَ؟ لَا، فَهُوَ سِرُّ الشَّرْطِ.",
+   "voice_en": "Do we forget the constant? No, it is the secret of the condition.",
+   "caption_ar": "هل ننسى الثابت؟",
+   "caption_en": "Do we forget the constant?",
+   "source_ids": [
+    "v2/brain/math_ch06.json#skill_cards/M-INT-03"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "الشرط F(x₀) = y₀ يعيّن الثابت c"
+     },
+     {
+      "name": "highlight",
+      "value": "يعيّن الثابت c"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "لِنَتَذَكَّرِ الفِكْرَةَ: الشَّرْطُ إِفْ لِإِكْس صِفْرٍ يُسَاوِي إِيغْرِيك صِفْرٍ. هُوَ يُعَيِّنُ الثَّابِتَ سِي، فَنَحْصُلُ عَلَى أَصْلِيَّةٍ وَاحِدَةٍ فَقَطْ.",
+    "voice_en": "Let's recall the idea: the condition F(x₀) = y₀. It fixes the constant c, so we get one primitive only.",
+    "caption_ar": "الشرط يعيّن الثابت",
+    "caption_en": "The condition fixes the constant",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-03"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f(x) = 3x^{2} - 2x"
+     },
+     {
+      "name": "to",
+      "value": "F(x) = x^{3} - x^{2} + c"
+     },
+     {
+      "name": "accent",
+      "value": "+ c"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: أَصْلِيَّةُ ثَلَاثَةِ إِكْس تَرْبِيع نَاقِص اثْنَيْنِ إِكْس. نَكْتُبُ سِي أَوَّلًا: إِكْس مُكَعَّب نَاقِص إِكْس تَرْبِيع زَائِد سِي.",
+    "voice_en": "Example: the primitive of 3x² − 2x. We write c first: x³ − x² + c.",
+    "caption_ar": "نكتب + c أولا",
+    "caption_en": "Write + c first",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-03"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "F(1) = 1 - 1 + c = 2"
+     },
+     {
+      "name": "cancel",
+      "value": "1 - 1"
+     },
+     {
+      "name": "result",
+      "value": "c = 2"
+     }
+    ],
+    "voice_ar": "نَسْتَعْمِلُ الشَّرْطَ: إِفْ لِوَاحِدٍ يُسَاوِي اثْنَيْنِ. نُعَوِّضُ: وَاحِدٌ نَاقِص وَاحِدٍ زَائِد سِي يُسَاوِي اثْنَيْنِ. إِذَنْ سِي يُسَاوِي اثْنَيْنِ.",
+    "voice_en": "We use the condition: F(1) = 2. Substitute: 1 − 1 + c = 2. So c = 2.",
+    "caption_ar": "نعوّض الشرط فنجد c",
+    "caption_en": "Use the condition to find c",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-03"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "F(x) = x³ − x² + 2"
+     },
+     {
+      "name": "highlight",
+      "value": "+ 2"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "النَّتِيجَةُ: إِفْ إِكْس يُسَاوِي إِكْس مُكَعَّب نَاقِص إِكْس تَرْبِيع زَائِد اثْنَيْنِ. الشَّرْطُ أَعْطَانَا أَصْلِيَّةً وَاحِدَةً فَقَطْ.",
+    "voice_en": "The result: F(x) = x³ − x² + 2. The condition gave us one primitive only.",
+    "caption_ar": "أصلية واحدة فقط",
+    "caption_en": "One primitive only",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-03"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "y″ = f(x): ثابت واحد فقط"
+     },
+     {
+      "name": "right",
+      "value": "y = G(x) + c₁x + c₂"
+     },
+     {
+      "name": "cross_out",
+      "value": "ثابت واحد فقط"
+     },
+     {
+      "name": "fix",
+      "value": "c₁x + c₂"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: عِنْدَمَا تُسَاوِي المُشْتَقَّةُ الثَّانِيَةُ دَالَّةً مَعْلُومَةً، لَا يَكْفِي ثَابِتٌ وَاحِدٌ. نَأْخُذُ أَصْلِيَّةً مَرَّتَيْنِ.",
+    "voice_en": "A classic trap: when the second derivative equals a known function, one constant is not enough. We take a primitive twice.",
+    "caption_ar": "فخ: ثابت واحد لا يكفي",
+    "caption_en": "Trap: one constant is not enough",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-186"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "y'' = f(x)"
+     },
+     {
+      "name": "to",
+      "value": "y = G(x) + c_{1}x + c_{2}"
+     },
+     {
+      "name": "accent",
+      "value": "c_{1}x + c_{2}"
+     }
+    ],
+    "voice_ar": "فَنَكْتُبُ: إِيغْرِيك يُسَاوِي جِي إِكْس زَائِد سِي وَاحِدٍ إِكْس زَائِد سِي اثْنَيْنِ. هَكَذَا يَظْهَرُ ثَابِتَانِ.",
+    "voice_en": "So we write: y = G(x) + c₁x + c₂. This way two constants appear.",
+    "caption_ar": "أصلية مرتين: ثابتان",
+    "caption_en": "Primitive twice: two constants",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-186",
+     "v2/brain/math_ch06.json#skill_cards/M-INT-03"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "c₁ من شرط على y′ و c₂ من شرط على y"
+     },
+     {
+      "name": "highlight",
+      "value": "شرط على y′"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "نَجِدُ سِي وَاحِدًا مِنْ شَرْطٍ عَلَى المُشْتَقَّةِ، وَنَجِدُ سِي اثْنَيْنِ مِنْ شَرْطٍ عَلَى إِيغْرِيك. إِذَنْ نَحْتَاجُ شَرْطَيْنِ.",
+    "voice_en": "We find c₁ from a condition on the derivative, and c₂ from a condition on y. So we need two conditions.",
+    "caption_ar": "نحتاج شرطين",
+    "caption_en": "Two conditions are needed",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-186"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "y′ = ay + b: نحلها كأصلية"
+     },
+     {
+      "name": "right",
+      "value": "y′ = f(x): لا y في الطرف الثاني"
+     },
+     {
+      "name": "cross_out",
+      "value": "نحلها كأصلية"
+     },
+     {
+      "name": "fix",
+      "value": "لا y في الطرف الثاني"
+     }
+    ],
+    "voice_ar": "اِنْتَبِهُوا: إِذَا ظَهَرَ إِيغْرِيك فِي الطَّرَفِ الثَّانِي، فَالمُعَادَلَةُ مِنْ نَوْعٍ آخَرَ.",
+    "voice_en": "Watch out: if y appears on the right-hand side, the equation is of another type.",
+    "caption_ar": "إذا ظهر y فهي نوع آخر",
+    "caption_en": "If y appears, it is another type",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-187"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "v2/brain/math_ch06.json#skill_cards/M-INT-03"
+   ]
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_06/source.json#chapter.title",
+   "v2/brain/math_ch06.json#skill_cards/M-INT-03",
+   "v2/brain/misconceptions/math.json#MC-MATH-186",
+   "v2/brain/misconceptions/math.json#MC-MATH-187"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The derivative of x^3 - x^2 + c is 3x^2 - 2x, so it is a primitive of f",
+    "lhs": "diff(x**3 - x**2 + c, x)",
+    "rhs": "3*x**2 - 2*x",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "With c = 2, F(1) = 1 - 1 + 2 equals 2",
+    "lhs": "1 - 1 + 2",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The final F(x) = x^3 - x^2 + 2 has derivative 3x^2 - 2x",
+    "lhs": "diff(x**3 - x**2 + 2, x)",
+    "rhs": "3*x**2 - 2*x",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The final F(x) = x^3 - x^2 + 2 satisfies F(1) = 2",
+    "lhs": "1**3 - 1**2 + 2",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Without the constant, x^3 - x^2 at x = 1 does not equal 2 (the forgotten constant is a mistake)",
+    "lhs": "1**3 - 1**2",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The second derivative of G(x) + c1*x + c2 equals the second derivative of G(x)",
+    "lhs": "diff(u(x) + c1*x + c2, x, 2)",
+    "rhs": "diff(u(x), x, 2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count (3 scored questions for M-INT-03) was not used in this video."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 142,
+  "est_seconds": 62,
+  "declared_seconds": 65,
+  "styles_used": [
+   "math_motion",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The derivative of x^3 - x^2 + c is 3x^2 - 2x, so it is a primitive of f",
+    "lhs": "diff(x**3 - x**2 + c, x)",
+    "rhs": "3*x**2 - 2*x",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3*x**2 - 2*x",
+     "rhs": "3*x**2 - 2*x"
+    }
+   },
+   {
+    "claim_en": "With c = 2, F(1) = 1 - 1 + 2 equals 2",
+    "lhs": "1 - 1 + 2",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "The final F(x) = x^3 - x^2 + 2 has derivative 3x^2 - 2x",
+    "lhs": "diff(x**3 - x**2 + 2, x)",
+    "rhs": "3*x**2 - 2*x",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3*x**2 - 2*x",
+     "rhs": "3*x**2 - 2*x"
+    }
+   },
+   {
+    "claim_en": "The final F(x) = x^3 - x^2 + 2 satisfies F(1) = 2",
+    "lhs": "1**3 - 1**2 + 2",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "Without the constant, x^3 - x^2 at x = 1 does not equal 2 (the forgotten constant is a mistake)",
+    "lhs": "1**3 - 1**2",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 2)",
+     "lhs": "0",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "The second derivative of G(x) + c1*x + c2 equals the second derivative of G(x)",
+    "lhs": "diff(u(x) + c1*x + c2, x, 2)",
+    "rhs": "diff(u(x), x, 2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2495,
+  "output_tokens": 15692,
+  "output_tokens_details": {
+   "thinking_tokens": 11456
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.081607,
+ "batch_price": true
+}

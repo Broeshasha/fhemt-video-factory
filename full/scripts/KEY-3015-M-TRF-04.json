@@ -1,0 +1,506 @@
+{
+ "id": "KEY-3015-M-TRF-04",
+ "job": {
+  "id": "KEY-3015-M-TRF-04",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch11",
+  "module": "3015",
+  "chapter": "chapter_11",
+  "also_modules": [],
+  "skill": "M-TRF-04",
+  "bac_count": 2,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "whiteboard"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "كيف نعرف طبيعة التحويل z′ = az + b؟",
+   "en": "How do we find the nature of z′ = az + b?"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "whiteboard"
+  ],
+  "hook": {
+   "seconds": 4.5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "z' = az + b"
+    },
+    {
+     "name": "to",
+     "value": "a"
+    },
+    {
+     "name": "accent",
+     "value": "a"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَعْرِفُ طَبِيعَةَ التَّحْوِيلِ؟ انْظُرُوا إِلَى أَ فَقَطْ.",
+   "voice_en": "How do we know the nature of the transformation? Look only at a.",
+   "caption_ar": "انظروا إلى a فقط",
+   "caption_en": "Look only at a",
+   "source_ids": [
+    "tm/brain/tm_ch11.json#skill_cards/M-TRF-04"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "z′ = az + b: انظروا إلى a فقط"
+     },
+     {
+      "name": "highlight",
+      "value": "انظروا إلى a فقط"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "فِي التَّحْوِيلِ زِدْ بْرِيم يُسَاوِي أَ زِدْ زَائِدَ بِي، يُحَدِّدُ العَدَدُ أَ الطَّبِيعَةَ وَحْدَهُ.",
+    "voice_en": "In the transformation z′ = az + b, the number a alone decides the nature.",
+    "caption_ar": "a يحدد الطبيعة",
+    "caption_en": "a decides the nature",
+    "source_ids": [
+     "tm/brain/tm_ch11.json#skill_cards/M-TRF-04"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "z′ = z + b: تحاك"
+     },
+     {
+      "name": "right",
+      "value": "z′ = z + b: انسحاب شعاعه b"
+     },
+     {
+      "name": "cross_out",
+      "value": "تحاك"
+     },
+     {
+      "name": "fix",
+      "value": "انسحاب شعاعه b"
+     }
+    ],
+    "voice_ar": "إِذَا كَانَ أَ يُسَاوِي وَاحِدًا، فَالتَّحْوِيلُ انْسِحَابٌ شُعَاعُهُ بِي. لَا تُسَمُّوهُ تَحَاكِيًا.",
+    "voice_en": "If a equals 1, the transformation is a translation of vector b. Do not call it a homothety.",
+    "caption_ar": "a = 1: انسحاب",
+    "caption_en": "a = 1: translation",
+    "source_ids": [
+     "tm/brain/tm_ch11.json#skill_cards/M-TRF-04",
+     "tm/brain/misconceptions/math.json#MC-MATH-272"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "a حقيقي: تحاك · |a| = 1: دوران · غير ذلك: تشابه"
+     },
+     {
+      "name": "highlight",
+      "value": "|a| = 1: دوران"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "أَ حَقِيقِيٌّ مُخْتَلِفٌ عَنْ وَاحِدٍ: تَحَاكٍ نِسْبَتُهُ أَ. مِعْيَارُهُ وَاحِدٌ: دَوَرَانٌ. وَغَيْرُ ذَلِكَ: تَشَابُهٌ.",
+    "voice_en": "a real and different from 1: homothety of ratio a. Modulus 1: rotation. Otherwise: similarity.",
+    "caption_ar": "تحاك أو دوران أو تشابه",
+    "caption_en": "Homothety, rotation or similarity",
+    "source_ids": [
+     "tm/brain/tm_ch11.json#skill_cards/M-TRF-04",
+     "tm/brain/misconceptions/math.json#MC-MATH-272"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\omega = a\\omega + b"
+     },
+     {
+      "name": "term",
+      "value": "a\\omega"
+     },
+     {
+      "name": "direction",
+      "value": "left"
+     },
+     {
+      "name": "result",
+      "value": "\\omega - a\\omega = b"
+     }
+    ],
+    "voice_ar": "مَرْكَزُ التَّحْوِيلِ نُقْطَةٌ صَامِدَةٌ: أُومِيغَا يُسَاوِي أَ أُومِيغَا زَائِدَ بِي. نَنْقُلُ الحَدَّ أَ أُومِيغَا إِلَى اليَسَارِ.",
+    "voice_en": "The centre is the fixed point: ω = aω + b. We move the term aω to the left.",
+    "caption_ar": "المركز هو النقطة الصامدة",
+    "caption_en": "The centre is the fixed point",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-273",
+     "tm/brain/tm_ch11.json#skill_cards/M-TRF-04"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\omega(1-a) = b"
+     },
+     {
+      "name": "to",
+      "value": "\\omega = \\frac{b}{1-a}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{b}{1-a}"
+     }
+    ],
+    "voice_ar": "نُخْرِجُ أُومِيغَا عَامِلًا مُشْتَرَكًا، ثُمَّ نَقْسِمُ: أُومِيغَا يُسَاوِي بِي عَلَى وَاحِدٍ نَاقِصِ أَ.",
+    "voice_en": "We factor out ω, then divide: ω = b/(1 − a).",
+    "caption_ar": "المركز ω = b/(1 − a)",
+    "caption_en": "Centre ω = b/(1 − a)",
+    "source_ids": [
+     "tm/brain/tm_ch11.json#skill_cards/M-TRF-04",
+     "tm/brain/misconceptions/math.json#MC-MATH-273"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "a = 1 + i = √2e^{iπ/4}، |a| = √2 ≠ 1"
+     },
+     {
+      "name": "highlight",
+      "value": "|a| = √2 ≠ 1"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "لِنُطَبِّقْ: أَ يُسَاوِي وَاحِدًا زَائِدَ آيْ، وَمِعْيَارُهُ جَذْرُ اثْنَيْنِ، يُخَالِفُ وَاحِدًا، وَأَ غَيْرُ حَقِيقِيٍّ.",
+    "voice_en": "Let's apply it: a = 1 + i, its modulus is √2, different from 1, and a is not real.",
+    "caption_ar": "a = 1 + i ومعياره √2",
+    "caption_en": "a = 1 + i and its modulus is √2",
+    "source_ids": [
+     "tm/brain/tm_ch11.json#skill_cards/M-TRF-04"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\omega = \\frac{-i}{1-(1+i)} = \\frac{-i}{-i}"
+     },
+     {
+      "name": "cancel",
+      "value": "-i"
+     },
+     {
+      "name": "result",
+      "value": "\\omega = 1"
+     }
+    ],
+    "voice_ar": "نَحْسُبُ المَرْكَزَ: أُومِيغَا يُسَاوِي سَالِبَ آيْ عَلَى سَالِبِ آيْ. نَخْتَصِرُ، فَيَكُونُ أُومِيغَا يُسَاوِي وَاحِدًا.",
+    "voice_en": "We compute the centre: ω = −i over −i. We simplify, so ω = 1.",
+    "caption_ar": "المركز Ω(1)",
+    "caption_en": "Centre Ω(1)",
+    "source_ids": [
+     "tm/brain/tm_ch11.json#skill_cards/M-TRF-04"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "النسبة = arg(a)"
+     },
+     {
+      "name": "right",
+      "value": "النسبة = |a| والزاوية = arg(a)"
+     },
+     {
+      "name": "cross_out",
+      "value": "arg(a)"
+     },
+     {
+      "name": "fix",
+      "value": "|a|"
+     }
+    ],
+    "voice_ar": "انْتَبِهُوا، هَذَا فَخٌّ كَلَاسِيكِيٌّ: النِّسْبَةُ هِيَ مِعْيَارُ أَ، وَالزَّاوِيَةُ هِيَ عُمْدَةُ أَ. لَا نَخْلِطُ بَيْنَهُمَا.",
+    "voice_en": "Careful, a classic trap: the ratio is the modulus of a, the angle is the argument of a. We do not mix them up.",
+    "caption_ar": "النسبة |a| والزاوية arg(a)",
+    "caption_en": "Ratio |a|, angle arg(a)",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-277"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "تشابه مباشر: المركز Ω(1)، النسبة √2، الزاوية π/4"
+     },
+     {
+      "name": "highlight",
+      "value": "تشابه مباشر"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "النَّتِيجَةُ: تَشَابُهٌ مُبَاشِرٌ، مَرْكَزُهُ النُّقْطَةُ وَاحِدٌ، نِسْبَتُهُ جَذْرُ اثْنَيْنِ، وَزَاوِيَتُهُ بِي عَلَى أَرْبَعَةٍ.",
+    "voice_en": "Result: a direct similarity, centre the point 1, ratio √2, angle π/4.",
+    "caption_ar": "تشابه مباشر",
+    "caption_en": "Direct similarity",
+    "source_ids": [
+     "tm/brain/tm_ch11.json#skill_cards/M-TRF-04"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3015/chapter_11/source.json#chapter.title",
+   "tm/brain/tm_ch11.json#skill_cards/M-TRF-04",
+   "tm/brain/misconceptions/math.json#MC-MATH-272",
+   "tm/brain/misconceptions/math.json#MC-MATH-273",
+   "tm/brain/misconceptions/math.json#MC-MATH-277"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The fixed point ω = b/(1 − a) satisfies ω = aω + b",
+    "lhs": "a*(b/(1-a))+b",
+    "rhs": "b/(1-a)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "ω(1 − a) = b when ω = b/(1 − a)",
+    "lhs": "(b/(1-a))*(1-a)",
+    "rhs": "b",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Modulus of 1 + i is √2 (real part 1, imaginary part 1)",
+    "lhs": "sqrt(1**2+1**2)",
+    "rhs": "sqrt(2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Real part of √2e^{iπ/4} is 1",
+    "lhs": "sqrt(2)*cos(pi/4)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Imaginary part of √2e^{iπ/4} is 1",
+    "lhs": "sqrt(2)*sin(pi/4)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Coefficients of i: b = −i and 1 − a = −i, so ω = (−1)/(−1) = 1",
+    "lhs": "(-1)/(-1)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The pronunciation of the imaginary unit i (read «آيْ») is not in the pronunciation file; needs native check.",
+   "Reading arg(a) as «عُمْدَةُ أَ» and |a| as «مِعْيَارُ أَ» is the usual textbook wording but is not written in the pack; needs native check.",
+   "The bac-index count (2 scored questions, 2019) was not used in this key-idea video."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 140,
+  "est_seconds": 61,
+  "declared_seconds": 68,
+  "styles_used": [
+   "math_motion",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The fixed point ω = b/(1 − a) satisfies ω = aω + b",
+    "lhs": "a*(b/(1-a))+b",
+    "rhs": "b/(1-a)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "a*b/(1 - a) + b",
+     "rhs": "b/(1 - a)"
+    }
+   },
+   {
+    "claim_en": "ω(1 − a) = b when ω = b/(1 − a)",
+    "lhs": "(b/(1-a))*(1-a)",
+    "rhs": "b",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "b",
+     "rhs": "b"
+    }
+   },
+   {
+    "claim_en": "Modulus of 1 + i is √2 (real part 1, imaginary part 1)",
+    "lhs": "sqrt(1**2+1**2)",
+    "rhs": "sqrt(2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "sqrt(2)",
+     "rhs": "sqrt(2)"
+    }
+   },
+   {
+    "claim_en": "Real part of √2e^{iπ/4} is 1",
+    "lhs": "sqrt(2)*cos(pi/4)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "Imaginary part of √2e^{iπ/4} is 1",
+    "lhs": "sqrt(2)*sin(pi/4)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "Coefficients of i: b = −i and 1 − a = −i, so ω = (−1)/(−1) = 1",
+    "lhs": "(-1)/(-1)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3139,
+  "output_tokens": 15157,
+  "output_tokens_details": {
+   "thinking_tokens": 10590
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.079576,
+ "batch_price": true
+}

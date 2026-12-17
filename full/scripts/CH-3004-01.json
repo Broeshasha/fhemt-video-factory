@@ -1,0 +1,469 @@
+{
+ "id": "CH-3004-01",
+ "job": {
+  "id": "CH-3004-01",
+  "kind": "chapter",
+  "subject": "math",
+  "batch": "v2/math_ch01",
+  "module": "3004",
+  "chapter": "chapter_01",
+  "also_modules": [
+   "3014"
+  ],
+  "example_skill": "M-DER-03",
+  "styles": [
+   "math_motion",
+   "big_numbers",
+   "kinetic"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   120
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "الاستمرارية والاشتقاق",
+   "en": "Continuity & derivatives"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "math_motion",
+   "big_numbers",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 4.5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "f(x)=\\frac{2x+1}{x-3}"
+    },
+    {
+     "name": "to",
+     "value": "f'(x)=\\frac{-7}{(x-3)^2}"
+    },
+    {
+     "name": "accent",
+     "value": "-7"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَجِدُ مُشْتَقَّ هَذَا الكَسْرِ فِي خُطْوَتَيْنِ فَقَطْ؟ لِنَرَ مَعًا.",
+   "voice_en": "How do we find the derivative of this fraction in just two steps? Let's see together.",
+   "caption_ar": "مشتق الكسر في خطوتين",
+   "caption_en": "Derivative of a fraction in two steps",
+   "source_ids": [
+    "v2/brain/math_ch01.json#skill_cards/M-DER-03"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "الاستمرارية || النهاية = f(a) || القيم المتوسطة"
+     },
+     {
+      "name": "accent",
+      "value": "النهاية = f(a)"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "الِاسْتِمْرَارِيَّةُ أَوَّلًا: النِّهَايَةُ عِنْدَ نُقْطَةٍ تُسَاوِي قِيمَةَ الدَّالَّةِ فِيهَا. وَمَبْرُهَنَةُ القِيَمِ المُتَوَسِّطَةِ تَضْمَنُ وُجُودَ حَلٍّ وَاحِدٍ عَلَى الأَقَلِّ.",
+    "voice_en": "Continuity first: the limit at a point equals the value of the function there. And the intermediate value theorem guarantees at least one solution.",
+    "caption_ar": "الاستمرارية والقيم المتوسطة",
+    "caption_en": "Continuity and intermediate values",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-CONT-01",
+     "v2/brain/math_ch01.json#skill_cards/M-CONT-02"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\lim_{h \\to 0}\\frac{f(a+h)-f(a)}{h}"
+     },
+     {
+      "name": "to",
+      "value": "f'(a)"
+     },
+     {
+      "name": "accent",
+      "value": "f'(a)"
+     }
+    ],
+    "voice_ar": "الدَّالَّةُ تَقْبَلُ الِاشْتِقَاقَ عِنْدَ أَ إِذَا كَانَتْ نِهَايَةُ هَذَا الكَسْرِ عَدَدًا حَقِيقِيًّا. وَإِذَا قَبِلَتِ الِاشْتِقَاقَ فَهِيَ مُسْتَمِرَّةٌ، وَالعَكْسُ خَطَأٌ.",
+    "voice_en": "The function is differentiable at a if the limit of this fraction is a real number. If it is differentiable it is continuous, and the converse is false.",
+    "caption_ar": "العدد المشتق",
+    "caption_en": "The derivative number",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-DER-01"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "big_numbers.count_up",
+    "params": [
+     {
+      "name": "value",
+      "value": "32"
+     },
+     {
+      "name": "label",
+      "value": "سؤالا منقطا عن المماس، 2008-2026"
+     }
+    ],
+    "voice_ar": "فِي فَهْرَسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ: اِثْنَانِ وَثَلَاثُونَ سُؤَالًا مُنَقَّطًا يَسْتَعْمِلُ مَهَارَةَ المُمَاسِّ، مِنْ أَلْفَيْنِ وَثَمَانِيَةٍ إِلَى أَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ.",
+    "voice_en": "In our index of real bac papers: 32 scored questions use the tangent skill, from 2008 to 2026.",
+    "caption_ar": "32 سؤالا عن المماس",
+    "caption_en": "32 questions on the tangent",
+    "source_ids": [
+     "v2/brain/math/bac_steps.json#3004/count/M-DER-02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "y=2(x-1)+1"
+     },
+     {
+      "name": "to",
+      "value": "y=2x-1"
+     },
+     {
+      "name": "accent",
+      "value": "2x-1"
+     }
+    ],
+    "voice_ar": "بَكَالُورْيَا جُوَانْ أَلْفَيْنِ وَأَرْبَعَةَ عَشَرَ: المُشْتَقُّ عِنْدَ وَاحِدٍ اِثْنَانِ وَالقِيمَةُ وَاحِدٌ، فَالمُمَاسُّ يُسَاوِي اِثْنَيْنِ إِكْس نَاقِصْ وَاحِدًا.",
+    "voice_en": "Bac June 2014: the derivative at 1 is 2 and the value is 1, so the tangent is 2x minus 1.",
+    "caption_ar": "بكالوريا 2014: المماس",
+    "caption_en": "Bac 2014: the tangent",
+    "source_ids": [
+     "v2/out/3004/chapter_01/practice.json#p_04",
+     "v2/brain/math_ch01.json#skill_cards/M-DER-02"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "قواعد الاشتقاق || (uv)′ = u′v + uv′ || لا تنس u′!"
+     },
+     {
+      "name": "accent",
+      "value": "لا تنس u′!"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "قَوَاعِدُ الِاشْتِقَاقِ: مُشْتَقُّ المَجْمُوعِ، وَمُشْتَقُّ الجُدَاءِ، وَمُشْتَقُّ الخَارِجِ. وَفِي الدَّالَّةِ المُرَكَّبَةِ، لَا تَنْسَوْا أَبَدًا مُشْتَقَّ الدَّاخِلِ.",
+    "voice_en": "Derivative rules: derivative of a sum, a product and a quotient. And for a composite function, never forget the derivative of the inside.",
+    "caption_ar": "قواعد الاشتقاق ولا تنس u′",
+    "caption_en": "Derivative rules, don't forget u′",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-DER-03",
+     "v2/brain/math_ch01.json#skill_cards/M-DER-04"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "ad-bc=2\\times(-3)-1\\times1"
+     },
+     {
+      "name": "to",
+      "value": "f'(x)=\\frac{-7}{(x-3)^2}"
+     },
+     {
+      "name": "accent",
+      "value": "-7"
+     }
+    ],
+    "voice_ar": "هُنَا أَ اِثْنَانِ وَبِي وَاحِدٌ وَسِي وَاحِدٌ وَدِي سَالِبُ ثَلَاثَةٍ. إِذَنْ أَ دِي نَاقِصْ بِي سِي يُسَاوِي سَالِبَ سَبْعَةٍ.",
+    "voice_en": "Here a is 2, b is 1, c is 1 and d is minus 3. So ad minus bc equals minus 7.",
+    "caption_ar": "المثال: مشتق الكسر",
+    "caption_en": "Example: derivative of the fraction",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-DER-03"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "إشارة المشتق || التغير والقيم الحدية || الانعطاف || الانعدام وحده لا يكفي"
+     },
+     {
+      "name": "accent",
+      "value": "الانعدام وحده لا يكفي"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "وَإِشَارَةُ المُشْتَقِّ تُحَدِّدُ اِتِّجَاهَ التَّغَيُّرِ وَالقِيَمَ الحَدِّيَّةَ. وَإِشَارَةُ المُشْتَقِّ الثَّانِي تَكْشِفُ نِقَاطَ الِانْعِطَافِ. وَانْعِدَامُهُ وَحْدَهُ لَا يَكْفِي.",
+    "voice_en": "The sign of the derivative gives the direction of variation and the extrema. The sign of the second derivative reveals inflection points. Vanishing alone is not enough.",
+    "caption_ar": "التغير والانعطاف",
+    "caption_en": "Variations and inflection",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-DER-06",
+     "v2/brain/math_ch01.json#skill_cards/M-DER-07"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 7,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت لدروس قصيرة"
+    }
+   ],
+   "voice_ar": "تَعَلَّمُوا أَكْثَرَ مَعَنَا، وَتَابِعُوا فْهِمْتْ لِمَزِيدٍ مِنَ الدُّرُوسِ القَصِيرَةِ.",
+   "voice_en": "Learn more with us, and follow Fhemt for more short lessons.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_01/source.json#chapter.title",
+   "v2/brain/math_ch01.json#skill_cards/M-CONT-01",
+   "v2/brain/math_ch01.json#skill_cards/M-CONT-02",
+   "v2/brain/math_ch01.json#skill_cards/M-DER-01",
+   "v2/brain/math_ch01.json#skill_cards/M-DER-02",
+   "v2/brain/math_ch01.json#skill_cards/M-DER-03",
+   "v2/brain/math_ch01.json#skill_cards/M-DER-04",
+   "v2/brain/math_ch01.json#skill_cards/M-DER-06",
+   "v2/brain/math_ch01.json#skill_cards/M-DER-07",
+   "v2/brain/math/bac_steps.json#3004/count/M-DER-02",
+   "v2/out/3004/chapter_01/practice.json#p_04"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Derivative of (2x+1)/(x-3) is -7/(x-3)^2",
+    "lhs": "diff((2*x+1)/(x-3), x)",
+    "rhs": "-7/(x-3)**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "ad - bc = 2*(-3) - 1*1 = -7",
+    "lhs": "2*(-3) - 1*1",
+    "rhs": "-7",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "General rule: derivative of (ax+b)/(cx+d) is (ad-bc)/(cx+d)^2",
+    "lhs": "diff((a*x+b)/(c*x+d), x)",
+    "rhs": "(a*d-b*c)/(c*x+d)**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Product rule: (uv)' = u'v + uv'",
+    "lhs": "diff(u(x)*v(x), x)",
+    "rhs": "diff(u(x), x)*v(x) + u(x)*diff(v(x), x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2014: f(1) = 1 for f(x) = 1 + 2 ln x / x",
+    "lhs": "1 + 2*log(1)/1",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2014: f'(1) = 2 for f(x) = 1 + 2 ln x / x",
+    "lhs": "limit(diff(1 + 2*log(x)/x, x), x, 1)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Tangent: 2(x-1)+1 = 2x-1",
+    "lhs": "2*(x-1)+1",
+    "rhs": "2*x-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "Skills M-DER-05 (successive derivatives) and M-DER-08 (solving y' = f(x)) were left out to keep the video short; the pack gives them 0 scored questions so no count is shown for them.",
+   "The limit as h tends to 0 in the derivative-number formula is the standard form of the pack's 'limit of (f(a+h)-f(a))/h'.",
+   "The video is not a full replacement for the two-minute chapter: the intermediate value theorem is only mentioned in one sentence."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 144,
+  "est_seconds": 63,
+  "declared_seconds": 70,
+  "styles_used": [
+   "big_numbers",
+   "kinetic",
+   "math_motion"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Derivative of (2x+1)/(x-3) is -7/(x-3)^2",
+    "lhs": "diff((2*x+1)/(x-3), x)",
+    "rhs": "-7/(x-3)**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2/(x - 3) - (2*x + 1)/(x - 3)**2",
+     "rhs": "-7/(x - 3)**2"
+    }
+   },
+   {
+    "claim_en": "ad - bc = 2*(-3) - 1*1 = -7",
+    "lhs": "2*(-3) - 1*1",
+    "rhs": "-7",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-7",
+     "rhs": "-7"
+    }
+   },
+   {
+    "claim_en": "General rule: derivative of (ax+b)/(cx+d) is (ad-bc)/(cx+d)^2",
+    "lhs": "diff((a*x+b)/(c*x+d), x)",
+    "rhs": "(a*d-b*c)/(c*x+d)**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "a/(c*x + d) - c*(a*x + b)/(c*x + d)**2",
+     "rhs": "(a*d - b*c)/(c*x + d)**2"
+    }
+   },
+   {
+    "claim_en": "Product rule: (uv)' = u'v + uv'",
+    "lhs": "diff(u(x)*v(x), x)",
+    "rhs": "diff(u(x), x)*v(x) + u(x)*diff(v(x), x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*x**2 + 6*x + (2*x + 3)*(2*x + 5) + 2",
+     "rhs": "2*x**2 + 6*x + (2*x + 3)*(2*x + 5) + 2"
+    }
+   },
+   {
+    "claim_en": "Bac 2014: f(1) = 1 for f(x) = 1 + 2 ln x / x",
+    "lhs": "1 + 2*log(1)/1",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "Bac 2014: f'(1) = 2 for f(x) = 1 + 2 ln x / x",
+    "lhs": "limit(diff(1 + 2*log(x)/x, x), x, 1)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "Tangent: 2(x-1)+1 = 2x-1",
+    "lhs": "2*(x-1)+1",
+    "rhs": "2*x-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*x - 1",
+     "rhs": "2*x - 1"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 8103,
+  "output_tokens": 24808,
+  "output_tokens_details": {
+   "thinking_tokens": 20169
+  },
+  "server_tool_use": null,
+  "service_tier": "standard",
+  "speed": "standard"
+ },
+ "cost_usd": 0.26559,
+ "batch_price": false
+}

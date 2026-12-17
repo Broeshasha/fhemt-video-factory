@@ -1,0 +1,555 @@
+{
+ "id": "KEY-3004-M-SPC-10",
+ "job": {
+  "id": "KEY-3004-M-SPC-10",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_space",
+  "module": "3004",
+  "chapter": "chapter_10",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-SPC-10",
+  "bac_count": 0,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "whiteboard"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "مقاطع السطوح: أسطوانة ومخروط",
+   "en": "Sections of surfaces: cylinder and cone"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "whiteboard"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "math_motion.term_slide",
+   "params": [
+    {
+     "name": "expr",
+     "value": "x^2+y^2-4z^2=0"
+    },
+    {
+     "name": "term",
+     "value": "-4z^2"
+    },
+    {
+     "name": "direction",
+     "value": "right"
+    },
+    {
+     "name": "result",
+     "value": "x^2+y^2=4z^2"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَقْرَأُ مَقْطَعَ المَخْرُوطِ بِمُسْتَوٍ؟",
+   "voice_en": "How do we read the section of a cone by a plane?",
+   "caption_ar": "كيف نقرأ مقطع المخروط؟",
+   "caption_en": "How do we read a cone's section?",
+   "source_ids": [
+    "v2/brain/math_space.json#skill_cards/M-SPC-10"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "x² + y² = α² : أسطوانة ، z غائب"
+     },
+     {
+      "name": "highlight",
+      "value": "z غائب"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "فِي إِكْس تَرْبِيع زَائِد إِيغْرِيك تَرْبِيع يُسَاوِي أَلْفَا تَرْبِيع، المُتَغَيِّرُ زِدْ غَائِبٌ. إِذَنْ هِيَ أُسْطُوَانَةٌ.",
+    "voice_en": "In x² + y² = α², the variable z is missing. So it is a cylinder.",
+    "caption_ar": "المتغير الغائب يعطي المحور",
+    "caption_en": "The missing variable gives the axis",
+    "source_ids": [
+     "v2/brain/math_space.json#skill_cards/M-SPC-10"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نصف القطر هو α²"
+     },
+     {
+      "name": "right",
+      "value": "نصف القطر هو |α|"
+     },
+     {
+      "name": "cross_out",
+      "value": "α²"
+     },
+     {
+      "name": "fix",
+      "value": "|α|"
+     }
+    ],
+    "voice_ar": "خَطَأٌ شَائِعٌ: أَخْذُ أَلْفَا تَرْبِيع نِصْفَ قُطْرٍ. الصَّحِيحُ: نِصْفُ القُطْرِ هُوَ القِيمَةُ المُطْلَقَةُ لِأَلْفَا.",
+    "voice_en": "A common mistake: taking α² as the radius. Correct: the radius is the absolute value of α.",
+    "caption_ar": "نصف القطر هو |α|",
+    "caption_en": "The radius is |α|",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-315",
+     "v2/brain/math_space.json#skill_cards/M-SPC-10"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "x² + y² − z²tan²θ = 0 : مخروط رأسه O"
+     },
+     {
+      "name": "highlight",
+      "value": "tan²θ"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "المَخْرُوطُ: إِكْس تَرْبِيع زَائِد إِيغْرِيك تَرْبِيع نَاقِص زِدْ تَرْبِيع فِي مُرَبَّعِ ظِلِّ تِيتَا يُسَاوِي صِفْر. رَأْسُهُ النُّقْطَةُ أُو.",
+    "voice_en": "The cone: x² + y² − z² times tan² of θ equals zero. Its vertex is the point O.",
+    "caption_ar": "المخروط: انتبهوا لتربيع الظل",
+    "caption_en": "Cone: watch the square on tan",
+    "source_ids": [
+     "v2/brain/math_space.json#skill_cards/M-SPC-10",
+     "v2/brain/misconceptions/math.json#MC-MATH-315"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "x^2+y^2-4z^2=0"
+     },
+     {
+      "name": "to",
+      "value": "x^2+y^2=4"
+     },
+     {
+      "name": "accent",
+      "value": "x^2+y^2=4"
+     }
+    ],
+    "voice_ar": "نَقْطَعُ المَخْرُوطَ بِالمُسْتَوِي زِدْ يُسَاوِي وَاحِد. فَنَجِدُ إِكْس تَرْبِيع زَائِد إِيغْرِيك تَرْبِيع يُسَاوِي أَرْبَعَة.",
+    "voice_en": "We cut the cone with the plane z = 1. We get x² + y² = 4.",
+    "caption_ar": "المستوي z = 1",
+    "caption_en": "The plane z = 1",
+    "source_ids": [
+     "v2/brain/math_space.json#skill_cards/M-SPC-10"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "x² + y² = 4 : دائرة نصف قطرها 2"
+     },
+     {
+      "name": "highlight",
+      "value": "نصف قطرها 2"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "هَذِهِ دَائِرَةٌ نِصْفُ قُطْرِهَا اثْنَانِ. وَلَيْسَ أَرْبَعَةً، فَأَرْبَعَةٌ هِيَ مُرَبَّعُ نِصْفِ القُطْرِ.",
+    "voice_en": "This is a circle of radius 2. Not 4, because 4 is the square of the radius.",
+    "caption_ar": "دائرة نصف قطرها 2",
+    "caption_en": "A circle of radius 2",
+    "source_ids": [
+     "v2/brain/math_space.json#skill_cards/M-SPC-10",
+     "v2/brain/misconceptions/math.json#MC-MATH-316"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "x^2+y^2-4z^2=0"
+     },
+     {
+      "name": "cancel",
+      "value": "y^2"
+     },
+     {
+      "name": "result",
+      "value": "x^2=4z^2"
+     }
+    ],
+    "voice_ar": "الآنَ المُسْتَوِي إِيغْرِيك يُسَاوِي صِفْر. يَخْتَفِي إِيغْرِيك تَرْبِيع، فَيَبْقَى إِكْس تَرْبِيع يُسَاوِي أَرْبَعَةُ زِدْ تَرْبِيع.",
+    "voice_en": "Now the plane y = 0. y² disappears, leaving x² = 4z².",
+    "caption_ar": "المستوي y = 0",
+    "caption_en": "The plane y = 0",
+    "source_ids": [
+     "v2/brain/math_space.json#skill_cards/M-SPC-10"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "y = 0 يعطي قطعا زائدا"
+     },
+     {
+      "name": "right",
+      "value": "x = 2z أو x = −2z : مستقيمان"
+     },
+     {
+      "name": "cross_out",
+      "value": "قطعا زائدا"
+     },
+     {
+      "name": "fix",
+      "value": "مستقيمان"
+     }
+    ],
+    "voice_ar": "وَالمُسْتَوِي يَمُرُّ بِالرَّأْسِ. فَلَيْسَ قَطْعًا زَائِدًا، بَلْ إِكْس يُسَاوِي اثْنَيْنِ زِدْ أَوْ إِكْس يُسَاوِي سَالِبَ اثْنَيْنِ زِدْ: مُسْتَقِيمَانِ.",
+    "voice_en": "The plane passes through the vertex. So it is not a hyperbola: x = 2z or x = −2z, two lines.",
+    "caption_ar": "المرور بالرأس يعطي مستقيمين",
+    "caption_en": "Through the vertex gives two lines",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-316",
+     "v2/brain/math_space.json#skill_cards/M-SPC-10"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "دائرة أو مستقيمان أو قطع مكافئ أو قطع زائد أو مجموعة خالية"
+     },
+     {
+      "name": "highlight",
+      "value": "مجموعة خالية"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "بَعْدَ التَّعْوِيضِ قَدْ نَجِدُ دَائِرَةً، أَوْ مُسْتَقِيمَيْنِ، أَوْ قَطْعًا مُكَافِئًا، أَوْ قَطْعًا زَائِدًا، أَوْ مَجْمُوعَةً خَالِيَةً.",
+    "voice_en": "After substituting we may find a circle, two lines, a parabola, a hyperbola or an empty set.",
+    "caption_ar": "خمس حالات ممكنة",
+    "caption_en": "Five possible cases",
+    "source_ids": [
+     "v2/brain/math_space.json#skill_cards/M-SPC-10"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "x² = −5 ⇒ x = √5"
+     },
+     {
+      "name": "right",
+      "value": "x² = −5 : مجموعة خالية"
+     },
+     {
+      "name": "cross_out",
+      "value": "x = √5"
+     },
+     {
+      "name": "fix",
+      "value": "مجموعة خالية"
+     }
+    ],
+    "voice_ar": "وَانْتَبِهُوا: إِكْس تَرْبِيع يُسَاوِي سَالِبَ خَمْسَةٍ لَا حَلَّ لَهُ. المَقْطَعُ خَالٍ.",
+    "voice_en": "Watch out: x² = −5 has no solution. The section is empty.",
+    "caption_ar": "مربع سالب يعني مقطعا خاليا",
+    "caption_en": "A negative square means empty",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-316"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_10/source.json#chapter.title",
+   "v2/brain/math_space.json#skill_cards/M-SPC-10",
+   "v2/brain/misconceptions/math.json#MC-MATH-315",
+   "v2/brain/misconceptions/math.json#MC-MATH-316"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Moving -4z^2 across the equals sign gives x^2+y^2=4z^2",
+    "lhs": "x**2+y**2-4*z**2",
+    "rhs": "(x**2+y**2)-(4*z**2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "With z=1 the cone equation becomes x^2+y^2=4 (as x^2+y^2-4=0)",
+    "lhs": "x**2+y**2-4*1**2",
+    "rhs": "x**2+y**2-4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The radius of the circle x^2+y^2=4 is 2",
+    "lhs": "sqrt(4)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "With y=0, x^2-4z^2 factors as (x-2z)(x+2z), so x=2z or x=-2z",
+    "lhs": "x**2+0**2-4*z**2",
+    "rhs": "(x-2*z)*(x+2*z)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "With y=0 the term y^2 vanishes leaving x^2-4z^2",
+    "lhs": "x**2+0**2-4*z**2",
+    "rhs": "x**2-4*z**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong: alpha squared is not the radius |alpha|",
+    "lhs": "a**2",
+    "rhs": "Abs(a)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong: tan(theta) is not the same as tan^2(theta)",
+    "lhs": "(sin(a)/cos(a))**2",
+    "rhs": "sin(a)/cos(a)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong: a real square x^2 is never equal to -5 (empty case)",
+    "lhs": "x**2",
+    "rhs": "-5",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The pack's bac count for M-SPC-10 is 0 scored questions, so no bac count or bac claim is made in this video.",
+   "The pronunciation of tan (read as 'ظل') and of θ (read as 'تيتا') is not in the pronunciation file and needs native check.",
+   "No figure from the art library fits cylinders or cones, so no diagram scene is used."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 145,
+  "est_seconds": 63,
+  "declared_seconds": 72,
+  "styles_used": [
+   "math_motion",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Moving -4z^2 across the equals sign gives x^2+y^2=4z^2",
+    "lhs": "x**2+y**2-4*z**2",
+    "rhs": "(x**2+y**2)-(4*z**2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "x**2 + y**2 - 4*z**2",
+     "rhs": "x**2 + y**2 - 4*z**2"
+    }
+   },
+   {
+    "claim_en": "With z=1 the cone equation becomes x^2+y^2=4 (as x^2+y^2-4=0)",
+    "lhs": "x**2+y**2-4*1**2",
+    "rhs": "x**2+y**2-4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "x**2 + y**2 - 4",
+     "rhs": "x**2 + y**2 - 4"
+    }
+   },
+   {
+    "claim_en": "The radius of the circle x^2+y^2=4 is 2",
+    "lhs": "sqrt(4)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "With y=0, x^2-4z^2 factors as (x-2z)(x+2z), so x=2z or x=-2z",
+    "lhs": "x**2+0**2-4*z**2",
+    "rhs": "(x-2*z)*(x+2*z)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "x**2 - 4*z**2",
+     "rhs": "(x - 2*z)*(x + 2*z)"
+    }
+   },
+   {
+    "claim_en": "With y=0 the term y^2 vanishes leaving x^2-4z^2",
+    "lhs": "x**2+0**2-4*z**2",
+    "rhs": "x**2-4*z**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "x**2 - 4*z**2",
+     "rhs": "x**2 - 4*z**2"
+    }
+   },
+   {
+    "claim_en": "Wrong: alpha squared is not the radius |alpha|",
+    "lhs": "a**2",
+    "rhs": "Abs(a)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "a**2",
+     "rhs": "Abs(a)"
+    }
+   },
+   {
+    "claim_en": "Wrong: tan(theta) is not the same as tan^2(theta)",
+    "lhs": "(sin(a)/cos(a))**2",
+    "rhs": "sin(a)/cos(a)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "sin(a)**2/cos(a)**2",
+     "rhs": "sin(a)/cos(a)"
+    }
+   },
+   {
+    "claim_en": "Wrong: a real square x^2 is never equal to -5 (empty case)",
+    "lhs": "x**2",
+    "rhs": "-5",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "x**2",
+     "rhs": "-5"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2904,
+  "output_tokens": 13528,
+  "output_tokens_details": {
+   "thinking_tokens": 8835
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.071196,
+ "batch_price": true
+}

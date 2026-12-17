@@ -1,0 +1,475 @@
+{
+ "id": "KEY-3016-T-CIV-01-02",
+ "job": {
+  "id": "KEY-3016-T-CIV-01-02",
+  "kind": "key_idea",
+  "subject": "tech",
+  "batch": "tm/civ_ch01",
+  "module": "3016",
+  "chapter": "chapter_01",
+  "also_modules": [],
+  "skill": "T-CIV-01-02",
+  "bac_count": 0,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "whiteboard"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "مركز ثقل مقطع مركب",
+   "en": "Centroid of a composite section"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "whiteboard"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "Y_G = \\;?"
+    },
+    {
+     "name": "to",
+     "value": "Y_G = \\frac{\\sum A_i y_i}{\\sum A_i}"
+    },
+    {
+     "name": "accent",
+     "value": "\\sum A_i"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَجِدُ مَرْكَزَ ثِقَلِ مَقْطَعٍ مُرَكَّبٍ؟ بِقَانُونٍ وَاحِدٍ.",
+   "voice_en": "How do we find the centroid of a composite section? With one formula.",
+   "caption_ar": "كيف نجد مركز الثقل؟",
+   "caption_en": "How do we find the centroid?",
+   "source_ids": [
+    "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-02"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3016/chapter_01/svg/civ_ch01_tsec.svg"
+     },
+     {
+      "name": "caption",
+      "value": "جناح فوق روح"
+     }
+    ],
+    "voice_ar": "لِنَنْظُرْ إِلَى مَقْطَعٍ عَلَى شَكْلِ تِي. جَنَاحٌ اثْنَا عَشَرَ فِي أَرْبَعَةٍ، فَوْقَ رُوحٍ أَرْبَعَةٌ فِي اثْنَيْ عَشَرَ، بِالسَّنْتِيمِتْرِ.",
+    "voice_en": "Let's look at a T-shaped section. A flange 12 by 4, on a web 4 by 12, in centimetres.",
+    "caption_ar": "مقطع: جناح فوق روح",
+    "caption_en": "Section: flange on web",
+    "source_ids": [
+     "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-02"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "خذوا القاعدة السفلية محورا مرجعيا"
+     },
+     {
+      "name": "highlight",
+      "value": "القاعدة السفلية"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "أَوَّلًا، نَأْخُذُ القَاعِدَةَ السُّفْلِيَّةَ مِحْوَرًا مَرْجِعِيًّا. وَنَقِيسُ مِنْهُ كُلَّ المَسَافَاتِ.",
+    "voice_en": "First, we take the bottom edge as the reference axis. And we measure all the distances from it.",
+    "caption_ar": "القاعدة السفلية: المحور المرجعي",
+    "caption_en": "Bottom edge: the reference axis",
+    "source_ids": [
+     "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-02"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "A_1 = 12 \\times 4"
+     },
+     {
+      "name": "to",
+      "value": "A_1 = 48 \\;,\\; y_1 = 14"
+     },
+     {
+      "name": "accent",
+      "value": "y_1 = 14"
+     }
+    ],
+    "voice_ar": "لِنَبْدَأْ بِالجَنَاحِ. مِسَاحَتُهُ ثَمَانِيَةٌ وَأَرْبَعُونَ، وَبُعْدُ مَرْكَزِهِ أَرْبَعَةَ عَشَرَ.",
+    "voice_en": "Let's start with the flange. Its area is 48, and its centroid distance is 14.",
+    "caption_ar": "الجناح: المساحة وبعد المركز",
+    "caption_en": "Flange: area and centroid distance",
+    "source_ids": [
+     "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-02"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "A_2 = 4 \\times 12"
+     },
+     {
+      "name": "term",
+      "value": "4 \\times 12"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "A_2 = 48"
+     }
+    ],
+    "voice_ar": "ثُمَّ الرُّوحُ. مِسَاحَتُهُ ثَمَانِيَةٌ وَأَرْبَعُونَ، وَبُعْدُ مَرْكَزِهِ سِتَّةٌ. لِكُلِّ جُزْءٍ مِسَاحَتُهُ وَبُعْدُهُ هُوَ.",
+    "voice_en": "Then the web. Its area is 48, and its centroid distance is 6. Each part gets its own area and its own distance.",
+    "caption_ar": "لكل جزء مساحته وبعده",
+    "caption_en": "Each part: its own area and distance",
+    "source_ids": [
+     "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-02",
+     "tm/brain/misconceptions/tech.json#MC-TECH-0069"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "YG = ∑(Ai·yi) / ∑Ai"
+     },
+     {
+      "name": "highlight",
+      "value": "∑(Ai·yi)"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "الآنَ القَانُونُ: إِيغْرِيك جِي يُسَاوِي مَجْمُوعَ المِسَاحَةِ فِي البُعْدِ، عَلَى مَجْمُوعِ المِسَاحَاتِ.",
+    "voice_en": "Now the formula: YG equals the sum of area times distance, over the sum of the areas.",
+    "caption_ar": "قانون مركز الثقل",
+    "caption_en": "The centroid formula",
+    "source_ids": [
+     "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-02",
+     "tm/brain/misconceptions/tech.json#MC-TECH-0068"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "Y_G = \\frac{\\sum A_i y_i}{\\sum A_i}"
+     },
+     {
+      "name": "to",
+      "value": "Y_G = \\frac{48 \\times 14 + 48 \\times 6}{96}"
+     },
+     {
+      "name": "accent",
+      "value": "48 \\times 14 + 48 \\times 6"
+     }
+    ],
+    "voice_ar": "نُعَوِّضُ: ثَمَانِيَةٌ وَأَرْبَعُونَ فِي أَرْبَعَةَ عَشَرَ، زَائِدُ ثَمَانِيَةٍ وَأَرْبَعِينَ فِي سِتَّةٍ، عَلَى سِتَّةٍ وَتِسْعِينَ.",
+    "voice_en": "We substitute: 48 times 14, plus 48 times 6, over 96.",
+    "caption_ar": "نعوض في القانون",
+    "caption_en": "We substitute in the formula",
+    "source_ids": [
+     "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-02"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "YG = 10 cm"
+     },
+     {
+      "name": "highlight",
+      "value": "10 cm"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "وَهَكَذَا نَصِلُ إِلَى الجَوَابِ: إِيغْرِيك جِي يُسَاوِي عَشَرَةَ سَنْتِيمِتْرَاتٍ.",
+    "voice_en": "And so we reach the answer: YG equals 10 centimetres.",
+    "caption_ar": "الجواب: YG = 10 cm",
+    "caption_en": "Answer: YG = 10 cm",
+    "source_ids": [
+     "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-02"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3016/chapter_01/svg/civ_ch01_tsec.svg"
+     },
+     {
+      "name": "labels",
+      "value": "محور التناظر || الجناح || الروح"
+     },
+     {
+      "name": "accent_label",
+      "value": "محور التناظر"
+     }
+    ],
+    "voice_ar": "وَتَذَكَّرُوا: مِحْوَرُ التَّنَاظُرِ يَحْمِلُ مَرْكَزَ الثِّقَلِ. وَالثَّقْبُ لَهُ مِسَاحَةٌ سَالِبَةٌ.",
+    "voice_en": "And remember: an axis of symmetry carries the centroid. And a hole has a negative area.",
+    "caption_ar": "محور التناظر يحمل G",
+    "caption_en": "The axis of symmetry carries G",
+    "source_ids": [
+     "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-02",
+     "tm/brain/misconceptions/tech.json#MC-TECH-0071"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "متوسط بسيط: YG = (y1 + y2) / 2"
+     },
+     {
+      "name": "right",
+      "value": "ترجيح بالمساحات: YG = ∑(Ai·yi) / ∑Ai"
+     },
+     {
+      "name": "cross_out",
+      "value": "(y1 + y2) / 2"
+     },
+     {
+      "name": "fix",
+      "value": "∑(Ai·yi) / ∑Ai"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: حِسَابُ المَرْكَزِ بِمُتَوَسِّطٍ بَسِيطٍ دُونَ تَرْجِيحٍ. الصَّوَابُ: نُرَجِّحُ بِالمِسَاحَاتِ ثُمَّ نَقْسِمُ.",
+    "voice_en": "A classic trap: computing the centroid with a plain average, without weighting. The right way: weight by the areas, then divide.",
+    "caption_ar": "لا متوسط بسيط، بل ترجيح بالمساحات",
+    "caption_en": "Not a plain average: weight by areas",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0068"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3016/chapter_01/source.json#chapter.title",
+   "tm/brain/civ_ch01.json#skill_cards/T-CIV-01-02",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0068",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0069",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0071"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Flange area 12 x 4 = 48",
+    "lhs": "12*4",
+    "rhs": "48",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Web area 4 x 12 = 48",
+    "lhs": "4*12",
+    "rhs": "48",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Total area 48 + 48 = 96",
+    "lhs": "48+48",
+    "rhs": "96",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "YG = (48x14 + 48x6)/96 = 10",
+    "lhs": "(48*14+48*6)/96",
+    "rhs": "10",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "A plain average of y1 and y2 is NOT the area-weighted centroid in general",
+    "lhs": "(y1+y2)/2",
+    "rhs": "(A1*y1+A2*y2)/(A1+A2)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The pack does not show how y1 = 14 and y2 = 6 are derived from the dimensions; the video only states the values.",
+   "The pack gives only the figure id for the T-section, so the exact content of the figure (e.g. a drawn axis of symmetry) is not verified.",
+   "No bac index count or real bac item is in the pack, so none is used."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 123,
+  "est_seconds": 53,
+  "declared_seconds": 68,
+  "styles_used": [
+   "math_motion",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Flange area 12 x 4 = 48",
+    "lhs": "12*4",
+    "rhs": "48",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "48",
+     "rhs": "48"
+    }
+   },
+   {
+    "claim_en": "Web area 4 x 12 = 48",
+    "lhs": "4*12",
+    "rhs": "48",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "48",
+     "rhs": "48"
+    }
+   },
+   {
+    "claim_en": "Total area 48 + 48 = 96",
+    "lhs": "48+48",
+    "rhs": "96",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "96",
+     "rhs": "96"
+    }
+   },
+   {
+    "claim_en": "YG = (48x14 + 48x6)/96 = 10",
+    "lhs": "(48*14+48*6)/96",
+    "rhs": "10",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "10",
+     "rhs": "10"
+    }
+   },
+   {
+    "claim_en": "A plain average of y1 and y2 is NOT the area-weighted centroid in general",
+    "lhs": "(y1+y2)/2",
+    "rhs": "(A1*y1+A2*y2)/(A1+A2)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "y1/2 + y2/2",
+     "rhs": "(A1*y1 + A2*y2)/(A1 + A2)"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2820,
+  "output_tokens": 15108,
+  "output_tokens_details": {
+   "thinking_tokens": 10675
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.079012,
+ "batch_price": true
+}

@@ -1,0 +1,418 @@
+{
+ "id": "MIST-3015-MC-MATH-360",
+ "job": {
+  "id": "MIST-3015-MC-MATH-360",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "tm/tm_ch08",
+  "module": "3015",
+  "chapter": "chapter_08",
+  "also_modules": [],
+  "misconception": "MC-MATH-360",
+  "quiz_options_using_it": 12,
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: المضاعف المشترك الأصغر",
+   "en": "Common mistake: the PPCM (least common multiple)"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "المضاعف = a × b"
+    },
+    {
+     "name": "right",
+     "value": "المضاعف = a × b ÷ القاسم"
+    },
+    {
+     "name": "cross_out",
+     "value": "a × b"
+    },
+    {
+     "name": "fix",
+     "value": "÷ القاسم"
+    }
+   ],
+   "voice_ar": "هَلِ الجُدَاءُ وَحْدَهُ يُعْطِي المُضَاعَفَ المُشْتَرَكَ الأَصْغَرَ؟",
+   "voice_en": "Does the product alone give the least common multiple?",
+   "caption_ar": "هل الجداء وحده يكفي؟",
+   "caption_en": "Is the product alone enough?",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-360"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 4.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "فخ كلاسيكي || نضرب العددين فقط || ننسى القسمة"
+     },
+     {
+      "name": "accent",
+      "value": "ننسى القسمة"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "هَذَا فَخٌّ كَلَاسِيكِيٌّ: نَضْرِبُ العَدَدَيْنِ، ثُمَّ نَنْسَى القِسْمَةَ.",
+    "voice_en": "This is a classic trap: we multiply the two numbers, then forget the division.",
+    "caption_ar": "فخ كلاسيكي: نسيان القسمة",
+    "caption_en": "Classic trap: forgetting the division",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-360"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "a \\times b"
+     },
+     {
+      "name": "to",
+      "value": "\\frac{a \\times b}{d}"
+     },
+     {
+      "name": "accent",
+      "value": "d"
+     }
+    ],
+    "voice_ar": "المُضَاعَفُ المُشْتَرَكُ الأَصْغَرُ هُوَ أَ ضَرْبَ بِي عَلَى القَاسِمِ المُشْتَرَكِ الأَكْبَرِ.",
+    "voice_en": "The PPCM is a times b, divided by the PGCD.",
+    "caption_ar": "المضاعف = ab ÷ القاسم",
+    "caption_en": "PPCM = ab ÷ PGCD",
+    "source_ids": [
+     "tm/brain/tm_ch08.json#skill_cards/M-ARI-12"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "المضاعف (1000 ; 480) = 480000"
+     },
+     {
+      "name": "right",
+      "value": "المضاعف (1000 ; 480) = 12000"
+     },
+     {
+      "name": "cross_out",
+      "value": "480000"
+     },
+     {
+      "name": "fix",
+      "value": "12000"
+     }
+    ],
+    "voice_ar": "فِي مِثَالٍ آخَرَ، الجُدَاءُ يُعْطِي أَرْبَعَمِائَةٍ وَثَمَانِينَ أَلْفًا، وَهَذَا خَطَأٌ. الجَوَابُ الصَّحِيحُ اثْنَا عَشَرَ أَلْفًا.",
+    "voice_en": "In another example, the product gives 480000, and this is wrong. The right answer is 12000.",
+    "caption_ar": "الجداء وحده خطأ",
+    "caption_en": "The product alone is wrong",
+    "source_ids": [
+     "tm/out/3015/chapter_08/extras.json#q_022"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "12 \\times x = 84 \\times 120"
+     },
+     {
+      "name": "term",
+      "value": "12"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "x = \\frac{84 \\times 120}{12} = 840"
+     }
+    ],
+    "voice_ar": "لِلْعَدَدَيْنِ أَرْبَعَةٍ وَثَمَانِينَ وَمِائَةٍ وَعِشْرِينَ، نَقْسِمُ جُدَاءَهُمَا عَلَى اثْنَيْ عَشَرَ، فَنَجِدُ ثَمَانِمِائَةٍ وَأَرْبَعِينَ.",
+    "voice_en": "For 84 and 120, we divide their product by 12 and get 840.",
+    "caption_ar": "نقسم الجداء على القاسم",
+    "caption_en": "We divide the product by the PGCD",
+    "source_ids": [
+     "tm/brain/tm_ch08.json#skill_cards/M-ARI-12"
+    ]
+   },
+   {
+    "seconds": 4,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "كل العوامل || بالأس الأكبر"
+     },
+     {
+      "name": "accent",
+      "value": "بالأس الأكبر"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "وَتَذَكَّرُوا: كُلُّ العَوَامِلِ بِالأُسِّ الأَكْبَرِ.",
+    "voice_en": "And remember: all the factors with the greatest exponent.",
+    "caption_ar": "كل العوامل بالأس الأكبر",
+    "caption_en": "All the factors, greatest exponent",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-360"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 3,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِلْمَزِيدِ مِنَ الدُّرُوسِ.",
+   "voice_en": "Follow Fhemt for more lessons.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/misconceptions/math.json#MC-MATH-360",
+   "tm/brain/tm_ch08.json#skill_cards/M-ARI-12",
+   "tm/out/3015/chapter_08/extras.json#q_022"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "PPCM(84;120) = 84×120÷12 = 840",
+    "lhs": "Integer(84)*120/12",
+    "rhs": "840",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "PGCD × PPCM = ab for 84 and 120: 12 × 840 = 84 × 120",
+    "lhs": "12*840",
+    "rhs": "84*120",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "PPCM(84;120) = 2^3 × 3 × 5 × 7 = 840",
+    "lhs": "2**3*3*5*7",
+    "rhs": "840",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "PPCM(1000;480) = 2^5 × 3 × 5^3 = 12000",
+    "lhs": "2**5*3*5**3",
+    "rhs": "12000",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong version: the product 1000 × 480 is NOT the PPCM 12000",
+    "lhs": "1000*480",
+    "rhs": "12000",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The product 1000 × 480 equals 480000",
+    "lhs": "1000*480",
+    "rhs": "480000",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "With a = d·p and b = d·q, ab ÷ d = d·p·q",
+    "lhs": "(d*p)*(d*q)/d",
+    "rhs": "d*p*q",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 64,
+  "est_seconds": 28,
+  "declared_seconds": 37,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "PPCM(84;120) = 84×120÷12 = 840",
+    "lhs": "Integer(84)*120/12",
+    "rhs": "840",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "840",
+     "rhs": "840"
+    }
+   },
+   {
+    "claim_en": "PGCD × PPCM = ab for 84 and 120: 12 × 840 = 84 × 120",
+    "lhs": "12*840",
+    "rhs": "84*120",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "10080",
+     "rhs": "10080"
+    }
+   },
+   {
+    "claim_en": "PPCM(84;120) = 2^3 × 3 × 5 × 7 = 840",
+    "lhs": "2**3*3*5*7",
+    "rhs": "840",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "840",
+     "rhs": "840"
+    }
+   },
+   {
+    "claim_en": "PPCM(1000;480) = 2^5 × 3 × 5^3 = 12000",
+    "lhs": "2**5*3*5**3",
+    "rhs": "12000",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "12000",
+     "rhs": "12000"
+    }
+   },
+   {
+    "claim_en": "The wrong version: the product 1000 × 480 is NOT the PPCM 12000",
+    "lhs": "1000*480",
+    "rhs": "12000",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 4.68e+05)",
+     "lhs": "480000",
+     "rhs": "12000"
+    }
+   },
+   {
+    "claim_en": "The product 1000 × 480 equals 480000",
+    "lhs": "1000*480",
+    "rhs": "480000",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "480000",
+     "rhs": "480000"
+    }
+   },
+   {
+    "claim_en": "With a = d·p and b = d·q, ab ÷ d = d·p·q",
+    "lhs": "(d*p)*(d*q)/d",
+    "rhs": "d*p*q",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "d*p*q",
+     "rhs": "d*p*q"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2422,
+  "output_tokens": 8570,
+  "output_tokens_details": {
+   "thinking_tokens": 5794
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.045924,
+ "batch_price": true
+}

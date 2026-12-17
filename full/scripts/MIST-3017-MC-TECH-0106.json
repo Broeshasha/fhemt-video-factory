@@ -1,0 +1,397 @@
+{
+ "id": "MIST-3017-MC-TECH-0106",
+ "job": {
+  "id": "MIST-3017-MC-TECH-0106",
+  "kind": "mistake",
+  "subject": "tech",
+  "batch": "tm/ele_ch09",
+  "module": "3017",
+  "chapter": "chapter_09",
+  "also_modules": [],
+  "misconception": "MC-TECH-0106",
+  "quiz_options_using_it": 10,
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: نضرب أم نقسم؟",
+   "en": "Common mistake: multiply or divide?"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "I2N = 120 × 24 = 2880 A"
+    },
+    {
+     "name": "right",
+     "value": "I2N = 120 / 24 = 5 A"
+    },
+    {
+     "name": "cross_out",
+     "value": "120 × 24 = 2880 A"
+    },
+    {
+     "name": "fix",
+     "value": "120 / 24 = 5 A"
+    }
+   ],
+   "voice_ar": "هَلْ نَضْرِبُ أَمْ نَقْسِمُ؟ هَذَا فَخٌّ كَلَاسِيكِيٌّ.",
+   "voice_en": "Do we multiply or divide? This is a classic trap.",
+   "caption_ar": "نضرب أم نقسم؟",
+   "caption_en": "Multiply or divide?",
+   "source_ids": [
+    "tm/brain/misconceptions/tech.json#MC-TECH-0106",
+    "tm/out/3017/chapter_09/extras.json#q_101"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "120 VA || 24 V || I2N = ?"
+     },
+     {
+      "name": "accent",
+      "value": "I2N = ?"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "لَدَيْنَا مُحَوِّلٌ اسْتِطَاعَتُهُ الظَّاهِرِيَّةُ مِائَةٌ وَعِشْرُونَ فُولْط أَمْبِير، وَتَوَتُّرُ ثَانَوِيِّهِ أَرْبَعَةٌ وَعِشْرُونَ فُولْط. مَا التَّيَّارُ الاِسْمِيُّ؟",
+    "voice_en": "We have a transformer with an apparent power of 120 VA and a secondary voltage of 24 V. What is the nominal current?",
+    "caption_ar": "ما التيار الاسمي؟",
+    "caption_en": "What is the nominal current?",
+    "source_ids": [
+     "tm/out/3017/chapter_09/extras.json#q_101"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "I_{2N} = 120 \\times 24 = 2880"
+     },
+     {
+      "name": "to",
+      "value": "I_{2N} = \\frac{120}{24}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{120}{24}"
+     }
+    ],
+    "voice_ar": "ضَرْبُ الرَّقْمَيْنِ يُعْطِي أَلْفَيْنِ وَثَمَانِمِائَةٍ وَثَمَانِينَ أَمْبِير. وَالصَّحِيحُ أَنْ نَقْسِمَ.",
+    "voice_en": "Multiplying the two numbers gives 2880 amperes. The right move is to divide.",
+    "caption_ar": "الضرب خطأ هنا",
+    "caption_en": "Multiplying is wrong here",
+    "source_ids": [
+     "tm/out/3017/chapter_09/extras.json#q_101",
+     "tm/brain/misconceptions/tech.json#MC-TECH-0106"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "A = VA / V || Ω = V / A"
+     },
+     {
+      "name": "accent",
+      "value": "A = VA / V"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "لِنَتَحَقَّقْ مِنَ الوَحْدَةِ: الأَمْبِيرُ يُسَاوِي فُولْط أَمْبِير عَلَى فُولْط. وَالأُومُ يُسَاوِي فُولْط عَلَى أَمْبِير.",
+    "voice_en": "Let's check the unit: the ampere equals volt-ampere over volt. The ohm equals volt over ampere.",
+    "caption_ar": "تحققوا من الوحدة",
+    "caption_en": "Check the unit",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0106"
+    ]
+   },
+   {
+    "seconds": 4.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "I_{2N} = \\frac{120}{24}"
+     },
+     {
+      "name": "to",
+      "value": "I_{2N} = 5\\,A"
+     },
+     {
+      "name": "accent",
+      "value": "5\\,A"
+     }
+    ],
+    "voice_ar": "إِذَنْ: مِائَةٌ وَعِشْرُونَ عَلَى أَرْبَعَةٍ وَعِشْرِينَ يُسَاوِي خَمْسَةَ أَمْبِير.",
+    "voice_en": "So: 120 over 24 equals 5 amperes.",
+    "caption_ar": "الناتج: خمسة أمبير",
+    "caption_en": "The result: 5 amperes",
+    "source_ids": [
+     "tm/out/3017/chapter_09/extras.json#q_101"
+    ]
+   },
+   {
+    "seconds": 4.5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "I2N = S × U2N"
+     },
+     {
+      "name": "right",
+      "value": "I2N = S / U2N"
+     },
+     {
+      "name": "cross_out",
+      "value": "S × U2N"
+     },
+     {
+      "name": "fix",
+      "value": "S / U2N"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: التَّيَّارُ يُسَاوِي الاِسْتِطَاعَةَ عَلَى التَّوَتُّرِ. نَقْسِمُ وَلَا نَضْرِبُ.",
+    "voice_en": "Remember: the current equals the power over the voltage. We divide, we do not multiply.",
+    "caption_ar": "نقسم ولا نضرب",
+    "caption_en": "Divide, don't multiply",
+    "source_ids": [
+     "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-01",
+     "tm/brain/misconceptions/tech.json#MC-TECH-0106"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت للمزيد"
+    }
+   ],
+   "voice_ar": "بِهَذِهِ الطَّرِيقَةِ نَتَجَنَّبُ الخَطَأَ. تَابِعُوا فْهِمْتْ لِلمَزِيدِ مِنَ الدُّرُوسِ.",
+   "voice_en": "This way we avoid the mistake. Follow Fhemt for more lessons.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/misconceptions/tech.json#MC-TECH-0106",
+   "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-01",
+   "tm/out/3017/chapter_09/extras.json#q_101"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "120 divided by 24 equals 5",
+    "lhs": "Rational(120,24)",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "120 times 24 equals 2880",
+    "lhs": "120*24",
+    "rhs": "2880",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong result 120 times 24 is not the right answer 5",
+    "lhs": "120*24",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong relation S times U2N is not the right relation S over U2N",
+    "lhs": "S*U2N",
+    "rhs": "S/U2N",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Unit check: VA divided by V gives A",
+    "lhs": "V*A/V",
+    "rhs": "A",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Unit check: (V over A) times A gives V, so ohm = V/A",
+    "lhs": "(V/A)*A",
+    "rhs": "V",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "No bac count used: bac_fact is null in the pack."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 74,
+  "est_seconds": 32,
+  "declared_seconds": 34,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "120 divided by 24 equals 5",
+    "lhs": "Rational(120,24)",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5",
+     "rhs": "5"
+    }
+   },
+   {
+    "claim_en": "120 times 24 equals 2880",
+    "lhs": "120*24",
+    "rhs": "2880",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2880",
+     "rhs": "2880"
+    }
+   },
+   {
+    "claim_en": "The wrong result 120 times 24 is not the right answer 5",
+    "lhs": "120*24",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 2.88e+03)",
+     "lhs": "2880",
+     "rhs": "5"
+    }
+   },
+   {
+    "claim_en": "Wrong relation S times U2N is not the right relation S over U2N",
+    "lhs": "S*U2N",
+    "rhs": "S/U2N",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "S*U2N",
+     "rhs": "S/U2N"
+    }
+   },
+   {
+    "claim_en": "Unit check: VA divided by V gives A",
+    "lhs": "V*A/V",
+    "rhs": "A",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "A",
+     "rhs": "A"
+    }
+   },
+   {
+    "claim_en": "Unit check: (V over A) times A gives V, so ohm = V/A",
+    "lhs": "(V/A)*A",
+    "rhs": "V",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "V",
+     "rhs": "V"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3368,
+  "output_tokens": 9363,
+  "output_tokens_details": {
+   "thinking_tokens": 6522
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.050835,
+ "batch_price": true
+}

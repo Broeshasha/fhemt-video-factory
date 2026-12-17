@@ -1,0 +1,513 @@
+{
+ "id": "KEY-3015-M-TRF-01",
+ "job": {
+  "id": "KEY-3015-M-TRF-01",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch11",
+  "module": "3015",
+  "chapter": "chapter_11",
+  "also_modules": [],
+  "skill": "M-TRF-01",
+  "bac_count": 2,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "الانسحاب والتحاكي: نسبة التحاكي قد تكون سالبة",
+   "en": "Translation and homothety: a homothety ratio may be negative"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "z' = 2z + b"
+    },
+    {
+     "name": "to",
+     "value": "z' = -2z + b"
+    },
+    {
+     "name": "accent",
+     "value": "-2"
+    }
+   ],
+   "voice_ar": "هَلْ يُمْكِنُ أَنْ تَكُونَ نِسْبَةُ التَّحَاكِي سَالِبَةً؟ لِنَرَ.",
+   "voice_en": "Can a homothety ratio be negative? Let's see.",
+   "caption_ar": "هل تكون النسبة سالبة؟",
+   "caption_en": "Can the ratio be negative?",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-275"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "z' = z"
+     },
+     {
+      "name": "term",
+      "value": "b"
+     },
+     {
+      "name": "direction",
+      "value": "down"
+     },
+     {
+      "name": "result",
+      "value": "z' = z + b"
+     }
+    ],
+    "voice_ar": "الِانْسِحَابُ الَّذِي شُعَاعُهُ يُو، لَاحِقَتُهُ بِي: زِدْ بْرِيم يُسَاوِي زِدْ زَائِد بِي.",
+    "voice_en": "The translation of vector u, whose affix is b: z′ equals z plus b.",
+    "caption_ar": "الانسحاب: z′ = z + b",
+    "caption_en": "Translation: z′ = z + b",
+    "source_ids": [
+     "tm/brain/tm_ch11.json#skill_cards/M-TRF-01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "z' - \\omega = k(z - \\omega)"
+     },
+     {
+      "name": "to",
+      "value": "z' = kz + (1-k)\\omega"
+     },
+     {
+      "name": "accent",
+      "value": "(1-k)\\omega"
+     }
+    ],
+    "voice_ar": "أَمَّا التَّحَاكِي، فَنَبْدَأُ دَائِمًا مِنْ: زِدْ بْرِيم نَاقِص أُومِيغَا يُسَاوِي كَا فِي زِدْ نَاقِص أُومِيغَا. ثُمَّ نَنْشُرُ.",
+    "voice_en": "For a homothety, we always start from: z′ minus omega equals k times (z minus omega). Then we expand.",
+    "caption_ar": "نبدأ من تعريف التحاكي ثم ننشر",
+    "caption_en": "Start from the definition, then expand",
+    "source_ids": [
+     "tm/brain/tm_ch11.json#skill_cards/M-TRF-01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "z′ = −2z + b : النسبة k = 2"
+     },
+     {
+      "name": "right",
+      "value": "z′ = −2z + b : النسبة k = −2"
+     },
+     {
+      "name": "cross_out",
+      "value": "k = 2"
+     },
+     {
+      "name": "fix",
+      "value": "k = −2"
+     }
+    ],
+    "voice_ar": "نِسْبَةُ التَّحَاكِي عَدَدٌ حَقِيقِيٌّ غَيْرُ مَعْدُومٍ، وَقَدْ تَكُونُ سَالِبَةً. فِي هَذِهِ المُعَادَلَةِ، النِّسْبَةُ نَاقِصُ اثْنَيْنِ.",
+    "voice_en": "A homothety ratio is a non-zero real number and may be negative. In this equation, the ratio is minus two.",
+    "caption_ar": "فخ كلاسيكي: النسبة ليست دائما موجبة",
+    "caption_en": "A classic trap: the ratio is not always positive",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-275"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "z' - (1+i) = -2(z - (1+i))"
+     },
+     {
+      "name": "to",
+      "value": "z' = -2z + 3 + 3i"
+     },
+     {
+      "name": "accent",
+      "value": "3 + 3i"
+     }
+    ],
+    "voice_ar": "المَرْكَزُ وَاحِدٌ زَائِد إِي، وَالنِّسْبَةُ نَاقِصُ اثْنَيْنِ. بَعْدَ النَّشْرِ: زِدْ بْرِيم يُسَاوِي نَاقِصُ اثْنَيْنِ زِدْ زَائِد ثَلَاثَةٍ زَائِد ثَلَاثَةِ إِي.",
+    "voice_en": "The centre is 1 + i and the ratio is minus 2. After expanding: z′ equals −2z + 3 + 3i.",
+    "caption_ar": "المركز 1 + i والنسبة −2",
+    "caption_en": "Centre 1 + i, ratio −2",
+    "source_ids": [
+     "tm/brain/tm_ch11.json#skill_cards/M-TRF-01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "z_A' = -2(3+2i) + 3 + 3i"
+     },
+     {
+      "name": "term",
+      "value": "3+3i"
+     },
+     {
+      "name": "direction",
+      "value": "down"
+     },
+     {
+      "name": "result",
+      "value": "z_A' = -3 - i"
+     }
+    ],
+    "voice_ar": "صُورَةُ النُّقْطَةِ أَ ذَاتِ اللَّاحِقَةِ ثَلَاثَةٍ زَائِد اثْنَيْنِ إِي: نَاقِصُ ثَلَاثَةٍ نَاقِصُ إِي.",
+    "voice_en": "The image of the point A with affix 3 + 2i is −3 − i.",
+    "caption_ar": "صورة A هي −3 − i",
+    "caption_en": "The image of A is −3 − i",
+    "source_ids": [
+     "tm/brain/tm_ch11.json#skill_cards/M-TRF-01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2018 (جوان) - تقني رياضي - الموضوع الثاني - التمرين 3"
+     },
+     {
+      "name": "question",
+      "value": "نعتبر النقط A و B و C لاحقاتها 4 و 1 + i√3 و 1 − i√3. أوجد لاحقة النقطة D صورة A بالانسحاب الذي شعاعه من C إلى B، واستنتج بدقة طبيعة الرباعي."
+     }
+    ],
+    "voice_ar": "هَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا سَنَةَ أَلْفَيْنِ وَثَمَانِيَةَ عَشَرَ. نَطْلُبُ صُورَةَ النُّقْطَةِ أَ بِانْسِحَابٍ.",
+    "voice_en": "This is a real question from the bac of 2018. We are asked for the image of the point A by a translation.",
+    "caption_ar": "سؤال حقيقي من البكالوريا 2018",
+    "caption_en": "A real question from the 2018 bac",
+    "source_ids": [
+     "tm/out/3015/chapter_11/practice.json#tp_03"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "التمرين 3 - السؤال 2 من الجزء الثاني"
+     },
+     {
+      "name": "points",
+      "value": "0.5"
+     }
+    ],
+    "voice_ar": "هَذَا السُّؤَالُ نِصْفُ نُقْطَةٍ فِي سُلَّمِ التَّنْقِيطِ.",
+    "voice_en": "This question is worth half a point in the marking scale.",
+    "caption_ar": "نصف نقطة",
+    "caption_en": "Half a point",
+    "source_ids": [
+     "tm/out/3015/chapter_11/practice.json#tp_03"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "z_D - z_A = z_B - z_C = 2i\\sqrt{3}"
+     },
+     {
+      "name": "to",
+      "value": "z_D = 4 + 2\\sqrt{3}\\,i"
+     },
+     {
+      "name": "accent",
+      "value": "2\\sqrt{3}\\,i"
+     }
+    ],
+    "voice_ar": "لِأَنَّ الشُّعَاعَيْنِ مُتَسَاوِيَانِ: زِدْ دِي يُسَاوِي أَرْبَعَةٌ زَائِد اثْنَيْنِ جَذْرُ ثَلَاثَةٍ إِي.",
+    "voice_en": "Because the two vectors are equal: z_D equals 4 + 2√3 i.",
+    "caption_ar": "لاحقة D هي 4 + 2√3 i",
+    "caption_en": "The affix of D is 4 + 2√3 i",
+    "source_ids": [
+     "tm/out/3015/chapter_11/practice.json#tp_03"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "متوازي أضلاع وضلعان متتاليان متقايسان: معيّن"
+     },
+     {
+      "name": "circle",
+      "value": "معيّن"
+     }
+    ],
+    "voice_ar": "الرُّبَاعِيُّ مُتَوَازِي أَضْلَاعٍ، وَالمُثَلَّثُ مُتَقَايِسُ الأَضْلَاعِ، إِذَنْ هُوَ مُعَيَّنٌ.",
+    "voice_en": "The quadrilateral is a parallelogram and the triangle is equilateral, so it is a rhombus.",
+    "caption_ar": "إذن الرباعي معيّن",
+    "caption_en": "So the quadrilateral is a rhombus",
+    "source_ids": [
+     "tm/out/3015/chapter_11/practice.json#tp_03"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "tm/brain/tm_ch11.json#skill_cards/M-TRF-01"
+   ]
+  },
+  "source_ids": [
+   "tm/out/3015/chapter_11/source.json#chapter.title",
+   "tm/brain/tm_ch11.json#skill_cards/M-TRF-01",
+   "tm/brain/misconceptions/math.json#MC-MATH-275",
+   "tm/out/3015/chapter_11/practice.json#tp_03"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Expanding z' - w = k(z - w) gives z' = kz + (1-k)w",
+    "lhs": "k*(z-w)+w",
+    "rhs": "k*z+(1-k)*w",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The centre of z' = kz + b with b = (1-k)w is b/(1-k) = w",
+    "lhs": "((1-k)*w)/(1-k)",
+    "rhs": "w",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Worked example: -2(z-(1+i)) + (1+i) = -2z + 3 + 3i",
+    "lhs": "-2*(z-(1+i))+(1+i)",
+    "rhs": "-2*z+3+3*i",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Image of A: -2(3+2i) + 3 + 3i = -3 - i",
+    "lhs": "-2*(3+2*i)+3+3*i",
+    "rhs": "-3-i",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong reading: the ratio of z' = -2z + b is NOT 2",
+    "lhs": "Integer(2)",
+    "rhs": "Integer(-2)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2018: z_B - z_C = 2i sqrt(3)",
+    "lhs": "(1+sqrt(3)*i)-(1-sqrt(3)*i)",
+    "rhs": "2*sqrt(3)*i",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2018: z_D = z_A + (z_B - z_C) = 4 + 2 sqrt(3) i",
+    "lhs": "4+2*sqrt(3)*i",
+    "rhs": "4+((1+sqrt(3)*i)-(1-sqrt(3)*i))",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "On the exam-sheet scene, the vector CB is written in words («شعاعه من C إلى B») instead of with the vector symbol, to avoid Latin letter groups in Arabic screen text; the meaning is the same as in the pack."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 6 bac_paper.exam_sheet.header 64 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 134,
+  "est_seconds": 58,
+  "declared_seconds": 70,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Expanding z' - w = k(z - w) gives z' = kz + (1-k)w",
+    "lhs": "k*(z-w)+w",
+    "rhs": "k*z+(1-k)*w",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "k*(-w + z) + w",
+     "rhs": "k*z + w*(1 - k)"
+    }
+   },
+   {
+    "claim_en": "The centre of z' = kz + b with b = (1-k)w is b/(1-k) = w",
+    "lhs": "((1-k)*w)/(1-k)",
+    "rhs": "w",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "w",
+     "rhs": "w"
+    }
+   },
+   {
+    "claim_en": "Worked example: -2(z-(1+i)) + (1+i) = -2z + 3 + 3i",
+    "lhs": "-2*(z-(1+i))+(1+i)",
+    "rhs": "-2*z+3+3*i",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3*i - 2*z + 3",
+     "rhs": "3*i - 2*z + 3"
+    }
+   },
+   {
+    "claim_en": "Image of A: -2(3+2i) + 3 + 3i = -3 - i",
+    "lhs": "-2*(3+2*i)+3+3*i",
+    "rhs": "-3-i",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-i - 3",
+     "rhs": "-i - 3"
+    }
+   },
+   {
+    "claim_en": "Wrong reading: the ratio of z' = -2z + b is NOT 2",
+    "lhs": "Integer(2)",
+    "rhs": "Integer(-2)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 4)",
+     "lhs": "2",
+     "rhs": "-2"
+    }
+   },
+   {
+    "claim_en": "Bac 2018: z_B - z_C = 2i sqrt(3)",
+    "lhs": "(1+sqrt(3)*i)-(1-sqrt(3)*i)",
+    "rhs": "2*sqrt(3)*i",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*sqrt(3)*i",
+     "rhs": "2*sqrt(3)*i"
+    }
+   },
+   {
+    "claim_en": "Bac 2018: z_D = z_A + (z_B - z_C) = 4 + 2 sqrt(3) i",
+    "lhs": "4+2*sqrt(3)*i",
+    "rhs": "4+((1+sqrt(3)*i)-(1-sqrt(3)*i))",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*sqrt(3)*i + 4",
+     "rhs": "2*sqrt(3)*i + 4"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4086,
+  "output_tokens": 13840,
+  "output_tokens_details": {
+   "thinking_tokens": 9262
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.073938,
+ "batch_price": true
+}

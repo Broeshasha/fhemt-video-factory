@@ -1,0 +1,579 @@
+{
+ "id": "KEY-3004-M-CPLX-06",
+ "job": {
+  "id": "KEY-3004-M-CPLX-06",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_cplx",
+  "module": "3004",
+  "chapter": "chapter_08",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-CPLX-06",
+  "bac_count": 15,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "العمدة والشكل المثلثي",
+   "en": "Argument and trigonometric form"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "z=-1+i\\sqrt{3}"
+    },
+    {
+     "name": "to",
+     "value": "z=2\\left(\\cos\\frac{2\\pi}{3}+i\\sin\\frac{2\\pi}{3}\\right)"
+    },
+    {
+     "name": "accent",
+     "value": "\\frac{2\\pi}{3}"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَكْتُبُ عَدَدًا مُرَكَّبًا عَلَى الشَّكْلِ المُثَلَّثِيِّ؟",
+   "voice_en": "How do we write a complex number in trigonometric form?",
+   "caption_ar": "كيف نكتب الشكل المثلثي؟",
+   "caption_en": "How do we write the trig form?",
+   "source_ids": [
+    "v2/brain/math_cplx.json#skill_cards/M-CPLX-06"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3004/chapter_08/svg/fig_04_unit_circle.svg"
+     },
+     {
+      "name": "labels",
+      "value": "الطويلة r = |z| || cos θ = x/r || sin θ = y/r"
+     },
+     {
+      "name": "accent_label",
+      "value": "الطويلة r = |z|"
+     }
+    ],
+    "voice_ar": "الشَّكْلُ المُثَلَّثِيُّ لِلْعَدَدِ زِدْ هُوَ: إِرْ فِي كُوسِينُوس ثِيتَا زَائِدٌ إِي سِينُوس ثِيتَا، وَإِرْ هِيَ طُوِيلَةُ زِدْ.",
+    "voice_en": "The trigonometric form of the number z is: r times (cos theta plus i sin theta), and r is the modulus of z.",
+    "caption_ar": "الشكل المثلثي وطويلة العدد",
+    "caption_en": "Trig form and the modulus",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-06"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "r=\\sqrt{1+3}"
+     },
+     {
+      "name": "to",
+      "value": "r=2"
+     },
+     {
+      "name": "accent",
+      "value": "2"
+     }
+    ],
+    "voice_ar": "لِنُطَبِّقْ عَلَى: زِدْ يُسَاوِي نَاقِصَ وَاحِدٍ زَائِدَ إِي جَذْرِ ثَلَاثَةٍ. أَوَّلًا، إِرْ يُسَاوِي جَذْرَ وَاحِدٍ زَائِدَ ثَلَاثَةٍ، أَيِ اثْنَيْنِ.",
+    "voice_en": "Let's apply it to z = −1 + i√3. First, r = √(1 + 3), which is 2.",
+    "caption_ar": "أولا نحسب الطويلة r",
+    "caption_en": "First, compute the modulus r",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-06"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "2\\cos\\theta=-1"
+     },
+     {
+      "name": "term",
+      "value": "2"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "\\cos\\theta=-\\frac{1}{2}"
+     }
+    ],
+    "voice_ar": "ثُمَّ نَقْسِمُ عَلَى إِرْ: كُوسِينُوس ثِيتَا يُسَاوِي نَاقِصَ نِصْفٍ، وَسِينُوس ثِيتَا يُسَاوِي جَذْرَ ثَلَاثَةٍ عَلَى اثْنَيْنِ.",
+    "voice_en": "Then we divide by r: cos theta = −1/2 and sin theta = √3/2.",
+    "caption_ar": "نقسم على r",
+    "caption_en": "We divide by r",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-06"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\cos\\theta=-\\frac{1}{2},\\ \\sin\\theta=\\frac{\\sqrt{3}}{2}"
+     },
+     {
+      "name": "to",
+      "value": "\\theta=\\frac{2\\pi}{3}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{2\\pi}{3}"
+     }
+    ],
+    "voice_ar": "اِرْسُمُوا النُّقْطَةَ لِتَعْرِفُوا الرُّبْعَ، ثُمَّ اخْتَارُوا الزَّاوِيَةَ الَّتِي تُحَقِّقُ الإِشَارَتَيْنِ. إِذَنْ ثِيتَا يُسَاوِي اثْنَيْنِ بِي عَلَى ثَلَاثَةٍ.",
+    "voice_en": "Draw the point to see the quadrant, then choose the angle that fits both signs. So theta = 2π/3.",
+    "caption_ar": "نختار الزاوية بالإشارتين معا",
+    "caption_en": "Choose the angle using both signs",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-06",
+     "v2/brain/misconceptions/math.json#MC-MATH-254"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "arg(zz′) = arg z × arg z′"
+     },
+     {
+      "name": "right",
+      "value": "arg(zz′) = arg z + arg z′"
+     },
+     {
+      "name": "cross_out",
+      "value": "arg z × arg z′"
+     },
+     {
+      "name": "fix",
+      "value": "arg z + arg z′"
+     }
+    ],
+    "voice_ar": "لَاحِظُوا فَخًّا كَلَاسِيكِيًّا: عُمْدَةُ الجُدَاءِ لَيْسَتْ جُدَاءَ العُمْدَتَيْنِ. إِنَّهَا مَجْمُوعُهُمَا، وَعُمْدَةُ الخَارِجِ فَرْقُهُمَا.",
+    "voice_en": "Notice a classic trap: the argument of a product is not the product of the arguments. It is their sum, and the argument of a quotient is their difference.",
+    "caption_ar": "عمدة الجداء مجموع لا جداء",
+    "caption_en": "Argument of a product: a sum, not a product",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-255"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2026 - دورة جوان - علوم تجريبية - الموضوع 2 - التمرين 2"
+     },
+     {
+      "name": "question",
+      "value": "نعتبر z₁ = −1 + i√3 ، z₂ = −1 − i√3 ، z₃ = √2(1 − i) و L = (z₁ × z₃)/z₂. اكتب L على الشكل الجبري ثم استنتج cos(13π/12) و sin(13π/12)"
+     }
+    ],
+    "voice_ar": "سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا: اِكْتُبُوا إِلْ عَلَى الشَّكْلِ الجَبْرِيِّ، ثُمَّ اسْتَنْتِجُوا كُوسِينُوس وَسِينُوس ثَلَاثَةَ عَشَرَ بِي عَلَى اثْنَيْ عَشَرَ.",
+    "voice_en": "A real bac question: write L in algebraic form, then deduce cos and sin of 13π/12.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "v2/out/3004/chapter_08/practice.json#p_05"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "L=\\frac{-\\sqrt{2}-\\sqrt{6}}{2}+i\\frac{\\sqrt{2}-\\sqrt{6}}{2}"
+     },
+     {
+      "name": "to",
+      "value": "\\cos\\frac{13\\pi}{12}=\\frac{-\\sqrt{2}-\\sqrt{6}}{4}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{-\\sqrt{2}-\\sqrt{6}}{4}"
+     }
+    ],
+    "voice_ar": "الجُزْءُ الحَقِيقِيُّ يُعْطِينَا: كُوسِينُوس ثَلَاثَةَ عَشَرَ بِي عَلَى اثْنَيْ عَشَرَ يُسَاوِي نَاقِصَ جَذْرِ اثْنَيْنِ نَاقِصَ جَذْرِ سِتَّةٍ، الكُلُّ عَلَى أَرْبَعَةٍ.",
+    "voice_en": "The real part gives: cos(13π/12) = (−√2 − √6)/4.",
+    "caption_ar": "من الجزء الحقيقي نجد cos",
+    "caption_en": "The real part gives cos",
+    "source_ids": [
+     "v2/out/3004/chapter_08/practice.json#p_05"
+    ]
+   },
+   {
+    "seconds": 4,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال 2جـ"
+     },
+     {
+      "name": "points",
+      "value": "1"
+     }
+    ],
+    "voice_ar": "هَذَا السُّؤَالُ مُنَقَّطٌ بِنُقْطَةٍ وَاحِدَةٍ فِي البَكَالُورْيَا.",
+    "voice_en": "This question is worth one point in the bac.",
+    "caption_ar": "نقطة واحدة",
+    "caption_en": "One point",
+    "source_ids": [
+     "v2/out/3004/chapter_08/practice.json#p_05"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة الآن"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "And now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/brain/math_cplx.json#skill_cards/M-CPLX-06",
+   "v2/brain/misconceptions/math.json#MC-MATH-254",
+   "v2/brain/misconceptions/math.json#MC-MATH-255",
+   "v2/out/3004/chapter_08/practice.json#p_05"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "r = sqrt(1+3) = 2",
+    "lhs": "sqrt(1+3)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "cos(2π/3) = −1/2",
+    "lhs": "cos(2*pi/3)",
+    "rhs": "-Rational(1,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "sin(2π/3) = √3/2",
+    "lhs": "sin(2*pi/3)",
+    "rhs": "sqrt(3)/2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Right rule: arg(zz') = arg z + arg z' (a, b stand for the two arguments); the wrong version with a product is not equal",
+    "lhs": "a + b",
+    "rhs": "a*b",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Real part of z1*z3 equals sqrt2(√3 − 1)",
+    "lhs": "sqrt(2)*((-1)*1 - sqrt(3)*(-1))",
+    "rhs": "sqrt(2)*(sqrt(3)-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Imaginary part of z1*z3 equals sqrt2(√3 + 1)",
+    "lhs": "sqrt(2)*((-1)*(-1)+sqrt(3)*1)",
+    "rhs": "sqrt(2)*(sqrt(3)+1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Real part of L after multiplying by (−1+i√3)/4 is (−√2 − √6)/2",
+    "lhs": "(sqrt(2)*(sqrt(3)-1)*(-1) - sqrt(2)*(sqrt(3)+1)*sqrt(3))/4",
+    "rhs": "(-sqrt(2)-sqrt(6))/2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Imaginary part of L after multiplying by (−1+i√3)/4 is (√2 − √6)/2",
+    "lhs": "(sqrt(2)*(sqrt(3)-1)*sqrt(3) + sqrt(2)*(sqrt(3)+1)*(-1))/4",
+    "rhs": "(sqrt(2)-sqrt(6))/2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "cos(13π/12) = (−√2 − √6)/4 (real part of L divided by 2)",
+    "lhs": "cos(13*pi/12)",
+    "rhs": "(-sqrt(2)-sqrt(6))/4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.0001
+   },
+   {
+    "claim_en": "sin(13π/12) = (√2 − √6)/4",
+    "lhs": "sin(13*pi/12)",
+    "rhs": "(sqrt(2)-sqrt(6))/4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.0001
+   },
+   {
+    "claim_en": "Modulus of L from its algebraic form equals 2",
+    "lhs": "sqrt(((-sqrt(2)-sqrt(6))/2)**2 + ((sqrt(2)-sqrt(6))/2)**2)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.0001
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count (15 scored questions) was left out to keep the video short.",
+   "Which quadrant z lies in is not spelled out in the pack; the video only says to draw the point first.",
+   "The pack's worked example gives the angle without the full unit-circle derivation; none was added."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 6 bac_paper.exam_sheet.header 66 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 142,
+  "est_seconds": 62,
+  "declared_seconds": 68,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "r = sqrt(1+3) = 2",
+    "lhs": "sqrt(1+3)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "cos(2π/3) = −1/2",
+    "lhs": "cos(2*pi/3)",
+    "rhs": "-Rational(1,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-1/2",
+     "rhs": "-1/2"
+    }
+   },
+   {
+    "claim_en": "sin(2π/3) = √3/2",
+    "lhs": "sin(2*pi/3)",
+    "rhs": "sqrt(3)/2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "sqrt(3)/2",
+     "rhs": "sqrt(3)/2"
+    }
+   },
+   {
+    "claim_en": "Right rule: arg(zz') = arg z + arg z' (a, b stand for the two arguments); the wrong version with a product is not equal",
+    "lhs": "a + b",
+    "rhs": "a*b",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "a + b",
+     "rhs": "a*b"
+    }
+   },
+   {
+    "claim_en": "Real part of z1*z3 equals sqrt2(√3 − 1)",
+    "lhs": "sqrt(2)*((-1)*1 - sqrt(3)*(-1))",
+    "rhs": "sqrt(2)*(sqrt(3)-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "sqrt(2)*(-1 + sqrt(3))",
+     "rhs": "sqrt(2)*(-1 + sqrt(3))"
+    }
+   },
+   {
+    "claim_en": "Imaginary part of z1*z3 equals sqrt2(√3 + 1)",
+    "lhs": "sqrt(2)*((-1)*(-1)+sqrt(3)*1)",
+    "rhs": "sqrt(2)*(sqrt(3)+1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "sqrt(2)*(1 + sqrt(3))",
+     "rhs": "sqrt(2)*(1 + sqrt(3))"
+    }
+   },
+   {
+    "claim_en": "Real part of L after multiplying by (−1+i√3)/4 is (−√2 − √6)/2",
+    "lhs": "(sqrt(2)*(sqrt(3)-1)*(-1) - sqrt(2)*(sqrt(3)+1)*sqrt(3))/4",
+    "rhs": "(-sqrt(2)-sqrt(6))/2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-sqrt(6)*(1 + sqrt(3))/4 - sqrt(2)*(-1 + sqrt(3))/4",
+     "rhs": "-sqrt(6)/2 - sqrt(2)/2"
+    }
+   },
+   {
+    "claim_en": "Imaginary part of L after multiplying by (−1+i√3)/4 is (√2 − √6)/2",
+    "lhs": "(sqrt(2)*(sqrt(3)-1)*sqrt(3) + sqrt(2)*(sqrt(3)+1)*(-1))/4",
+    "rhs": "(sqrt(2)-sqrt(6))/2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-sqrt(2)*(1 + sqrt(3))/4 + sqrt(6)*(-1 + sqrt(3))/4",
+     "rhs": "-sqrt(6)/2 + sqrt(2)/2"
+    }
+   },
+   {
+    "claim_en": "cos(13π/12) = (−√2 − √6)/4 (real part of L divided by 2)",
+    "lhs": "cos(13*pi/12)",
+    "rhs": "(-sqrt(2)-sqrt(6))/4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.0001,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.0001 (|diff| = 0)",
+     "lhs": "-sqrt(6)/4 - sqrt(2)/4",
+     "rhs": "-sqrt(6)/4 - sqrt(2)/4"
+    }
+   },
+   {
+    "claim_en": "sin(13π/12) = (√2 − √6)/4",
+    "lhs": "sin(13*pi/12)",
+    "rhs": "(sqrt(2)-sqrt(6))/4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.0001,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.0001 (|diff| = 0)",
+     "lhs": "-sqrt(6)/4 + sqrt(2)/4",
+     "rhs": "-sqrt(6)/4 + sqrt(2)/4"
+    }
+   },
+   {
+    "claim_en": "Modulus of L from its algebraic form equals 2",
+    "lhs": "sqrt(((-sqrt(2)-sqrt(6))/2)**2 + ((sqrt(2)-sqrt(6))/2)**2)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.0001,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.0001 (|diff| = 0)",
+     "lhs": "sqrt((-sqrt(6)/2 + sqrt(2)/2)**2 + (-sqrt(6)/2 - sqrt(2)/2)**2)",
+     "rhs": "2"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4604,
+  "output_tokens": 19319,
+  "output_tokens_details": {
+   "thinking_tokens": 14208
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.101851,
+ "batch_price": true
+}

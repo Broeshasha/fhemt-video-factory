@@ -1,0 +1,469 @@
+{
+ "id": "KEY-3016-T-CIV-05-01",
+ "job": {
+  "id": "KEY-3016-T-CIV-05-01",
+  "kind": "key_idea",
+  "subject": "tech",
+  "batch": "tm/civ_ch05",
+  "module": "3016",
+  "chapter": "chapter_05",
+  "also_modules": [],
+  "skill": "T-CIV-05-01",
+  "bac_count": 0,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "الحالات الحدية والمواد: الحمولات والإجهادات",
+   "en": "Limit states and materials: loads and stresses"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "1.5G + 1.35Q"
+    },
+    {
+     "name": "to",
+     "value": "1.35G + 1.5Q"
+    },
+    {
+     "name": "accent",
+     "value": "1.35G"
+    }
+   ],
+   "voice_ar": "هَلْ تَعْرِفُونَ أَيَّ مُعَامِلٍ يُضْرَبُ فِي الحُمُولَةِ الدَّائِمَةِ؟ لِنَرَ ذَلِكَ.",
+   "voice_en": "Do you know which factor multiplies the permanent load? Let's see.",
+   "caption_ar": "أيّ معامل للحمولة الدائمة؟",
+   "caption_en": "Which factor goes with the permanent load?",
+   "source_ids": [
+    "tm/brain/misconceptions/tech.json#MC-TECH-1000",
+    "tm/brain/civ_ch05.json#skill_cards/T-CIV-05-01"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2019 · جوان · تقني رياضي (هندسة مدنية)"
+     },
+     {
+      "name": "question",
+      "value": "شدّاد من الخرسانة المسلحة، ضلع مقطعه a = 35 cm. الحمولة الدائمة G = 0.25 MN، حمولة التشغيل Q = 0.15 MN. احسب مقطع التسليح الطولي."
+     }
+    ],
+    "voice_ar": "جَاءَ فِي البَكَالُورْيَا، سَنَةَ أَلْفَيْنِ وَتِسْعَةَ عَشَرَ، شَدَّادٌ مِنَ الخَرَسَانَةِ المُسَلَّحَةِ. المَطْلُوبُ: حِسَابُ مَقْطَعِ التَّسْلِيحِ الطُّولِيِّ.",
+    "voice_en": "In the Bac of 2019 there was a reinforced-concrete tie. Required: compute the longitudinal reinforcement section.",
+    "caption_ar": "بكالوريا 2019: شدّاد",
+    "caption_en": "Bac 2019: a tie",
+    "source_ids": [
+     "tm/out/3016/chapter_05/practice.json#p_r01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "N_u = 1.35G + 1.5Q"
+     },
+     {
+      "name": "to",
+      "value": "N_u = 1.35 \\times 0.25 + 1.5 \\times 0.15 = 0.5625"
+     },
+     {
+      "name": "accent",
+      "value": "0.5625"
+     }
+    ],
+    "voice_ar": "فِي حَالَةِ المُقَاوَمَةِ، نَضْرِبُ الحُمُولَةَ الدَّائِمَةَ فِي وَاحِدٍ فَاصِل خَمْسَةٍ وَثَلَاثِينَ، وَحُمُولَةَ التَّشْغِيلِ فِي وَاحِدٍ فَاصِل خَمْسَةٍ.",
+    "voice_en": "For strength, the permanent load is multiplied by 1.35 and the operating load by 1.5.",
+    "caption_ar": "المقاومة: 1.35G + 1.5Q",
+    "caption_en": "Strength: 1.35G + 1.5Q",
+    "source_ids": [
+     "tm/out/3016/chapter_05/practice.json#p_r01",
+     "tm/brain/civ_ch05.json#skill_cards/T-CIV-05-01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "في حالة المقاومة: G + Q"
+     },
+     {
+      "name": "right",
+      "value": "في حالة المقاومة: 1.35G + 1.5Q"
+     },
+     {
+      "name": "cross_out",
+      "value": "G + Q"
+     },
+     {
+      "name": "fix",
+      "value": "1.35G + 1.5Q"
+     }
+    ],
+    "voice_ar": "لَا نَخْلِطُ الحَالَتَيْنِ! جَمْعُ الحُمُولَتَيْنِ بِلَا مُعَامِلَاتٍ هُوَ لِحَالَةِ الاِسْتِعْمَالِ فَقَطْ.",
+    "voice_en": "Let's not mix the two states! Adding the loads with no factors is for the service state only.",
+    "caption_ar": "لا نخلط الحالتين",
+    "caption_en": "Don't mix the two states",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-1001",
+     "tm/brain/misconceptions/tech.json#MC-TECH-1000"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\frac{400}{1.15}"
+     },
+     {
+      "name": "to",
+      "value": "\\frac{400}{1.15} = 347.83"
+     },
+     {
+      "name": "accent",
+      "value": "347.83"
+     }
+    ],
+    "voice_ar": "لِلْفُولَاذِ، نَقْسِمُ أَرْبَعَمِائَةٍ عَلَى وَاحِدٍ فَاصِل خَمْسَةَ عَشَرَ، فَنَجِدُ ثَلَاثَمِائَةٍ وَسَبْعَةً وَأَرْبَعِينَ فَاصِل ثَلَاثَةً وَثَمَانِينَ مِيغَا بَاسْكَال.",
+    "voice_en": "For the steel, we divide 400 by 1.15 and find 347.83 MPa.",
+    "caption_ar": "400 ÷ 1.15 = 347.83",
+    "caption_en": "400 / 1.15 = 347.83",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-1003"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نأخذ 400 MPa كما هي"
+     },
+     {
+      "name": "right",
+      "value": "400 / 1.15 = 347.83 MPa"
+     },
+     {
+      "name": "cross_out",
+      "value": "400 MPa"
+     },
+     {
+      "name": "fix",
+      "value": "347.83 MPa"
+     }
+    ],
+    "voice_ar": "وَلَا نَسْتَعْمِلُ أَرْبَعَمِائَةٍ كَمَا هِيَ. القِسْمَةُ عَلَى وَاحِدٍ فَاصِل خَمْسَةَ عَشَرَ ضَرُورِيَّةٌ.",
+    "voice_en": "And we don't use 400 as it is. Dividing by 1.15 is necessary.",
+    "caption_ar": "لا نترك 400 كما هي",
+    "caption_en": "Don't leave 400 as it is",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-1003"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "0.6 + 0.06 \\times 30"
+     },
+     {
+      "name": "to",
+      "value": "0.6 + 0.06 \\times 30 = 2.4"
+     },
+     {
+      "name": "accent",
+      "value": "2.4"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: تَشَقُّقَاتٌ ضَارَّةٌ جِدًّا. صِفْر فَاصِل سِتَّةٌ زَائِدَ صِفْر فَاصِل صِفْر سِتَّةٍ فِي ثَلَاثِينَ يُسَاوِي اِثْنَانِ فَاصِل أَرْبَعَةٌ.",
+    "voice_en": "Example: very harmful cracking. 0.6 + 0.06 × 30 = 2.4.",
+    "caption_ar": "المثال: النتيجة 2.4",
+    "caption_en": "Example: the result is 2.4",
+    "source_ids": [
+     "tm/brain/civ_ch05.json#skill_cards/T-CIV-05-01"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\min\\{200 ; 176.36\\}"
+     },
+     {
+      "name": "cancel",
+      "value": "200"
+     },
+     {
+      "name": "result",
+      "value": "176.36"
+     }
+    ],
+    "voice_ar": "نَأْخُذُ الأَصْغَرَ بَيْنَ مِائَتَيْنِ وَمِائَةٍ وَسِتَّةٍ وَسَبْعِينَ فَاصِل سِتَّةٍ وَثَلَاثِينَ. إِذَنْ: مِائَةٌ وَسِتَّةٌ وَسَبْعُونَ فَاصِل سِتَّةٌ وَثَلَاثُونَ مِيغَا بَاسْكَال.",
+    "voice_en": "We take the smaller of 200 and 176.36. So: 176.36 MPa.",
+    "caption_ar": "نأخذ الأصغر",
+    "caption_en": "We take the smaller one",
+    "source_ids": [
+     "tm/brain/civ_ch05.json#skill_cards/T-CIV-05-01"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "حساب مقطع التسليح الطولي"
+     },
+     {
+      "name": "points",
+      "value": "4"
+     }
+    ],
+    "voice_ar": "وَفِي ذَلِكَ التَّمْرِينِ مِنَ البَكَالُورْيَا، هَذَا الجُزْءُ يُسَاوِي أَرْبَعَ نِقَاطٍ.",
+    "voice_en": "In that Bac exercise, this part is worth four points.",
+    "caption_ar": "هذا الجزء: 4 نقاط",
+    "caption_en": "This part: 4 points",
+    "source_ids": [
+     "tm/out/3016/chapter_05/practice.json#p_r01"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3016/chapter_05/source.json#chapter.title",
+   "tm/brain/civ_ch05.json#skill_cards/T-CIV-05-01",
+   "tm/brain/misconceptions/tech.json#MC-TECH-1000",
+   "tm/brain/misconceptions/tech.json#MC-TECH-1001",
+   "tm/brain/misconceptions/tech.json#MC-TECH-1003",
+   "tm/out/3016/chapter_05/practice.json#p_r01"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Nu = 1.35 x 0.25 + 1.5 x 0.15 = 0.5625",
+    "lhs": "1.35*0.25 + 1.5*0.15",
+    "rhs": "0.5625",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.0001
+   },
+   {
+    "claim_en": "The wrong factors (1.5G + 1.35Q) are not equal to the right ones (1.35G + 1.5Q)",
+    "lhs": "1.5*G + 1.35*Q",
+    "rhs": "1.35*G + 1.5*Q",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "400 / 1.15 = 347.83",
+    "lhs": "400/1.15",
+    "rhs": "347.83",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005
+   },
+   {
+    "claim_en": "Using 400 as it is is wrong: it differs from 400/1.15",
+    "lhs": "400",
+    "rhs": "400/1.15",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0.005
+   },
+   {
+    "claim_en": "0.6 + 0.06 x 30 = 2.4",
+    "lhs": "0.6 + 0.06*30",
+    "rhs": "2.4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.0001
+   },
+   {
+    "claim_en": "90 sqrt(1.6 x 2.4) = 176.36",
+    "lhs": "90*sqrt(1.6*2.4)",
+    "rhs": "176.36",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005
+   }
+  ],
+  "not_sourced": [
+   "Reading the unit MPa aloud as 'ميغا باسكال' comes from general usage, not from the pack."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 1 bac_paper.exam_sheet.header 49 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 137,
+  "est_seconds": 60,
+  "declared_seconds": 68,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Nu = 1.35 x 0.25 + 1.5 x 0.15 = 0.5625",
+    "lhs": "1.35*0.25 + 1.5*0.15",
+    "rhs": "0.5625",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.0001,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.0001 (|diff| = 0)",
+     "lhs": "0.562500000000000",
+     "rhs": "0.562500000000000"
+    }
+   },
+   {
+    "claim_en": "The wrong factors (1.5G + 1.35Q) are not equal to the right ones (1.35G + 1.5Q)",
+    "lhs": "1.5*G + 1.35*Q",
+    "rhs": "1.35*G + 1.5*Q",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "1.5*G + 1.35*Q",
+     "rhs": "1.35*G + 1.5*Q"
+    }
+   },
+   {
+    "claim_en": "400 / 1.15 = 347.83",
+    "lhs": "400/1.15",
+    "rhs": "347.83",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.005 (|diff| = 0.00391)",
+     "lhs": "347.826086956522",
+     "rhs": "347.830000000000"
+    }
+   },
+   {
+    "claim_en": "Using 400 as it is is wrong: it differs from 400/1.15",
+    "lhs": "400",
+    "rhs": "400/1.15",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0.005,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.005 (|diff| = 52.2)",
+     "lhs": "400",
+     "rhs": "347.826086956522"
+    }
+   },
+   {
+    "claim_en": "0.6 + 0.06 x 30 = 2.4",
+    "lhs": "0.6 + 0.06*30",
+    "rhs": "2.4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.0001,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.0001 (|diff| = 0)",
+     "lhs": "2.40000000000000",
+     "rhs": "2.40000000000000"
+    }
+   },
+   {
+    "claim_en": "90 sqrt(1.6 x 2.4) = 176.36",
+    "lhs": "90*sqrt(1.6*2.4)",
+    "rhs": "176.36",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.005 (|diff| = 0.00326)",
+     "lhs": "176.363261480389",
+     "rhs": "176.360000000000"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 6746,
+  "output_tokens": 15167,
+  "output_tokens_details": {
+   "thinking_tokens": 10816
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.083233,
+ "batch_price": true
+}

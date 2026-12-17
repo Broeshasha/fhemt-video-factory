@@ -1,0 +1,330 @@
+{
+ "id": "MIST-3015-MC-MATH-169",
+ "job": {
+  "id": "MIST-3015-MC-MATH-169",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "tm/tm_ch05",
+  "module": "3015",
+  "chapter": "chapter_05",
+  "also_modules": [],
+  "misconception": "MC-MATH-169",
+  "quiz_options_using_it": 24,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع في نهاية qⁿ",
+   "en": "A common mistake with the limit of qⁿ"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.graph_draw",
+   "params": [
+    {
+     "name": "curve",
+     "value": "\\left(\\frac{2}{5}\\right)^{x}"
+    },
+    {
+     "name": "x_min",
+     "value": "0"
+    },
+    {
+     "name": "x_max",
+     "value": "8"
+    },
+    {
+     "name": "marks",
+     "value": "n → +∞"
+    },
+    {
+     "name": "accent",
+     "value": "تقترب من 0"
+    }
+   ],
+   "voice_ar": "مَاذَا يَحْدُثُ لِقُوَى عَدَدٍ بَيْنَ سَالِبِ وَاحِدٍ وَوَاحِدٍ؟",
+   "voice_en": "What happens to the powers of a number between minus one and one?",
+   "caption_ar": "ماذا يحدث لقوى عدد بين −1 و 1؟",
+   "caption_en": "What happens to powers of a number between −1 and 1?",
+   "source_ids": [
+    "tm/brain/tm_ch05.json#skill_cards/M-SEQ-06"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 4,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "خطأ كلاسيكي || نهاية qⁿ"
+     },
+     {
+      "name": "accent",
+      "value": "خطأ كلاسيكي"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "هٰذَا خَطَأٌ كَلَاسِيكِيٌّ فِي نِهَايَةِ قُوَى عَدَدٍ.",
+    "voice_en": "This is a classic mistake with the limit of powers of a number.",
+    "caption_ar": "خطأ كلاسيكي",
+    "caption_en": "A classic mistake",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-169"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "(2/5)ⁿ → 2/5"
+     },
+     {
+      "name": "right",
+      "value": "(2/5)ⁿ → 0"
+     },
+     {
+      "name": "cross_out",
+      "value": "→ 2/5"
+     },
+     {
+      "name": "fix",
+      "value": "→ 0"
+     }
+    ],
+    "voice_ar": "قَدْ نَظُنُّ أَنَّ النِّهَايَةَ تُسَاوِي العَدَدَ نَفْسَهُ. لَكِنَّ النِّهَايَةَ صِفْرٌ.",
+    "voice_en": "We may think the limit equals the number itself. But the limit is zero.",
+    "caption_ar": "النهاية صفر وليست العدد نفسه",
+    "caption_en": "The limit is zero, not the number itself",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-169"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "−1 < q < 1: 0 || q > 1: +∞"
+     },
+     {
+      "name": "accent",
+      "value": "−1 < q < 1: 0"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "نُحَدِّدُ مَوْضِعَ العَدَدِ أَوَّلًا. بَيْنَ سَالِبِ وَاحِدٍ وَوَاحِدٍ: صِفْرٌ. أَكْبَرُ مِنْ وَاحِدٍ: زَائِدُ مَا لَا نِهَايَةَ.",
+    "voice_en": "First we place the number. Between minus one and one: zero. Greater than one: plus infinity.",
+    "caption_ar": "حدد موضع q أولا",
+    "caption_en": "Place q first",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-06"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\lim_{n \\to +\\infty} \\left(4 - 3\\left(\\frac{2}{5}\\right)^{n}\\right)"
+     },
+     {
+      "name": "to",
+      "value": "4 - 3 \\times 0 = 4"
+     },
+     {
+      "name": "accent",
+      "value": "0"
+     }
+    ],
+    "voice_ar": "فِي المِثَالِ: اثْنَانِ عَلَى خَمْسَةٍ بَيْنَ سَالِبِ وَاحِدٍ وَوَاحِدٍ. إِذَنْ القُوَّةُ تَؤُولُ إِلَى صِفْرٍ، وَالنِّهَايَةُ أَرْبَعَةٌ.",
+    "voice_en": "In the example: two over five is between minus one and one. So the power tends to zero, and the limit is four.",
+    "caption_ar": "(2/5)ⁿ → 0 إذن النهاية 4",
+    "caption_en": "(2/5)ⁿ → 0, so the limit is 4",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-06"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 7,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَذَكَّرُوا: ضَعُوا العَدَدَ أَوَّلًا بِالنِّسْبَةِ إِلَى سَالِبِ وَاحِدٍ وَوَاحِدٍ. وَتَابِعُوا فْهِمْتْ لِلْمَزِيدِ.",
+   "voice_en": "Remember: first place the number with respect to minus one and one. And follow Fhemt for more.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": [
+    "tm/brain/tm_ch05.json#skill_cards/M-SEQ-06"
+   ]
+  },
+  "source_ids": [
+   "tm/out/3015/chapter_05/source.json#chapter.title",
+   "tm/brain/misconceptions/math.json#MC-MATH-169",
+   "tm/brain/tm_ch05.json#skill_cards/M-SEQ-06"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The limit of (2/5)^n as n tends to infinity is 0",
+    "lhs": "limit(Rational(2,5)**n, n, oo)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong claim: the limit of (2/5)^n is 2/5 (must be false)",
+    "lhs": "limit(Rational(2,5)**n, n, oo)",
+    "rhs": "Rational(2,5)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The limit of 4 - 3(2/5)^n as n tends to infinity is 4",
+    "lhs": "limit(4 - 3*Rational(2,5)**n, n, oo)",
+    "rhs": "4",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "4 - 3 x 0 = 4",
+    "lhs": "4 - 3*0",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 69,
+  "est_seconds": 30,
+  "declared_seconds": 35,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The limit of (2/5)^n as n tends to infinity is 0",
+    "lhs": "limit(Rational(2,5)**n, n, oo)",
+    "rhs": "0",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "The wrong claim: the limit of (2/5)^n is 2/5 (must be false)",
+    "lhs": "limit(Rational(2,5)**n, n, oo)",
+    "rhs": "Rational(2,5)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0.4)",
+     "lhs": "0",
+     "rhs": "2/5"
+    }
+   },
+   {
+    "claim_en": "The limit of 4 - 3(2/5)^n as n tends to infinity is 4",
+    "lhs": "limit(4 - 3*Rational(2,5)**n, n, oo)",
+    "rhs": "4",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4",
+     "rhs": "4"
+    }
+   },
+   {
+    "claim_en": "4 - 3 x 0 = 4",
+    "lhs": "4 - 3*0",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4",
+     "rhs": "4"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2428,
+  "output_tokens": 8946,
+  "output_tokens_details": {
+   "thinking_tokens": 6478
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.04781,
+ "batch_price": true,
+ "fails": []
+}

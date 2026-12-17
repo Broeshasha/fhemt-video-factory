@@ -1,0 +1,522 @@
+{
+ "id": "KEY-3004-M-INT-09",
+ "job": {
+  "id": "KEY-3004-M-INT-09",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch06",
+  "module": "3004",
+  "chapter": "chapter_06",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-INT-09",
+  "bac_count": 4,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "الدوال المعرَّفة بتكامل: المشتقة وقيمة البداية",
+   "en": "Functions defined by an integral: the derivative and the starting value"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "G(x)=\\int_a^x f(t)\\,dt"
+    },
+    {
+     "name": "to",
+     "value": "G'(x)=f(x)"
+    },
+    {
+     "name": "accent",
+     "value": "f(x)"
+    }
+   ],
+   "voice_ar": "مَا مُشْتَقَّةُ دَالَّةٍ مُعَرَّفَةٍ بِتَكَامُلٍ؟",
+   "voice_en": "What is the derivative of a function defined by an integral?",
+   "caption_ar": "مشتقة دالة معرّفة بتكامل",
+   "caption_en": "The derivative of a function defined by an integral",
+   "source_ids": [
+    "v2/brain/math_ch06.json#skill_cards/M-INT-09"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7.5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "G'(x) = f'(x) و G(a) = f(a)"
+     },
+     {
+      "name": "right",
+      "value": "G'(x) = f(x) و G(a) = 0"
+     },
+     {
+      "name": "cross_out",
+      "value": "G(a) = f(a)"
+     },
+     {
+      "name": "fix",
+      "value": "G(a) = 0"
+     }
+    ],
+    "voice_ar": "هُنَا فَخٌّ كَلَاسِيكِيٌّ: الظَّنُّ أَنَّ المُشْتَقَّةَ هِيَ إِفْ بْرِيم، وَأَنَّ القِيمَةَ عِنْدَ أَ هِيَ إِفْ أَ.",
+    "voice_en": "Here is a classic trap: thinking the derivative is f prime, and that the value at a is f of a.",
+    "caption_ar": "فخ كلاسيكي",
+    "caption_en": "A classic trap",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-201"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "G(a)=\\int_a^a f(t)\\,dt"
+     },
+     {
+      "name": "to",
+      "value": "G(a)=0"
+     },
+     {
+      "name": "accent",
+      "value": "0"
+     }
+    ],
+    "voice_ar": "الصَّحِيحُ: التَّكَامُلُ مِنْ أَ إِلَى أَ يُسَاوِي صِفْرًا، فَجِي عِنْدَ أَ تُسَاوِي صِفْرًا. وَمُشْتَقَّةُ جِي هِيَ إِفْ نَفْسُهَا.",
+    "voice_en": "The right way: the integral from a to a equals zero, so G at a equals zero. And the derivative of G is f itself.",
+    "caption_ar": "G(a) = 0 و G'(x) = f(x)",
+    "caption_en": "G(a) = 0 and G'(x) = f(x)",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-09",
+     "v2/brain/misconceptions/math.json#MC-MATH-201"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "مثال تطبيقي"
+     },
+     {
+      "name": "question",
+      "value": "Iₙ = ∫ₙ^{n+1} e^{−x}dx. احسب Iₙ وبيّن أن (Iₙ) هندسية."
+     }
+    ],
+    "voice_ar": "لِنُطَبِّقْ عَلَى مِثَالٍ: نَحْسُبُ إِي إِنْ، ثُمَّ نُبَيِّنُ أَنَّ المُتَتَالِيَةَ هَنْدَسِيَّةٌ.",
+    "voice_en": "Let's apply it to an example: we compute I n, then show that the sequence is geometric.",
+    "caption_ar": "مثال: احسب Iₙ",
+    "caption_en": "Example: compute I n",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-09"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "I_n = \\int_n^{n+1} e^{-x}dx"
+     },
+     {
+      "name": "to",
+      "value": "I_n = e^{-n} - e^{-n-1} = (e-1)e^{-n-1}"
+     },
+     {
+      "name": "accent",
+      "value": "(e-1)e^{-n-1}"
+     }
+    ],
+    "voice_ar": "الأَصْلِيَّةُ هِيَ سَالِبْ إِ أُسْ سَالِبْ إِكْس. نُعَوِّضُ الحَدَّيْنِ فَنَجِدُ: إِ نَاقِصْ وَاحِدْ، فِي إِ أُسْ سَالِبْ إِنْ نَاقِصْ وَاحِدْ.",
+    "voice_en": "The primitive is minus e to the minus x. We plug in the two bounds and find: (e minus one) times e to the minus n minus one.",
+    "caption_ar": "نعوّض الحدّين",
+    "caption_en": "Plug in the two bounds",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-09"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\frac{I_{n+1}}{I_n}=\\frac{(e-1)e^{-n-2}}{(e-1)e^{-n-1}}"
+     },
+     {
+      "name": "cancel",
+      "value": "(e-1)"
+     },
+     {
+      "name": "result",
+      "value": "e^{-1}"
+     }
+    ],
+    "voice_ar": "نَقْسِمُ الحَدَّ التَّالِيَ عَلَى السَّابِقِ. يَخْتَفِي العَامِلُ المُشْتَرَكُ، فَالأَسَاسُ وَاحِدٌ عَلَى إِ. المُتَتَالِيَةُ هَنْدَسِيَّةٌ.",
+    "voice_en": "We divide the next term by the previous one. The common factor disappears, so the ratio is one over e. The sequence is geometric.",
+    "caption_ar": "هندسية أساسها 1/e",
+    "caption_en": "Geometric with ratio 1/e",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-09"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2017 (دورة استثنائية) - علوم تجريبية - تمرين 4"
+     },
+     {
+      "name": "question",
+      "value": "ليكن n عددا طبيعيا و A(n) مساحة الحيّز المحدّد بالمنحنيين (C_f) و (γ) والمستقيمين x = −eⁿ و x = −e^{n+1}. احسب l = A(0) + A(1) + ⋯ + A(2016)"
+     }
+    ],
+    "voice_ar": "وَهَذَا سُؤَالٌ حَقِيقِيٌّ مِنْ بَكَالُورْيَا أَلْفَيْنِ وَسَبْعَةَ عَشَرَ: مَجْمُوعُ مِسَاحَاتٍ، كُلُّ وَاحِدَةٍ مِنْهَا ثَابِتَةٌ.",
+    "voice_en": "And this is a real question from the 2017 Baccalaureate: a sum of areas, each one of them constant.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "v2/out/3004/chapter_06/practice.json#p_10"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال II6"
+     },
+     {
+      "name": "points",
+      "value": "1"
+     }
+    ],
+    "voice_ar": "الحَلُّ: كُلُّ مِسَاحَةٍ تُسَاوِي إِ، وَعَدَدُ الحُدُودِ أَلْفَانِ وَسَبْعَةَ عَشَرَ، فَالنَّاتِجُ أَلْفَانِ وَسَبْعَةَ عَشَرَ فِي إِ.",
+    "voice_en": "The solution: each area equals e, and the number of terms is 2017, so the result is 2017 times e.",
+    "caption_ar": "l = 2017e",
+    "caption_en": "l = 2017e",
+    "source_ids": [
+     "v2/out/3004/chapter_06/practice.json#p_10"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "في فهرس أسئلة البكالوريا الحقيقية: 4 أسئلة منقطة بين 2016 و2026"
+     },
+     {
+      "name": "circle",
+      "value": "4 أسئلة منقطة"
+     }
+    ],
+    "voice_ar": "فِي فَهْرَسِنَا لِأَسْئِلَةِ البَكَالُورْيَا الحَقِيقِيَّةِ، أَرْبَعَةُ أَسْئِلَةٍ مُنَقَّطَةٍ تَسْتَعْمِلُ هَذِهِ المَهَارَةَ، بَيْنَ أَلْفَيْنِ وَسِتَّةَ عَشَرَ وَأَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ.",
+    "voice_en": "In our index of real bac papers, four scored questions use this skill, between 2016 and 2026.",
+    "caption_ar": "4 أسئلة منقطة، 2016-2026",
+    "caption_en": "4 scored questions, 2016-2026",
+    "source_ids": [
+     "v2/brain/math/bac_steps.json#3004/count/M-INT-09"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة في فهمت"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_06/source.json#chapter.title",
+   "v2/brain/math_ch06.json#skill_cards/M-INT-09",
+   "v2/brain/misconceptions/math.json#MC-MATH-201",
+   "v2/brain/math/bac_steps.json#3004/count/M-INT-09",
+   "v2/out/3004/chapter_06/practice.json#p_10"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Illustration with f(t)=e^{-t}: the derivative of G(x)=e^{-a}-e^{-x} equals f(x)=e^{-x}",
+    "lhs": "diff(exp(-a)-exp(-x), x)",
+    "rhs": "exp(-x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version: the derivative of G is NOT f' (illustration with f(t)=e^{-t})",
+    "lhs": "diff(exp(-a)-exp(-x), x)",
+    "rhs": "diff(exp(-x), x)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "G(a) = 0 for G(x)=e^{-a}-e^{-x}",
+    "lhs": "exp(-a)-exp(-a)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version: G(a) = f(a) is false (illustration with f(t)=e^{-t})",
+    "lhs": "exp(-a)-exp(-a)",
+    "rhs": "exp(-a)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "e^{-n} - e^{-n-1} = (e-1)e^{-n-1}",
+    "lhs": "exp(-n)-exp(-n-1)",
+    "rhs": "(E-1)*exp(-n-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "I_{n+1}/I_n = e^{-1}",
+    "lhs": "((E-1)*exp(-(n+1)-1))/((E-1)*exp(-n-1))",
+    "rhs": "exp(-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "A(n) = -e(n-(n+1)) = e",
+    "lhs": "-E*(n-(n+1))",
+    "rhs": "E",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The sum A(0)+...+A(2016) has 2017 terms",
+    "lhs": "2016-0+1",
+    "rhs": "2017",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "2017 terms each equal to e give 2017e",
+    "lhs": "2017*E",
+    "rhs": "E*(2016-0+1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The 2017 bac question is shown as a real bac item from the pack; we do not claim it is one of the 4 counted questions."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 6 bac_paper.exam_sheet.header 57 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 139,
+  "est_seconds": 60,
+  "declared_seconds": 65,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Illustration with f(t)=e^{-t}: the derivative of G(x)=e^{-a}-e^{-x} equals f(x)=e^{-x}",
+    "lhs": "diff(exp(-a)-exp(-x), x)",
+    "rhs": "exp(-x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "exp(-x)",
+     "rhs": "exp(-x)"
+    }
+   },
+   {
+    "claim_en": "Wrong version: the derivative of G is NOT f' (illustration with f(t)=e^{-t})",
+    "lhs": "diff(exp(-a)-exp(-x), x)",
+    "rhs": "diff(exp(-x), x)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "exp(-x)",
+     "rhs": "-exp(-x)"
+    }
+   },
+   {
+    "claim_en": "G(a) = 0 for G(x)=e^{-a}-e^{-x}",
+    "lhs": "exp(-a)-exp(-a)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "Wrong version: G(a) = f(a) is false (illustration with f(t)=e^{-t})",
+    "lhs": "exp(-a)-exp(-a)",
+    "rhs": "exp(-a)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "0",
+     "rhs": "exp(-a)"
+    }
+   },
+   {
+    "claim_en": "e^{-n} - e^{-n-1} = (e-1)e^{-n-1}",
+    "lhs": "exp(-n)-exp(-n-1)",
+    "rhs": "(E-1)*exp(-n-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-exp(-n - 1) + exp(-n)",
+     "rhs": "(-1 + E)*exp(-n - 1)"
+    }
+   },
+   {
+    "claim_en": "I_{n+1}/I_n = e^{-1}",
+    "lhs": "((E-1)*exp(-(n+1)-1))/((E-1)*exp(-n-1))",
+    "rhs": "exp(-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "exp(-n - 2)*exp(n + 1)",
+     "rhs": "exp(-1)"
+    }
+   },
+   {
+    "claim_en": "A(n) = -e(n-(n+1)) = e",
+    "lhs": "-E*(n-(n+1))",
+    "rhs": "E",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "E",
+     "rhs": "E"
+    }
+   },
+   {
+    "claim_en": "The sum A(0)+...+A(2016) has 2017 terms",
+    "lhs": "2016-0+1",
+    "rhs": "2017",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2017",
+     "rhs": "2017"
+    }
+   },
+   {
+    "claim_en": "2017 terms each equal to e give 2017e",
+    "lhs": "2017*E",
+    "rhs": "E*(2016-0+1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2017*E",
+     "rhs": "2017*E"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3689,
+  "output_tokens": 16401,
+  "output_tokens_details": {
+   "thinking_tokens": 11771
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.086346,
+ "batch_price": true
+}

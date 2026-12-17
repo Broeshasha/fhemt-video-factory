@@ -1,0 +1,397 @@
+{
+ "id": "MIST-3015-MC-MATH-057",
+ "job": {
+  "id": "MIST-3015-MC-MATH-057",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "tm/tm_ch02",
+  "module": "3015",
+  "chapter": "chapter_02",
+  "also_modules": [],
+  "misconception": "MC-MATH-057",
+  "quiz_options_using_it": 7,
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: شكل حل المعادلة y′ = ay + b",
+   "en": "Common mistake: the form of the solution of y′ = ay + b"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "خطأ: $C\\cdot e^{6x} + 2$"
+    },
+    {
+     "name": "right",
+     "value": "صواب: $C\\cdot e^{2x} - 3$"
+    },
+    {
+     "name": "cross_out",
+     "value": "$C\\cdot e^{6x} + 2$"
+    },
+    {
+     "name": "fix",
+     "value": "$C\\cdot e^{2x} - 3$"
+    }
+   ],
+   "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ فِي شَكْلِ حَلِّ المُعَادَلَةِ التَّفَاضُلِيَّةِ.",
+   "voice_en": "A classic trap in the form of the solution of a differential equation.",
+   "caption_ar": "فخ كلاسيكي في شكل الحل",
+   "caption_en": "A classic trap in the form of the solution",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-057",
+    "tm/out/3015/chapter_02/extras.json#q_032"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 4,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "a || معامل y || وليس b"
+     },
+     {
+      "name": "accent",
+      "value": "a"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "اِنْتَبِهُوا: العَدَدُ أَ هُوَ مُعَامِلُ إِيغْرِيك، وَلَيْسَ العَدَدَ الثَّابِتَ.",
+    "voice_en": "Watch out: the number a is the coefficient of y, not the constant number.",
+    "caption_ar": "a هو معامل y",
+    "caption_en": "a is the coefficient of y",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-057",
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-14"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "y' = 2y + 6"
+     },
+     {
+      "name": "to",
+      "value": "y = C\\cdot e^{2x} - 3"
+     },
+     {
+      "name": "accent",
+      "value": "-\\frac{6}{2}"
+     }
+    ],
+    "voice_ar": "لِنَحُلَّ إِيغْرِيك بْرِيم يُسَاوِي اِثْنَان إِيغْرِيك زَائِد سِتَّة. هُنَا أَ يُسَاوِي اِثْنَيْنِ، وَالحَلُّ الثَّابِتُ نَاقِص ثَلَاثَة.",
+    "voice_en": "Let's solve y′ = 2y + 6. Here a = 2, and the constant solution is −3.",
+    "caption_ar": "هنا a = 2 والحل الثابت −3",
+    "caption_en": "Here a = 2 and the constant solution is −3",
+    "source_ids": [
+     "tm/out/3015/chapter_02/extras.json#q_032",
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-14"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "الأس هو $b$: $e^{6x}$"
+     },
+     {
+      "name": "right",
+      "value": "الأس هو $a$: $e^{2x}$"
+     },
+     {
+      "name": "cross_out",
+      "value": "$e^{6x}$"
+     },
+     {
+      "name": "fix",
+      "value": "$e^{2x}$"
+     }
+    ],
+    "voice_ar": "الخَطَأُ أَنْ نَجْعَلَ الأُسَّ سِتَّة، أَيْ بِي. الأُسُّ الصَّحِيحُ هُوَ اِثْنَان، أَيْ أَ.",
+    "voice_en": "The mistake is making the exponent six, that is b. The right exponent is two, that is a.",
+    "caption_ar": "الأس يأخذ a وليس b",
+    "caption_en": "The exponent uses a, not b",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-057",
+     "tm/out/3015/chapter_02/extras.json#q_032"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "C + 2 = 5"
+     },
+     {
+      "name": "term",
+      "value": "2"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "C = 3"
+     }
+    ],
+    "voice_ar": "فِي مِثَالِ الدَّرْسِ: سِي زَائِد اِثْنَان يُسَاوِي خَمْسَة، إِذَنْ سِي يُسَاوِي ثَلَاثَة.",
+    "voice_en": "In the lesson example: C + 2 = 5, so C = 3.",
+    "caption_ar": "y(0) = 5 يعطي C = 3",
+    "caption_en": "y(0) = 5 gives C = 3",
+    "source_ids": [
+     "tm/brain/tm_ch02.json#skill_cards/M-EXP-14"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت لمزيد من الدروس"
+    }
+   ],
+   "voice_ar": "تَدَرَّبُوا أَكْثَرَ مَعَ فْهِمْتْ، وَتَابِعُونَا.",
+   "voice_en": "Practise more with Fhemt, and follow us.",
+   "caption_ar": "تابعونا",
+   "caption_en": "Follow us",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/misconceptions/math.json#MC-MATH-057",
+   "tm/brain/tm_ch02.json#skill_cards/M-EXP-14",
+   "tm/out/3015/chapter_02/extras.json#q_032"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The constant solution of y' = 2y + 6 is -b/a = -6/2 = -3",
+    "lhs": "-Rational(6,2)",
+    "rhs": "-3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "y = C e^(2x) - 3 solves y' = 2y + 6",
+    "lhs": "diff(C*exp(2*x) - 3, x)",
+    "rhs": "2*(C*exp(2*x) - 3) + 6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong form y = C e^(6x) + 2 does NOT solve y' = 2y + 6",
+    "lhs": "diff(C*exp(6*x) + 2, x)",
+    "rhs": "2*(C*exp(6*x) + 2) + 6",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "For y' = 2y - 4, the constant solution is -b/a = -(-4)/2 = 2",
+    "lhs": "-Rational(-4,2)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "y = 3e^(2x) + 2 solves y' = 2y - 4",
+    "lhs": "diff(3*exp(2*x) + 2, x)",
+    "rhs": "2*(3*exp(2*x) + 2) - 4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "y(0) = 3e^0 + 2 = 5",
+    "lhs": "3*exp(0) + 2",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "From C + 2 = 5 we get C = 3",
+    "lhs": "5 - 2",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 62,
+  "est_seconds": 27,
+  "declared_seconds": 34,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The constant solution of y' = 2y + 6 is -b/a = -6/2 = -3",
+    "lhs": "-Rational(6,2)",
+    "rhs": "-3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-3",
+     "rhs": "-3"
+    }
+   },
+   {
+    "claim_en": "y = C e^(2x) - 3 solves y' = 2y + 6",
+    "lhs": "diff(C*exp(2*x) - 3, x)",
+    "rhs": "2*(C*exp(2*x) - 3) + 6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*C*exp(2*x)",
+     "rhs": "2*C*exp(2*x)"
+    }
+   },
+   {
+    "claim_en": "The wrong form y = C e^(6x) + 2 does NOT solve y' = 2y + 6",
+    "lhs": "diff(C*exp(6*x) + 2, x)",
+    "rhs": "2*(C*exp(6*x) + 2) + 6",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "6*C*exp(6*x)",
+     "rhs": "2*C*exp(6*x) + 10"
+    }
+   },
+   {
+    "claim_en": "For y' = 2y - 4, the constant solution is -b/a = -(-4)/2 = 2",
+    "lhs": "-Rational(-4,2)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "y = 3e^(2x) + 2 solves y' = 2y - 4",
+    "lhs": "diff(3*exp(2*x) + 2, x)",
+    "rhs": "2*(3*exp(2*x) + 2) - 4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "6*exp(2*x)",
+     "rhs": "6*exp(2*x)"
+    }
+   },
+   {
+    "claim_en": "y(0) = 3e^0 + 2 = 5",
+    "lhs": "3*exp(0) + 2",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5",
+     "rhs": "5"
+    }
+   },
+   {
+    "claim_en": "From C + 2 = 5 we get C = 3",
+    "lhs": "5 - 2",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3",
+     "rhs": "3"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2915,
+  "output_tokens": 7143,
+  "output_tokens_details": {
+   "thinking_tokens": 4449
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.039282,
+ "batch_price": true
+}

@@ -1,0 +1,462 @@
+{
+ "id": "MIST-3004-MC-MATH-033",
+ "job": {
+  "id": "MIST-3004-MC-MATH-033",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "v2/math_ch02",
+  "module": "3004",
+  "chapter": "chapter_02",
+  "also_modules": [
+   "3014"
+  ],
+  "misconception": "MC-MATH-033",
+  "quiz_options_using_it": 12,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: ln 1 و ln e",
+   "en": "Common mistake: ln 1 and ln e"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\ln 1 = 1"
+    },
+    {
+     "name": "to",
+     "value": "\\ln 1 = 0"
+    },
+    {
+     "name": "accent",
+     "value": "0"
+    }
+   ],
+   "voice_ar": "كَمْ يُسَاوِي لُوغَارِيتْم وَاحِدٍ؟ لِنَرَ فَخًّا كَلَاسِيكِيًّا.",
+   "voice_en": "What does the logarithm of one equal? Let's look at a classic trap.",
+   "caption_ar": "كم يساوي ln 1؟",
+   "caption_en": "What does ln 1 equal?",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-033"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "ln 1 = 1 أو ln e = 0"
+     },
+     {
+      "name": "right",
+      "value": "ln 1 = 0 و ln e = 1"
+     },
+     {
+      "name": "cross_out",
+      "value": "ln 1 = 1"
+     },
+     {
+      "name": "fix",
+      "value": "ln 1 = 0"
+     }
+    ],
+    "voice_ar": "هَذَا خَطَأٌ: لُوغَارِيتْم وَاحِدٍ يُسَاوِي وَاحِدًا، أَوْ لُوغَارِيتْم إِ يُسَاوِي صِفْرًا.",
+    "voice_en": "This is wrong: the logarithm of one equals one, or the logarithm of e equals zero.",
+    "caption_ar": "خلط القيم الأساسية",
+    "caption_en": "Mixing up the basic values",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-033"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "e⁰ = 1 || e¹ = e"
+     },
+     {
+      "name": "accent",
+      "value": "e⁰ = 1"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "السَّبَبُ: إِ أُسْ صِفْرٍ يُسَاوِي وَاحِدًا، وَإِ أُسْ وَاحِدٍ يُسَاوِي إِ.",
+    "voice_en": "The reason: e to the power zero equals one, and e to the power one equals e.",
+    "caption_ar": "لأن e⁰ = 1 و e¹ = e",
+    "caption_en": "Because e⁰ = 1 and e¹ = e",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-033",
+     "v2/out/3004/chapter_02/extras.json#q_e07"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\ln e = 0"
+     },
+     {
+      "name": "to",
+      "value": "\\ln e = 1"
+     },
+     {
+      "name": "accent",
+      "value": "1"
+     }
+    ],
+    "voice_ar": "الصَّحِيحُ: لُوغَارِيتْم وَاحِدٍ يُسَاوِي صِفْرًا، وَلُوغَارِيتْم إِ يُسَاوِي وَاحِدًا.",
+    "voice_en": "The correct version: the logarithm of one equals zero, and the logarithm of e equals one.",
+    "caption_ar": "ln 1 = 0 و ln e = 1",
+    "caption_en": "ln 1 = 0 and ln e = 1",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-033"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "A = 5 + 3 - \\ln 1"
+     },
+     {
+      "name": "term",
+      "value": "\\ln 1"
+     },
+     {
+      "name": "direction",
+      "value": "down"
+     },
+     {
+      "name": "result",
+      "value": "A = 5 + 3 - 0 = 8"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: أَ يُسَاوِي إِ أُسْ لُوغَارِيتْم خَمْسَةٍ، زَائِدٌ لُوغَارِيتْم إِ أُسْ ثَلَاثَةٍ، نَاقِصٌ لُوغَارِيتْم وَاحِدٍ. النَّاتِجُ ثَمَانِيَةٌ.",
+    "voice_en": "Example: A equals e to the power ln 5, plus ln of e cubed, minus ln 1. The result is eight.",
+    "caption_ar": "مثال: A = 8",
+    "caption_en": "Example: A = 8",
+    "source_ids": [
+     "v2/brain/math_ch02.json#skill_cards/M-EXP-08"
+    ]
+   },
+   {
+    "seconds": 4,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "ln 1 = 0 || ln e = 1"
+     },
+     {
+      "name": "accent",
+      "value": "ln 1 = 0"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: لُوغَارِيتْم وَاحِدٍ صِفْرٌ، وَلُوغَارِيتْم إِ وَاحِدٌ.",
+    "voice_en": "Remember: the logarithm of one is zero, and the logarithm of e is one.",
+    "caption_ar": "تذكروا القيمتين",
+    "caption_en": "Remember the two values",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-033"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِلْمَزِيدِ مِنَ الأَخْطَاءِ الشَّائِعَةِ.",
+   "voice_en": "Follow Fhemt for more common mistakes.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/brain/misconceptions/math.json#MC-MATH-033",
+   "v2/brain/math_ch02.json#skill_cards/M-EXP-08",
+   "v2/out/3004/chapter_02/extras.json#q_e07"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "ln 1 = 0",
+    "lhs": "log(1)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "ln e = 1",
+    "lhs": "log(E)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong claim ln 1 = 1 is false",
+    "lhs": "log(1)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong claim ln e = 0 is false",
+    "lhs": "log(E)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "e^0 = 1",
+    "lhs": "exp(0)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "e^1 = e",
+    "lhs": "exp(1)",
+    "rhs": "E",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "e^(ln 5) = 5",
+    "lhs": "exp(log(5))",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "ln(e^3) = 3",
+    "lhs": "log(exp(3))",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "A = e^(ln 5) + ln(e^3) - ln 1 = 8",
+    "lhs": "exp(log(5)) + log(exp(3)) - log(1)",
+    "rhs": "8",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 68,
+  "est_seconds": 30,
+  "declared_seconds": 36,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "ln 1 = 0",
+    "lhs": "log(1)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "ln e = 1",
+    "lhs": "log(E)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "The wrong claim ln 1 = 1 is false",
+    "lhs": "log(1)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 1)",
+     "lhs": "0",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "The wrong claim ln e = 0 is false",
+    "lhs": "log(E)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 1)",
+     "lhs": "1",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "e^0 = 1",
+    "lhs": "exp(0)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "e^1 = e",
+    "lhs": "exp(1)",
+    "rhs": "E",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "E",
+     "rhs": "E"
+    }
+   },
+   {
+    "claim_en": "e^(ln 5) = 5",
+    "lhs": "exp(log(5))",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5",
+     "rhs": "5"
+    }
+   },
+   {
+    "claim_en": "ln(e^3) = 3",
+    "lhs": "log(exp(3))",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3",
+     "rhs": "3"
+    }
+   },
+   {
+    "claim_en": "A = e^(ln 5) + ln(e^3) - ln 1 = 8",
+    "lhs": "exp(log(5)) + log(exp(3)) - log(1)",
+    "rhs": "8",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "8",
+     "rhs": "8"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3066,
+  "output_tokens": 6417,
+  "output_tokens_details": {
+   "thinking_tokens": 3625
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.035803,
+ "batch_price": true,
+ "fails": []
+}

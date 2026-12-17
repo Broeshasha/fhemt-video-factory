@@ -1,0 +1,489 @@
+{
+ "id": "KEY-3002-P-OSC-02",
+ "job": {
+  "id": "KEY-3002-P-OSC-02",
+  "kind": "key_idea",
+  "subject": "phy",
+  "batch": "v2/phy_ch04",
+  "module": "3002",
+  "chapter": "chapter_04",
+  "also_modules": [
+   "3012"
+  ],
+  "skill": "P-OSC-02",
+  "bac_count": 4,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "notebook"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "الدور والتواتر الذاتيان",
+   "en": "Natural period and frequency"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "notebook"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "T_0 = 2\\pi\\sqrt{\\frac{k}{m}}"
+    },
+    {
+     "name": "to",
+     "value": "T_0 = 2\\pi\\sqrt{\\frac{m}{k}}"
+    },
+    {
+     "name": "accent",
+     "value": "\\frac{m}{k}"
+    }
+   ],
+   "voice_ar": "أَيْنَ تَقَعُ الكُتْلَةُ فِي قَانُونِ الدَّوْرِ؟",
+   "voice_en": "Where does the mass sit in the period formula?",
+   "caption_ar": "أين الكتلة؟",
+   "caption_en": "Where is the mass?",
+   "source_ids": [
+    "v2/brain/phy_ch04.json#skill_cards/P-OSC-02",
+    "v2/brain/misconceptions/phy.json#MC-PHY-127"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 9,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "الدور الذاتي || T0 = 2π√(m/k) || f0 = 1/T0"
+     }
+    ],
+    "voice_ar": "لِنَتَذَكَّرْ. الدَّوْرُ الذَّاتِيُّ: تِي صِفْرٌ يُسَاوِي اثْنَيْنِ بِي جَذْرُ إِمْ عَلَى كَا. وَالتَّوَاتُرُ: إِفْ صِفْرٌ يُسَاوِي وَاحِدًا عَلَى تِي صِفْرٍ.",
+    "voice_en": "Let's recall. The natural period: T0 = 2π√(m/k). And the frequency: f0 = 1/T0.",
+    "caption_ar": "قانون الدور والتواتر",
+    "caption_en": "The period and frequency laws",
+    "source_ids": [
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "T0 = 2π√(k/m)"
+     },
+     {
+      "name": "right",
+      "value": "T0 = 2π√(m/k)"
+     },
+     {
+      "name": "cross_out",
+      "value": "√(k/m)"
+     },
+     {
+      "name": "fix",
+      "value": "√(m/k)"
+     }
+    ],
+    "voice_ar": "خَطَأٌ شَائِعٌ: قَلْبُ النِّسْبَةِ. لَاحِظُوا مَوْضِعَ إِمْ وَكَا. فِي قَانُونِ الدَّوْرِ، الكُتْلَةُ فِي البَسْطِ.",
+    "voice_en": "A common mistake: inverting the ratio. Notice where m and k sit. In the period formula, the mass is on top.",
+    "caption_ar": "الكتلة في البسط",
+    "caption_en": "Mass on top",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-127"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "notebook.highlighter",
+    "params": [
+     {
+      "name": "text",
+      "value": "جسم كتلته 400 g ونابض k = 40 N/m"
+     },
+     {
+      "name": "highlight",
+      "value": "400 g"
+     }
+    ],
+    "voice_ar": "جِسْمٌ كُتْلَتُهُ أَرْبَعُمِائَةِ غْرَامٍ، مَرْبُوطٌ بِنَابِضٍ ثَابِتُهُ أَرْبَعُونَ نُيُوتِنْ عَلَى مِتْرٍ. نَحْسُبُ الدَّوْرَ وَالتَّوَاتُرَ.",
+    "voice_en": "A body of mass 400 g is attached to a spring with k = 40 N/m. Let's compute the period and the frequency.",
+    "caption_ar": "مثال: نابض وجسم",
+    "caption_en": "Example: spring and body",
+    "source_ids": [
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-02"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "m = 400\\,g"
+     },
+     {
+      "name": "to",
+      "value": "m = 0{,}4\\,kg"
+     },
+     {
+      "name": "accent",
+      "value": "0{,}4\\,kg"
+     }
+    ],
+    "voice_ar": "أَوَّلًا: نُحَوِّلُ الغْرَامَ إِلَى كِيلُوغْرَامٍ. الكُتْلَةُ تُصْبِحُ صِفْرًا فَاصِل أَرْبَعَةً كِيلُوغْرَامٍ.",
+    "voice_en": "First: convert grams to kilograms. The mass becomes 0.4 kg.",
+    "caption_ar": "نحوّل إلى كيلوغرام",
+    "caption_en": "Convert to kilograms",
+    "source_ids": [
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-02"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "T_0 = 2\\pi\\sqrt{\\frac{0{,}4}{40}}"
+     },
+     {
+      "name": "term",
+      "value": "\\sqrt{\\frac{0{,}4}{40}}"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "T_0 = 2\\pi \\times 0{,}1 \\approx 0{,}628\\,s"
+     }
+    ],
+    "voice_ar": "نُعَوِّضُ: الجَذْرُ يُسَاوِي صِفْرًا فَاصِل وَاحِدًا. إِذَنِ الدَّوْرُ نَحْوُ صِفْرٍ فَاصِل سِتِّمِائَةٍ وَثَمَانِيَةٍ وَعِشْرِينَ ثَانِيَةً.",
+    "voice_en": "We substitute: the root equals 0.1. So the period is about 0.628 s.",
+    "caption_ar": "حساب الدور",
+    "caption_en": "Computing the period",
+    "source_ids": [
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-02"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f_0 = \\frac{1}{T_0}"
+     },
+     {
+      "name": "to",
+      "value": "f_0 \\approx 1{,}59\\,Hz"
+     },
+     {
+      "name": "accent",
+      "value": "1{,}59\\,Hz"
+     }
+    ],
+    "voice_ar": "وَالتَّوَاتُرُ مَقْلُوبُ الدَّوْرِ: نَحْوُ وَاحِدٍ فَاصِل تِسْعَةٍ وَخَمْسِينَ هِرْتْز.",
+    "voice_en": "The frequency is the inverse of the period: about 1.59 Hz.",
+    "caption_ar": "التواتر مقلوب الدور",
+    "caption_en": "Frequency is the inverse of the period",
+    "source_ids": [
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-02"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "كتلة × 4 ⇒ دور × 4"
+     },
+     {
+      "name": "right",
+      "value": "كتلة × 4 ⇒ دور × 2"
+     },
+     {
+      "name": "cross_out",
+      "value": "دور × 4"
+     },
+     {
+      "name": "fix",
+      "value": "دور × 2"
+     }
+    ],
+    "voice_ar": "وَاحْذَرُوا نِسْيَانَ الجَذْرِ. إِذَا ضُرِبَتِ الكُتْلَةُ فِي أَرْبَعَةٍ، يُضْرَبُ الدَّوْرُ فِي اثْنَيْنِ. لِأَنَّ الدَّوْرَ يَتَنَاسَبُ مَعَ جَذْرِ الكُتْلَةِ.",
+    "voice_en": "Watch out for forgetting the root. If the mass is multiplied by 4, the period is multiplied by 2. Because the period is proportional to the square root of the mass.",
+    "caption_ar": "لا تنسوا الجذر",
+    "caption_en": "Don't forget the root",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-128"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "حوّلوا الغرام إلى كيلوغرام قبل الحساب"
+     },
+     {
+      "name": "color",
+      "value": "amber"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: حَوِّلُوا الغْرَامَ إِلَى كِيلُوغْرَامٍ قَبْلَ الحِسَابِ.",
+    "voice_en": "Remember: convert grams to kilograms before computing.",
+    "caption_ar": "غرام ← كيلوغرام أولا",
+    "caption_en": "Grams to kilograms first",
+    "source_ids": [
+     "v2/brain/phy_ch04.json#skill_cards/P-OSC-02"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/brain/phy_ch04.json#skill_cards/P-OSC-02",
+   "v2/brain/misconceptions/phy.json#MC-PHY-127",
+   "v2/brain/misconceptions/phy.json#MC-PHY-128"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "400 g equals 0.4 kg",
+    "lhs": "400*Rational(1,1000)",
+    "rhs": "Rational(4,10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "sqrt(0.4/40) = 0.1",
+    "lhs": "sqrt(Rational(4,10)/40)",
+    "rhs": "Rational(1,10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "T0 = 2*pi*sqrt(0.4/40) is about 0.628 s",
+    "lhs": "2*pi*sqrt(Rational(4,10)/40)",
+    "rhs": "Float(0.628)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.001
+   },
+   {
+    "claim_en": "f0 = 1/T0 is about 1.59 Hz",
+    "lhs": "1/(2*pi*Rational(1,10))",
+    "rhs": "Float(1.59)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005
+   },
+   {
+    "claim_en": "Mass x 4 gives period x 2",
+    "lhs": "2*pi*sqrt(4*m/k)",
+    "rhs": "2*(2*pi*sqrt(m/k))",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong claim: mass x 4 gives period x 4 is false",
+    "lhs": "2*pi*sqrt(4*m/k)",
+    "rhs": "4*(2*pi*sqrt(m/k))",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version with the ratio inverted, sqrt(k/m), is not sqrt(m/k)",
+    "lhs": "sqrt(k/m)",
+    "rhs": "sqrt(m/k)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": false,
+  "fails": [
+   "numbers: scene 5 math_motion.term_slide.result 628 is not in the source pack",
+   "numbers: scene 6 math_motion.equation_morph.to 59 is not in the source pack",
+   "numbers: scene 6 math_motion.equation_morph.accent 59 is not in the source pack"
+  ],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 121,
+  "est_seconds": 53,
+  "declared_seconds": 70,
+  "styles_used": [
+   "math_motion",
+   "notebook",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "400 g equals 0.4 kg",
+    "lhs": "400*Rational(1,1000)",
+    "rhs": "Rational(4,10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2/5",
+     "rhs": "2/5"
+    }
+   },
+   {
+    "claim_en": "sqrt(0.4/40) = 0.1",
+    "lhs": "sqrt(Rational(4,10)/40)",
+    "rhs": "Rational(1,10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/10",
+     "rhs": "1/10"
+    }
+   },
+   {
+    "claim_en": "T0 = 2*pi*sqrt(0.4/40) is about 0.628 s",
+    "lhs": "2*pi*sqrt(Rational(4,10)/40)",
+    "rhs": "Float(0.628)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.001,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.001 (|diff| = 0.000319)",
+     "lhs": "pi/5",
+     "rhs": "0.628000000000000"
+    }
+   },
+   {
+    "claim_en": "f0 = 1/T0 is about 1.59 Hz",
+    "lhs": "1/(2*pi*Rational(1,10))",
+    "rhs": "Float(1.59)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.005 (|diff| = 0.00155)",
+     "lhs": "5/pi",
+     "rhs": "1.59000000000000"
+    }
+   },
+   {
+    "claim_en": "Mass x 4 gives period x 2",
+    "lhs": "2*pi*sqrt(4*m/k)",
+    "rhs": "2*(2*pi*sqrt(m/k))",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4*pi*sqrt(m)/sqrt(k)",
+     "rhs": "4*pi*sqrt(m)/sqrt(k)"
+    }
+   },
+   {
+    "claim_en": "Wrong claim: mass x 4 gives period x 4 is false",
+    "lhs": "2*pi*sqrt(4*m/k)",
+    "rhs": "4*(2*pi*sqrt(m/k))",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "4*pi*sqrt(m)/sqrt(k)",
+     "rhs": "8*pi*sqrt(m)/sqrt(k)"
+    }
+   },
+   {
+    "claim_en": "Wrong version with the ratio inverted, sqrt(k/m), is not sqrt(m/k)",
+    "lhs": "sqrt(k/m)",
+    "rhs": "sqrt(m/k)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "sqrt(k)/sqrt(m)",
+     "rhs": "sqrt(m)/sqrt(k)"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3430,
+  "output_tokens": 11003,
+  "output_tokens_details": {
+   "thinking_tokens": 6934
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.059097,
+ "batch_price": true,
+ "fails": [
+  "numbers: scene 5 math_motion.term_slide.result 628 is not in the source pack",
+  "numbers: scene 6 math_motion.equation_morph.to 59 is not in the source pack",
+  "numbers: scene 6 math_motion.equation_morph.accent 59 is not in the source pack"
+ ]
+}

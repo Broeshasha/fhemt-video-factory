@@ -1,0 +1,584 @@
+{
+ "id": "KEY-3015-M-SPC-07",
+ "job": {
+  "id": "KEY-3015-M-SPC-07",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch12",
+  "module": "3015",
+  "chapter": "chapter_12",
+  "also_modules": [],
+  "skill": "M-SPC-07",
+  "bac_count": 1,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "التمثيل الوسيطي لمستقيم في الفضاء",
+   "en": "Parametric representation of a line in space"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 3.5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "x = x_A + at"
+    },
+    {
+     "name": "to",
+     "value": "x = x_A + at \\ ,\\ y = y_A + bt \\ ,\\ z = z_A + ct"
+    },
+    {
+     "name": "accent",
+     "value": "t"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَكْتُبُ مُسْتَقِيمًا فِي الفَضَاءِ بِثَلَاثِ مُعَادَلَاتٍ؟",
+   "voice_en": "How do we write a line in space with three equations?",
+   "caption_ar": "مستقيم في الفضاء: ثلاث معادلات",
+   "caption_en": "A line in space: three equations",
+   "source_ids": [
+    "tm/brain/tm_ch12.json#skill_cards/M-SPC-07"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 3.5,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3015/chapter_12/svg/fig_07_line_param.svg"
+     },
+     {
+      "name": "labels",
+      "value": "النقطة A || شعاع التوجيه || المستقيم"
+     },
+     {
+      "name": "accent_label",
+      "value": "شعاع التوجيه"
+     }
+    ],
+    "voice_ar": "لِنَعْرِفَ مُسْتَقِيمًا، نَحْتَاجُ نُقْطَةً مِنْهُ وَشُعَاعَ تَوْجِيهٍ.",
+    "voice_en": "To define a line, we need a point on it and a direction vector.",
+    "caption_ar": "نقطة وشعاع توجيه",
+    "caption_en": "A point and a direction vector",
+    "source_ids": [
+     "tm/brain/tm_ch12.json#skill_cards/M-SPC-07"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "x = x_A + at \\ ,\\ y = y_A + bt \\ ,\\ z = z_A + ct"
+     },
+     {
+      "name": "to",
+      "value": "\\overrightarrow{u}(a ; b ; c)"
+     },
+     {
+      "name": "accent",
+      "value": "a ; b ; c"
+     }
+    ],
+    "voice_ar": "هَكَذَا نَكْتُبُ المُسْتَقِيمَ: ثَلَاثُ مُعَادَلَاتٍ بِالوَسِيطِ تِي. المُعَامِلَاتُ أَمَامَ تِي تُعْطِي شُعَاعَ التَّوْجِيهِ، وَالحُدُودُ الثَّابِتَةُ تُعْطِي النُّقْطَةَ.",
+    "voice_en": "This is how we write the line: three equations with the parameter t. The coefficients of t give the direction vector, and the constant terms give the point.",
+    "caption_ar": "معاملات t تعطي شعاع التوجيه",
+    "caption_en": "The coefficients of t give the direction vector",
+    "source_ids": [
+     "tm/brain/tm_ch12.json#skill_cards/M-SPC-07",
+     "tm/brain/misconceptions/math.json#MC-MATH-307"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "الحدود الثابتة هي شعاع التوجيه"
+     },
+     {
+      "name": "right",
+      "value": "معاملات t هي شعاع التوجيه"
+     },
+     {
+      "name": "cross_out",
+      "value": "الحدود الثابتة"
+     },
+     {
+      "name": "fix",
+      "value": "معاملات t"
+     }
+    ],
+    "voice_ar": "خَطَأٌ شَائِعٌ: أَخْذُ الحُدُودِ الثَّابِتَةِ شُعَاعَ تَوْجِيهٍ. الصَّحِيحُ: مُعَامِلَاتُ تِي.",
+    "voice_en": "A common mistake: taking the constant terms as the direction vector. The right way: the coefficients of t.",
+    "caption_ar": "خطأ شائع في قراءة التمثيل",
+    "caption_en": "A common mistake when reading the representation",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-307"
+    ]
+   },
+   {
+    "seconds": 5.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "x = 1 + 2t \\ ,\\ y = -2 + t \\ ,\\ z = 3 - t"
+     },
+     {
+      "name": "to",
+      "value": "C(3 ; 0 ; 1) \\in (D) \\ ?"
+     },
+     {
+      "name": "accent",
+      "value": "C(3 ; 0 ; 1)"
+     }
+    ],
+    "voice_ar": "لِنَخْتَبِرْ: هَلِ النُّقْطَةُ سِي ثَلَاثَةٌ، صِفْرٌ، وَاحِدٌ تَنْتَمِي إِلَى المُسْتَقِيمِ دِي؟",
+    "voice_en": "Let's test: is the point C(3 ; 0 ; 1) on the line (D)?",
+    "caption_ar": "هل C تنتمي إلى (D)؟",
+    "caption_en": "Is C on (D)?",
+    "source_ids": [
+     "tm/brain/tm_ch12.json#skill_cards/M-SPC-07"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "1 + 2t = 3"
+     },
+     {
+      "name": "term",
+      "value": "1"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "t = 1"
+     }
+    ],
+    "voice_ar": "مِنَ المُعَادَلَةِ الأُولَى: وَاحِدٌ زَائِدَ اثْنَيْنِ تِي يُسَاوِي ثَلَاثَةً. إِذَنْ تِي يُسَاوِي وَاحِدًا.",
+    "voice_en": "From the first equation: 1 + 2t = 3. So t = 1.",
+    "caption_ar": "من x نجد t = 1",
+    "caption_en": "From x we get t = 1",
+    "source_ids": [
+     "tm/brain/tm_ch12.json#skill_cards/M-SPC-07"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "y = -2 + t"
+     },
+     {
+      "name": "to",
+      "value": "y = -2 + 1 = -1 \\neq 0"
+     },
+     {
+      "name": "accent",
+      "value": "-1 \\neq 0"
+     }
+    ],
+    "voice_ar": "فِي المُعَادَلَةِ الثَّانِيَةِ: نَاقِصُ اثْنَيْنِ زَائِدَ وَاحِدٍ يُسَاوِي نَاقِصَ وَاحِدٍ، وَهَذَا لَا يُسَاوِي صِفْرًا.",
+    "voice_en": "In the second equation: −2 + 1 = −1, and this is not equal to 0.",
+    "caption_ar": "نتحقق في y: النتيجة ≠ 0",
+    "caption_en": "We check y: the result is not 0",
+    "source_ids": [
+     "tm/brain/tm_ch12.json#skill_cards/M-SPC-07"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "معادلة واحدة تكفي للانتماء"
+     },
+     {
+      "name": "right",
+      "value": "نفس t يحقق المعادلات الثلاث"
+     },
+     {
+      "name": "cross_out",
+      "value": "معادلة واحدة تكفي"
+     },
+     {
+      "name": "fix",
+      "value": "نفس t"
+     }
+    ],
+    "voice_ar": "إِذَنْ سِي لَا تَنْتَمِي إِلَى دِي. وَلِإِثْبَاتِ الِانْتِمَاءِ، يَجِبُ أَنْ تُحَقِّقَ نَفْسُ قِيمَةِ تِي المُعَادَلَاتِ الثَّلَاثَ.",
+    "voice_en": "So C is not on (D). To prove a point is on the line, the same value of t must satisfy the three equations.",
+    "caption_ar": "C لا تنتمي إلى (D)",
+    "caption_en": "C is not on (D)",
+    "source_ids": [
+     "tm/brain/tm_ch12.json#skill_cards/M-SPC-07",
+     "tm/brain/misconceptions/math.json#MC-MATH-308"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2018 · تقني رياضي · التمرين 2"
+     },
+     {
+      "name": "question",
+      "value": "اكتب تمثيلا وسيطيا للمستقيم (Δ) الذي يشمل A(0;0;2) ويعامد المستوي (Q): 2x + 2y − z + 2 = 0 ، وشعاع ناظمي له n⃗(2;2;−1)."
+     }
+    ],
+    "voice_ar": "الآنَ سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا أَلْفَيْنِ وَثَمَانِيَةَ عَشَرَ، شُعْبَةِ تِقْنِيٍّ رِيَاضِيٍّ: اكْتُبُوا تَمْثِيلًا وَسِيطِيًّا لِلْمُسْتَقِيمِ دِلْتَا.",
+    "voice_en": "Now a real question from the 2018 bac, Technical Maths stream: write a parametric representation of the line Δ.",
+    "caption_ar": "سؤال حقيقي من بكالوريا 2018",
+    "caption_en": "A real question from the 2018 bac",
+    "source_ids": [
+     "tm/out/3015/chapter_12/practice.json#tp_01"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\overrightarrow{n}(2 ; 2 ; -1)"
+     },
+     {
+      "name": "to",
+      "value": "x = 2t \\ ,\\ y = 2t \\ ,\\ z = -t + 2"
+     },
+     {
+      "name": "accent",
+      "value": "z = -t + 2"
+     }
+    ],
+    "voice_ar": "لِأَنَّ المُسْتَقِيمَ يُعَامِدُ المُسْتَوِيَ، الشُّعَاعُ النَّاظِمِيُّ هُوَ شُعَاعُ تَوْجِيهِهِ. وَالنُّقْطَةُ أَ تُعْطِي الحُدُودَ الثَّابِتَةَ.",
+    "voice_en": "Because the line is perpendicular to the plane, the normal vector is its direction vector. And the point A gives the constant terms.",
+    "caption_ar": "الشعاع الناظمي هو شعاع التوجيه",
+    "caption_en": "The normal vector is the direction vector",
+    "source_ids": [
+     "tm/out/3015/chapter_12/practice.json#tp_01"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "تمثيل وسيطي للمستقيم"
+     },
+     {
+      "name": "points",
+      "value": "1"
+     }
+    ],
+    "voice_ar": "كَانَ هَذَا السُّؤَالُ بِعَلَامَةٍ وَاحِدَةٍ. وَفِي فِهْرِسِنَا لِأَسْئِلَةِ البَكَالُورْيَا الحَقِيقِيَّةِ، سُؤَالٌ وَاحِدٌ مُنَقَّطٌ يَخُصُّ هَذِهِ المَهَارَةَ، سَنَةَ أَلْفَيْنِ وَثَمَانِيَةَ عَشَرَ.",
+    "voice_en": "This question was worth 1 point. In our index of real bac papers, 1 scored question uses this skill, in 2018.",
+    "caption_ar": "سؤال واحد منقط في فهرسنا: 2018",
+    "caption_en": "One scored question in our index: 2018",
+    "source_ids": [
+     "tm/out/3015/chapter_12/practice.json#tp_01",
+     "tm/brain/math/bac_steps.json#3015/count/M-SPC-07"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 3.5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/tm_ch12.json#skill_cards/M-SPC-07",
+   "tm/brain/misconceptions/math.json#MC-MATH-307",
+   "tm/brain/misconceptions/math.json#MC-MATH-308",
+   "tm/brain/math/bac_steps.json#3015/count/M-SPC-07",
+   "tm/out/3015/chapter_12/practice.json#tp_01"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Coefficient of t in x = x_A + a t is a",
+    "lhs": "diff(xA + a*t, t)",
+    "rhs": "a",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "From 1 + 2t = 3 we get t = 1",
+    "lhs": "1 + 2*1",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "y = -2 + t at t = 1 equals -1",
+    "lhs": "-2 + 1",
+    "rhs": "-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "-1 is not equal to 0, so C is not on (D)",
+    "lhs": "-1",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Normal vector x-component of 2x + 2y - z + 2 = 0 is 2",
+    "lhs": "diff(2*x + 2*y - z + 2, x)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Normal vector y-component is 2",
+    "lhs": "diff(2*x + 2*y - z + 2, y)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Normal vector z-component is -1",
+    "lhs": "diff(2*x + 2*y - z + 2, z)",
+    "rhs": "-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Line z = -t + 2 passes through A(0;0;2) at t = 0",
+    "lhs": "-0 + 2",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Line x = 2t gives x = 0 at t = 0, matching A",
+    "lhs": "2*0",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 152,
+  "est_seconds": 66,
+  "declared_seconds": 70,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Coefficient of t in x = x_A + a t is a",
+    "lhs": "diff(xA + a*t, t)",
+    "rhs": "a",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "a",
+     "rhs": "a"
+    }
+   },
+   {
+    "claim_en": "From 1 + 2t = 3 we get t = 1",
+    "lhs": "1 + 2*1",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3",
+     "rhs": "3"
+    }
+   },
+   {
+    "claim_en": "y = -2 + t at t = 1 equals -1",
+    "lhs": "-2 + 1",
+    "rhs": "-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-1",
+     "rhs": "-1"
+    }
+   },
+   {
+    "claim_en": "-1 is not equal to 0, so C is not on (D)",
+    "lhs": "-1",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 1)",
+     "lhs": "-1",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "Normal vector x-component of 2x + 2y - z + 2 = 0 is 2",
+    "lhs": "diff(2*x + 2*y - z + 2, x)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "Normal vector y-component is 2",
+    "lhs": "diff(2*x + 2*y - z + 2, y)",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "Normal vector z-component is -1",
+    "lhs": "diff(2*x + 2*y - z + 2, z)",
+    "rhs": "-1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-1",
+     "rhs": "-1"
+    }
+   },
+   {
+    "claim_en": "Line z = -t + 2 passes through A(0;0;2) at t = 0",
+    "lhs": "-0 + 2",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "Line x = 2t gives x = 0 at t = 0, matching A",
+    "lhs": "2*0",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3866,
+  "output_tokens": 20443,
+  "output_tokens_details": {
+   "thinking_tokens": 15246
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.106733,
+ "batch_price": true
+}

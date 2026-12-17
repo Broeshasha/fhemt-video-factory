@@ -1,0 +1,475 @@
+{
+ "id": "KEY-3015-M-ARI-10",
+ "job": {
+  "id": "KEY-3015-M-ARI-10",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch08",
+  "module": "3015",
+  "chapter": "chapter_08",
+  "also_modules": [],
+  "skill": "M-ARI-10",
+  "bac_count": 2,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "whiteboard"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "مبرهنة بيزو: عددان أوليان فيما بينهما",
+   "en": "Bézout's theorem: two numbers coprime"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "whiteboard"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "3(2n+3)-2(3n+4)"
+    },
+    {
+     "name": "to",
+     "value": "1"
+    },
+    {
+     "name": "accent",
+     "value": "1"
+    }
+   ],
+   "voice_ar": "كَيْفَ نُثْبِتُ أَنَّ عَدَدَيْنِ أَوَّلِيَّانِ فِيمَا بَيْنَهُمَا؟",
+   "voice_en": "How do we prove that two numbers are coprime?",
+   "caption_ar": "كيف نثبت أنهما أوليان فيما بينهما؟",
+   "caption_en": "How do we prove they are coprime?",
+   "source_ids": [
+    "tm/brain/tm_ch08.json#skill_cards/M-ARI-10"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "بيّن أن 2n + 3 و 3n + 4 أوليان فيما بينهما"
+     },
+     {
+      "name": "highlight",
+      "value": "أوليان فيما بينهما"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "الْمَسْأَلَةُ: بَيِّنُوا أَنَّ اثْنَيْنِ إِنْ زَائِد ثَلَاثَةٍ، وَثَلَاثَةَ إِنْ زَائِد أَرْبَعَةٍ، أَوَّلِيَّانِ فِيمَا بَيْنَهُمَا، لِكُلِّ عَدَدٍ طَبِيعِيٍّ إِنْ.",
+    "voice_en": "The problem: show that 2n + 3 and 3n + 4 are coprime, for every natural number n.",
+    "caption_ar": "المسألة: أوليان فيما بينهما",
+    "caption_en": "The problem: show they are coprime",
+    "source_ids": [
+     "tm/brain/tm_ch08.json#skill_cards/M-ARI-10"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "3(2n+3)"
+     },
+     {
+      "name": "term",
+      "value": "3"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "6n+9"
+     }
+    ],
+    "voice_ar": "نَضْرِبُ كُلَّ عِبَارَةٍ فِي مُعَامِلِ إِنْ فِي الْعِبَارَةِ الْأُخْرَى. ثَلَاثَةٌ فِي اثْنَيْنِ إِنْ زَائِد ثَلَاثَةٍ.",
+    "voice_en": "We multiply each expression by the other one's coefficient of n. Three times (2n + 3).",
+    "caption_ar": "نضرب في معامل n للأخرى",
+    "caption_en": "Multiply by the other's coefficient of n",
+    "source_ids": [
+     "tm/brain/tm_ch08.json#skill_cards/M-ARI-10"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "6n+9-6n-8"
+     },
+     {
+      "name": "cancel",
+      "value": "6n || -6n"
+     },
+     {
+      "name": "result",
+      "value": "1"
+     }
+    ],
+    "voice_ar": "ثُمَّ نَطْرَحُ: تَخْتَفِي حُدُودُ إِنْ، وَنَحْصُلُ عَلَى وَاحِدٍ. إِذَنْ كُلُّ قَاسِمٍ مُشْتَرَكٍ يَقْسِمُ وَاحِدًا.",
+    "voice_en": "Then we subtract: the n terms vanish and we get 1. So every common divisor divides 1.",
+    "caption_ar": "حدود n تختفي ونحصل على 1",
+    "caption_en": "The n terms vanish and we get 1",
+    "source_ids": [
+     "tm/brain/tm_ch08.json#skill_cards/M-ARI-10"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "a و b أوليان ⇔ αa + βb = 1"
+     },
+     {
+      "name": "highlight",
+      "value": "αa + βb = 1"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "هَذِهِ مَبْرُهَنَةُ بِيزُو: أَ وَبِي أَوَّلِيَّانِ فِيمَا بَيْنَهُمَا، إِذَا وَفَقَطْ إِذَا وُجِدَتْ تَرْكِيبَةٌ تُسَاوِي وَاحِدًا.",
+    "voice_en": "This is Bézout's theorem: a and b are coprime if and only if there is a combination equal to 1.",
+    "caption_ar": "مبرهنة بيزو",
+    "caption_en": "Bézout's theorem",
+    "source_ids": [
+     "tm/brain/tm_ch08.json#skill_cards/M-ARI-10"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "9(7n+4)-7(9n+5)"
+     },
+     {
+      "name": "to",
+      "value": "1"
+     },
+     {
+      "name": "accent",
+      "value": "1"
+     }
+    ],
+    "voice_ar": "مِثَالٌ آخَرُ: تِسْعَةٌ فِي سَبْعَةِ إِنْ زَائِد أَرْبَعَةٍ، نَاقِص سَبْعَةٍ فِي تِسْعَةِ إِنْ زَائِد خَمْسَةٍ، يُسَاوِي وَاحِدًا، لِكُلِّ إِنْ.",
+    "voice_en": "Another example: 9(7n + 4) minus 7(9n + 5) equals 1, for every n.",
+    "caption_ar": "مثال آخر: التركيبة تساوي 1",
+    "caption_en": "Another example: the combination equals 1",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-354"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "التركيبة = k ⇒ القاسم المشترك الأكبر = k"
+     },
+     {
+      "name": "right",
+      "value": "التركيبة = k ⇒ القاسم المشترك الأكبر يقسم k"
+     },
+     {
+      "name": "cross_out",
+      "value": "القاسم المشترك الأكبر = k"
+     },
+     {
+      "name": "fix",
+      "value": "يقسم k"
+     }
+    ],
+    "voice_ar": "فَخٌّ مَعْرُوفٌ: تَرْكِيبَةٌ تُسَاوِي كَا لَا تُعْطِي الْقَاسِمَ الْأَكْبَرَ كَا، بَلْ تَقُولُ فَقَطْ إِنَّهُ يَقْسِمُ كَا.",
+    "voice_en": "A classic trap: a combination equal to k does not give the greatest common divisor k; it only says it divides k.",
+    "caption_ar": "فخ معروف: يقسم k فقط",
+    "caption_en": "A classic trap: it only divides k",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-352"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "12n+3-12n-2"
+     },
+     {
+      "name": "cancel",
+      "value": "12n || -12n"
+     },
+     {
+      "name": "result",
+      "value": "1"
+     }
+    ],
+    "voice_ar": "وَهَكَذَا نَبْنِي التَّرْكِيبَةَ: ثَلَاثَةٌ فِي أَرْبَعَةِ إِنْ زَائِد وَاحِدٍ، نَاقِص اثْنَيْنِ فِي سِتَّةِ إِنْ زَائِد وَاحِدٍ، يُسَاوِي وَاحِدًا.",
+    "voice_en": "This is how we build the combination: 3(4n + 1) minus 2(6n + 1) equals 1.",
+    "caption_ar": "نضرب ثم نطرح فتختفي n",
+    "caption_en": "Multiply, subtract, n disappears",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-353"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "سؤالان منقطان عن بيزو في 2019-2020"
+     },
+     {
+      "name": "highlight",
+      "value": "سؤالان منقطان"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "فِي فَهْرَسِنَا لِأَوْرَاقِ البَكَالُورْيَا الْحَقِيقِيَّةِ، سُؤَالَانِ مُنَقَّطَانِ يَسْتَعْمِلَانِ بِيزُو، فِي سَنَتَيْنِ مُخْتَلِفَتَيْنِ.",
+    "voice_en": "In our index of real bac papers, 2 scored questions use Bézout, in 2 different years.",
+    "caption_ar": "سؤالان منقطان في 2019-2020",
+    "caption_en": "2 scored questions in 2019-2020",
+    "source_ids": [
+     "tm/brain/math/bac_steps.json#3015/count/M-ARI-10"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4.5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/tm_ch08.json#skill_cards/M-ARI-10",
+   "tm/brain/misconceptions/math.json#MC-MATH-352",
+   "tm/brain/misconceptions/math.json#MC-MATH-353",
+   "tm/brain/misconceptions/math.json#MC-MATH-354",
+   "tm/brain/math/bac_steps.json#3015/count/M-ARI-10"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "3(2n+3) - 2(3n+4) = 1",
+    "lhs": "3*(2*n+3)-2*(3*n+4)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "3(2n+3) = 6n+9",
+    "lhs": "3*(2*n+3)",
+    "rhs": "6*n+9",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "6n+9-6n-8 = 1",
+    "lhs": "6*n+9-6*n-8",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "9(7n+4) - 7(9n+5) = 1",
+    "lhs": "9*(7*n+4)-7*(9*n+5)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "3(4n+1) - 2(6n+1) = 1",
+    "lhs": "3*(4*n+1)-2*(6*n+1)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "12n+3-12n-2 = 1",
+    "lhs": "12*n+3-12*n-2",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The pack has no real bac item for this skill, so no real exam question is shown."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "numbers: scene 7 math_motion.term_cancel.expr 12 is not in the pack but a passing sympy check verifies it",
+   "numbers: scene 7 math_motion.term_cancel.cancel 12 is not in the pack but a passing sympy check verifies it"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 141,
+  "est_seconds": 61,
+  "declared_seconds": 68,
+  "styles_used": [
+   "math_motion",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "3(2n+3) - 2(3n+4) = 1",
+    "lhs": "3*(2*n+3)-2*(3*n+4)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "3(2n+3) = 6n+9",
+    "lhs": "3*(2*n+3)",
+    "rhs": "6*n+9",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "6*n + 9",
+     "rhs": "6*n + 9"
+    }
+   },
+   {
+    "claim_en": "6n+9-6n-8 = 1",
+    "lhs": "6*n+9-6*n-8",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "9(7n+4) - 7(9n+5) = 1",
+    "lhs": "9*(7*n+4)-7*(9*n+5)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "3(4n+1) - 2(6n+1) = 1",
+    "lhs": "3*(4*n+1)-2*(6*n+1)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "12n+3-12n-2 = 1",
+    "lhs": "12*n+3-12*n-2",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2723,
+  "output_tokens": 20706,
+  "output_tokens_details": {
+   "thinking_tokens": 16629
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.106905,
+ "batch_price": true,
+ "fails": []
+}

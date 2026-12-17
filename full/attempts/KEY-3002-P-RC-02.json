@@ -1,0 +1,521 @@
+{
+ "id": "KEY-3002-P-RC-02",
+ "job": {
+  "id": "KEY-3002-P-RC-02",
+  "kind": "key_idea",
+  "subject": "phy",
+  "batch": "v2/phy_ch02",
+  "module": "3002",
+  "chapter": "chapter_02",
+  "also_modules": [
+   "3012"
+  ],
+  "skill": "P-RC-02",
+  "bac_count": 71,
+  "styles": [
+   "wrong_right",
+   "kinetic",
+   "whiteboard"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "معادلة الشحن: ماذا نكتب في الطرف الثاني؟",
+   "en": "The charging equation: what goes on the right side?"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "wrong_right",
+   "kinetic",
+   "whiteboard"
+  ],
+  "hook": {
+   "seconds": 5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "الطرف الثاني: 0"
+    },
+    {
+     "name": "right",
+     "value": "الطرف الثاني: E/RC"
+    },
+    {
+     "name": "cross_out",
+     "value": "0"
+    },
+    {
+     "name": "fix",
+     "value": "E/RC"
+    }
+   ],
+   "voice_ar": "هَلِ الطَّرَفُ الثَّانِي فِي مُعَادَلَةِ الشَّحْنِ صِفْرٌ، أَمْ إِي عَلَى إِرْ سِي؟",
+   "voice_en": "In the charging equation, is the right side zero, or E over RC?",
+   "caption_ar": "صفر أم E/RC؟",
+   "caption_en": "Zero or E/RC?",
+   "source_ids": [
+    "v2/brain/misconceptions/phy.json#MC-PHY-049"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "v2/out/3002/chapter_02/svg/ch02_rc_circuit.svg"
+     },
+     {
+      "name": "caption",
+      "value": "دارة شحن المكثفة"
+     }
+    ],
+    "voice_ar": "لِنَرَ دَارَةَ الشَّحْنِ: مُولِّدٌ، وَنَاقِلٌ أُومِيٌّ، وَمُكَثِّفَةٌ عَلَى التَّسَلْسُلِ.",
+    "voice_en": "Let's look at the charging circuit: a generator, a resistor and a capacitor in series.",
+    "caption_ar": "دارة شحن المكثفة",
+    "caption_en": "The capacitor charging circuit",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RC-02"
+    ]
+   },
+   {
+    "seconds": 5.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "قانون جمع التوترات || u_R + u_C = E"
+     },
+     {
+      "name": "accent",
+      "value": "u_R + u_C = E"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "قَانُونُ جَمْعِ التَّوَتُّرَاتِ: تَوَتُّرُ النَّاقِلِ الأُومِيِّ زَائِدُ تَوَتُّرِ المُكَثِّفَةِ يُسَاوِي إِي.",
+    "voice_en": "The voltage law: the resistor voltage plus the capacitor voltage equals E.",
+    "caption_ar": "قانون جمع التوترات",
+    "caption_en": "The voltage law",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RC-02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "u_R = R·i"
+     },
+     {
+      "name": "highlight",
+      "value": "R·i"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "وَتَوَتُّرُ النَّاقِلِ يُسَاوِي إِرْ ضَرْبَ شِدَّةِ التَّيَّارِ. وَشِدَّةُ التَّيَّارِ هِيَ سِي ضَرْبَ مُشْتَقَّةِ تَوَتُّرِ المُكَثِّفَةِ.",
+    "voice_en": "The resistor voltage equals R times the current, and the current is C times the derivative of the capacitor voltage.",
+    "caption_ar": "نكتب u_R بدلالة المطلوب",
+    "caption_en": "Write u_R with the requested variable",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RC-02"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "نعوض ثم نقسم || كل الحدود || على RC"
+     },
+     {
+      "name": "accent",
+      "value": "على RC"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "نُعَوِّضُ شِدَّةَ التَّيَّارِ، فَنَحْصُلُ عَلَى مُعَادَلَةٍ فِيهَا المُشْتَقَّةُ. ثُمَّ نَقْسِمُ كُلَّ الحُدُودِ عَلَى إِرْ سِي.",
+    "voice_en": "We substitute the current and get an equation with the derivative. Then we divide every term by RC.",
+    "caption_ar": "نقسم كل الحدود على RC",
+    "caption_en": "Divide every term by RC",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RC-02"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "الطرف الثاني: E/R"
+     },
+     {
+      "name": "right",
+      "value": "الطرف الثاني: E/RC"
+     },
+     {
+      "name": "cross_out",
+      "value": "E/R"
+     },
+     {
+      "name": "fix",
+      "value": "E/RC"
+     }
+    ],
+    "voice_ar": "فَخٌّ مَعْرُوفٌ: كِتَابَةُ إِي عَلَى إِرْ فَقَطْ. الصَّحِيحُ: إِي عَلَى إِرْ سِي، لِأَنَّنَا نَقْسِمُ كُلَّ الحُدُودِ عَلَى نَفْسِ العَدَدِ.",
+    "voice_en": "A classic trap: writing just E over R. The right answer is E over RC, because we divide every term by the same number.",
+    "caption_ar": "فخ معروف في المعاملات",
+    "caption_en": "A classic trap with coefficients",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-050"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "الشحن: يوجد مولد || الطرف الثاني E/RC || التفريغ: لا مولد || الطرف الثاني 0"
+     },
+     {
+      "name": "accent",
+      "value": "الطرف الثاني E/RC"
+     },
+     {
+      "name": "rhythm",
+      "value": "slow"
+     }
+    ],
+    "voice_ar": "فِي الشَّحْنِ المُولِّدُ مَوْجُودٌ، فَالطَّرَفُ الثَّانِي إِي عَلَى إِرْ سِي. وَفِي التَّفْرِيغِ لَا مُولِّدَ، فَالطَّرَفُ الثَّانِي صِفْرٌ.",
+    "voice_en": "In charging the generator is present, so the right side is E over RC. In discharging there is no generator, so the right side is zero.",
+    "caption_ar": "الشحن ليس التفريغ",
+    "caption_en": "Charging is not discharging",
+    "source_ids": [
+     "v2/brain/misconceptions/phy.json#MC-PHY-049"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "RC = 10³ × 10⁻⁴ = 0,1 s"
+     },
+     {
+      "name": "highlight",
+      "value": "0,1 s"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "مُكَثِّفَةٌ مِئَةُ مِيكْرُو فَارَادٍ، وَنَاقِلٌ أُومِيٌّ أَلْفُ أُومٍ. الجُدَاءُ إِرْ سِي يُسَاوِي صِفْرًا فَاصِلَ وَاحِدٍ ثَانِيَةٍ.",
+    "voice_en": "A capacitor of 100 microfarads and a resistor of 1 kilo-ohm. The product RC equals 0.1 seconds.",
+    "caption_ar": "نحسب RC أولا",
+    "caption_en": "First compute RC",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RC-02"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "α = 10 s⁻¹ || β = 60 V/s"
+     },
+     {
+      "name": "accent",
+      "value": "β = 60 V/s"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "إِذَنْ أَلْفَا يُسَاوِي عَشَرَةً لِكُلِّ ثَانِيَةٍ، وَبِيتَا يُسَاوِي سِتِّينَ فُولْط لِكُلِّ ثَانِيَةٍ.",
+    "voice_en": "So alpha equals 10 per second, and beta equals 60 volts per second.",
+    "caption_ar": "α و β من المثال",
+    "caption_en": "Alpha and beta from the example",
+    "source_ids": [
+     "v2/brain/phy_ch02.json#skill_cards/P-RC-02"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "71 سؤالا منقطا في البكالوريا 2008-2026"
+     },
+     {
+      "name": "highlight",
+      "value": "71"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "فِي فِهْرِسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ، إِحْدَى وَسَبْعُونَ سُؤَالًا مُنَقَّطًا تَخُصُّ هَذِهِ المَهَارَةَ، مِنْ أَلْفَيْنِ وَثَمَانِيَةٍ إِلَى أَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ.",
+    "voice_en": "In our index of real bac papers, 71 scored questions use this skill, from 2008 to 2026.",
+    "caption_ar": "71 سؤالا في فهرسنا",
+    "caption_en": "71 questions in our index",
+    "source_ids": [
+     "v2/brain/phy/bac_steps.json#3002/count/P-RC-02"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "v2/brain/phy_ch02.json#skill_cards/P-RC-02"
+   ]
+  },
+  "source_ids": [
+   "v2/brain/phy_ch02.json#skill_cards/P-RC-02",
+   "v2/brain/misconceptions/phy.json#MC-PHY-049",
+   "v2/brain/misconceptions/phy.json#MC-PHY-050",
+   "v2/brain/phy/bac_steps.json#3002/count/P-RC-02"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "RC = 10^3 x 10^-4 = 0.1 s",
+    "lhs": "Integer(10)**3*Rational(1,10000)",
+    "rhs": "Rational(1,10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "alpha = 1/RC = 10",
+    "lhs": "1/Rational(1,10)",
+    "rhs": "10",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "beta = E/RC = 60 for E = 6 V",
+    "lhs": "6/Rational(1,10)",
+    "rhs": "60",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Dividing RC*a + u = E by RC gives a + u/(RC) on the left side",
+    "lhs": "(R*C*a + u)/(R*C)",
+    "rhs": "a + u/(R*C)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The right side after dividing E by RC is E/(RC)",
+    "lhs": "E/(R*C)",
+    "rhs": "E/(R*C)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong coefficient E/R is NOT equal to E/(RC)",
+    "lhs": "E/R",
+    "rhs": "E/(R*C)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong coefficient RC is NOT equal to 1/(RC)",
+    "lhs": "R*C",
+    "rhs": "1/(R*C)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "Explanation that the current i equals C times the derivative of u_C (the pack only states u_R = R·i = RC·du_C/dt)",
+   "Description of the circuit as generator, resistor and capacitor in series (implied by the RC figure, not stated in the pack text)"
+  ]
+ },
+ "checks": {
+  "ok": false,
+  "fails": [
+   "sympy: Dividing RC*a + u = E by RC gives a + u/(RC) on the left side -> ERROR: TypeError: unsupported operand type(s) for +: 'Mul' and 'UndefinedFunction'"
+  ],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 152,
+  "est_seconds": 66,
+  "declared_seconds": 72,
+  "styles_used": [
+   "kinetic",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "RC = 10^3 x 10^-4 = 0.1 s",
+    "lhs": "Integer(10)**3*Rational(1,10000)",
+    "rhs": "Rational(1,10)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/10",
+     "rhs": "1/10"
+    }
+   },
+   {
+    "claim_en": "alpha = 1/RC = 10",
+    "lhs": "1/Rational(1,10)",
+    "rhs": "10",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "10",
+     "rhs": "10"
+    }
+   },
+   {
+    "claim_en": "beta = E/RC = 60 for E = 6 V",
+    "lhs": "6/Rational(1,10)",
+    "rhs": "60",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "60",
+     "rhs": "60"
+    }
+   },
+   {
+    "claim_en": "Dividing RC*a + u = E by RC gives a + u/(RC) on the left side",
+    "lhs": "(R*C*a + u)/(R*C)",
+    "rhs": "a + u/(R*C)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": false,
+     "how": "ERROR: TypeError: unsupported operand type(s) for +: 'Mul' and 'UndefinedFunction'"
+    }
+   },
+   {
+    "claim_en": "The right side after dividing E by RC is E/(RC)",
+    "lhs": "E/(R*C)",
+    "rhs": "E/(R*C)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "E/(C*R)",
+     "rhs": "E/(C*R)"
+    }
+   },
+   {
+    "claim_en": "The wrong coefficient E/R is NOT equal to E/(RC)",
+    "lhs": "E/R",
+    "rhs": "E/(R*C)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "E/R",
+     "rhs": "E/(C*R)"
+    }
+   },
+   {
+    "claim_en": "The wrong coefficient RC is NOT equal to 1/(RC)",
+    "lhs": "R*C",
+    "rhs": "1/(R*C)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "C*R",
+     "rhs": "1/(C*R)"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3087,
+  "output_tokens": 12143,
+  "output_tokens_details": {
+   "thinking_tokens": 7664
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.064454,
+ "batch_price": true,
+ "fails": [
+  "sympy: Dividing RC*a + u = E by RC gives a + u/(RC) on the left side -> ERROR: TypeError: unsupported operand type(s) for +: 'Mul' and 'UndefinedFunction'"
+ ]
+}

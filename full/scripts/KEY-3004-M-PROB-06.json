@@ -1,0 +1,473 @@
+{
+ "id": "KEY-3004-M-PROB-06",
+ "job": {
+  "id": "KEY-3004-M-PROB-06",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_prob",
+  "module": "3004",
+  "chapter": "chapter_07",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-PROB-06",
+  "bac_count": 0,
+  "styles": [
+   "wrong_right",
+   "notebook",
+   "math_motion"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "دستور ثنائي الحد",
+   "en": "Binomial formula"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "wrong_right",
+   "notebook",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 6.5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "ننسى Cₙᵏ أو قوة الثابت"
+    },
+    {
+     "name": "right",
+     "value": "المعامل = Cₙᵏ × قوى الثوابت"
+    },
+    {
+     "name": "cross_out",
+     "value": "ننسى Cₙᵏ"
+    },
+    {
+     "name": "fix",
+     "value": "Cₙᵏ × قوى الثوابت"
+    }
+   ],
+   "voice_ar": "هَلْ تَنْسَوْنَ أَحْيَانًا جُزْءًا مِنَ الحَدِّ فِي دُسْتُورِ ثُنَائِيِّ الحَدِّ؟ لِنَرَ كَيْفَ نَتَجَنَّبُ ذَلِكَ.",
+   "voice_en": "Do you sometimes forget a part of the term in the binomial formula? Let's see how to avoid that.",
+   "caption_ar": "لا تنسوا جزءا من الحد",
+   "caption_en": "Don't forget a part of the term",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-221"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7.5,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "(a + b)ⁿ = Σ Cₙᵏ aⁿ⁻ᵏ bᵏ || المعامل = Cₙᵏ × قوى الثوابت || نحتفظ بإشارات الثوابت"
+     }
+    ],
+    "voice_ar": "هَذَا هُوَ الدُّسْتُورُ. كُلُّ حَدٍّ يَبْدَأُ بِالمُعَامِلِ سِي إِنْ كَا. ثُمَّ نَضْرِبُهُ فِي قُوَى الثَّوَابِتِ بِإِشَارَاتِهَا.",
+    "voice_en": "This is the formula. Every term starts with the coefficient C n k. Then we multiply it by the powers of the constants with their signs.",
+    "caption_ar": "الدستور وحدّ المعامل",
+    "caption_en": "The formula and the coefficient",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-06"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "(2x-1)^4"
+     },
+     {
+      "name": "to",
+      "value": "C_4^2 (2x)^2 (-1)^2"
+     },
+     {
+      "name": "accent",
+      "value": "C_4^2"
+     }
+    ],
+    "voice_ar": "لِنَجِدْ مُعَامِلَ إِكْس تَرْبِيع فِي نَشْرِ اثْنَيْنِ إِكْس نَاقِصِ وَاحِدٍ، كُلُّهُ أُسْ أَرْبَعَةٍ. فَنَكْتُبُ الحَدَّ.",
+    "voice_en": "Let's find the coefficient of x squared in the expansion of (2x minus 1) to the power 4. So we write the term.",
+    "caption_ar": "معامل x² في (2x − 1)⁴",
+    "caption_en": "Coefficient of x² in (2x − 1)⁴",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-06"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "notebook.highlighter",
+    "params": [
+     {
+      "name": "text",
+      "value": "C₄² (2x)² (−1)² = 6 × 4x² × 1"
+     },
+     {
+      "name": "highlight",
+      "value": "6 × 4x² × 1"
+     }
+    ],
+    "voice_ar": "سِي أَرْبَعَةٍ اثْنَانِ يُسَاوِي سِتَّةً. وَاثْنَانِ إِكْس، كُلُّهُ تَرْبِيع، يُسَاوِي أَرْبَعَةَ إِكْس تَرْبِيع. وَنَاقِصُ وَاحِدٍ، كُلُّهُ تَرْبِيع، يُسَاوِي وَاحِدًا.",
+    "voice_en": "C 4 2 equals six. (2x) squared equals four x squared. (minus 1) squared equals one.",
+    "caption_ar": "نحسب كل جزء من الحد",
+    "caption_en": "We compute each part of the term",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-06"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "6 \\times 4x^2 \\times 1"
+     },
+     {
+      "name": "to",
+      "value": "24x^2"
+     },
+     {
+      "name": "accent",
+      "value": "24x^2"
+     }
+    ],
+    "voice_ar": "إِذَنِ المُعَامِلُ يُسَاوِي سِتَّةً فِي أَرْبَعَةٍ، أَيْ أَرْبَعَةً وَعِشْرِينَ. هَذَا هُوَ الجَوَابُ.",
+    "voice_en": "So the coefficient is six times four, that is twenty-four. This is the answer.",
+    "caption_ar": "المعامل = 24",
+    "caption_en": "The coefficient = 24",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-06"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "(2x)² = 2x²"
+     },
+     {
+      "name": "right",
+      "value": "(2x)² = 4x²"
+     },
+     {
+      "name": "cross_out",
+      "value": "2x²"
+     },
+     {
+      "name": "fix",
+      "value": "4x²"
+     }
+    ],
+    "voice_ar": "اِنْتَبِهُوا لِقُوَّةِ الثَّابِتِ. اثْنَانِ إِكْس، كُلُّهُ تَرْبِيع، يُسَاوِي أَرْبَعَةَ إِكْس تَرْبِيع، وَلَيْسَ اثْنَيْنِ فِي إِكْس تَرْبِيع.",
+    "voice_en": "Watch the power of the constant. (2x) squared equals four x squared, not two times x squared.",
+    "caption_ar": "انتبهوا لقوة الثابت",
+    "caption_en": "Watch the power of the constant",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-221",
+     "v2/brain/math_prob.json#skill_cards/M-PROB-06"
+    ]
+   },
+   {
+    "seconds": 8.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "C_4^2"
+     },
+     {
+      "name": "to",
+      "value": "C_3^1 + C_3^2"
+     },
+     {
+      "name": "accent",
+      "value": "C_3^1 + C_3^2"
+     }
+    ],
+    "voice_ar": "وَلِلتَّحَقُّقِ مِنْ سِي أَرْبَعَةٍ اثْنَانِ نَسْتَعْمِلُ المُثَلَّثَ العَدَدِيَّ: سِي أَرْبَعَةٍ اثْنَانِ يُسَاوِي سِي ثَلَاثَةٍ وَاحِدٌ زَائِدَ سِي ثَلَاثَةٍ اثْنَانِ.",
+    "voice_en": "To check C 4 2 we use Pascal's triangle: C 4 2 equals C 3 1 plus C 3 2.",
+    "caption_ar": "المثلث العددي",
+    "caption_en": "Pascal's triangle",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-06"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "المعامل Cₙᵏ || قوة الثابت || إشارة (−1)"
+     }
+    ],
+    "voice_ar": "قَبْلَ أَنْ نَكْتُبَ الجَوَابَ نَتَأَكَّدُ مِنْ ثَلَاثَةِ أَشْيَاءَ: المُعَامِلِ، وَقُوَّةِ الثَّابِتِ، وَإِشَارَةِ نَاقِصِ وَاحِدٍ.",
+    "voice_en": "Before writing the answer we check three things: the coefficient, the power of the constant, and the sign of minus one.",
+    "caption_ar": "ثلاثة أشياء نتحقق منها",
+    "caption_en": "Three things to check",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-221"
+    ]
+   },
+   {
+    "seconds": 4.5,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "حدّد قوة x أولا، ثم قوة الثابت"
+     },
+     {
+      "name": "color",
+      "value": "amber"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: حَدِّدُوا قُوَّةَ إِكْس أَوَّلًا، ثُمَّ قُوَّةَ الثَّابِتِ.",
+    "voice_en": "Remember: fix the power of x first, then the power of the constant.",
+    "caption_ar": "قوة x أولا ثم الثابت",
+    "caption_en": "Power of x first, then the constant",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-06"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "v2/brain/math_prob.json#skill_cards/M-PROB-06"
+   ]
+  },
+  "source_ids": [
+   "v2/brain/math_prob.json#skill_cards/M-PROB-06",
+   "v2/brain/misconceptions/math.json#MC-MATH-221"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Expansion of (2x - 1)^4 has x^2 coefficient 24",
+    "lhs": "(2*x-1)**4",
+    "rhs": "16*x**4-32*x**3+24*x**2-8*x+1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "C(4,2) = 4*3/2 = 6",
+    "lhs": "Rational(4*3,2)",
+    "rhs": "6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(2x)^2 = 4x^2",
+    "lhs": "(2*x)**2",
+    "rhs": "4*x**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong version (2x)^2 = 2x^2 is false",
+    "lhs": "(2*x)**2",
+    "rhs": "2*x**2",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(-1)^2 = 1",
+    "lhs": "(-1)**2",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "6 times 4 times 1 = 24",
+    "lhs": "6*4*1",
+    "rhs": "24",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Pascal: C(4,2) = C(3,1) + C(3,2) = 3 + 3 = 6",
+    "lhs": "Rational(3,1)+Rational(3*2,2)",
+    "rhs": "6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The wrong move (2x)² = 2x² is an illustrative instance of the registry's 'slips on the exponent', built with the pack's own numbers; it is not a quoted student answer.",
+   "The values C₃¹ = 3 and C₃² = 3 are not in the pack; they are not stated on screen or in voice, only the Pascal identity is shown.",
+   "The bac index count for this skill is 0, so no bac count or real bac item is used in this video."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 140,
+  "est_seconds": 61,
+  "declared_seconds": 69,
+  "styles_used": [
+   "math_motion",
+   "notebook",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Expansion of (2x - 1)^4 has x^2 coefficient 24",
+    "lhs": "(2*x-1)**4",
+    "rhs": "16*x**4-32*x**3+24*x**2-8*x+1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(2*x - 1)**4",
+     "rhs": "16*x**4 - 32*x**3 + 24*x**2 - 8*x + 1"
+    }
+   },
+   {
+    "claim_en": "C(4,2) = 4*3/2 = 6",
+    "lhs": "Rational(4*3,2)",
+    "rhs": "6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "6",
+     "rhs": "6"
+    }
+   },
+   {
+    "claim_en": "(2x)^2 = 4x^2",
+    "lhs": "(2*x)**2",
+    "rhs": "4*x**2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4*x**2",
+     "rhs": "4*x**2"
+    }
+   },
+   {
+    "claim_en": "The wrong version (2x)^2 = 2x^2 is false",
+    "lhs": "(2*x)**2",
+    "rhs": "2*x**2",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "4*x**2",
+     "rhs": "2*x**2"
+    }
+   },
+   {
+    "claim_en": "(-1)^2 = 1",
+    "lhs": "(-1)**2",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "6 times 4 times 1 = 24",
+    "lhs": "6*4*1",
+    "rhs": "24",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "24",
+     "rhs": "24"
+    }
+   },
+   {
+    "claim_en": "Pascal: C(4,2) = C(3,1) + C(3,2) = 3 + 3 = 6",
+    "lhs": "Rational(3,1)+Rational(3*2,2)",
+    "rhs": "6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "6",
+     "rhs": "6"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2738,
+  "output_tokens": 15493,
+  "output_tokens_details": {
+   "thinking_tokens": 11310
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.080855,
+ "batch_price": true
+}

@@ -1,0 +1,502 @@
+{
+ "id": "KEY-3004-M-DER-08",
+ "job": {
+  "id": "KEY-3004-M-DER-08",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch01",
+  "module": "3004",
+  "chapter": "chapter_01",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-DER-08",
+  "bac_count": 0,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "whiteboard"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "حل y′ = f(x): من المشتقة إلى الدالة",
+   "en": "Solving y′ = f(x): from the derivative back to the function"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "whiteboard"
+  ],
+  "hook": {
+   "seconds": 5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "g'(x) = 3x^2 - 2x + 1"
+    },
+    {
+     "name": "to",
+     "value": "g(x) = x^3 - x^2 + x + c"
+    },
+    {
+     "name": "accent",
+     "value": "c"
+    }
+   ],
+   "voice_ar": "هَلْ تَعْرِفُونَ كَيْفَ نَعُودُ مِنَ المُشْتَقَّةِ إِلَى الدَّالَّةِ؟ لِنَرَ ذَلِكَ خُطْوَةً خُطْوَةً.",
+   "voice_en": "Do you know how we go back from the derivative to the function? Let's see it step by step.",
+   "caption_ar": "من المشتقة إلى الدالة",
+   "caption_en": "From the derivative to the function",
+   "source_ids": [
+    "v2/brain/math_ch01.json#skill_cards/M-DER-08"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "حل y′ = f(x): نجد g حيث g′ = f"
+     },
+     {
+      "name": "highlight",
+      "value": "g′ = f"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "حَلُّ المُعَادَلَةِ: مُشْتَقَّةُ إِيغْرِيك تُسَاوِي إِفْ إِكْس، يَعْنِي أَنْ نَجِدَ دَالَّةً جِي مُشْتَقَّتُهَا إِفْ.",
+    "voice_en": "Solving the equation: the derivative of y equals f of x, meaning we find a function g whose derivative is f.",
+    "caption_ar": "نبحث عن g حيث g′ = f",
+    "caption_en": "We look for g with g′ = f",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-DER-08"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نشتق f أو نأخذ f نفسها"
+     },
+     {
+      "name": "right",
+      "value": "نبحث عن g حيث g′ = f"
+     },
+     {
+      "name": "cross_out",
+      "value": "نشتق f"
+     },
+     {
+      "name": "fix",
+      "value": "نبحث عن g"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: أَنْ نَشْتَقَّ إِفْ، أَوْ نَأْخُذَهَا كَمَا هِيَ. الصَّحِيحُ: نَبْحَثُ عَنْ دَالَّةٍ مُشْتَقَّتُهَا إِفْ.",
+    "voice_en": "A classic trap: differentiating f, or taking it as it is. The right way: look for a function whose derivative is f.",
+    "caption_ar": "فخ كلاسيكي وتصحيحه",
+    "caption_en": "A classic trap and its fix",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-097"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "g'(x) = f(x)"
+     },
+     {
+      "name": "to",
+      "value": "(g + c)'(x) = f(x)"
+     },
+     {
+      "name": "accent",
+      "value": "g + c"
+     }
+    ],
+    "voice_ar": "إِذَا كَانَ جِي حَلًّا، فَجِي زَائِد سِي حَلٌّ أَيْضًا، لِكُلِّ عَدَدٍ سِي. إِذَنْ لَدَيْنَا عَدَدٌ لَانِهَائِيٌّ مِنَ الحُلُولِ.",
+    "voice_en": "If g is a solution, then g plus c is also a solution, for every number c. So there are infinitely many solutions.",
+    "caption_ar": "عدد لانهائي من الحلول",
+    "caption_en": "Infinitely many solutions",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-099",
+     "v2/brain/math_ch01.json#skill_cards/M-DER-08"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "y′ = 3x² − 2x + 1 ، f(1) = 2"
+     },
+     {
+      "name": "highlight",
+      "value": "f(1) = 2"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "المِثَالُ: مُشْتَقَّةُ إِيغْرِيك تُسَاوِي ثَلَاثَة إِكْس تَرْبِيع نَاقِص اثْنَيْنِ إِكْس زَائِد وَاحِد، وَإِفْ مِنْ وَاحِدٍ تُسَاوِي اثْنَيْنِ.",
+    "voice_en": "The example: the derivative of y equals 3x² − 2x + 1, and f of 1 equals 2.",
+    "caption_ar": "مثال مع شرط ابتدائي",
+    "caption_en": "An example with an initial condition",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-DER-08"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "y' = 3x^2 - 2x + 1"
+     },
+     {
+      "name": "to",
+      "value": "f(x) = x^3 - x^2 + x + c"
+     },
+     {
+      "name": "accent",
+      "value": "x^3 - x^2 + x"
+     }
+    ],
+    "voice_ar": "الدَّالَّةُ هِيَ إِكْس مُكَعَّب نَاقِص إِكْس تَرْبِيع زَائِد إِكْس زَائِد سِي، لِأَنَّ مُشْتَقَّتَهَا تُعْطِي الطَّرَفَ الأَيْمَنَ.",
+    "voice_en": "The function is x³ − x² + x + c, because its derivative gives the right-hand side.",
+    "caption_ar": "نكتب الدالة مع الثابت c",
+    "caption_en": "We write the function with the constant c",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-DER-08"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "1 - 1 + 1 + c = 2"
+     },
+     {
+      "name": "term",
+      "value": "1 - 1 + 1"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "c = 2 - 1 = 1"
+     }
+    ],
+    "voice_ar": "نَسْتَعْمِلُ الشَّرْطَ: إِفْ مِنْ وَاحِدٍ تُسَاوِي وَاحِد نَاقِص وَاحِد زَائِد وَاحِد زَائِد سِي تُسَاوِي اثْنَيْنِ. إِذَنْ سِي تُسَاوِي وَاحِد.",
+    "voice_en": "We use the condition: f of 1 equals 1 − 1 + 1 + c, which equals 2. So c equals 1.",
+    "caption_ar": "الشرط يعيّن الثابت c = 1",
+    "caption_en": "The condition fixes c = 1",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-DER-08",
+     "v2/brain/misconceptions/math.json#MC-MATH-098"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f(x) = x^3 - x^2 + x + 1"
+     },
+     {
+      "name": "to",
+      "value": "f'(x) = 3x^2 - 2x + 1"
+     },
+     {
+      "name": "accent",
+      "value": "f'(x)"
+     }
+    ],
+    "voice_ar": "لِلتَّحَقُّقِ: نَشْتَقُّ الجَوَابَ إِكْس مُكَعَّب نَاقِص إِكْس تَرْبِيع زَائِد إِكْس زَائِد وَاحِد، فَنَجِدُ إِفْ بِالضَّبْطِ، وَهَكَذَا نَتَأَكَّدُ.",
+    "voice_en": "To check: we differentiate the answer x³ − x² + x + 1 and find exactly f. That is how we make sure.",
+    "caption_ar": "نتحقق بالاشتقاق",
+    "caption_en": "We check by differentiating",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-DER-08",
+     "v2/brain/misconceptions/math.json#MC-MATH-100"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "y″ = f(x): نحتاج إلى شرطين"
+     },
+     {
+      "name": "highlight",
+      "value": "شرطين"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "وَلِلْمُعَادَلَةِ: المُشْتَقَّةُ الثَّانِيَةُ لِإِيغْرِيك تُسَاوِي إِفْ إِكْس، نَحْتَاجُ شَرْطَيْنِ، وَلَيْسَ شَرْطًا وَاحِدًا.",
+    "voice_en": "And for the equation: the second derivative of y equals f of x, we need two conditions, not just one.",
+    "caption_ar": "للمشتقة الثانية شرطان",
+    "caption_en": "The second derivative needs two conditions",
+    "source_ids": [
+     "v2/brain/math_ch01.json#skill_cards/M-DER-08"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "v2/brain/math_ch01.json#skill_cards/M-DER-08"
+   ]
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_01/source.json#chapter.title",
+   "v2/brain/math_ch01.json#skill_cards/M-DER-08",
+   "v2/brain/misconceptions/math.json#MC-MATH-097",
+   "v2/brain/misconceptions/math.json#MC-MATH-098",
+   "v2/brain/misconceptions/math.json#MC-MATH-099",
+   "v2/brain/misconceptions/math.json#MC-MATH-100"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The derivative of x^3 - x^2 + x + c is 3x^2 - 2x + 1",
+    "lhs": "diff(x**3 - x**2 + x + c, x)",
+    "rhs": "3*x**2 - 2*x + 1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Adding a constant c to g does not change the derivative: (g + c)' = g'",
+    "lhs": "diff(u(x) + c, x)",
+    "rhs": "diff(u(x), x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "WRONG version: differentiating f = 3x^2 - 2x + 1 does not give back f",
+    "lhs": "diff(3*x**2 - 2*x + 1, x)",
+    "rhs": "3*x**2 - 2*x + 1",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "With c = 1, f(1) = 1 - 1 + 1 + c equals 2",
+    "lhs": "1 - 1 + 1 + 1",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "From 1 - 1 + 1 + c = 2 we get c = 2 - 1 = 1",
+    "lhs": "2 - (1 - 1 + 1)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The answer f(x) = x^3 - x^2 + x + 1 satisfies f(1) = 2",
+    "lhs": "1**3 - 1**2 + 1 + 1",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Checking the final answer: the derivative of x^3 - x^2 + x + 1 is 3x^2 - 2x + 1",
+    "lhs": "diff(x**3 - x**2 + x + 1, x)",
+    "rhs": "3*x**2 - 2*x + 1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index fact for M-DER-08 (0 scored questions out of 1140, 2008-2026) was deliberately not used in this video.",
+   "The pack gives no worked example for y″ = f(x), so the video only states that two conditions are needed."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 147,
+  "est_seconds": 64,
+  "declared_seconds": 71,
+  "styles_used": [
+   "math_motion",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The derivative of x^3 - x^2 + x + c is 3x^2 - 2x + 1",
+    "lhs": "diff(x**3 - x**2 + x + c, x)",
+    "rhs": "3*x**2 - 2*x + 1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3*x**2 - 2*x + 1",
+     "rhs": "3*x**2 - 2*x + 1"
+    }
+   },
+   {
+    "claim_en": "Adding a constant c to g does not change the derivative: (g + c)' = g'",
+    "lhs": "diff(u(x) + c, x)",
+    "rhs": "diff(u(x), x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*x + 3",
+     "rhs": "2*x + 3"
+    }
+   },
+   {
+    "claim_en": "WRONG version: differentiating f = 3x^2 - 2x + 1 does not give back f",
+    "lhs": "diff(3*x**2 - 2*x + 1, x)",
+    "rhs": "3*x**2 - 2*x + 1",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "6*x - 2",
+     "rhs": "3*x**2 - 2*x + 1"
+    }
+   },
+   {
+    "claim_en": "With c = 1, f(1) = 1 - 1 + 1 + c equals 2",
+    "lhs": "1 - 1 + 1 + 1",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "From 1 - 1 + 1 + c = 2 we get c = 2 - 1 = 1",
+    "lhs": "2 - (1 - 1 + 1)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "The answer f(x) = x^3 - x^2 + x + 1 satisfies f(1) = 2",
+    "lhs": "1**3 - 1**2 + 1 + 1",
+    "rhs": "2",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "Checking the final answer: the derivative of x^3 - x^2 + x + 1 is 3x^2 - 2x + 1",
+    "lhs": "diff(x**3 - x**2 + x + 1, x)",
+    "rhs": "3*x**2 - 2*x + 1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3*x**2 - 2*x + 1",
+     "rhs": "3*x**2 - 2*x + 1"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3286,
+  "output_tokens": 15689,
+  "output_tokens_details": {
+   "thinking_tokens": 11191
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.082383,
+ "batch_price": true
+}

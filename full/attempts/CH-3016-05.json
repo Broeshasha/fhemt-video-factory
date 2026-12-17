@@ -1,0 +1,519 @@
+{
+ "id": "CH-3016-05",
+ "job": {
+  "id": "CH-3016-05",
+  "kind": "chapter",
+  "subject": "tech",
+  "batch": "tm/civ_ch05",
+  "module": "3016",
+  "chapter": "chapter_05",
+  "also_modules": [],
+  "example_skill": "T-CIV-05-01",
+  "styles": [
+   "whiteboard",
+   "math_motion",
+   "notebook"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   120
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "الخرسانة المسلحة: الشدّاد والعمود",
+   "en": "Reinforced concrete (BAEL): ties and columns"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "whiteboard",
+   "math_motion",
+   "notebook"
+  ],
+  "hook": {
+   "seconds": 4.5,
+   "template": "whiteboard.diagram_draw",
+   "params": [
+    {
+     "name": "figure",
+     "value": "tm/out/3016/chapter_05/svg/civ_ch05_tie.svg"
+    },
+    {
+     "name": "caption",
+     "value": "الشدّاد: خرسانة وفولاذ"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَحْسُبُ الفُولَاذَ دَاخِلَ الخَرَسَانَةِ المُسَلَّحَةِ؟ لِنَرَ ذَلِكَ مَعًا.",
+   "voice_en": "How do we calculate the steel inside reinforced concrete? Let's see it together.",
+   "caption_ar": "كيف نحسب الفولاذ؟",
+   "caption_en": "How do we calculate the steel?",
+   "source_ids": [
+    "tm/out/3016/chapter_05/source.json#chapter.title"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "حالة المقاومة: 1.35 للدائم و 1.5 للتشغيل || حالة الاستعمال: نجمع الحمولتين"
+     }
+    ],
+    "voice_ar": "أَوَّلًا الحَالَاتُ الحَدِّيَّةُ. لِلمُقَاوَمَةِ نَضْرِبُ الحِمْلَ الدَّائِمَ فِي وَاحِدٍ فَاصِل خَمْسَةٍ وَثَلَاثِينَ، وَحِمْلَ التَّشْغِيلِ فِي وَاحِدٍ فَاصِل خَمْسَةٍ.",
+    "voice_en": "First, the limit states. For strength we multiply the permanent load by 1.35 and the operating load by 1.5.",
+    "caption_ar": "الحالات الحدية",
+    "caption_en": "Limit states",
+    "source_ids": [
+     "tm/brain/civ_ch05.json#skill_cards/T-CIV-05-01"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "f_{t28} = 0.6 + 0.06\\,f_{c28}"
+     },
+     {
+      "name": "to",
+      "value": "f_{t28} = 0.6 + 0.06 \\times 30"
+     },
+     {
+      "name": "accent",
+      "value": "f_{t28} = 2.4\\ MPa"
+     }
+    ],
+    "voice_ar": "مِثَالٌ مِنْ دَرْسِنَا: نَحْسُبُ أَوَّلًا مُقَاوَمَةَ الخَرَسَانَةِ لِلشَّدِّ، فَنَجِدُهَا اثْنَيْنِ فَاصِل أَرْبَعَةً مِيغَا بَاسْكَال.",
+    "voice_en": "An example from our lesson: first we compute the concrete's tensile strength, and we find 2.4 MPa.",
+    "caption_ar": "النتيجة: 2.4 MPa",
+    "caption_en": "Result: 2.4 MPa",
+    "source_ids": [
+     "tm/brain/civ_ch05.json#skill_cards/T-CIV-05-01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "ضارة جدا: الأصغر بين 200 و 176.36 MPa"
+     },
+     {
+      "name": "highlight",
+      "value": "176.36 MPa"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "بَعْدَ ذَلِكَ: التَّشَقُّقَاتُ ضَارَّةٌ جِدًّا، فَنَأْخُذُ الأَصْغَرَ بَيْنَ مِائَتَيْنِ وَمِائَةٍ وَسِتَّةٍ وَسَبْعِينَ فَاصِل سِتَّةٍ وَثَلَاثِينَ.",
+    "voice_en": "Next: the cracking is very harmful, so we take the smaller of 200 and 176.36.",
+    "caption_ar": "نأخذ الأصغر",
+    "caption_en": "We take the smaller one",
+    "source_ids": [
+     "tm/brain/civ_ch05.json#skill_cards/T-CIV-05-01"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "A_u \\cdot f_{su} = N_u"
+     },
+     {
+      "name": "term",
+      "value": "f_{su}"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "A_u = \\frac{N_u}{f_{su}}"
+     }
+    ],
+    "voice_ar": "ثَانِيًا الشَّدَّادُ. نُهْمِلُ الخَرَسَانَةَ المَشْدُودَةَ، وَنَقْسِمُ الحِمْلَ عَلَى مُقَاوَمَةِ الفُولَاذِ.",
+    "voice_en": "Second, the tie. We ignore the tensioned concrete and divide the load by the steel's strength.",
+    "caption_ar": "مقطع الفولاذ",
+    "caption_en": "The steel section",
+    "source_ids": [
+     "tm/brain/civ_ch05.json#skill_cards/T-CIV-05-02"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "notebook.highlighter",
+    "params": [
+     {
+      "name": "text",
+      "value": "نأخذ الأكبر ثم نتحقق من عدم الهشاشة"
+     },
+     {
+      "name": "highlight",
+      "value": "الأكبر"
+     }
+    ],
+    "voice_ar": "نَحْسُبُ مَقْطَعَيْنِ، وَاحِدًا لِلمُقَاوَمَةِ وَوَاحِدًا لِلاِسْتِعْمَالِ، وَنَأْخُذُ الأَكْبَرَ، ثُمَّ نَتَحَقَّقُ مِنْ عَدَمِ الهَشَاشَةِ.",
+    "voice_en": "We compute two sections, one for strength and one for use, take the larger, then check non-fragility.",
+    "caption_ar": "نأخذ الأكبر",
+    "caption_en": "We take the larger",
+    "source_ids": [
+     "tm/brain/civ_ch05.json#skill_cards/T-CIV-05-02"
+    ]
+   },
+   {
+    "seconds": 5.5,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3016/chapter_05/svg/civ_ch05_column.svg"
+     },
+     {
+      "name": "caption",
+      "value": "تسليح العمود"
+     }
+    ],
+    "voice_ar": "ثَالِثًا العَمُودُ. نَضْرِبُ الطُّولَ فِي صِفْر فَاصِل سَبْعَةٍ، ثُمَّ نَحْسُبُ لَامْدَا وَأَلْفَا.",
+    "voice_en": "Third, the column. We multiply the length by 0.7, then compute lambda and alpha.",
+    "caption_ar": "تسليح العمود",
+    "caption_en": "Steel of a column",
+    "source_ids": [
+     "tm/brain/civ_ch05.json#skill_cards/T-CIV-05-03"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "l_f = 0.7\\,l_0"
+     },
+     {
+      "name": "to",
+      "value": "\\lambda = \\frac{2\\sqrt{3}\\,l_f}{a}"
+     },
+     {
+      "name": "accent",
+      "value": "\\alpha = \\frac{0.85}{1 + 0.2\\left(\\frac{\\lambda}{35}\\right)^{2}}"
+     }
+    ],
+    "voice_ar": "ثُمَّ يَأْتِي مُعَامِلُ أَلْفَا، وَبِهِ نَحْسُبُ مَقْطَعَ الفُولَاذِ بَيْنَ حَدٍّ أَدْنَى وَخَمْسَةٍ بِالمِائَةِ مِنَ المَقْطَعِ.",
+    "voice_en": "Then comes the coefficient alpha, and with it we compute the steel section between a minimum and 5% of the section.",
+    "caption_ar": "معامل ألفا",
+    "caption_en": "The alpha coefficient",
+    "source_ids": [
+     "tm/brain/civ_ch05.json#skill_cards/T-CIV-05-03"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "universal.labelled_diagram",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3016/chapter_05/svg/civ_ch05_section.svg"
+     },
+     {
+      "name": "labels",
+      "value": "قضيب في كل زاوية || إطار || التغليف"
+     },
+     {
+      "name": "accent_label",
+      "value": "قضيب في كل زاوية"
+     }
+    ],
+    "voice_ar": "رَابِعًا الرَّسْمُ: قَضِيبٌ فِي كُلِّ زَاوِيَةٍ، ثُمَّ إِطَارٌ يُحِيطُ بِالقُضْبَانِ، مَعَ تَغْلِيفٍ.",
+    "voice_en": "Fourth, the sketch: a bar in each corner, then a frame around the bars, with a cover.",
+    "caption_ar": "القضبان ورسم المقطع",
+    "caption_en": "Bars and the sketch",
+    "source_ids": [
+     "tm/brain/civ_ch05.json#skill_cards/T-CIV-05-04"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "1 MPa = 10 daN/cm²"
+     },
+     {
+      "name": "color",
+      "value": "amber"
+     }
+    ],
+    "voice_ar": "وَالوَحَدَاتُ مُهِمَّةٌ: مِيغَا بَاسْكَال وَاحِدٌ يُسَاوِي عَشَرَةَ دَكَا نِيُوتِن عَلَى سَنْتِيمِتْرٍ مُرَبَّعٍ.",
+    "voice_en": "Units matter: one MPa equals ten daN per square centimetre.",
+    "caption_ar": "انتبهوا للوحدات",
+    "caption_en": "Watch the units",
+    "source_ids": [
+     "tm/brain/civ_ch05.json#skill_cards/T-CIV-05-05"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "البكالوريا 2019: الأكبر هو 21.38 cm²"
+     },
+     {
+      "name": "highlight",
+      "value": "21.38 cm²"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "وَفِي البَكَالُورْيَا لِسَنَةِ أَلْفَيْنِ وَتِسْعَةَ عَشَرَ كَانَ الأَكْبَرُ وَاحِدًا وَعِشْرِينَ فَاصِل ثَمَانِيَةً وَثَلَاثِينَ سَنْتِيمِتْرًا مُرَبَّعًا.",
+    "voice_en": "In the 2019 bac the larger section was 21.38 cm².",
+    "caption_ar": "البكالوريا 2019",
+    "caption_en": "Bac 2019",
+    "source_ids": [
+     "tm/out/3016/chapter_05/practice.json#p_r01"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِنُرَاجِعَ فُصُولًا أُخْرَى مَعًا.",
+   "voice_en": "Follow Fhemt so we can revise more chapters together.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3016/chapter_05/source.json#chapter.title",
+   "tm/brain/civ_ch05.json#skill_cards/T-CIV-05-01",
+   "tm/brain/civ_ch05.json#skill_cards/T-CIV-05-02",
+   "tm/brain/civ_ch05.json#skill_cards/T-CIV-05-03",
+   "tm/brain/civ_ch05.json#skill_cards/T-CIV-05-04",
+   "tm/brain/civ_ch05.json#skill_cards/T-CIV-05-05",
+   "tm/out/3016/chapter_05/practice.json#p_r01"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "ft28 = 0.6 + 0.06 x 30 = 2.4 MPa",
+    "lhs": "0.6 + 0.06*30",
+    "rhs": "2.4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.0001
+   },
+   {
+    "claim_en": "90*sqrt(1.6 x 2.4) = 176.36",
+    "lhs": "90*sqrt(Float(1.6)*Float(2.4))",
+    "rhs": "176.36",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.01
+   },
+   {
+    "claim_en": "Half of fe = 400 is 200",
+    "lhs": "Rational(1,2)*400",
+    "rhs": "200",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2019: ft28 = 0.6 + 0.06 x 35 = 2.7 MPa",
+    "lhs": "0.6 + 0.06*35",
+    "rhs": "2.7",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.0001
+   },
+   {
+    "claim_en": "Bac 2019: 90*sqrt(1.6 x 2.7) = 187.07 MPa",
+    "lhs": "90*sqrt(Float(1.6)*Float(2.7))",
+    "rhs": "187.07",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.02
+   },
+   {
+    "claim_en": "Bac 2019: Aser = 4000/187.06 = 21.38 cm2",
+    "lhs": "4000/Float(187.06)",
+    "rhs": "21.38",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.01
+   },
+   {
+    "claim_en": "1 MPa = 10 daN/cm2",
+    "lhs": "Integer(1000000)/Integer(10)/Integer(10000)",
+    "rhs": "10",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The pack has no bac_facts count, so no bac-index count is mentioned.",
+   "The pack does not name l0 (it is only called 'the length' in the voice), nor describe lambda as slenderness.",
+   "The pack gives no explanation of why the steel alone resists tension beyond 'tensioned concrete is ignored'."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 151,
+  "est_seconds": 66,
+  "declared_seconds": 74,
+  "styles_used": [
+   "math_motion",
+   "notebook",
+   "whiteboard"
+  ],
+  "sympy": [
+   {
+    "claim_en": "ft28 = 0.6 + 0.06 x 30 = 2.4 MPa",
+    "lhs": "0.6 + 0.06*30",
+    "rhs": "2.4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.0001,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.0001 (|diff| = 0)",
+     "lhs": "2.40000000000000",
+     "rhs": "2.40000000000000"
+    }
+   },
+   {
+    "claim_en": "90*sqrt(1.6 x 2.4) = 176.36",
+    "lhs": "90*sqrt(Float(1.6)*Float(2.4))",
+    "rhs": "176.36",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.01,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.01 (|diff| = 0.00326)",
+     "lhs": "176.363261480389",
+     "rhs": "176.360000000000"
+    }
+   },
+   {
+    "claim_en": "Half of fe = 400 is 200",
+    "lhs": "Rational(1,2)*400",
+    "rhs": "200",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "200",
+     "rhs": "200"
+    }
+   },
+   {
+    "claim_en": "Bac 2019: ft28 = 0.6 + 0.06 x 35 = 2.7 MPa",
+    "lhs": "0.6 + 0.06*35",
+    "rhs": "2.7",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.0001,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.0001 (|diff| = 0)",
+     "lhs": "2.70000000000000",
+     "rhs": "2.70000000000000"
+    }
+   },
+   {
+    "claim_en": "Bac 2019: 90*sqrt(1.6 x 2.7) = 187.07 MPa",
+    "lhs": "90*sqrt(Float(1.6)*Float(2.7))",
+    "rhs": "187.07",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.02,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.02 (|diff| = 0.00851)",
+     "lhs": "187.061487217439",
+     "rhs": "187.070000000000"
+    }
+   },
+   {
+    "claim_en": "Bac 2019: Aser = 4000/187.06 = 21.38 cm2",
+    "lhs": "4000/Float(187.06)",
+    "rhs": "21.38",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.01,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.01 (|diff| = 0.00351)",
+     "lhs": "21.3835133112370",
+     "rhs": "21.3800000000000"
+    }
+   },
+   {
+    "claim_en": "1 MPa = 10 daN/cm2",
+    "lhs": "Integer(1000000)/Integer(10)/Integer(10000)",
+    "rhs": "10",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "10",
+     "rhs": "10"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 7629,
+  "output_tokens": 18352,
+  "output_tokens_details": {
+   "thinking_tokens": 13338
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.100041,
+ "batch_price": true,
+ "fails": []
+}

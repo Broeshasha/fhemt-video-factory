@@ -1,0 +1,540 @@
+{
+ "id": "KEY-3004-M-TRF-08",
+ "job": {
+  "id": "KEY-3004-M-TRF-08",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_trans",
+  "module": "3004",
+  "chapter": "chapter_09",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-TRF-08",
+  "bac_count": 0,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "تكرار تشابه",
+   "en": "Iterating a similarity"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "النسبة nk والزاوية θ"
+    },
+    {
+     "name": "right",
+     "value": "النسبة kⁿ والزاوية nθ"
+    },
+    {
+     "name": "cross_out",
+     "value": "nk"
+    },
+    {
+     "name": "fix",
+     "value": "kⁿ"
+    }
+   ],
+   "voice_ar": "كَيْفَ نُكَرِّرُ تَشَابُهًا؟ هُنَاكَ فَخٌّ كَلَاسِيكِيٌّ.",
+   "voice_en": "How do we iterate a similarity? There is a classic trap.",
+   "caption_ar": "فخ كلاسيكي في تكرار التشابه",
+   "caption_en": "A classic trap when iterating a similarity",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-285",
+    "v2/brain/math_trans.json#skill_cards/M-TRF-08"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "S=(\\Omega ; k ; \\theta)"
+     },
+     {
+      "name": "to",
+      "value": "S^{n}=(\\Omega ; k^{n} ; n\\theta)"
+     },
+     {
+      "name": "accent",
+      "value": "k^{n} ; n\\theta"
+     }
+    ],
+    "voice_ar": "لِيَكُنْ تَشَابُهٌ مَرْكَزُهُ أُومِيغَا. تَكْرَارُهُ إِنْ مَرَّةً: نِسْبَتُهُ كَا أُسْ إِنْ، وَزَاوِيَتُهُ إِنْ ضَرْبَ تِيتَا.",
+    "voice_en": "Let a similarity have centre Omega. Iterating it n times: its ratio is k to the power n, and its angle is n times theta.",
+    "caption_ar": "Sⁿ نسبته kⁿ وزاويته nθ",
+    "caption_en": "Sⁿ has ratio kⁿ and angle nθ",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-08"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "z_{n+1}-\\omega=a\\,(z_n-\\omega)"
+     },
+     {
+      "name": "term",
+      "value": "a"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "z_n-\\omega=a^{n}(z_0-\\omega)"
+     }
+    ],
+    "voice_ar": "إِذَا كَانَتْ كُلُّ نُقْطَةٍ صُورَةَ سَابِقَتِهَا، فَإِنَّ زِدْ إِنْ نَاقِصَ أُومِيغَا مُتَتَالِيَةٌ هَنْدَسِيَّةٌ أَسَاسُهَا أَ.",
+    "voice_en": "If each point is the image of the previous one, then z_n minus omega is a geometric sequence with common ratio a.",
+    "caption_ar": "متتالية هندسية أساسها a",
+    "caption_en": "A geometric sequence with ratio a",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-08"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "zₙ − ω = aⁿ⁻¹(z₀ − ω)"
+     },
+     {
+      "name": "right",
+      "value": "zₙ − ω = aⁿ(z₀ − ω)"
+     },
+     {
+      "name": "cross_out",
+      "value": "aⁿ⁻¹"
+     },
+     {
+      "name": "fix",
+      "value": "aⁿ"
+     }
+    ],
+    "voice_ar": "لِنَنْتَبِهْ لِخَطَإِ الأُسِّ: لَيْسَ أَ أُسْ إِنْ نَاقِصُ وَاحِدٍ، وَلَا أَ أُسْ إِنْ زَائِدُ وَاحِدٍ. الأُسُّ هُوَ إِنْ.",
+    "voice_en": "Let's watch out for the wrong power: it is not a to the n minus one, nor a to the n plus one. The power is n.",
+    "caption_ar": "الأس هو n بالضبط",
+    "caption_en": "The power is exactly n",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-285"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "z_{n+1}=2i\\,z_n"
+     },
+     {
+      "name": "to",
+      "value": "z_n=(2i)^{n}"
+     },
+     {
+      "name": "accent",
+      "value": "(2i)^{n}"
+     }
+    ],
+    "voice_ar": "كُلُّ لَاحِقَةٍ تُسَاوِي سَابِقَتَهَا ضَرْبَ اثْنَيْنِ فِي العَدَدِ التَّخَيُّلِيِّ. وَالبِدَايَةُ وَاحِدٌ، فَنَجِدُ هَذَا الجُدَاءَ مَرْفُوعًا إِلَى الأُسِّ إِنْ.",
+    "voice_en": "Each affix equals the previous one times 2i. The start is 1, so we get this product raised to the power n.",
+    "caption_ar": "مثال: zₙ = (2i)ⁿ",
+    "caption_en": "Example: zₙ = (2i)ⁿ",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-08"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\frac{n\\pi}{2}=k\\pi"
+     },
+     {
+      "name": "cancel",
+      "value": "\\pi"
+     },
+     {
+      "name": "result",
+      "value": "\\frac{n}{2}=k"
+     }
+    ],
+    "voice_ar": "زِدْ إِنْ حَقِيقِيٌّ عِنْدَمَا يُسَاوِي إِنْ بِي عَلَى اثْنَيْنِ عَدَدًا صَحِيحًا ضَرْبَ بِي. نَحْذِفُ بِي، فَيَكُونُ إِنْ زَوْجِيًّا.",
+    "voice_en": "z_n is real when n pi over 2 equals an integer times pi. We cancel pi, so n is even.",
+    "caption_ar": "النقطة على محور الفواصل ⇔ n زوجي",
+    "caption_en": "The point is on the x-axis ⇔ n is even",
+    "source_ids": [
+     "v2/brain/math_trans.json#skill_cards/M-TRF-08"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2013 - دورة جوان - شعبة الرياضيات - التمرين الثاني"
+     },
+     {
+      "name": "question",
+      "value": "S: z′ = 2e^{iπ/3}(z − i) + i ، Ω(i) ، S(O) = C ، S(C) = D ، S(D) = E. بيّن أنّ O و Ω و E في استقامية."
+     }
+    ],
+    "voice_ar": "سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، دَوْرَةِ جُوَانَ أَلْفَيْنِ وَثَلَاثَةَ عَشَرَ، شُعْبَةِ الرِّيَاضِيَّاتِ. المَطْلُوبُ: بُرْهَانُ أَنَّ ثَلَاثَ نِقَاطٍ فِي اسْتِقَامَةٍ.",
+    "voice_en": "A real bac question, June 2013 session, Mathematics stream. Required: prove that three points are collinear.",
+    "caption_ar": "سؤال حقيقي من البكالوريا 2013",
+    "caption_en": "A real bac question, 2013",
+    "source_ids": [
+     "v2/out/3014/chapter_11/practice.json#p_01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "S^{3}=(\\Omega ; 2^{3} ; 3\\cdot\\frac{\\pi}{3})"
+     },
+     {
+      "name": "to",
+      "value": "\\overrightarrow{\\Omega E}=-8\\,\\overrightarrow{\\Omega O}"
+     },
+     {
+      "name": "accent",
+      "value": "-8"
+     }
+    ],
+    "voice_ar": "هُنَا النِّسْبَةُ اثْنَانِ وَالزَّاوِيَةُ بِي عَلَى ثَلَاثَةٍ. بَعْدَ ثَلَاثِ مَرَّاتٍ: ثَمَانِيَةٌ وَبِي. فَالتَّشَابُهُ تَحَاكٍ نِسْبَتُهُ سَالِبُ ثَمَانِيَةٍ.",
+    "voice_en": "Here the ratio is 2 and the angle is pi over 3. After three times: 8 and pi. So it is a homothety of ratio -8.",
+    "caption_ar": "S³ تحاكٍ نسبته −8",
+    "caption_en": "S³ is a homothety of ratio −8",
+    "source_ids": [
+     "v2/out/3014/chapter_11/practice.json#p_01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال الرابع"
+     },
+     {
+      "name": "points",
+      "value": "0.75"
+     }
+    ],
+    "voice_ar": "هَذَا السُّؤَالُ قِيمَتُهُ صِفْرٌ فَاصِلٌ خَمْسَةٌ وَسَبْعُونَ نُقْطَةً. وَالخُطُوَاتُ حَلٌّ مُقْتَرَحٌ مِنْ فْهِمْتْ.",
+    "voice_en": "This question is worth 0.75 points. The steps are a solution suggested by Fhemt.",
+    "caption_ar": "0.75 نقطة - حل مقترح",
+    "caption_en": "0.75 points - a suggested solution",
+    "source_ids": [
+     "v2/out/3014/chapter_11/practice.json#p_01"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_09/source.json#chapter.title",
+   "v2/brain/math_trans.json#skill_cards/M-TRF-08",
+   "v2/brain/misconceptions/math.json#MC-MATH-285",
+   "v2/out/3014/chapter_11/practice.json#p_01"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "k^n with k=2, n=3 gives ratio 8",
+    "lhs": "2**3",
+    "rhs": "8",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "n*theta with n=3, theta=pi/3 gives angle pi",
+    "lhs": "3*(pi/3)",
+    "rhs": "pi",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "n*pi/2 = k*pi gives n/2 = k after cancelling pi",
+    "lhs": "(n*pi/2)/pi",
+    "rhs": "n/2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong ratio n*k (2*3=6) is not k^n (8)",
+    "lhs": "2*3",
+    "rhs": "2**3",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong angle theta (pi/3) is not n*theta (pi) for n=3",
+    "lhs": "3*(pi/3)",
+    "rhs": "pi/3",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong power a^(n-1) is not a^n (a=2, n=3)",
+    "lhs": "2**(3-1)",
+    "rhs": "2**3",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Geometric step: a^(n+1)*w = a*(a^n*w)",
+    "lhs": "a**(n+1)*w",
+    "rhs": "a*(a**n*w)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Homothety ratio of S^3 is -8 (ratio 8, angle pi)",
+    "lhs": "-(2**3)",
+    "rhs": "-8",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Imaginary parts: z_E - i = 9-1 = 8 and -8*(z_O - i) = -8*(0-1) = 8",
+    "lhs": "9-1",
+    "rhs": "-8*(0-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count for M-TRF-08 is 0 scored questions, so it is deliberately not used.",
+   "Arabic readings of k (كَا), theta (تِيتَا), a (أَ) and the imaginary unit (العَدَدُ التَّخَيُّلِيُّ) are not in the pronunciation file and need a native check.",
+   "The first-method calculation of z_C, z_D, z_E (z_E = 9i) from the pack is not shown, only the homothety method.",
+   "Complex-number identities cannot be checked with the allowed sympy names, so only real-number parts are in math_checks."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 6 bac_paper.exam_sheet.header 61 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 145,
+  "est_seconds": 63,
+  "declared_seconds": 68,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "k^n with k=2, n=3 gives ratio 8",
+    "lhs": "2**3",
+    "rhs": "8",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "8",
+     "rhs": "8"
+    }
+   },
+   {
+    "claim_en": "n*theta with n=3, theta=pi/3 gives angle pi",
+    "lhs": "3*(pi/3)",
+    "rhs": "pi",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "pi",
+     "rhs": "pi"
+    }
+   },
+   {
+    "claim_en": "n*pi/2 = k*pi gives n/2 = k after cancelling pi",
+    "lhs": "(n*pi/2)/pi",
+    "rhs": "n/2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "n/2",
+     "rhs": "n/2"
+    }
+   },
+   {
+    "claim_en": "Wrong ratio n*k (2*3=6) is not k^n (8)",
+    "lhs": "2*3",
+    "rhs": "2**3",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 2)",
+     "lhs": "6",
+     "rhs": "8"
+    }
+   },
+   {
+    "claim_en": "Wrong angle theta (pi/3) is not n*theta (pi) for n=3",
+    "lhs": "3*(pi/3)",
+    "rhs": "pi/3",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 2.09)",
+     "lhs": "pi",
+     "rhs": "pi/3"
+    }
+   },
+   {
+    "claim_en": "Wrong power a^(n-1) is not a^n (a=2, n=3)",
+    "lhs": "2**(3-1)",
+    "rhs": "2**3",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 4)",
+     "lhs": "4",
+     "rhs": "8"
+    }
+   },
+   {
+    "claim_en": "Geometric step: a^(n+1)*w = a*(a^n*w)",
+    "lhs": "a**(n+1)*w",
+    "rhs": "a*(a**n*w)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "a**(n + 1)*w",
+     "rhs": "a*a**n*w"
+    }
+   },
+   {
+    "claim_en": "Homothety ratio of S^3 is -8 (ratio 8, angle pi)",
+    "lhs": "-(2**3)",
+    "rhs": "-8",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-8",
+     "rhs": "-8"
+    }
+   },
+   {
+    "claim_en": "Imaginary parts: z_E - i = 9-1 = 8 and -8*(z_O - i) = -8*(0-1) = 8",
+    "lhs": "9-1",
+    "rhs": "-8*(0-1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "8",
+     "rhs": "8"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4410,
+  "output_tokens": 20151,
+  "output_tokens_details": {
+   "thinking_tokens": 15368
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.105817,
+ "batch_price": true
+}

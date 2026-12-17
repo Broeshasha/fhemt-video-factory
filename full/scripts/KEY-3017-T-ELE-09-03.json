@@ -1,0 +1,477 @@
+{
+ "id": "KEY-3017-T-ELE-09-03",
+ "job": {
+  "id": "KEY-3017-T-ELE-09-03",
+  "kind": "key_idea",
+  "subject": "tech",
+  "batch": "tm/ele_ch09",
+  "module": "3017",
+  "chapter": "chapter_09",
+  "also_modules": [],
+  "skill": "T-ELE-09-03",
+  "bac_count": 0,
+  "styles": [
+   "whiteboard",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "مردود المحول في دقيقة",
+   "en": "Transformer efficiency in a minute"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "whiteboard",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "whiteboard.diagram_draw",
+   "params": [
+    {
+     "name": "figure",
+     "value": "tm/out/3017/chapter_09/svg/ele_ch09_eta.svg"
+    },
+    {
+     "name": "caption",
+     "value": "لماذا المردود أصغر من واحد؟"
+    }
+   ],
+   "voice_ar": "لِمَاذَا يَكُونُ مَرْدُودُ المُحَوِّلِ أَصْغَرَ مِنْ وَاحِدٍ؟",
+   "voice_en": "Why is the efficiency of a transformer smaller than one?",
+   "caption_ar": "لماذا المردود أصغر من 1؟",
+   "caption_en": "Why is the efficiency smaller than 1?",
+   "source_ids": [
+    "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-03"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "P1 = P2 + Pf + Pj"
+     },
+     {
+      "name": "highlight",
+      "value": "Pf + Pj"
+     },
+     {
+      "name": "mark",
+      "value": "underline"
+     }
+    ],
+    "voice_ar": "اِسْتِطَاعَةُ الدُّخُولِ بِي وَاحِد تُسَاوِي بِي اثْنَيْنِ زَائِدَ الضَّيَاعَيْنِ: بِي إِفْ وَبِي جِي. لِذَلِكَ يَكُونُ المَرْدُودُ أَصْغَرَ مِنْ وَاحِدٍ.",
+    "voice_en": "Input power P1 equals P2 plus the two losses, Pf and Pj. That is why the efficiency is smaller than one.",
+    "caption_ar": "حصيلة الاستطاعات",
+    "caption_en": "The power balance",
+    "source_ids": [
+     "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-03"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "مثال محلول"
+     },
+     {
+      "name": "question",
+      "value": "محول 100 VA ، cosφ2 = 0.8 ، Pf = 8.2 W ، Pj = 9.7 W. احسب η."
+     }
+    ],
+    "voice_ar": "لِنَحُلَّ مِثَالًا. مُحَوِّلٌ مِائَةُ فُولْطْ أَمْبِير، وَمُعَامِلُ اِسْتِطَاعَتِهِ صِفْر فَاصِل ثَمَانِيَة. الضَّيَاعَانِ: ثَمَانِيَة فَاصِل اثْنَان وَتِسْعَة فَاصِل سَبْعَة وَاطْ.",
+    "voice_en": "Let's solve an example. A 100 VA transformer, power factor 0.8. The losses: 8.2 and 9.7 W.",
+    "caption_ar": "مثال: احسب المردود",
+    "caption_en": "Example: find the efficiency",
+    "source_ids": [
+     "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-03"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "P2 = 100 × 0.8 = 80 W"
+     },
+     {
+      "name": "highlight",
+      "value": "80 W"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "أَوَّلًا نَحْسُبُ بِي اثْنَيْنِ: مِائَةٌ ضَرْبَ صِفْر فَاصِل ثَمَانِيَة تُسَاوِي ثَمَانِينَ وَاطْ.",
+    "voice_en": "First we compute P2: 100 times 0.8 equals 80 W.",
+    "caption_ar": "الخطوة الأولى: P2",
+    "caption_en": "Step one: P2",
+    "source_ids": [
+     "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-03"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "η = 80/(80 + 8.2)"
+     },
+     {
+      "name": "right",
+      "value": "η = 80/(80 + 8.2 + 9.7)"
+     },
+     {
+      "name": "cross_out",
+      "value": "(80 + 8.2)"
+     },
+     {
+      "name": "fix",
+      "value": "+ 9.7"
+     }
+    ],
+    "voice_ar": "فَخٌّ شَائِعٌ: نَنْسَى أَحَدَ الضَّيَاعَيْنِ فِي المَقَامِ. الصَّحِيحُ: المَقَامُ هُوَ بِي اثْنَيْنِ زَائِدَ الضَّيَاعَيْنِ مَعًا.",
+    "voice_en": "A classic trap: forgetting one of the two losses in the denominator. The right way: the denominator is P2 plus both losses together.",
+    "caption_ar": "لا تنسوا أحد الضياعين",
+    "caption_en": "Don't forget one of the losses",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0115"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "η = 80/(80 + 8.2 + 9.7) ≈ 0.817"
+     },
+     {
+      "name": "highlight",
+      "value": "≈ 0.817"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "المَقَامُ ثَمَانُونَ زَائِدَ ثَمَانِيَة فَاصِل اثْنَان زَائِدَ تِسْعَة فَاصِل سَبْعَة. المَرْدُودُ يُقَارِبُ صِفْر فَاصِل ثَمَانِمِائَةٍ وَسَبْعَةَ عَشَرَ.",
+    "voice_en": "The denominator is 80 plus 8.2 plus 9.7. The efficiency is about 0.817.",
+    "caption_ar": "المردود ≈ 0.817",
+    "caption_en": "Efficiency ≈ 0.817",
+    "source_ids": [
+     "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-03"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2026 - تقني رياضي - الموضوع الثاني"
+     },
+     {
+      "name": "question",
+      "value": "المحول: 630VA ; 220/24V ; 50Hz. حمولة بتيار اسمي I2N و cosφ2 = 0.6 ، الضياعات الكلية 80.9 W. 19) احسب P2. 20) احسب المردود η."
+     }
+    ],
+    "voice_ar": "وَالآنَ سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا أَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ، المَوْضُوعُ الثَّانِي، تِقْنِيٌّ رِيَاضِيٌّ. المُحَوِّلُ سِتُّمِائَةٍ وَثَلَاثُونَ فُولْطْ أَمْبِير.",
+    "voice_en": "Now a real question from the 2026 bac, subject 2, technical maths. The transformer is 630 VA.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "tm/out/3017/chapter_09/practice.json#p_r01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "P2 = 630 × 0.6 = 378 W ، η ≈ 0.82"
+     },
+     {
+      "name": "highlight",
+      "value": "η ≈ 0.82"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "بِي اثْنَيْنِ تُسَاوِي سِتَّمِائَةٍ وَثَلَاثِينَ ضَرْبَ صِفْر فَاصِل سِتَّة، ثَلَاثُمِائَةٍ وَثَمَانِيَةً وَسَبْعِينَ وَاطْ. وَالمَرْدُودُ يُقَارِبُ صِفْر فَاصِل اثْنَانِ وَثَمَانُونَ.",
+    "voice_en": "P2 equals 630 times 0.6, which is 378 W. The efficiency is about 0.82.",
+    "caption_ar": "P2 = 378 W و η ≈ 0.82",
+    "caption_en": "P2 = 378 W and η ≈ 0.82",
+    "source_ids": [
+     "tm/out/3017/chapter_09/practice.json#p_r01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال 20: المردود η"
+     },
+     {
+      "name": "points",
+      "value": "0.5"
+     }
+    ],
+    "voice_ar": "هَذَا الجُزْءُ يُسَاوِي نِصْفَ عَلَامَةٍ فِي سُلَّمِ التَّنْقِيطِ. اِحْفَظُوا: المَقَامُ هُوَ بِي اثْنَيْنِ زَائِدَ كُلِّ الضَّيَاعَاتِ.",
+    "voice_en": "This part is worth half a point in the marking grid. Remember: the denominator is P2 plus all the losses.",
+    "caption_ar": "المقام = P2 + كل الضياعات",
+    "caption_en": "Denominator = P2 + all the losses",
+    "source_ids": [
+     "tm/out/3017/chapter_09/practice.json#p_r01",
+     "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-03"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3017/chapter_09/source.json#chapter.title",
+   "tm/brain/ele_ch09.json#skill_cards/T-ELE-09-03",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0115",
+   "tm/out/3017/chapter_09/practice.json#p_r01"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "P2 = 100 x 0.8 = 80 W",
+    "lhs": "100*Rational(8,10)",
+    "rhs": "80",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "eta = 80/(80+8.2+9.7) is about 0.817",
+    "lhs": "80/(80+Rational(82,10)+Rational(97,10))",
+    "rhs": "0.817",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.0005
+   },
+   {
+    "claim_en": "The wrong version (forgetting Pj) does not give 0.817",
+    "lhs": "80/(80+Rational(82,10))",
+    "rhs": "0.817",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0.0005
+   },
+   {
+    "claim_en": "Efficiency P2/(P2+Pf+Pj) is not equal to 1 (it is below 1)",
+    "lhs": "P2/(P2+Pf+Pj)",
+    "rhs": "1",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2026: P2 = 630 x 0.6 = 378 W",
+    "lhs": "630*Rational(6,10)",
+    "rhs": "378",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2026: P2 = 24 x 26.25 x 0.6 = 378 W",
+    "lhs": "24*Rational(2625,100)*Rational(6,10)",
+    "rhs": "378",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Bac 2026: eta = 378/(378+80.9) is about 0.82",
+    "lhs": "378/(378+Rational(809,10))",
+    "rhs": "0.82",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005
+   }
+  ],
+  "not_sourced": [
+   "The pack does not spell out that P1 is the input power and that Pf and Pj are the iron and Joule losses; the script only calls them 'the two losses' and reads the letters.",
+   "The exam text on screen is shortened from the real statement (ratings, cosφ2, total losses 80.9 W); numbers are unchanged.",
+   "No count from the bac index is used (bac_fact is null)."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 6 bac_paper.exam_sheet.header 45 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 148,
+  "est_seconds": 64,
+  "declared_seconds": 68,
+  "styles_used": [
+   "bac_paper",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "P2 = 100 x 0.8 = 80 W",
+    "lhs": "100*Rational(8,10)",
+    "rhs": "80",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "80",
+     "rhs": "80"
+    }
+   },
+   {
+    "claim_en": "eta = 80/(80+8.2+9.7) is about 0.817",
+    "lhs": "80/(80+Rational(82,10)+Rational(97,10))",
+    "rhs": "0.817",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.0005,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.0005 (|diff| = 0.00016)",
+     "lhs": "800/979",
+     "rhs": "0.817000000000000"
+    }
+   },
+   {
+    "claim_en": "The wrong version (forgetting Pj) does not give 0.817",
+    "lhs": "80/(80+Rational(82,10))",
+    "rhs": "0.817",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0.0005,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.0005 (|diff| = 0.09)",
+     "lhs": "400/441",
+     "rhs": "0.817000000000000"
+    }
+   },
+   {
+    "claim_en": "Efficiency P2/(P2+Pf+Pj) is not equal to 1 (it is below 1)",
+    "lhs": "P2/(P2+Pf+Pj)",
+    "rhs": "1",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "P2/(P2 + Pf + Pj)",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "Bac 2026: P2 = 630 x 0.6 = 378 W",
+    "lhs": "630*Rational(6,10)",
+    "rhs": "378",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "378",
+     "rhs": "378"
+    }
+   },
+   {
+    "claim_en": "Bac 2026: P2 = 24 x 26.25 x 0.6 = 378 W",
+    "lhs": "24*Rational(2625,100)*Rational(6,10)",
+    "rhs": "378",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "378",
+     "rhs": "378"
+    }
+   },
+   {
+    "claim_en": "Bac 2026: eta = 378/(378+80.9) is about 0.82",
+    "lhs": "378/(378+Rational(809,10))",
+    "rhs": "0.82",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0.005,
+    "result": {
+     "ok": true,
+     "how": "tolerance 0.005 (|diff| = 0.00371)",
+     "lhs": "3780/4589",
+     "rhs": "0.820000000000000"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 5963,
+  "output_tokens": 16843,
+  "output_tokens_details": {
+   "thinking_tokens": 12376
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.09083,
+ "batch_price": true
+}

@@ -1,0 +1,526 @@
+{
+ "id": "KEY-3018-T-MEC-04-02",
+ "job": {
+  "id": "KEY-3018-T-MEC-04-02",
+  "kind": "key_idea",
+  "subject": "tech",
+  "batch": "tm/mec_ch04",
+  "module": "3018",
+  "chapter": "chapter_04",
+  "also_modules": [],
+  "skill": "T-MEC-04-02",
+  "bac_count": 0,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "مميزات المسنن الأسطواني",
+   "en": "Spur gear data"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "d = ?"
+    },
+    {
+     "name": "to",
+     "value": "d = m \\times Z"
+    },
+    {
+     "name": "accent",
+     "value": "m \\times Z"
+    }
+   ],
+   "voice_ar": "كَيْفَ نَحْسُبُ قُطْرَ العَجَلَةِ المُسَنَّنَةِ؟ لِنَرَ ذَلِكَ الآنَ.",
+   "voice_en": "How do we calculate the diameter of a toothed wheel? Let's see it now.",
+   "caption_ar": "قطر العجلة المسننة؟",
+   "caption_en": "The toothed wheel's diameter?",
+   "source_ids": [
+    "tm/brain/mec_ch04.json#skill_cards/T-MEC-04-02"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "d = m + Z"
+     },
+     {
+      "name": "right",
+      "value": "d = m × Z"
+     },
+     {
+      "name": "cross_out",
+      "value": "m + Z"
+     },
+     {
+      "name": "fix",
+      "value": "m × Z"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: جَمْعُ المَدِيُولِ وَعَدَدِ الأَسْنَانِ. الصَّحِيحُ هُوَ الضَّرْبُ.",
+    "voice_en": "A classic trap: adding the module and the number of teeth. The right move is multiplying.",
+    "caption_ar": "الضرب لا الجمع",
+    "caption_en": "Multiply, don't add",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0211",
+     "tm/brain/mec_ch04.json#skill_cards/T-MEC-04-02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "d_a = d + 2m"
+     },
+     {
+      "name": "to",
+      "value": "d_a = m(Z + 2)"
+     },
+     {
+      "name": "accent",
+      "value": "m(Z + 2)"
+     }
+    ],
+    "voice_ar": "قُطْرُ الرَّأْسِ هُوَ القُطْرُ زَائِدًا اثْنَيْنِ ضَرْبَ المَدِيُولِ. وَهُوَ أَيْضًا المَدِيُولُ ضَرْبَ مَجْمُوعِ عَدَدِ الأَسْنَانِ وَاثْنَيْنِ.",
+    "voice_en": "The tip diameter is the diameter plus two times the module. It is also the module times the sum of the number of teeth and two.",
+    "caption_ar": "قطر الرأس",
+    "caption_en": "Tip diameter",
+    "source_ids": [
+     "tm/brain/mec_ch04.json#skill_cards/T-MEC-04-02",
+     "tm/brain/misconceptions/tech.json#MC-TECH-0212"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "d_f = d − 2m"
+     },
+     {
+      "name": "right",
+      "value": "d_f = d − 2.5m"
+     },
+     {
+      "name": "cross_out",
+      "value": "2m"
+     },
+     {
+      "name": "fix",
+      "value": "2.5m"
+     }
+    ],
+    "voice_ar": "وَقُطْرُ القَدَمِ: نَطْرَحُ مِنَ القُطْرِ اثْنَيْنِ فَاصِل خَمْسَةٍ ضَرْبَ المَدِيُولِ. لَيْسَ اثْنَيْنِ فَقَطْ.",
+    "voice_en": "And the root diameter: we subtract two point five times the module from the diameter. Not just two.",
+    "caption_ar": "قطر القدم",
+    "caption_en": "Root diameter",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0213",
+     "tm/brain/mec_ch04.json#skill_cards/T-MEC-04-02"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "a = \\frac{d_1 + d_2}{2}"
+     },
+     {
+      "name": "to",
+      "value": "d_2 = 2a - d_1"
+     },
+     {
+      "name": "accent",
+      "value": "2a - d_1"
+     }
+    ],
+    "voice_ar": "التَّبَاعُدُ المِحْوَرِيُّ هُوَ نِصْفُ مَجْمُوعِ القُطْرَيْنِ. مِنْهُ نَجِدُ القُطْرَ الثَّانِيَ: ضِعْفُ التَّبَاعُدِ نَاقِصَ القُطْرِ الأَوَّلِ.",
+    "voice_en": "The centre distance is half the sum of the two diameters. From it we find the second diameter: twice the centre distance minus the first diameter.",
+    "caption_ar": "التباعد المحوري",
+    "caption_en": "Centre distance",
+    "source_ids": [
+     "tm/brain/mec_ch04.json#skill_cards/T-MEC-04-02",
+     "tm/brain/misconceptions/tech.json#MC-TECH-0214"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "d_1 = 1.25 \\times 16"
+     },
+     {
+      "name": "term",
+      "value": "1.25 \\times 16"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "d_1 = 20"
+     }
+    ],
+    "voice_ar": "مِثَالٌ: المَدِيُولُ وَاحِدٌ فَاصِل خَمْسَةٌ وَعِشْرُونَ مِيلِيمِتْرًا، وَعَدَدُ أَسْنَانِ الأُولَى سِتَّةَ عَشَرَ. القُطْرُ الأَوَّلُ: عِشْرُونَ مِيلِيمِتْرًا.",
+    "voice_en": "Example: the module is 1.25 mm and the first wheel has 16 teeth. The first diameter: 20 mm.",
+    "caption_ar": "قطر العجلة الأولى",
+    "caption_en": "First wheel's diameter",
+    "source_ids": [
+     "tm/brain/mec_ch04.json#skill_cards/T-MEC-04-02"
+    ]
+   },
+   {
+    "seconds": 7.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "d_2 = 2 \\times 70 - 20"
+     },
+     {
+      "name": "to",
+      "value": "d_2 = 120"
+     },
+     {
+      "name": "accent",
+      "value": "120"
+     }
+    ],
+    "voice_ar": "وَالتَّبَاعُدُ المِحْوَرِيُّ سَبْعُونَ مِيلِيمِتْرًا. إِذَنْ: القُطْرُ الثَّانِي يُسَاوِي ضِعْفَ سَبْعِينَ نَاقِصَ عِشْرِينَ، أَيْ مِائَةً وَعِشْرِينَ.",
+    "voice_en": "The centre distance is 70 mm. So the second diameter is twice seventy minus twenty, that is 120.",
+    "caption_ar": "القطر الثاني",
+    "caption_en": "Second diameter",
+    "source_ids": [
+     "tm/brain/mec_ch04.json#skill_cards/T-MEC-04-02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "Z_2 = \\frac{120}{1.25}"
+     },
+     {
+      "name": "term",
+      "value": "120"
+     },
+     {
+      "name": "direction",
+      "value": "up"
+     },
+     {
+      "name": "result",
+      "value": "Z_2 = 96"
+     }
+    ],
+    "voice_ar": "المَدِيُولُ نَفْسُهُ لِلْعَجَلَتَيْنِ. نَقْسِمُ مِائَةً وَعِشْرِينَ عَلَى وَاحِدٍ فَاصِل خَمْسَةٍ وَعِشْرِينَ، فَعَدَدُ أَسْنَانِ العَجَلَةِ الثَّانِيَةِ سِتَّةٌ وَتِسْعُونَ.",
+    "voice_en": "The module is the same for both wheels. We divide 120 by 1.25, so the second wheel has 96 teeth.",
+    "caption_ar": "عدد الأسنان",
+    "caption_en": "Number of teeth",
+    "source_ids": [
+     "tm/brain/mec_ch04.json#skill_cards/T-MEC-04-02",
+     "tm/brain/misconceptions/tech.json#MC-TECH-0214"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "بكالوريا 2026 - تقني رياضي - الموضوع الأول"
+     },
+     {
+      "name": "question",
+      "value": "2.7) أتمم جدول مميزات المتسننات التالي"
+     }
+    ],
+    "voice_ar": "وَفِي البَكَالُورْيَا سَنَةَ أَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ، تَقْنِيٌّ رِيَاضِيٌّ، هَنْدَسَةٌ مِيكَانِيكِيَّةٌ، المَطْلُوبُ: إِتْمَامُ جَدْوَلِ مُمَيِّزَاتِ المُتَسَنِّنَاتِ.",
+    "voice_en": "And in the Bac 2026, technical maths, mechanical engineering, the task: complete the table of gear characteristics.",
+    "caption_ar": "سؤال بكالوريا حقيقي",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "tm/out/3018/chapter_04/practice.json#p_r01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "إتمام جدول المميزات"
+     },
+     {
+      "name": "points",
+      "value": "1"
+     }
+    ],
+    "voice_ar": "وَالجَدْوَلُ كَامِلًا بِنُقْطَةٍ وَاحِدَةٍ فِي التَّصْحِيحِ الرَّسْمِيِّ. وَمِنْهُ: التَّاجُ الدَّاخِلِيُّ سِتُّونَ سِنًّا وَقُطْرُهُ مِائَةٌ وَعِشْرُونَ.",
+    "voice_en": "The whole table is worth one point in the official key. From it: the ring gear has 60 teeth and a diameter of 120.",
+    "caption_ar": "نقطة واحدة",
+    "caption_en": "One point",
+    "source_ids": [
+     "tm/out/3018/chapter_04/practice.json#p_r01"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/mec_ch04.json#skill_cards/T-MEC-04-02",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0211",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0212",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0213",
+   "tm/brain/misconceptions/tech.json#MC-TECH-0214",
+   "tm/out/3018/chapter_04/practice.json#p_r01"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "d1 = 1.25 x 16 = 20",
+    "lhs": "Rational(125,100)*16",
+    "rhs": "20",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "d2 = 2 x 70 - 20 = 120",
+    "lhs": "2*70-20",
+    "rhs": "120",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Z2 = 120 / 1.25 = 96",
+    "lhs": "120/Rational(125,100)",
+    "rhs": "96",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "da = d + 2m = m(Z + 2) with d = mZ",
+    "lhs": "m*Z+2*m",
+    "rhs": "m*(Z+2)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "From a = (d1 + d2)/2 we get d2 = 2a - d1",
+    "lhs": "2*((d1+d2)/2)-d1",
+    "rhs": "d2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong version d = m + Z is NOT equal to m x Z",
+    "lhs": "m+Z",
+    "rhs": "m*Z",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong root diameter d - 2m is NOT equal to d - 2.5m",
+    "lhs": "d-2*m",
+    "rhs": "d-Rational(5,2)*m",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "Ring gear formulas (a = (d2 - d1)/2 and da = d - 2m) were left out for time, although they are in the key idea."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 8 bac_paper.exam_sheet.header 42 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 146,
+  "est_seconds": 63,
+  "declared_seconds": 72,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "d1 = 1.25 x 16 = 20",
+    "lhs": "Rational(125,100)*16",
+    "rhs": "20",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "20",
+     "rhs": "20"
+    }
+   },
+   {
+    "claim_en": "d2 = 2 x 70 - 20 = 120",
+    "lhs": "2*70-20",
+    "rhs": "120",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "120",
+     "rhs": "120"
+    }
+   },
+   {
+    "claim_en": "Z2 = 120 / 1.25 = 96",
+    "lhs": "120/Rational(125,100)",
+    "rhs": "96",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "96",
+     "rhs": "96"
+    }
+   },
+   {
+    "claim_en": "da = d + 2m = m(Z + 2) with d = mZ",
+    "lhs": "m*Z+2*m",
+    "rhs": "m*(Z+2)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "Z*m + 2*m",
+     "rhs": "m*(Z + 2)"
+    }
+   },
+   {
+    "claim_en": "From a = (d1 + d2)/2 we get d2 = 2a - d1",
+    "lhs": "2*((d1+d2)/2)-d1",
+    "rhs": "d2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "d2",
+     "rhs": "d2"
+    }
+   },
+   {
+    "claim_en": "The wrong version d = m + Z is NOT equal to m x Z",
+    "lhs": "m+Z",
+    "rhs": "m*Z",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "Z + m",
+     "rhs": "Z*m"
+    }
+   },
+   {
+    "claim_en": "The wrong root diameter d - 2m is NOT equal to d - 2.5m",
+    "lhs": "d-2*m",
+    "rhs": "d-Rational(5,2)*m",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "d - 2*m",
+     "rhs": "d - 5*m/2"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 6642,
+  "output_tokens": 16445,
+  "output_tokens_details": {
+   "thinking_tokens": 11815
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.089519,
+ "batch_price": true
+}

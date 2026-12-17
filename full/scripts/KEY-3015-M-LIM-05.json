@@ -1,0 +1,505 @@
+{
+ "id": "KEY-3015-M-LIM-05",
+ "job": {
+  "id": "KEY-3015-M-LIM-05",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch03",
+  "module": "3015",
+  "chapter": "chapter_03",
+  "also_modules": [],
+  "skill": "M-LIM-05",
+  "bac_count": 7,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "نهايات الأسية: الأسية تغلب كل قوة",
+   "en": "Limits with exp: the exponential beats every power"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\frac{e^{x}}{x^{2}}"
+    },
+    {
+     "name": "to",
+     "value": "\\lim_{x \\to +\\infty} \\frac{e^{x}}{x^{2}} = +\\infty"
+    },
+    {
+     "name": "accent",
+     "value": "+\\infty"
+    }
+   ],
+   "voice_ar": "مَنْ يَغْلِبُ عِنْدَ زَائِدِ مَا لَا نِهَايَةٍ: الأُسِّيَّةُ أَمْ قُوَّةُ إِكْس؟",
+   "voice_en": "Who wins at plus infinity: the exponential or a power of x?",
+   "caption_ar": "من يغلب عند +∞؟",
+   "caption_en": "Who wins at +∞?",
+   "source_ids": [
+    "tm/brain/tm_ch03.json#skill_cards/M-LIM-05"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "math_motion.graph_draw",
+    "params": [
+     {
+      "name": "curve",
+      "value": "e^{x}"
+     },
+     {
+      "name": "x_min",
+      "value": "-2"
+     },
+     {
+      "name": "x_max",
+      "value": "3"
+     },
+     {
+      "name": "marks",
+      "value": "$x^{2}e^{-x} \\to 0$"
+     },
+     {
+      "name": "accent",
+      "value": "الأسية تغلب كل قوة لـ $x$"
+     }
+    ],
+    "voice_ar": "الأُسِّيَّةُ تَغْلِبُ كُلَّ قُوَّةٍ لِإِكْس. إِذَنْ إِكْس تَرْبِيع ضَرْبُ أُسِّيَّةِ سَالِبِ إِكْس يَؤُولُ إِلَى صِفْرٍ.",
+    "voice_en": "The exponential beats every power of x. So x squared times e to the minus x tends to zero.",
+    "caption_ar": "الأسية تغلب كل قوة",
+    "caption_en": "The exponential beats every power",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-05"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "e^{x}-3x"
+     },
+     {
+      "name": "to",
+      "value": "e^{x}\\left(1-3xe^{-x}\\right)"
+     },
+     {
+      "name": "accent",
+      "value": "e^{x}"
+     }
+    ],
+    "voice_ar": "لِنَحْسُبْ أُسِّيَّةَ إِكْس نَاقِصَ ثَلَاثَةِ إِكْس. حَالَةُ مَا لَا نِهَايَةٍ نَاقِصِ مَا لَا نِهَايَةٍ. نُخْرِجُ الأُسِّيَّةَ عَامِلًا.",
+    "voice_en": "Let's compute e to the x minus 3x. It is the form infinity minus infinity. We factor out the exponential.",
+    "caption_ar": "∞ − ∞ عند +∞: نُخرج eˣ عاملا",
+    "caption_en": "∞ − ∞ at +∞: factor out eˣ",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "e^{x}\\left(1-3xe^{-x}\\right)"
+     },
+     {
+      "name": "cancel",
+      "value": "3xe^{-x}"
+     },
+     {
+      "name": "result",
+      "value": "\\lim_{x \\to +\\infty}(e^{x}-3x)=+\\infty"
+     }
+    ],
+    "voice_ar": "إِكْس ضَرْبُ أُسِّيَّةِ سَالِبِ إِكْس يَؤُولُ إِلَى صِفْرٍ، فَالقَوْسُ يَؤُولُ إِلَى وَاحِدٍ. وَالأُسِّيَّةُ تَؤُولُ إِلَى زَائِدِ مَا لَا نِهَايَةٍ.",
+    "voice_en": "x times e to the minus x tends to zero, so the bracket tends to one. And the exponential tends to plus infinity.",
+    "caption_ar": "القوس → 1 و eˣ → +∞",
+    "caption_en": "Bracket → 1 and eˣ → +∞",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "$x^{n}$ تغلب $e^{x}$ عند $+\\infty$"
+     },
+     {
+      "name": "right",
+      "value": "$e^{x}$ تغلب كل قوة لـ $x$ عند $+\\infty$"
+     },
+     {
+      "name": "cross_out",
+      "value": "$x^{n}$ تغلب $e^{x}$"
+     },
+     {
+      "name": "fix",
+      "value": "$e^{x}$ تغلب كل قوة"
+     }
+    ],
+    "voice_ar": "فَخٌّ شَائِعٌ: ظَنُّ أَنَّ قُوَّةَ إِكْس تَغْلِبُ الأُسِّيَّةَ عِنْدَ زَائِدِ مَا لَا نِهَايَةٍ. الصَّحِيحُ: الأُسِّيَّةُ تَغْلِبُ كُلَّ قُوَّةٍ.",
+    "voice_en": "A common trap: thinking a power of x beats the exponential at plus infinity. The truth: the exponential beats every power.",
+    "caption_ar": "فخ شائع في المقارنة",
+    "caption_en": "A common trap in the comparison",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-112"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "البكالوريا 2023، دورة جوان، تقني رياضي، التمرين 4"
+     },
+     {
+      "name": "question",
+      "value": "$f(x) = -x + 4 + (2x-3)e^{x}$. احسب $\\lim_{x \\to -\\infty} f(x)$ ثم بيّن أن $\\lim_{x \\to +\\infty} f(x) = +\\infty$"
+     }
+    ],
+    "voice_ar": "هَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، دَوْرَةِ جُوَانَ أَلْفَيْنِ وَثَلَاثَةٍ وَعِشْرِينَ، شُعْبَةِ تِقْنِي رِيَاضِي.",
+    "voice_en": "This is a real bac question, June 2023 session, Technical Maths stream.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "tm/out/3015/chapter_03/practice.json#tp_06"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "عند $+\\infty$: $(2-\\frac{3}{x})e^{x} \\to +\\infty$ إذن $f(x) \\to +\\infty$"
+     },
+     {
+      "name": "circle",
+      "value": "$(2-\\frac{3}{x})e^{x} \\to +\\infty$"
+     }
+    ],
+    "voice_ar": "نُخْرِجُ إِكْس عَامِلًا. اِثْنَانِ نَاقِصُ ثَلَاثَةٍ عَلَى إِكْس، ضَرْبُ الأُسِّيَّةِ، يَؤُولُ إِلَى زَائِدِ مَا لَا نِهَايَةٍ.",
+    "voice_en": "We factor out x. Two minus three over x, times the exponential, tends to plus infinity.",
+    "caption_ar": "أخرجنا x عاملا",
+    "caption_en": "We factored out x",
+    "source_ids": [
+     "tm/out/3015/chapter_03/practice.json#tp_06"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال 1 أ من الجزء 2"
+     },
+     {
+      "name": "points",
+      "value": "0.5"
+     }
+    ],
+    "voice_ar": "هَذَا السُّؤَالُ بِنِصْفِ نُقْطَةٍ. وَفِي فِهْرِسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ، سَبْعَةُ أَسْئِلَةٍ مُنَقَّطَةٍ تَسْتَعْمِلُ هَذِهِ المَهَارَةَ، فِي خَمْسِ سَنَوَاتٍ مُخْتَلِفَةٍ.",
+    "voice_en": "This question is worth half a point. In our index of real bac papers, seven scored questions use this skill, in five different years.",
+    "caption_ar": "7 أسئلة منقطة في 5 سنوات",
+    "caption_en": "7 scored questions in 5 years",
+    "source_ids": [
+     "tm/out/3015/chapter_03/practice.json#tp_06",
+     "tm/brain/math/bac_steps.json#3015/count/M-LIM-05"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "And now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3015/chapter_03/source.json#chapter.title",
+   "tm/brain/tm_ch03.json#skill_cards/M-LIM-05",
+   "tm/brain/misconceptions/math.json#MC-MATH-112",
+   "tm/brain/math/bac_steps.json#3015/count/M-LIM-05",
+   "tm/out/3015/chapter_03/practice.json#tp_06"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "x^2 e^{-x} tends to 0 at +infinity (equivalently e^x/x^2 tends to +infinity)",
+    "lhs": "limit(x**2*exp(-x), x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "x e^{-x} tends to 0 at +infinity",
+    "lhs": "limit(x*exp(-x), x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "e^x - 3x = e^x (1 - 3x e^{-x})",
+    "lhs": "exp(x)-3*x",
+    "rhs": "exp(x)*(1-3*x*exp(-x))",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "the bracket 1 - 3x e^{-x} tends to 1 at +infinity (so e^x - 3x tends to +infinity)",
+    "lhs": "limit(1-3*x*exp(-x), x, oo)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(2x-3)e^x tends to 0 at -infinity",
+    "lhs": "limit((2*x-3)*exp(x), x, -oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "-x + 4 tends to +infinity at -infinity (its reciprocal tends to 0)",
+    "lhs": "limit(1/(-x+4), x, -oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "f(x) = -x + 4 + (2x-3)e^x = x(-1 + 4/x + (2 - 3/x)e^x)",
+    "lhs": "-x+4+(2*x-3)*exp(x)",
+    "rhs": "x*(-1+4/x+(2-3/x)*exp(x))",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "4/x tends to 0 at +infinity",
+    "lhs": "limit(4/x, x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(2 - 3/x)e^x tends to +infinity at +infinity (its reciprocal tends to 0)",
+    "lhs": "limit(1/((2-3/x)*exp(x)), x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 5 bac_paper.exam_sheet.header 49 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 135,
+  "est_seconds": 59,
+  "declared_seconds": 62,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "x^2 e^{-x} tends to 0 at +infinity (equivalently e^x/x^2 tends to +infinity)",
+    "lhs": "limit(x**2*exp(-x), x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "x e^{-x} tends to 0 at +infinity",
+    "lhs": "limit(x*exp(-x), x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "e^x - 3x = e^x (1 - 3x e^{-x})",
+    "lhs": "exp(x)-3*x",
+    "rhs": "exp(x)*(1-3*x*exp(-x))",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-3*x + exp(x)",
+     "rhs": "(-3*x*exp(-x) + 1)*exp(x)"
+    }
+   },
+   {
+    "claim_en": "the bracket 1 - 3x e^{-x} tends to 1 at +infinity (so e^x - 3x tends to +infinity)",
+    "lhs": "limit(1-3*x*exp(-x), x, oo)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "(2x-3)e^x tends to 0 at -infinity",
+    "lhs": "limit((2*x-3)*exp(x), x, -oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "-x + 4 tends to +infinity at -infinity (its reciprocal tends to 0)",
+    "lhs": "limit(1/(-x+4), x, -oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "f(x) = -x + 4 + (2x-3)e^x = x(-1 + 4/x + (2 - 3/x)e^x)",
+    "lhs": "-x+4+(2*x-3)*exp(x)",
+    "rhs": "x*(-1+4/x+(2-3/x)*exp(x))",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-x + (2*x - 3)*exp(x) + 4",
+     "rhs": "x*((2 - 3/x)*exp(x) - 1 + 4/x)"
+    }
+   },
+   {
+    "claim_en": "4/x tends to 0 at +infinity",
+    "lhs": "limit(4/x, x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "(2 - 3/x)e^x tends to +infinity at +infinity (its reciprocal tends to 0)",
+    "lhs": "limit(1/((2-3/x)*exp(x)), x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3909,
+  "output_tokens": 16086,
+  "output_tokens_details": {
+   "thinking_tokens": 11643
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.084991,
+ "batch_price": true
+}

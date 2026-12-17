@@ -1,0 +1,520 @@
+{
+ "id": "KEY-3015-M-INT-08",
+ "job": {
+  "id": "KEY-3015-M-INT-08",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch06",
+  "module": "3015",
+  "chapter": "chapter_06",
+  "also_modules": [],
+  "skill": "M-INT-08",
+  "bac_count": 2,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "المكاملة بالتجزئة في دقيقة",
+   "en": "Integration by parts in a minute"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 5,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\int_a^b uv' dx"
+    },
+    {
+     "name": "to",
+     "value": "[uv]_a^b - \\int_a^b u'v dx"
+    },
+    {
+     "name": "accent",
+     "value": "-\\int_a^b u'v dx"
+    }
+   ],
+   "voice_ar": "هَلْ يُمْكِنُ تَحْوِيلُ تَكَامُلٍ صَعْبٍ إِلَى تَكَامُلٍ أَبْسَطَ؟ نَعَمْ، بِالتَّجْزِئَةِ.",
+   "voice_en": "Can a hard integral be turned into a simpler one? Yes, by parts.",
+   "caption_ar": "التكامل بالتجزئة",
+   "caption_en": "Integration by parts",
+   "source_ids": [
+    "tm/brain/tm_ch06.json#skill_cards/M-INT-08"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 9,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "(uv)' = u'v + uv'"
+     },
+     {
+      "name": "term",
+      "value": "u'v"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "uv' = (uv)' - u'v"
+     }
+    ],
+    "voice_ar": "نَنْقُلُ الحَدَّ مِنْ مُشْتَقَّةِ الجُدَاءِ، فَيَظْهَرُ الدُّسْتُورُ: تَكَامُلُ يُو فِي بْرِيم يُسَاوِي قَوْسَيْنِ يُو فِي نَاقِصُ تَكَامُلِ يُو بْرِيم فِي.",
+    "voice_en": "We move a term of the derivative of the product, and the formula appears: the integral of u v′ equals [uv] minus the integral of u′ v.",
+    "caption_ar": "الدستور من مشتقة الجداء",
+    "caption_en": "The formula comes from the product rule",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-198",
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-08"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\int_0^1 xe^x dx"
+     },
+     {
+      "name": "to",
+      "value": "u=x,\\ u'=1,\\ v'=e^x,\\ v=e^x"
+     },
+     {
+      "name": "accent",
+      "value": "u=x"
+     }
+    ],
+    "voice_ar": "لِنَحْسُبْ تَكَامُلَ إِكْس فِي إِ أُسْ إِكْس، مِنْ صِفْرٍ إِلَى وَاحِدٍ. نَخْتَارُ يُو يُسَاوِي إِكْس، لِأَنَّ مُشْتَقَّتَهُ أَبْسَطُ.",
+    "voice_en": "Let's compute the integral of x eˣ from 0 to 1. We choose u = x, because its derivative is simpler.",
+    "caption_ar": "نختار u = x",
+    "caption_en": "We choose u = x",
+    "source_ids": [
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-08"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\int_0^1 xe^x dx = [xe^x]_0^1 - \\int_0^1 e^x dx"
+     },
+     {
+      "name": "term",
+      "value": "\\int_0^1 e^x dx"
+     },
+     {
+      "name": "direction",
+      "value": "down"
+     },
+     {
+      "name": "result",
+      "value": "e - (e - 1)"
+     }
+    ],
+    "voice_ar": "نُطَبِّقُ الدُّسْتُورَ فَنَحْصُلُ عَلَى: إِ نَاقِصُ، بَيْنَ قَوْسَيْنِ، إِ نَاقِصُ وَاحِدٍ.",
+    "voice_en": "We apply the formula and get: e minus, in brackets, e minus 1.",
+    "caption_ar": "نطبق الدستور",
+    "caption_en": "We apply the formula",
+    "source_ids": [
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-08"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "e - e + 1"
+     },
+     {
+      "name": "cancel",
+      "value": "e || -e"
+     },
+     {
+      "name": "result",
+      "value": "1"
+     }
+    ],
+    "voice_ar": "نَفْتَحُ القَوْسَيْنِ: إِ نَاقِصُ إِ زَائِدُ وَاحِدٍ. فَيَبْقَى وَاحِدٌ. إِذَنِ التَّكَامُلُ يُسَاوِي وَاحِدًا.",
+    "voice_en": "We open the brackets: e minus e plus 1. One remains. So the integral equals 1.",
+    "caption_ar": "النتيجة: 1",
+    "caption_en": "The result: 1",
+    "source_ids": [
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-08"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نأخذ u = e^x"
+     },
+     {
+      "name": "right",
+      "value": "نأخذ u = x"
+     },
+     {
+      "name": "cross_out",
+      "value": "u = e^x"
+     },
+     {
+      "name": "fix",
+      "value": "u = x"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: اخْتِيَارُ يُو يُسَاوِي إِ أُسْ إِكْس. الصَّحِيحُ كَثِيرُ الحُدُودِ، لِأَنَّ دَرَجَتَهُ تَنْقُصُ.",
+    "voice_en": "A classic trap: choosing u = eˣ. The right choice is the polynomial, because its degree drops.",
+    "caption_ar": "كثير الحدود هو u",
+    "caption_en": "The polynomial is u",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-199"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "بكالوريا 2024 · دورة جوان · تقني رياضي · التمرين 4"
+     },
+     {
+      "name": "question",
+      "value": "معطى: $\\int_{-1}^{0} xe^x dx = \\frac{2}{e} - 1$. استنتج مساحة الحيز المحدد بـ (C_f) و y = −x و x = −1 و x = 0"
+     }
+    ],
+    "voice_ar": "سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا سَنَةَ أَلْفَيْنِ وَأَرْبَعَةٍ وَعِشْرِينَ، تِقْنِيٌّ رِيَاضِيٌّ. يُعْطِي تَكَامُلَ إِكْس إِ أُسْ إِكْس، وَيَطْلُبُ مِسَاحَةً.",
+    "voice_en": "A real bac question from 2024, Technical Maths. It gives the integral of x eˣ and asks for an area.",
+    "caption_ar": "سؤال حقيقي من البكالوريا",
+    "caption_en": "A real bac question",
+    "source_ids": [
+     "tm/out/3015/chapter_06/practice.json#tp_02"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال II6ب"
+     },
+     {
+      "name": "points",
+      "value": "0.5"
+     }
+    ],
+    "voice_ar": "السُّؤَالُ بِنِصْفِ نُقْطَةٍ. وَفِي فَهْرَسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ، سُؤَالَانِ مُنَقَّطَانِ يَسْتَعْمِلَانِ هَذِهِ المَهَارَةَ، كِلَاهُمَا فِي سَنَةِ أَلْفَيْنِ وَأَرْبَعَةٍ وَعِشْرِينَ.",
+    "voice_en": "The question is worth half a point. In our index of real bac papers, two scored questions use this skill, both in 2024.",
+    "caption_ar": "نصف نقطة",
+    "caption_en": "Half a point",
+    "source_ids": [
+     "tm/out/3015/chapter_06/practice.json#tp_02",
+     "tm/brain/math/bac_steps.json#3015/count/M-INT-08"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\int_a^b uv' dx"
+     },
+     {
+      "name": "to",
+      "value": "[uv]_a^b - \\int_a^b u'v dx"
+     },
+     {
+      "name": "accent",
+      "value": "-\\int_a^b u'v dx"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: اكْتُبُوا يُو وَيُو بْرِيم وَفِي بْرِيم وَفِي فِي جَدْوَلٍ. ثُمَّ اشْتَقُّوا النَّتِيجَةَ لِلتَّحَقُّقِ.",
+    "voice_en": "Remember: write u, u′, v′, v in a table. Then differentiate the result to check.",
+    "caption_ar": "جدول صغير ثم تحقق",
+    "caption_en": "A small table, then check",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-200",
+     "tm/brain/tm_ch06.json#skill_cards/M-INT-08"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3015/chapter_06/source.json#chapter.title",
+   "tm/brain/tm_ch06.json#skill_cards/M-INT-08",
+   "tm/brain/misconceptions/math.json#MC-MATH-198",
+   "tm/brain/misconceptions/math.json#MC-MATH-199",
+   "tm/brain/misconceptions/math.json#MC-MATH-200",
+   "tm/brain/math/bac_steps.json#3015/count/M-INT-08",
+   "tm/out/3015/chapter_06/practice.json#tp_02"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Product rule: (uv)' = u'v + uv'",
+    "lhs": "diff(u(x)*v(x), x)",
+    "rhs": "diff(u(x), x)*v(x) + u(x)*diff(v(x), x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Rearranged: uv' = (uv)' - u'v",
+    "lhs": "u(x)*diff(v(x), x)",
+    "rhs": "diff(u(x)*v(x), x) - diff(u(x), x)*v(x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "For u = x: u' = 1",
+    "lhs": "diff(x, x)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "For v' = e^x: v = e^x",
+    "lhs": "diff(exp(x), x)",
+    "rhs": "exp(x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The bracket [x e^x] from 0 to 1 equals e",
+    "lhs": "1*exp(1) - 0*exp(0)",
+    "rhs": "E",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Integral of e^x from 0 to 1 equals e - 1 (e^x is its own antiderivative)",
+    "lhs": "exp(1) - exp(0)",
+    "rhs": "E - 1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "e - (e - 1) = 1",
+    "lhs": "E - (E - 1)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Check by differentiating: x e^x - e^x is an antiderivative of x e^x - 0 combined, i.e. derivative of (x e^x - e^x) is x e^x",
+    "lhs": "diff(x*exp(x) - exp(x), x)",
+    "rhs": "x*exp(x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The pack gives the count only for the index period; the voice states only that both questions are in 2024, not the index range 2018-2026.",
+   "The pack does not say that bac question II.6.b uses integration by parts; the video only says it gives the integral of x eˣ and asks for an area."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 6 bac_paper.exam_sheet.header 50 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 144,
+  "est_seconds": 63,
+  "declared_seconds": 72,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Product rule: (uv)' = u'v + uv'",
+    "lhs": "diff(u(x)*v(x), x)",
+    "rhs": "diff(u(x), x)*v(x) + u(x)*diff(v(x), x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*x**2 + 6*x + (2*x + 3)*(2*x + 5) + 2",
+     "rhs": "2*x**2 + 6*x + (2*x + 3)*(2*x + 5) + 2"
+    }
+   },
+   {
+    "claim_en": "Rearranged: uv' = (uv)' - u'v",
+    "lhs": "u(x)*diff(v(x), x)",
+    "rhs": "diff(u(x)*v(x), x) - diff(u(x), x)*v(x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*x**2 + 6*x + 2",
+     "rhs": "2*x**2 + 6*x + 2"
+    }
+   },
+   {
+    "claim_en": "For u = x: u' = 1",
+    "lhs": "diff(x, x)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "For v' = e^x: v = e^x",
+    "lhs": "diff(exp(x), x)",
+    "rhs": "exp(x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "exp(x)",
+     "rhs": "exp(x)"
+    }
+   },
+   {
+    "claim_en": "The bracket [x e^x] from 0 to 1 equals e",
+    "lhs": "1*exp(1) - 0*exp(0)",
+    "rhs": "E",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "E",
+     "rhs": "E"
+    }
+   },
+   {
+    "claim_en": "Integral of e^x from 0 to 1 equals e - 1 (e^x is its own antiderivative)",
+    "lhs": "exp(1) - exp(0)",
+    "rhs": "E - 1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-1 + E",
+     "rhs": "-1 + E"
+    }
+   },
+   {
+    "claim_en": "e - (e - 1) = 1",
+    "lhs": "E - (E - 1)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "Check by differentiating: x e^x - e^x is an antiderivative of x e^x - 0 combined, i.e. derivative of (x e^x - e^x) is x e^x",
+    "lhs": "diff(x*exp(x) - exp(x), x)",
+    "rhs": "x*exp(x)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "x*exp(x)",
+     "rhs": "x*exp(x)"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3629,
+  "output_tokens": 17971,
+  "output_tokens_details": {
+   "thinking_tokens": 13436
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.094136,
+ "batch_price": true,
+ "fails": []
+}

@@ -1,0 +1,515 @@
+{
+ "id": "MIST-3004-MC-MATH-242",
+ "job": {
+  "id": "MIST-3004-MC-MATH-242",
+  "kind": "mistake",
+  "subject": "math",
+  "batch": "v2/math_cplx",
+  "module": "3004",
+  "chapter": "chapter_08",
+  "also_modules": [
+   "3014"
+  ],
+  "misconception": "MC-MATH-242",
+  "quiz_options_using_it": 16,
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: طويلة العدد المركب",
+   "en": "Common mistake: the modulus of a complex number"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "wrong_right",
+   "math_motion",
+   "kinetic"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "|−3 + 4i| = |−3| + |4| = 7"
+    },
+    {
+     "name": "right",
+     "value": "|−3 + 4i| = √(9 + 16) = 5"
+    },
+    {
+     "name": "cross_out",
+     "value": "|−3| + |4| = 7"
+    },
+    {
+     "name": "fix",
+     "value": "√(9 + 16) = 5"
+    }
+   ],
+   "voice_ar": "انْتَبِهُوا، هَذَا خَطَأٌ كَلَاسِيكِيٌّ فِي حِسَابِ الطُّوَيْلَةِ.",
+   "voice_en": "Watch out, this is a classic mistake when computing the modulus.",
+   "caption_ar": "خطأ كلاسيكي في الطويلة",
+   "caption_en": "A classic mistake with the modulus",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-242",
+    "v2/out/3004/chapter_08/extras.json#q_004"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 5.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "|a+ib| = a+b"
+     },
+     {
+      "name": "to",
+      "value": "|a+ib| = \\sqrt{a^2+b^2}"
+     },
+     {
+      "name": "accent",
+      "value": "\\sqrt{a^2+b^2}"
+     }
+    ],
+    "voice_ar": "الطُّوَيْلَةُ لَيْسَتْ أَ زَائِد بِي. بَلْ هِيَ جَذْرُ أَ تَرْبِيع زَائِد بِي تَرْبِيع.",
+    "voice_en": "The modulus is not a plus b. It is the root of a squared plus b squared.",
+    "caption_ar": "الطويلة جذر مجموع المربعين",
+    "caption_en": "The modulus is the root of the sum of squares",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-242",
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-02"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "a² || + b² || ثم الجذر"
+     },
+     {
+      "name": "accent",
+      "value": "ثم الجذر"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "رَبِّعُوا كُلَّ جُزْءٍ، ثُمَّ اجْمَعُوا، ثُمَّ خُذُوا الجَذْرَ، وَلَا تَنْسَوُا الجَذْرَ.",
+    "voice_en": "Square each part, then add, then take the root, and do not forget the root.",
+    "caption_ar": "ربعوا، اجمعوا، ثم الجذر",
+    "caption_en": "Square, add, then the root",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-242"
+    ]
+   },
+   {
+    "seconds": 3.5,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "|z + z′| = |z| + |z′|"
+     },
+     {
+      "name": "right",
+      "value": "|z + z′| ≠ |z| + |z′| عموما"
+     },
+     {
+      "name": "cross_out",
+      "value": "= |z| + |z′|"
+     },
+     {
+      "name": "fix",
+      "value": "≠"
+     }
+    ],
+    "voice_ar": "طُوَيْلَةُ المَجْمُوعِ لَا تُسَاوِي عُمُومًا مَجْمُوعَ الطُّوَيْلَتَيْنِ.",
+    "voice_en": "The modulus of a sum generally does not equal the sum of the moduli.",
+    "caption_ar": "المجموع لا يتوزع على الطويلة",
+    "caption_en": "The modulus does not split over a sum",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-02"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "z_B - z_A = (5+3i)-(2-i)"
+     },
+     {
+      "name": "to",
+      "value": "z_B - z_A = 3+4i"
+     },
+     {
+      "name": "accent",
+      "value": "3+4i"
+     }
+    ],
+    "voice_ar": "لِنُطَبِّقْ: الفَرْقُ بَيْنَ اللَّاحِقَتَيْنِ لَهُ جُزْءٌ حَقِيقِيٌّ ثَلَاثَةٌ، وَجُزْءٌ تَخَيُّلِيٌّ أَرْبَعَةٌ.",
+    "voice_en": "Let's apply it: the difference between the affixes has real part three and imaginary part four.",
+    "caption_ar": "نحسب الفرق بين اللاحقتين",
+    "caption_en": "We compute the difference of the affixes",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-02"
+    ]
+   },
+   {
+    "seconds": 4,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "AB || = |z_B − z_A|"
+     },
+     {
+      "name": "accent",
+      "value": "= |z_B − z_A|"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "تَذَكَّرُوا: المَسَافَةُ هِيَ طُوَيْلَةُ الفَرْقِ بَيْنَ اللَّاحِقَتَيْنِ.",
+    "voice_en": "Remember: the distance is the modulus of the difference between the affixes.",
+    "caption_ar": "المسافة طويلة الفرق",
+    "caption_en": "Distance is the modulus of the difference",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-02",
+     "v2/brain/misconceptions/math.json#MC-MATH-242"
+    ]
+   },
+   {
+    "seconds": 4,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "AB = |3+4i|"
+     },
+     {
+      "name": "to",
+      "value": "AB = \\sqrt{9+16} = 5"
+     },
+     {
+      "name": "accent",
+      "value": "5"
+     }
+    ],
+    "voice_ar": "إِذَنِ المَسَافَةُ جَذْرُ تِسْعَةٍ زَائِدِ سِتَّةَ عَشَرَ، أَيْ خَمْسَةٌ.",
+    "voice_en": "So the distance is the root of nine plus sixteen, that is five.",
+    "caption_ar": "AB = 5",
+    "caption_en": "AB = 5",
+    "source_ids": [
+     "v2/brain/math_cplx.json#skill_cards/M-CPLX-02"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 3.5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَابِعُوا فْهِمْتْ لِنَتَعَلَّمَ مَعًا خَطْوَةً بَعْدَ خَطْوَةٍ.",
+   "voice_en": "Follow Fhemt so we learn together, step by step.",
+   "caption_ar": "تعلموا معنا خطوة بخطوة",
+   "caption_en": "Learn with us step by step",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_08/source.json#chapter.title",
+   "v2/brain/misconceptions/math.json#MC-MATH-242",
+   "v2/brain/math_cplx.json#skill_cards/M-CPLX-02",
+   "v2/out/3004/chapter_08/extras.json#q_004"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The wrong formula a + b is not the modulus sqrt(a² + b²)",
+    "lhs": "a + b",
+    "rhs": "sqrt(a**2 + b**2)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Forgetting the root (a² + b²) is not the modulus",
+    "lhs": "a**2 + b**2",
+    "rhs": "sqrt(a**2 + b**2)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "|-3| + |4| = 7 (the wrong result in the hook)",
+    "lhs": "Abs(-3) + Abs(4)",
+    "rhs": "7",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong sum 7 is not the true modulus 5",
+    "lhs": "Abs(-3) + Abs(4)",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong version -3 + 4 = 1 is not the modulus 5",
+    "lhs": "-3 + 4",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "|-3 + 4i| = sqrt(9 + 16) = 5",
+    "lhs": "sqrt((-3)**2 + 4**2)",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The modulus of a sum is not the sum of moduli in general (z = 1, z' = -1)",
+    "lhs": "Abs(1 + (-1))",
+    "rhs": "Abs(1) + Abs(-1)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Real part of z_B - z_A: 5 - 2 = 3",
+    "lhs": "5 - 2",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Imaginary part of z_B - z_A: 3 - (-1) = 4",
+    "lhs": "3 - (-1)",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "AB = sqrt(9 + 16) = 5",
+    "lhs": "sqrt(9 + 16)",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The counterexample z = 1, z' = -1 is only used in a computer check, not shown on screen.",
+   "The bac-index count (M-CPLX-02) is not used in this mistake video."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 72,
+  "est_seconds": 31,
+  "declared_seconds": 34,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The wrong formula a + b is not the modulus sqrt(a² + b²)",
+    "lhs": "a + b",
+    "rhs": "sqrt(a**2 + b**2)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "a + b",
+     "rhs": "sqrt(a**2 + b**2)"
+    }
+   },
+   {
+    "claim_en": "Forgetting the root (a² + b²) is not the modulus",
+    "lhs": "a**2 + b**2",
+    "rhs": "sqrt(a**2 + b**2)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "a**2 + b**2",
+     "rhs": "sqrt(a**2 + b**2)"
+    }
+   },
+   {
+    "claim_en": "|-3| + |4| = 7 (the wrong result in the hook)",
+    "lhs": "Abs(-3) + Abs(4)",
+    "rhs": "7",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "7",
+     "rhs": "7"
+    }
+   },
+   {
+    "claim_en": "The wrong sum 7 is not the true modulus 5",
+    "lhs": "Abs(-3) + Abs(4)",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 2)",
+     "lhs": "7",
+     "rhs": "5"
+    }
+   },
+   {
+    "claim_en": "The wrong version -3 + 4 = 1 is not the modulus 5",
+    "lhs": "-3 + 4",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 4)",
+     "lhs": "1",
+     "rhs": "5"
+    }
+   },
+   {
+    "claim_en": "|-3 + 4i| = sqrt(9 + 16) = 5",
+    "lhs": "sqrt((-3)**2 + 4**2)",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5",
+     "rhs": "5"
+    }
+   },
+   {
+    "claim_en": "The modulus of a sum is not the sum of moduli in general (z = 1, z' = -1)",
+    "lhs": "Abs(1 + (-1))",
+    "rhs": "Abs(1) + Abs(-1)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 2)",
+     "lhs": "0",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "Real part of z_B - z_A: 5 - 2 = 3",
+    "lhs": "5 - 2",
+    "rhs": "3",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3",
+     "rhs": "3"
+    }
+   },
+   {
+    "claim_en": "Imaginary part of z_B - z_A: 3 - (-1) = 4",
+    "lhs": "3 - (-1)",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4",
+     "rhs": "4"
+    }
+   },
+   {
+    "claim_en": "AB = sqrt(9 + 16) = 5",
+    "lhs": "sqrt(9 + 16)",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5",
+     "rhs": "5"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2964,
+  "output_tokens": 13186,
+  "output_tokens_details": {
+   "thinking_tokens": 9690
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.069546,
+ "batch_price": true,
+ "fails": []
+}

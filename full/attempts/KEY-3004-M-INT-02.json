@@ -1,0 +1,520 @@
+{
+ "id": "KEY-3004-M-INT-02",
+ "job": {
+  "id": "KEY-3004-M-INT-02",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_ch06",
+  "module": "3004",
+  "chapter": "chapter_06",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-INT-02",
+  "bac_count": 0,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "skin": "dark_board",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "الدوال الأصلية: الأشكال المركبة",
+   "en": "Primitives: composite forms"
+  },
+  "skin": "dark_board",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "bac_paper"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "\\frac{3x}{x^2+4}"
+    },
+    {
+     "name": "to",
+     "value": "\\frac{3}{2}\\cdot\\frac{2x}{x^2+4}"
+    },
+    {
+     "name": "accent",
+     "value": "\\frac{3}{2}"
+    }
+   ],
+   "voice_ar": "كَيْفَ نُوجِدُ دَالَّةً أَصْلِيَّةً لِعِبَارَةٍ مُرَكَّبَةٍ؟",
+   "voice_en": "How do we find a primitive of a composite expression?",
+   "caption_ar": "أصلية عبارة مركبة؟",
+   "caption_en": "A primitive of a composite expression?",
+   "source_ids": [
+    "v2/brain/math_ch06.json#skill_cards/M-INT-02"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 9,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "u' u^{n}"
+     },
+     {
+      "name": "term",
+      "value": "u'"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "\\frac{u^{n+1}}{n+1}"
+     }
+    ],
+    "voice_ar": "ابْحَثُوا عَنْ يُو وَمُشْتَقَّتِهَا. يُو بْرِيم فِي يُو أُسْ إِنْ تُعْطِي: يُو أُسْ إِنْ زَائِد وَاحِد، عَلَى إِنْ زَائِد وَاحِد.",
+    "voice_en": "Look for u and its derivative. u′ times u to the power n gives: u to the power n plus one, over n plus one.",
+    "caption_ar": "ابحثوا عن u ومشتقتها",
+    "caption_en": "Look for u and its derivative",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-02"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\frac{u'}{u}"
+     },
+     {
+      "name": "to",
+      "value": "\\ln|u|"
+     },
+     {
+      "name": "accent",
+      "value": "\\ln|u|"
+     }
+    ],
+    "voice_ar": "إِذَا وَجَدْنَا يُو بْرِيم عَلَى يُو، فَالدَّالَّةُ الأَصْلِيَّةُ هِيَ لُوغَارِيتْم القِيمَةِ المُطْلَقَةِ لِيُو.",
+    "voice_en": "If we find u′ over u, the primitive is the natural log of the absolute value of u.",
+    "caption_ar": "u′/u ← ln|u|",
+    "caption_en": "u′/u gives ln|u|",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-02"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "f(x)=\\frac{3x}{x^2+4}"
+     },
+     {
+      "name": "term",
+      "value": "\\frac{3}{2}"
+     },
+     {
+      "name": "direction",
+      "value": "left"
+     },
+     {
+      "name": "result",
+      "value": "f=\\frac{3}{2}\\cdot\\frac{u'}{u}"
+     }
+    ],
+    "voice_ar": "لِنُطَبِّقْ عَلَى ثَلَاثَةِ إِكْس عَلَى إِكْس تَرْبِيع زَائِد أَرْبَعَةٍ. يُو يُسَاوِي إِكْس تَرْبِيع زَائِد أَرْبَعَةٍ، وَيُو بْرِيم يُسَاوِي اثْنَيْنِ إِكْس.",
+    "voice_en": "Let's apply it to 3x over x squared plus four. u equals x squared plus four, and u′ equals two x.",
+    "caption_ar": "u = x²+4 و u′ = 2x",
+    "caption_en": "u = x²+4 and u′ = 2x",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-02"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\frac{3}{2}\\cdot\\frac{u'}{u}"
+     },
+     {
+      "name": "to",
+      "value": "F(x)=\\frac{3}{2}\\ln(x^2+4)"
+     },
+     {
+      "name": "accent",
+      "value": "\\ln(x^2+4)"
+     }
+    ],
+    "voice_ar": "وَأَصْلِيَّةُ يُو بْرِيم عَلَى يُو هِيَ لُوغَارِيتْم يُو. إِذَنِ الدَّالَّةُ الأَصْلِيَّةُ: ثَلَاثَةٌ عَلَى اثْنَيْنِ ضَرْبَ لُوغَارِيتْم إِكْس تَرْبِيع زَائِد أَرْبَعَةٍ.",
+    "voice_en": "A primitive of u′ over u is ln u. So the primitive is three halves times ln of x squared plus four.",
+    "caption_ar": "F(x) = (3/2)ln(x²+4)",
+    "caption_en": "F(x) = (3/2)ln(x²+4)",
+    "source_ids": [
+     "v2/brain/math_ch06.json#skill_cards/M-INT-02"
+    ]
+   },
+   {
+    "seconds": 9,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "أصلية $e^{ax+b}$ هي $e^{ax+b}$"
+     },
+     {
+      "name": "right",
+      "value": "أصلية $e^{ax+b}$ هي $\\frac{1}{a}e^{ax+b}$"
+     },
+     {
+      "name": "cross_out",
+      "value": "هي $e^{ax+b}$"
+     },
+     {
+      "name": "fix",
+      "value": "$\\frac{1}{a}e^{ax+b}$"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: نَنْسَى القِسْمَةَ عَلَى مُشْتَقَّةِ الدَّاخِلِ. مُشْتَقَّةُ أُسِّيَّةِ أَ إِكْس زَائِد بِي تُعْطِي أَ فِي الأُسِّيَّةِ، فَنَقْسِمُ عَلَى أَ.",
+    "voice_en": "A classic trap: forgetting to divide by the derivative of the inner part. The derivative of e^(ax+b) gives a times the exponential, so we divide by a.",
+    "caption_ar": "لا تنسوا القسمة على a",
+    "caption_en": "Don't forget to divide by a",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-184"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "بكالوريا 2016 - علوم تجريبية - الموضوع الأول - التمرين 4"
+     },
+     {
+      "name": "question",
+      "value": "بيّن أنّ $x \\mapsto -\\frac{1}{x+1}[1+\\ln(x+1)]$ دالة أصلية لـ $x \\mapsto \\frac{\\ln(x+1)}{(x+1)^2}$ على $]-1;+\\infty[$"
+     }
+    ],
+    "voice_ar": "هَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا سَنَةَ أَلْفَيْنِ وَسِتَّةَ عَشَرَ: بَيِّنُوا أَنَّ دَالَّةً مُعْطَاةً هِيَ دَالَّةٌ أَصْلِيَّةٌ لِدَالَّةٍ أُخْرَى.",
+    "voice_en": "This is a real question from the bac of 2016: show that a given function is a primitive of another function.",
+    "caption_ar": "سؤال حقيقي من بكالوريا 2016",
+    "caption_en": "A real question from the 2016 bac",
+    "source_ids": [
+     "v2/out/3004/chapter_06/practice.json#p_04"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\left(-\\frac{1}{x+1}[1+\\ln(x+1)]\\right)'"
+     },
+     {
+      "name": "to",
+      "value": "\\frac{\\ln(x+1)}{(x+1)^2}"
+     },
+     {
+      "name": "accent",
+      "value": "\\ln(x+1)"
+     }
+    ],
+    "voice_ar": "نَشْتَقُّ الدَّالَّةَ المُعْطَاةَ، فَنَجِدُ المُشْتَقَّةَ تُسَاوِي لُوغَارِيتْم إِكْس زَائِد وَاحِد عَلَى مُرَبَّعِ إِكْس زَائِد وَاحِدٍ.",
+    "voice_en": "We differentiate the given function and find the derivative equals ln(x+1) over (x+1) squared.",
+    "caption_ar": "نشتق للتحقق",
+    "caption_en": "Differentiate to check",
+    "source_ids": [
+     "v2/out/3004/chapter_06/practice.json#p_04",
+     "v2/brain/misconceptions/math.json#MC-MATH-185"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "السؤال II2أ"
+     },
+     {
+      "name": "points",
+      "value": "0.5"
+     }
+    ],
+    "voice_ar": "وَهَذَا الجُزْءُ قِيمَتُهُ نِصْفُ نُقْطَةٍ. اِشْتِقَاقُ الجَوَابِ طَرِيقَةٌ لِلتَّحَقُّقِ.",
+    "voice_en": "This part is worth half a point. Differentiating the answer is a way to check.",
+    "caption_ar": "نصف نقطة",
+    "caption_en": "Half a point",
+    "source_ids": [
+     "v2/out/3004/chapter_06/practice.json#p_04",
+     "v2/brain/misconceptions/math.json#MC-MATH-185"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_06/source.json#chapter.title",
+   "v2/brain/math_ch06.json#skill_cards/M-INT-02",
+   "v2/brain/misconceptions/math.json#MC-MATH-184",
+   "v2/brain/misconceptions/math.json#MC-MATH-185",
+   "v2/out/3004/chapter_06/practice.json#p_04"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "The derivative of u^(n+1)/(n+1) is u' u^n",
+    "lhs": "diff(u(x)**(n+1)/(n+1), x)",
+    "rhs": "u(x)**n*diff(u(x), x)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The derivative of ln u is u'/u",
+    "lhs": "diff(log(u(x)), x)",
+    "rhs": "diff(u(x), x)/u(x)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "3x/(x^2+4) = (3/2) * (2x)/(x^2+4)",
+    "lhs": "3*x/(x**2+4)",
+    "rhs": "Rational(3,2)*(2*x)/(x**2+4)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The derivative of x^2+4 is 2x",
+    "lhs": "diff(x**2+4, x)",
+    "rhs": "2*x",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The derivative of F(x) = (3/2)ln(x^2+4) is 3x/(x^2+4)",
+    "lhs": "diff(Rational(3,2)*log(x**2+4), x)",
+    "rhs": "3*x/(x**2+4)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "WRONG: the derivative of e^(ax+b) is NOT e^(ax+b) (the primitive cannot be e^(ax+b) itself)",
+    "lhs": "diff(exp(a*x+b), x)",
+    "rhs": "exp(a*x+b)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The derivative of (1/a)e^(ax+b) is e^(ax+b)",
+    "lhs": "diff(exp(a*x+b)/a, x)",
+    "rhs": "exp(a*x+b)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The derivative of -(1/(x+1))(1+ln(x+1)) is ln(x+1)/(x+1)^2",
+    "lhs": "diff(-(1/(x+1))*(1+log(x+1)), x)",
+    "rhs": "log(x+1)/(x+1)**2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The forms u'e^u and u'/sqrt(u) are in the pack but are not shown, to keep the video within its length.",
+   "The bac index count for this skill is 0 of 1140 scored questions, so it is not used; the real 2016 item is shown only as a differentiate-to-check example from the pack.",
+   "The e^(ax+b) trap is shown in general form (a, b) because the pack gives no numeric example for it."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 6 bac_paper.exam_sheet.header 56 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 148,
+  "est_seconds": 64,
+  "declared_seconds": 72,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "The derivative of u^(n+1)/(n+1) is u' u^n",
+    "lhs": "diff(u(x)**(n+1)/(n+1), x)",
+    "rhs": "u(x)**n*diff(u(x), x)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(2*x + 3)*(x**2 + 3*x + 1)**(n + 1)/(x**2 + 3*x + 1)",
+     "rhs": "(2*x + 3)*(x**2 + 3*x + 1)**n"
+    }
+   },
+   {
+    "claim_en": "The derivative of ln u is u'/u",
+    "lhs": "diff(log(u(x)), x)",
+    "rhs": "diff(u(x), x)/u(x)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(2*x + 3)/(x**2 + 3*x + 1)",
+     "rhs": "(2*x + 3)/(x**2 + 3*x + 1)"
+    }
+   },
+   {
+    "claim_en": "3x/(x^2+4) = (3/2) * (2x)/(x^2+4)",
+    "lhs": "3*x/(x**2+4)",
+    "rhs": "Rational(3,2)*(2*x)/(x**2+4)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3*x/(x**2 + 4)",
+     "rhs": "3*x/(x**2 + 4)"
+    }
+   },
+   {
+    "claim_en": "The derivative of x^2+4 is 2x",
+    "lhs": "diff(x**2+4, x)",
+    "rhs": "2*x",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2*x",
+     "rhs": "2*x"
+    }
+   },
+   {
+    "claim_en": "The derivative of F(x) = (3/2)ln(x^2+4) is 3x/(x^2+4)",
+    "lhs": "diff(Rational(3,2)*log(x**2+4), x)",
+    "rhs": "3*x/(x**2+4)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3*x/(x**2 + 4)",
+     "rhs": "3*x/(x**2 + 4)"
+    }
+   },
+   {
+    "claim_en": "WRONG: the derivative of e^(ax+b) is NOT e^(ax+b) (the primitive cannot be e^(ax+b) itself)",
+    "lhs": "diff(exp(a*x+b), x)",
+    "rhs": "exp(a*x+b)",
+    "assume_positive": true,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "numeric spot check at 6 points",
+     "lhs": "a*exp(a*x + b)",
+     "rhs": "exp(a*x + b)"
+    }
+   },
+   {
+    "claim_en": "The derivative of (1/a)e^(ax+b) is e^(ax+b)",
+    "lhs": "diff(exp(a*x+b)/a, x)",
+    "rhs": "exp(a*x+b)",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "exp(a*x + b)",
+     "rhs": "exp(a*x + b)"
+    }
+   },
+   {
+    "claim_en": "The derivative of -(1/(x+1))(1+ln(x+1)) is ln(x+1)/(x+1)^2",
+    "lhs": "diff(-(1/(x+1))*(1+log(x+1)), x)",
+    "rhs": "log(x+1)/(x+1)**2",
+    "assume_positive": true,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "(log(x + 1) + 1)/(x + 1)**2 - 1/(x + 1)**2",
+     "rhs": "log(x + 1)/(x + 1)**2"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3743,
+  "output_tokens": 17196,
+  "output_tokens_details": {
+   "thinking_tokens": 12432
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.090375,
+ "batch_price": true,
+ "fails": []
+}

@@ -1,0 +1,562 @@
+{
+ "id": "KEY-3004-M-PROB-03",
+ "job": {
+  "id": "KEY-3004-M-PROB-03",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_prob",
+  "module": "3004",
+  "chapter": "chapter_07",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-PROB-03",
+  "bac_count": 10,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 2,
+ "script": {
+  "title": {
+   "ar": "الأمل والتباين في دقيقة",
+   "en": "Expectation and variance in a minute"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "الأمل = متوسط القيم"
+    },
+    {
+     "name": "right",
+     "value": "E(X) = Σxᵢpᵢ"
+    },
+    {
+     "name": "cross_out",
+     "value": "متوسط القيم"
+    },
+    {
+     "name": "fix",
+     "value": "Σxᵢpᵢ"
+    }
+   ],
+   "voice_ar": "هَلِ الأَمَلُ الرِّيَاضِيَّاتِيُّ مُجَرَّدُ مُتَوَسِّطِ القِيَمِ؟ لَا، هُنَاكَ فَخٌّ كَلَاسِيكِيٌّ!",
+   "voice_en": "Is expectation just the mean of the values? No, there is a classic trap!",
+   "caption_ar": "الأمل ليس متوسط القيم",
+   "caption_en": "Expectation is not the mean of the values",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-213"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "E(X) = x_1p_1 + x_2p_2 + \\cdots + x_np_n"
+     },
+     {
+      "name": "to",
+      "value": "E(X) = \\sum x_i p_i"
+     },
+     {
+      "name": "accent",
+      "value": "\\sum x_i p_i"
+     }
+    ],
+    "voice_ar": "الفِكْرَةُ: لَا نَجْمَعُ القِيَمَ فَقَطْ. الأَمَلُ هُوَ مَجْمُوعُ كُلِّ قِيمَةٍ مَضْرُوبَةٍ فِي احْتِمَالِهَا.",
+    "voice_en": "The idea: we do not just add the values. Expectation is the sum of each value times its probability.",
+    "caption_ar": "كل قيمة × احتمالها",
+    "caption_en": "Each value times its probability",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-03",
+     "v2/brain/misconceptions/math.json#MC-MATH-213"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "مثال من الدرس"
+     },
+     {
+      "name": "question",
+      "value": "X يأخذ 0 ، 1 ، 2 باحتمالات 1/4 ، 1/2 ، 1/4. احسب E(X) و V(X) ثم V(3X − 1)."
+     }
+    ],
+    "voice_ar": "لِنَأْخُذْ مِثَالًا: إِكْس يَأْخُذُ القِيَمَ صِفْرًا وَوَاحِدًا وَاثْنَيْنِ، بِاحْتِمَالَاتٍ رُبْعٍ وَنِصْفٍ وَرُبْعٍ.",
+    "voice_en": "Let's take an example: X takes the values 0, 1 and 2, with probabilities 1/4, 1/2 and 1/4.",
+    "caption_ar": "مثال من الدرس",
+    "caption_en": "An example from the lesson",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-03"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "E(X) = 0 + 1/2 + 2/4"
+     },
+     {
+      "name": "cancel",
+      "value": "0"
+     },
+     {
+      "name": "result",
+      "value": "E(X) = 1"
+     }
+    ],
+    "voice_ar": "الأَمَلُ: صِفْرٌ زَائِدُ نِصْفٍ زَائِدُ اثْنَيْنِ عَلَى أَرْبَعَةٍ. المَجْمُوعُ يُسَاوِي وَاحِدًا.",
+    "voice_en": "Expectation: zero plus a half plus two over four. The sum equals one.",
+    "caption_ar": "الأمل يساوي 1",
+    "caption_en": "Expectation equals 1",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-03"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "V(X) = 3/2 - 1"
+     },
+     {
+      "name": "to",
+      "value": "V(X) = 1/2"
+     },
+     {
+      "name": "accent",
+      "value": "1/2"
+     }
+    ],
+    "voice_ar": "مَجْمُوعُ مُرَبَّعَاتِ القِيَمِ فِي احْتِمَالَاتِهَا ثَلَاثَةٌ عَلَى اثْنَيْنِ. نَطْرَحُ مُرَبَّعَ الأَمَلِ، فَيَكُونُ التَّبَايُنُ نِصْفًا.",
+    "voice_en": "The sum of squared values times probabilities is three over two. We subtract the square of the expectation, so the variance is one half.",
+    "caption_ar": "التباين يساوي 1/2",
+    "caption_en": "Variance equals 1/2",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-03",
+     "v2/brain/misconceptions/math.json#MC-MATH-214"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "V(3X − 1) = 3V(X) − 1"
+     },
+     {
+      "name": "right",
+      "value": "V(3X − 1) = 9V(X)"
+     },
+     {
+      "name": "cross_out",
+      "value": "3V(X) − 1"
+     },
+     {
+      "name": "fix",
+      "value": "9V(X)"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: المُعَامِلُ يَدْخُلُ مُرَبَّعًا، وَالحَدُّ المُضَافُ لَا يُغَيِّرُ التَّبَايُنَ.",
+    "voice_en": "A classic trap: the coefficient enters squared, and the added term does not change the variance.",
+    "caption_ar": "المعامل يدخل مربعا",
+    "caption_en": "The coefficient enters squared",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-215"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "math_motion.term_slide",
+    "params": [
+     {
+      "name": "expr",
+      "value": "V(3X - 1) = 9 \\times 1/2"
+     },
+     {
+      "name": "term",
+      "value": "9"
+     },
+     {
+      "name": "direction",
+      "value": "right"
+     },
+     {
+      "name": "result",
+      "value": "V(3X - 1) = 9/2"
+     }
+    ],
+    "voice_ar": "إِذَنْ تِسْعَةٌ فِي نِصْفٍ، أَيْ تِسْعَةٌ عَلَى اثْنَيْنِ.",
+    "voice_en": "So nine times a half, that is nine over two.",
+    "caption_ar": "V(3X − 1) = 9/2",
+    "caption_en": "V(3X − 1) = 9/2",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-03"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "بكالوريا 2026 - علوم تجريبية - الموضوع 2 - التمرين 1"
+     },
+     {
+      "name": "question",
+      "value": "X يرفق بكل سحب لثلاث كريات عدد الألوان المسحوبة. عيّن قانون X ثم احسب E(X). (السؤال II2)"
+     }
+    ],
+    "voice_ar": "وَهَذَا سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا لِسَنَةِ أَلْفَيْنِ وَسِتَّةٍ وَعِشْرِينَ: نُعَيِّنُ القَانُونَ ثُمَّ نَحْسُبُ الأَمَلَ.",
+    "voice_en": "And this is a real question from the bac of 2026: we determine the law, then compute the expectation.",
+    "caption_ar": "سؤال حقيقي من البكالوريا 2026",
+    "caption_en": "A real question from the 2026 bac",
+    "source_ids": [
+     "v2/out/3004/chapter_07/practice.json#p_03"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "E(X) = (7 + 54 + 18)/40"
+     },
+     {
+      "name": "to",
+      "value": "E(X) = 79/40"
+     },
+     {
+      "name": "accent",
+      "value": "79/40"
+     }
+    ],
+    "voice_ar": "نَضْرِبُ كُلَّ قِيمَةٍ فِي احْتِمَالِهَا وَنَجْمَعُ: تِسْعَةٌ وَسَبْعُونَ عَلَى أَرْبَعِينَ.",
+    "voice_en": "We multiply each value by its probability and add: seventy-nine over forty.",
+    "caption_ar": "E(X) = 79/40",
+    "caption_en": "E(X) = 79/40",
+    "source_ids": [
+     "v2/out/3004/chapter_07/practice.json#p_03"
+    ]
+   },
+   {
+    "seconds": 4,
+    "template": "bac_paper.marks",
+    "params": [
+     {
+      "name": "part",
+      "value": "هذا السؤال"
+     },
+     {
+      "name": "points",
+      "value": "1"
+     }
+    ],
+    "voice_ar": "هَذَا السُّؤَالُ يُسَاوِي نُقْطَةً وَاحِدَةً. تَدَرَّبُوا عَلَى مِثْلِهِ.",
+    "voice_en": "This question is worth one point. Practise similar ones.",
+    "caption_ar": "نقطة واحدة",
+    "caption_en": "One point",
+    "source_ids": [
+     "v2/out/3004/chapter_07/practice.json#p_03"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 5,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_07/source.json#chapter.title",
+   "v2/brain/math_prob.json#skill_cards/M-PROB-03",
+   "v2/brain/misconceptions/math.json#MC-MATH-213",
+   "v2/brain/misconceptions/math.json#MC-MATH-214",
+   "v2/brain/misconceptions/math.json#MC-MATH-215",
+   "v2/out/3004/chapter_07/practice.json#p_03"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "E(X) = 0*1/4 + 1*1/2 + 2*1/4 = 1",
+    "lhs": "0*Rational(1,4)+1*Rational(1,2)+2*Rational(1,4)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Sum of xi^2 pi = 0 + 1/2 + 4/4 = 3/2",
+    "lhs": "0*Rational(1,4)+1*Rational(1,2)+4*Rational(1,4)",
+    "rhs": "Rational(3,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "V(X) = 3/2 - 1 = 1/2",
+    "lhs": "Rational(3,2)-1**2",
+    "rhs": "Rational(1,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "V(3X - 1) = 3^2 V(X) = 9 V(X)",
+    "lhs": "3**2*V",
+    "rhs": "9*V",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "V(3X - 1) = 9 * 1/2 = 9/2",
+    "lhs": "9*Rational(1,2)",
+    "rhs": "Rational(9,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong version 3V(X) - 1 (with V(X) = 1/2) is NOT equal to 9/2",
+    "lhs": "3*Rational(1,2)-1",
+    "rhs": "Rational(9,2)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Probabilities 7/40 + 27/40 + 6/40 sum to 1",
+    "lhs": "Rational(7,40)+Rational(27,40)+Rational(6,40)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "E(X) = 1*7/40 + 2*27/40 + 3*6/40 = 79/40",
+    "lhs": "1*Rational(7,40)+2*Rational(27,40)+3*Rational(6,40)",
+    "rhs": "Rational(79,40)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "(7 + 54 + 18)/40 = 79/40",
+    "lhs": "(7+54+18)/Integer(40)",
+    "rhs": "Rational(79,40)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "No claim about how many students make these mistakes (the pack has no data)."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 7 bac_paper.exam_sheet.header 52 chars (max 40)"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 117,
+  "est_seconds": 51,
+  "declared_seconds": 65,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "E(X) = 0*1/4 + 1*1/2 + 2*1/4 = 1",
+    "lhs": "0*Rational(1,4)+1*Rational(1,2)+2*Rational(1,4)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "Sum of xi^2 pi = 0 + 1/2 + 4/4 = 3/2",
+    "lhs": "0*Rational(1,4)+1*Rational(1,2)+4*Rational(1,4)",
+    "rhs": "Rational(3,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "3/2",
+     "rhs": "3/2"
+    }
+   },
+   {
+    "claim_en": "V(X) = 3/2 - 1 = 1/2",
+    "lhs": "Rational(3,2)-1**2",
+    "rhs": "Rational(1,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1/2",
+     "rhs": "1/2"
+    }
+   },
+   {
+    "claim_en": "V(3X - 1) = 3^2 V(X) = 9 V(X)",
+    "lhs": "3**2*V",
+    "rhs": "9*V",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "9*V",
+     "rhs": "9*V"
+    }
+   },
+   {
+    "claim_en": "V(3X - 1) = 9 * 1/2 = 9/2",
+    "lhs": "9*Rational(1,2)",
+    "rhs": "Rational(9,2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "9/2",
+     "rhs": "9/2"
+    }
+   },
+   {
+    "claim_en": "The wrong version 3V(X) - 1 (with V(X) = 1/2) is NOT equal to 9/2",
+    "lhs": "3*Rational(1,2)-1",
+    "rhs": "Rational(9,2)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 4)",
+     "lhs": "1/2",
+     "rhs": "9/2"
+    }
+   },
+   {
+    "claim_en": "Probabilities 7/40 + 27/40 + 6/40 sum to 1",
+    "lhs": "Rational(7,40)+Rational(27,40)+Rational(6,40)",
+    "rhs": "1",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "1",
+     "rhs": "1"
+    }
+   },
+   {
+    "claim_en": "E(X) = 1*7/40 + 2*27/40 + 3*6/40 = 79/40",
+    "lhs": "1*Rational(7,40)+2*Rational(27,40)+3*Rational(6,40)",
+    "rhs": "Rational(79,40)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "79/40",
+     "rhs": "79/40"
+    }
+   },
+   {
+    "claim_en": "(7 + 54 + 18)/40 = 79/40",
+    "lhs": "(7+54+18)/Integer(40)",
+    "rhs": "Rational(79,40)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "79/40",
+     "rhs": "79/40"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 5826,
+  "output_tokens": 12991,
+  "output_tokens_details": {
+   "thinking_tokens": 8396
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.071433,
+ "batch_price": true,
+ "fails": []
+}

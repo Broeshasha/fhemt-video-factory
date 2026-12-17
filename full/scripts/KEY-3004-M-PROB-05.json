@@ -1,0 +1,651 @@
+{
+ "id": "KEY-3004-M-PROB-05",
+ "job": {
+  "id": "KEY-3004-M-PROB-05",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "v2/math_prob",
+  "module": "3004",
+  "chapter": "chapter_07",
+  "also_modules": [
+   "3014"
+  ],
+  "skill": "M-PROB-05",
+  "bac_count": 13,
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "التوفيقات: الفكرة الأساسية",
+   "en": "Combinations: the key idea"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "wrong_right",
+   "bac_paper",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "$C_{10}^{2} = 10 \\times 2$"
+    },
+    {
+     "name": "right",
+     "value": "$C_{10}^{2} = \\frac{10!}{2!\\,8!} = 45$"
+    },
+    {
+     "name": "cross_out",
+     "value": "10 \\times 2"
+    },
+    {
+     "name": "fix",
+     "value": "\\frac{10!}{2!\\,8!}"
+    }
+   ],
+   "voice_ar": "اِنْتَبِهُوا، هَذَا فَخٌّ مَعْرُوفٌ فِي التَّوْفِيقَاتِ!",
+   "voice_en": "Watch out, this is a classic trap in combinations!",
+   "caption_ar": "فخ معروف في التوفيقات",
+   "caption_en": "A classic trap in combinations",
+   "source_ids": [
+    "v2/brain/misconceptions/math.json#MC-MATH-219",
+    "v2/brain/math_prob.json#skill_cards/M-PROB-05"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "C_{n}^{p} = \\frac{A_{n}^{p}}{p!}"
+     },
+     {
+      "name": "to",
+      "value": "C_{n}^{p} = \\frac{n!}{p!\\,(n-p)!}"
+     },
+     {
+      "name": "accent",
+      "value": "p!"
+     }
+    ],
+    "voice_ar": "نَسْتَعْمِلُ التَّوْفِيقَاتِ فِي سَحْبٍ فِي آنٍ وَاحِدٍ، حَيْثُ التَّرْتِيبُ لَا يُهِمُّ. وَنَقْسِمُ عَلَى عَامِلِيِّ عَدَدِ العَنَاصِرِ المَسْحُوبَةِ.",
+    "voice_en": "We use combinations in a draw at once, where order does not matter. And we divide by the factorial of the number of drawn elements.",
+    "caption_ar": "نقسم على عامليّ عدد العناصر المسحوبة",
+    "caption_en": "Divide by the factorial of the number drawn",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-05",
+     "v2/brain/misconceptions/math.json#MC-MATH-219"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "مثال من الدرس"
+     },
+     {
+      "name": "question",
+      "value": "نسحب كريتين في آن واحد من كيس فيه 4 حمراء و 6 سوداء. احسب احتمال أن تكونا من نفس اللون."
+     }
+    ],
+    "voice_ar": "كِيسٌ فِيهِ أَرْبَعُ كُرَاتٍ حَمْرَاءَ وَسِتُّ كُرَاتٍ سَوْدَاءَ. نَسْحَبُ كُرَتَيْنِ فِي آنٍ وَاحِدٍ. نَحْسُبُ احْتِمَالَ اللَّوْنِ نَفْسِهِ.",
+    "voice_en": "A bag has four red balls and six black balls. We draw two balls at once. We compute the probability of the same colour.",
+    "caption_ar": "كريتان من نفس اللون",
+    "caption_en": "Two balls of the same colour",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-05"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\frac{10!}{2!\\,8!}"
+     },
+     {
+      "name": "cancel",
+      "value": "8!"
+     },
+     {
+      "name": "result",
+      "value": "\\frac{10 \\times 9}{2} = 45"
+     }
+    ],
+    "voice_ar": "أَوَّلًا نَعُدُّ كُلَّ الحَالَاتِ. نَخْتَصِرُ عَامِلِيَّ ثَمَانِيَةٍ، فَنَجِدُ خَمْسَةً وَأَرْبَعِينَ حَالَةً.",
+    "voice_en": "First we count all the cases. We cancel the factorial of eight, and find forty-five cases.",
+    "caption_ar": "كل الحالات: 45",
+    "caption_en": "All the cases: 45",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-05"
+    ]
+   },
+   {
+    "seconds": 5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "C_{4}^{2} + C_{6}^{2}"
+     },
+     {
+      "name": "to",
+      "value": "6 + 15 = 21"
+     },
+     {
+      "name": "accent",
+      "value": "21"
+     }
+    ],
+    "voice_ar": "نَفْسُ اللَّوْنِ: حَمْرَاوَانِ أَوْ سَوْدَاوَانِ. نَجْمَعُ سِتَّةً وَخَمْسَةَ عَشَرَ، فَنَجِدُ وَاحِدًا وَعِشْرِينَ.",
+    "voice_en": "Same colour: two red or two black. We add six and fifteen, and find twenty-one.",
+    "caption_ar": "نفس اللون: 21 حالة",
+    "caption_en": "Same colour: 21 cases",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-05"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "\\frac{3 \\times 7}{3 \\times 15}"
+     },
+     {
+      "name": "cancel",
+      "value": "3"
+     },
+     {
+      "name": "result",
+      "value": "\\frac{7}{15}"
+     }
+    ],
+    "voice_ar": "الاِحْتِمَالُ: وَاحِدٌ وَعِشْرُونَ عَلَى خَمْسَةٍ وَأَرْبَعِينَ. نَقْسِمُ عَلَى ثَلَاثَةٍ، فَنَحْصُلُ عَلَى سَبْعَةٍ عَلَى خَمْسَةَ عَشَرَ.",
+    "voice_en": "The probability: twenty-one over forty-five. We divide by three and get seven over fifteen.",
+    "caption_ar": "الاحتمال = 7/15",
+    "caption_en": "The probability = 7/15",
+    "source_ids": [
+     "v2/brain/math_prob.json#skill_cards/M-PROB-05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "حمراوان: $(\\frac{4}{10})^{2}$"
+     },
+     {
+      "name": "right",
+      "value": "حمراوان: $\\frac{C_{4}^{2}}{C_{10}^{2}}$"
+     },
+     {
+      "name": "cross_out",
+      "value": "(\\frac{4}{10})^{2}"
+     },
+     {
+      "name": "fix",
+      "value": "\\frac{C_{4}^{2}}{C_{10}^{2}}"
+     }
+    ],
+    "voice_ar": "فَخٌّ آخَرُ: لَا نَسْتَعْمِلُ نَمُوذَجَ الإِرْجَاعِ فِي سَحْبٍ فِي آنٍ وَاحِدٍ. احْتِمَالُ حَمْرَاوَيْنِ: تَوْفِيقَةُ الحَمْرَاءِ عَلَى تَوْفِيقَةِ الكُلِّ.",
+    "voice_en": "Another trap: we do not use the with-replacement model in a draw at once. Probability of two red: the combination of the red over the combination of the total.",
+    "caption_ar": "في آن واحد: توفيقات في البسط والمقام",
+    "caption_en": "At once: combinations on top and bottom",
+    "source_ids": [
+     "v2/brain/misconceptions/math.json#MC-MATH-220",
+     "v2/brain/math_prob.json#skill_cards/M-PROB-05"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.exam_sheet",
+    "params": [
+     {
+      "name": "header",
+      "value": "بكالوريا 2024 - جوان - علوم تجريبية - التمرين 1"
+     },
+     {
+      "name": "question",
+      "value": "كيس فيه 11 كرية: كريتان بيضاوان و 4 حمراء و 5 خضراء. نسحب 3 كريات في آن واحد. احسب P(A): «3 كريات من نفس اللون»."
+     }
+    ],
+    "voice_ar": "سُؤَالٌ حَقِيقِيٌّ مِنَ البَكَالُورْيَا، سَنَةَ أَلْفَيْنِ وَأَرْبَعَةٍ وَعِشْرِينَ، عُلُومٌ تَجْرِيبِيَّةٌ. نَسْحَبُ ثَلَاثَ كُرَاتٍ فِي آنٍ وَاحِدٍ.",
+    "voice_en": "A real bac question, 2024, Experimental Sciences. We draw three balls at once.",
+    "caption_ar": "سؤال حقيقي من البكالوريا 2024",
+    "caption_en": "A real bac question, 2024",
+    "source_ids": [
+     "v2/out/3004/chapter_07/practice.json#p_01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "P(A) = \\frac{C_{4}^{3} + C_{5}^{3}}{C_{11}^{3}}"
+     },
+     {
+      "name": "to",
+      "value": "P(A) = \\frac{4 + 10}{165} = \\frac{14}{165}"
+     },
+     {
+      "name": "accent",
+      "value": "\\frac{14}{165}"
+     }
+    ],
+    "voice_ar": "ثَلَاثُ كُرَاتٍ حَمْرَاءَ أَوْ ثَلَاثُ كُرَاتٍ خَضْرَاءَ، عَلَى مِائَةٍ وَخَمْسَةٍ وَسِتِّينَ. النَّتِيجَةُ: أَرْبَعَةَ عَشَرَ عَلَى مِائَةٍ وَخَمْسَةٍ وَسِتِّينَ.",
+    "voice_en": "Three red balls or three green balls, over one hundred sixty-five. The result: fourteen over one hundred sixty-five.",
+    "caption_ar": "P(A) = 14/165",
+    "caption_en": "P(A) = 14/165",
+    "source_ids": [
+     "v2/out/3004/chapter_07/practice.json#p_01"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "bac_paper.marker_circle",
+    "params": [
+     {
+      "name": "text",
+      "value": "13 سؤالا منقطا يستعمل التوفيقات، في 8 سنوات مختلفة (2018-2026)"
+     },
+     {
+      "name": "circle",
+      "value": "13 سؤالا منقطا"
+     }
+    ],
+    "voice_ar": "فِي فَهْرَسِنَا لِأَوْرَاقِ البَكَالُورْيَا الحَقِيقِيَّةِ، ثَلَاثَةَ عَشَرَ سُؤَالًا مُنَقَّطًا يَسْتَعْمِلُ هَذِهِ المَهَارَةَ، فِي ثَمَانِي سَنَوَاتٍ مُخْتَلِفَةٍ.",
+    "voice_en": "In our index of real bac papers, thirteen scored questions use this skill, in eight different years.",
+    "caption_ar": "13 سؤالا في فهرس البكالوريا",
+    "caption_en": "13 questions in the bac index",
+    "source_ids": [
+     "v2/brain/math/bac_steps.json#3004/count/M-PROB-05"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جربوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جربوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "v2/brain/math_prob.json#skill_cards/M-PROB-05"
+   ]
+  },
+  "source_ids": [
+   "v2/out/3004/chapter_07/source.json#chapter.title",
+   "v2/brain/math_prob.json#skill_cards/M-PROB-05",
+   "v2/brain/misconceptions/math.json#MC-MATH-219",
+   "v2/brain/misconceptions/math.json#MC-MATH-220",
+   "v2/brain/math/bac_steps.json#3004/count/M-PROB-05",
+   "v2/out/3004/chapter_07/practice.json#p_01"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "C(10,2) = 10*9/2 = 45",
+    "lhs": "10*9/2",
+    "rhs": "45",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The wrong move C(10,2) = 10 x 2 does not give 45",
+    "lhs": "10*2",
+    "rhs": "45",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "C(4,2) = 6",
+    "lhs": "4*3/2",
+    "rhs": "6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "C(6,2) = 15",
+    "lhs": "6*5/2",
+    "rhs": "15",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "6 + 15 = 21",
+    "lhs": "6+15",
+    "rhs": "21",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "21/45 = 7/15",
+    "lhs": "Rational(21,45)",
+    "rhs": "Rational(7,15)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Cancelling 3: (3*7)/(3*15) = 7/15",
+    "lhs": "Rational(3*7,3*15)",
+    "rhs": "Rational(7,15)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Probability of two red: C(4,2)/C(10,2) = 6/45",
+    "lhs": "(4*3/2)/(10*9/2)",
+    "rhs": "Rational(6,45)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The with-replacement model (4/10)^2 is NOT the probability of two red at once",
+    "lhs": "Rational(4,10)**2",
+    "rhs": "Rational(6,45)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "C(11,3) = 165",
+    "lhs": "11*10*9/6",
+    "rhs": "165",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "C(4,3) = 4",
+    "lhs": "4*3*2/6",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "C(5,3) = 10",
+    "lhs": "5*4*3/6",
+    "rhs": "10",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "P(A) = (4 + 10)/165 = 14/165",
+    "lhs": "Rational(4+10,165)",
+    "rhs": "Rational(14,165)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac question text on screen is shortened (the numbers written on the balls are left out for brevity); the counts and colours are those of the pack.",
+   "The numbers 10 x 2 in the hook are an illustration of the registry mistake 'takes n x p', not a quote from a student.",
+   "The header 'مثال من الدرس' (example from the lesson) is a label added by the script."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [
+   "long text: scene 7 bac_paper.exam_sheet.header 47 chars (max 40)",
+   "numbers: scene 3 math_motion.term_cancel.result 9 is not in the pack but a passing sympy check verifies it"
+  ],
+  "tashkeel_pct": 100.0,
+  "voice_words": 153,
+  "est_seconds": 67,
+  "declared_seconds": 68,
+  "styles_used": [
+   "bac_paper",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "C(10,2) = 10*9/2 = 45",
+    "lhs": "10*9/2",
+    "rhs": "45",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "45",
+     "rhs": "45"
+    }
+   },
+   {
+    "claim_en": "The wrong move C(10,2) = 10 x 2 does not give 45",
+    "lhs": "10*2",
+    "rhs": "45",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 25)",
+     "lhs": "20",
+     "rhs": "45"
+    }
+   },
+   {
+    "claim_en": "C(4,2) = 6",
+    "lhs": "4*3/2",
+    "rhs": "6",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "6",
+     "rhs": "6"
+    }
+   },
+   {
+    "claim_en": "C(6,2) = 15",
+    "lhs": "6*5/2",
+    "rhs": "15",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "15",
+     "rhs": "15"
+    }
+   },
+   {
+    "claim_en": "6 + 15 = 21",
+    "lhs": "6+15",
+    "rhs": "21",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "21",
+     "rhs": "21"
+    }
+   },
+   {
+    "claim_en": "21/45 = 7/15",
+    "lhs": "Rational(21,45)",
+    "rhs": "Rational(7,15)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "7/15",
+     "rhs": "7/15"
+    }
+   },
+   {
+    "claim_en": "Cancelling 3: (3*7)/(3*15) = 7/15",
+    "lhs": "Rational(3*7,3*15)",
+    "rhs": "Rational(7,15)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "7/15",
+     "rhs": "7/15"
+    }
+   },
+   {
+    "claim_en": "Probability of two red: C(4,2)/C(10,2) = 6/45",
+    "lhs": "(4*3/2)/(10*9/2)",
+    "rhs": "Rational(6,45)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2/15",
+     "rhs": "2/15"
+    }
+   },
+   {
+    "claim_en": "The with-replacement model (4/10)^2 is NOT the probability of two red at once",
+    "lhs": "Rational(4,10)**2",
+    "rhs": "Rational(6,45)",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0.0267)",
+     "lhs": "4/25",
+     "rhs": "2/15"
+    }
+   },
+   {
+    "claim_en": "C(11,3) = 165",
+    "lhs": "11*10*9/6",
+    "rhs": "165",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "165",
+     "rhs": "165"
+    }
+   },
+   {
+    "claim_en": "C(4,3) = 4",
+    "lhs": "4*3*2/6",
+    "rhs": "4",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4",
+     "rhs": "4"
+    }
+   },
+   {
+    "claim_en": "C(5,3) = 10",
+    "lhs": "5*4*3/6",
+    "rhs": "10",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "10",
+     "rhs": "10"
+    }
+   },
+   {
+    "claim_en": "P(A) = (4 + 10)/165 = 14/165",
+    "lhs": "Rational(4+10,165)",
+    "rhs": "Rational(14,165)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "14/165",
+     "rhs": "14/165"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 4716,
+  "output_tokens": 19660,
+  "output_tokens_details": {
+   "thinking_tokens": 14231
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.103668,
+ "batch_price": true
+}

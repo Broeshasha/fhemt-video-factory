@@ -1,0 +1,425 @@
+{
+ "id": "KEY-3015-M-LIM-07",
+ "job": {
+  "id": "KEY-3015-M-LIM-07",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch03",
+  "module": "3015",
+  "chapter": "chapter_03",
+  "also_modules": [],
+  "skill": "M-LIM-07",
+  "bac_count": 0,
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "math_motion"
+  ],
+  "skin": "soft_gradient",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "المقارنة والحصر: نهاية عبارة فيها sin",
+   "en": "Comparison and squeeze: the limit of an expression with sin"
+  },
+  "skin": "soft_gradient",
+  "styles": [
+   "wrong_right",
+   "whiteboard",
+   "math_motion"
+  ],
+  "hook": {
+   "seconds": 5,
+   "template": "wrong_right.split",
+   "params": [
+    {
+     "name": "wrong",
+     "value": "تتأرجح، إذن لا نهاية لها"
+    },
+    {
+     "name": "right",
+     "value": "نحصر sin x بين −1 و 1"
+    },
+    {
+     "name": "cross_out",
+     "value": "لا نهاية لها"
+    },
+    {
+     "name": "fix",
+     "value": "بين −1 و 1"
+    }
+   ],
+   "voice_ar": "هَلْ عِبَارَةٌ فِيهَا سِينُوس تَتَأَرْجَحُ، فَلَا نِهَايَةَ لَهَا؟ لَيْسَ بِالضَّرُورَةِ. لِنَرَ كَيْفَ نَحْسِبُهَا.",
+   "voice_en": "Does an expression with sine oscillate, so it has no limit? Not necessarily. Let's see how to compute it.",
+   "caption_ar": "هل تتأرجح فلا نهاية لها؟",
+   "caption_en": "Does it oscillate, so no limit?",
+   "source_ids": [
+    "tm/brain/misconceptions/math.json#MC-MATH-117"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "f ≥ g و g → +∞ فإن f → +∞"
+     },
+     {
+      "name": "highlight",
+      "value": "f → +∞"
+     },
+     {
+      "name": "mark",
+      "value": "box"
+     }
+    ],
+    "voice_ar": "فِي الْمُقَارَنَةِ: إِذَا كَانَتْ إِفْ أَكْبَرَ مِنْ جِي أَوْ تُسَاوِيهَا، وَجِي تَؤُولُ إِلَى زَائِدِ مَا لَا نِهَايَةَ، فَإِفْ كَذَلِكَ.",
+    "voice_en": "In comparison: if f is greater than or equal to g, and g tends to plus infinity, then so does f.",
+    "caption_ar": "المقارنة",
+    "caption_en": "Comparison",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-07"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "g(x) \\le f(x) \\le h(x)"
+     },
+     {
+      "name": "to",
+      "value": "\\lim f(x) = \\ell"
+     },
+     {
+      "name": "accent",
+      "value": "\\ell"
+     }
+    ],
+    "voice_ar": "وَفِي الْحَصْرِ: إِذَا كَانَتْ إِفْ بَيْنَ جِي وَآشْ، وَلِلدَّالَّتَيْنِ نِهَايَةٌ وَاحِدَةٌ، فَلِإِفْ النِّهَايَةُ نَفْسُهَا.",
+    "voice_en": "In the squeeze: if f is between g and h, and both have the same limit, then f has that same limit.",
+    "caption_ar": "الحصر",
+    "caption_en": "Squeeze",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-07"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "whiteboard.diagram_draw",
+    "params": [
+     {
+      "name": "figure",
+      "value": "tm/out/3015/chapter_03/svg/fig_03_squeeze.svg"
+     },
+     {
+      "name": "caption",
+      "value": "منحنى محصور بين منحنيين"
+     }
+    ],
+    "voice_ar": "هَذَا الرَّسْمُ يُبَيِّنُ الْفِكْرَةَ: مَنْحَنَى إِفْ مَحْصُورٌ بَيْنَ مَنْحَنَيَيْنِ يَقْتَرِبَانِ مِنَ الْعَدَدِ نَفْسِهِ.",
+    "voice_en": "This drawing shows the idea: the curve of f is squeezed between two curves that approach the same number.",
+    "caption_ar": "منحنى محصور بين منحنيين",
+    "caption_en": "A curve squeezed between two curves",
+    "source_ids": [
+     "tm/out/3015/chapter_03/svg/fig_03_squeeze.svg",
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-07"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "-1 \\le \\sin x \\le 1"
+     },
+     {
+      "name": "to",
+      "value": "2 \\le 3 + \\sin x \\le 4"
+     },
+     {
+      "name": "accent",
+      "value": "3 + \\sin x"
+     }
+    ],
+    "voice_ar": "لِنَحْسِبْ نِهَايَةَ ثَلَاثَةٍ زَائِدِ سِينُوس إِكْس، عَلَى إِكْس. سِينُوس إِكْس بَيْنَ سَالِبِ وَاحِدٍ وَوَاحِدٍ، فَالْبَسْطُ بَيْنَ اثْنَيْنِ وَأَرْبَعَةٍ.",
+    "voice_en": "Let's compute the limit of (3 + sin x) over x. Sin x is between −1 and 1, so the numerator is between 2 and 4.",
+    "caption_ar": "نحصر sin x أولا",
+    "caption_en": "Bound sin x first",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-07"
+    ]
+   },
+   {
+    "seconds": 6.5,
+    "template": "whiteboard.marker_highlight",
+    "params": [
+     {
+      "name": "text",
+      "value": "من أجل x > 0: 2/x ≤ (3 + sin x)/x ≤ 4/x"
+     },
+     {
+      "name": "highlight",
+      "value": "x > 0"
+     },
+     {
+      "name": "mark",
+      "value": "circle"
+     }
+    ],
+    "voice_ar": "الْآنَ نَقْسِمُ عَلَى إِكْس بِحَذَرٍ: لِأَنَّ إِكْس أَكْبَرُ مِنْ صِفْرٍ، لَا تَتَغَيَّرُ جِهَةُ الْمُتَبَايِنَةِ.",
+    "voice_en": "Now we divide by x carefully: since x is greater than zero, the direction of the inequality does not change.",
+    "caption_ar": "نقسم بحذر: x > 0",
+    "caption_en": "Divide carefully: x > 0",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-07"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\frac{2}{x} \\le \\frac{3+\\sin x}{x} \\le \\frac{4}{x}"
+     },
+     {
+      "name": "to",
+      "value": "\\lim_{x \\to +\\infty} \\frac{3+\\sin x}{x} = 0"
+     },
+     {
+      "name": "accent",
+      "value": "0"
+     }
+    ],
+    "voice_ar": "اثْنَانِ عَلَى إِكْس تَؤُولُ إِلَى صِفْرٍ، وَأَرْبَعَةٌ عَلَى إِكْس كَذَلِكَ. إِذَنِ الْحَصْرُ يُعْطِي النِّهَايَةَ صِفْرًا. وَالْجَوَابُ: صِفْرٌ.",
+    "voice_en": "2 over x tends to zero, and so does 4 over x. So the squeeze gives the limit zero. The answer: zero.",
+    "caption_ar": "الحصر يعطي النهاية 0",
+    "caption_en": "The squeeze gives limit 0",
+    "source_ids": [
+     "tm/brain/tm_ch03.json#skill_cards/M-LIM-07"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "نكتفي بحصر بين عددين فقط"
+     },
+     {
+      "name": "right",
+      "value": "حد أدنى → +∞ يكفي: f ≥ g"
+     },
+     {
+      "name": "cross_out",
+      "value": "بين عددين فقط"
+     },
+     {
+      "name": "fix",
+      "value": "حد أدنى → +∞ يكفي"
+     }
+    ],
+    "voice_ar": "الْفَخُّ: الِاكْتِفَاءُ بِحَصْرٍ بَيْنَ عَدَدَيْنِ. الْحَلُّ: حَدٌّ أَدْنَى يَؤُولُ إِلَى زَائِدِ مَا لَا نِهَايَةَ يَكْفِي.",
+    "voice_en": "The trap: settling for a bound between two numbers only. The fix: a lower bound tending to plus infinity is enough.",
+    "caption_ar": "فخ شائع في المقارنة",
+    "caption_en": "A classic trap in comparison",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-118"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 6,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "تَذَكَّرُوا: نَحْصُرُ سِينُوس أَوْ كُوسِينُوس أَوَّلًا. وَالْآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ.",
+   "voice_en": "Remember: bound sine or cosine first. And now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": [
+    "tm/brain/tm_ch03.json#skill_cards/M-LIM-07"
+   ]
+  },
+  "source_ids": [
+   "tm/brain/tm_ch03.json#skill_cards/M-LIM-07",
+   "tm/brain/misconceptions/math.json#MC-MATH-117",
+   "tm/brain/misconceptions/math.json#MC-MATH-118",
+   "tm/out/3015/chapter_03/svg/fig_03_squeeze.svg"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Lower bound of the numerator: 3 + (-1) = 2",
+    "lhs": "Integer(3) + Integer(-1)",
+    "rhs": "Integer(2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Upper bound of the numerator: 3 + 1 = 4",
+    "lhs": "Integer(3) + Integer(1)",
+    "rhs": "Integer(4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The limit of 2/x at +infinity is 0",
+    "lhs": "limit(2/x, x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The limit of 4/x at +infinity is 0",
+    "lhs": "limit(4/x, x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "The limit of (3 + sin x)/x at +infinity is 0",
+    "lhs": "limit((3 + sin(x))/x, x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count for M-LIM-07 is 0, so it is not mentioned in the video.",
+   "The description of the squeeze figure is generic (title only: fig_03_squeeze); no detail of the drawing is claimed.",
+   "The remark that dividing by x > 0 keeps the direction of the inequality is standard maths and is not stated in the pack in those words."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 136,
+  "est_seconds": 59,
+  "declared_seconds": 61,
+  "styles_used": [
+   "math_motion",
+   "whiteboard",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Lower bound of the numerator: 3 + (-1) = 2",
+    "lhs": "Integer(3) + Integer(-1)",
+    "rhs": "Integer(2)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "2",
+     "rhs": "2"
+    }
+   },
+   {
+    "claim_en": "Upper bound of the numerator: 3 + 1 = 4",
+    "lhs": "Integer(3) + Integer(1)",
+    "rhs": "Integer(4)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "4",
+     "rhs": "4"
+    }
+   },
+   {
+    "claim_en": "The limit of 2/x at +infinity is 0",
+    "lhs": "limit(2/x, x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "The limit of 4/x at +infinity is 0",
+    "lhs": "limit(4/x, x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   },
+   {
+    "claim_en": "The limit of (3 + sin x)/x at +infinity is 0",
+    "lhs": "limit((3 + sin(x))/x, x, oo)",
+    "rhs": "0",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "0",
+     "rhs": "0"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2325,
+  "output_tokens": 13451,
+  "output_tokens_details": {
+   "thinking_tokens": 9460
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.070232,
+ "batch_price": true,
+ "fails": []
+}

@@ -1,0 +1,389 @@
+{
+ "id": "KEY-3015-M-SEQ-05",
+ "job": {
+  "id": "KEY-3015-M-SEQ-05",
+  "kind": "key_idea",
+  "subject": "math",
+  "batch": "tm/tm_ch05",
+  "module": "3015",
+  "chapter": "chapter_05",
+  "also_modules": [],
+  "skill": "M-SEQ-05",
+  "bac_count": 7,
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "notebook"
+  ],
+  "skin": "chalkboard",
+  "target_s": [
+   60,
+   90
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "المتتاليات: محدودة ومتقاربة",
+   "en": "Sequences: bounded and convergent"
+  },
+  "skin": "chalkboard",
+  "styles": [
+   "math_motion",
+   "wrong_right",
+   "notebook"
+  ],
+  "hook": {
+   "seconds": 4,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "u_{n+1}=f(u_n)"
+    },
+    {
+     "name": "to",
+     "value": "f(\\ell)=\\ell"
+    },
+    {
+     "name": "accent",
+     "value": "\\ell"
+    }
+   ],
+   "voice_ar": "كَيْفَ نُثْبِتُ أَنَّ مُتَتَالِيَةً مَا مُتَقَارِبَةٌ، ثُمَّ نَجِدُ نِهَايَتَهَا؟",
+   "voice_en": "How do we show that a sequence converges, and then find its limit?",
+   "caption_ar": "كيف نجد النهاية؟",
+   "caption_en": "How do we find the limit?",
+   "source_ids": [
+    "tm/brain/tm_ch05.json#skill_cards/M-SEQ-05"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 8,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "متزايدة ومحدودة من الأعلى || ⇒ متقاربة || دون معرفة النهاية"
+     }
+    ],
+    "voice_ar": "إِذَا كَانَتِ المُتَتَالِيَةُ مُتَزَايِدَةً وَمَحْدُودَةً مِنَ الأَعْلَى، فَهِيَ مُتَقَارِبَةٌ. وَلَا نَحْتَاجُ إِلَى مَعْرِفَةِ النِّهَايَةِ.",
+    "voice_en": "If the sequence is increasing and bounded above, it is convergent. We do not need to know the limit.",
+    "caption_ar": "متزايدة ومحدودة ⇒ متقاربة",
+    "caption_en": "Increasing and bounded ⇒ convergent",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-05"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "notebook.highlighter",
+    "params": [
+     {
+      "name": "text",
+      "value": "u_n متزايدة و 2 ≤ u_n < 5"
+     },
+     {
+      "name": "highlight",
+      "value": "متزايدة"
+     }
+    ],
+    "voice_ar": "لِنَنْظُرْ إِلَى مِثَالٍ. المُتَتَالِيَةُ يُو إِنْ مُتَزَايِدَةٌ، وَكُلُّ حَدٍّ فِيهَا أَكْبَرُ مِنْ أَوْ يُسَاوِي اثْنَيْنِ وَأَصْغَرُ تَمَامًا مِنْ خَمْسَةٍ.",
+    "voice_en": "Let's look at an example. The sequence u_n is increasing, and every term is at least 2 and strictly less than 5.",
+    "caption_ar": "مثال",
+    "caption_en": "An example",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-05"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "u_{n+1} = (2u_n² + 5)/(2u_n + 1)"
+     },
+     {
+      "name": "color",
+      "value": "soft"
+     }
+    ],
+    "voice_ar": "وَالعَلَاقَةُ: يُو إِنْ زَائِد وَاحِد يُسَاوِي اثْنَيْنِ يُو إِنْ تَرْبِيع زَائِد خَمْسَةٍ، عَلَى اثْنَيْنِ يُو إِنْ زَائِد وَاحِدٍ.",
+    "voice_en": "And the relation: u_{n+1} equals (2u_n² + 5) over (2u_n + 1).",
+    "caption_ar": "علاقة التراجع",
+    "caption_en": "The recurrence relation",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-05"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "متزايدة ومحدودة من الأعلى بـ 5 || إذن: متقاربة"
+     }
+    ],
+    "voice_ar": "الخُطْوَةُ الأُولَى: مُتَزَايِدَةٌ وَمَحْدُودَةٌ مِنَ الأَعْلَى بِخَمْسَةٍ، إِذَنْ مُتَقَارِبَةٌ.",
+    "voice_en": "Step one: increasing and bounded above by 5, so convergent.",
+    "caption_ar": "الخطوة الأولى: متقاربة",
+    "caption_en": "Step one: convergent",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-05"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "\\ell=\\frac{2\\ell^{2}+5}{2\\ell+1}"
+     },
+     {
+      "name": "to",
+      "value": "2\\ell^{2}+\\ell=2\\ell^{2}+5"
+     },
+     {
+      "name": "accent",
+      "value": "\\ell"
+     }
+    ],
+    "voice_ar": "الخُطْوَةُ الثَّانِيَةُ: نَحُلُّ المُعَادَلَةَ. إِل يُسَاوِي اثْنَيْنِ إِل تَرْبِيع زَائِد خَمْسَةٍ عَلَى اثْنَيْنِ إِل زَائِد وَاحِدٍ.",
+    "voice_en": "Step two: solve the equation. ℓ equals (2ℓ² + 5) over (2ℓ + 1).",
+    "caption_ar": "نحل المعادلة",
+    "caption_en": "We solve the equation",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-05"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "math_motion.term_cancel",
+    "params": [
+     {
+      "name": "expr",
+      "value": "2\\ell^{2}+\\ell=2\\ell^{2}+5"
+     },
+     {
+      "name": "cancel",
+      "value": "2\\ell^{2} || 2\\ell^{2}"
+     },
+     {
+      "name": "result",
+      "value": "\\ell=5"
+     }
+    ],
+    "voice_ar": "نَحْذِفُ اثْنَيْنِ إِل تَرْبِيع مِنَ الطَّرَفَيْنِ، فَنَجِدُ إِل يُسَاوِي خَمْسَةً.",
+    "voice_en": "We remove 2ℓ² from both sides, and we find ℓ equals 5.",
+    "caption_ar": "النهاية تساوي 5",
+    "caption_en": "The limit is 5",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-05"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "رتيبة ⇒ متقاربة"
+     },
+     {
+      "name": "right",
+      "value": "متزايدة + محدودة من الأعلى ⇒ متقاربة"
+     },
+     {
+      "name": "cross_out",
+      "value": "رتيبة ⇒ متقاربة"
+     },
+     {
+      "name": "fix",
+      "value": "محدودة من الأعلى"
+     }
+    ],
+    "voice_ar": "انْتَبِهُوا لِفَخٍّ مَعْرُوفٍ: لَيْسَتْ كُلُّ مُتَتَالِيَةٍ رَتِيبَةٍ مُتَقَارِبَةً. نَحْتَاجُ الاتِّجَاهَ وَالحَدَّ مَعًا.",
+    "voice_en": "Watch out for a classic trap: not every monotonic sequence is convergent. We need the direction and the bound together.",
+    "caption_ar": "فخ معروف",
+    "caption_en": "A classic trap",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-166"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "notebook.sticky_note",
+    "params": [
+     {
+      "name": "text",
+      "value": "المبرهنة لا تعطي قيمة النهاية"
+     },
+     {
+      "name": "color",
+      "value": "amber"
+     }
+    ],
+    "voice_ar": "وَتَذَكَّرُوا: المُبَرْهَنَةُ تَقُولُ إِنَّ النِّهَايَةَ مَوْجُودَةٌ، وَلَا تُعْطِي قِيمَتَهَا.",
+    "voice_en": "And remember: the theorem says the limit exists, but it does not give its value.",
+    "caption_ar": "لا تعطي القيمة",
+    "caption_en": "It does not give the value",
+    "source_ids": [
+     "tm/brain/misconceptions/math.json#MC-MATH-166"
+    ]
+   },
+   {
+    "seconds": 6,
+    "template": "notebook.handwritten_note",
+    "params": [
+     {
+      "name": "lines",
+      "value": "اذكر الاتجاه والحاد معا || ثم حل f(ℓ) = ℓ"
+     }
+    ],
+    "voice_ar": "نَذْكُرُ الاتِّجَاهَ وَالحَدَّ مَعًا، ثُمَّ نَحُلُّ المُعَادَلَةَ إِفْ إِل يُسَاوِي إِل.",
+    "voice_en": "We state the direction and the bound together, then solve f(ℓ) = ℓ.",
+    "caption_ar": "الاتجاه والحاد، ثم نحل",
+    "caption_en": "Direction and bound, then solve",
+    "source_ids": [
+     "tm/brain/tm_ch05.json#skill_cards/M-SEQ-05"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "try_3_questions"
+    },
+    {
+     "name": "line",
+     "value": "جرّبوا ثلاثة أسئلة"
+    }
+   ],
+   "voice_ar": "وَالآنَ جَرِّبُوا ثَلَاثَةَ أَسْئِلَةٍ فِي تَطْبِيقِ فْهِمْتْ",
+   "voice_en": "Now try three questions in the Fhemt app.",
+   "caption_ar": "جرّبوا ثلاثة أسئلة",
+   "caption_en": "Try three questions",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/out/3015/chapter_05/source.json#chapter.title",
+   "tm/brain/tm_ch05.json#skill_cards/M-SEQ-05",
+   "tm/brain/misconceptions/math.json#MC-MATH-166"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "Plugging l = 5 into f(l) = (2l^2+5)/(2l+1) gives 5, so 5 is a fixed point",
+    "lhs": "(2*5**2+5)/(2*5+1)",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Cross-multiplying l(2l+1) = 2l^2+5 gives 2l^2 + l - (2l^2 + 5) = l - 5",
+    "lhs": "2*l**2+l-(2*l**2+5)",
+    "rhs": "l-5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "f(l) - l simplifies to (5 - l)/(2l+1), which is zero only at l = 5",
+    "lhs": "(2*l**2+5)/(2*l+1)-l",
+    "rhs": "(5-l)/(2*l+1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": [
+   "The bac-index count (7 scored questions, 2018-2022) was left out so the video stays focused on one idea and one trap.",
+   "MC-MATH-167 and MC-MATH-168 (bounded above/below mix-up, keeping the right root) were left out for length."
+  ]
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 134,
+  "est_seconds": 58,
+  "declared_seconds": 69,
+  "styles_used": [
+   "math_motion",
+   "notebook",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "Plugging l = 5 into f(l) = (2l^2+5)/(2l+1) gives 5, so 5 is a fixed point",
+    "lhs": "(2*5**2+5)/(2*5+1)",
+    "rhs": "5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "5",
+     "rhs": "5"
+    }
+   },
+   {
+    "claim_en": "Cross-multiplying l(2l+1) = 2l^2+5 gives 2l^2 + l - (2l^2 + 5) = l - 5",
+    "lhs": "2*l**2+l-(2*l**2+5)",
+    "rhs": "l-5",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "l - 5",
+     "rhs": "l - 5"
+    }
+   },
+   {
+    "claim_en": "f(l) - l simplifies to (5 - l)/(2l+1), which is zero only at l = 5",
+    "lhs": "(2*l**2+5)/(2*l+1)-l",
+    "rhs": "(5-l)/(2*l+1)",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "-l + (2*l**2 + 5)/(2*l + 1)",
+     "rhs": "(5 - l)/(2*l + 1)"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 2663,
+  "output_tokens": 9681,
+  "output_tokens_details": {
+   "thinking_tokens": 5703
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.05172,
+ "batch_price": true
+}

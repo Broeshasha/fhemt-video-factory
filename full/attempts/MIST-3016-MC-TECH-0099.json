@@ -1,0 +1,303 @@
+{
+ "id": "MIST-3016-MC-TECH-0099",
+ "job": {
+  "id": "MIST-3016-MC-TECH-0099",
+  "kind": "mistake",
+  "subject": "tech",
+  "batch": "tm/civ_ch03",
+  "module": "3016",
+  "chapter": "chapter_03",
+  "also_modules": [],
+  "misconception": "MC-TECH-0099",
+  "quiz_options_using_it": 6,
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "skin": "light_paper",
+  "target_s": [
+   30,
+   45
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "attempt": 1,
+ "script": {
+  "title": {
+   "ar": "خطأ شائع: علاقة النظام المثلثي",
+   "en": "Common mistake: the truss relation"
+  },
+  "skin": "light_paper",
+  "styles": [
+   "math_motion",
+   "kinetic",
+   "wrong_right"
+  ],
+  "hook": {
+   "seconds": 3,
+   "template": "math_motion.equation_morph",
+   "params": [
+    {
+     "name": "from",
+     "value": "b = 2n"
+    },
+    {
+     "name": "to",
+     "value": "b = 2n - 3"
+    },
+    {
+     "name": "accent",
+     "value": "- 3"
+    }
+   ],
+   "voice_ar": "هَلْ تَعْرِفُونَ عَلَاقَةَ النَّظَامِ المُثَلَّثِيِّ الصَّحِيحَةَ؟",
+   "voice_en": "Do you know the correct relation for a truss?",
+   "caption_ar": "ما العلاقة الصحيحة؟",
+   "caption_en": "What is the correct relation?",
+   "source_ids": [
+    "tm/brain/misconceptions/tech.json#MC-TECH-0099"
+   ]
+  },
+  "scenes": [
+   {
+    "seconds": 7,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "b = 2n أو b = n − 3"
+     },
+     {
+      "name": "right",
+      "value": "b = 2n − 3"
+     },
+     {
+      "name": "cross_out",
+      "value": "b = 2n أو b = n − 3"
+     },
+     {
+      "name": "fix",
+      "value": "2n − 3"
+     }
+    ],
+    "voice_ar": "فَخٌّ كَلَاسِيكِيٌّ: كِتَابَةُ بِي يُسَاوِي اثْنَيْنِ إِنْ، أَوْ بِي يُسَاوِي إِنْ نَاقِصُ ثَلَاثَةٍ.",
+    "voice_en": "A classic trap: writing b = 2n, or b = n − 3.",
+    "caption_ar": "فخ كلاسيكي في العلاقة",
+    "caption_en": "A classic trap in the relation",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0099"
+    ]
+   },
+   {
+    "seconds": 7,
+    "template": "kinetic.words",
+    "params": [
+     {
+      "name": "words",
+      "value": "b = عدد القضبان || n = عدد كل العقد || المساند معدودة"
+     },
+     {
+      "name": "accent",
+      "value": "n = عدد كل العقد"
+     },
+     {
+      "name": "rhythm",
+      "value": "medium"
+     }
+    ],
+    "voice_ar": "بِي عَدَدُ القُضْبَانِ. وَإِنْ عَدَدُ كُلِّ العُقَدِ، بِمَا فِيهَا عُقَدُ المَسَانِدِ.",
+    "voice_en": "b is the number of bars. n is the number of all nodes, support nodes included.",
+    "caption_ar": "عدّوا كل العقد",
+    "caption_en": "Count all the nodes",
+    "source_ids": [
+     "tm/brain/misconceptions/tech.json#MC-TECH-0099",
+     "tm/brain/civ_ch03.json#skill_cards/T-CIV-03-01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "math_motion.equation_morph",
+    "params": [
+     {
+      "name": "from",
+      "value": "2n - 3"
+     },
+     {
+      "name": "to",
+      "value": "2 \\times 9 - 3 = 15"
+     },
+     {
+      "name": "accent",
+      "value": "15"
+     }
+    ],
+    "voice_ar": "لِنَرَ مِثَالًا: تِسْعُ عُقَدٍ وَخَمْسَةَ عَشَرَ قَضِيبًا. اثْنَانِ ضَرْبُ تِسْعَةٍ نَاقِصُ ثَلَاثَةٍ يُسَاوِي خَمْسَةَ عَشَرَ.",
+    "voice_en": "Let's see an example: nine nodes and fifteen bars. Two times nine minus three equals fifteen.",
+    "caption_ar": "تسع عقد وخمسة عشر قضيبا",
+    "caption_en": "Nine nodes and fifteen bars",
+    "source_ids": [
+     "tm/brain/civ_ch03.json#skill_cards/T-CIV-03-01"
+    ]
+   },
+   {
+    "seconds": 8,
+    "template": "wrong_right.split",
+    "params": [
+     {
+      "name": "wrong",
+      "value": "غير محدد لأن b > n"
+     },
+     {
+      "name": "right",
+      "value": "15 = 2×9 − 3 ⇒ محدد سكونيا"
+     },
+     {
+      "name": "cross_out",
+      "value": "b > n"
+     },
+     {
+      "name": "fix",
+      "value": "15 = 2×9 − 3"
+     }
+    ],
+    "voice_ar": "إِذًا بِي يُسَاوِي خَمْسَةَ عَشَرَ، فَالنِّظَامُ مُحَدَّدٌ سُكُونِيًّا. نُقَارِنُ بِي بِاثْنَيْنِ إِنْ نَاقِصُ ثَلَاثَةٍ، لَا بِإِنْ.",
+    "voice_en": "So b equals fifteen, and the truss is statically determinate. We compare b with 2n − 3, not with n.",
+    "caption_ar": "قارنوا b بـ 2n − 3",
+    "caption_en": "Compare b with 2n − 3",
+    "source_ids": [
+     "tm/out/3016/chapter_03/extras.json#q_a05"
+    ]
+   }
+  ],
+  "end_card": {
+   "seconds": 4,
+   "template": "universal.end_card",
+   "params": [
+    {
+     "name": "cta",
+     "value": "follow"
+    },
+    {
+     "name": "line",
+     "value": "تابعوا فهمت"
+    }
+   ],
+   "voice_ar": "تَذَكَّرُوا هَذِهِ العَلَاقَةَ، وَتَابِعُوا فْهِمْتْ لِلمَزِيدِ.",
+   "voice_en": "Remember this relation, and follow Fhemt for more.",
+   "caption_ar": "تابعوا فهمت",
+   "caption_en": "Follow Fhemt",
+   "source_ids": []
+  },
+  "source_ids": [
+   "tm/brain/misconceptions/tech.json#MC-TECH-0099",
+   "tm/brain/civ_ch03.json#skill_cards/T-CIV-03-01",
+   "tm/out/3016/chapter_03/extras.json#q_a05"
+  ],
+  "math_checks": [
+   {
+    "claim_en": "2n − 3 with n = 9 equals 15",
+    "lhs": "2*9 - 3",
+    "rhs": "15",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version b = 2n with n = 9 does not give 15",
+    "lhs": "2*9",
+    "rhs": "15",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   },
+   {
+    "claim_en": "Wrong version b = n − 3 with n = 9 does not give 15",
+    "lhs": "9 - 3",
+    "rhs": "15",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0
+   }
+  ],
+  "not_sourced": []
+ },
+ "checks": {
+  "ok": true,
+  "fails": [],
+  "warnings": [],
+  "tashkeel_pct": 100.0,
+  "voice_words": 67,
+  "est_seconds": 29,
+  "declared_seconds": 37,
+  "styles_used": [
+   "kinetic",
+   "math_motion",
+   "wrong_right"
+  ],
+  "sympy": [
+   {
+    "claim_en": "2n − 3 with n = 9 equals 15",
+    "lhs": "2*9 - 3",
+    "rhs": "15",
+    "assume_positive": false,
+    "expect": "equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 0)",
+     "lhs": "15",
+     "rhs": "15"
+    }
+   },
+   {
+    "claim_en": "Wrong version b = 2n with n = 9 does not give 15",
+    "lhs": "2*9",
+    "rhs": "15",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 3)",
+     "lhs": "18",
+     "rhs": "15"
+    }
+   },
+   {
+    "claim_en": "Wrong version b = n − 3 with n = 9 does not give 15",
+    "lhs": "9 - 3",
+    "rhs": "15",
+    "assume_positive": false,
+    "expect": "not_equal",
+    "tolerance": 0,
+    "result": {
+     "ok": true,
+     "how": "exact (|diff| = 9)",
+     "lhs": "6",
+     "rhs": "15"
+    }
+   }
+  ]
+ },
+ "usage": {
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 0,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 13038,
+  "inference_geo": "global",
+  "input_tokens": 3846,
+  "output_tokens": 4953,
+  "output_tokens_details": {
+   "thinking_tokens": 2720
+  },
+  "server_tool_use": null,
+  "service_tier": "batch",
+  "speed": "standard"
+ },
+ "cost_usd": 0.029263,
+ "batch_price": true,
+ "fails": []
+}
