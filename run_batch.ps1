@@ -1,7 +1,7 @@
 # FULL SCRIPT BATCH: check 2 scripts in the new format, and if both pass, run the whole batch (about 1,190 scripts).
 # The key is typed at a hidden prompt, lives only in this PowerShell process, and is removed at the end.
 # Safe to start again after a crash or Ctrl+C: it continues where it stopped.
-param([string]$Step = "all")   # all | check | run
+param([string]$Step = "all", [double]$Floor = 25)   # Step: all | check | run.  Floor: stop when this much credit is left
 $ErrorActionPreference = "Stop"
 Set-Location $PSScriptRoot
 python -c "import anthropic, sympy"
@@ -17,7 +17,7 @@ for ($try = 1; $try -le 3; $try++) {
     Write-Host "Please type a number, e.g. 120"
 }
 if (-not $credit) { Write-Host "No credit amount - nothing was sent."; exit 1 }
-if ($credit -le 27) { Write-Host "The batch stops at 25 dollars left, so there is nothing to spend. Nothing was sent."; exit 1 }
+if ($credit -le ($Floor + 2)) { Write-Host ("The batch stops at " + $Floor + " dollars left, so there is nothing to spend. Nothing was sent."); exit 1 }
 
 Write-Host "Paste the key with a RIGHT-CLICK in this window (Ctrl+V may paste only one invisible character), then Enter."
 $key = $null
@@ -38,9 +38,11 @@ Write-Host "Progress: full\run.log  ·  Morning report: C:\kampuslink-content\vi
 try {
     $env:ANTHROPIC_API_KEY = $key
     $env:FHEMT_START_CREDIT = [string]$credit
+    $env:FHEMT_FLOOR = [string]$Floor
     $key = $null
     python -u scripts/batch_run.py $Step
 } finally {
     Remove-Item Env:ANTHROPIC_API_KEY -ErrorAction SilentlyContinue
     Remove-Item Env:FHEMT_START_CREDIT -ErrorAction SilentlyContinue
+    Remove-Item Env:FHEMT_FLOOR -ErrorAction SilentlyContinue
 }
